@@ -23,6 +23,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write   # to start the follow-up workflows (scripts/followups.sh)
 
 concurrency:
   group: daily-brief
@@ -109,6 +110,14 @@ jobs:
             sleep $((i * 15))
           done
           echo "::warning::Couldn't save today's files to the repo; the site still deploys."
+
+      # Start the handwriting scans, illustration references and illustration machine for today. They also listen
+      # for this workflow finishing (workflow_run), but GitHub doesn't fire that when this run was itself started
+      # with GITHUB_TOKEN (by the hourly Instagram run), which is how all three were missed on 29 Nov 2026.
+      - name: Start the follow-ups
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/followups.sh || echo "::warning::Couldn't start the follow-ups."
 
       # The link preview and the favicon take the day's colour.
       # Turntables of today's 3D objects, for moving posters: a second Blender pass after the brief is saved, so it

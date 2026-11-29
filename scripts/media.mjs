@@ -2,7 +2,9 @@
 // they're sharp enough to design with in Figma).
 // Some image hosts (The Met, for one) don't let other sites' pages fetch their files,
 // so "Copy for Figma" would paste grey boxes in their place. Copies served from this
-// site always work. Unsplash allows it and asks to be linked directly, so it's skipped.
+// site always work. Unsplash asks to be linked directly for display, so the site keeps hotlinking those; but a
+// design copy of each is saved too (design-NN-2160.jpg, linked as it.design, never it.local) so the poster toolkit,
+// which can't reach Unsplash from its sandbox, can design with the brief's own photos (Ben, 29 Nov 2026).
 // Copies older than KEEP_DAYS are deleted to keep the repo small.
 import { readFile, writeFile, mkdir, readdir, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -29,7 +31,21 @@ async function localise(date) {
   let changed = false;
   for (const [key, prefix] of [["images", "image"], ["textures", "texture"]]) {
     for (const [i, it] of (brief[key] || []).entries()) {
-      if ((it.source || "Unsplash") === "Unsplash") continue;
+      if ((it.source || "Unsplash") === "Unsplash") {
+        if (key !== "images") continue;
+        const rel = `media/${date}/design-${String(i + 1).padStart(2, "0")}-${WIDTH}.jpg`;
+        if (it.design === rel && existsSync(join(SITE, rel))) continue;
+        try {
+          await mkdir(dir, { recursive: true });
+          await copy(it.src || it.thumb, join(SITE, rel));
+          it.design = rel;
+          changed = true;
+          console.log(`Saved ${rel} (Unsplash, design copy)`);
+        } catch (e) {
+          console.warn(`Couldn't save a design copy of image ${i + 1}: ${e.message}`);
+        }
+        continue;
+      }
       const name = `${prefix}-${String(i + 1).padStart(2, "0")}-${WIDTH}.jpg`;
       const rel = `media/${date}/${name}`;
       if (it.local === rel && existsSync(join(SITE, rel))) continue;
@@ -46,7 +62,7 @@ async function localise(date) {
   }
   // Tidy away copies this brief no longer points to (an older size, say).
   if (existsSync(dir)) {
-    const keep = new Set([...(brief.images || []), ...(brief.textures || [])].map((it) => it.local).filter(Boolean));
+    const keep = new Set([...(brief.images || []), ...(brief.textures || [])].flatMap((it) => [it.local, it.design]).filter(Boolean));
     for (const o of brief.objects || []) {   // the 3D renders (scripts/objects.mjs) and their turntable folders
       keep.add(o.image); keep.add(o.thumb);
       if (o.spin?.path) keep.add(o.spin.path.replace(/\/+$/, ""));
@@ -75,7 +91,7 @@ if (existsSync(MEDIA)) {
     const path = join(DATA, `${d}.json`);
     if (existsSync(path)) {
       const b = JSON.parse(await readFile(path, "utf8"));
-      for (const it of [...(b.images || []), ...(b.textures || [])]) delete it.local;
+      for (const it of [...(b.images || []), ...(b.textures || [])]) { delete it.local; delete it.design; }
       await writeFile(path, JSON.stringify(b, null, 2) + "\n");
     }
     console.log(`Removed media/${d}`);

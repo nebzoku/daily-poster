@@ -25,7 +25,9 @@ day by day: day = `(issue - 57) % 5 + 1`: 1 classic, 2 type with scanned paper a
 5 combined. Steps 3b and 3c below and the moving-poster section apply on their own days; on the other days skip them.
 Picks go out on Instagram as one grid post a day (favourite as cover, other picks as slides).
 
-1. `git pull`. Read `site/data/latest.json` (check its date is today in Europe/London), `STYLE.md`, `log.md`.
+1. `git pull`. The brief's Unsplash photos can't be fetched from the sandbox, so `scripts/media.mjs` saves a design
+   copy of each in the repo: `media(latest.images[n].design)` (from 29 Nov 2026; the Met images are `.local`).
+   Read `site/data/latest.json` (check its date is today in Europe/London), `STYLE.md`, `log.md`.
 2. `cd lab && npm install` (fontsource text faces). If the brief's fonts aren't covered, add them: Google faces via
    `npm i @fontsource/<slug>` and an entry in the `FS` map in `index.html`; the libre faces are already linked.
    Load every face you use with `fonts([...])` before drawing.

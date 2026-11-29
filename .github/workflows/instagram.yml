@@ -49,6 +49,13 @@ jobs:
             echo "Brief: have $have, busy $busy."
           fi
 
+      # Back-up for the brief's own "Start the follow-ups" step: the handwriting scans, illustration references and
+      # illustration machine, if today's are missing and nothing is running (29 Nov 2026: all three were missed).
+      - name: Make sure the brief's follow-ups ran
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/followups.sh || echo "::warning::Couldn't check the follow-ups."
+
       - name: Post what's due
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}

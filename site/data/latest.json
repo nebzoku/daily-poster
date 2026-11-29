@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-28",
-  "issue": 57,
-  "generatedAt": "2026-11-28T05:08:31.267Z",
+  "date": "2026-11-29",
+  "issue": 58,
+  "generatedAt": "2026-11-29T05:08:58.531Z",
   "colour": {
-    "name": "Rose",
-    "yesterday": "Red",
-    "tomorrow": "Magenta"
+    "name": "Magenta",
+    "yesterday": "Rose",
+    "tomorrow": "Violet"
   },
   "story": {
-    "title": "New satellite data shows how fast some African cities are sinking",
-    "summary": "A new study using satellite measurements finds that African cities including Lagos and Alexandria are sinking faster than earlier estimates suggested. The data tracks tiny shifts in ground level from orbit, giving planners a sharper picture of how the land beneath large cities is changing.",
+    "title": "First hippo born at safari park in more than 40 years",
+    "summary": "Longleat Safari Park in England has welcomed a hippo calf, the first born there in more than 40 years. The birth is part of a European breeding programme for the species.",
     "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-11-27T19:03:18.000Z",
-    "theme": "satellite mapping of sinking cities"
+    "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-11-28T07:57:30.000Z",
+    "theme": "wildlife and animal births"
   },
   "headlines": [
-    "A Millimetre at a Time",
-    "The Ground Gives Way Slowly",
-    "Seen From Orbit, Cities Settle"
+    "Forty Years, Then One Calf",
+    "Born Into Warm Water",
+    "The Long Wait Ends"
   ],
   "sublines": [
-    "New satellite data shows Lagos, Alexandria and other African cities are subsiding faster than earlier studies had estimated.",
-    "Radar from orbit can detect ground movement of a few millimetres, revealing how fast the land under whole cities is shifting.",
-    "A fresh study maps the sinking of major African cities, giving planners firmer numbers to build on."
+    "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+    "The calf's arrival at the Wiltshire park marks the first hippo birth there in more than four decades.",
+    "Zoos across Europe coordinate breeding to protect the species; this newborn is a result of that shared planning."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F33496",
-      "#FFD9E6",
-      "#7C6D72",
-      "#370E21"
+      "#F43BEC",
+      "#FCD7F8",
+      "#796E77",
+      "#31102F"
     ]
   },
   "always": [
@@ -39,62 +39,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Green",
-    "hex": "#4BF761",
+    "name": "Yellow",
+    "hex": "#F1CF43",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F33496",
+      "colour": "#F43BEC",
       "steps": [
-        "#B3236D",
-        "#D62D83",
-        "#F79ABE",
-        "#FACDDD"
+        "#B329AD",
+        "#D733D0",
+        "#F79CF2",
+        "#FBCEF8"
       ]
     },
     {
-      "colour": "#FFD9E6",
+      "colour": "#FCD7F8",
       "steps": [
-        "#BC9FA9",
-        "#E1BFCA",
-        "#FFE5EE",
-        "#FFF1F5"
+        "#B99EB6",
+        "#DEBDDA",
+        "#FDE4FA",
+        "#FEF0FC"
       ]
     },
     {
-      "colour": "#7C6D72",
+      "colour": "#796E77",
       "steps": [
-        "#594E52",
-        "#6C5F64",
-        "#B1ABAD",
-        "#D7D4D5"
+        "#574F56",
+        "#6A6068",
+        "#B0ABAF",
+        "#D7D5D6"
       ]
     },
     {
-      "colour": "#370E21",
+      "colour": "#31102F",
       "steps": [
-        "#260715",
-        "#2F0B1C",
-        "#9B9697",
-        "#CECCCC"
+        "#210920",
+        "#2A0D28",
+        "#9A9699",
+        "#CDCCCD"
       ]
     }
   ],
   "type": {
-    "id": "necto-mono",
-    "display": "Necto Mono",
-    "text": "Libre Baskerville",
+    "id": "ribes",
+    "display": "Ribes",
+    "text": "Fragment Mono",
     "libre": {
       "foundry": "Collletttivo",
-      "designer": "Marco Condello",
-      "url": "https://www.collletttivo.it/typefaces/necto-mono"
+      "designer": "Luigi Gorlero",
+      "url": "https://www.collletttivo.it/typefaces/ribes"
     },
-    "reason": "Necto Mono's measured, instrument-like letterforms echo satellite data and millimetre precision, while Libre Baskerville adds a human, explanatory voice.",
-    "css": "/fonts/libre/necto-mono.css",
-    "displayUrl": "https://www.collletttivo.it/typefaces/necto-mono",
-    "textUrl": "https://fonts.google.com/specimen/Libre+Baskerville",
-    "download": "/fonts/libre/necto-mono.zip"
+    "reason": "Ribes has soft, rounded, organic forms that echo the bulk and gentleness of a newborn hippo, while Fragment Mono adds a plain factual register.",
+    "css": "/fonts/libre/ribes.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/ribes",
+    "textUrl": "https://fonts.google.com/specimen/Fragment+Mono",
+    "download": "/fonts/libre/ribes.zip"
   },
   "grid": {
     "format": "A-size",
@@ -112,154 +112,142 @@
   },
   "images": [
     {
-      "id": "unsplash:HBI3truclMU",
+      "id": "unsplash:q-2nmwo9E5c",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "City skyline under a soft pink sky",
-      "credit": "zero take",
-      "creditUrl": "https://unsplash.com/@zerotake?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/city-skyline-under-a-soft-pink-sky-HBI3truclMU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "City skyline under a soft pink sky",
-      "thumb": "https://images.unsplash.com/photo-1768007136135-26f9da49bb02?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGluayUyMGR1c2slMjBza3lsaW5lfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1768007136135-26f9da49bb02?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGluayUyMGR1c2slMjBza3lsaW5lfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "Close-up of a hippopotamus eye and wrinkled skin",
+      "credit": "Valentin",
+      "creditUrl": "https://unsplash.com/@omikron?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-of-a-hippopotamus-eye-and-wrinkled-skin-q-2nmwo9E5c?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Close-up of a hippopotamus eye and wrinkled skin",
+      "thumb": "https://images.unsplash.com/photo-1760012407348-b0c471938691?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1760012407348-b0c471938691?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:DUrZ0nNra5I",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "Vibrant pink sunset over highway, city skyline, and dark forest",
-      "credit": "Leviosa Hou",
-      "creditUrl": "https://unsplash.com/@dsps?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/vibrant-pink-sunset-over-highway-city-skyline-and-dark-forest-DUrZ0nNra5I?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Vibrant pink sunset over highway, city skyline, and dark forest",
-      "thumb": "https://images.unsplash.com/photo-1782775170261-de7d22dee0d2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGluayUyMGR1c2slMjBza3lsaW5lfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1782775170261-de7d22dee0d2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGluayUyMGR1c2slMjBza3lsaW5lfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:UIJl9bgFT60",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "City skyline at dusk with pink clouds",
-      "credit": "bee",
-      "creditUrl": "https://unsplash.com/@bbmoon2?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/city-skyline-at-dusk-with-pink-clouds-UIJl9bgFT60?utm_source=daily_poster&utm_medium=referral",
-      "alt": "City skyline at dusk with pink clouds",
-      "thumb": "https://images.unsplash.com/photo-1760491991512-7a72ca2562f4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGluayUyMGR1c2slMjBza3lsaW5lfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1760491991512-7a72ca2562f4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGluayUyMGR1c2slMjBza3lsaW5lfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "met:381436",
+      "id": "met:545564",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Plan of the City of Rome, 1645",
-      "credit": "Antonio Tempesta",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/381436",
-      "page": "https://www.metmuseum.org/art/collection/search/381436",
-      "alt": "Plan of the City of Rome",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP278701.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP278701.jpg",
-      "local": "media/2026-11-28/image-04-2160.jpg"
+      "title": "Hippopotamus, ca. 1981–1650 B.C.",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/545564",
+      "page": "https://www.metmuseum.org/art/collection/search/545564",
+      "alt": "Hippopotamus",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-32_1_230_EGDP026460.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-32_1_230_EGDP026460.jpg",
+      "local": "media/2026-11-29/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:HxxmKwvUbgI",
+      "id": "unsplash:oOVB85oHYE0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "cracked brown soil",
-      "credit": "redcharlie",
-      "creditUrl": "https://unsplash.com/@redcharlie?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/cracked-brown-soil-HxxmKwvUbgI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "cracked brown soil",
-      "thumb": "https://images.unsplash.com/photo-1549885606-bbc17accf949?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Y3JhY2tlZCUyMGRyeSUyMGVhcnRofGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1549885606-bbc17accf949?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Y3JhY2tlZCUyMGRyeSUyMGVhcnRofGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "Calm water reflecting a soft gradient of pink and purple light at low sun",
+      "credit": "Alexander Lunyov",
+      "creditUrl": "https://unsplash.com/@sunify?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/calm-water-with-pink-purple-gradient-oOVB85oHYE0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Calm water reflecting a soft gradient of pink and purple light at low sun",
+      "thumb": "https://images.unsplash.com/photo-1790969206248-3fa356384fac?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1790969206248-3fa356384fac?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:73YJpOGgi4E",
+      "id": "unsplash:URpMoYUSJVA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a person standing in the middle of a cracked road",
-      "credit": "Joshua Brown",
-      "creditUrl": "https://unsplash.com/@joshbrown?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-person-standing-in-the-middle-of-a-cracked-road-73YJpOGgi4E?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a person standing in the middle of a cracked road",
-      "thumb": "https://images.unsplash.com/photo-1534559733674-bf89abe1dda5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Y3JhY2tlZCUyMGRyeSUyMGVhcnRofGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1534559733674-bf89abe1dda5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Y3JhY2tlZCUyMGRyeSUyMGVhcnRofGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "brown hippo on body of water",
+      "credit": "Simon Infanger",
+      "creditUrl": "https://unsplash.com/@photosimon?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-hippo-on-body-of-water-URpMoYUSJVA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown hippo on body of water",
+      "thumb": "https://images.unsplash.com/photo-1563486011355-b4b317f88297?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1563486011355-b4b317f88297?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "met:380748",
+      "id": "met:546695",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The City of New York: Longworth's Explanatory Map and Plan, 1817",
-      "credit": "David Longworth",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/380748",
-      "page": "https://www.metmuseum.org/art/collection/search/380748",
-      "alt": "The City of New York: Longworth's Explanatory Map and Plan",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP216131.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP216131.jpg",
-      "local": "media/2026-11-28/image-07-2160.jpg"
+      "title": "Hippopotamus, ca. 1850–1640 B.C.",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/546695",
+      "page": "https://www.metmuseum.org/art/collection/search/546695",
+      "alt": "Hippopotamus",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/15.3.199.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/15.3.199.jpg",
+      "local": "media/2026-11-29/image-05-2160.jpg"
     },
     {
-      "id": "unsplash:fsgyO8vF7do",
+      "id": "met:360449",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "View of the Menagerie at Kew, 1763",
+      "credit": "Thomas Sandby",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/360449",
+      "page": "https://www.metmuseum.org/art/collection/search/360449",
+      "alt": "View of the Menagerie at Kew",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP862735.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP862735.jpg",
+      "local": "media/2026-11-29/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:OyPc1yti6A8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "aerial view photography of houses",
-      "credit": "Peter Nguyen",
-      "creditUrl": "https://unsplash.com/@peterng1618?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/aerial-view-photography-of-houses-fsgyO8vF7do?utm_source=daily_poster&utm_medium=referral",
-      "alt": "aerial view photography of houses",
-      "thumb": "https://images.unsplash.com/photo-1496782850948-d8e6bbe11a9f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWVyaWFsJTIwY2l0eSUyMHJvb2Z0b3BzfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1496782850948-d8e6bbe11a9f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWVyaWFsJTIwY2l0eSUyMHJvb2Z0b3BzfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "Two hippos resting on sandy ground",
+      "credit": "oussama laabidate",
+      "creditUrl": "https://unsplash.com/@laabidate?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/two-hippos-resting-on-sandy-ground-OyPc1yti6A8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Two hippos resting on sandy ground",
+      "thumb": "https://images.unsplash.com/photo-1758557258886-74e638677a7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1758557258886-74e638677a7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "met:828471",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "[Surveyor], ca. 1854",
-      "credit": "Unknown",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/828471",
-      "page": "https://www.metmuseum.org/art/collection/search/828471",
-      "alt": "[Surveyor]",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-45425-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP-45425-001.jpg",
-      "local": "media/2026-11-28/image-09-2160.jpg"
+      "id": "unsplash:kjIM_O4BIy0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Pastel colored sky over calm ocean water",
+      "credit": "ameenfahmy",
+      "creditUrl": "https://unsplash.com/@ameenfahmy?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/pastel-colored-sky-over-calm-ocean-water-kjIM_O4BIy0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Pastel colored sky over calm ocean water",
+      "thumb": "https://images.unsplash.com/photo-1764143458473-ffffec0bad84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1764143458473-ffffec0bad84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "met:334718",
+      "id": "unsplash:es74NqOIuFc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a hippopotamus laying down on the ground",
+      "credit": "Ahmed Zalabany",
+      "creditUrl": "https://unsplash.com/@amzmahmoud?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-hippopotamus-laying-down-on-the-ground-es74NqOIuFc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a hippopotamus laying down on the ground",
+      "thumb": "https://images.unsplash.com/photo-1648848789621-c78754ba6bdf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1648848789621-c78754ba6bdf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "met:343512",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Perspectival Study with a View of a Medieval City, 1613–50",
-      "credit": "Matthäus Merian the Elder",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/334718",
-      "page": "https://www.metmuseum.org/art/collection/search/334718",
-      "alt": "Perspectival Study with a View of a Medieval City",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP803069.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP803069.jpg",
-      "local": "media/2026-11-28/image-10-2160.jpg"
+      "title": "Plan for a Menagerie, ca. 1783",
+      "credit": "Charles Percier",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/343512",
+      "page": "https://www.metmuseum.org/art/collection/search/343512",
+      "alt": "Plan for a Menagerie",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP230600.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP230600.jpg",
+      "local": "media/2026-11-29/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:vS3idIiYxX0",
+      "id": "unsplash:k4Lt0CjUnb0",
       "source": "Unsplash",
       "licence": "Unsplash License",
       "title": "white textured paper or plaster surface",
-      "credit": "Olga Thelavart",
-      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3VydmV5JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3VydmV5JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:AehBpEOj6SI",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a gray concrete wall with some cracks in it",
-      "credit": "phil cruz",
-      "creditUrl": "https://unsplash.com/@bluzninja?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-gray-concrete-wall-with-some-cracks-in-it-AehBpEOj6SI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a gray concrete wall with some cracks in it",
-      "thumb": "https://images.unsplash.com/photo-1635284305301-e485d088bf94?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwY29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1635284305301-e485d088bf94?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwY29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTkyODkzOXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTkyODkzOXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
       "id": "unsplash:OG8L9s1bYKc",
@@ -270,91 +258,79 @@
       "creditUrl": "https://unsplash.com/@raminix?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/cracked-dry-earth-pattern-OG8L9s1bYKc?utm_source=daily_poster&utm_medium=referral",
       "alt": "A pattern of deep cracks across dry brown earth",
-      "thumb": "https://images.unsplash.com/photo-1519806390608-acf7ef9c8d1b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y3JhY2tlZCUyMGNsYXklMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1519806390608-acf7ef9c8d1b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y3JhY2tlZCUyMGNsYXklMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1519806390608-acf7ef9c8d1b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1519806390608-acf7ef9c8d1b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:LhlxYMfnTF0",
+      "id": "unsplash:igsKbSVC5g0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up of a white wall with cracks in it",
-      "credit": "Vincent Burkhead",
-      "creditUrl": "https://unsplash.com/@creativejunkie?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-white-wall-with-cracks-in-it-LhlxYMfnTF0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a white wall with cracks in it",
-      "thumb": "https://images.unsplash.com/photo-1475965894430-b05c9d13568a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y3JhY2tlZCUyMGNsYXklMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1475965894430-b05c9d13568a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y3JhY2tlZCUyMGNsYXklMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTg0MjUxMnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a close up view of an elephant's skin",
+      "credit": "Wolfgang Hasselmann",
+      "creditUrl": "https://unsplash.com/@wolfgang_hasselmann?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-view-of-an-elephants-skin-igsKbSVC5g0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up view of an elephant's skin",
+      "thumb": "https://images.unsplash.com/photo-1526803257217-963f236a09d2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cm91Z2glMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1526803257217-963f236a09d2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cm91Z2glMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:0rdIAbsQtTE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown sand",
+      "credit": "Dynamic Wang",
+      "creditUrl": "https://unsplash.com/@dynamicwang?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-sand-0rdIAbsQtTE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown sand",
+      "thumb": "https://images.unsplash.com/photo-1547574612-4d789ace2fd2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1547574612-4d789ace2fd2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "satellite",
-      "material": "brushed aluminium",
-      "image": "media/2026-11-28/object-1.png",
-      "thumb": "media/2026-11-28/object-1-thumb.png",
+      "name": "hourglass",
+      "material": "polished brass",
+      "image": "media/2026-11-29/object-1.png",
+      "thumb": "media/2026-11-29/object-1-thumb.png",
       "model": {
-        "title": "Satellite",
+        "title": "Hourglass",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-f8bd72434281441db77e85ce830f89c1",
+        "url": "https://sketchfab.com/3d-models/none-45347868524748a1bcdeba3b579a2e3c",
         "licence": "CC Attribution",
-        "creator": "Phobos",
-        "creatorUrl": "https://sketchfab.com/1majaxed"
+        "creator": "noitamina_",
+        "creatorUrl": "https://sketchfab.com/noitamina_"
       },
-      "texture": {
-        "title": "Blue Metal Plate",
-        "url": "https://polyhaven.com/a/blue_metal_plate"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-28/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "survey marker",
+      "name": "water tap",
       "material": "weathered brass",
-      "image": "media/2026-11-28/object-2.png",
-      "thumb": "media/2026-11-28/object-2-thumb.png",
+      "image": "media/2026-11-29/object-2.png",
+      "thumb": "media/2026-11-29/object-2-thumb.png",
       "model": {
-        "title": "Valence House Museum Marker Stone",
+        "title": "Faucet - Exercise",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-297515da4e2b480c924fdc06d7d3be26",
+        "url": "https://sketchfab.com/3d-models/none-69de7b6bd3004eba8c6aa41d37858d86",
         "licence": "CC Attribution",
-        "creator": "artfletch",
-        "creatorUrl": "https://sketchfab.com/artfletch"
+        "creator": "Christian Rankers/Costa92",
+        "creatorUrl": "https://sketchfab.com/costa92"
       },
-      "texture": {
-        "title": "Rust Coarse 01",
-        "url": "https://polyhaven.com/a/rust_coarse_01"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-28/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "concrete pillar",
-      "material": "weathered concrete",
-      "image": "media/2026-11-28/object-3.png",
-      "thumb": "media/2026-11-28/object-3-thumb.png",
+      "name": "park gate",
+      "material": "wrought iron",
+      "image": "media/2026-11-29/object-3.png",
+      "thumb": "media/2026-11-29/object-3-thumb.png",
       "model": {
-        "title": "Concrete pillar (Free Photoscan)",
+        "title": "Big Iron Gate",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-fb1c4052f0cf4db0aefe12ea5df66dd5",
+        "url": "https://sketchfab.com/3d-models/none-1efbd2e8c48a4a22a812e2eb6d0362da",
         "licence": "CC Attribution",
-        "creator": "Kryštof Šuk",
-        "creatorUrl": "https://sketchfab.com/suk.krystof"
+        "creator": "Shivang Jindal",
+        "creatorUrl": "https://sketchfab.com/shivangjin03"
       },
-      "texture": {
-        "title": "Concrete Layers 02",
-        "url": "https://polyhaven.com/a/concrete_layers_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-28/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

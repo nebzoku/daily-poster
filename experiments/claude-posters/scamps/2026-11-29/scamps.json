@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-29",
+  "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Forty Years, Then One Calf",
+      "angle": "very high looking down, near top-down view of the hippo enclosure pool",
+      "headlineZone": "top",
+      "highlightElement": "a small yellow rubber enrichment ball floating beside the calf",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with tiny pen-lift breaks, one cel-shadow tone per surface, risograph print feel, paper grain. Very high angle looking straight down on a safari park hippo pool: a large adult hippo in dusky grey-mauve (#796E77) floats with a tiny calf pressed against her flank, both outlined in ink, shadow shapes hard-edged in deep plum (#31102F). Water is pale pink (#FCD7F8) with thin-line ripple rings and stepped bands, muddy banks hatched with short blades of grass, a curved wooden boardwalk edge with plank lines at the bottom corner. A few magenta (#F43BEC) tinted flowering shrubs add small accents. The top 22% of the image is plain flat pale pink with no detail or line work, kept calm for a headline. No people, no text, no letters, no logos. The yellow rubber ball is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. Portrait format 1:1.41. Calm, warm, observant mood.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Born Into Warm Water",
+      "angle": "cutaway, half underwater half above the surface, side-on",
+      "headlineZone": "top",
+      "highlightElement": "a small yellow heat lamp glowing in the barn ceiling above the pool",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped bands for glows, thin-line hatching, risograph print feel, paper grain. A cutaway side view of an indoor hippo house pool: above the waterline, brick-course walls and rafters in deep plum (#31102F) and mauve grey (#796E77); below the waterline, a cross-section of warm pink water (#FCD7F8 to #F43BEC tints, stepped bands) where a mother hippo hovers with a newborn calf nuzzling beneath her chin, tiny bubbles rising in ink-line circles, ripple lines at the surface. Concrete pool floor with fine texture lines. The top 25% of the image is plain flat deep plum with no detail for a headline. No people, no text, no letters, no logos. The yellow heat lamp is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. Portrait format 1:1.41. Quiet, tender, warm mood.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Long Wait Ends",
+      "angle": "one-point interior perspective down a long keepers' corridor toward a viewing window",
+      "headlineZone": "bottom",
+      "highlightElement": "a small yellow hard hat on the keeper standing at the window",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly broken black contour lines, flat colour with one cel-shadow tone, hard-edged shadow shapes and pools of light, risograph print feel, paper grain. Strong one-point perspective down a hippo house service corridor with brick courses, pipes and a hosepipe coiled on a floor of thin-line floorboard-like concrete joints. At the far end a big window onto the pool glows in stepped pale pink (#FCD7F8) bands, casting a hard light pool on the floor. Two keepers seen from behind at a distance: an older Black woman with short grey hair, broad build, in dark plum (#31102F) overalls, and a young South Asian man, slim, with round glasses, in mauve (#796E77) overalls, leaning on the glass looking at a small hippo calf with its mother. Faces barely visible, in profile, drawn with a few lines. Correct anatomy: five fingers, natural knuckles, full-length thumbs. Walls in magenta (#F43BEC) tints and mauve. The bottom 25% of the image is plain flat dark plum floor with no detail for a headline. No text, letters or logos. The young man's hard hat is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. Portrait format 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Forty Years, Then One Calf",
+      "angle": "low angle looking up from ground level across a muddy bank at a hippo and calf against a big sky",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small yellow wildflower growing on the bank in the foreground",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band sky, short hatched blades of grass, risograph print feel, paper grain. Very low camera at ground level on a grassy, cracked-mud bank of a safari park lake, looking up at a large hippo mother standing at the water's edge with a small calf tucked beside her front leg, both in mauve grey (#796E77) with deep plum (#31102F) cel shadows. In the distance a small family group seen from behind on a path: a grandmother in a headscarf, a father with a child on his shoulders, a teenager with braids, faces tiny and in profile, simple dash eyes; correct hands with five fingers. Lake ripples as thin lines. Sky in stepped bands of pale pink (#FCD7F8) and magenta (#F43BEC) tints. The top 20% and bottom 15% of the image are plain flat colour with no line detail for headlines. No text, letters or logos. The yellow wildflower is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. Portrait format 1:1.41. Calm, warm, quietly humorous mood.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    }
+  ]
+}

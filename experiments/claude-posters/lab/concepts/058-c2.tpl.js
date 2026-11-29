@@ -4,9 +4,10 @@
 // Visual idea: the Vinho Verde "top and bottom words with a small picture between" move: BORN INTO edge to edge on the
 //   top margin, WARM WATER on the bottom, and between them, centred in a grid box, the pool at the heart of a 1783
 //   plan for a menagerie: its water and round basin thresholded into the same ink, flanked at mid height by the species' name, HIPPOPOTAMUS | AMPHIBIUS ("of both
-//   lives", land and water). The calf's first world is that pool of water in the middle of the sheet.
+//   lives", land and water). Wading into it, the Met's standing faience hippo (ca. 1981–1650 B.C.), lifted off its
+//   backdrop by colour: head and back above the waterline in the highlight, the rest under the water. The calf's
+//   first world is that pool in the middle of the sheet (Ben, 29 Nov: show the hippo clearly).
 // Image: the Met's Plan for a Menagerie (ca. 1783), close on the central pool: the water is drawn as texture.
-//   One small diamond ornament after AMPHIBIUS in the highlight: the focal point, like a found stamp.
 // Headline arrangement: centred top and bottom (two lines, one per block), the picture owning the middle.
 // Type: Ribes Black, all caps, tight; the flanking names in Ribes Regular caps; Fragment Mono small.
 // Finish and paper: stamp on photocopy: a rubber-stamped zoo register, photocopied; the whole sheet stamped with it.
@@ -15,7 +16,7 @@ window.POSTER = async () => {
   const C = __CW__; const N = 5802; seed(N);
   const D = 'Ribes', T = 'Fragment Mono';
   await fonts([`900 100px "${D}"`, `400 100px "${D}"`, `400 16px "${T}"`]);
-  const plan = await media('media/2026-11-29/image-10-2160.jpg');
+  const plan = await media('media/2026-11-29/image-10-2160.jpg'), hippoIm = await media('media/2026-11-29/image-02-2160.jpg');
   const hand = await media(C.handSrc);
   const gx = (c) => M + c * COL, gy = (r) => M + r * ROW;
   const out = canvas(), g = out.g;
@@ -26,23 +27,32 @@ window.POSTER = async () => {
   const art = canvas(), txt = canvas();
   const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); return p; };
 
-  // the pool: a grid box from the column-2 to the column-6 line, row 2 to row 5, holding the plan's central basin
-  const box = { x: gx(2), y: gy(2), w: COL * 4, h: ROW * 3 };
+  // the pool: a grid box from the column-2 to the column-6 line, row 3 (the waterline) to row 5, holding the plan's central basin
+  const box = { x: gx(2), y: gy(3), w: COL * 4, h: ROW * 2 };
   const pc = canvas(box.w, box.h); cover(pc.g, plan, { x: 0, y: 0, w: box.w, h: box.h }, { crop: C.crop });
   if (CAPTURE) { const p = canvas(); draw(p.g, out); offset(p.g, pc, box.x, box.y); snap('place-pool', p); }
   const PL = levels(pc, 0.02, 0.98);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); const gr = canvas(box.w, box.h); draw(gr.g, PL); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, box.w, box.h); offset(p.g, gr, box.x, box.y); snap('step-thr-1', p); }
-  offset(art.g, lumMask(PL, C.thr, { blur: 0.6, invert: true }), box.x, box.y);
+  // the water fills the box to its edges (on grid lines); the pale streaks of the plan's painted water are the ripples
+  { const rip = canvas(); offset(rip.g, lumMask(PL, C.thr, { blur: 0.6 }), box.x, box.y); draw(art.g, cut(rectMask(box), rip)); }
   snap('step-thr-2', sofar(art));
+
+  // the hippo wading in: lifted off its backdrop by colour (cutout), head and back above the waterline (the row-3
+  // line, the pool's top edge) in the highlight, the rest of it under the water: the calf born into the pool
+  const hw = COL * 3, hh = hw / C.hippoAspect, hr = { x: W / 2 - hw / 2, y: gy(3) - hh * C.above, w: hw, h: hh };
+  const hc = cutout(hippoIm, C.hippoCrop, hw, hh);
+  const hippoFull = canvas(); offset(hippoFull.g, hc.mask, hr.x, hr.y);
+  const hippo = inter(hippoFull, rectMask({ x: 0, y: 0, w: W, h: gy(3) }));
+  const HL = levels(hc.img, 0.02, 0.98), detF = canvas(); offset(detF.g, inter(alphaThr(blurred(lineMask(HL, C.hippoDark, { radius: 6 }), 0.6), 0.5), alphaThr(blurred(hc.mask, 4), 0.98)), hr.x, hr.y);
+  const det = inter(detF, hippo);
+  if (CAPTURE) { const p = sofar(art); offset(p.g, hc.img, hr.x, hr.y); snap('place-hippo', p); }
+  snap('step-hippo-1', (() => { const p = sofar(art); draw(p.g, tint(hippo, C.hl)); return p; })());
 
   // the species, flanking the pool, baselines on the box's bottom edge (the row-5 line)
   const fl = { font: D, size: 24, weight: 400, lead: 1, color: '#fff', track: 0 };
   block(txt.g, ['HIPPOPOTAMUS'], gx(0), gy(5), { ...fl, anchor: 'bottom' });
-  const am = block(txt.g, ['AMPHIBIUS'], gx(8) - 28, gy(5), { ...fl, align: 'right', anchor: 'bottom' });
+  const am = block(txt.g, ['AMPHIBIUS'], gx(8), gy(5), { ...fl, align: 'right', anchor: 'bottom' });
   snap('text-names', sofar(art, txt));
-  // the diamond, in the highlight, at the end of the line on the right margin
-  const dia = canvas(); { const d = dia.g, cx = W - M - 8, cy = gy(5) - 9; d.fillStyle = '#fff'; d.beginPath(); d.moveTo(cx, cy - 9); d.lineTo(cx + 8, cy); d.lineTo(cx, cy + 9); d.lineTo(cx - 8, cy); d.closePath(); d.fill(); }
-  snap('place-diamond', (() => { const p = sofar(art, txt); draw(p.g, tint(dia, C.hl)); return p; })());
 
   // headline: BORN INTO on the top margin, WARM WATER on the bottom, both edge to edge
   const HS = inkSafe(['BORN INTO', 'WARM WATER'], { font: D, weight: 900, size: 176, gap: 12, minGap: 6, word: 0.26 }, W - 2 * M, { preset: 'stamp', wear: 0.08, spread: 0.12 });
@@ -62,7 +72,8 @@ window.POSTER = async () => {
   const pr = (gg, k) => {
     const a = preset === 'crisp' ? lightInk(art, 0.12, N) : IM.print(art, preset, { wear: w0 * 0.35 * k, spread: Math.min(0.85, sp0 * 0.2 * k), seed: N + 1 });   // lighter, so the water's texture and the plan's hairlines survive the stamp
     draw(gg, fadedInk(union(a, lightInk(txt, 0.12, N + 2)), C.ink, N, fade));
-    draw(gg, tint(preset === 'crisp' ? dia : IM.print(dia, preset, { wear: w0 * 0.4 * k, spread: sp0 * 0.4 * k, seed: N + 3 }), C.hl));
+    draw(gg, tint(preset === 'crisp' ? hippo : IM.print(hippo, preset, { wear: w0 * 0.3 * k, spread: sp0 * 0.25 * k, seed: N + 3 }), C.hl));
+    draw(gg, tint(lightInk(det, 0.12, N + 6), C.ink));
     printHead(gg, fadedInk(head, '#ffffff', N, fade), C.ink, C.finish, { bg: C.paper, seed: N + 4, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
   };
   snapLines(tint(head, C.ink), R);

@@ -1,11 +1,12 @@
 // No. 058 · Concept 3 · "The long wait / ends." · TYPE, SCANNED PAPER AND HANDWRITING (style day 2).
 // Story in one line: after more than forty years without one, a hippo calf is born at Longleat.
 // Everyday thing: an hourglass, the egg timer on the kitchen windowsill: waiting, measured out.
-// Visual idea: a type-led sheet where one small change carries the story: the headline ends on a full stop, and the
-//   full stop is the only colour on the page (the highlight): the wait has a definite end. Above it, the brief's
-//   brass hourglass zoomed right in on its neck, the last grains through the narrow point, thresholded into the ink
-//   and housed in a tall grid box hanging from the top margin.
-// Image: the brief's 3D hourglass (polished brass), cropped to the waist: sculptural, not the whole product.
+// Visual idea: hourglass + hippo = the long wait for a new calf (Ben, 29 Nov). The brief's brass hourglass, zoomed in
+//   on its waist, thresholded into the ink in a tall grid box hanging from the top margin; the sand that has run
+//   through into the lower bulb is a hippo's head, masked into the glass in the highlight. The headline ends on a
+//   full stop: the wait has a definite end.
+// Images: the brief's 3D hourglass (polished brass), cropped to the waist; the Met's standing faience hippo
+//   (ca. 1981–1650 B.C.), its head lifted off the backdrop by colour (cutout).
 // Headline arrangement: one block on the bottom margin, ranged left, the open paper above it (with the handwriting).
 // Type: Ribes Light, sentence case, interlocked; Fragment Mono small.
 // Finish and paper: screen on smooth: a flat, even screenprint, the quietest of the three; the sheet printed with it.
@@ -14,7 +15,7 @@ window.POSTER = async () => {
   const C = __CW__; const N = 5803; seed(N);
   const D = 'Ribes', T = 'Fragment Mono';
   await fonts([`200 100px "${D}"`, `400 16px "${T}"`]);
-  const glass = trim(await media('media/2026-11-29/object-1.png'));
+  const glass = trim(await media('media/2026-11-29/object-1.png')), hippoIm = await media('media/2026-11-29/image-02-2160.jpg');
   const hand = await media(C.handSrc);
   const gx = (c) => M + c * COL, gy = (r) => M + r * ROW;
   const out = canvas(), g = out.g;
@@ -33,7 +34,20 @@ window.POSTER = async () => {
   const L = levels(src, 0.02, 0.98);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); const gr = canvas(); draw(gr.g, L); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, W, H); draw(p.g, inter(gr, rectMask(box))); snap('step-thr-1', p); }
   const glassInk = inter(lumMask(L, C.thr, { blur: 0.6, invert: C.invert }), rectMask(box));
-  draw(art.g, glassInk);
+  // the hippo in the hourglass (Ben, 29 Nov: hourglass + hippo = the long wait for a new calf): the sand that has run
+  // through is a hippo's head, lifted off its backdrop by colour and masked into the lower bulb, in the highlight
+  const gd = glassInk.g.getImageData(0, 0, glassInk.width, glassInk.height).data, gw = glassInk.width, rowW = (y) => { let n = 0; const yy = Math.round(y * K); for (let x = Math.round(box.x * K); x < Math.round((box.x + box.w) * K); x++) n += gd[(yy * gw + x) * 4 + 3] > 128; return n; };
+  let neck = box.y + box.h / 2, best = 1e9; for (let y = box.y + box.h * 0.3; y < box.y + box.h * 0.7; y += 2) { const n = rowW(y); if (n > 0 && n < best) { best = n; neck = y; } }
+  const lower = inter(glassInk, rectMask({ x: box.x, y: neck + 24, w: box.w, h: box.y + box.h - neck - 24 })), lb = inkBox(lower);
+  const hc = cutout(hippoIm, C.hippoCrop, lb.w, lb.h);
+  if (CAPTURE) { const p = sofar(glassInk); offset(p.g, hc.img, lb.x, lb.y); snap('place-hippo', p); }
+  const hipF = canvas(); offset(hipF.g, hc.mask, lb.x, lb.y);
+  const hippo = inter(hipF, lower);
+  const HLv = levels(hc.img, 0.02, 0.98), detF = canvas(); offset(detF.g, inter(alphaThr(blurred(lineMask(HLv, C.hippoLine, { radius: 6 }), 0.6), 0.5), alphaThr(blurred(hc.mask, 4), 0.98)), lb.x, lb.y);
+  const det = inter(detF, hippo);
+  draw(art.g, cut(glassInk, hippo));
+  snap('step-hippo-1', (() => { const p = sofar(art); draw(p.g, tint(hippo, C.hl)); return p; })());
+
   snap('step-thr-2', sofar(art));
 
   // headline: one block on the bottom margin, ranged left, the widest line edge to edge
@@ -58,7 +72,9 @@ window.POSTER = async () => {
     const a = preset === 'crisp' ? lightInk(art, 0.12 * k, N) : IM.print(art, preset, { wear: w0 * 0.6 * k, spread: Math.min(0.85, sp0 * 0.6 * k), seed: N + 1 });
     draw(gg, fadedInk(union(a, lightInk(txt, 0.12, N + 2)), C.ink, N, fade));
     printHead(gg, fadedInk(head, '#ffffff', N, fade), C.ink, C.finish, { bg: C.paper, seed: N + 4, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
-    draw(gg, tint(preset === 'crisp' ? lightInk(dot, 0.1, N + 5) : IM.print(dot, preset, { wear: w0 * 0.5 * k, spread: sp0 * 0.5 * k, seed: N + 5 }), C.hl));
+    draw(gg, tint(preset === 'crisp' ? lightInk(hippo, 0.1, N + 5) : IM.print(hippo, preset, { wear: w0 * 0.4 * k, spread: sp0 * 0.3 * k, seed: N + 5 }), C.hl));
+    draw(gg, tint(lightInk(det, 0.12, N + 6), C.ink));
+    printHead(gg, fadedInk(dot, '#ffffff', N, fade), C.ink, C.finish, { bg: C.paper, seed: N + 7, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
   };
   snapLines(tint(head, C.ink), R);
   inkTrials(out, pr);

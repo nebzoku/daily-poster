@@ -29,6 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 39 (29 Nov 2026): show the subject, and combine it with the idea
+- **When the story has an obvious subject, every concept shows it clearly** (Ben on 058, the hippo calf: "not much of
+  a reference to a hippopotamus visually across any concepts"). An animal, a person, an object or a place the story
+  is about must be recognisable at a glance on every poster, not only implied by numbers, a pool or an hourglass.
+  The test before sending: cover the headline; can someone still say what the story is about? If not, the concept
+  has lost its subject.
+- **Use the clearest view of it:** a side profile or full silhouette (snout, ears, legs) beats a lump or a crop of
+  texture; pick the source image for its readable outline. When thresholding by brightness loses the outline (a pale
+  figure on a grey studio sweep), lift it off its backdrop by colour with `cutout()` in `lib.js`, then draw its few
+  telling details (eye, nostrils, folds) back over it in the ink.
+- **Combine the subject with the idea, don't set them side by side** (Ben: an hourglass alone "just implies waiting
+  and you could be waiting for anything"; hourglass + hippo = the long wait for a new calf). The strongest concepts
+  merge two elements into one image: the subject masked inside the object (the hippo's head as the sand in the
+  hourglass's lower bulb), the subject inside the type (the calf in the 0 of 40), the subject meeting the setting
+  (the hippo wading into the water box). Write the equation in the concept note: object + subject = story.
+
 ### Round 38 (28 Nov 2026): fewer words, cleaner joins, no outlines
 - **Labels are numbers only:** (01) (02) (03), never "(01) Where it stood" or "(02) The reading" (Ben on 057: the
   explaining labels read like an AI narrating the picture and take away the poster's openness, so people can take it

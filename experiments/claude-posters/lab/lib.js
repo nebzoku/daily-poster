@@ -1309,3 +1309,23 @@ function mixLin(hex, t) {
   return '#' + m.map((v) => Math.round(255 * clamp(v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055)).toString(16).padStart(2, '0')).join('').toUpperCase();
 }
 const shadesOf = (hex, steps = [-0.5, -0.25, 0, 0.3, 0.6]) => steps.map((t) => (t ? mixLin(hex, t) : hex.toUpperCase()));
+
+// ---------- round 39: show the subject (Ben, 29 Nov 2026) ----------
+// cutout(im, crop, w, h, o): lift an object (a museum figure, a product shot) off a plain studio backdrop by COLOUR,
+// not luminance: pixels with some saturation (sat) count as the object, plus bright, unsaturated glaze or highlights
+// (lum > bright) above the floor line (above, a fraction of the height; the backdrop's pale floor is below it).
+// Holes are closed so the silhouette reads as one shape. Returns { img, mask } as w × h canvases (place them with
+// offset()). Use when thresholding by luminance loses the subject's outline (058's hippo on a grey sweep).
+function cutout(im, crop, w, h, { sat = 0.12, bright = 0.74, above = 0.55, close = 5 } = {}) {
+  const img = canvas(w, h); cover(img.g, im, { x: 0, y: 0, w, h }, { crop });
+  const id = img.g.getImageData(0, 0, img.width, img.height), d = id.data, o = new ImageData(img.width, img.height), od = o.data;
+  for (let i = 0; i < d.length; i += 4) {
+    const r = d[i], gg = d[i + 1], b = d[i + 2], mx = Math.max(r, gg, b), mn = Math.min(r, gg, b), s = mx ? (mx - mn) / mx : 0;
+    const y = (i / 4 / img.width) | 0, l = (0.2126 * r + 0.7152 * gg + 0.0722 * b) / 255;
+    od[i] = od[i + 1] = od[i + 2] = 255; od[i + 3] = (s > sat || (l > bright && y < img.height * above)) ? 255 : 0;
+  }
+  const m = canvas(w, h); m.g.putImageData(o, 0, 0);
+  const closed = alphaThr(blurred(alphaThr(blurred(m, close), 0.45), 3), 0.5);
+  const mask = alphaThr(blurred(alphaThr(blurred(closed, 4), 0.9), 4), 0.12);   // opened: thin specks of floor or shadow drop out
+  return { img, mask };
+}

@@ -36,9 +36,10 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 054 Back From Functional Extinction, moving poster (9:16) | 25 Nov | 26 Nov | Thu 26 Nov, 13:00 | posted (Ben, 26 Nov) |
 | 053 Catch Mercury Before Sunrise, making-of reel | 24 Nov | 26 Nov | Thu 26 Nov, 17:00 | posted (Ben, 26 Nov) |
 | 054 Back From Functional Extinction, making-of reel | 25 Nov | 27 Nov | Fri 27 Nov, 17:00 | posted (Ben, 28 Nov) |
-| 055 Caught Between Road and Rope, making-of reel (Ben, 28 Nov: this one instead of The Ball Never Landed; first trial opening on the finished poster, REVEAL=1) | 26 Nov | 28 Nov | Sat 28 Nov, 17:00 | |
+| 055 Caught Between Road and Rope, making-of reel (Ben, 28 Nov: this one instead of The Ball Never Landed; first trial opening on the finished poster, REVEAL=1) | 26 Nov | 28 Nov | Sat 28 Nov, 17:00 | posted (Ben, 29 Nov: did worse than the artboard-first reels; a Saturday) |
 | 056 Where No Road Reaches (illustrated), making-of reel | 27 Nov | 29 Nov | Sun 29 Nov, 17:00 | |
 | 057 A Millimetre at a Time, making-of reel | 28 Nov | 30 Nov | Mon 30 Nov, 17:00 | |
+| 058 Born Into Warm Water, making-of reel (artboard-first) | 29 Nov | 1 Dec | Tue 1 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -47,4 +48,5 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Thu 26 Nov: 053 Chasing Light Near the Sun (first slot, a day late). From Fri 27 Nov the grid is on the normal
   rhythm: No. 055's picks (brief 26 Nov) go out on 27 Nov: 1A The Ball Never Landed, 3C Caught Between Road and Rope (stills, automatic).
 - From 27 Nov, one grid post a day: 055's picks (1A, 3C) together at 13:00 on 27 Nov; 056's on Sat 28 Nov: 6B illustrated Where No Road Reaches as the cover, then 7A, 2B and 3A.
+- Mon 30 Nov, 13:00: 058's picks as one carousel: 2C Born Into Warm Water as the cover, then 1C Forty Years Then One Calf, each with all four close-ups.
 - Sun 29 Nov, 13:00: 057's picks as one carousel: 1B A Millimetre at a Time as the cover, then 2C The Ground Gives Way Slowly and 3C Seen From Orbit Cities Settle, each with its close-ups.

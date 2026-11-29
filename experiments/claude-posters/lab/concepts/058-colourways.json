@@ -10,13 +10,13 @@
    "hand": "#31102F",
    "calfCrop": [
     0.2,
-    0.2,
-    0.62,
-    0.62
+    0.06,
+    0.6,
+    0.86
    ],
    "calfAspect": 1.6,
-   "calfThr": 0.5,
-   "calfFold": 0.08,
+   "calfThr": 0.58,
+   "calfFold": 0.09,
    "handSrc": "media/2026-11-28/hand-01.jpg"
   },
   "b": {
@@ -29,13 +29,13 @@
    "hand": "#31102F",
    "calfCrop": [
     0.2,
-    0.2,
-    0.62,
-    0.62
+    0.06,
+    0.6,
+    0.86
    ],
    "calfAspect": 1.6,
-   "calfThr": 0.5,
-   "calfFold": 0.08,
+   "calfThr": 0.58,
+   "calfFold": 0.09,
    "handSrc": "media/2026-11-28/hand-01.jpg"
   },
   "c": {
@@ -49,13 +49,13 @@
    "handOp": "screen",
    "calfCrop": [
     0.2,
-    0.2,
-    0.62,
-    0.62
+    0.06,
+    0.6,
+    0.86
    ],
    "calfAspect": 1.6,
-   "calfThr": 0.5,
-   "calfFold": 0.08,
+   "calfThr": 0.58,
+   "calfFold": 0.09,
    "handSrc": "media/2026-11-28/hand-01.jpg"
   }
  },
@@ -69,12 +69,12 @@
    "tape": "#B0ABAF",
    "hand": "#31102F",
    "crop": [
-    0.42,
-    0.412,
-    0.17,
-    0.026
+    0.12,
+    0.0,
+    0.74,
+    0.98
    ],
-   "thr": 0.7,
+   "thr": 0.6,
    "handSrc": "media/2026-11-28/hand-02.jpg",
    "hippoCrop": [
     0.2,
@@ -84,7 +84,9 @@
    ],
    "hippoAspect": 1.6,
    "above": 0.62,
-   "hippoDark": 0.08
+   "hippoDark": 0.08,
+   "feat": 0.07,
+   "wl": 0.8
   },
   "b": {
    "finish": "stamp",
@@ -95,12 +97,12 @@
    "tape": "#FCD7F8",
    "hand": "#31102F",
    "crop": [
-    0.42,
-    0.412,
-    0.17,
-    0.026
+    0.12,
+    0.0,
+    0.74,
+    0.98
    ],
-   "thr": 0.7,
+   "thr": 0.6,
    "handSrc": "media/2026-11-28/hand-02.jpg",
    "hippoCrop": [
     0.2,
@@ -110,7 +112,9 @@
    ],
    "hippoAspect": 1.6,
    "above": 0.62,
-   "hippoDark": 0.08
+   "hippoDark": 0.08,
+   "feat": 0.07,
+   "wl": 0.8
   },
   "c": {
    "finish": "stamp",
@@ -121,12 +125,12 @@
    "tape": "#F43BEC",
    "hand": "#31102F",
    "crop": [
-    0.42,
-    0.412,
-    0.17,
-    0.026
+    0.12,
+    0.0,
+    0.74,
+    0.98
    ],
-   "thr": 0.7,
+   "thr": 0.6,
    "handSrc": "media/2026-11-28/hand-02.jpg",
    "hippoCrop": [
     0.2,
@@ -136,7 +140,9 @@
    ],
    "hippoAspect": 1.6,
    "above": 0.62,
-   "hippoDark": 0.08
+   "hippoDark": 0.08,
+   "feat": 0.07,
+   "wl": 0.8
   }
  },
  "c3": {
@@ -158,12 +164,14 @@
    "invert": false,
    "handSrc": "media/2026-11-28/hand-04.jpg",
    "hippoCrop": [
-    0.16,
-    0.15,
-    0.44,
-    0.62
+    0.3,
+    0.08,
+    0.4,
+    0.6
    ],
-   "hippoLine": 0.08
+   "hippoLine": 0.08,
+   "hippoThr": 0.6,
+   "hippoFeat": 0.09
   },
   "b": {
    "finish": "screen",
@@ -184,12 +192,14 @@
    "invert": false,
    "handSrc": "media/2026-11-28/hand-04.jpg",
    "hippoCrop": [
-    0.16,
-    0.15,
-    0.44,
-    0.62
+    0.3,
+    0.08,
+    0.4,
+    0.6
    ],
-   "hippoLine": 0.08
+   "hippoLine": 0.08,
+   "hippoThr": 0.6,
+   "hippoFeat": 0.09
   },
   "c": {
    "finish": "screen",
@@ -209,12 +219,14 @@
    "invert": false,
    "handSrc": "media/2026-11-28/hand-04.jpg",
    "hippoCrop": [
-    0.16,
-    0.15,
-    0.44,
-    0.62
+    0.3,
+    0.08,
+    0.4,
+    0.6
    ],
-   "hippoLine": 0.08
+   "hippoLine": 0.08,
+   "hippoThr": 0.6,
+   "hippoFeat": 0.09
   }
  }
 }

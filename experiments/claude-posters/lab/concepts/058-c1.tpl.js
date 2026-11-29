@@ -1,10 +1,11 @@
 // No. 058 · Concept 1 · "Forty years / then one calf" · TYPE, SCANNED PAPER AND HANDWRITING (style day 2).
 // Story in one line: Longleat has its first hippo calf in more than forty years, born from a European breeding plan.
 // Everyday thing: a number on a birthday card; a sleeping baby animal curled up.
-// Visual idea: one giant "40" fills the sheet (forty years) and the calf stands inside the 0's counter, as if the
+// Visual idea: one giant "40" fills the sheet (forty years) and a hippo's face looks out of the 0's counter, as if the
 //   whole wait was there to hold it. The numerals are the years; the one small living thing is the calf.
-// Image: the Met's standing faience hippo (ca. 1981–1650 B.C.), lifted off its backdrop by colour so its whole
-//   silhouette reads (Ben, 29 Nov: show the hippo clearly), printed in the highlight: the one focal point. Real handwriting from the day's scans doodled into the open
+// Image: a hippo looking straight out of the water (Glen Michaelsen, Unsplash, from the day's illustration references),
+//   thresholded into the counter: ears, eyes and nostrils say hippo at a glance (Ben, 29 Nov: the faience figure read
+//   as an elephant). Its body in the highlight, its darkest features in the ink. Real handwriting from the day's scans doodled into the open
 //   paper between the headline and the 40, like a keeper's note.
 // Headline arrangement: one giant word (the number) with the headline small, centred over two lines on the top margin;
 //   furniture top left and the subline top right, both four lines, first caps on the top margin (Round 23 move).
@@ -16,7 +17,7 @@ window.POSTER = async () => {
   const C = __CW__; const N = 5801; seed(N);
   const D = 'Ribes', T = 'Fragment Mono';
   await fonts([`400 100px "${D}"`, `200 100px "${D}"`, `400 16px "${T}"`]);
-  const calfIm = await media('media/2026-11-29/image-02-2160.jpg');
+  const calfIm = await img('/experiments/claude-posters/refs/2026-11-29/ref-10.jpg');   // Glen Michaelsen, Unsplash (illustration references)
   const hand = await media(C.handSrc);
   const gx = (c) => M + c * COL, gy = (r) => M + r * ROW;
   const out = canvas(), g = out.g;
@@ -44,17 +45,18 @@ window.POSTER = async () => {
   x = Math.round((RZ.x + RZ.w) * K) - 1;
   while (x > 0 && row[x * 4 + 3] < 128) x--; while (x > 0 && row[x * 4 + 3] >= 128) x--; inR = x / K;
   const ccx = (inL + inR) / 2, cw = inR - inL;
-  // the calf, standing in the counter: its own shape (no frame), in the highlight
-  const rw = cw * 0.9, rh = rw / C.calfAspect, r = { x: ccx - rw / 2, y: cy - rh / 2, w: rw, h: rh };
-  // lifted off its grey studio sweep by colour (cutout), so the whole hippo reads at a glance: snout, head, back, legs
-  const cut0 = cutout(calfIm, C.calfCrop, rw, rh);
-  const at = (m) => { const c = canvas(); offset(c.g, m, r.x, r.y); return c; };
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); offset(p.g, cut0.img, r.x, r.y); snap('place-calf', p); }
-  const L = levels(cut0.img, 0.02, 0.98);
-  // the body in the highlight; its eye, nostrils, mouth and the painted marks drawn back over it in the sheet's ink
-  const calf = at(cut0.mask);
-  const folds = at(inter(alphaThr(blurred(lineMask(L, C.calfFold, { radius: 6 }), 0.6), 0.5), alphaThr(blurred(cut0.mask, 4), 0.98)));
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(calf, C.calf)); snap('step-thr-1', p); }
+  // the counter's height too: scan its middle column
+  const col = zc.g.getImageData(Math.round(ccx * K), 0, 1, zc.height).data; let y = Math.round(RZ.y * K);
+  while (y < zc.height && col[y * 4 + 3] < 128) y++; while (y < zc.height && col[y * 4 + 3] >= 128) y++; const inT = y / K;
+  y = Math.round((RZ.y + RZ.h) * K) - 1; while (y > 0 && col[y * 4 + 3] < 128) y--; while (y > 0 && col[y * 4 + 3] >= 128) y--; const inB = y / K;
+  // the calf's face fills the counter, framed by the 0: a hippo looking straight out, ears, eyes and nostrils
+  const ccy = (inT + inB) / 2, ch = inB - inT, r = { x: ccx - cw / 2, y: inT, w: cw, h: ch };
+  const oval = canvas(); oval.g.fillStyle = '#fff'; oval.g.beginPath(); oval.g.ellipse(ccx, ccy, cw / 2 - 10, ch / 2 - 10, 0, 0, 7); oval.g.fill();
+  const st = subjectTones(calfIm, C.calfCrop, r.w, r.h, { body: C.calfThr, feat: C.calfFold });
+  const at = (m) => { const c = canvas(); offset(c.g, m, r.x, r.y); return inter(c, oval); };
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, inter((() => { const c = canvas(); offset(c.g, st.img, r.x, r.y); return c; })(), oval)); snap('place-calf', p); }
+  const calf = cut(at(st.body), at(st.feat)), folds = at(st.feat);
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(at(st.body), C.calf)); snap('step-thr-1', p); }
 
   // the headline, small, centred over two lines, its first cap on the top margin
   const HS = inkSafe(['Forty years', 'then one calf'], { font: D, weight: 400, size: 72, gap: 10, minGap: 5, word: 0.22 }, COL * 3.4, { preset: 'letterpress', wear: 0.08, spread: 0.12 });

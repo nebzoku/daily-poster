@@ -5,8 +5,8 @@
 //   on its waist, thresholded into the ink in a tall grid box hanging from the top margin; the sand that has run
 //   through into the lower bulb is a hippo's head, masked into the glass in the highlight. The headline ends on a
 //   full stop: the wait has a definite end.
-// Images: the brief's 3D hourglass (polished brass), cropped to the waist; the Met's standing faience hippo
-//   (ca. 1981–1650 B.C.), its head lifted off the backdrop by colour (cutout).
+// Images: the brief's 3D hourglass (polished brass), cropped to the waist; a hippo's face and ears above the water
+//   (Jonathan Göhner, Unsplash, from the day's illustration references), thresholded into the lower bulb.
 // Headline arrangement: one block on the bottom margin, ranged left, the open paper above it (with the handwriting).
 // Type: Ribes Light, sentence case, interlocked; Fragment Mono small.
 // Finish and paper: screen on smooth: a flat, even screenprint, the quietest of the three; the sheet printed with it.
@@ -15,7 +15,7 @@ window.POSTER = async () => {
   const C = __CW__; const N = 5803; seed(N);
   const D = 'Ribes', T = 'Fragment Mono';
   await fonts([`200 100px "${D}"`, `400 16px "${T}"`]);
-  const glass = trim(await media('media/2026-11-29/object-1.png')), hippoIm = await media('media/2026-11-29/image-02-2160.jpg');
+  const glass = trim(await media('media/2026-11-29/object-1.png')), hippoIm = await img('/experiments/claude-posters/refs/2026-11-29/ref-07.jpg');   // Jonathan Göhner, Unsplash (illustration references)
   const hand = await media(C.handSrc);
   const gx = (c) => M + c * COL, gy = (r) => M + r * ROW;
   const out = canvas(), g = out.g;
@@ -35,16 +35,15 @@ window.POSTER = async () => {
   if (CAPTURE) { const p = canvas(); draw(p.g, out); const gr = canvas(); draw(gr.g, L); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, W, H); draw(p.g, inter(gr, rectMask(box))); snap('step-thr-1', p); }
   const glassInk = inter(lumMask(L, C.thr, { blur: 0.6, invert: C.invert }), rectMask(box));
   // the hippo in the hourglass (Ben, 29 Nov: hourglass + hippo = the long wait for a new calf): the sand that has run
-  // through is a hippo's head, lifted off its backdrop by colour and masked into the lower bulb, in the highlight
+  // through is a hippo's head, thresholded and masked into the lower bulb, in the highlight
   const gd = glassInk.g.getImageData(0, 0, glassInk.width, glassInk.height).data, gw = glassInk.width, rowW = (y) => { let n = 0; const yy = Math.round(y * K); for (let x = Math.round(box.x * K); x < Math.round((box.x + box.w) * K); x++) n += gd[(yy * gw + x) * 4 + 3] > 128; return n; };
   let neck = box.y + box.h / 2, best = 1e9; for (let y = box.y + box.h * 0.3; y < box.y + box.h * 0.7; y += 2) { const n = rowW(y); if (n > 0 && n < best) { best = n; neck = y; } }
   const lower = inter(glassInk, rectMask({ x: box.x, y: neck + 24, w: box.w, h: box.y + box.h - neck - 24 })), lb = inkBox(lower);
-  const hc = cutout(hippoIm, C.hippoCrop, lb.w, lb.h);
+  const hc = subjectTones(hippoIm, C.hippoCrop, lb.w, lb.h, { body: C.hippoThr, feat: C.hippoFeat });
   if (CAPTURE) { const p = sofar(glassInk); offset(p.g, hc.img, lb.x, lb.y); snap('place-hippo', p); }
-  const hipF = canvas(); offset(hipF.g, hc.mask, lb.x, lb.y);
-  const hippo = inter(hipF, lower);
-  const HLv = levels(hc.img, 0.02, 0.98), detF = canvas(); offset(detF.g, inter(alphaThr(blurred(lineMask(HLv, C.hippoLine, { radius: 6 }), 0.6), 0.5), alphaThr(blurred(hc.mask, 4), 0.98)), lb.x, lb.y);
-  const det = inter(detF, hippo);
+  const hipF = canvas(); offset(hipF.g, hc.body, lb.x, lb.y);
+  const detF = canvas(); offset(detF.g, hc.feat, lb.x, lb.y);
+  const det = inter(detF, lower), hippo = cut(inter(hipF, lower), det);
   draw(art.g, cut(glassInk, hippo));
   snap('step-hippo-1', (() => { const p = sofar(art); draw(p.g, tint(hippo, C.hl)); return p; })());
 

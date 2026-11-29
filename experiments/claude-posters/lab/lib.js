@@ -1329,3 +1329,13 @@ function cutout(im, crop, w, h, { sat = 0.12, bright = 0.74, above = 0.55, close
   const mask = alphaThr(blurred(alphaThr(blurred(closed, 4), 0.9), 4), 0.12);   // opened: thin specks of floor or shadow drop out
   return { img, mask };
 }
+// subjectTones(im, crop, w, h, {body, feat}): a photo of the subject (an animal on paler water or ground) thresholded
+// into two tones on its own w × h canvas: body (everything darker than `body`, as lum) for the highlight or the ink,
+// and feat (the darkest features: eyes, nostrils, ear shadows, darker than `feat`) to print back over it.
+// Returns { img, body, feat } (feat already inside body); place with offset().
+function subjectTones(im, crop, w, h, { body = 0.58, feat = 0.14, blur = 0.6 } = {}) {
+  const img = canvas(w, h); cover(img.g, im, { x: 0, y: 0, w, h }, { crop });
+  const L = levels(img, 0.02, 0.98);
+  const b = lumMask(L, 1 - body, { blur, invert: true }), f = inter(lumMask(L, 1 - feat, { blur, invert: true }), b);
+  return { img, body: b, feat: f };
+}

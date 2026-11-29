@@ -2,8 +2,9 @@
 // Story in one line: a hippo calf born at Longleat, the first there in forty years; hippos are born in water.
 // Everyday thing: a pond on a day out at a zoo or park, the water you lean over the rail to look into.
 // Visual idea: the Vinho Verde "top and bottom words with a small picture between" move: BORN INTO edge to edge on the
-//   top margin, WARM WATER on the bottom, and between them, centred in a grid box, the pool at the heart of a 1783
-//   plan for a menagerie: its water and round basin thresholded into the same ink, flanked at mid height by the species' name, HIPPOPOTAMUS | AMPHIBIUS ("of both
+//   top margin, WARM WATER on the bottom, and between them, centred in a grid box, a hippo standing in the water,
+//   thresholded: above its waterline it prints in the highlight, the water below in the ink. Flanked by the
+//   species' name, HIPPOPOTAMUS | AMPHIBIUS ("of both
 //   lives", land and water). Wading into it, the Met's standing faience hippo (ca. 1981–1650 B.C.), lifted off its
 //   backdrop by colour: head and back above the waterline in the highlight, the rest under the water. The calf's
 //   first world is that pool in the middle of the sheet (Ben, 29 Nov: show the hippo clearly).
@@ -16,7 +17,7 @@ window.POSTER = async () => {
   const C = __CW__; const N = 5802; seed(N);
   const D = 'Ribes', T = 'Fragment Mono';
   await fonts([`900 100px "${D}"`, `400 100px "${D}"`, `400 16px "${T}"`]);
-  const plan = await media('media/2026-11-29/image-10-2160.jpg'), hippoIm = await media('media/2026-11-29/image-02-2160.jpg');
+  const hippoIm = await img('/experiments/claude-posters/refs/2026-11-29/ref-07.jpg');   // Jonathan Göhner, Unsplash (illustration references)
   const hand = await media(C.handSrc);
   const gx = (c) => M + c * COL, gy = (r) => M + r * ROW;
   const out = canvas(), g = out.g;
@@ -27,25 +28,17 @@ window.POSTER = async () => {
   const art = canvas(), txt = canvas();
   const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); return p; };
 
-  // the pool: a grid box from the column-2 to the column-6 line, row 3 (the waterline) to row 5, holding the plan's central basin
-  const box = { x: gx(2), y: gy(3), w: COL * 4, h: ROW * 2 };
-  const pc = canvas(box.w, box.h); cover(pc.g, plan, { x: 0, y: 0, w: box.w, h: box.h }, { crop: C.crop });
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); offset(p.g, pc, box.x, box.y); snap('place-pool', p); }
-  const PL = levels(pc, 0.02, 0.98);
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); const gr = canvas(box.w, box.h); draw(gr.g, PL); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, box.w, box.h); offset(p.g, gr, box.x, box.y); snap('step-thr-1', p); }
-  // the water fills the box to its edges (on grid lines); the pale streaks of the plan's painted water are the ripples
-  { const rip = canvas(); offset(rip.g, lumMask(PL, C.thr, { blur: 0.6 }), box.x, box.y); draw(art.g, cut(rectMask(box), rip)); }
-  snap('step-thr-2', sofar(art));
-
-  // the hippo wading in: lifted off its backdrop by colour (cutout), head and back above the waterline (the row-3
-  // line, the pool's top edge) in the highlight, the rest of it under the water: the calf born into the pool
-  const hw = COL * 3, hh = hw / C.hippoAspect, hr = { x: W / 2 - hw / 2, y: gy(3) - hh * C.above, w: hw, h: hh };
-  const hc = cutout(hippoIm, C.hippoCrop, hw, hh);
-  const hippoFull = canvas(); offset(hippoFull.g, hc.mask, hr.x, hr.y);
-  const hippo = inter(hippoFull, rectMask({ x: 0, y: 0, w: W, h: gy(3) }));
-  const HL = levels(hc.img, 0.02, 0.98), detF = canvas(); offset(detF.g, inter(alphaThr(blurred(lineMask(HL, C.hippoDark, { radius: 6 }), 0.6), 0.5), alphaThr(blurred(hc.mask, 4), 0.98)), hr.x, hr.y);
-  const det = inter(detF, hippo);
-  if (CAPTURE) { const p = sofar(art); offset(p.g, hc.img, hr.x, hr.y); snap('place-hippo', p); }
+  // the hippo in the water: a grid box from the column-2 to the column-6 line, row 2 to row 5, holding the photo;
+  // above its own waterline the hippo prints in the highlight, below it the water and reflection print in the ink
+  const box = { x: gx(2), y: gy(2), w: COL * 4, h: ROW * 3 };
+  const st = subjectTones(hippoIm, C.crop, box.w, box.h, { body: C.thr, feat: C.feat });
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); offset(p.g, st.img, box.x, box.y); snap('place-hippo', p); }
+  const wl = box.y + box.h * C.wl, above = rectMask({ x: 0, y: 0, w: W, h: wl });
+  const all = canvas(); offset(all.g, st.body, box.x, box.y);
+  const feats = canvas(); offset(feats.g, st.feat, box.x, box.y);
+  const hippo = cut(inter(all, above), feats), det = inter(feats, above);
+  draw(art.g, cut(all, above));                                   // the water, in the ink
+  snap('step-thr-1', sofar(art));
   snap('step-hippo-1', (() => { const p = sofar(art); draw(p.g, tint(hippo, C.hl)); return p; })());
 
   // the species, flanking the pool, baselines on the box's bottom edge (the row-5 line)
@@ -70,7 +63,7 @@ window.POSTER = async () => {
   const [preset, w0, sp0] = sheetProcess(C.finish) || ['crisp'];
   const fade = { from: C.fadeFrom || [0.1, 0.0], to: C.fadeTo || [0.9, 1.0], min: 0.62 };
   const pr = (gg, k) => {
-    const a = preset === 'crisp' ? lightInk(art, 0.12, N) : IM.print(art, preset, { wear: w0 * 0.35 * k, spread: Math.min(0.85, sp0 * 0.2 * k), seed: N + 1 });   // lighter, so the water's texture and the plan's hairlines survive the stamp
+    const a = preset === 'crisp' ? lightInk(art, 0.12, N) : IM.print(art, preset, { wear: w0 * 0.35 * k, spread: Math.min(0.85, sp0 * 0.2 * k), seed: N + 1 });   // lighter, so the water's ripples survive the stamp
     draw(gg, fadedInk(union(a, lightInk(txt, 0.12, N + 2)), C.ink, N, fade));
     draw(gg, tint(preset === 'crisp' ? hippo : IM.print(hippo, preset, { wear: w0 * 0.3 * k, spread: sp0 * 0.25 * k, seed: N + 3 }), C.hl));
     draw(gg, tint(lightInk(det, 0.12, N + 6), C.ink));

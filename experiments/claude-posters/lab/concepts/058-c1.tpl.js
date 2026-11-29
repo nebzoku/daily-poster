@@ -24,7 +24,6 @@ window.POSTER = async () => {
   sheet(g, C.paper, N);
   snap('bg', out);
   pencilGrid(g, [0, 4, 8], [0, 1, 8], N, 0.26);
-  snap('shape-grid', out);
 
   const art = canvas(), txt = canvas();
   // the giant 40: Ribes Light, the 4 on the left margin, the 0 on the right, its ink on the bottom margin

@@ -1214,9 +1214,12 @@ function vtape(g, x, end, colour, seedN = 1, len = 200) {
   tape(g, { x: x - TAPE_W / 2, y, w: TAPE_W, h: len }, colour, seedN);
 }
 // pencilGrid(g, cols, rows, seedN): pencil lines exactly on the grid: column lines (0..8) and row lines (0..8).
+// With CAP=1 each line is snapped as it's drawn (pencil-<n>), so the making-of reel rules them in one by one (Ben,
+// 29 Nov 2026: the faint pencil lines are part of the look; show them being drawn).
 function pencilGrid(g, cols = [0, 8], rows = [0, 8], seedN = 1, alpha = 0.28) {
-  for (const c of cols) pencil(g, M + c * COL, M - 10, M + c * COL, H - M + 10, seedN + c, { alpha });
-  for (const r of rows) pencil(g, M - 10, M + r * ROW, W - M + 10, M + r * ROW, seedN + 20 + r, { alpha: alpha * 0.9 });
+  let n = 0;
+  for (const c of cols) { pencil(g, M + c * COL, M - 10, M + c * COL, H - M + 10, seedN + c, { alpha }); snap(`pencil-${n++}`, g.canvas); }
+  for (const r of rows) { pencil(g, M - 10, M + r * ROW, W - M + 10, M + r * ROW, seedN + 20 + r, { alpha: alpha * 0.9 }); snap(`pencil-${n++}`, g.canvas); }
 }
 // housed(im, shape, r, {crop, thr, invert, outline, obj}): one of the day's images thresholded by luminance into a
 // single ink and housed in a shape ('circle' | 'square' | 'triangle' | 'diamond') in rect r. obj: true for a 3D

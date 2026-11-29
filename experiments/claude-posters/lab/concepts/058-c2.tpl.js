@@ -24,7 +24,6 @@ window.POSTER = async () => {
   sheet(g, C.paper, N);
   snap('bg', out);
   pencilGrid(g, [0, 8], [0, 4, 8], N, 0.26);
-  snap('shape-grid', out);
   const art = canvas(), txt = canvas();
   let shown = null;   // what's already in the highlight (the hippo), so every later snap keeps it
   const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); if (shown) draw(p.g, shown); return p; };

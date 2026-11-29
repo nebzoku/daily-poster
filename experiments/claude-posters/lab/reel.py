@@ -322,6 +322,37 @@ def shape_step(n, state):
     cur[:] = [b[2], b[3]]
     hold(0.12, cam, rgb(n), lambda t: [('box', *b, True)])
     return rgb(n)
+# the pencil grid (Ben, 29 Nov 2026): each faint line ruled in along its length with a pencil, one after another,
+# the edge lines first, quickly (they're construction lines, not the event)
+PENCIL_SPANS = []   # segments where the blue guides are off, so the pencil lines themselves show
+def pencil_step(n, state):
+    L = layer_of(state, rgb(n), thr=6); ys, xs = np.nonzero(L[..., 3])
+    if not len(xs): return rgb(n)
+    x0, y0, x1, y1 = xs.min() / K, ys.min() / K, (xs.max() + 1) / K, (ys.max() + 1) / K
+    vert = (y1 - y0) > (x1 - x0)
+    if vert: a, b = ((x0 + x1) / 2, y0), ((x0 + x1) / 2, y1)
+    else: a, b = (x0, (y0 + y1) / 2), (x1, (y0 + y1) / 2)
+    inner = (a[0] > 40 and a[0] < DW - 40) if vert else (a[1] > 40 and a[1] < DH - 40)
+    i0 = len(segs); close = inner and pencil_step.count < 2   # up to two inner lines (not the margins) up close, following the point
+    if close: pencil_step.count += 1
+    def rule_part(u0, u1, state=state, L=L, a=a, b=b, vert=vert):
+        def fn(t):
+            u = u0 + (u1 - u0) * (ease(t) if u0 == 0 and u1 == 1 else t); m = L.copy()
+            if vert: m[int((a[1] + (b[1] - a[1]) * u) * K):, :, 3] = 0
+            else: m[:, int((a[0] + (b[0] - a[0]) * u) * K):, 3] = 0
+            return dict(poster=over(state, m), cursor=(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u), shape='pencil', press=True, over=[])
+        return fn
+    pt = lambda u: (a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u)
+    if close:
+        move(a, (*pt(0.08), 2.2), state, shape='pencil')
+        for j in range(5): seg(0.14, rule_part(j / 5, (j + 1) / 5), (*pt((j + 0.5) / 5), 2.2))
+    else:
+        move(a, FIT, state, shape='pencil')
+        seg(0.26, rule_part(0, 1), FIT)
+    PENCIL_SPANS.append((i0, len(segs)))
+    cur[:] = list(b)
+    return rgb(n)
+pencil_step.count = 0
 # 5. the small type in text boxes, the squares repeated along
 def textbox(name, state):
     # one text box per separate block (a subline and a label side by side are two boxes, set one after the other)
@@ -346,7 +377,7 @@ state = bg
 # only the snaps taken before the headline: anything snapped after it (tape, handwriting laid on the printed sheet)
 # already carries the printed headline, so building from it would drop the type in before it's typed (Ben, 29 Nov)
 _first_line = next((i for i, (n, _) in enumerate(snaps) if n.startswith('line-') or n in ('ink-light', 'printed')), len(snaps))
-build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text')]
+build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil')]
 k = 0
 while k < len(build):
     n = build[k]; kind = n.split('-')[0]
@@ -354,7 +385,8 @@ while k < len(build):
         grp = n.split('-')[1]; names = []
         while k < len(build) and build[k].startswith(f'step-{grp}-'): names.append(build[k]); k += 1
         state = step_group(names, state); continue
-    state = {'place': place_step, 'shape': shape_step, 'text': textbox}[kind](n, state); k += 1
+    if kind == 'shape' and diffbox(state, rgb(n)) is None: k += 1; continue   # nothing new (e.g. an old shape-grid snap after pencil-*)
+    state = {'place': place_step, 'shape': shape_step, 'text': textbox, 'pencil': pencil_step}[kind](n, state); k += 1
 # 6. the headline: the first line typed loose, its tracking tightened, dragged onto its place (a magenta guide when it
 #    snaps); the other lines are duplicates of it, dragged into place and retyped
 lines = [n for n, _ in snaps if n.startswith('line-')]
@@ -582,6 +614,13 @@ def draw_cursor(d, x, y, shape, press):
         sc = 0.92 if press else 1
         P = [(x + px * sc, y + py * sc) for px, py in pts]
         d.polygon(P, fill=(0, 0, 0), outline=(255, 255, 255), width=2)
+    elif shape == 'pencil':   # a pencil held at an angle, its point on (x, y)
+        L_, w_ = 46, 7; ang = math.radians(-50); ux, uy = math.cos(ang), math.sin(ang); px_, py_ = -uy, ux
+        tip = (x + ux * 9, y + uy * 9)
+        body = [(tip[0] + px_ * w_ / 2, tip[1] + py_ * w_ / 2), (tip[0] + ux * L_ + px_ * w_ / 2, tip[1] + uy * L_ + py_ * w_ / 2),
+                (tip[0] + ux * L_ - px_ * w_ / 2, tip[1] + uy * L_ - py_ * w_ / 2), (tip[0] - px_ * w_ / 2, tip[1] - py_ * w_ / 2)]
+        d.polygon(body, fill=(0, 0, 0), outline=(255, 255, 255), width=1)
+        d.polygon([(x, y), body[0], body[3]], fill=(255, 255, 255), outline=(0, 0, 0), width=1)
     elif shape == 'ibeam':
         for dx in (-1, 0, 1): d.line([(x + dx, y - 12), (x + dx, y + 12)], fill=(255, 255, 255) if dx else (0, 0, 0), width=1)
         d.line([(x - 5, y - 12), (x + 5, y - 12)], fill=(0, 0, 0), width=2); d.line([(x - 5, y + 12), (x + 5, y + 12)], fill=(0, 0, 0), width=2)
@@ -598,6 +637,7 @@ GRID_OFF = []
 for q, kind in ((0.22, 1), (0.41, 2), (0.6, 1), (0.8, 1)):
     t0 = GRID_A + _span * q + rng.uniform(-0.04, 0.04) * _span
     GRID_OFF += [(t0, t0 + 0.3)] if kind == 1 else [(t0, t0 + 0.14), (t0 + 0.26, t0 + 0.4)]
+GRID_OFF += [(starts[i0], starts[i1]) for i0, i1 in PENCIL_SPANS]
 def grid_on(T): return GRID_A <= T < GRID_B and not any(a <= T < b for a, b in GRID_OFF)
 
 def draw_timeline(d, T_):

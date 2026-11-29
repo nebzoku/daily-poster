@@ -343,7 +343,10 @@ def textbox(name, state):
         hold(0.12, cam, state, lambda t, x0=x0, y0=y0, x1=x1, y1=y1: [('box', x0, y0, x1, y1, True)])
     return rgb(name)
 state = bg
-build = [n for n, _ in snaps if n.split('-')[0] in ('place', 'step', 'shape', 'text')]
+# only the snaps taken before the headline: anything snapped after it (tape, handwriting laid on the printed sheet)
+# already carries the printed headline, so building from it would drop the type in before it's typed (Ben, 29 Nov)
+_first_line = next((i for i, (n, _) in enumerate(snaps) if n.startswith('line-') or n in ('ink-light', 'printed')), len(snaps))
+build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text')]
 k = 0
 while k < len(build):
     n = build[k]; kind = n.split('-')[0]

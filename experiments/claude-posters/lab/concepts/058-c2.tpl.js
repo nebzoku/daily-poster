@@ -26,7 +26,8 @@ window.POSTER = async () => {
   pencilGrid(g, [0, 8], [0, 4, 8], N, 0.26);
   snap('shape-grid', out);
   const art = canvas(), txt = canvas();
-  const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); return p; };
+  let shown = null;   // what's already in the highlight (the hippo), so every later snap keeps it
+  const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); if (shown) draw(p.g, shown); return p; };
 
   // the hippo in the water: a grid box from the column-2 to the column-6 line, row 2 to row 5, holding the photo;
   // above its own waterline the hippo prints in the highlight, below it the water and reflection print in the ink
@@ -38,8 +39,10 @@ window.POSTER = async () => {
   const feats = canvas(); offset(feats.g, st.feat, box.x, box.y);
   const hippo = cut(inter(all, above), feats), det = inter(feats, above);
   draw(art.g, cut(all, above));                                   // the water, in the ink
-  snap('step-thr-1', sofar(art));
-  snap('step-hippo-1', (() => { const p = sofar(art); draw(p.g, tint(hippo, C.hl)); return p; })());
+  // the conversion for the reel: the photo, then its greys, then the cut (hippo and water together, never one without the other)
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); const gr = canvas(box.w, box.h); draw(gr.g, levels(st.img, 0.02, 0.98)); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, box.w, box.h); offset(p.g, gr, box.x, box.y); snap('step-thr-1', p); }
+  shown = tint(hippo, C.hl);
+  snap('step-thr-2', sofar(art));
 
   // the species, flanking the pool, baselines on the box's bottom edge (the row-5 line)
   const fl = { font: D, size: 24, weight: 400, lead: 1, color: '#fff', track: 0 };
@@ -51,9 +54,10 @@ window.POSTER = async () => {
   const HS = inkSafe(['BORN INTO', 'WARM WATER'], { font: D, weight: 900, size: 176, gap: 12, minGap: 6, word: 0.26 }, W - 2 * M, { preset: 'stamp', wear: 0.08, spread: 0.12 });
   const lines = spreadWords(HS.lines, W - 2 * M);
   const head = canvas(), R = pinBlocks(head, lines, ['C', 'C'], 1, 0.1);
-  // furniture bottom left and the subline bottom right, four lines each, last baselines 40 px above WARM WATER
+  // furniture bottom left and the subline bottom right, four lines each, last baselines on the row-7 line
   const t = { font: T, size: 16, weight: 400, lead: 1.0, color: '#fff' };
-  const by = R[1].y - 40;
+  const by = gy(7);   // last baselines on the row-7 line (a grid line), well clear of WARM WATER
+  if (by > R[1].y - 28) console.log('subline too close to WARM WATER');
   block(txt.g, ['(Daily Poster)', '(No. 058)', '(Sunday 29 November)', '(BBC News)'], gx(0), by, { ...t, anchor: 'bottom' });
   snap('text-furniture', sofar(art, txt));
   const sub = balance('Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.', { ...t, minW: 240, maxW: COL * 3, lines: [4, 4], strict: true });

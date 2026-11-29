@@ -56,7 +56,8 @@ window.POSTER = async () => {
   const at = (m) => { const c = canvas(); offset(c.g, m, r.x, r.y); return inter(c, oval); };
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, inter((() => { const c = canvas(); offset(c.g, st.img, r.x, r.y); return c; })(), oval)); snap('place-calf', p); }
   const calf = cut(at(st.body), at(st.feat)), folds = at(st.feat);
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(at(st.body), C.calf)); snap('step-thr-1', p); }
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); const gr = canvas(r.w, r.h); draw(gr.g, levels(st.img, 0.02, 0.98)); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, r.w, r.h); draw(p.g, at(gr)); snap('step-thr-1', p); }
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(calf, C.calf)); draw(p.g, tint(folds, C.ink)); snap('step-thr-2', p); }
 
   // the headline, small, centred over two lines, its first cap on the top margin
   const HS = inkSafe(['Forty years', 'then one calf'], { font: D, weight: 400, size: 72, gap: 10, minGap: 5, word: 0.22 }, COL * 3.4, { preset: 'letterpress', wear: 0.08, spread: 0.12 });
@@ -65,10 +66,10 @@ window.POSTER = async () => {
   const t = { font: T, size: 16, weight: 400, lead: 1.0, color: '#fff' };
   const hx0 = Math.min(...R.map((q) => q.x)), hx1 = Math.max(...R.map((q) => q.x + q.w));
   block(txt.g, ['(Daily Poster)', '(No. 058)', '(Sunday 29 November)', '(BBC News)'], gx(0), M, t);
-  snap('text-furniture', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(txt, C.ink)); return p; })());
+  snap('text-furniture', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(calf, C.calf)); draw(p.g, tint(folds, C.ink)); draw(p.g, tint(txt, C.ink)); return p; })());
   const sub = balance('The calf’s arrival at the Wiltshire park marks the first hippo birth there in more than four decades.', { ...t, minW: 200, maxW: W - M - hx1 - 32, lines: [4, 4], strict: true });
   block(txt.g, sub.lines, gx(8), M, { ...t, align: 'right' });
-  snap('text-sub', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(txt, C.ink)); return p; })());
+  snap('text-sub', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(big, C.ink)); draw(p.g, tint(calf, C.calf)); draw(p.g, tint(folds, C.ink)); draw(p.g, tint(txt, C.ink)); return p; })());
 
   // print: the whole sheet like the headline (art through the sheet process, small type lightly), then faded
   const [preset, w0, sp0] = sheetProcess(C.finish) || ['crisp'];

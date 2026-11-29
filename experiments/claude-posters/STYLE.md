@@ -45,6 +45,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   hourglass's lower bulb), the subject inside the type (the calf in the 0 of 40), the subject meeting the setting
   (the hippo wading into the water box). Write the equation in the concept note: object + subject = story.
 
+- **The reel never shows something before it's made, or takes it away once it's there** (Ben on the 058 reel: the type
+  slid in though it was already there, the hippo was drawn then removed, the small type floated in its text box).
+  Every snap carries everything already made (the hippo stays through the text steps); a treatment's stages run
+  photo, greys, cut, with all of the result arriving together; anything laid on after the print (tape, handwriting)
+  isn't a build step (`reel.py` stops the build at the first headline line); and small type sits on a grid line,
+  so the text box drawn line to line holds it on its edge, never floating in the middle.
+
 ### Round 38 (28 Nov 2026): fewer words, cleaner joins, no outlines
 - **Labels are numbers only:** (01) (02) (03), never "(01) Where it stood" or "(02) The reading" (Ben on 057: the
   explaining labels read like an AI narrating the picture and take away the poster's openness, so people can take it

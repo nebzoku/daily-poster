@@ -24,7 +24,8 @@ window.POSTER = async () => {
   pencilGrid(g, [0, 5, 8], [0, 5, 8], N, 0.26);
   snap('shape-grid', out);
   const art = canvas(), txt = canvas();
-  const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); return p; };
+  let shown = null;   // what's already in the highlight (the hippo), so every later snap keeps it
+  const sofar = (...ls) => { const p = canvas(); draw(p.g, out); ls.forEach((l) => draw(p.g, tint(l, C.ink))); if (shown) draw(p.g, shown); return p; };
 
   // the hourglass's waist in a tall box: column 5 to the right margin, top margin to the row-5 line
   const box = { x: gx(5), y: gy(0), w: COL * 3, h: ROW * 5 };
@@ -45,9 +46,9 @@ window.POSTER = async () => {
   const detF = canvas(); offset(detF.g, hc.feat, lb.x, lb.y);
   const det = inter(detF, lower), hippo = cut(inter(hipF, lower), det);
   draw(art.g, cut(glassInk, hippo));
-  snap('step-hippo-1', (() => { const p = sofar(art); draw(p.g, tint(hippo, C.hl)); return p; })());
+  shown = tint(hippo, C.hl);
+  snap('step-hippo-1', sofar(art));
 
-  snap('step-thr-2', sofar(art));
 
   // headline: one block on the bottom margin, ranged left, the widest line edge to edge
   const HS = inkSafe(['The long wait', 'ends'], { font: D, weight: 200, size: 200, gap: 8, minGap: 5, word: 0.2 }, W - 2 * M, { preset: 'screen', wear: 0.08, spread: 0.12 });

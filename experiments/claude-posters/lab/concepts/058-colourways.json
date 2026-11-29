@@ -1,0 +1,172 @@
+{
+ "c1": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "paper": "#F43BEC",
+   "ink": "#FCD7F8",
+   "calf": "#F1CF43",
+   "tape": "#B0ABAF",
+   "hand": "#31102F",
+   "calfCrop": [
+    0.04,
+    0.1,
+    0.92,
+    0.7
+   ],
+   "calfAspect": 2.0,
+   "calfThr": 0.5,
+   "calfFold": 0.04,
+   "handSrc": "media/2026-11-28/hand-01.jpg"
+  },
+  "b": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "paper": "#796E77",
+   "ink": "#FCD7F8",
+   "calf": "#F1CF43",
+   "tape": "#F43BEC",
+   "hand": "#31102F",
+   "calfCrop": [
+    0.04,
+    0.1,
+    0.92,
+    0.7
+   ],
+   "calfAspect": 2.0,
+   "calfThr": 0.5,
+   "calfFold": 0.04,
+   "handSrc": "media/2026-11-28/hand-01.jpg"
+  },
+  "c": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "paper": "#31102F",
+   "ink": "#F43BEC",
+   "calf": "#F1CF43",
+   "tape": "#796E77",
+   "hand": "#FCD7F8",
+   "handOp": "screen",
+   "calfCrop": [
+    0.04,
+    0.1,
+    0.92,
+    0.7
+   ],
+   "calfAspect": 2.0,
+   "calfThr": 0.5,
+   "calfFold": 0.04,
+   "handSrc": "media/2026-11-28/hand-01.jpg"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "stamp",
+   "stock": "photocopy",
+   "paper": "#FCD7F8",
+   "ink": "#F43BEC",
+   "hl": "#F1CF43",
+   "tape": "#B0ABAF",
+   "hand": "#31102F",
+   "crop": [
+    0.3,
+    0.3,
+    0.4,
+    0.4
+   ],
+   "thr": 0.55,
+   "handSrc": "media/2026-11-28/hand-02.jpg"
+  },
+  "b": {
+   "finish": "stamp",
+   "stock": "photocopy",
+   "paper": "#F43BEC",
+   "ink": "#574F56",
+   "hl": "#F1CF43",
+   "tape": "#FCD7F8",
+   "hand": "#31102F",
+   "crop": [
+    0.3,
+    0.3,
+    0.4,
+    0.4
+   ],
+   "thr": 0.55,
+   "handSrc": "media/2026-11-28/hand-02.jpg"
+  },
+  "c": {
+   "finish": "stamp",
+   "stock": "photocopy",
+   "paper": "#796E77",
+   "ink": "#FCD7F8",
+   "hl": "#F1CF43",
+   "tape": "#F43BEC",
+   "hand": "#31102F",
+   "crop": [
+    0.3,
+    0.3,
+    0.4,
+    0.4
+   ],
+   "thr": 0.55,
+   "handSrc": "media/2026-11-28/hand-02.jpg"
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "screen",
+   "stock": "smooth",
+   "paper": "#FCD7F8",
+   "ink": "#796E77",
+   "hl": "#F1CF43",
+   "tape": "#F43BEC",
+   "hand": "#31102F",
+   "crop": [
+    0.12,
+    0.22,
+    0.76,
+    0.6
+   ],
+   "thr": 0.5,
+   "invert": false,
+   "handSrc": "media/2026-11-28/hand-04.jpg"
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "smooth",
+   "paper": "#31102F",
+   "ink": "#FCD7F8",
+   "hl": "#F1CF43",
+   "tape": "#796E77",
+   "hand": "#FCD7F8",
+   "handOp": "screen",
+   "crop": [
+    0.12,
+    0.22,
+    0.76,
+    0.6
+   ],
+   "thr": 0.5,
+   "invert": false,
+   "handSrc": "media/2026-11-28/hand-04.jpg"
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "smooth",
+   "paper": "#F43BEC",
+   "ink": "#574F56",
+   "hl": "#F1CF43",
+   "tape": "#FCD7F8",
+   "hand": "#31102F",
+   "crop": [
+    0.12,
+    0.22,
+    0.76,
+    0.6
+   ],
+   "thr": 0.5,
+   "invert": false,
+   "handSrc": "media/2026-11-28/hand-04.jpg"
+  }
+ }
+}

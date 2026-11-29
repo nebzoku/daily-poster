@@ -1275,7 +1275,7 @@ function inkiest(im, aspect = 3, { size = 0.34, inset = 0.16 } = {}) {   // inse
 // rect `at` (rotated by rot), its strokes in a dark ink (black, or the palette's darkest), crisp and slightly uneven
 // like pen. thr: how much of the excerpt counts as ink (0.15 = the darkest 15%).
 function handwriting(g, im, at, o = {}) {
-  const { crop = inkiest(im, at.w / at.h), rot = 0, colour = '#000000', alpha = 0.92, thr = 0.14 } = o;
+  const { crop = inkiest(im, at.w / at.h), rot = 0, colour = '#000000', alpha = 0.92, thr = 0.14, op = 'multiply' } = o;   // op 'screen' with a pale colour on dark paper (like white pen)
   const c = canvas(); c.g.save(); c.g.translate(at.x + at.w / 2, at.y + at.h / 2); c.g.rotate(rot);
   c.g.drawImage(im, crop[0] * im.width, crop[1] * im.height, crop[2] * im.width, crop[3] * im.height, -at.w / 2, -at.h / 2, at.w, at.h); c.g.restore();
   const box = (() => { const m = canvas(); m.g.save(); m.g.translate(at.x + at.w / 2, at.y + at.h / 2); m.g.rotate(rot); m.g.fillStyle = '#fff'; m.g.fillRect(-at.w / 2, -at.h / 2, at.w, at.h); m.g.restore(); return m; })();
@@ -1285,7 +1285,7 @@ function handwriting(g, im, at, o = {}) {
   for (let i = 0; i < id.length; i += 4 * 3) if (id[i + 3] > 200) ls.push((0.2126 * id[i] + 0.7152 * id[i + 1] + 0.0722 * id[i + 2]) / 255);
   ls.sort((a, b) => a - b); const t = ls[Math.floor(ls.length * thr)] || 0.3;
   const strokes = inter(lumMask(lv, t, { invert: true, soft: 0.04, blur: 0.5 }), box);
-  draw(g, tint(strokes, colour), 'multiply', alpha);
+  draw(g, tint(strokes, colour), op, alpha);
   return strokes;
 }
 

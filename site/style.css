@@ -408,7 +408,11 @@ label.cta { cursor: pointer; }
 }
 .lightbox.open { opacity: 1; visibility: visible; transition: opacity .45s ease; }
 .lb-fig { margin: 0; height: 100svh; display: grid; grid-template-rows: 1fr auto; gap: 16px; padding: 56px 0 24px; min-width: 0; }
-.lb-stage { display: grid; place-items: center; min-height: 0; }
+.lb-stage { display: grid; place-items: center; min-height: 0; overflow: hidden; }
+/* zoom: the picture is the handle (pinch, double-tap or click; drag to look round) */
+.lb-stage img { touch-action: none; cursor: zoom-in; transform-origin: 0 0; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.lightbox.zoomed .lb-stage img { cursor: grab; }
+.lightbox.zoomed .lb-stage img:active { cursor: grabbing; }
 .lb-stage img, .lb-stage video { max-width: 100%; max-height: calc(100svh - 150px); width: auto; height: auto; object-fit: contain; display: block; opacity: 0; transform: scale(.985); transition: opacity .35s ease, transform .6s var(--ease); }
 .lb-stage img.on, .lb-stage video.on { opacity: 1; transform: none; }
 .lb-stage [hidden] { display: none; }
@@ -425,8 +429,9 @@ label.cta { cursor: pointer; }
 .lb-close { position: absolute; top: 16px; right: var(--pad); font-family: var(--mono); font-size: var(--t-xs); font-weight: 500; letter-spacing: .02em; text-transform: uppercase; color: var(--fg); z-index: 1; }
 @media (max-width: 600px) {
   .lightbox { grid-template-columns: 1fr; }
-  .lb-nav { position: absolute; bottom: 20px; height: auto; padding: 8px 12px; z-index: 1; }
-  .lb-prev { left: calc(var(--pad) - 12px); } .lb-next { right: calc(var(--pad) - 12px); }
+  /* the arrows out on the margins, ← on the left and → on the right (Ben, 29 Nov 2026: they sat together, reversed) */
+  .lb-nav { position: absolute; bottom: 20px; width: auto; height: auto; padding: 8px 12px; z-index: 1; }
+  .lb-prev { left: calc(var(--pad) - 12px); text-align: left; } .lb-next { right: calc(var(--pad) - 12px); text-align: right; }
   .lb-fig { padding: 56px var(--pad) 64px; }
   .lb-stage img { max-height: calc(100svh - 250px); }
 }

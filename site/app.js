@@ -471,11 +471,13 @@
     const box = $("lightbox"), vid = $("lb-vid");
     vid.pause(); vid.removeAttribute("src"); vid.load();
     box.classList.remove("open");
+    resetZoom(false);
     box.inert = true;
     document.body.style.overflow = "";
     if (lb.opener) lb.opener.focus({ preventScroll: true });
   }
   function showPoster(i) {
+    resetZoom(false);
     lb.i = (i + lb.list.length) % lb.list.length;
     const x = lb.list[lb.i], img = $("lb-img"), vid = $("lb-vid");
     img.classList.remove("on"); vid.classList.remove("on");
@@ -511,17 +513,95 @@
     $("lightbox").addEventListener("click", (e) => { if (e.target.classList.contains("lb-stage") || e.target === e.currentTarget) closeLightbox(); });
     document.addEventListener("keydown", (e) => {
       if (!$("lightbox").classList.contains("open")) return;
-      if (e.key === "Escape") closeLightbox();
+      if (e.key === "Escape") { if (zoom.z > 1) resetZoom(true); else closeLightbox(); }
+      else if (zoom.z > 1) return;
       else if (e.key === "ArrowLeft" && lb.list.length > 1) showPoster(lb.i - 1);
       else if (e.key === "ArrowRight" && lb.list.length > 1) showPoster(lb.i + 1);
     });
-    let x0 = null;
-    $("lightbox").addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    // Swipe to the next poster: one finger, zoomed out, and never the end of a pinch (Ben, 29 Nov 2026: letting go
+    // of a pinch kept flicking to the next poster before he'd finished looking).
+    let x0 = null, multi = false;
+    $("lightbox").addEventListener("touchstart", (e) => {
+      if (e.touches.length > 1) multi = true;
+      if (e.touches.length === 1 && !multi) x0 = e.touches[0].clientX;
+    }, { passive: true });
     $("lightbox").addEventListener("touchend", (e) => {
-      if (x0 == null || lb.list.length < 2) return;
+      const done = e.touches.length === 0, wasMulti = multi;
+      if (done) multi = false;
+      if (x0 == null || lb.list.length < 2 || wasMulti || zoom.z > 1 || (window.visualViewport && visualViewport.scale > 1.02)) { if (done) x0 = null; return; }
       const dx = e.changedTouches[0].clientX - x0; x0 = null;
       if (Math.abs(dx) > 50) showPoster(lb.i + (dx < 0 ? 1 : -1));
     });
+    setupZoom();
+  }
+
+  // ---------- zoom: look right into a poster (pinch or double-tap on touch, click on desktop; drag to look round) ----------
+  const zoom = { z: 1, tx: 0, ty: 0 };
+  const ZMAX = 6, ZTAP = 3;
+  function applyZoom(anim) {
+    const img = $("lb-img");
+    img.style.transition = anim ? "transform .3s var(--ease)" : (zoom.z > 1 ? "none" : "");   // back to the stylesheet's fade when zoomed out
+    img.style.transform = zoom.z > 1 ? `translate(${zoom.tx}px, ${zoom.ty}px) scale(${zoom.z})` : "";
+    $("lightbox").classList.toggle("zoomed", zoom.z > 1);
+  }
+  function resetZoom(anim) { Object.assign(zoom, { z: 1, tx: 0, ty: 0 }); applyZoom(anim); }
+  function clampZoom() {   // the picture always covers its own box: no empty edges dragged into view
+    const img = $("lb-img"), w = img.offsetWidth, h = img.offsetHeight;
+    zoom.z = Math.min(ZMAX, Math.max(1, zoom.z));
+    zoom.tx = Math.min(0, Math.max(w * (1 - zoom.z), zoom.tx));
+    zoom.ty = Math.min(0, Math.max(h * (1 - zoom.z), zoom.ty));
+  }
+  // zoom to z keeping the point (cx, cy) on screen where it is
+  function zoomAt(z, cx, cy, anim) {
+    const img = $("lb-img"), r = img.getBoundingClientRect(), left = r.left - zoom.tx, top = r.top - zoom.ty;
+    const px = (cx - left - zoom.tx) / zoom.z, py = (cy - top - zoom.ty) / zoom.z;
+    zoom.z = z; zoom.tx = cx - left - px * z; zoom.ty = cy - top - py * z; clampZoom(); applyZoom(anim);
+  }
+  function setupZoom() {
+    const img = $("lb-img"), pts = new Map();
+    let g = null, lastTap = 0, lastXY = [0, 0], moved = false;
+    const start = () => {
+      const r = img.getBoundingClientRect(), p = [...pts.values()];
+      g = { z: zoom.z, tx: zoom.tx, ty: zoom.ty, left: r.left - zoom.tx, top: r.top - zoom.ty, p };
+      if (p.length === 2) { g.d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y); g.m = { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 }; }
+    };
+    img.addEventListener("pointerdown", (e) => {
+      if (img.hidden) return;
+      img.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = false; start();
+    });
+    img.addEventListener("pointermove", (e) => {
+      if (!pts.has(e.pointerId) || !g) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const p = [...pts.values()];
+      if (p.length === 2 && g.d) {                       // pinch: scale about the midpoint, which can also pan
+        const d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y), m = { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 };
+        const z = Math.min(ZMAX, Math.max(1, g.z * d / g.d));
+        const px = (g.m.x - g.left - g.tx) / g.z, py = (g.m.y - g.top - g.ty) / g.z;
+        Object.assign(zoom, { z, tx: m.x - g.left - px * z, ty: m.y - g.top - py * z }); clampZoom(); applyZoom(false); moved = true;
+      } else if (p.length === 1 && zoom.z > 1) {         // drag to look round
+        const dx = p[0].x - g.p[0].x, dy = p[0].y - g.p[0].y;
+        if (Math.hypot(dx, dy) > 4) moved = true;
+        zoom.tx = g.tx + dx; zoom.ty = g.ty + dy; clampZoom(); applyZoom(false);
+      } else if (p.length === 1 && Math.hypot(p[0].x - g.p[0].x, p[0].y - g.p[0].y) > 8) moved = true;
+    });
+    const end = (e) => {
+      if (!pts.has(e.pointerId)) return;
+      pts.delete(e.pointerId);
+      if (pts.size) { start(); return; }                 // one finger lifted off a pinch: carry on with the other
+      g = null;
+      if (zoom.z < 1.05) resetZoom(true);
+      if (moved || e.type === "pointercancel") return;
+      const now = Date.now(), near = Math.hypot(e.clientX - lastXY[0], e.clientY - lastXY[1]) < 30;
+      if (e.pointerType === "mouse") {                   // desktop: click to zoom in there, click again to come out
+        zoom.z > 1 ? resetZoom(true) : zoomAt(ZTAP, e.clientX, e.clientY, true);
+      } else if (now - lastTap < 320 && near) {          // touch: double-tap
+        zoom.z > 1 ? resetZoom(true) : zoomAt(ZTAP, e.clientX, e.clientY, true); lastTap = 0; return;
+      }
+      lastTap = now; lastXY = [e.clientX, e.clientY];
+    };
+    img.addEventListener("pointerup", end);
+    img.addEventListener("pointercancel", end);
+    img.addEventListener("dragstart", (e) => e.preventDefault());
   }
 
   // ---------- share ----------

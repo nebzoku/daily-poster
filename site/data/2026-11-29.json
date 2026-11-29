@@ -300,7 +300,12 @@
         "creator": "noitamina_",
         "creatorUrl": "https://sketchfab.com/noitamina_"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-11-29/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "water tap",
@@ -315,7 +320,12 @@
         "creator": "Christian Rankers/Costa92",
         "creatorUrl": "https://sketchfab.com/costa92"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-11-29/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "park gate",
@@ -330,7 +340,12 @@
         "creator": "Shivang Jindal",
         "creatorUrl": "https://sketchfab.com/shivangjin03"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-11-29/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

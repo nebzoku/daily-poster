@@ -242,14 +242,14 @@
       "makingOf": true,
       "history": {
         "2026-11-29": {
-          "likes": 3,
-          "comments": 0
+          "likes": 6,
+          "comments": 1
         }
       },
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-11-29T18:09:05.816Z",
+  "updated": "2026-11-29T19:11:04.991Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -552,7 +552,7 @@
           "comments": 0
         },
         "2026-11-29": {
-          "likes": 3,
+          "likes": 4,
           "comments": 0
         }
       }

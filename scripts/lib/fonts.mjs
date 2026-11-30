@@ -79,8 +79,7 @@ export const FONT_PAIRS = [
     libre: { foundry: "Collletttivo", designer: "Jules Durand", url: "https://www.collletttivo.it/typefaces/sinistre" } },
   { id: "sprat", display: "Sprat", text: "Epilogue",
     libre: { foundry: "Collletttivo", designer: "Ethan Nakache", url: "https://www.collletttivo.it/typefaces/sprat" } },
-  // Added 30 Nov 2026: The League of Moveable Type (SIL OFL), Tunera Type Foundry (SIL OFL), Bye Bye Binary (CUTE:
-  // credit, share the complete files, donation scale; the download zip is the whole package).
+  // Added 30 Nov 2026: The League of Moveable Type and Tunera Type Foundry (SIL OFL).
   { id: "blackout", display: "Blackout", text: "Courier Prime",
     libre: { foundry: "The League of Moveable Type", designer: "Tyler Finck", url: "https://www.theleagueofmoveabletype.com/blackout" } },
   { id: "chunk", display: "Chunk Five", text: "Nunito Sans",
@@ -89,8 +88,6 @@ export const FONT_PAIRS = [
     libre: { foundry: "The League of Moveable Type", designer: "Tre Seals and Micah Rich", url: "https://www.theleagueofmoveabletype.com/the-neue-black" } },
   { id: "nyght-serif", display: "Nyght Serif", text: "Archivo Narrow",
     libre: { foundry: "Tunera Type Foundry", designer: "Maksym Kobuzan", url: "https://www.tunera.xyz/" } },
-  { id: "tremplin", display: "Tremplin", text: "Commissioner",
-    libre: { foundry: "Bye Bye Binary", designer: "Benjamin Dott", url: "https://www.tunera.xyz/" } },
 ];
 
 // No typeface may appear in two briefs within this many days.

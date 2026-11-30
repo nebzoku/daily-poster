@@ -10,8 +10,8 @@
 //   type reads over it. A small lime square marks ours.
 // Image: image-05 (The Met, [Rocky Hillside], 1850s), smooth toned, low contrast, in a grid box. No drawn worms.
 // Finish and paper: copy (photocopy) on photocopy: a page of notes run off on the office copier.
-// Moving: the reading moves. At rest ours is lit; then the light steps down to the second headline and the third
-//   (each in turn in the strong colour, the lime square beside it) and back to ours, while the hillside photograph in
+// Moving: the reading moves. At rest ours is lit; then the light steps down to the second headline and the third and
+//   back up through the second to ours, like a boomerang (each in turn in the strong colour, the lime square beside it), while the hillside photograph in
 //   the plate drifts slowly down and back, so the ground moves too.
 // Mood check: quiet, studious, a little dry.
 // The same file, frame by frame, is 059-c4.motion.tpl.js (the still is its rest, t = 0).
@@ -41,7 +41,8 @@ const SETUP = async (C) => {
     seed(5941);
     // moving: the reading steps down the three headlines (each lit in turn, the lime square with it) and back to ours,
     // while the plate's photograph drifts slowly down the hillside and back (the ground moves too, Round 41)
-    const lit = t < 0.45 ? 0 : t < 0.62 ? 1 : t < 0.8 ? 2 : 0, u = smooth(0.45, 1, t);
+    const lit = t < 0.45 ? 0 : t < 0.58 ? 1 : t < 0.71 ? 2 : t < 0.84 ? 1 : 0,   // a boomerang: out through every step and back
+      u = smooth(0.45, 1, t);
     const plate = u ? tone(levels(plateAt(0.08 * Math.sin(Math.PI * u)), 0.02, 0.98), C.tones) : plate0;
     const strong = L[lit].c, ghost = union(...L.filter((_, i) => i !== lit).map((q) => q.c));
     const out = canvas(), g = out.g;

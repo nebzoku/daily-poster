@@ -8,9 +8,9 @@
 //   moved over it. The headline is foiled; a small lime square sits on the stone's crown, the point Darwin measured.
 // Image: object-1 (the brief's 3D boulder), thresholded in two tones close to the field. No drawn worms.
 // Finish and paper: foil-colour (the pale) on smooth: the one shiny thing on a quiet sheet.
-// Moving (Ben, 30 Nov: "spinning stone and reflection moving across foil"): at rest the sheet is still; then a
-//   reflection travels across the foiled letters from one side and off the other, the way a foiled sheet flashes when
-//   it's tilted in the hand, while the buried stone makes one slow turn beneath it (the ground moves too, Round 41).
+// Moving (Ben, 30 Nov: "spinning stone and reflection moving across foil"): at rest the sheet is still; then the
+//   foil's own reflection travels across the letters, subtly, the way a foiled sheet catches the light when it's
+//   tilted in the hand (no added light: Ben, 30 Nov), while the whole buried stone makes one slow turn beneath it.
 // Mood check: calm, confident, a little monumental; the buried stone gives it weight.
 // The same file, frame by frame, is 059-c5.motion.tpl.js (the still is its rest, t = 0).
 // The stone turns (the brief's turntable for this boulder came out as 24 identical frames, so the turn is made here):
@@ -57,7 +57,7 @@ const SETUP = async (C) => {
     seed(5951);
     // rests; then the reflection travels right across the foil and off, while the stone turns once beneath it
     const u = smooth(0.45, 1, t), phase = u; let light = 0.5 + 4.2 * u; if (light > 2.6) light -= 4.2;   // off one side, back in from the other
-    const rs = roll(SL, sM, phase, sy + sh * 0.55), dark = inter(lumMask(rs, 0.42, { invert: true, blur: 0.8 }), sM), mid = cut(sM, dark);
+    const rs = roll(SL, sM, phase, H + 48), dark = inter(lumMask(rs, 0.42, { invert: true, blur: 0.8 }), sM), mid = cut(sM, dark);
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
@@ -72,11 +72,6 @@ const SETUP = async (C) => {
     const pr = (gg, kk) => {
       printAll(gg, C, { seed: 595, wear: 0.3 * kk, spread: Math.min(0.85, 0.4 * kk) });
       printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 96, light, wear: HS.ink.wear * kk, spread: Math.min(0.85, HS.ink.spread * kk) });
-      if (u > 0 && u < 1) {   // the reflection: a soft diagonal band of the foil's own light tint, travelling across the letters
-        const cx = -0.35 * W + u * 1.7 * W, band = canvas(), gr = band.g.createLinearGradient(cx - 260, 0, cx + 260, 260);
-        gr.addColorStop(0, hexA(C.shine, 0)); gr.addColorStop(0.5, hexA(C.shine, 0.85)); gr.addColorStop(1, hexA(C.shine, 0));
-        band.g.fillStyle = gr; band.g.fillRect(0, 0, W, H); draw(gg, inter(band, head), 'screen');
-      }
     };
     inkTrials(out, pr);
     pr(g, 1);

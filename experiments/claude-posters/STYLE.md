@@ -59,6 +59,14 @@ Ben's notes on 059 in one place, so they never need repeating. Check every item 
   frozen image: the background should be alive at the same time, gently distorting, drifting, rippling or re-thresholding
   (the worms photo crawling a little as the lines slide). One clear main movement, with the image under it never dead.
   The magnifying glass drifting over the ground (3A) was "cooler": the image itself changes as the lens moves.
+- **Motion details** (Ben, 30 Nov, on 059's loops):
+  - **Foil movement stays subtle:** move the foil's own reflection (`printHead`'s `light`) and nothing else. Never lay
+    an added band or gradient of light over it: it looks fake and artificial. The subtlety is what makes it good.
+  - **A turning object turns whole:** no strip or base that stays still while the rest rotates (059's stone kept its
+    bottom strip still and looked odd). Use the brief's turntable (`spinFrames`, real turns from 1 Dec); if faking it,
+    roll the entire silhouette.
+  - **Stepped highlights run like a boomerang:** a highlight that steps through items goes out through every one and
+    back through every one (1, 2, 3, 2, 1), never jumping from the last straight back to the first.
 
 ### Round 40 (30 Nov 2026): no drawn creatures; the type leads, not a template
 - **Never draw the subject in code** (Ben on 059: "the worm is unsightly"). A creature or object built from code shapes

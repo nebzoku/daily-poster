@@ -196,7 +196,8 @@
    "stoneMid": "#7B27D2",
    "stoneDark": "#661FAF",
    "type": "#25163B",
-   "text": "#E9DFFE"
+   "text": "#E9DFFE",
+   "shine": "#B999F3"
   },
   "b": {
    "finish": "foil-colour",
@@ -206,7 +207,8 @@
    "stoneMid": "#1F1233",
    "stoneDark": "#180D29",
    "type": "#B999F3",
-   "text": "#E9DFFE"
+   "text": "#E9DFFE",
+   "shine": "#F0E9FE"
   },
   "c": {
    "finish": "foil-colour",
@@ -216,7 +218,8 @@
    "stoneMid": "#DBCDF8",
    "stoneDark": "#CDC4E0",
    "type": "#8D2EEE",
-   "text": "#25163B"
+   "text": "#25163B",
+   "shine": "#F0E9FE"
   }
  },
  "c6": {

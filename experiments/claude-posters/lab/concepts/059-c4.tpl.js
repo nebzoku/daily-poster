@@ -10,6 +10,9 @@
 //   type reads over it. A small lime square marks ours.
 // Image: image-05 (The Met, [Rocky Hillside], 1850s), smooth toned, low contrast, in a grid box. No drawn worms.
 // Finish and paper: copy (photocopy) on photocopy: a page of notes run off on the office copier.
+// Moving: the reading moves. At rest ours is lit; then the light steps down to the second headline and the third
+//   (each in turn in the strong colour, the lime square beside it) and back to ours, while the hillside photograph in
+//   the plate drifts slowly down and back, so the ground moves too.
 // Mood check: quiet, studious, a little dry.
 // The same file, frame by frame, is 059-c4.motion.tpl.js (the still is its rest, t = 0).
 const SETUP = async (C) => {
@@ -22,7 +25,6 @@ const SETUP = async (C) => {
   const HS = inkSafe(TX, { font: D, weight: 500, size: 72, gap: 16, minGap: 8, word: 0.26 }, W - M - (M + COL * 2), { preset: 'copy', wear: 0.35, spread: 0.3 });
   const base = (q) => q.base - q.box.y, capH = (() => { const t = setOptical('H', HS.o); return t.base - t.box.y; })();
   const L = TX.map((_, i) => { const c = canvas(), t = HS.lines[i]; const r = place(c, t, { left: M + COL * i, top: M + ROW * (1 + 2 * i) + capH - base(t) }); return { c, r }; });
-  const strong = L[0].c, ghost = union(L[1].c, L[2].c);
   // furniture and our subline share the top margin
   const t0 = { font: T, size: 16, weight: 400, lead: 1.1, color: '#fff' };
   const sub = balance('On a Surrey hilltop, one overlooked stone still marks a great naturalist’s study of the humblest creatures.', { ...t0, minW: 200, maxW: COL * 3, lines: [4, 4], strict: true });
@@ -31,12 +33,17 @@ const SETUP = async (C) => {
   block(small.g, sub.lines, M + COL * 4, M, t0);
   // the plate: column 1 to the right margin, row 4 to the bottom margin, dark and quiet so the headlines read on it
   const box = { x: M + COL, y: M + ROW * 4, w: COL * 7, h: ROW * 4 };
-  const src = boxed(hill, box, { crop: [0.1, 0.15, 0.8, 0.7] });
-  const plate = tone(levels(src, 0.02, 0.98), C.tones);
+  const plateAt = (dy) => boxed(hill, box, { crop: [0.1, 0.15 + dy, 0.8, 0.7] }), src = plateAt(0);
+  const plate0 = tone(levels(src, 0.02, 0.98), C.tones);
   const lab = canvas(); block(lab.g, ['(01)'], M, box.y, t0);
 
-  return async () => {
+  return async (t) => {
     seed(5941);
+    // moving: the reading steps down the three headlines (each lit in turn, the lime square with it) and back to ours,
+    // while the plate's photograph drifts slowly down the hillside and back (the ground moves too, Round 41)
+    const lit = t < 0.45 ? 0 : t < 0.62 ? 1 : t < 0.8 ? 2 : 0, u = smooth(0.45, 1, t);
+    const plate = u ? tone(levels(plateAt(0.08 * Math.sin(Math.PI * u)), 0.02, 0.98), C.tones) : plate0;
+    const strong = L[lit].c, ghost = union(...L.filter((_, i) => i !== lit).map((q) => q.c));
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
@@ -47,7 +54,7 @@ const SETUP = async (C) => {
     snap('step-tone-1', out);
     draw(g, tint(small, C.text)); draw(g, tint(lab, C.text));
     snap('text-small', out);
-    g.fillStyle = C.hl; g.fillRect(L[0].r.x + L[0].r.w + 24, L[0].r.y + L[0].r.h - 16, 16, 16);   // the lime square, on ours's baseline
+    g.fillStyle = C.hl; g.fillRect(L[lit].r.x + L[lit].r.w + 24, L[lit].r.y + L[lit].r.h - 16, 16, 16);   // the lime square, on the lit headline's baseline
     snap('place-mark', out);
     snapLines(union(tint(strong, C.type), tint(ghost, C.ghost)), L.map((q) => q.r));
     const pr = (gg, kk) => {

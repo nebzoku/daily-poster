@@ -40,6 +40,8 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 056 Where No Road Reaches (illustrated), making-of reel | 27 Nov | 29 Nov | Sun 29 Nov, 17:00 | |
 | 057 A Millimetre at a Time, making-of reel | 28 Nov | 30 Nov | Mon 30 Nov, 17:00 | |
 | 058 Born Into Warm Water, making-of reel (artboard-first) | 29 Nov | 1 Dec | Tue 1 Dec, 17:00 | |
+| 059 Patience Beneath Our Feet, moving poster (9:16, deliver/motion/059-c4-a-motion-reel.mp4; it replaces the still on the grid) | 30 Nov | 1 Dec | Tue 1 Dec, 13:00 | |
+| 059 Patience Beneath Our Feet, making-of reel (finished-first) | 30 Nov | 2 Dec | Wed 2 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -50,3 +52,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - From 27 Nov, one grid post a day: 055's picks (1A, 3C) together at 13:00 on 27 Nov; 056's on Sat 28 Nov: 6B illustrated Where No Road Reaches as the cover, then 7A, 2B and 3A.
 - Mon 30 Nov, 13:00: 058's picks as one carousel: 2C Born Into Warm Water as the cover, then 1C Forty Years Then One Calf, each with all four close-ups.
 - Sun 29 Nov, 13:00: 057's picks as one carousel: 1B A Millimetre at a Time as the cover, then 2C The Ground Gives Way Slowly and 3C Seen From Orbit Cities Settle, each with its close-ups.
+- Tue 1 Dec: 059's other pick, 5A Worms Moved the Earth, as a still with its close-ups (automatic); the favourite 4A goes out by hand as the moving poster.

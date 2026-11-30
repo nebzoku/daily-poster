@@ -8,8 +8,10 @@ These are other designers' works and this repo is public: the digests hold descr
 source, never the images, frames or films themselves.
 
 ## Sources (edit this list to change what the agent reads)
-- Ben's Pinterest board (his own picks, saved from Savee, Cosmos and anywhere else): BOARD-LINK-HERE (the board's own
-  address, pinterest.com/<user>/<board>/, public; read through its feed, <board address>.rss)
+- Ben's Pinterest board (his own picks, saved from Savee, Cosmos and anywhere else):
+  https://www.pinterest.com/benharwood/design/ . Pinterest refuses automated reading (robots.txt), even of its RSS
+  feed, so it can't be read directly: it needs the Pinterest API with Ben's token (a workflow like the Instagram one)
+  or the same picks saved to Are.na. Until then, skip it and say so.
 - Are.na channel (optional, if Ben starts one): ADD-LINK-HERE
 - Siteinspire: https://www.siteinspire.com
 - The Brand Identity: https://the-brandidentity.com

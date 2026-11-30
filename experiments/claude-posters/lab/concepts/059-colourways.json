@@ -1,0 +1,189 @@
+{
+ "c1": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#25163B",
+   "soil": "#661FAF",
+   "soilInk": "#8D2EEE",
+   "worm": "#E9DFFE",
+   "saddle": "#DBCDF8",
+   "ring": "#B999F3",
+   "tones": [
+    "#180D29",
+    "#736F7C",
+    "#B999F3",
+    "#F0E9FE"
+   ],
+   "hl": "#B5E643",
+   "hlSaddle": "#E9DFFE",
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#8D2EEE",
+   "soil": "#25163B",
+   "soilInk": "#535059",
+   "worm": "#E9DFFE",
+   "saddle": "#DBCDF8",
+   "ring": "#B999F3",
+   "tones": [
+    "#25163B",
+    "#661FAF",
+    "#DBCDF8",
+    "#F7F3FF"
+   ],
+   "hl": "#B5E643",
+   "hlSaddle": "#E9DFFE",
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#E9DFFE",
+   "soil": "#736F7C",
+   "soilInk": "#535059",
+   "worm": "#E9DFFE",
+   "saddle": "#CDC4E0",
+   "ring": "#ABA4BB",
+   "tones": [
+    "#25163B",
+    "#661FAF",
+    "#8D2EEE",
+    "#F0E9FE"
+   ],
+   "hl": "#B5E643",
+   "hlSaddle": "#E9DFFE",
+   "type": "#25163B",
+   "text": "#25163B"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "machine-riso",
+   "stock": "newsprint",
+   "hl": "#B5E643",
+   "bg": "#25163B",
+   "bars": "#8D2EEE",
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "machine-riso",
+   "stock": "newsprint",
+   "hl": "#B5E643",
+   "bg": "#8D2EEE",
+   "bars": "#25163B",
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "c": {
+   "finish": "machine-riso",
+   "stock": "newsprint",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "bars": "#8D2EEE",
+   "type": "#25163B",
+   "text": "#25163B"
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#25163B",
+   "heath": [
+    "#180D29",
+    "#661FAF",
+    "#8D2EEE",
+    "#736F7C"
+   ],
+   "soil": "#1F1233",
+   "soilInk": "#535059",
+   "zoom": [
+    "#25163B",
+    "#64616C"
+   ],
+   "worm": [
+    "#661FAF",
+    "#B999F3",
+    "#F0E9FE"
+   ],
+   "lens": [
+    "#180D29",
+    "#736F7C",
+    "#B999F3",
+    "#F0E9FE"
+   ],
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#8D2EEE",
+   "heath": [
+    "#25163B",
+    "#661FAF",
+    "#736F7C",
+    "#7B27D2"
+   ],
+   "soil": "#25163B",
+   "soilInk": "#661FAF",
+   "zoom": [
+    "#180D29",
+    "#535059"
+   ],
+   "worm": [
+    "#7B27D2",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "lens": [
+    "#180D29",
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "c": {
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "heath": [
+    "#ABA4BB",
+    "#8D2EEE",
+    "#B999F3",
+    "#DBCDF8"
+   ],
+   "soil": "#736F7C",
+   "soilInk": "#ABA4BB",
+   "zoom": [
+    "#535059",
+    "#ADACB1"
+   ],
+   "worm": [
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "lens": [
+    "#25163B",
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "type": "#25163B",
+   "text": "#25163B",
+   "hillLevels": true
+  }
+ }
+}

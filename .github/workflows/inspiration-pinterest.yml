@@ -53,7 +53,8 @@ jobs:
           if [ -s "$f" ]; then
             echo "::add-mask::$(cat "$f")"
             if [ -z "$GH_TOKEN" ]; then echo "::error::GH_SECRETS_TOKEN isn't set, so the Pinterest token can't be saved."; rm -f "$f"; exit 1; fi
-            gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$f" && echo "Saved the Pinterest token."
+            if gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$f"; then echo "Saved the Pinterest token."
+            else echo "::error::Couldn't save the Pinterest token: GH_SECRETS_TOKEN needs access to this repo with Secrets: Read and write."; rm -f "$f"; exit 1; fi
           fi
           rm -f "$f"
       - name: Save the notes

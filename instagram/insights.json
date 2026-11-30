@@ -298,14 +298,14 @@
           "comments": 1
         },
         "2026-11-30": {
-          "likes": 9,
+          "likes": 10,
           "comments": 1
         }
       },
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-11-30T10:09:41.976Z",
+  "updated": "2026-11-30T11:10:43.864Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -1391,6 +1391,19 @@
         },
         "2026-11-30": {
           "likes": 3,
+          "comments": 0
+        }
+      }
+    },
+    "18158826988534256": {
+      "id": "18158826988534256",
+      "permalink": "https://www.instagram.com/p/DgXQ4EtkqPX/",
+      "posted": "2026-11-30T11:09:26+0000",
+      "title": "Born Into Warm Water",
+      "issue": "058",
+      "history": {
+        "2026-11-30": {
+          "likes": 0,
           "comments": 0
         }
       }

@@ -483,6 +483,17 @@
       "slot": "2026-11-30 08:00",
       "at": "2026-11-30T08:03:07.934Z",
       "id": "18001910069826705,17909007336348986,18137893417709855,17982388326154939,18586937341073357,18104752505387916,18002555565046055,18057588353594274,18122352991777131"
+    },
+    "poster:showcase/058-born-into-warm-water.jpg": {
+      "slot": "2026-11-30 10:30",
+      "at": "2026-11-30T11:09:31.208Z",
+      "id": "18158826988534256"
+    },
+    "poster:showcase/058-forty-years-then-one-calf.jpg": {
+      "slot": "2026-11-30 10:30",
+      "at": "2026-11-30T11:09:31.208Z",
+      "id": "18158826988534256",
+      "in": "poster:showcase/058-born-into-warm-water.jpg"
     }
   },
   "slots": {
@@ -521,7 +532,8 @@
     "2026-11-28 10:30": "poster:showcase/056-where-no-road-reaches-illustrated.jpg",
     "2026-11-29 08:00": "stories:2026-11-29",
     "2026-11-29 10:30": "poster:showcase/057-a-millimetre-at-a-time.jpg",
-    "2026-11-30 08:00": "stories:2026-11-30"
+    "2026-11-30 08:00": "stories:2026-11-30",
+    "2026-11-30 10:30": "poster:showcase/058-born-into-warm-water.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

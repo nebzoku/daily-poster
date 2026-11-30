@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-29",
-  "issue": 58,
-  "generatedAt": "2026-11-29T05:08:58.531Z",
+  "date": "2026-11-30",
+  "issue": 59,
+  "generatedAt": "2026-11-30T05:09:38.404Z",
   "colour": {
-    "name": "Magenta",
-    "yesterday": "Rose",
-    "tomorrow": "Violet"
+    "name": "Violet",
+    "yesterday": "Magenta",
+    "tomorrow": "Indigo"
   },
   "story": {
-    "title": "First hippo born at safari park in more than 40 years",
-    "summary": "Longleat Safari Park in England has welcomed a hippo calf, the first born there in more than 40 years. The birth is part of a European breeding programme for the species.",
+    "title": "The stone that helped Darwin study earthworms",
+    "summary": "A stone hidden on Leith Hill in Surrey played a part in Charles Darwin's work on earthworms. It helped him show how these small creatures slowly reshape the soil beneath our feet.",
     "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/videos/cm0qjlv9lelzo?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-11-28T07:57:30.000Z",
-    "theme": "wildlife and animal births"
+    "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-11-29T11:31:19.000Z",
+    "theme": "Darwin and natural history"
   },
   "headlines": [
-    "Forty Years, Then One Calf",
-    "Born Into Warm Water",
-    "The Long Wait Ends"
+    "Worms Moved the Earth",
+    "A Slow Proof in Stone",
+    "Patience Beneath Our Feet"
   ],
   "sublines": [
-    "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-    "The calf's arrival at the Wiltshire park marks the first hippo birth there in more than four decades.",
-    "Zoos across Europe coordinate breeding to protect the species; this newborn is a result of that shared planning."
+    "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+    "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+    "On a Surrey hilltop, one overlooked stone still marks a great naturalist's study of the humblest creatures."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F43BEC",
-      "#FCD7F8",
-      "#796E77",
-      "#31102F"
+      "#8D2EEE",
+      "#E9DFFE",
+      "#736F7C",
+      "#25163B"
     ]
   },
   "always": [
@@ -39,62 +39,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Yellow",
-    "hex": "#F1CF43",
+    "name": "Lime",
+    "hex": "#B5E643",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F43BEC",
+      "colour": "#8D2EEE",
       "steps": [
-        "#B329AD",
-        "#D733D0",
-        "#F79CF2",
-        "#FBCEF8"
+        "#661FAF",
+        "#7B27D2",
+        "#B999F3",
+        "#DBCDF8"
       ]
     },
     {
-      "colour": "#FCD7F8",
+      "colour": "#E9DFFE",
       "steps": [
-        "#B99EB6",
-        "#DEBDDA",
-        "#FDE4FA",
-        "#FEF0FC"
+        "#ABA4BB",
+        "#CDC4E0",
+        "#F0E9FE",
+        "#F7F3FF"
       ]
     },
     {
-      "colour": "#796E77",
+      "colour": "#736F7C",
       "steps": [
-        "#574F56",
-        "#6A6068",
-        "#B0ABAF",
-        "#D7D5D6"
+        "#535059",
+        "#64616C",
+        "#ADACB1",
+        "#D5D5D7"
       ]
     },
     {
-      "colour": "#31102F",
+      "colour": "#25163B",
       "steps": [
-        "#210920",
-        "#2A0D28",
-        "#9A9699",
-        "#CDCCCD"
+        "#180D29",
+        "#1F1233",
+        "#98969C",
+        "#CDCCCE"
       ]
     }
   ],
   "type": {
-    "id": "ribes",
-    "display": "Ribes",
-    "text": "Fragment Mono",
-    "libre": {
-      "foundry": "Collletttivo",
-      "designer": "Luigi Gorlero",
-      "url": "https://www.collletttivo.it/typefaces/ribes"
-    },
-    "reason": "Ribes has soft, rounded, organic forms that echo the bulk and gentleness of a newborn hippo, while Fragment Mono adds a plain factual register.",
-    "css": "/fonts/libre/ribes.css",
-    "displayUrl": "https://www.collletttivo.it/typefaces/ribes",
-    "textUrl": "https://fonts.google.com/specimen/Fragment+Mono",
-    "download": "/fonts/libre/ribes.zip"
+    "id": "familjen",
+    "display": "Familjen Grotesk",
+    "text": "Newsreader",
+    "reason": "Familjen Grotesk has an inquisitive, slightly odd character that suits a quiet Victorian experiment, while Newsreader gives the factual lines the feel of a naturalist's notebook.",
+    "css": "https://fonts.googleapis.com/css2?family=Familjen+Grotesk&family=Newsreader&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Familjen+Grotesk",
+    "textUrl": "https://fonts.google.com/specimen/Newsreader"
   },
   "grid": {
     "format": "A-size",
@@ -112,134 +106,134 @@
   },
   "images": [
     {
-      "id": "unsplash:q-2nmwo9E5c",
+      "id": "unsplash:t1IincPuUyI",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Close-up of a hippopotamus eye and wrinkled skin",
-      "credit": "Valentin",
-      "creditUrl": "https://unsplash.com/@omikron?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/close-up-of-a-hippopotamus-eye-and-wrinkled-skin-q-2nmwo9E5c?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Close-up of a hippopotamus eye and wrinkled skin",
-      "thumb": "https://images.unsplash.com/photo-1760012407348-b0c471938691?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1760012407348-b0c471938691?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-29/design-01-2160.jpg"
+      "title": "a lush green hillside covered in purple flowers",
+      "credit": "Jonny Gios",
+      "creditUrl": "https://unsplash.com/@supergios?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-lush-green-hillside-covered-in-purple-flowers-t1IincPuUyI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a lush green hillside covered in purple flowers",
+      "thumb": "https://images.unsplash.com/photo-1696418769815-da48c2ee41d6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1696418769815-da48c2ee41d6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-01-2160.jpg"
     },
     {
-      "id": "met:545564",
+      "id": "met:37296",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Hippopotamus, ca. 1981–1650 B.C.",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/545564",
-      "page": "https://www.metmuseum.org/art/collection/search/545564",
-      "alt": "Hippopotamus",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-32_1_230_EGDP026460.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-32_1_230_EGDP026460.jpg",
-      "local": "media/2026-11-29/image-02-2160.jpg"
+      "title": "Earthworm (Mimizu); Cricket (Kōrogi), from the Picture Book of Crawling Creatures (Ehon mushi erami), 1788",
+      "credit": "Kitagawa Utamaro",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/37296",
+      "page": "https://www.metmuseum.org/art/collection/search/37296",
+      "alt": "Earthworm (Mimizu); Cricket (Kōrogi), from the Picture Book of Crawling Creatures (Ehon mushi erami)",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP135561.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP135561.jpg",
+      "local": "media/2026-11-30/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:oOVB85oHYE0",
+      "id": "unsplash:w9vJk2M8zdE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Calm water reflecting a soft gradient of pink and purple light at low sun",
-      "credit": "Alexander Lunyov",
-      "creditUrl": "https://unsplash.com/@sunify?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/calm-water-with-pink-purple-gradient-oOVB85oHYE0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Calm water reflecting a soft gradient of pink and purple light at low sun",
-      "thumb": "https://images.unsplash.com/photo-1790969206248-3fa356384fac?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1790969206248-3fa356384fac?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-29/design-03-2160.jpg"
+      "title": "purple flowers in tilt shift lens",
+      "credit": "Heike Trautmann",
+      "creditUrl": "https://unsplash.com/@h_trautma?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/purple-flowers-in-tilt-shift-lens-w9vJk2M8zdE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "purple flowers in tilt shift lens",
+      "thumb": "https://images.unsplash.com/photo-1631300390363-ac88850925d5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1631300390363-ac88850925d5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-03-2160.jpg"
     },
     {
-      "id": "unsplash:URpMoYUSJVA",
+      "id": "unsplash:AnzEOq0DA44",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "brown hippo on body of water",
-      "credit": "Simon Infanger",
-      "creditUrl": "https://unsplash.com/@photosimon?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brown-hippo-on-body-of-water-URpMoYUSJVA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "brown hippo on body of water",
-      "thumb": "https://images.unsplash.com/photo-1563486011355-b4b317f88297?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1563486011355-b4b317f88297?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-29/design-04-2160.jpg"
+      "title": "A mossy stone slab on a grassy cliff edge above the sea",
+      "credit": "Aznan Nasmi",
+      "creditUrl": "https://unsplash.com/@unfnsnhd?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/mossy-stone-slab-on-cliff-edge-AnzEOq0DA44?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A mossy stone slab on a grassy cliff edge above the sea",
+      "thumb": "https://images.unsplash.com/photo-1787737849996-50bf9817b93e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zc3klMjBzdG9uZSUyMGR1c2t8ZW58MXx8fHwxNzk2MDE1Mzc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1787737849996-50bf9817b93e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zc3klMjBzdG9uZSUyMGR1c2t8ZW58MXx8fHwxNzk2MDE1Mzc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-04-2160.jpg"
     },
     {
-      "id": "met:546695",
+      "id": "met:268659",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Hippopotamus, ca. 1850–1640 B.C.",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/546695",
-      "page": "https://www.metmuseum.org/art/collection/search/546695",
-      "alt": "Hippopotamus",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/15.3.199.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/15.3.199.jpg",
-      "local": "media/2026-11-29/image-05-2160.jpg"
+      "title": "[Rocky Hillside], 1850s",
+      "credit": "Victor Prevost",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/268659",
+      "page": "https://www.metmuseum.org/art/collection/search/268659",
+      "alt": "[Rocky Hillside]",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP109623.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP109623.jpg",
+      "local": "media/2026-11-30/image-05-2160.jpg"
     },
     {
-      "id": "met:360449",
+      "id": "unsplash:qmWWGKs-c2A",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A close up of a dirt surface with small holes",
+      "credit": "Maria Kovalets",
+      "creditUrl": "https://unsplash.com/@marylooo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-dirt-surface-with-small-holes-qmWWGKs-c2A?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A close up of a dirt surface with small holes",
+      "thumb": "https://images.unsplash.com/photo-1737044225787-ef49f031ff79?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1737044225787-ef49f031ff79?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:lOu-3eZELBE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "selective focus photo of pink and purple petaled flowers at daytime",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/selective-focus-photo-of-pink-and-purple-petaled-flowers-at-daytime-lOu-3eZELBE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "selective focus photo of pink and purple petaled flowers at daytime",
+      "thumb": "https://images.unsplash.com/photo-1529501352693-1d430d5a6ab4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1529501352693-1d430d5a6ab4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-07-2160.jpg"
+    },
+    {
+      "id": "met:56951",
       "source": "The Met",
       "licence": "CC0",
-      "title": "View of the Menagerie at Kew, 1763",
-      "credit": "Thomas Sandby",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/360449",
-      "page": "https://www.metmuseum.org/art/collection/search/360449",
-      "alt": "View of the Menagerie at Kew",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP862735.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP862735.jpg",
-      "local": "media/2026-11-29/image-06-2160.jpg"
+      "title": "Pheasant Among Snow–laden Bamboo on Hillside, ca. 1840",
+      "credit": "Utagawa Hiroshige",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/56951",
+      "page": "https://www.metmuseum.org/art/collection/search/56951",
+      "alt": "Pheasant Among Snow–laden Bamboo on Hillside",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP121481.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP121481.jpg",
+      "local": "media/2026-11-30/image-08-2160.jpg"
     },
     {
-      "id": "unsplash:OyPc1yti6A8",
+      "id": "unsplash:f44QzL2ynzo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Two hippos resting on sandy ground",
-      "credit": "oussama laabidate",
-      "creditUrl": "https://unsplash.com/@laabidate?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/two-hippos-resting-on-sandy-ground-OyPc1yti6A8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Two hippos resting on sandy ground",
-      "thumb": "https://images.unsplash.com/photo-1758557258886-74e638677a7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1758557258886-74e638677a7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-29/design-07-2160.jpg"
+      "title": "green mountains photo during daytime",
+      "credit": "Journeys With Sean",
+      "creditUrl": "https://unsplash.com/@journeyswithsean?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-mountains-photo-during-daytime-f44QzL2ynzo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green mountains photo during daytime",
+      "thumb": "https://images.unsplash.com/photo-1513010072333-792fcc02ee7d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1513010072333-792fcc02ee7d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-09-2160.jpg"
     },
     {
-      "id": "unsplash:kjIM_O4BIy0",
+      "id": "unsplash:iB1JuJyQob4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Pastel colored sky over calm ocean water",
-      "credit": "ameenfahmy",
-      "creditUrl": "https://unsplash.com/@ameenfahmy?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/pastel-colored-sky-over-calm-ocean-water-kjIM_O4BIy0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Pastel colored sky over calm ocean water",
-      "thumb": "https://images.unsplash.com/photo-1764143458473-ffffec0bad84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1764143458473-ffffec0bad84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGRhd24lMjB3YXRlcnxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-29/design-08-2160.jpg"
-    },
-    {
-      "id": "unsplash:es74NqOIuFc",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a hippopotamus laying down on the ground",
-      "credit": "Ahmed Zalabany",
-      "creditUrl": "https://unsplash.com/@amzmahmoud?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-hippopotamus-laying-down-on-the-ground-es74NqOIuFc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a hippopotamus laying down on the ground",
-      "thumb": "https://images.unsplash.com/photo-1648848789621-c78754ba6bdf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1648848789621-c78754ba6bdf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8aGlwcG8lMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-29/design-09-2160.jpg"
-    },
-    {
-      "id": "met:343512",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Plan for a Menagerie, ca. 1783",
-      "credit": "Charles Percier",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/343512",
-      "page": "https://www.metmuseum.org/art/collection/search/343512",
-      "alt": "Plan for a Menagerie",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP230600.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP230600.jpg",
-      "local": "media/2026-11-29/image-10-2160.jpg"
+      "title": "green leaf on brown soil",
+      "credit": "Glen Carrie",
+      "creditUrl": "https://unsplash.com/@glencarrie?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-leaf-on-brown-soil-iB1JuJyQob4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green leaf on brown soil",
+      "thumb": "https://images.unsplash.com/photo-1618212624319-3cd9681707e2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1618212624319-3cd9681707e2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-11-30/design-10-2160.jpg"
     }
   ],
   "textures": [
@@ -252,106 +246,94 @@
       "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTkyODkzOXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NTkyODkzOXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:OG8L9s1bYKc",
+      "id": "unsplash:3UXxnSqliDY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A pattern of deep cracks across dry brown earth",
-      "credit": "Ramin Khatibi",
-      "creditUrl": "https://unsplash.com/@raminix?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/cracked-dry-earth-pattern-OG8L9s1bYKc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A pattern of deep cracks across dry brown earth",
-      "thumb": "https://images.unsplash.com/photo-1519806390608-acf7ef9c8d1b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1519806390608-acf7ef9c8d1b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A dark grey rock surface covered in patches of white and green lichen",
+      "credit": "Oleg",
+      "creditUrl": "https://unsplash.com/@olezhanjudi?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/rock-surface-with-white-and-green-lichen-3UXxnSqliDY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A dark grey rock surface covered in patches of white and green lichen",
+      "thumb": "https://images.unsplash.com/photo-1788086927898-423c63d6d149?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1788086927898-423c63d6d149?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:igsKbSVC5g0",
+      "id": "unsplash:Ibf--wj77FY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up view of an elephant's skin",
-      "credit": "Wolfgang Hasselmann",
-      "creditUrl": "https://unsplash.com/@wolfgang_hasselmann?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-view-of-an-elephants-skin-igsKbSVC5g0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up view of an elephant's skin",
-      "thumb": "https://images.unsplash.com/photo-1526803257217-963f236a09d2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cm91Z2glMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1526803257217-963f236a09d2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cm91Z2glMjBza2luJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a close-up of a desert",
+      "credit": "JKalina",
+      "creditUrl": "https://unsplash.com/@jkalina?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-desert-Ibf--wj77FY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close-up of a desert",
+      "thumb": "https://images.unsplash.com/photo-1657722228891-92de8b43f46d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMGVhcnRoJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYwMTUzNzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1657722228891-92de8b43f46d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMGVhcnRoJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYwMTUzNzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:0rdIAbsQtTE",
+      "id": "unsplash:qv05FvdE26k",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "brown sand",
-      "credit": "Dynamic Wang",
-      "creditUrl": "https://unsplash.com/@dynamicwang?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brown-sand-0rdIAbsQtTE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "brown sand",
-      "thumb": "https://images.unsplash.com/photo-1547574612-4d789ace2fd2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1547574612-4d789ace2fd2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwbXVkJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTU5Mjg5Mzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "plain beige cardboard or recycled paper texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-beige-cardboard-or-recycled-paper-texture-qv05FvdE26k?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain beige cardboard or recycled paper texture",
+      "thumb": "https://images.unsplash.com/photo-1616410731303-6affae095a0a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1616410731303-6affae095a0a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "hourglass",
-      "material": "polished brass",
-      "image": "media/2026-11-29/object-1.png",
-      "thumb": "media/2026-11-29/object-1-thumb.png",
+      "name": "boulder",
+      "material": "weathered mossy stone",
+      "image": "media/2026-11-30/object-1.png",
+      "thumb": "media/2026-11-30/object-1-thumb.png",
       "model": {
-        "title": "Hourglass",
+        "title": "Big Boulder",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-45347868524748a1bcdeba3b579a2e3c",
+        "url": "https://sketchfab.com/3d-models/none-d25c7784bc68468d88add544db970e3f",
         "licence": "CC Attribution",
-        "creator": "noitamina_",
-        "creatorUrl": "https://sketchfab.com/noitamina_"
+        "creator": "3dhdscan",
+        "creatorUrl": "https://sketchfab.com/3dhdscan"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-29/object-1-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Rock Pitted Mossy",
+        "url": "https://polyhaven.com/a/rock_pitted_mossy"
       }
     },
     {
-      "name": "water tap",
-      "material": "weathered brass",
-      "image": "media/2026-11-29/object-2.png",
-      "thumb": "media/2026-11-29/object-2-thumb.png",
+      "name": "flowerpot",
+      "material": "worn terracotta",
+      "image": "media/2026-11-30/object-2.png",
+      "thumb": "media/2026-11-30/object-2-thumb.png",
       "model": {
-        "title": "Faucet - Exercise",
+        "title": "Terracotta pot",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-69de7b6bd3004eba8c6aa41d37858d86",
+        "url": "https://sketchfab.com/3d-models/none-2bcf7aab467e490e9095257a2107a751",
         "licence": "CC Attribution",
-        "creator": "Christian Rankers/Costa92",
-        "creatorUrl": "https://sketchfab.com/costa92"
+        "creator": "Sousinho",
+        "creatorUrl": "https://sketchfab.com/sousinho"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-29/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "park gate",
-      "material": "wrought iron",
-      "image": "media/2026-11-29/object-3.png",
-      "thumb": "media/2026-11-29/object-3-thumb.png",
+      "name": "magnifying glass",
+      "material": "aged polished brass",
+      "image": "media/2026-11-30/object-3.png",
+      "thumb": "media/2026-11-30/object-3-thumb.png",
       "model": {
-        "title": "Big Iron Gate",
+        "title": "Antique Magnifying Glass",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-1efbd2e8c48a4a22a812e2eb6d0362da",
+        "url": "https://sketchfab.com/3d-models/none-e784777535734978aa5c55c15f050326",
         "licence": "CC Attribution",
-        "creator": "Shivang Jindal",
-        "creatorUrl": "https://sketchfab.com/shivangjin03"
+        "creator": "dayuchuu",
+        "creatorUrl": "https://sketchfab.com/dayuchuu"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-29/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

@@ -1,0 +1,5 @@
+/* Blackout by Tyler Finck (The League of Moveable Type), SIL Open Font License 1.1, licence in blackout.zip. Text face from Google Fonts. */
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime&display=swap");
+@font-face { font-family: "Blackout"; src: url("blackout/Blackout-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Blackout Two AM"; src: url("blackout/BlackoutTwoAM-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Blackout Sunrise"; src: url("blackout/BlackoutSunrise-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }

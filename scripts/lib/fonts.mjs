@@ -45,6 +45,7 @@ export const FONT_PAIRS = [
   { id: "jacquard", display: "Jacquard 24", text: "Barlow" },
   { id: "doto", display: "Doto", text: "Outfit" },
   { id: "handjet", display: "Handjet", text: "IBM Plex Serif" },
+  { id: "orbitron", display: "Orbitron", text: "Share Tech Mono" },   // from The League of Moveable Type; Google hosts it
 
   // Libre faces from independent foundries (SIL Open Font License), hosted on the site in
   // site/fonts/libre. The headline face isn't in Figma, so the brief offers it as a download;
@@ -78,6 +79,18 @@ export const FONT_PAIRS = [
     libre: { foundry: "Collletttivo", designer: "Jules Durand", url: "https://www.collletttivo.it/typefaces/sinistre" } },
   { id: "sprat", display: "Sprat", text: "Epilogue",
     libre: { foundry: "Collletttivo", designer: "Ethan Nakache", url: "https://www.collletttivo.it/typefaces/sprat" } },
+  // Added 30 Nov 2026: The League of Moveable Type (SIL OFL), Tunera Type Foundry (SIL OFL), Bye Bye Binary (CUTE:
+  // credit, share the complete files, donation scale; the download zip is the whole package).
+  { id: "blackout", display: "Blackout", text: "Courier Prime",
+    libre: { foundry: "The League of Moveable Type", designer: "Tyler Finck", url: "https://www.theleagueofmoveabletype.com/blackout" } },
+  { id: "chunk", display: "Chunk Five", text: "Nunito Sans",
+    libre: { foundry: "The League of Moveable Type", designer: "Meredith Mandel", url: "https://www.theleagueofmoveabletype.com/chunk" } },
+  { id: "the-neue-black", display: "The Neue Black", text: "Crimson Text",
+    libre: { foundry: "The League of Moveable Type", designer: "Tre Seals and Micah Rich", url: "https://www.theleagueofmoveabletype.com/the-neue-black" } },
+  { id: "nyght-serif", display: "Nyght Serif", text: "Archivo Narrow",
+    libre: { foundry: "Tunera Type Foundry", designer: "Maksym Kobuzan", url: "https://www.tunera.xyz/" } },
+  { id: "tremplin", display: "Tremplin", text: "Commissioner",
+    libre: { foundry: "Bye Bye Binary", designer: "Benjamin Dott", url: "https://www.tunera.xyz/" } },
 ];
 
 // No typeface may appear in two briefs within this many days.

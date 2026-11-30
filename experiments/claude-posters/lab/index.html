@@ -19,6 +19,11 @@
 <link rel="stylesheet" href="/site/fonts/libre/ronzino.css">
 <link rel="stylesheet" href="/site/fonts/libre/sinistre.css">
 <link rel="stylesheet" href="/site/fonts/libre/sprat.css">
+<link rel="stylesheet" href="/site/fonts/libre/blackout.css">
+<link rel="stylesheet" href="/site/fonts/libre/chunk.css">
+<link rel="stylesheet" href="/site/fonts/libre/the-neue-black.css">
+<link rel="stylesheet" href="/site/fonts/libre/nyght-serif.css">
+<link rel="stylesheet" href="/site/fonts/libre/tremplin.css">
 <script>
 // Static text faces from fontsource, one face per weight.
 const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Franklin': ['libre-franklin', [100,200,300,400,500,600,700,800,900]],
@@ -37,7 +42,10 @@ const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Frank
   'EB Garamond': ['eb-garamond', [400,500,600,700,800]], 'Inconsolata': ['inconsolata', [200,300,400,500,600,700,800,900]],
   'Be Vietnam Pro': ['be-vietnam-pro', [100,200,300,400,500,600,700,800,900]], 'Cardo': ['cardo', [400,700]],
   'Red Hat Text': ['red-hat-text', [300,400,500,600,700]], 'Libre Caslon Text': ['libre-caslon-text', [400,700]],
-  'Spline Sans Mono': ['spline-sans-mono', [300,400,500,600,700]], 'Epilogue': ['epilogue', [100,200,300,400,500,600,700,800,900]] };
+  'Spline Sans Mono': ['spline-sans-mono', [300,400,500,600,700]], 'Epilogue': ['epilogue', [100,200,300,400,500,600,700,800,900]],
+  'Courier Prime': ['courier-prime', [400,700]], 'Nunito Sans': ['nunito-sans', [200,300,400,500,600,700,800,900]], 'Crimson Text': ['crimson-text', [400,600,700]],
+  'Archivo Narrow': ['archivo-narrow', [400,500,600,700]], 'Commissioner': ['commissioner', [100,200,300,400,500,600,700,800,900]],
+  'Share Tech Mono': ['share-tech-mono', [400]], 'Orbitron': ['orbitron', [400,500,600,700,800,900]] };
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;

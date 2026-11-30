@@ -1,0 +1,12 @@
+/* Nyght Serif by Maksym Kobuzan (Tunera Type Foundry), SIL Open Font License 1.1, licence in nyght-serif.zip. Text face from Google Fonts. */
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Narrow&display=swap");
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-300.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-Italic-300.woff2") format("woff2"); font-weight: 300; font-style: italic; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-Italic-400.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-Italic-500.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-Italic-700.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-900.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: block; }
+@font-face { font-family: "Nyght Serif"; src: url("nyght-serif/NyghtSerif-Italic-900.woff2") format("woff2"); font-weight: 900; font-style: italic; font-display: block; }

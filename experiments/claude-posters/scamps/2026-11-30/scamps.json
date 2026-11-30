@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-30",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "very low worm's-eye view from inside the soil looking up, slight fish-eye at the edges",
+      "headlineZone": "top",
+      "highlightElement": "a single small earthworm curled in the foreground soil",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with tiny breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Worm's-eye view from within a cutaway of dark soil looking upward: several fat earthworms wind through layered soil strata drawn with thin hatched lines, crumbs and pebbles, tunnels converging toward a meadow surface far above, tufts of grass blades hatched in short strokes, a mossy standing stone on Leith Hill, Surrey, rising at the centre with strong low-angle perspective and slight fish-eye curvature. Palette only deep violet-black #25163B, violet #8D2EEE, pale lavender #E9DFFE, grey #736F7C, black and white with tints and shades. The top 25% of the image is plain flat pale lavender sky with no detail or line work, for the headline. No people. The earthworm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "high angle looking straight down on a lone stone in a field",
+      "headlineZone": "bottom",
+      "highlightElement": "a small measuring peg with a tip, set beside the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, even fine black contour with small pen-lift breaks, one cel-shadow tone, stepped tonal bands, risograph print feel, paper grain. Very high bird's-eye view down on a heathland clearing on Leith Hill in Surrey: a flat-topped grey stone sits at the centre of a violet-tinted meadow, short hatched grass blades radiating around it, soil mounds of worm casts speckled around the base, a hard long black-violet shadow cast across the grass. A tiny figure far away at the edge, a elderly Victorian-dressed bearded man in a dark coat and wide hat, seen from behind and small, with a walking stick, face not visible, kneeling to examine the ground, five fingers correct on his hands. Palette only #8D2EEE, #E9DFFE, #736F7C, #25163B, black and white plus tints and shades. The bottom 25% of the image is plain flat deep #25163B with no detail, for the headline. The measuring peg tip is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "one-point interior perspective of a Victorian study at dusk",
+      "headlineZone": "top",
+      "highlightElement": "a small glass jar of soil with a worm on the desk",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour, one cel-shadow tone per surface, hard-edged window light shapes, risograph print feel, paper grain. One-point perspective down the length of a Victorian study: panelled walls, floorboards drawn with thin lines converging to a tall window, a long desk with flowerpots of soil, notebooks and a magnifying lens, a shelf of jars. Hard-edged pools of pale lavender light fall across the floorboards. A seated older man with white beard, heavy brow and dark coat is seen in profile from a distance at the desk, face drawn with dot eye and a single nose line, absorbed in watching a pot; a younger woman in a long grey dress with hair in a bun stands beside him, seen from behind; correct anatomy, five fingers, natural knuckles, full-length thumbs. Palette only #8D2EEE, #E9DFFE, #736F7C, #25163B, black and white plus tints and shades. The top 22% is plain flat dark violet ceiling colour with no detail, for the headline. The jar of soil with a worm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "lone object in a big sky: wide low shot of the stone on a hilltop under huge clouds",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a tiny tuft of new grass growing on the top of the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine black worn contour lines, one cel-shadow tone, stepped banded sky, thin hatched grass blades, risograph print feel, paper grain. A wide low-horizon view of a lone mossy standing stone on a gentle Leith Hill ridge in Surrey, small against an enormous sky of stepped bands of lavender and violet with big simple cloud shapes. The stone is half-sunk in the turf, with hatched grass and little worm cast mounds around, a hard shadow shape stretching across the hill. In the far distance two tiny walkers seen from behind, a tall woman in a headscarf and a boy with a rucksack, faces not visible, correct hands with five fingers. Palette only #8D2EEE, #E9DFFE, #736F7C, #25163B, black and white plus tints and shades. The top 20% and bottom 20% of the image are plain flat colour (pale lavender above, deep #25163B below) with no detail, for headlines. The tuft of grass on the stone is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    }
+  ]
+}

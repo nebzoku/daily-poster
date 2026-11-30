@@ -11,6 +11,14 @@
 <link rel="stylesheet" href="/site/fonts/libre/necto-mono.css">
 <link rel="stylesheet" href="/site/fonts/libre/ortica.css">
 <link rel="stylesheet" href="/site/fonts/libre/ribes.css">
+<link rel="stylesheet" href="/site/fonts/libre/apfel-grotezk.css">
+<link rel="stylesheet" href="/site/fonts/libre/aujournuit.css">
+<link rel="stylesheet" href="/site/fonts/libre/coconat.css">
+<link rel="stylesheet" href="/site/fonts/libre/halibut.css">
+<link rel="stylesheet" href="/site/fonts/libre/mazius-display.css">
+<link rel="stylesheet" href="/site/fonts/libre/ronzino.css">
+<link rel="stylesheet" href="/site/fonts/libre/sinistre.css">
+<link rel="stylesheet" href="/site/fonts/libre/sprat.css">
 <script>
 // Static text faces from fontsource, one face per weight.
 const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Franklin': ['libre-franklin', [100,200,300,400,500,600,700,800,900]],
@@ -25,7 +33,11 @@ const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Frank
   'Host Grotesk': ['host-grotesk', [300,400,500,600,700,800]], 'Gelasio': ['gelasio', [400,500,600,700]],
   'Jacquard 24': ['jacquard-24', [400]], 'Barlow': ['barlow', [100,200,300,400,500,600,700,800,900]],
   'Doto': ['doto', [100,200,300,400,500,600,700,800,900]], 'Outfit': ['outfit', [100,200,300,400,500,600,700,800,900]],
-  'Handjet': ['handjet', [100,200,300,400,500,600,700,800,900]], 'IBM Plex Serif': ['ibm-plex-serif', [100,200,300,400,500,600,700]] };
+  'Handjet': ['handjet', [100,200,300,400,500,600,700,800,900]], 'IBM Plex Serif': ['ibm-plex-serif', [100,200,300,400,500,600,700]],
+  'EB Garamond': ['eb-garamond', [400,500,600,700,800]], 'Inconsolata': ['inconsolata', [200,300,400,500,600,700,800,900]],
+  'Be Vietnam Pro': ['be-vietnam-pro', [100,200,300,400,500,600,700,800,900]], 'Cardo': ['cardo', [400,700]],
+  'Red Hat Text': ['red-hat-text', [300,400,500,600,700]], 'Libre Caslon Text': ['libre-caslon-text', [400,700]],
+  'Spline Sans Mono': ['spline-sans-mono', [300,400,500,600,700]], 'Epilogue': ['epilogue', [100,200,300,400,500,600,700,800,900]] };
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;

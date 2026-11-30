@@ -61,6 +61,23 @@ export const FONT_PAIRS = [
     libre: { foundry: "Collletttivo", designer: "Benedetta Bovani", url: "https://www.collletttivo.it/typefaces/ortica" } },
   { id: "ribes", display: "Ribes", text: "Fragment Mono",
     libre: { foundry: "Collletttivo", designer: "Luigi Gorlero", url: "https://www.collletttivo.it/typefaces/ribes" } },
+  // Added 30 Nov 2026 (Ben downloaded them from Collletttivo, all SIL OFL).
+  { id: "apfel-grotezk", display: "Apfel Grotezk", text: "EB Garamond",
+    libre: { foundry: "Collletttivo", designer: "Luigi Gorlero", url: "https://www.collletttivo.it/typefaces/apfel-grotezk" } },
+  { id: "aujournuit", display: "Aujournuit", text: "Inconsolata",
+    libre: { foundry: "Collletttivo", designer: "Teo Gaudet", url: "https://www.collletttivo.it/typefaces/aujournuit" } },
+  { id: "coconat", display: "Coconat", text: "Be Vietnam Pro",
+    libre: { foundry: "Collletttivo", designer: "Sara Lavazza", url: "https://www.collletttivo.it/typefaces/coconat" } },
+  { id: "halibut", display: "Halibut", text: "Cardo",
+    libre: { foundry: "Collletttivo", designer: "Matteo Maggi", url: "https://www.collletttivo.it/typefaces/halibut" } },
+  { id: "mazius-display", display: "Mazius Display", text: "Red Hat Text",
+    libre: { foundry: "Collletttivo", designer: "Alberto Casagrande", url: "https://www.collletttivo.it/typefaces/mazius-display" } },
+  { id: "ronzino", display: "Ronzino", text: "Libre Caslon Text",
+    libre: { foundry: "Collletttivo", designer: "Luigi Gorlero and Nunzio Mazzaferro", url: "https://www.collletttivo.it/typefaces/ronzino" } },
+  { id: "sinistre", display: "Sinistre", text: "Spline Sans Mono",
+    libre: { foundry: "Collletttivo", designer: "Jules Durand", url: "https://www.collletttivo.it/typefaces/sinistre" } },
+  { id: "sprat", display: "Sprat", text: "Epilogue",
+    libre: { foundry: "Collletttivo", designer: "Ethan Nakache", url: "https://www.collletttivo.it/typefaces/sprat" } },
 ];
 
 // No typeface may appear in two briefs within this many days.

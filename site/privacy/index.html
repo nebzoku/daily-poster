@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Daily Poster</title>
+<meta name="description" content="How Daily Poster handles data, including the Daily Poster Moodboard app's read-only Pinterest access.">
+<link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
+<style>
+  :root { --bg: #f6f5f2; --ink: #1b1b1b; --muted: #5c5c5c; --rule: #d9d6cf; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121214; --ink: #ecebe7; --muted: #a3a29e; --rule: #2e2e33; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 80px; }
+  a { color: inherit; }
+  .brand { font: 500 14px/1 system-ui, sans-serif; letter-spacing: 0.02em; text-decoration: none; }
+  h1 { font: 500 40px/1.1 system-ui, sans-serif; letter-spacing: -0.02em; margin: 40px 0 8px; }
+  h2 { font: 500 19px/1.3 system-ui, sans-serif; margin: 36px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  .meta { color: var(--muted); font: 14px/1.4 system-ui, sans-serif; margin-bottom: 32px; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 40px 0; }
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="../">Daily Poster</a>
+  <h1>Privacy</h1>
+  <p class="meta">Last updated 30 November 2026</p>
+
+  <p>Daily Poster (dailyposter.design) is a personal project by Ben Harwood. It publishes a daily poster design brief and an archive of posters. This page explains what data it handles.</p>
+
+  <h2>The website</h2>
+  <p>The site has no accounts, no sign-up, no advertising and no analytics or tracking. It does not set cookies. It remembers one thing in your own browser's local storage: whether you have already seen the introduction panel, so it isn't shown to you again. That stays on your device and is never sent anywhere.</p>
+  <p>Fonts are loaded from Google Fonts, which receives the usual technical request information (such as your IP address) when your browser fetches them. The site is hosted on GitHub Pages, which keeps standard server logs.</p>
+
+  <h2>Daily Poster Moodboard (Pinterest)</h2>
+  <p>Daily Poster Moodboard is a private tool used only by Ben Harwood, connected only to his own Pinterest account. Once a week it reads, read-only, the pins on his own design board, and uses them to write a short private note about design ideas (typography, layout, imagery, colour and motion) that informs his poster work.</p>
+  <ul>
+    <li>It never posts, edits, saves or deletes anything on Pinterest.</li>
+    <li>It does not access any other person's account, boards or data, and it is not offered to other users.</li>
+    <li>It does not publish, sell or share Pinterest images or data. Notes are written as short descriptions with links back to the original pins; the images themselves are not stored or republished.</li>
+    <li>The access token is stored as an encrypted secret and used only for this weekly read. Access can be revoked at any time from Pinterest's settings, after which the tool stops.</li>
+  </ul>
+
+  <h2>Instagram</h2>
+  <p>Daily Poster posts its own work to its Instagram account (@dailyposter.design) through Instagram's official API, and reads that account's own statistics and publicly available posts from business accounts to inform its work. It does not collect data about the people who view or follow it.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this page, or a request about data: message <a href="https://www.instagram.com/dailyposter.design/">@dailyposter.design</a> on Instagram.</p>
+  <hr>
+  <p class="meta"><a href="../">Back to today's brief</a></p>
+</main>
+</body>
+</html>

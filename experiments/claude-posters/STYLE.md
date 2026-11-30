@@ -29,6 +29,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Inspiration digest (from 30 Nov 2026)
+- Each Monday a scheduled task writes `inspiration/<year>-w<week>.md` (see `inspiration/README.md`): moves seen that
+  week on Ben's Are.na channel, Siteinspire, The Brand Identity and Brands in Motion. Before designing, read the latest
+  digest. Every morning, at least one concept borrows one named move from it (on moving days, one motion move), and the
+  concept note and `log.md` say which. It is one influence, never the whole morning: STYLE.md and Ben's feedback lead.
+
 ### Round 41 (30 Nov 2026, revised the same day): clean space, the editorial layout, and motion that moves the ground
 Ben's notes on 059 in one place, so they never need repeating. Check every item before sending.
 - **30 to 40% clean space** (first set at 50%, then Ben: "perhaps 50% is too much"). Every layout keeps roughly a third

@@ -1,0 +1,22 @@
+# Inspiration digests
+
+Every Monday a scheduled task (the "Weekly moodboard") reads the sources below, looks at the new work, and writes
+`inspiration/<YYYY>-w<NN>.md`: the MOVES worth borrowing, never copies of the work. Ben gets a private moodboard of
+the week's picks. The morning poster runs read the latest digest (STYLE.md, "Inspiration digest").
+
+These are other designers' works and this repo is public: the digests hold descriptions of moves and a link to each
+source, never the images, frames or films themselves.
+
+## Sources (edit this list to change what the agent reads)
+- Are.na channel (Ben's own picks, saved from Savee, Cosmos and anywhere else): ADD-LINK-HERE
+- Siteinspire: https://www.siteinspire.com
+- The Brand Identity: https://the-brandidentity.com
+- Brands in Motion (motion, brand films): https://www.brandsinmotion.xyz (dated index; each entry has a GIF preview)
+- Instagram @brands.in.motion (motion): to try later through the Instagram API's business discovery, from the
+  auto-poster's account, in a GitHub workflow (the cloud session can't read Instagram)
+
+## Digest format
+One heading per category, 3 to 6 moves each, one line per move, each with its source link:
+Typography · Layout and grid · Imagery and treatment · Collage and material · Colour and print · Motion (what moves,
+timing and easing, transitions, what holds still) · One wildcard. Then "Try this week": three concrete moves for the
+morning concepts, written so the poster run can act on them with the toolkit in lab/.

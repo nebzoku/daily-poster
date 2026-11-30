@@ -1,0 +1,60 @@
+// No. 059 · Concept 5 · "WORMS MOVED / THE EARTH" · Familjen Grotesk Bold, all caps, ONE TIGHT BLOCK ON THE TOP MARGIN,
+// ranged left, the first line edge to edge. Small type in Newsreader set as one editorial line-up in the clean middle
+// (furniture from the margin, subline from the column-2 line). Round 41: over half the sheet is one flat colour.
+// Story: Darwin used a stone on Leith Hill to show that worms, over the years, carry the soil up and bury what lies on it.
+// Everyday thing: a boulder half buried in a field.
+// Visual idea (buried stone + the words = what the worms did): a wide clean field of colour; at the foot of the sheet
+//   the brief's boulder, thresholded tone-on-tone and cut off by the bottom edge, already half under. The earth has
+//   moved over it. The headline is foiled; a small lime square sits on the stone's crown, the point Darwin measured.
+// Image: object-1 (the brief's 3D boulder), thresholded in two tones close to the field. No drawn worms.
+// Finish and paper: foil-colour (the pale) on smooth: the one shiny thing on a quiet sheet.
+// Moving: the foil catches the light. At rest the foil is still; then the light sweeps across the letters and back,
+//   the way a foiled sheet flashes when it's tilted in the hand.
+// Mood check: calm, confident, a little monumental; the buried stone gives it weight.
+// The same file, frame by frame, is 059-c5.motion.tpl.js (the still is its rest, t = 0).
+const SETUP = async (C) => {
+  const D = 'Familjen Grotesk', T = 'Newsreader';
+  await fonts([`700 100px "${D}"`, `400 16px "${T}"`]);
+  const stone = trim(await media('media/2026-11-30/object-1.png'));
+  seed(5951);
+  const HS = inkSafe(['WORMS MOVED', 'THE EARTH'], { font: D, weight: 700, size: 160, gap: 14, minGap: 8, word: 0.24 }, W - 2 * M, { preset: 'letterpress', wear: 0.2, spread: 0.2 });
+  const head = canvas(), R = pinBlocks(head, HS.lines, ['L', 'L'], 2, 0.1);
+  // the stone: wide, its base cut off by the bottom edge, thresholded in two tones close to the field
+  const sw = W * 1.3, sh = sw * stone.height / stone.width, sx = W / 2 - sw / 2, sy = H - sh * 0.62;
+  const sc = canvas(); sc.g.drawImage(stone, sx, sy, sw, sh);
+  const sM = lumMask(sc, 0, { soft: 0.001 }), SL = levels(sc, 0.02, 0.98);
+  const dark = inter(lumMask(SL, 0.42, { invert: true, blur: 0.8 }), sM), mid = cut(sM, dark);
+  const crown = (() => { const d = sM.getContext('2d').getImageData(0, 0, sM.width, sM.height).data, w = sM.width; for (let y = 0; y < sM.height; y++) for (let x = Math.round(W * 0.42 * K); x < Math.round(W * 0.58 * K); x++) if (d[(y * w + x) * 4 + 3] > 127) return y / K; return sy; })();
+  const t0 = { font: T, size: 16, weight: 400, lead: 1.1, color: '#fff' };
+  const sub = balance('Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.', { ...t0, minW: 200, maxW: COL * 3, lines: [4, 4], strict: true });
+  const yT = M + ROW * 3, small = canvas();
+  block(small.g, ['(Daily Poster)', '(No. 059)', '(Monday 30 November)', '(BBC News)'], M, yT, t0);
+  block(small.g, sub.lines, M + COL * 2, yT, t0);
+
+  return async (t) => {
+    seed(5951);
+    const u = smooth(0.5, 0.98, t), light = 0.5 + Math.sin(u * Math.PI) * 1.4;   // rests, then the light sweeps across and back
+    const out = canvas(), g = out.g;
+    g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+    snap('bg', out);
+    if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, sc); snap('place-stone', p); const q = canvas(); draw(q.g, out); draw(q.g, inter(SL, sM)); snap('step-thr-1', q); }
+    draw(g, tint(mid, C.stoneMid)); draw(g, tint(dark, C.stoneDark));
+    snap('step-thr-2', out);
+    g.fillStyle = C.hl; g.fillRect(W / 2 - 8, crown - 40, 16, 16);
+    snap('place-mark', out);
+    draw(g, tint(small, C.text));
+    snap('text-small', out);
+    snapLines(tint(head, C.type), R);
+    const pr = (gg, kk) => {
+      printAll(gg, C, { seed: 595, wear: 0.3 * kk, spread: Math.min(0.85, 0.4 * kk) });
+      printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 96, light, wear: HS.ink.wear * kk, spread: Math.min(0.85, HS.ink.spread * kk) });
+    };
+    inkTrials(out, pr);
+    pr(g, 1);
+    snap('printed', out);
+    stock(g, C.stock, 595);
+    snap('final', out);
+    return out;
+  };
+};
+window.POSTER = async () => (await SETUP(__CW__))(0);

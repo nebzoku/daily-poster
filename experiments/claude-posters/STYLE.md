@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 41 (30 Nov 2026): 50% clean space; keep the editorial small-type layout in the mix
+- **The 50% clean space rule** (Ben, 30 Nov, on the revised 059: 2C and 1A liked, "but they aren't our strongest"):
+  every layout keeps about half the sheet clean. Clean space can be flat colour (light or dark), a pattern or texture
+  at low contrast (a tint on a tint), or one very large piece of type. It stops layouts getting busy. Check it on the
+  overview before sending: if the image, texture and type together cover most of the sheet at full contrast (059's
+  full-bleed worms behind the stacked words), calm half of it: lower the texture's contrast, crop the image into half
+  the sheet, or let the type or a flat field own the other half.
+- **Every classic and moving day includes the editorial small-type layout** (Ben, 30 Nov: these have been among the
+  best performers on likes, and they keep the classic and moving days varied). The headline set smaller, sometimes at a
+  mix of sizes, with more type on the sheet: all three brief headlines (ours strongest, the others ghosted or smaller),
+  or all three sublines set as a column of text, stepping across the grid (Round 7, 049's A whisper through brick,
+  054's The forest remembers its giant). It reads like an editorial page. At least one of the morning's three concepts
+  on day 1 (classic) and day 3 (moving) is in this layout; it still obeys the 50% clean space rule.
+
 ### Round 40 (30 Nov 2026): no drawn creatures; the type leads, not a template
 - **Never draw the subject in code** (Ben on 059: "the worm is unsightly"). A creature or object built from code shapes
   (a tube with ring lines and a saddle) looks crude next to photos and prints. Show the subject from a real image (the

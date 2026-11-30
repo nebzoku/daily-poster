@@ -136,5 +136,149 @@
    "type": "#25163B",
    "text": "#25163B"
   }
+ },
+ "c4": {
+  "a": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#B5E643",
+   "bg": "#25163B",
+   "boxBg": "#1F1233",
+   "tones": [
+    "#180D29",
+    "#661FAF",
+    "#B999F3",
+    "#E9DFFE"
+   ],
+   "type": "#E9DFFE",
+   "ghost": "#736F7C",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "boxBg": "#CDC4E0",
+   "tones": [
+    "#25163B",
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "type": "#25163B",
+   "ghost": "#ABA4BB",
+   "text": "#25163B"
+  },
+  "c": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#B5E643",
+   "bg": "#8D2EEE",
+   "boxBg": "#661FAF",
+   "tones": [
+    "#180D29",
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "type": "#E9DFFE",
+   "ghost": "#B999F3",
+   "text": "#E9DFFE"
+  }
+ },
+ "c5": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#B5E643",
+   "bg": "#8D2EEE",
+   "stoneMid": "#7B27D2",
+   "stoneDark": "#661FAF",
+   "type": "#25163B",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#B5E643",
+   "bg": "#25163B",
+   "stoneMid": "#1F1233",
+   "stoneDark": "#180D29",
+   "type": "#B999F3",
+   "text": "#E9DFFE"
+  },
+  "c": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "stoneMid": "#DBCDF8",
+   "stoneDark": "#CDC4E0",
+   "type": "#8D2EEE",
+   "text": "#25163B"
+  }
+ },
+ "c6": {
+  "a": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#B5E643",
+   "bg": "#25163B",
+   "ground": "#1F1233",
+   "lens": [
+    "#180D29",
+    "#736F7C",
+    "#B999F3",
+    "#F0E9FE"
+   ],
+   "worm": [
+    "#180D29",
+    "#8D2EEE",
+    "#F0E9FE"
+   ],
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#B5E643",
+   "bg": "#8D2EEE",
+   "ground": "#7B27D2",
+   "lens": [
+    "#180D29",
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "worm": [
+    "#180D29",
+    "#661FAF",
+    "#F7F3FF"
+   ],
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "ground": "#DBCDF8",
+   "lens": [
+    "#25163B",
+    "#661FAF",
+    "#B999F3",
+    "#F7F3FF"
+   ],
+   "worm": [
+    "#25163B",
+    "#8D2EEE",
+    "#F0E9FE"
+   ],
+   "type": "#25163B",
+   "text": "#25163B"
+  }
  }
 }

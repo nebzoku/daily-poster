@@ -39,6 +39,8 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    texture, one subtle change in the type carrying the story). That style can carry real handwriting over the top
    from the day's scans (`site/media/<date>/hand-*.jpg`, see STYLE.md Round 24).
    Give each concept a different print process (`printHead`) and paper stock (`stock`), different from yesterday.
+   Keep about 50% of every sheet clean (flat colour, low-contrast texture or one huge piece of type), and on classic and
+   moving days make one concept the editorial small-type layout (all three headlines or sublines; STYLE.md Round 41).
 3c. **The fourth, combined concept** (Ben, 26 Nov 2026): every morning, as well as the three, a fourth concept
    (`concepts/<issue>-c4.tpl.js`, three colourways like the others) that combines the styles: a spot illustration
    cropped from the day's scamp (`spotIn`) in a frame on a taped card, among thresholded / pixelated / masked image

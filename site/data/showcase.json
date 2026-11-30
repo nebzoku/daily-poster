@@ -7,9 +7,8 @@
     "image": "showcase/059-patience-beneath-our-feet.jpg",
     "video": "showcase/059-patience-beneath-our-feet.mp4",
     "postManually": true,
-    "previewAt": 0,
-    "previewLength": 4,
-    "preview": "showcase/059-patience-beneath-our-feet-preview.mp4"
+    "preview": "showcase/059-patience-beneath-our-feet-preview.mp4",
+    "loops": 3
   },
   {
     "issue": 59,
@@ -19,9 +18,8 @@
     "image": "showcase/059-worms-moved-the-earth.jpg",
     "video": "showcase/059-worms-moved-the-earth.mp4",
     "postManually": true,
-    "previewAt": 0,
-    "previewLength": 4,
-    "preview": "showcase/059-worms-moved-the-earth-preview.mp4"
+    "preview": "showcase/059-worms-moved-the-earth-preview.mp4",
+    "loops": 3
   },
   {
     "issue": 58,
@@ -109,8 +107,7 @@
     "video": "showcase/054-back-from-functional-extinction.mp4",
     "postManually": true,
     "preview": "showcase/054-back-from-functional-extinction-preview.mp4",
-    "previewAt": 0,
-    "previewLength": 4
+    "loops": 3
   },
   {
     "issue": 53,

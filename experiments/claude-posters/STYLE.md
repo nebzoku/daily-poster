@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 40 (30 Nov 2026): no drawn creatures; the type leads, not a template
+- **Never draw the subject in code** (Ben on 059: "the worm is unsightly"). A creature or object built from code shapes
+  (a tube with ring lines and a saddle) looks crude next to photos and prints. Show the subject from a real image (the
+  brief's photos, museum images, 3D objects, the illo refs), thresholded, toned or masked, or through its real traces
+  (the holes and casts in the soil), or inside an object (worms seen only through the magnifying glass). If there is no
+  usable image of it, lead with the brief's object instead and say so.
+- **Layouts were "clumsy and repetitive to things we have done before"** (all three on 059 were the same build: small
+  type in the top corners, an image or box below, a ground line across the sheet). Make the TYPE the dominant image and
+  let it interact with the picture, the way Ben's own grid does: words running round the four edges, rotated (Seeds
+  Wake), one line repeated in rows and cropped by the edges (The King Who Wasn't), one word per line stacked big and
+  centred (The Secret Rhythm of Talk), giant words with the object between and over them (Four Worlds). Before
+  designing, read the last five days in `log.md` and do not reuse their structure (a ground line splitting the sheet,
+  a box under the small type, type in a band over an image), not just their headline arrangement.
+
 ### Round 39 (29 Nov 2026): show the subject, and combine it with the idea
 - **When the story has an obvious subject, every concept shows it clearly** (Ben on 058, the hippo calf: "not much of
   a reference to a hippopotamus visually across any concepts"). An animal, a person, an object or a place the story

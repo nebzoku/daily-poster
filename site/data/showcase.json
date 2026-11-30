@@ -16,7 +16,11 @@
     "date": "2026-11-30",
     "title": "Worms Moved the Earth",
     "designer": "Daily Poster",
-    "image": "showcase/059-worms-moved-the-earth.jpg"
+    "image": "showcase/059-worms-moved-the-earth.jpg",
+    "video": "showcase/059-worms-moved-the-earth.mp4",
+    "postManually": true,
+    "previewAt": 0,
+    "previewLength": 4
   },
   {
     "issue": 58,

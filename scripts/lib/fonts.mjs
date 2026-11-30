@@ -39,6 +39,12 @@ export const FONT_PAIRS = [
   { id: "antonio", display: "Antonio", text: "PT Serif" },
   { id: "league-gothic", display: "League Gothic", text: "Sometype Mono" },
   { id: "poiret", display: "Poiret One", text: "Figtree" },
+  // Added 30 Nov 2026 (Ben: more typefaces in the mix): newer Google display faces.
+  { id: "funnel", display: "Funnel Display", text: "Funnel Sans" },
+  { id: "host-grotesk", display: "Host Grotesk", text: "Gelasio" },
+  { id: "jacquard", display: "Jacquard 24", text: "Barlow" },
+  { id: "doto", display: "Doto", text: "Outfit" },
+  { id: "handjet", display: "Handjet", text: "IBM Plex Serif" },
 
   // Libre faces from independent foundries (SIL Open Font License), hosted on the site in
   // site/fonts/libre. The headline face isn't in Figma, so the brief offers it as a download;

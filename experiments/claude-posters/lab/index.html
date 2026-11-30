@@ -20,7 +20,12 @@ const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Frank
   'Anybody': ['anybody', [100,200,300,400,500,600,700,800,900]], 'Azeret Mono': ['azeret-mono', [100,200,300,400,500,600,700,800,900]],
   'Alfa Slab One': ['alfa-slab-one', [400]], 'Sora': ['sora', [100,200,300,400,500,600,700,800]],
   'Libre Baskerville': ['libre-baskerville', [400,500,600,700]], 'Fragment Mono': ['fragment-mono', [400]],
-  'Familjen Grotesk': ['familjen-grotesk', [400,500,600,700]], 'Newsreader': ['newsreader', [200,300,400,500,600,700,800]] };
+  'Familjen Grotesk': ['familjen-grotesk', [400,500,600,700]], 'Newsreader': ['newsreader', [200,300,400,500,600,700,800]],
+  'Funnel Display': ['funnel-display', [300,400,500,600,700,800]], 'Funnel Sans': ['funnel-sans', [300,400,500,600,700,800]],
+  'Host Grotesk': ['host-grotesk', [300,400,500,600,700,800]], 'Gelasio': ['gelasio', [400,500,600,700]],
+  'Jacquard 24': ['jacquard-24', [400]], 'Barlow': ['barlow', [100,200,300,400,500,600,700,800,900]],
+  'Doto': ['doto', [100,200,300,400,500,600,700,800,900]], 'Outfit': ['outfit', [100,200,300,400,500,600,700,800,900]],
+  'Handjet': ['handjet', [100,200,300,400,500,600,700,800,900]], 'IBM Plex Serif': ['ibm-plex-serif', [100,200,300,400,500,600,700]] };
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;

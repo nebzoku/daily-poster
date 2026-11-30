@@ -1,0 +1,67 @@
+name: Pinterest moodboard
+
+# Ben's Pinterest board for the weekly moodboard (experiments/claude-posters/inspiration/README.md).
+#   Weekly (Mondays, before the Weekly moodboard at 05:47 London): reads the newest pins on his "design" board through
+#   the Pinterest API (the "Daily Poster Moodboard" app, read-only) and saves the moves in words to
+#   experiments/claude-posters/inspiration/pinterest/<week>.md. No images are committed.
+#   Connect (once, by hand): Run workflow with the code from Pinterest's approval page in "code"; the refresh token is
+#   saved straight to the repo's secrets and never shown.
+# Needs secrets: PINTEREST_APP_ID, PINTEREST_APP_SECRET, GH_SECRETS_TOKEN (a fine-grained token that may write this
+# repo's secrets: Pinterest renews the refresh token on every use, so each run saves the new one), ANTHROPIC_API_KEY.
+on:
+  schedule:
+    - cron: "41 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Connect: the code from the address Pinterest sends you back to (or the whole address). Empty = a normal weekly run."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inspiration-pinterest
+  cancel-in-progress: false
+
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Connect, or read the board
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOKEN_OUT: ${{ runner.temp }}/pinterest-token
+          CODE: ${{ github.event.inputs.code }}
+        run: |
+          if [ -n "$CODE" ]; then echo "::add-mask::$CODE"; node scripts/inspiration-pinterest.mjs connect "$CODE"
+          else node scripts/inspiration-pinterest.mjs; fi
+      - name: Save the renewed token
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          f="${{ runner.temp }}/pinterest-token"
+          if [ -s "$f" ]; then
+            echo "::add-mask::$(cat "$f")"
+            if [ -z "$GH_TOKEN" ]; then echo "::error::GH_SECRETS_TOKEN isn't set, so the Pinterest token can't be saved."; rm -f "$f"; exit 1; fi
+            gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$f" && echo "Saved the Pinterest token."
+          fi
+          rm -f "$f"
+      - name: Save the notes
+        if: github.event.inputs.code == ''
+        run: |
+          git config user.name "daily-poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add experiments/claude-posters/inspiration/pinterest 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Pinterest notes"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

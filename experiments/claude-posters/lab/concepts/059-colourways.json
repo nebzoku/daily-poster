@@ -146,12 +146,12 @@
    "boxBg": "#1F1233",
    "tones": [
     "#180D29",
-    "#661FAF",
-    "#B999F3",
-    "#E9DFFE"
+    "#1F1233",
+    "#25163B",
+    "#661FAF"
    ],
    "type": "#E9DFFE",
-   "ghost": "#736F7C",
+   "ghost": "#8D2EEE",
    "text": "#E9DFFE"
   },
   "b": {
@@ -161,13 +161,13 @@
    "bg": "#E9DFFE",
    "boxBg": "#CDC4E0",
    "tones": [
-    "#25163B",
-    "#661FAF",
-    "#B999F3",
-    "#F7F3FF"
+    "#ABA4BB",
+    "#CDC4E0",
+    "#DBCDF8",
+    "#F0E9FE"
    ],
    "type": "#25163B",
-   "ghost": "#ABA4BB",
+   "ghost": "#8D2EEE",
    "text": "#25163B"
   },
   "c": {
@@ -175,12 +175,12 @@
    "stock": "photocopy",
    "hl": "#B5E643",
    "bg": "#8D2EEE",
-   "boxBg": "#661FAF",
+   "boxBg": "#25163B",
    "tones": [
     "#180D29",
-    "#661FAF",
-    "#B999F3",
-    "#F7F3FF"
+    "#1F1233",
+    "#25163B",
+    "#661FAF"
    ],
    "type": "#E9DFFE",
    "ghost": "#B999F3",

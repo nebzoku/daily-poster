@@ -1,6 +1,6 @@
-// No. 059 · Concept (moving) 5 · "WORMS MOVED / THE EARTH" · Familjen Grotesk Bold, all caps, ONE TIGHT BLOCK ON THE TOP MARGIN,
-// ranged left, the first line edge to edge. Small type in Newsreader set as one editorial line-up in the clean middle
-// (furniture from the margin, subline from the column-2 line). Round 41: over half the sheet is one flat colour.
+// No. 059 · Concept (moving) 5 · "WORMS / MOVED / THE EARTH" · Familjen Grotesk Bold, all caps, big, ONE TIGHT BLOCK OF THREE LINES
+// ON THE TOP MARGIN, ranged left, THE EARTH edge to edge (Round 41: a big clean field means a bigger headline). Small type in Newsreader set as one editorial line-up in the clean middle
+// (furniture from the margin, subline from the column-2 line). Round 41: about a third of the sheet is one flat colour.
 // Story: Darwin used a stone on Leith Hill to show that worms, over the years, carry the soil up and bury what lies on it.
 // Everyday thing: a boulder half buried in a field.
 // Visual idea (buried stone + the words = what the worms did): a wide clean field of colour; at the foot of the sheet
@@ -17,8 +17,8 @@ const SETUP = async (C) => {
   await fonts([`700 100px "${D}"`, `400 16px "${T}"`]);
   const stone = trim(await media('media/2026-11-30/object-1.png'));
   seed(5951);
-  const HS = inkSafe(['WORMS MOVED', 'THE EARTH'], { font: D, weight: 700, size: 160, gap: 14, minGap: 8, word: 0.24 }, W - 2 * M, { preset: 'letterpress', wear: 0.2, spread: 0.2 });
-  const head = canvas(), R = pinBlocks(head, HS.lines, ['L', 'L'], 2, 0.1);
+  const HS = inkSafe(['WORMS', 'MOVED', 'THE EARTH'], { font: D, weight: 700, size: 240, gap: 14, minGap: 8, word: 0.24 }, W - 2 * M, { preset: 'letterpress', wear: 0.2, spread: 0.2 });
+  const head = canvas(), R = pinBlocks(head, HS.lines, ['L', 'L', 'L'], 3, 0.08);
   // the stone: wide, its base cut off by the bottom edge, thresholded in two tones close to the field
   const sw = W * 1.3, sh = sw * stone.height / stone.width, sx = W / 2 - sw / 2, sy = H - sh * 0.62;
   const sc = canvas(); sc.g.drawImage(stone, sx, sy, sw, sh);
@@ -27,7 +27,7 @@ const SETUP = async (C) => {
   const crown = (() => { const d = sM.getContext('2d').getImageData(0, 0, sM.width, sM.height).data, w = sM.width; for (let y = 0; y < sM.height; y++) for (let x = Math.round(W * 0.42 * K); x < Math.round(W * 0.58 * K); x++) if (d[(y * w + x) * 4 + 3] > 127) return y / K; return sy; })();
   const t0 = { font: T, size: 16, weight: 400, lead: 1.1, color: '#fff' };
   const sub = balance('Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.', { ...t0, minW: 200, maxW: COL * 3, lines: [4, 4], strict: true });
-  const yT = M + ROW * 3, small = canvas();
+  const yT = M + ROW * 4, small = canvas();
   block(small.g, ['(Daily Poster)', '(No. 059)', '(Monday 30 November)', '(BBC News)'], M, yT, t0);
   block(small.g, sub.lines, M + COL * 2, yT, t0);
 

@@ -29,19 +29,30 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 41 (30 Nov 2026): 50% clean space; keep the editorial small-type layout in the mix
-- **The 50% clean space rule** (Ben, 30 Nov, on the revised 059: 2C and 1A liked, "but they aren't our strongest"):
-  every layout keeps about half the sheet clean. Clean space can be flat colour (light or dark), a pattern or texture
-  at low contrast (a tint on a tint), or one very large piece of type. It stops layouts getting busy. Check it on the
-  overview before sending: if the image, texture and type together cover most of the sheet at full contrast (059's
-  full-bleed worms behind the stacked words), calm half of it: lower the texture's contrast, crop the image into half
-  the sheet, or let the type or a flat field own the other half.
-- **Every classic and moving day includes the editorial small-type layout** (Ben, 30 Nov: these have been among the
-  best performers on likes, and they keep the classic and moving days varied). The headline set smaller, sometimes at a
-  mix of sizes, with more type on the sheet: all three brief headlines (ours strongest, the others ghosted or smaller),
-  or all three sublines set as a column of text, stepping across the grid (Round 7, 049's A whisper through brick,
-  054's The forest remembers its giant). It reads like an editorial page. At least one of the morning's three concepts
-  on day 1 (classic) and day 3 (moving) is in this layout; it still obeys the 50% clean space rule.
+### Round 41 (30 Nov 2026, revised the same day): clean space, the editorial layout, and motion that moves the ground
+Ben's notes on 059 in one place, so they never need repeating. Check every item before sending.
+- **30 to 40% clean space** (first set at 50%, then Ben: "perhaps 50% is too much"). Every layout keeps roughly a third
+  of the sheet clean: flat colour (light or dark), a pattern or texture at low contrast (tint on tint), or one very
+  large piece of type. It stops layouts getting busy (059's full-bleed worms behind the stacked words were too busy).
+  More than about 40% clean is too empty: fill it.
+- **Use the clean space for the headline.** When a layout has a big clean field (059 concept 5), go bigger with the
+  headline and run it over three lines rather than leaving a small two-line headline above an empty field.
+- **Every classic (day 1) and moving (day 3) morning includes one editorial small-type concept** (Ben: among the best
+  performers on likes, and it keeps those days varied). It puts more type on the sheet, like an editorial page, in
+  ONE of two ways, never both:
+  - **all three brief headlines**, or
+  - **all three sublines** set as text columns (with our headline as the only headline).
+  Two sets of three (three headlines AND three subline columns, 059 concept 4) is too much going on.
+- **All three headlines at ONE size.** Rule 1 (one headline size) holds in the editorial layout too: never ours big and
+  the others small. The hierarchy is colour alone: ours in the strong colour, the other two ghosted.
+- **Columns of text share one top line.** Sublines or text columns start on the same grid line (first cap heights on
+  one row line). No small stagger down the page (one text line per column looked incessant and awkward). If anything
+  steps vertically, make it purposeful: a full grid row (or more) per step, one column across per step, travelling down
+  the poster and, if it gets there, over the image.
+- **Moving days: the ground moves too** (Ben on the 2C loop: "feels a little basic"). Don't move only the type over a
+  frozen image: the background should be alive at the same time, gently distorting, drifting, rippling or re-thresholding
+  (the worms photo crawling a little as the lines slide). One clear main movement, with the image under it never dead.
+  The magnifying glass drifting over the ground (3A) was "cooler": the image itself changes as the lens moves.
 
 ### Round 40 (30 Nov 2026): no drawn creatures; the type leads, not a template
 - **Never draw the subject in code** (Ben on 059: "the worm is unsightly"). A creature or object built from code shapes

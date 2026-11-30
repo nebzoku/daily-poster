@@ -303,6 +303,11 @@
       "texture": {
         "title": "Rock Pitted Mossy",
         "url": "https://polyhaven.com/a/rock_pitted_mossy"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-11-30/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -318,7 +323,12 @@
         "creator": "Sousinho",
         "creatorUrl": "https://sketchfab.com/sousinho"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-11-30/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "magnifying glass",
@@ -333,7 +343,12 @@
         "creator": "dayuchuu",
         "creatorUrl": "https://sketchfab.com/dayuchuu"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-11-30/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

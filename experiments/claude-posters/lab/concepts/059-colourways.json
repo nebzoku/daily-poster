@@ -190,7 +190,7 @@
  "c5": {
   "a": {
    "finish": "foil-colour",
-   "stock": "smooth",
+   "stock": "rough",
    "hl": "#B5E643",
    "bg": "#8D2EEE",
    "stoneMid": "#7B27D2",
@@ -201,7 +201,7 @@
   },
   "b": {
    "finish": "foil-colour",
-   "stock": "smooth",
+   "stock": "rough",
    "hl": "#B5E643",
    "bg": "#25163B",
    "stoneMid": "#1F1233",
@@ -212,7 +212,7 @@
   },
   "c": {
    "finish": "foil-colour",
-   "stock": "smooth",
+   "stock": "rough",
    "hl": "#B5E643",
    "bg": "#E9DFFE",
    "stoneMid": "#DBCDF8",

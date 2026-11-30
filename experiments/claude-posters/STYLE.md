@@ -67,6 +67,9 @@ Ben's notes on 059 in one place, so they never need repeating. Check every item 
     roll the entire silhouette.
   - **Stepped highlights run like a boomerang:** a highlight that steps through items goes out through every one and
     back through every one (1, 2, 3, 2, 1), never jumping from the last straight back to the first.
+- **Marks beside type sit on the baseline, never the ink bottom** (Ben, 30 Nov: 059's lime square dropped below "A slow
+  proof in stone" because the p's descender set the ink box). Position squares, asterisks and labels from the line's
+  baseline (where it was placed), not from `place()`'s ink rect.
 
 ### Round 40 (30 Nov 2026): no drawn creatures; the type leads, not a template
 - **Never draw the subject in code** (Ben on 059: "the worm is unsightly"). A creature or object built from code shapes

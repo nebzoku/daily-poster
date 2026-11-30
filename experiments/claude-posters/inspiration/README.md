@@ -8,7 +8,9 @@ These are other designers' works and this repo is public: the digests hold descr
 source, never the images, frames or films themselves.
 
 ## Sources (edit this list to change what the agent reads)
-- Are.na channel (Ben's own picks, saved from Savee, Cosmos and anywhere else): ADD-LINK-HERE
+- Ben's Pinterest board (his own picks, saved from Savee, Cosmos and anywhere else): BOARD-LINK-HERE (the board's own
+  address, pinterest.com/<user>/<board>/, public; read through its feed, <board address>.rss)
+- Are.na channel (optional, if Ben starts one): ADD-LINK-HERE
 - Siteinspire: https://www.siteinspire.com
 - The Brand Identity: https://the-brandidentity.com
 - Brands in Motion (motion, brand films): https://www.brandsinmotion.xyz (dated index; each entry has a GIF preview)

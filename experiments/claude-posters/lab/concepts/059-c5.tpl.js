@@ -7,7 +7,7 @@
 //   the brief's boulder, thresholded tone-on-tone and cut off by the bottom edge, already half under. The earth has
 //   moved over it. The headline is foiled; a small lime square sits on the stone's crown, the point Darwin measured.
 // Image: object-1 (the brief's 3D boulder), thresholded in two tones close to the field. No drawn worms.
-// Finish and paper: foil-colour (the pale) on smooth: the one shiny thing on a quiet sheet.
+// Finish and paper: foil-colour on rough (Ben, 30 Nov: more texture in the paper): the one shiny thing on a toothy sheet.
 // Moving (Ben, 30 Nov: "spinning stone and reflection moving across foil"): at rest the sheet is still; then the
 //   foil's own reflection travels across the letters, subtly, the way a foiled sheet catches the light when it's
 //   tilted in the hand (no added light: Ben, 30 Nov), while the whole buried stone makes one slow turn beneath it.

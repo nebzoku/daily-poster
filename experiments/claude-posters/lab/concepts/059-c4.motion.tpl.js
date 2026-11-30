@@ -24,7 +24,7 @@ const SETUP = async (C) => {
   const TX = ['Patience beneath our feet', 'Worms moved the earth', 'A slow proof in stone'];
   const HS = inkSafe(TX, { font: D, weight: 500, size: 72, gap: 16, minGap: 8, word: 0.26 }, W - M - (M + COL * 2), { preset: 'copy', wear: 0.35, spread: 0.3 });
   const base = (q) => q.base - q.box.y, capH = (() => { const t = setOptical('H', HS.o); return t.base - t.box.y; })();
-  const L = TX.map((_, i) => { const c = canvas(), t = HS.lines[i]; const r = place(c, t, { left: M + COL * i, top: M + ROW * (1 + 2 * i) + capH - base(t) }); return { c, r }; });
+  const L = TX.map((_, i) => { const c = canvas(), t = HS.lines[i], bl = M + ROW * (1 + 2 * i) + capH; const r = place(c, t, { left: M + COL * i, top: bl - base(t) }); return { c, r, bl }; });   // bl: the baseline
   // furniture and our subline share the top margin
   const t0 = { font: T, size: 16, weight: 400, lead: 1.1, color: '#fff' };
   const sub = balance('On a Surrey hilltop, one overlooked stone still marks a great naturalist’s study of the humblest creatures.', { ...t0, minW: 200, maxW: COL * 3, lines: [4, 4], strict: true });
@@ -55,7 +55,7 @@ const SETUP = async (C) => {
     snap('step-tone-1', out);
     draw(g, tint(small, C.text)); draw(g, tint(lab, C.text));
     snap('text-small', out);
-    g.fillStyle = C.hl; g.fillRect(L[lit].r.x + L[lit].r.w + 24, L[lit].r.y + L[lit].r.h - 16, 16, 16);   // the lime square, on the lit headline's baseline
+    g.fillStyle = C.hl; g.fillRect(L[lit].r.x + L[lit].r.w + 24, L[lit].bl - 16, 16, 16);   // the lime square sits on the lit headline's baseline (not its ink bottom: the p of proof)
     snap('place-mark', out);
     snapLines(union(tint(strong, C.type), tint(ghost, C.ghost)), L.map((q) => q.r));
     const pr = (gg, kk) => {

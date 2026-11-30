@@ -29,6 +29,27 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 42 (30 Nov 2026): paper grounds, real marks, readable small type
+From Ben on the Pinterest tests (test-pin-1..3 on briefs 053, 056, 058).
+- **More posters on paper-white grounds.** Ben liked test 1 (the giant lime M on white) "particularly" for its ground:
+  "a lot of your designs could be better if they were on white or off-white backgrounds that appeared more like paper
+  stock in their colouring; this also allows for pops of colour to really stand out". So, not always a very colourful
+  poster: every morning at least one concept sits on a paper ground, with black or the palette's dark for the type and
+  ONE strong field of colour (the vivid, or the highlight) doing the work. Paper grounds: white, or an off-white that
+  looks like real stock (a warm or cool near-white, or the day's pale taken to about 85 to 95% white). This extends
+  Round 12's palette: paper whites are always allowed, like black and white. The stock() texture then reads as paper.
+- **Painted marks come from real scans, not code** (Ben on test 2's swirl: "conceptually random" and "artificial rather
+  than a real wash of paint"). `paint()` and drawn brush strokes, swirls and splatters are retired for focal marks. Use
+  real scanned marks (paint washes, dry brush, charcoal, ink, crayon) from `experiments/claude-posters/marks/` (Ben is
+  supplying scans), thresholded or tinted into the palette like any image. If there are none that fit, leave the mark
+  out. And a mark must mean something in the story, not just decorate (a spiral for a circling plane was a stretch).
+- **Small type must read, always.** On test 3 the sublines in grey boxes on photocopy stock were "very hard to read":
+  never set small type on a mid-tone box, a busy texture or a heavy print effect. It sits on the clean ground or a
+  flat, high-contrast field, and the paper and print effects stay light under it.
+- Test 3's idea (a subject crushed to a three-colour threshold so only the eye and the waterline read, the brief's
+  three sublines as text blocks mirrored top and bottom) is "thought provoking" and worth another go, with readable
+  text and the subject still recognisable (Round 39).
+
 ### Inspiration digest (from 30 Nov 2026)
 - Each Monday a scheduled task writes `inspiration/<year>-w<week>.md` (see `inspiration/README.md`): moves seen that
   week on Ben's Are.na channel, Siteinspire, The Brand Identity and Brands in Motion. Before designing, read the latest

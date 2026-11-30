@@ -86,7 +86,7 @@ for (const p of picked) {
     const type = (r.headers.get("content-type") || "image/jpeg").split(";")[0], data = Buffer.from(await r.arrayBuffer()).toString("base64");
     const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
       headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
-      body: JSON.stringify({ model: MODEL, max_tokens: 400, messages: [{ role: "user", content: [
+      body: JSON.stringify({ model: MODEL, max_tokens: 700, messages: [{ role: "user", content: [
         { type: "image", source: { type: "base64", media_type: /^image\/(jpeg|png|gif|webp)$/.test(type) ? type : "image/jpeg", data } },
         { type: "text", text: `${PROMPT}\n\nPin text: ${(p.description || p.title || "").slice(0, 400)}` }] }] }) });
     const body = await res.json(); if (!res.ok) throw new Error(body.error?.message || `Claude ${res.status}`);

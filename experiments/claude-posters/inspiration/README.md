@@ -12,8 +12,11 @@ source, never the images, frames or films themselves.
 - Siteinspire: https://www.siteinspire.com
 - The Brand Identity: https://the-brandidentity.com
 - Brands in Motion (motion, brand films): https://www.brandsinmotion.xyz (dated index; each entry has a GIF preview)
-- Instagram @brands.in.motion (motion): to try later through the Instagram API's business discovery, from the
-  auto-poster's account, in a GitHub workflow (the cloud session can't read Instagram)
+- Instagram @brands.in.motion (motion): read early each Monday by the "Instagram motion notes" workflow
+  (`.github/workflows/inspiration-ig.yml`, `scripts/inspiration-ig.mjs`) through the Instagram API's business
+  discovery, from the auto-poster's account. It looks at a strip of frames from each new film and writes the moves in
+  words to `inspiration/instagram/<year>-w<week>.md`; the moodboard folds them into the Motion section. More accounts:
+  add them to IG_ACCOUNTS in that workflow.
 
 ## Digest format
 One heading per category, 3 to 6 moves each, one line per move, each with its source link:

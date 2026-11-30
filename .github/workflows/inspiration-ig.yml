@@ -1,0 +1,49 @@
+name: Instagram motion notes
+
+# Motion inspiration for the weekly moodboard (experiments/claude-posters/inspiration/README.md): reads recent posts
+# from the Instagram accounts listed below through business discovery, looks at a strip of frames from each film and
+# saves the moves in words to experiments/claude-posters/inspiration/instagram/<week>.md. No films or frames are
+# committed. Runs early on Mondays, before the Weekly moodboard (05:47 London), or by hand.
+on:
+  schedule:
+    - cron: "53 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to look"
+        required: false
+        default: "8"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inspiration-ig
+  cancel-in-progress: false
+
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Look at the week's posts
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_ACCOUNTS: brands.in.motion
+          DAYS: ${{ github.event.inputs.days || '8' }}
+        run: node scripts/inspiration-ig.mjs
+      - name: Save the notes
+        run: |
+          git config user.name "daily-poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add experiments/claude-posters/inspiration/instagram
+          git diff --cached --quiet && exit 0
+          git commit -m "Instagram motion notes"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

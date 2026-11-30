@@ -158,6 +158,9 @@ for i, ob in enumerate(job["objects"]):
         sc = reset(); world(sc); light(sc, "key", (3.5, -3, 4), 500, 3); light(sc, "rim", (-3, 3.5, 2.5), 400, 2)
         objs = shape("rock", i)
     o = fit(objs)
+    # glTF imports (every Sketchfab model) come in with QUATERNION rotation, which ignores rotation_euler: until 30 Nov
+    # 2026 that silently froze every turntable (24 identical frames) and skipped this quarter turn on the stills
+    o.rotation_mode = "XYZ"
     o.rotation_euler.z += math.radians(ob.get("turn", 28))
     if not (ob.get("keep") and ob.get("model")):   # keep a model's own surface when Claude chose it
         material(o, ob.get("texture"))
@@ -176,9 +179,14 @@ for i, ob in enumerate(job["objects"]):
         t1 = time.time()
         sc.render.resolution_x = sc.render.resolution_y = spin.get("size", 720)
         sc.cycles.samples = spin.get("samples", 16)
-        z0, n = o.rotation_euler.z, spin.get("frames", 24)
+        # turned on a pivot at the centre (an empty, Euler rotation), so the turn can't be lost to the object's own
+        # rotation mode; the lights and camera stay put
+        pivot = bpy.data.objects.new("pivot", None); sc.collection.objects.link(pivot)
+        o.parent = pivot; o.matrix_parent_inverse = pivot.matrix_world.inverted()
+        n = spin.get("frames", 24)
         for f in range(n):
-            o.rotation_euler.z = z0 + 2 * math.pi * f / n
+            pivot.rotation_euler.z = 2 * math.pi * f / n
+            bpy.context.view_layer.update()
             sc.render.filepath = f"{spin['dir']}/{f:03d}.png"
             bpy.ops.render.render(write_still=True)
         print(f"turntable {spin['dir']} ({n} frames) in {time.time() - t1:.0f}s", flush=True)

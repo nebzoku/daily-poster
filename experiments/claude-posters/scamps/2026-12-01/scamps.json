@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-01",
+  "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Cracks in the Perfect Lock",
+      "angle": "very low worm's-eye looking up at a giant vault door",
+      "headlineZone": "top",
+      "highlightElement": "a tiny keyhole-shaped glint at the centre of the hairline crack",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Very low worm's-eye view looking up at an enormous round vault door set in a concrete wall, converging perspective, riveted rings, thin-line hatching on the concrete and brick courses. A single hairline crack zigzags up across the door face. Far below at the bottom, two tiny engineers seen from behind: an older Black woman with a grey twist-out and a heavy coat, and a young South Asian man in a turban and hi-vis vest, craning up with a torch; faces absent or minimal, five fingers, natural knuckles, full-length thumbs. The top 25% of the image is plain flat deep navy (#161B40) with no detail for the headline. Door in indigo #473CED and pale periwinkle #DDE3FF, grey #6E717E shadows, black line, white highlights. The keyhole glint is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Unbreakable, On Paper Only",
+      "angle": "very high angle looking straight down at a desk",
+      "headlineZone": "bottom",
+      "highlightElement": "a small padlock drawn on the paper blueprint",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour, one cel-shadow tone per surface, paper grain and risograph feel. Very high angle looking straight down at a big wooden desk in pale periwinkle #DDE3FF and grey #6E717E tones with thin-line wood grain. On it, a large sheet of paper with a drawn blueprint of a sturdy lock, folded corners, a pencil, a ruler, a mug, and a paper model of a lock partly folded. A middle-aged East Asian woman with short grey bob and round glasses, seen from above in profile, in an indigo #473CED cardigan, points with a pencil; beside her a young Nigerian man in a patterned navy shirt and a headwrap leans over. Faces drawn with a few simple lines, correct anatomy, five fingers, natural knuckles, full thumbs. Hard graphic shadows in #161B40. The bottom 25% of the image is plain flat dark navy with no detail for the headline. The padlock is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "A Key Without a Door",
+      "angle": "lone object in a vast empty landscape, wide and low horizon",
+      "headlineZone": "top",
+      "highlightElement": "the single key standing upright in the foreground",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour with small breaks, one cel-shadow tone per surface, stepped-band sky, thin-line hatched grass and ripples, risograph print feel with paper grain. A wide empty salt flat under a stepped-band sky going from deep navy #161B40 to indigo #473CED to pale #DDE3FF at the horizon. The top 30% is plain calm sky with no detail for the headline. In the middle distance stands a lone freestanding door frame with no door and no wall, casting a hard long shadow, seeing only more empty flat beyond it. In the foreground, a large ornate key stands upright stuck in the ground, drawn with ink line. A tiny figure far away, seen from behind, an elderly Latina woman in a long grey #6E717E shawl and sun hat, walks toward the frame; five fingers, natural anatomy. Cracked ground texture with short hatches. The key is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Cracks in the Perfect Lock",
+      "angle": "one-point interior perspective down a long server-room corridor",
+      "headlineZone": "top",
+      "highlightElement": "one small glowing padlock indicator light on a server rack at the end of the corridor",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour, one cel-shadow tone per surface, risograph print feel with paper grain. One-point interior perspective down a long symmetrical data-centre corridor, rows of tall server racks in indigo #473CED, navy #161B40 and grey #6E717E, floor tiles with thin-line grid, pools of pale #DDE3FF light from ceiling strips with hard-edged shadows. The top 25% of the image is plain flat navy ceiling with no detail for the headline. Midway along, two small figures seen from behind and in profile: a tall Middle Eastern woman in a hijab and a lab coat holding a tablet, and a stocky older white man with a moustache and a hard hat, examining a rack together; correct hands with five fingers, natural knuckles, full thumbs; faces minimal, a few lines. A thin crack runs through a wall panel at the far end. The indicator light is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    }
+  ]
+}

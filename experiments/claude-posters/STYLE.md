@@ -46,6 +46,12 @@ Ben's idea: a run of twelve festive posters across the traditional twelve days. 
   keeping its photographed shape, recoloured in turn in the day's reds, greens and pale, with a soft glow. Never
   drawn in code. Where they go is part of each concept (strung along a grid line, round the headline, through the
   image, a field behind the type), different on each concept; they never sit over small type.
+- **A festive asset on every poster as well as the lights**, from the library sourced ahead in `festive/` (see its
+  README): a 3D bauble or decoration (smooth toned into the palette, like the brief's objects), a public-domain
+  Christmas print or card from the Met (thresholded or toned, never pasted in its own colours), or a festive texture
+  (paper, tinsel, pine, frost, satin). Pick what suits the day's story, a different one on each concept, and don't
+  repeat an asset two days running (log which was used). Gold in any asset (the star, a gift ribbon) is toned into the
+  palette, never shown as gold.
 - **The style rotation keeps going** (Round 36), with the festive palette, faces and lights on top. Ben will adjust the
   styles as we see how the festive pieces work.
 - Furniture adds the day: `(Day N of 12)` (illustrated concepts get it from `illo_concept.py`), and the subline

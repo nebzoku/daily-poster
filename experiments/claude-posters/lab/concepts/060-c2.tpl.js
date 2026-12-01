@@ -1,5 +1,5 @@
 // No. 060 · Concept 2 · "Unbreakable / on paper only" · Public Sans ExtraBold sentence case (the pairing swapped round),
-// interlocked, one block on the bottom margin ranged left (the desk and plans above it).
+// interlocked, one block on the bottom margin, centred (Ben, 1 Dec: centred to match the small type running left, centre, right) (the desk and plans above it).
 // Story: the method is theoretical; the company says it is no practical threat to encrypted data today.
 // Everyday thing: plans on a desk, a pencil, a ruler, a mug: work done on paper.
 // Visual idea: blueprint + a paper model padlock = a lock that is only broken on paper. The padlock is the rose focal point.

@@ -77,16 +77,18 @@ window.POSTER = async () => {
   // and didn't line up with the labels)
   const first = bands[0], top = first.isTop;
   const fb = top ? Math.max(...blocks[0].map((r) => r.y + r.h)) + 28 : Math.min(...blocks[0].map((r) => r.y)) - 28;
+  // Ben, 1 Dec (2B looked unevenly spaced): the small type on the grid, its first cap height on a row line (C.smallRow)
+  const smallOnGrid = C.smallRow != null, fy = smallOnGrid ? M + C.smallRow * ROW : fb, anc = smallOnGrid ? 'top' : (top ? 'top' : 'bottom');
   const sm = canvas();
   const subLines = balance(C.subline, { ...t, minW: C.subMinW ?? COL * 1.8, maxW: COL * 4, lines: [C.furniture.length, C.furniture.length], strict: true }).lines;
-  const fr = block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
-  const sr = block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });
+  const fr = block(sm.g, C.furniture, M, fy, { ...t, anchor: anc });
+  const sr = block(sm.g, subLines, W - M, fy, { ...t, align: 'right', anchor: anc });
   // Ben, 1 Dec (060 2B): the brief's first subline too, so the story has its full context: a second block, the same
   // number of lines, first cap line and last baseline, centred on the poster's middle, so the three blocks read
   // left aligned, centred, right aligned as the eye moves across
   if (C.subline1) {
     const s1 = balance(C.subline1, { ...t, minW: C.subMinW ?? COL * 1.3, maxW: COL * 3, lines: [C.furniture.length, C.furniture.length], strict: true });
-    const r1 = block(sm.g, s1.lines, W / 2, fb, { ...t, align: 'center', anchor: top ? 'top' : 'bottom' });
+    const r1 = block(sm.g, s1.lines, W / 2, fy, { ...t, align: 'center', anchor: anc });
     if (r1.x - (r1.w / 2) < fr.x + fr.w + 24 || r1.x + r1.w / 2 > sr.x - 24) throw new Error('subline1 collides with its neighbours');
   }
   // Ben, 27 Nov: no flat band. A box across the zone cut the illustration off and made it less full bleed. Instead, only

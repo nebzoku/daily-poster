@@ -5,6 +5,9 @@ name: Festive assets
 # Institute of Chicago, fairy-light and festive texture photos from Unsplash, and 3D baubles and decorations rendered
 # in Blender (scripts/objects.mjs, one object at a time). Run by hand; safe to run again (it adds, never repeats).
 on:
+  push:
+    branches: [main]
+    paths: [requests/festive-assets.txt]   # edit and push this file to run it (first line: the 3D objects, comma separated)
   workflow_dispatch:
     inputs:
       objects:
@@ -46,6 +49,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
           pip install -q -r scripts/blender/requirements.txt
           mkdir -p experiments/claude-posters/festive/3d
+          [ -z "$OBJECTS" ] && OBJECTS="$(head -n1 requests/festive-assets.txt)"
           date=$(node -e "console.log(require('./site/data/latest.json').date)")
           IFS=',' read -ra LIST <<< "$OBJECTS"
           for o in "${LIST[@]}"; do

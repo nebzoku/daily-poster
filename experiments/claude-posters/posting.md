@@ -53,5 +53,5 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - From 27 Nov, one grid post a day: 055's picks (1A, 3C) together at 13:00 on 27 Nov; 056's on Sat 28 Nov: 6B illustrated Where No Road Reaches as the cover, then 7A, 2B and 3A.
 - Mon 30 Nov, 13:00: 058's picks as one carousel: 2C Born Into Warm Water as the cover, then 1C Forty Years Then One Calf, each with all four close-ups.
 - Sun 29 Nov, 13:00: 057's picks as one carousel: 1B A Millimetre at a Time as the cover, then 2C The Ground Gives Way Slowly and 3C Seen From Orbit Cities Settle, each with its close-ups.
-- Wed 2 Dec, 13:00: 060's pick, 4B Cracks in the Perfect Lock (on its own), with its four close-ups.
+- Wed 2 Dec, 13:00: 060's picks as one carousel: 4B Cracks in the Perfect Lock as the cover, then 2B Unbreakable on Paper Only, each with all four close-ups.
 - Tue 1 Dec: 059 posts nothing automatically. Ben posts 5A Worms Moved the Earth by hand as a Reel; 4A Patience Beneath Our Feet stays in the archive and is seen through its making-of reel on Wed.

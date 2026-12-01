@@ -67,6 +67,11 @@ window.POSTER = async () => {
     g.putImageData(id, 0, 0);
     snap(`step-glitch-${++step}`, out);
   }
+  // Ben, 1 Dec (4B): a 10% black over the mask rectangles behind PERFECT, to darken them on purpose (exactly the boxes)
+  for (const [i, a] of C.shade || []) {
+    const r = boxes[i]; g.save(); g.globalAlpha = a; g.fillStyle = '#000000'; g.fillRect(r.x, r.y, r.w, r.h); g.restore();
+  }
+  if ((C.shade || []).length) snap('shape-shade', out);
   // the headline: one word per line, alternating sides, the first line's cap height on the top margin, the last line's
   // ink on the bottom margin, the baselines evenly spaced between
   const HS = inkSafe(C.lines, { font: C.font, weight: 400, size: 200, gap: 150, minGap: 110, word: 0.7 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });

@@ -29,6 +29,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 45 (1 Dec 2026): no videos until the final is agreed
+- **Never make the making-of reel (or a moving version) until Ben has confirmed the final pick in so many words**
+  (Ben, 1 Dec: the 060 2B reel was made the moment he picked, but he still wanted the type changed and a new concept 4
+  then became his favourite; renders burn credits). A pick starts the archive and the close-ups only; the video waits
+  for "that's final" or similar. `extras.py` makes close-ups only unless run with `--video`.
+
 ### Round 44 (1 Dec 2026): Major Mono Display has its own rules
 Ben on 060 concept 1 ("I kind of hate it"): set in capitals it came out as the face's chunky alternate set, tightly
 tracked, and it looked nothing like the specimen. From Emre Parlak's own posters (screenshots Ben sent from

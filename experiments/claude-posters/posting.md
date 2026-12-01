@@ -42,7 +42,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 058 Born Into Warm Water, making-of reel (artboard-first) | 29 Nov | 1 Dec | Tue 1 Dec, 17:00 | |
 | 059 Patience Beneath Our Feet, making-of reel (finished-first; Ben, 30 Nov: the other pick gets the making-of, so people see both) | 30 Nov | 2 Dec | Wed 2 Dec, 17:00 | |
 | 059 Worms Moved the Earth, moving poster as a Reel (9:16, deliver/motion/059-c5-a-motion-reel.mp4; Ben, 30 Nov: 059's one grid post) | 30 Nov | 1 Dec | Tue 1 Dec, 13:00 | |
-| 060 Unbreakable on Paper Only, making-of reel | 1 Dec | 3 Dec | Thu 3 Dec, 17:00 | |
+| 060 making-of reel (waiting for Ben's final pick; Round 45) | 1 Dec | 3 Dec | Thu 3 Dec, 17:00 once confirmed | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

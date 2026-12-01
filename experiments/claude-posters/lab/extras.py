@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Instagram extras for the day's picks: python3 extras.py <issue> <pick> [<pick> ...]   e.g. python3 extras.py 053 1C 2B 3A
-Picks as Ben gives them (concept number + colourway letter), his favourite first. Run after the picks are in the archive.
+Close-ups only unless --video (Ben, 1 Dec 2026: never make the making-of reel or the moving version until he has
+confirmed the final pick in so many words). Picks as Ben gives them (concept number + colourway letter), his favourite first. Run after the picks are in the archive.
   - every pick: close-ups (site/media/ig/<poster>-zoom-2..5.jpg, the poster in quarters; the poster's own picture is
     frame 1), so it goes out as a five-frame carousel instead of a single picture
   - the first pick: the making-of reel (site/media/ig/<poster>-making-of.mp4), posted later that day as a Reel; on
@@ -13,12 +14,14 @@ The poster's name comes from concepts/<issue>-names.json, matching site/showcase
 """
 import json, os, re, subprocess, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-issue, picks = sys.argv[1], sys.argv[2:]
+args = sys.argv[1:]
+VIDEO = '--video' in args   # Ben, 1 Dec: no reel or moving version until he has confirmed the final pick (close-ups only by default)
+issue, picks = [a for a in args if a != '--video'][0], [a for a in args if a != '--video'][1:]
 IG = '../../../site/media/ig'
 names, ways = json.load(open(f'concepts/{issue}-names.json')), json.load(open(f'concepts/{issue}-colourways.json'))
 # on moving days the favourite moves: render its frames first, so the making-of reel can end with the motion
 m = re.fullmatch(r'(\d)([A-Za-z])', picks[0].strip()); fc, fx = f'c{m[1]}', m[2].lower()
-mtpl = f'concepts/{issue}-{fc}.motion.tpl.js'; moving = os.path.exists(mtpl)   # moving days (STYLE.md Round 36: day 3 of the rotation) have motion templates
+mtpl = f'concepts/{issue}-{fc}.motion.tpl.js'; moving = VIDEO and os.path.exists(mtpl)   # moving days (STYLE.md Round 36: day 3 of the rotation) have motion templates
 if moving:
     mname = f'{issue}-{fc}-{fx}-motion'
     open(f'posters/{mname}.js', 'w').write(open(mtpl).read().replace('__CW__', json.dumps(ways[fc][fx])))
@@ -28,7 +31,7 @@ for n, pk in enumerate(picks):
     stem = f'{IG}/{issue}-{names[c]}'
     poster = f'posters/{issue}-{c}-{x}.js'
     open(poster, 'w').write(open(f'concepts/{issue}-{c}.tpl.js').read().replace('__CW__', json.dumps(ways[c][x])))
-    if n == 0:   # the favourite: render with the build steps captured, then the reel
+    if n == 0 and VIDEO:   # the favourite: render with the build steps captured, then the reel
         subprocess.run(['node', 'render.mjs', poster], env={**os.environ, 'CAP': '1'}, check=True)
         # the two-week reel trial (Ben, 28 Nov 2026; instagram/reel-trial.json): some days open on the finished poster
         trial = json.load(open('../../../instagram/reel-trial.json')) if os.path.exists('../../../instagram/reel-trial.json') else {}

@@ -43,7 +43,7 @@
    "id": "met:726843",
    "source": "The Met",
    "licence": "CC0",
-   "title": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros., 1889\u201390",
+   "title": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros., 1889–90",
    "credit": "Kinney Brothers Tobacco Company",
    "creditUrl": "https://www.metmuseum.org/art/collection/search/726843",
    "page": "https://www.metmuseum.org/art/collection/search/726843",
@@ -90,6 +90,136 @@
    "src": "https://images.metmuseum.org/CRDImages/dp/original/DP875122.jpg",
    "query": "santa claus",
    "file": "museum/museum-16.jpg"
+  },
+  {
+   "id": "met:423338",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Holly: Foresight, from the series Floral Beauties and Language of Flowers (N75) for Duke brand cigarettes, 1892",
+   "credit": "American Tobacco Company",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/423338",
+   "page": "https://www.metmuseum.org/art/collection/search/423338",
+   "alt": "Holly: Foresight, from the series Floral Beauties and Language of Flowers (N75) for Duke brand cigarettes",
+   "src": "https://images.metmuseum.org/CRDImages/dp/original/DPB882852.jpg",
+   "query": "holly",
+   "file": "museum/museum-08.jpg"
+  },
+  {
+   "id": "met:392523",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "The New Parliament Pudding or John Bull's Treat, ca. 1832",
+   "credit": "Anonymous, British, 19th century",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/392523",
+   "page": "https://www.metmuseum.org/art/collection/search/392523",
+   "alt": "The New Parliament Pudding or John Bull's Treat",
+   "src": "https://images.metmuseum.org/CRDImages/dp/original/DP818355.jpg",
+   "query": "holly",
+   "file": "museum/museum-09.jpg"
+  },
+  {
+   "id": "met:788110",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Christmas Gambols, November 30, 1812",
+   "credit": "Thomas Rowlandson",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/788110",
+   "page": "https://www.metmuseum.org/art/collection/search/788110",
+   "alt": "Christmas Gambols",
+   "src": "https://images.metmuseum.org/CRDImages/dp/original/DP883796.jpg",
+   "query": "mistletoe",
+   "file": "museum/museum-10.jpg"
+  },
+  {
+   "id": "met:822569",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880), originally published 1880",
+   "credit": "Thomas Nast",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/822569",
+   "page": "https://www.metmuseum.org/art/collection/search/822569",
+   "alt": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880)",
+   "src": "https://images.metmuseum.org/CRDImages/dp/original/DP884634.jpg",
+   "query": "mistletoe",
+   "file": "museum/museum-11.jpg"
+  },
+  {
+   "id": "met:718082",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Vase, 1901",
+   "credit": "Olive Forbes Sherman",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/718082",
+   "page": "https://www.metmuseum.org/art/collection/search/718082",
+   "alt": "Vase",
+   "src": "https://images.metmuseum.org/CRDImages/ad/original/DP-14161-274.jpg",
+   "query": "mistletoe",
+   "file": "museum/museum-12.jpg"
+  },
+  {
+   "id": "met:78428",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Models of Paper Folding (Origata tehon), 1697",
+   "credit": "Japan",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/78428",
+   "page": "https://www.metmuseum.org/art/collection/search/78428",
+   "alt": "Models of Paper Folding (Origata tehon)",
+   "src": "https://images.metmuseum.org/CRDImages/as/original/DP702085.jpg",
+   "query": "wrapping paper",
+   "file": "museum/museum-13.jpg"
+  },
+  {
+   "id": "met:64922",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Blue Glass Sake Bottle (Tokkuri), late 18th–first half 19th century",
+   "credit": "Japan",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/64922",
+   "page": "https://www.metmuseum.org/art/collection/search/64922",
+   "alt": "Blue Glass Sake Bottle (Tokkuri)",
+   "src": "https://images.metmuseum.org/CRDImages/as/original/DP-43536-001.jpg",
+   "query": "wrapping paper",
+   "file": "museum/museum-14.jpg"
+  },
+  {
+   "id": "met:54965",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Incense Boxes with a Wrapping Cloth, 1808",
+   "credit": "Kubo Shunman",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/54965",
+   "page": "https://www.metmuseum.org/art/collection/search/54965",
+   "alt": "Incense Boxes with a Wrapping Cloth",
+   "src": "https://images.metmuseum.org/CRDImages/as/original/DP138301.jpg",
+   "query": "wrapping paper",
+   "file": "museum/museum-15.jpg"
+  },
+  {
+   "id": "met:55105",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Souvenirs Covered with Wrapping Cloth, probably 1816",
+   "credit": "Unidentified artist",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/55105",
+   "page": "https://www.metmuseum.org/art/collection/search/55105",
+   "alt": "Souvenirs Covered with Wrapping Cloth",
+   "src": "https://images.metmuseum.org/CRDImages/as/original/DP138409.jpg",
+   "query": "wrapping paper",
+   "file": "museum/museum-16.jpg"
+  },
+  {
+   "id": "met:54042",
+   "source": "The Met",
+   "licence": "CC0",
+   "title": "Cakes In a Box with Wrapping Cloth, 19th century",
+   "credit": "Ryūryūkyo Shinsai",
+   "creditUrl": "https://www.metmuseum.org/art/collection/search/54042",
+   "page": "https://www.metmuseum.org/art/collection/search/54042",
+   "alt": "Cakes In a Box with Wrapping Cloth",
+   "src": "https://images.metmuseum.org/CRDImages/as/original/DP138903.jpg",
+   "query": "wrapping paper",
+   "file": "museum/museum-17.jpg"
   }
  ],
  "lights": [
@@ -248,6 +378,84 @@
    "src": "https://images.unsplash.com/photo-1597004601067-5eb5ec172fb1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBqYXJ8ZW58MXx8fHwxNzk2MTIwMTUzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
    "query": "fairy lights jar",
    "file": "lights/lights-16.jpg"
+  },
+  {
+   "id": "unsplash:2WahuW8qdRo",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "white and black floral textile",
+   "credit": "Superkitina",
+   "creditUrl": "https://unsplash.com/@superkitina?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/white-and-black-floral-textile-2WahuW8qdRo?utm_source=daily_poster&utm_medium=referral",
+   "alt": "white and black floral textile",
+   "src": "https://images.unsplash.com/photo-1602536643790-98b54146fea1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTYxMjIzMjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "fairy lights bokeh",
+   "file": "lights/lights-13.jpg"
+  },
+  {
+   "id": "unsplash:J_F_003jcEQ",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "black string lights",
+   "credit": "Biel Morro",
+   "creditUrl": "https://unsplash.com/@bielmorro?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/black-string-lights-J_F_003jcEQ?utm_source=daily_poster&utm_medium=referral",
+   "alt": "black string lights",
+   "src": "https://images.unsplash.com/photo-1505771215590-c5fa0aec29b8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3RyaW5nJTIwbGlnaHRzJTIwZGFya3xlbnwxfHx8fDE3OTYxMjIzMjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "string lights dark",
+   "file": "lights/lights-14.jpg"
+  },
+  {
+   "id": "unsplash:e75PYAhhZRY",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "string lights in the street",
+   "credit": "Giorgio Trovato",
+   "creditUrl": "https://unsplash.com/@giorgiotrovato?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/string-lights-in-the-street-e75PYAhhZRY?utm_source=daily_poster&utm_medium=referral",
+   "alt": "string lights in the street",
+   "src": "https://images.unsplash.com/photo-1589830468294-765e8aba10a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8c3RyaW5nJTIwbGlnaHRzJTIwZGFya3xlbnwxfHx8fDE3OTYxMjIzMjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "string lights dark",
+   "file": "lights/lights-15.jpg"
+  },
+  {
+   "id": "unsplash:5toRIWF2GUY",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "green Christmas tree",
+   "credit": "Tessa Rampersad",
+   "creditUrl": "https://unsplash.com/@t_rampersad?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/green-christmas-tree-5toRIWF2GUY?utm_source=daily_poster&utm_medium=referral",
+   "alt": "green Christmas tree",
+   "src": "https://images.unsplash.com/photo-1543258103-a62bdc069871?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y2hyaXN0bWFzJTIwdHJlZSUyMGxpZ2h0cyUyMGJva2VofGVufDF8fHx8MTc5NjEyMjMyNHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "christmas tree lights bokeh",
+   "file": "lights/lights-16.jpg"
+  },
+  {
+   "id": "unsplash:v-wbQSs4X4w",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "a mason jar with a light bulb inside of it",
+   "credit": "Y S",
+   "creditUrl": "https://unsplash.com/@santonii?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/a-mason-jar-with-a-light-bulb-inside-of-it-v-wbQSs4X4w?utm_source=daily_poster&utm_medium=referral",
+   "alt": "a mason jar with a light bulb inside of it",
+   "src": "https://images.unsplash.com/photo-1677535540324-bc5dbf2748ec?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBqYXJ8ZW58MXx8fHwxNzk2MTIyMzI0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "fairy lights jar",
+   "file": "lights/lights-17.jpg"
+  },
+  {
+   "id": "unsplash:eoGS8SXcfCA",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "clear glass jar with string lights",
+   "credit": "Lily Banse",
+   "creditUrl": "https://unsplash.com/@lvnatikk?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/clear-glass-jar-with-string-lights-eoGS8SXcfCA?utm_source=daily_poster&utm_medium=referral",
+   "alt": "clear glass jar with string lights",
+   "src": "https://images.unsplash.com/photo-1498958745763-9497311780a4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmFpcnklMjBsaWdodHMlMjBqYXJ8ZW58MXx8fHwxNzk2MTIyMzI0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "fairy lights jar",
+   "file": "lights/lights-18.jpg"
   }
  ],
  "textures": [
@@ -380,6 +588,32 @@
    "src": "https://images.unsplash.com/photo-1656821991457-09d047e673f2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwcmliYm9ufGVufDF8fHx8MTc5NjEyMDE2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
    "query": "red ribbon",
    "file": "textures/textures-12.jpg"
+  },
+  {
+   "id": "unsplash:ZdOW9Qd8mQo",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "pink and beige textured stone surface",
+   "credit": "Wesley Tingey",
+   "creditUrl": "https://unsplash.com/@wesleyphotography?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/pink-and-beige-textured-stone-surface-ZdOW9Qd8mQo?utm_source=daily_poster&utm_medium=referral",
+   "alt": "pink and beige textured stone surface",
+   "src": "https://images.unsplash.com/photo-1554755229-ca4470e07232?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xpdHRlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTIyMzI1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "glitter texture",
+   "file": "textures/textures-11.jpg"
+  },
+  {
+   "id": "unsplash:wmyE5IBiOmo",
+   "source": "Unsplash",
+   "licence": "Unsplash License",
+   "title": "a dark blue area with a white stripe on it",
+   "credit": "Jason Leung",
+   "creditUrl": "https://unsplash.com/@ninjason?utm_source=daily_poster&utm_medium=referral",
+   "page": "https://unsplash.com/photos/a-dark-blue-area-with-a-white-stripe-on-it-wmyE5IBiOmo?utm_source=daily_poster&utm_medium=referral",
+   "alt": "a dark blue area with a white stripe on it",
+   "src": "https://images.unsplash.com/photo-1531169509526-f8f1fdaa4a67?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xpdHRlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTIyMzI1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+   "query": "glitter texture",
+   "file": "textures/textures-12.jpg"
   }
  ],
  "3d": [
@@ -438,5 +672,6 @@
    "title": "wrapped gift box",
    "source": "scripts/objects.mjs (Poly Pizza / Poly Haven / Sketchfab models, rendered in Blender)"
   }
- ]
+ ],
+ "papers": []
 }

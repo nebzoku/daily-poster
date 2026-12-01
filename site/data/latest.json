@@ -1,37 +1,37 @@
 {
-  "date": "2026-11-30",
-  "issue": 59,
-  "generatedAt": "2026-11-30T05:09:38.404Z",
+  "date": "2026-12-01",
+  "issue": 60,
+  "generatedAt": "2026-12-01T05:08:43.309Z",
   "colour": {
-    "name": "Violet",
-    "yesterday": "Magenta",
-    "tomorrow": "Indigo"
+    "name": "Indigo",
+    "yesterday": "Violet",
+    "tomorrow": "Blue"
   },
   "story": {
-    "title": "The stone that helped Darwin study earthworms",
-    "summary": "A stone hidden on Leith Hill in Surrey played a part in Charles Darwin's work on earthworms. It helped him show how these small creatures slowly reshape the soil beneath our feet.",
-    "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-11-29T11:31:19.000Z",
-    "theme": "Darwin and natural history"
+    "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+    "summary": "Anthropic has described a method that could, in theory, break the kinds of encryption designed to withstand quantum computers. The company says the finding poses no practical threat to the security of encrypted information today.",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+    "published": "2026-12-01T04:02:53.000Z",
+    "theme": "cryptography and computing"
   },
   "headlines": [
-    "Worms Moved the Earth",
-    "A Slow Proof in Stone",
-    "Patience Beneath Our Feet"
+    "Cracks in the Perfect Lock",
+    "Unbreakable, On Paper Only",
+    "A Key Without a Door"
   ],
   "sublines": [
-    "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
-    "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
-    "On a Surrey hilltop, one overlooked stone still marks a great naturalist's study of the humblest creatures."
+    "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+    "The AI company says the discovery poses no practical threat to the security of encrypted information.",
+    "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#8D2EEE",
-      "#E9DFFE",
-      "#736F7C",
-      "#25163B"
+      "#473CED",
+      "#DDE3FF",
+      "#6E717E",
+      "#161B40"
     ]
   },
   "always": [
@@ -39,56 +39,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Lime",
-    "hex": "#B5E643",
+    "name": "Rose",
+    "hex": "#F33496",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#8D2EEE",
+      "colour": "#473CED",
       "steps": [
-        "#661FAF",
-        "#7B27D2",
-        "#B999F3",
-        "#DBCDF8"
+        "#3229AE",
+        "#3D34D1",
+        "#9E9CF3",
+        "#CFCEF8"
       ]
     },
     {
-      "colour": "#E9DFFE",
+      "colour": "#DDE3FF",
       "steps": [
-        "#ABA4BB",
-        "#CDC4E0",
-        "#F0E9FE",
-        "#F7F3FF"
+        "#A2A7BC",
+        "#C2C8E1",
+        "#E8ECFF",
+        "#F2F4FF"
       ]
     },
     {
-      "colour": "#736F7C",
+      "colour": "#6E717E",
       "steps": [
-        "#535059",
-        "#64616C",
-        "#ADACB1",
-        "#D5D5D7"
+        "#4F515B",
+        "#60636E",
+        "#ABADB2",
+        "#D5D5D8"
       ]
     },
     {
-      "colour": "#25163B",
+      "colour": "#161B40",
       "steps": [
-        "#180D29",
-        "#1F1233",
-        "#98969C",
-        "#CDCCCE"
+        "#0D112C",
+        "#121637",
+        "#96979D",
+        "#CCCCCE"
       ]
     }
   ],
   "type": {
-    "id": "familjen",
-    "display": "Familjen Grotesk",
-    "text": "Newsreader",
-    "reason": "Familjen Grotesk has an inquisitive, slightly odd character that suits a quiet Victorian experiment, while Newsreader gives the factual lines the feel of a naturalist's notebook.",
-    "css": "https://fonts.googleapis.com/css2?family=Familjen+Grotesk&family=Newsreader&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Familjen+Grotesk",
-    "textUrl": "https://fonts.google.com/specimen/Newsreader"
+    "id": "major-mono",
+    "display": "Major Mono Display",
+    "text": "Public Sans",
+    "reason": "Major Mono Display's blocky, grid-built letters feel like cipher and code, while Public Sans keeps the plain facts easy to read.",
+    "css": "https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Public+Sans&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Major+Mono+Display",
+    "textUrl": "https://fonts.google.com/specimen/Public+Sans"
   },
   "grid": {
     "format": "A-size",
@@ -106,248 +106,239 @@
   },
   "images": [
     {
-      "id": "unsplash:t1IincPuUyI",
+      "id": "unsplash:DnwICAl2Gzc",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a lush green hillside covered in purple flowers",
-      "credit": "Jonny Gios",
-      "creditUrl": "https://unsplash.com/@supergios?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-lush-green-hillside-covered-in-purple-flowers-t1IincPuUyI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a lush green hillside covered in purple flowers",
-      "thumb": "https://images.unsplash.com/photo-1696418769815-da48c2ee41d6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1696418769815-da48c2ee41d6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-01-2160.jpg"
+      "title": "Glass block window with light filtering through",
+      "credit": "Aram Ramazyan",
+      "creditUrl": "https://unsplash.com/@aramazyan?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glass-block-window-with-light-filtering-through-DnwICAl2Gzc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Glass block window with light filtering through",
+      "thumb": "https://images.unsplash.com/photo-1769622350438-4ad928d29e6e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1769622350438-4ad928d29e6e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-01-2160.jpg"
     },
     {
-      "id": "met:37296",
+      "id": "met:4763",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Earthworm (Mimizu); Cricket (Kōrogi), from the Picture Book of Crawling Creatures (Ehon mushi erami), 1788",
-      "credit": "Kitagawa Utamaro",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/37296",
-      "page": "https://www.metmuseum.org/art/collection/search/37296",
-      "alt": "Earthworm (Mimizu); Cricket (Kōrogi), from the Picture Book of Crawling Creatures (Ehon mushi erami)",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP135561.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP135561.jpg",
-      "local": "media/2026-11-30/image-02-2160.jpg"
+      "title": "Latch Lock, Key, and Catch, 1700–1800",
+      "credit": "American",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4763",
+      "page": "https://www.metmuseum.org/art/collection/search/4763",
+      "alt": "Latch Lock, Key, and Catch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146145.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/146145.jpg",
+      "local": "media/2026-12-01/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:w9vJk2M8zdE",
+      "id": "unsplash:JnQm3MT4d84",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "purple flowers in tilt shift lens",
-      "credit": "Heike Trautmann",
-      "creditUrl": "https://unsplash.com/@h_trautma?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/purple-flowers-in-tilt-shift-lens-w9vJk2M8zdE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "purple flowers in tilt shift lens",
-      "thumb": "https://images.unsplash.com/photo-1631300390363-ac88850925d5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1631300390363-ac88850925d5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-03-2160.jpg"
+      "title": "a brightly lit room with a large screen in the background",
+      "credit": "ZENG YILI",
+      "creditUrl": "https://unsplash.com/@zengyili?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-brightly-lit-room-with-a-large-screen-in-the-background-JnQm3MT4d84?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a brightly lit room with a large screen in the background",
+      "thumb": "https://images.unsplash.com/photo-1703590588205-a0842ea6bc85?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1703590588205-a0842ea6bc85?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-03-2160.jpg"
     },
     {
-      "id": "unsplash:AnzEOq0DA44",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A mossy stone slab on a grassy cliff edge above the sea",
-      "credit": "Aznan Nasmi",
-      "creditUrl": "https://unsplash.com/@unfnsnhd?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/mossy-stone-slab-on-cliff-edge-AnzEOq0DA44?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A mossy stone slab on a grassy cliff edge above the sea",
-      "thumb": "https://images.unsplash.com/photo-1787737849996-50bf9817b93e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zc3klMjBzdG9uZSUyMGR1c2t8ZW58MXx8fHwxNzk2MDE1Mzc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1787737849996-50bf9817b93e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zc3klMjBzdG9uZSUyMGR1c2t8ZW58MXx8fHwxNzk2MDE1Mzc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-04-2160.jpg"
-    },
-    {
-      "id": "met:268659",
+      "id": "met:4804",
       "source": "The Met",
       "licence": "CC0",
-      "title": "[Rocky Hillside], 1850s",
-      "credit": "Victor Prevost",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/268659",
-      "page": "https://www.metmuseum.org/art/collection/search/268659",
-      "alt": "[Rocky Hillside]",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP109623.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP109623.jpg",
-      "local": "media/2026-11-30/image-05-2160.jpg"
+      "title": "Lock and Key, 1700–1730",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4804",
+      "page": "https://www.metmuseum.org/art/collection/search/4804",
+      "alt": "Lock and Key",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/56278.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/56278.jpg",
+      "local": "media/2026-12-01/image-04-2160.jpg"
     },
     {
-      "id": "unsplash:qmWWGKs-c2A",
+      "id": "unsplash:nqXrIWXt8GY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A close up of a dirt surface with small holes",
-      "credit": "Maria Kovalets",
-      "creditUrl": "https://unsplash.com/@marylooo?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-dirt-surface-with-small-holes-qmWWGKs-c2A?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A close up of a dirt surface with small holes",
-      "thumb": "https://images.unsplash.com/photo-1737044225787-ef49f031ff79?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1737044225787-ef49f031ff79?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-06-2160.jpg"
+      "title": "Blue glass facade of a modern office building with several open windows",
+      "credit": "Rod Sot",
+      "creditUrl": "https://unsplash.com/@rodsot?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-glass-office-building-facade-nqXrIWXt8GY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Blue glass facade of a modern office building with several open windows",
+      "thumb": "https://images.unsplash.com/photo-1788731696816-c6b8335c7f54?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1788731696816-c6b8335c7f54?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-05-2160.jpg"
     },
     {
-      "id": "unsplash:lOu-3eZELBE",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "selective focus photo of pink and purple petaled flowers at daytime",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/selective-focus-photo-of-pink-and-purple-petaled-flowers-at-daytime-lOu-3eZELBE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "selective focus photo of pink and purple petaled flowers at daytime",
-      "thumb": "https://images.unsplash.com/photo-1529501352693-1d430d5a6ab4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1529501352693-1d430d5a6ab4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-07-2160.jpg"
-    },
-    {
-      "id": "met:56951",
+      "id": "met:4761",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Pheasant Among Snow–laden Bamboo on Hillside, ca. 1840",
-      "credit": "Utagawa Hiroshige",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/56951",
-      "page": "https://www.metmuseum.org/art/collection/search/56951",
-      "alt": "Pheasant Among Snow–laden Bamboo on Hillside",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP121481.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP121481.jpg",
-      "local": "media/2026-11-30/image-08-2160.jpg"
+      "title": "Latch Lock, Key, and Catch, 1730–70",
+      "credit": "American",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4761",
+      "page": "https://www.metmuseum.org/art/collection/search/4761",
+      "alt": "Latch Lock, Key, and Catch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146135.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/146135.jpg",
+      "local": "media/2026-12-01/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:f44QzL2ynzo",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "green mountains photo during daytime",
-      "credit": "Journeys With Sean",
-      "creditUrl": "https://unsplash.com/@journeyswithsean?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-mountains-photo-during-daytime-f44QzL2ynzo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green mountains photo during daytime",
-      "thumb": "https://images.unsplash.com/photo-1513010072333-792fcc02ee7d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1513010072333-792fcc02ee7d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cHVycGxlJTIwaGVhdGhlciUyMGhpbGx8ZW58MXx8fHwxNzk2MDE1Mzc4fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-09-2160.jpg"
+      "id": "met:191341",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Stove plate with cipher of George II, 1736",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/191341",
+      "page": "https://www.metmuseum.org/art/collection/search/191341",
+      "alt": "Stove plate with cipher of George II",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/7792.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/7792.jpg",
+      "local": "media/2026-12-01/image-07-2160.jpg"
     },
     {
-      "id": "unsplash:iB1JuJyQob4",
+      "id": "unsplash:6AvrpIOM40s",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "green leaf on brown soil",
-      "credit": "Glen Carrie",
-      "creditUrl": "https://unsplash.com/@glencarrie?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-leaf-on-brown-soil-iB1JuJyQob4?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green leaf on brown soil",
-      "thumb": "https://images.unsplash.com/photo-1618212624319-3cd9681707e2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1618212624319-3cd9681707e2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMHNvaWwlMjBjbG9zZXVwfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-11-30/design-10-2160.jpg"
+      "title": "Abstract blue geometric shapes with layered lines",
+      "credit": "Brecht Corbeel",
+      "creditUrl": "https://unsplash.com/@brechtcorbeel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/abstract-blue-geometric-shapes-with-layered-lines-6AvrpIOM40s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Abstract blue geometric shapes with layered lines",
+      "thumb": "https://images.unsplash.com/photo-1781707437441-045f14d9f5d3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1781707437441-045f14d9f5d3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:WfwqqHXySPk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Modern glass skyscraper against a cloudy sky",
+      "credit": "Axville",
+      "creditUrl": "https://unsplash.com/@axville?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/modern-glass-skyscraper-against-a-cloudy-sky-WfwqqHXySPk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Modern glass skyscraper against a cloudy sky",
+      "thumb": "https://images.unsplash.com/photo-1774358382498-c5e637b009d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1774358382498-c5e637b009d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-09-2160.jpg"
+    },
+    {
+      "id": "met:4762",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Latch Lock, Key, and Catch, 1730–70",
+      "credit": "American",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4762",
+      "page": "https://www.metmuseum.org/art/collection/search/4762",
+      "alt": "Latch Lock, Key, and Catch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146136.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/146136.jpg",
+      "local": "media/2026-12-01/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:k4Lt0CjUnb0",
+      "id": "unsplash:kG-ZwDuQ8ME",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "white textured paper or plaster surface",
-      "credit": "João Vítor Duarte",
-      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "weathered teal concrete wall texture",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/weathered-teal-concrete-wall-texture-kG-ZwDuQ8ME?utm_source=daily_poster&utm_medium=referral",
+      "alt": "weathered teal concrete wall texture",
+      "thumb": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:3UXxnSqliDY",
+      "id": "unsplash:TnQE5X48FMA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A dark grey rock surface covered in patches of white and green lichen",
-      "credit": "Oleg",
-      "creditUrl": "https://unsplash.com/@olezhanjudi?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/rock-surface-with-white-and-green-lichen-3UXxnSqliDY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A dark grey rock surface covered in patches of white and green lichen",
-      "thumb": "https://images.unsplash.com/photo-1788086927898-423c63d6d149?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1788086927898-423c63d6d149?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A fine-grained silver metallic texture with a subtle shimmering surface",
+      "credit": "Katie Harp",
+      "creditUrl": "https://unsplash.com/@kharp?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/silver-metallic-texture-with-shimmer-TnQE5X48FMA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A fine-grained silver metallic texture with a subtle shimmering surface",
+      "thumb": "https://images.unsplash.com/photo-1656055448548-e26753307fc7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1656055448548-e26753307fc7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:Ibf--wj77FY",
+      "id": "unsplash:tRrIXmtOmL4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close-up of a desert",
-      "credit": "JKalina",
-      "creditUrl": "https://unsplash.com/@jkalina?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-desert-Ibf--wj77FY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close-up of a desert",
-      "thumb": "https://images.unsplash.com/photo-1657722228891-92de8b43f46d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMGVhcnRoJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYwMTUzNzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1657722228891-92de8b43f46d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFtcCUyMGVhcnRoJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYwMTUzNzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
+      "credit": "apryan widodo",
+      "creditUrl": "https://unsplash.com/@apryan_cahyo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brushed-metal-surface-with-light-reflection-tRrIXmtOmL4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
+      "thumb": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:qv05FvdE26k",
+      "id": "unsplash:JAkL58H0Xs0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "plain beige cardboard or recycled paper texture",
-      "credit": "Kiwihug",
-      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/plain-beige-cardboard-or-recycled-paper-texture-qv05FvdE26k?utm_source=daily_poster&utm_medium=referral",
-      "alt": "plain beige cardboard or recycled paper texture",
-      "thumb": "https://images.unsplash.com/photo-1616410731303-6affae095a0a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1616410731303-6affae095a0a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjAxNTM3OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "Crumpled white paper with a grid pattern",
+      "credit": "Juliette Jardin",
+      "creditUrl": "https://unsplash.com/@juliette23_?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/crumpled-white-paper-with-a-grid-pattern-JAkL58H0Xs0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Crumpled white paper with a grid pattern",
+      "thumb": "https://images.unsplash.com/photo-1773848801744-8479aff48b10?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JhcGglMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTAxNzIzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1773848801744-8479aff48b10?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JhcGglMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTAxNzIzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "boulder",
-      "material": "weathered mossy stone",
-      "image": "media/2026-11-30/object-1.png",
-      "thumb": "media/2026-11-30/object-1-thumb.png",
+      "name": "padlock",
+      "material": "brushed steel",
+      "image": "media/2026-12-01/object-1.png",
+      "thumb": "media/2026-12-01/object-1-thumb.png",
       "model": {
-        "title": "Big Boulder",
+        "title": "Combination Padlock",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-d25c7784bc68468d88add544db970e3f",
+        "url": "https://sketchfab.com/3d-models/none-e3933a6ed40d4e9c87a9e204d6b049f7",
         "licence": "CC Attribution",
-        "creator": "3dhdscan",
-        "creatorUrl": "https://sketchfab.com/3dhdscan"
+        "creator": "RED2000",
+        "creatorUrl": "https://sketchfab.com/RED2000"
       },
       "texture": {
-        "title": "Rock Pitted Mossy",
-        "url": "https://polyhaven.com/a/rock_pitted_mossy"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-30/object-1-spin/",
-        "ext": "webp"
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
       }
     },
     {
-      "name": "flowerpot",
-      "material": "worn terracotta",
-      "image": "media/2026-11-30/object-2.png",
-      "thumb": "media/2026-11-30/object-2-thumb.png",
+      "name": "key",
+      "material": "polished brass",
+      "image": "media/2026-12-01/object-2.png",
+      "thumb": "media/2026-12-01/object-2-thumb.png",
       "model": {
-        "title": "Terracotta pot",
+        "title": "Key",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-2bcf7aab467e490e9095257a2107a751",
+        "url": "https://sketchfab.com/3d-models/none-ad78fc71092849ca9cd2f264e14a8167",
         "licence": "CC Attribution",
-        "creator": "Sousinho",
-        "creatorUrl": "https://sketchfab.com/sousinho"
+        "creator": "Mr NISHKE",
+        "creatorUrl": "https://sketchfab.com/Sjgtrudeau15"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-30/object-2-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
       }
     },
     {
-      "name": "magnifying glass",
-      "material": "aged polished brass",
-      "image": "media/2026-11-30/object-3.png",
-      "thumb": "media/2026-11-30/object-3-thumb.png",
+      "name": "chain link",
+      "material": "rusted iron",
+      "image": "media/2026-12-01/object-3.png",
+      "thumb": "media/2026-12-01/object-3-thumb.png",
       "model": {
-        "title": "Antique Magnifying Glass",
+        "title": "Chain",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-e784777535734978aa5c55c15f050326",
+        "url": "https://sketchfab.com/3d-models/none-e028c056cd234ed981deac0da5e73167",
         "licence": "CC Attribution",
-        "creator": "dayuchuu",
-        "creatorUrl": "https://sketchfab.com/dayuchuu"
+        "creator": "Jorada",
+        "creatorUrl": "https://sketchfab.com/Jorada"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-11-30/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
       }
     }
   ]

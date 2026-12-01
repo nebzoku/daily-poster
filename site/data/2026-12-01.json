@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-01",
+  "issue": 60,
+  "generatedAt": "2026-12-01T05:08:43.309Z",
+  "colour": {
+    "name": "Indigo",
+    "yesterday": "Violet",
+    "tomorrow": "Blue"
+  },
+  "story": {
+    "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+    "summary": "Anthropic has described a method that could, in theory, break the kinds of encryption designed to withstand quantum computers. The company says the finding poses no practical threat to the security of encrypted information today.",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+    "published": "2026-12-01T04:02:53.000Z",
+    "theme": "cryptography and computing"
+  },
+  "headlines": [
+    "Cracks in the Perfect Lock",
+    "Unbreakable, On Paper Only",
+    "A Key Without a Door"
+  ],
+  "sublines": [
+    "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+    "The AI company says the discovery poses no practical threat to the security of encrypted information.",
+    "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#473CED",
+      "#DDE3FF",
+      "#6E717E",
+      "#161B40"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#473CED",
+      "steps": [
+        "#3229AE",
+        "#3D34D1",
+        "#9E9CF3",
+        "#CFCEF8"
+      ]
+    },
+    {
+      "colour": "#DDE3FF",
+      "steps": [
+        "#A2A7BC",
+        "#C2C8E1",
+        "#E8ECFF",
+        "#F2F4FF"
+      ]
+    },
+    {
+      "colour": "#6E717E",
+      "steps": [
+        "#4F515B",
+        "#60636E",
+        "#ABADB2",
+        "#D5D5D8"
+      ]
+    },
+    {
+      "colour": "#161B40",
+      "steps": [
+        "#0D112C",
+        "#121637",
+        "#96979D",
+        "#CCCCCE"
+      ]
+    }
+  ],
+  "type": {
+    "id": "major-mono",
+    "display": "Major Mono Display",
+    "text": "Public Sans",
+    "reason": "Major Mono Display's blocky, grid-built letters feel like cipher and code, while Public Sans keeps the plain facts easy to read.",
+    "css": "https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Public+Sans&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Major+Mono+Display",
+    "textUrl": "https://fonts.google.com/specimen/Public+Sans"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:DnwICAl2Gzc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Glass block window with light filtering through",
+      "credit": "Aram Ramazyan",
+      "creditUrl": "https://unsplash.com/@aramazyan?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glass-block-window-with-light-filtering-through-DnwICAl2Gzc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Glass block window with light filtering through",
+      "thumb": "https://images.unsplash.com/photo-1769622350438-4ad928d29e6e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1769622350438-4ad928d29e6e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-01-2160.jpg"
+    },
+    {
+      "id": "met:4763",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Latch Lock, Key, and Catch, 1700–1800",
+      "credit": "American",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4763",
+      "page": "https://www.metmuseum.org/art/collection/search/4763",
+      "alt": "Latch Lock, Key, and Catch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146145.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/146145.jpg",
+      "local": "media/2026-12-01/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:JnQm3MT4d84",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a brightly lit room with a large screen in the background",
+      "credit": "ZENG YILI",
+      "creditUrl": "https://unsplash.com/@zengyili?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-brightly-lit-room-with-a-large-screen-in-the-background-JnQm3MT4d84?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a brightly lit room with a large screen in the background",
+      "thumb": "https://images.unsplash.com/photo-1703590588205-a0842ea6bc85?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1703590588205-a0842ea6bc85?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-03-2160.jpg"
+    },
+    {
+      "id": "met:4804",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Lock and Key, 1700–1730",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4804",
+      "page": "https://www.metmuseum.org/art/collection/search/4804",
+      "alt": "Lock and Key",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/56278.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/56278.jpg",
+      "local": "media/2026-12-01/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:nqXrIWXt8GY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Blue glass facade of a modern office building with several open windows",
+      "credit": "Rod Sot",
+      "creditUrl": "https://unsplash.com/@rodsot?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-glass-office-building-facade-nqXrIWXt8GY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Blue glass facade of a modern office building with several open windows",
+      "thumb": "https://images.unsplash.com/photo-1788731696816-c6b8335c7f54?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1788731696816-c6b8335c7f54?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-05-2160.jpg"
+    },
+    {
+      "id": "met:4761",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Latch Lock, Key, and Catch, 1730–70",
+      "credit": "American",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4761",
+      "page": "https://www.metmuseum.org/art/collection/search/4761",
+      "alt": "Latch Lock, Key, and Catch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146135.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/146135.jpg",
+      "local": "media/2026-12-01/image-06-2160.jpg"
+    },
+    {
+      "id": "met:191341",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Stove plate with cipher of George II, 1736",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/191341",
+      "page": "https://www.metmuseum.org/art/collection/search/191341",
+      "alt": "Stove plate with cipher of George II",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/7792.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/7792.jpg",
+      "local": "media/2026-12-01/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:6AvrpIOM40s",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Abstract blue geometric shapes with layered lines",
+      "credit": "Brecht Corbeel",
+      "creditUrl": "https://unsplash.com/@brechtcorbeel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/abstract-blue-geometric-shapes-with-layered-lines-6AvrpIOM40s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Abstract blue geometric shapes with layered lines",
+      "thumb": "https://images.unsplash.com/photo-1781707437441-045f14d9f5d3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1781707437441-045f14d9f5d3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:WfwqqHXySPk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Modern glass skyscraper against a cloudy sky",
+      "credit": "Axville",
+      "creditUrl": "https://unsplash.com/@axville?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/modern-glass-skyscraper-against-a-cloudy-sky-WfwqqHXySPk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Modern glass skyscraper against a cloudy sky",
+      "thumb": "https://images.unsplash.com/photo-1774358382498-c5e637b009d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1774358382498-c5e637b009d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-01/design-09-2160.jpg"
+    },
+    {
+      "id": "met:4762",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Latch Lock, Key, and Catch, 1730–70",
+      "credit": "American",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/4762",
+      "page": "https://www.metmuseum.org/art/collection/search/4762",
+      "alt": "Latch Lock, Key, and Catch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146136.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/146136.jpg",
+      "local": "media/2026-12-01/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:kG-ZwDuQ8ME",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "weathered teal concrete wall texture",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/weathered-teal-concrete-wall-texture-kG-ZwDuQ8ME?utm_source=daily_poster&utm_medium=referral",
+      "alt": "weathered teal concrete wall texture",
+      "thumb": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:TnQE5X48FMA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A fine-grained silver metallic texture with a subtle shimmering surface",
+      "credit": "Katie Harp",
+      "creditUrl": "https://unsplash.com/@kharp?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/silver-metallic-texture-with-shimmer-TnQE5X48FMA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A fine-grained silver metallic texture with a subtle shimmering surface",
+      "thumb": "https://images.unsplash.com/photo-1656055448548-e26753307fc7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1656055448548-e26753307fc7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:tRrIXmtOmL4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
+      "credit": "apryan widodo",
+      "creditUrl": "https://unsplash.com/@apryan_cahyo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brushed-metal-surface-with-light-reflection-tRrIXmtOmL4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
+      "thumb": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:JAkL58H0Xs0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Crumpled white paper with a grid pattern",
+      "credit": "Juliette Jardin",
+      "creditUrl": "https://unsplash.com/@juliette23_?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/crumpled-white-paper-with-a-grid-pattern-JAkL58H0Xs0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Crumpled white paper with a grid pattern",
+      "thumb": "https://images.unsplash.com/photo-1773848801744-8479aff48b10?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JhcGglMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTAxNzIzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1773848801744-8479aff48b10?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JhcGglMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTAxNzIzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "padlock",
+      "material": "brushed steel",
+      "image": "media/2026-12-01/object-1.png",
+      "thumb": "media/2026-12-01/object-1-thumb.png",
+      "model": {
+        "title": "Combination Padlock",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-e3933a6ed40d4e9c87a9e204d6b049f7",
+        "licence": "CC Attribution",
+        "creator": "RED2000",
+        "creatorUrl": "https://sketchfab.com/RED2000"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "key",
+      "material": "polished brass",
+      "image": "media/2026-12-01/object-2.png",
+      "thumb": "media/2026-12-01/object-2-thumb.png",
+      "model": {
+        "title": "Key",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-ad78fc71092849ca9cd2f264e14a8167",
+        "licence": "CC Attribution",
+        "creator": "Mr NISHKE",
+        "creatorUrl": "https://sketchfab.com/Sjgtrudeau15"
+      },
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
+      }
+    },
+    {
+      "name": "chain link",
+      "material": "rusted iron",
+      "image": "media/2026-12-01/object-3.png",
+      "thumb": "media/2026-12-01/object-3-thumb.png",
+      "model": {
+        "title": "Chain",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-e028c056cd234ed981deac0da5e73167",
+        "licence": "CC Attribution",
+        "creator": "Jorada",
+        "creatorUrl": "https://sketchfab.com/Jorada"
+      },
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
+      }
+    }
+  ]
+}

@@ -82,6 +82,9 @@ window.POSTER = async () => {
   // each spot calms towards its OWN surroundings (the drawing blurred wide, snapped to the palette), never one colour
   // for the whole zone, which made a band where the zone's colour differed from the sky or snow round it (056 6C)
   const loc = blurred(out, 18), ld = loc.g.getImageData(0, 0, W * K, H * K).data;
+  // Ben, 1 Dec: in the reel the small type goes in first and the calming behind it after, once it's seen not to read
+  // (as a designer would), never the cleared spots waiting for the type
+  if (CAPTURE) { const pre = canvas(); draw(pre.g, out); draw(pre.g, tint(sm, typeCol)); snap('text-small', pre); }
   const id2 = g.getImageData(0, 0, W * K, H * K), d2 = id2.data;
   for (let p = 0; p < d2.length; p += 4) {
     if (nd[p + 3] < 128 && ns[p + 3] < 128) continue;
@@ -90,9 +93,8 @@ window.POSTER = async () => {
     if (ns[p + 3] >= 128 || dist < (C.calm ?? 70)) { d2[p] = c[0]; d2[p + 1] = c[1]; d2[p + 2] = c[2]; }
   }
   g.putImageData(id2, 0, 0);
-  snap('shape-calm', out);
   draw(g, tint(sm, typeCol));
-  snap('text-small', out);
+  snap('step-shadow-1', out);
   snapLines(tint(head, typeCol), R);
   // the making-of reel's ink trials, up close (Ben, 27 Nov: the illustrated reel needs the zooms and the finish going on
   // too): lighter, much heavier, a bit heavier, then the real print

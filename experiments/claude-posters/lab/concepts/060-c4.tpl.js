@@ -92,10 +92,12 @@ window.POSTER = async () => {
   const sm = canvas();
   block(sm.g, C.furniture, fBox.x, fBox.y, { ...t, anchor: 'top' });
   block(sm.g, sub.lines, W - M, sBox.y, { ...t, align: 'right', anchor: 'top' });
+  // Ben, 1 Dec: in the reel the type goes in first and the shadow behind it after, once it's seen not to read (as a
+  // designer would), never the shadow waiting for the type
+  if (CAPTURE) { const pre = canvas(); draw(pre.g, out); draw(pre.g, sm); snap('text-small', pre); }
   draw(g, tint(alphaThr(blurred(sm, 3), 0.12), C.clear));
-  snap('shape-knockout', out);
   draw(g, sm);
-  snap('text-small', out);
+  snap('step-shadow-1', out);
   snapLines(tint(head, C.type), R);
   inkTrials(out, (gg, k) => { printAll(gg, { ...C, bg: C.clear }, { seed: 7101, wear: 0.14 * k, spread: Math.min(0.85, 0.45 * k), bg: C.clear, boxes }); printHead(gg, head, C.type, C.finish, { bg: C.clear, seed: 7102, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) }); });
   printAll(g, { ...C, bg: C.clear }, { seed: 7101, wear: 0.14, spread: 0.45, bg: C.clear, boxes });

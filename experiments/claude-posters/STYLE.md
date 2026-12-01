@@ -29,6 +29,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 47 (1 Dec 2026): in the reel, the fix comes after the problem
+- **Shadows, knockouts and calmed patches behind small type arrive after the type** (Ben on the 060 reel: the dark
+  shapes were there before the sublines were pasted in, as if predicted). A designer pastes the type, sees it doesn't
+  read, then adds the shadow: snap `text-small` with the type over the untouched image first, then the shadow as a
+  `step-shadow-n` with the type on top (`060-c4.tpl.js`, `illo-scamp.tpl.js`). The same goes for any fix made for
+  legibility: show the problem, then the fix.
+
 ### Round 46 (1 Dec 2026): the stretched one-word-per-line headline, a standing move
 - **Keep trying it** (Ben, 1 Dec, on 060 4B: "a technique that works really well time and time again for posters"):
   one word per line, the leading stretched so the lines run from the top margin to the bottom margin (first cap height

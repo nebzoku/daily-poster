@@ -102,6 +102,7 @@ window.POSTER = async () => {
   printHead(g, head, C.type, C.finish, { bg: C.clear, seed: 7102, wear: HS.ink.wear, spread: HS.ink.spread });
   snap('printed', out);
   stock(g, C.stock, 7103);
+  if (C.scan) scan(g, 7104);   // the whole sheet scanned (Round 20): light falling off, a lifted edge, banding, dust
   snap('final', out);
   return out;
 };

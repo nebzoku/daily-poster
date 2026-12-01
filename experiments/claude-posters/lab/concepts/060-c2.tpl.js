@@ -28,6 +28,9 @@ window.POSTER = async () => {
     for (let p = 0; p < dd.length; p += 4) { let bi = 0, bd = 1e9; for (let i = 0; i < hx.length; i++) { const c = hx[i], v = (dd[p] - c[0]) ** 2 + (dd[p + 1] - c[1]) ** 2 + (dd[p + 2] - c[2]) ** 2; if (v < bd) { bd = v; bi = i; } } [dd[p], dd[p + 1], dd[p + 2]] = to[bi]; }
     g.putImageData(id, 0, 0);
   }
+  // Ben, 1 Dec: the illustration cropped square on a line of the doubled grid (C.cropRow, in half rows), the floor
+  // below it flat in the band's colour, so the space above the small type has a clean edge to measure from
+  if (C.cropRow != null) { const y = M + C.cropRow * ROW / 2, nv = (C.remap || {})[C.palette[3]] || C.palette[3]; g.fillStyle = nv; g.fillRect(0, y, W, H - y); }
   snap('place-illustration', out);
   const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
   const head = canvas(); const R = pinInterlock(head, HS.lines, C.sides, C.split, C.caps ? 12 : 6);
@@ -78,7 +81,14 @@ window.POSTER = async () => {
   const first = bands[0], top = first.isTop;
   const fb = top ? Math.max(...blocks[0].map((r) => r.y + r.h)) + 28 : Math.min(...blocks[0].map((r) => r.y)) - 28;
   // Ben, 1 Dec (2B looked unevenly spaced): the small type on the grid, its first cap height on a row line (C.smallRow)
-  const smallOnGrid = C.smallRow != null, fy = smallOnGrid ? M + C.smallRow * ROW : fb, anc = smallOnGrid ? 'top' : (top ? 'top' : 'bottom');
+  const smallOnGrid = C.smallRow != null; let fy = smallOnGrid ? M + C.smallRow * ROW : fb, anc = smallOnGrid ? 'top' : (top ? 'top' : 'bottom');
+  // Ben, 1 Dec: the small type exactly halfway between the illustration's crop line and the headline's ascenders, so the
+  // gap above it matches the gap below it
+  if (C.cropRow != null && !top) {
+    const cropY = M + C.cropRow * ROW / 2, headTop = Math.min(...blocks[0].map((r) => r.y));
+    const hS = block(canvas().g, C.furniture, M, 0, { ...t, anchor: 'top' }).h;
+    fy = cropY + (headTop - cropY - hS) / 2; anc = 'top';
+  }
   const sm = canvas();
   const subLines = balance(C.subline, { ...t, minW: C.subMinW ?? COL * 1.8, maxW: COL * 4, lines: [C.furniture.length, C.furniture.length], strict: true }).lines;
   const fr = block(sm.g, C.furniture, M, fy, { ...t, anchor: anc });

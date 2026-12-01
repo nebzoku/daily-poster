@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 48 (1 Dec 2026): even gaps, crops on the grid, and the doubled grid
+- **Match the gaps around a block of small type** (Ben on 060 2B: it looked uneven and squashed at the bottom). When
+  small type sits between an image and the headline, the gap from the image's edge to the small type's cap height
+  equals the gap from its last line to the headline's ascenders. Measure ink to ink.
+- **Crop the image square on a grid line** so that edge is clean and measurable (060 2B: the drawing cut on a half-row
+  line, the floor below flat in the band's colour), then place the small type halfway between it and the headline
+  (`cropRow` in `060-c2.tpl.js`). Or move things to suit, as long as the gaps match.
+- **Double the grid when it's hard to place things** (16 columns by 16 rows: `COL2`, `ROW2` in `lib.js`): more lines
+  to land on while the layout stays harmonious. Use it when there are lots of elements (several sublines, many image
+  boxes). Every brief-grid line is still a line on the doubled grid.
+
 ### Round 47 (1 Dec 2026): in the reel, the fix comes after the problem
 - **Shadows, knockouts and calmed patches behind small type arrive after the type** (Ben on the 060 reel: the dark
   shapes were there before the sublines were pasted in, as if predicted). A designer pastes the type, sees it doesn't

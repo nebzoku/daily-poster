@@ -3,6 +3,7 @@
 // and paper scale with it, so the print looks the same, just sharper) for close-up crops.
 const W = 1080, H = 1528, K = +(new URLSearchParams(location.search).get('k') || 2), M = 16;
 const COL = 131, ROW = 187; // the brief's 8×8 grid
+const COL2 = COL / 2, ROW2 = ROW / 2; // the doubled 16×16 grid (STYLE Round 48), for finer placement when a layout has many elements
 let _seed = 1;
 const rand = () => { _seed |= 0; _seed = (_seed + 0x6D2B79F5) | 0; let t = Math.imul(_seed ^ (_seed >>> 15), 1 | _seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const seed = (s) => { _seed = s; };

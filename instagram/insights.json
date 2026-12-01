@@ -372,14 +372,28 @@
           "comments": 0
         },
         "2026-12-01": {
-          "likes": 24,
+          "likes": 28,
           "comments": 0
         }
       },
       "trial": "finished-first"
+    },
+    "18111392663209577": {
+      "id": "18111392663209577",
+      "permalink": "https://www.instagram.com/reel/DgaDw9ON81_/",
+      "posted": "2026-12-01T13:12:51+0000",
+      "issue": "059",
+      "makingOf": false,
+      "history": {
+        "2026-12-01": {
+          "likes": 1,
+          "comments": 0
+        }
+      },
+      "trial": null
     }
   },
-  "updated": "2026-12-01T13:09:59.890Z",
+  "updated": "2026-12-01T14:09:56.571Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",

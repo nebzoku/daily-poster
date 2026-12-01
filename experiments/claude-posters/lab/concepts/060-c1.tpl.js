@@ -1,13 +1,14 @@
-// No. 060 · Concept 1 · "CRACKS / IN THE PERFECT LOCK" · Major Mono Display caps, centred on the top margin in the
-// scamp's plain night sky (arrangement: one centred block on the top margin, the vault hanging below it).
+// No. 060 · Concept 1 · "→CRACKS / IN THE / PERFECT / LOCK_" · Major Mono Display (revised with Ben, 1 Dec; STYLE Round 44):
+// typed in lowercase for its plain thin 400 capitals, the two K's typed as capitals for the face's half-solid alternate
+// (the cracked letters), open monospaced spacing, a leading arrow and a trailing underscore like a cursor. One word or
+// two per line, stacked and centred down the top half over the night sky (arrangement: a centred stack on the top margin).
 // Story: Anthropic describes a way that could, in theory, break the encryption built to survive quantum computers.
 // Everyday thing: a bank vault door, the picture everyone has of "uncrackable".
-// Visual idea: vault + hairline crack = the perfect lock that turns out to have a flaw; the rose glint at the keyhole
-// is the one weak point. Two engineers far below with a torch keep it a finding, not a break-in.
-// Image: scamp 01 (worm's-eye looking straight up the vault wall), the boldest viewpoint of the four.
-// Type: the brief's display face typed as capitals, which gives its alternate set: solid and hairline letters mixed, like a cipher half cracked.
-// Finish and paper: inked-deboss (white ink pressed into the sheet, like an engraved plate) on smooth. Colourways: A as drawn, B vivid and mid swapped, C vivid and navy swapped.
-// Mood: calm, curious, monumental; not a heist.
+// Visual idea: vault + crack + glitch = the perfect lock breaking down into code. The drawing is lowered so the type has
+// the sky; two squares of the vault are pixelated on the grid and the bottom row is slit-scanned into long vertical
+// lines, a database / hacker look. The rose glint at the keyhole stays the one focal point.
+// Image: scamp 01 (worm's-eye straight up the vault wall), the boldest viewpoint of the four.
+// Finish and paper: inked-deboss on smooth (thin enough for the hairlines). Mood: calm, technical, a little uncanny.
 // The illustrated concept's template (copy to concepts/<issue>-cN.tpl.js). Scamp → poster: an image from the illustration machine (Nano Banana, styled on Ben's references) printed as a Daily
 // Poster. Every pixel is snapped to the day's palette, its tints and shades, black, white and the highlight, and each
 // colour printed as a plate (printAll) like the rest of the toolkit; the headline goes in the plain band the scamp left
@@ -30,8 +31,36 @@ window.POSTER = async () => {
     g.putImageData(id, 0, 0);
   }
   snap('place-illustration', out);
-  const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
-  const head = canvas(); const R = pinInterlock(head, HS.lines, C.sides, C.split, C.caps ? 12 : 6);
+  // Ben, 1 Dec: make it digital, glitchy, a code-and-database look. Parts of the drawing are pixelated inside squares on
+  // the grid (each box's cells divide its width evenly from its edge, snapped to the day's colours), and the bottom
+  // band is slit-scanned into long vertical lines from the row on its top grid line.
+  const gboxes = [];
+  if (C.glitch) {
+    const WK = W * K, HK = H * K, id = g.getImageData(0, 0, WK, HK), d = id.data;
+    const P = C.cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
+    const snapc = (r, gg, b) => { let bi = 0, bd = 1e9; P.forEach((c, i) => { const v = (r - c[0]) ** 2 + (gg - c[1]) ** 2 + (b - c[2]) ** 2; if (v < bd) { bd = v; bi = i; } }); return P[bi]; };
+    let step = 0;
+    for (const [c0, r0, cw, rh, n] of C.glitch.pixels || []) {
+      const r = cell(c0, r0, cw, rh); gboxes.push(r);
+      const nx = cw * n, sx = r.w / nx, ny = Math.max(1, Math.round(r.h / sx)), sy = r.h / ny;
+      for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+        const xa = Math.round((r.x + i * sx) * K), xb = Math.round((r.x + (i + 1) * sx) * K), ya = Math.round((r.y + j * sy) * K), yb = Math.round((r.y + (j + 1) * sy) * K);
+        let R = 0, G = 0, B = 0, N = 0;
+        for (let y = ya; y < yb; y++) for (let x = xa; x < xb; x++) { const q = (y * WK + x) * 4; R += d[q]; G += d[q + 1]; B += d[q + 2]; N++; }
+        const c = snapc(R / N, G / N, B / N);
+        for (let y = ya; y < yb; y++) for (let x = xa; x < xb; x++) { const q = (y * WK + x) * 4; d[q] = c[0]; d[q + 1] = c[1]; d[q + 2] = c[2]; }
+      }
+      if (CAPTURE) { g.putImageData(id, 0, 0); snap(`step-glitch-${++step}`, out); }
+    }
+    if (C.glitch.streakRow != null) {
+      const y0 = Math.round((M + C.glitch.streakRow * ROW) * K);
+      for (let x = 0; x < WK; x++) { const s0 = (y0 * WK + x) * 4; for (let y = y0 + 1; y < HK; y++) { const q = (y * WK + x) * 4; d[q] = d[s0]; d[q + 1] = d[s0 + 1]; d[q + 2] = d[s0 + 2]; } }
+    }
+    g.putImageData(id, 0, 0);
+    snap(`step-glitch-${++step}`, out);
+  }
+  const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.gap ?? (C.caps ? 14 : 20), minGap: C.minGap ?? 8, word: C.word ?? (C.caps ? 0.26 : 0.22) }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
+  const head = canvas(); const R = pinInterlock(head, HS.lines, C.sides, C.split, C.lead ?? (C.caps ? 12 : 6));
   // each headline block's band: the scamp's most common colour there, made flat
   const d = g.getImageData(0, 0, W * K, H * K).data, hexes = C.cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
   const nearest = (r, gg, b) => { let bi = 0, bd = 1e9; hexes.forEach((c, i) => { const dd = (r - c[0]) ** 2 + (gg - c[1]) ** 2 + (b - c[2]) ** 2; if (dd < bd) { bd = dd; bi = i; } }); return bi; };
@@ -107,8 +136,8 @@ window.POSTER = async () => {
   // the making-of reel's ink trials, up close (Ben, 27 Nov: the illustrated reel needs the zooms and the finish going on
   // too): lighter, much heavier, a bit heavier, then the real print
   const foil = /^(foil|varnish)/.test(C.finish);
-  inkTrials(out, (gg, k) => { printAll(gg, { ...C, bg: bands[0].col }, { seed: 7001, wear: 0.14 * k, spread: Math.min(0.85, 0.45 * k), bg: bands[0].col }); printHead(gg, head, typeCol, C.finish, foil ? { bg: band0, seed: 7002, light: 0.3 + 0.25 * k } : { bg: band0, seed: 7002, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) }); });
-  printAll(g, { ...C, bg: bands[0].col }, { seed: 7001, wear: 0.14, spread: 0.45, bg: bands[0].col });
+  inkTrials(out, (gg, k) => { printAll(gg, { ...C, bg: bands[0].col }, { seed: 7001, wear: 0.14 * k, spread: Math.min(0.85, 0.45 * k), bg: bands[0].col, boxes: gboxes }); printHead(gg, head, typeCol, C.finish, foil ? { bg: band0, seed: 7002, light: 0.3 + 0.25 * k } : { bg: band0, seed: 7002, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) }); });
+  printAll(g, { ...C, bg: bands[0].col }, { seed: 7001, wear: 0.14, spread: 0.45, bg: bands[0].col, boxes: gboxes });
   printHead(g, head, typeCol, C.finish, { bg: band0, seed: 7002, wear: HS.ink.wear, spread: HS.ink.spread });
   snap('printed', out);
   stock(g, C.stock, 7003);

@@ -29,6 +29,29 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 44 (1 Dec 2026): Major Mono Display has its own rules
+Ben on 060 concept 1 ("I kind of hate it"): set in capitals it came out as the face's chunky alternate set, tightly
+tracked, and it looked nothing like the specimen. From Emre Parlak's own posters (screenshots Ben sent from
+emreparlak.com, not kept in the repo; borrow the moves): this face only works when it is used the way it was drawn.
+- **Type it in lowercase.** Lowercase input gives the plain 400 set, thin even capitals (the Google Fonts specimen).
+  Uppercase input gives the alternates (solid, half-solid and triangle letters). Never set a whole line in the alternates.
+- **Alternates as accents only:** one to three letters in a headline swapped to a solid or half-solid form (Kraftwerk's
+  K and T, the P of Computer, a few letters of Replay), ideally where it means something (the cracked letter, the lock).
+- **Big and letterform-led:** large letters you look at one by one; a word or two per line stacked; one giant letter or
+  numeral cropped by the edge or overprinted on another (the A, the 23); small type can be the same face, plain set.
+- **Open spacing, not tight:** keep its monospaced rhythm and give it air (letter gap about 0.15 em, word space about 0.7
+  em, generous leading). This face is the exception to the tight-tracking rules (4, Round 5).
+- **Hairline weight:** pick a finish and ink that keep the strokes thin (crisp, riso, screen, flat foil); nothing that
+  thickens it past the specimen's weight, and check it at full size.
+- **Code marks:** arrows, underscores and asterisks in the line (→COMPUTER, WELT_), so it reads digital and
+  "codey": a leading arrow, a trailing underscore like a cursor.
+- **The whole sheet goes digital with it** (Ben, 1 Dec): glitchy and overlaid, like a code database or a hacker's
+  screen. Parts of the image are pixelated inside squares on the grid, or slit-scanned into long lines (image stretch),
+  with the type laid big over the composition. On an illustrated day that's the scamp, glitched (`glitch` in
+  `060-c1.tpl.js`: `pixels` boxes and a `streakRow`).
+- It's the brief's display face only some days; if a layout can't give it size and air, set the headline in the text
+  face instead.
+
 ### Round 43 (1 Dec 2026): two sublines when one doesn't tell the story
 - **Give the story its full context** (Ben on 060 2B, Unbreakable / on paper only): the subline in place ("no practical
   threat") didn't say what had happened, so the brief's first subline (what was found) went in too. When the chosen

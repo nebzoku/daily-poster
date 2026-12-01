@@ -303,6 +303,11 @@
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-01/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -321,6 +326,11 @@
       "texture": {
         "title": "Crepe Satin",
         "url": "https://polyhaven.com/a/crepe_satin"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-01/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -339,6 +349,11 @@
       "texture": {
         "title": "Rusty Metal 04",
         "url": "https://polyhaven.com/a/rusty_metal_04"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-01/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

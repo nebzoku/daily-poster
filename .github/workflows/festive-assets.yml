@@ -1,0 +1,64 @@
+name: Festive assets
+
+# The Twelve Posters of Christmas (Ben, 1 Dec 2026): a Christmas asset library sourced ahead of time, saved to
+# experiments/claude-posters/festive/: public-domain Christmas prints, cards and patterns from the Met and the Art
+# Institute of Chicago, fairy-light and festive texture photos from Unsplash, and 3D baubles and decorations rendered
+# in Blender (scripts/objects.mjs, one object at a time). Run by hand; safe to run again (it adds, never repeats).
+on:
+  workflow_dispatch:
+    inputs:
+      objects:
+        description: "3D objects to render, separated by commas"
+        default: "christmas bauble, glass christmas ornament, star ornament, jingle bell, candy cane, wrapped gift box, pine cone, holly sprig, candle, snow globe, gingerbread man, christmas tree"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: festive-assets
+  cancel-in-progress: false
+
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Museum prints, fairy lights and textures
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: node scripts/festive-assets.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: 3D baubles and decorations
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          POLY_PIZZA_KEY: ${{ secrets.POLY_PIZZA_KEY }}
+          SKETCHFAB_TOKEN: ${{ secrets.SKETCHFAB_TOKEN }}
+          OBJECTS: ${{ inputs.objects }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          pip install -q -r scripts/blender/requirements.txt
+          mkdir -p experiments/claude-posters/festive/3d
+          date=$(node -e "console.log(require('./site/data/latest.json').date)")
+          IFS=',' read -ra LIST <<< "$OBJECTS"
+          for o in "${LIST[@]}"; do
+            o="$(echo "$o" | xargs)"; [ -z "$o" ] && continue
+            OBJECT_REQUEST="$o" BLENDER_PYTHON=python npm run objects || { echo "::warning::$o didn't render"; continue; }
+            for f in site/media/$date/extra-*.png; do [ -e "$f" ] && mv "$f" experiments/claude-posters/festive/3d/; done
+          done
+          ls experiments/claude-posters/festive/3d
+      - name: Save it
+        run: |
+          git config user.name "daily-poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add experiments/claude-posters/festive
+          git diff --cached --quiet && exit 0
+          git commit -m "Festive assets for the Twelve Posters of Christmas"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

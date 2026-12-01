@@ -3,7 +3,7 @@
 Sourced ahead of time by `.github/workflows/festive-assets.yml` (`scripts/festive-assets.mjs`; push `requests/festive-assets.txt`
 to run it again, first line = the 3D objects) and curated on 1 Dec 2026. Credits and licences in `assets.json`.
 
-- `museum/`: public-domain Christmas prints and cards from The Met (CC0): an 1874 robin card, holly studies (one by
+- `museum/`: public-domain Christmas prints and cards from The Met (CC0; `assets.json` lists them all): an 1874 robin card, holly studies (one by
   Prang), Mr. Holly and Miss Mistletoe, Thomas Nast's Merry Christmas, Winslow Homer's Christmas Tree and Santa Claus
   and His Presents.
 - `lights/`: fairy-light photos (Unsplash License) for `fairyLights()` in `lab/lib.js`: bokeh fields, strings across a

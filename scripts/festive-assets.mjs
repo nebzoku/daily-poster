@@ -11,6 +11,7 @@ import sharp from "sharp";
 import { unsplash, artic, met } from "./lib/images.mjs";
 
 const OUT = new URL("../experiments/claude-posters/festive/", import.meta.url).pathname;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const UA = { "user-agent": "daily-poster (github.com/nebzoku/daily-poster)" };
 
 const SETS = {
@@ -41,16 +42,23 @@ const SETS = {
 const index = existsSync(join(OUT, "assets.json")) ? JSON.parse(await readFile(join(OUT, "assets.json"), "utf8")) : {};
 for (const [set, { queries, per, max, sources }] of Object.entries(SETS)) {
   const dir = join(OUT, set); await mkdir(dir, { recursive: true });
-  const have = (index[set] ||= []), seen = new Set(have.map((x) => x.id));
+  // never fetch again what's here or what was dropped when curating (index.dropped), and never reuse a file name
+  const have = (index[set] ||= []), seen = new Set([...have.map((x) => x.id), ...(index.dropped || [])]);
+  let next = 1; const free = () => { while (existsSync(join(dir, `${set}-${String(next).padStart(2, "0")}.jpg`))) next++; return `${set}-${String(next).padStart(2, "0")}.jpg`; };
   for (const q of queries) {
     for (const src of sources) {
       if (have.length >= max) break;
       let found = [];
-      try { found = await src(q, per); } catch (e) { console.warn(`${set} "${q}" (${src.name}): ${e.message}`); continue; }
+      // the Met refuses (403) when asked too fast: pause between searches, and wait and try again once if refused
+      for (let tries = 0; tries < 3; tries++) {
+        try { found = await src(q, per); break; }
+        catch (e) { console.warn(`${set} "${q}" (${src.name}): ${e.message}`); if (!/403|429/.test(e.message)) break; await sleep(45000 * (tries + 1)); }
+      }
+      if (src === met) await sleep(6000);
       for (const c of found) {
         if (have.length >= max || seen.has(c.id) || !c.src) continue;
         seen.add(c.id);
-        const file = `${set}-${String(have.length + 1).padStart(2, "0")}.jpg`;
+        const file = free();
         try {
           const res = await fetch(c.src, { headers: UA, signal: AbortSignal.timeout(30000) });
           if (!res.ok) throw new Error(`HTTP ${res.status}`);

@@ -29,6 +29,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 43 (1 Dec 2026): two sublines when one doesn't tell the story
+- **Give the story its full context** (Ben on 060 2B, Unbreakable / on paper only): the subline in place ("no practical
+  threat") didn't say what had happened, so the brief's first subline (what was found) went in too. When the chosen
+  subline only makes sense after another, set both: a second block beside the first, the same number of lines as the
+  furniture, the same first cap line and last baseline, its left edge on a column line, clear of both neighbours
+  (`subline1` in `060-c2.tpl.js`). They read in the brief's order, left to right.
+
 ### Round 42 (30 Nov 2026): paper grounds, real marks, readable small type
 From Ben on the Pinterest tests (test-pin-1..3 on briefs 053, 056, 058).
 - **More posters on paper-white grounds.** Ben liked test 1 (the giant lime M on white) "particularly" for its ground:

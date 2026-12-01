@@ -1,2 +1,3 @@
-christmas bauble, glass christmas ornament, star ornament, jingle bell, candy cane, wrapped gift box, pine cone, holly sprig, candle, snow globe, gingerbread man, christmas tree
-# The Twelve Posters of Christmas: pushing this file runs .github/workflows/festive-assets.yml (first line: the 3D objects to render).
+none
+# The Twelve Posters of Christmas: pushing this file runs .github/workflows/festive-assets.yml (first line: the 3D objects to render, comma separated, or none).
+# 2026-12-01 run 2: more cards and Victorian / decorated papers (Ben).

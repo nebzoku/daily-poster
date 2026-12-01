@@ -50,6 +50,7 @@ jobs:
           pip install -q -r scripts/blender/requirements.txt
           mkdir -p experiments/claude-posters/festive/3d
           [ -z "$OBJECTS" ] && OBJECTS="$(head -n1 requests/festive-assets.txt)"
+          [ "$OBJECTS" = "none" ] && { echo "No 3D objects this time."; exit 0; }
           date=$(node -e "console.log(require('./site/data/latest.json').date)")
           IFS=',' read -ra LIST <<< "$OBJECTS"
           for o in "${LIST[@]}"; do

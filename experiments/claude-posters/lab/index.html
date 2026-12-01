@@ -57,6 +57,9 @@ const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Frank
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;
+// IM Fell Flowers 1 and 2 (Igino Marini, SIL OFL; Ben, 1 Dec 2026): printers' flowers, for festive borders and patterns
+// made of type (STYLE Round 49). Letters A-Z, a-z and 1-5 are the ornaments.
+css += `@font-face{font-family:"IM Fell Flowers 1";src:url("fonts/im-fell-flowers/FeFlow1.otf")}\n@font-face{font-family:"IM Fell Flowers 2";src:url("fonts/im-fell-flowers/FeFlow2.otf")}\n`;
 document.write(`<style>${css}</style>`);
 </script>
 <script src="lib.js"></script>

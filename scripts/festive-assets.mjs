@@ -16,8 +16,17 @@ const UA = { "user-agent": "daily-poster (github.com/nebzoku/daily-poster)" };
 const SETS = {
   museum: {
     queries: ["christmas card", "christmas", "holly", "mistletoe", "wrapping paper", "christmas tree", "santa claus",
-      "wreath", "snowflake", "christmas ornament", "yule", "gingerbread", "fir branch", "winter pattern", "poinsettia"],
-    per: 4, max: 40, sources: [met, artic],
+      "wreath", "snowflake", "christmas ornament", "yule", "gingerbread", "fir branch", "winter pattern", "poinsettia",
+      // Ben, 1 Dec: more cards, and cooler ones: Wiener Werkstatte postcards, Japanese New Year prints, winter woodblocks
+      "Prang Christmas card", "New Year card", "Wiener Werkstatte postcard", "Christmas postcard", "surimono New Year",
+      "snow woodblock print", "winter landscape print", "chromolithograph christmas", "trade card christmas", "greeting card"],
+    per: 5, max: 60, sources: [met, artic],
+  },
+  // Ben, 1 Dec: Victorian wrapping papers and decorated papers, for patterns
+  papers: {
+    queries: ["decorated paper", "paste paper", "block printed paper", "wallpaper sample", "brocade paper", "end paper",
+      "Victorian wallpaper", "wrapping paper pattern", "printed paper pattern", "textile pattern holly"],
+    per: 4, max: 30, sources: [met, artic],
   },
   lights: {
     queries: ["fairy lights bokeh", "string lights dark", "christmas lights close up", "fairy lights night", "christmas tree lights bokeh", "fairy lights jar"],

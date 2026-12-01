@@ -439,6 +439,8 @@
   const snips = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach(({ target: v, isIntersecting }) => {
     if (isIntersecting) { if (!v.src) v.src = v.dataset.src; v.muted = true; v.play().catch(() => {}); } else v.pause();
   }), { rootMargin: "200px" }) : null;
+  // The grid shows small copies (showcase/thumbs/, made by scripts/thumbs.mjs); the lightbox opens the full-size file.
+  const thumb = (x) => x.image.replace(/^showcase\//, "showcase/thumbs/");
   function renderArchive() {
     $("archive").hidden = !posters.length;
     const list = shown();
@@ -448,9 +450,10 @@
       el("li", { style: `--i:${i % 4}` }, el("button", { type: "button", "aria-current": String(x.date === brief.date),
         "aria-label": `View ${posterTitle(x)} by ${x.designer}`, onclick: (e) => openLightbox(list, i, e.currentTarget) },
         // a moving poster sits on its own still, so if the browser blanks a frame as the snippet loops, the poster shows, not a white flash
-        el("div", { class: "poster", ...(x.preview && !still ? { style: `background: #111 center / cover no-repeat url("${x.image}")` } : {}) }, x.preview && !still
-          ? el("video", { class: "snip", "data-src": x.preview, poster: x.image, muted: "", loop: "", playsinline: "", preload: "none", "aria-label": `${posterTitle(x)}, by ${x.designer}` })
-          : el("img", { src: x.image, alt: `${posterTitle(x)}, by ${x.designer}`, loading: "lazy" }),
+        el("div", { class: "poster", ...(x.preview && !still ? { style: `background: #111 center / cover no-repeat url("${thumb(x)}")` } : {}) }, x.preview && !still
+          ? el("video", { class: "snip", "data-src": x.preview, poster: thumb(x), muted: "", loop: "", playsinline: "", preload: "none", "aria-label": `${posterTitle(x)}, by ${x.designer}` })
+          : el("img", { src: thumb(x), alt: `${posterTitle(x)}, by ${x.designer}`, loading: "lazy", decoding: "async",
+              onerror: (e) => { if (e.currentTarget.src.includes("/thumbs/")) e.currentTarget.src = x.image; } }),
           x.video ? el("span", { class: "tag-video" }, "Video") : null),
         el("p", { class: "cap" }, el("span", {}, `[${pad(x.issue)}] ${posterTitle(x)}`), el("span", {}, x.designer))))));
     $("archive-list").querySelectorAll("video.snip").forEach((v) => (snips ? snips.observe(v) : (v.src = v.dataset.src)));

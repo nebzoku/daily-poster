@@ -76,6 +76,10 @@ jobs:
       - name: Copy images to the site
         run: npm run media
 
+      # Small copies of the archive's posters for the grid (the lightbox opens the full-size file).
+      - name: Archive thumbnails
+        run: node scripts/thumbs.mjs || echo "::warning::The archive thumbnails didn't render."
+
       # Three-second looping snippets of moving posters, for the archive grid.
       - name: Previews of video posters
         run: |

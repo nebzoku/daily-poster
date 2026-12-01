@@ -718,8 +718,8 @@
     "(Al Jazeera)"
    ],
    "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
-   "finish": "inked-deboss",
-   "stock": "smooth",
+   "finish": "screen",
+   "stock": "newsprint",
    "lines": [
     "\u2192cracKs",
     "in",
@@ -795,7 +795,8 @@
      2,
      0.2
     ]
-   ]
+   ],
+   "scan": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-01.png",
@@ -839,8 +840,8 @@
     "(Al Jazeera)"
    ],
    "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
-   "finish": "inked-deboss",
-   "stock": "smooth",
+   "finish": "screen",
+   "stock": "newsprint",
    "lines": [
     "\u2192cracKs",
     "in",
@@ -927,7 +928,8 @@
      2,
      0.2
     ]
-   ]
+   ],
+   "scan": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-01.png",
@@ -971,8 +973,8 @@
     "(Al Jazeera)"
    ],
    "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
-   "finish": "inked-deboss",
-   "stock": "smooth",
+   "finish": "screen",
+   "stock": "newsprint",
    "lines": [
     "\u2192cracKs",
     "in",
@@ -1059,7 +1061,8 @@
      2,
      0.2
     ]
-   ]
+   ],
+   "scan": true
   }
  }
 }

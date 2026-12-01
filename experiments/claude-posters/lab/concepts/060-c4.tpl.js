@@ -8,7 +8,7 @@
 // Story: Anthropic describes a way that could, in theory, break the encryption built to survive quantum computers.
 // Visual idea: the perfect lock breaking down into code; the vault (scamp 01, worm's-eye) glitched in grid squares.
 // The rose keyhole glint stays the one focal point (the zoom mask takes the crack, not the keyhole).
-// Finish and paper: inked-deboss on smooth.
+// Finish and paper: screen on newsprint, the whole sheet scanned (Ben, 1 Dec: picked over flat inked-deboss on smooth).
 window.POSTER = async () => {
   const C = __CW__;
   seed(7101);

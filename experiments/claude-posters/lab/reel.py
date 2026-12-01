@@ -73,7 +73,7 @@ def tdur(p0, p1): return 0.18 + 0.12 * math.log2(1 + math.hypot(p1[0] - p0[0], p
 segs = []   # (duration, fn(t) -> dict(poster, cursor, shape, over, cam, cut))
 cur = [DW + 260, DH * 0.75]           # cursor starts off the artboard, bottom right
 MF = sorted(glob.glob(f'out/{issue}-{concept}-{pick}-motion-frames/*.png'))   # moving day: the motion chapter at the end
-SPEED = 0.8 if not MF else 0.74        # everything a touch quicker than real time (quicker still on moving days, to stay under 30 s)
+SPEED = float(os.environ['REEL_SPEED']) if os.environ.get('REEL_SPEED') else (0.8 if not MF else 0.74)        # everything a touch quicker than real time (quicker still on moving days, to stay under 30 s); REEL_SPEED overrides for a long build
 def seg(d, fn, cam, cut=False): segs.append((d * SPEED, fn, cam, cut))
 FIT = (DW / 2, DH / 2, 0.78)
 def move(to, cam, poster, ov=lambda t: [], shape='arrow', extra=0.0, bow=None):

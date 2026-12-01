@@ -340,7 +340,8 @@
     "#FFFFFF": "#FFFFFF"
    },
    "shiftY": 224,
-   "subline1": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers."
+   "subline1": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "cropRow": 11
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-02.png",
@@ -410,7 +411,8 @@
     "#D5D5D8": "#CFCEF8"
    },
    "shiftY": 224,
-   "subline1": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers."
+   "subline1": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "cropRow": 11
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-02.png",
@@ -480,7 +482,8 @@
     "#CCCCCE": "#CFCEF8"
    },
    "shiftY": 224,
-   "subline1": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers."
+   "subline1": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "cropRow": 11
   }
  },
  "c3": {

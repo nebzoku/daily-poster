@@ -83,7 +83,8 @@ export async function pendingPosters(state, today = londonDate()) {
     .map((x, i) => ({ ...x, order: i }))
     // postManually: posted by hand from the app (e.g. to pick a song from Instagram's music library,
     // which the publishing API can't do), so the auto-poster skips it.
-    .filter((x) => x.date >= first && x.date < today && !x.postManually && !state.posted[`poster:${x.image}`])
+    // archiveOnly (Ben, 1 Dec 2026): in the archive but never posted to Instagram (e.g. 060 2B, kept beside the one grid post).
+    .filter((x) => x.date >= first && x.date < today && !x.postManually && !x.archiveOnly && !state.posted[`poster:${x.image}`])
     .sort((a, b) => a.date.localeCompare(b.date) || a.order - b.order);
 }
 

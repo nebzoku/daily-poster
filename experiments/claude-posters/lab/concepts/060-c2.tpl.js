@@ -5,7 +5,7 @@
 // Visual idea: blueprint + a paper model padlock = a lock that is only broken on paper. The padlock is the rose focal point.
 // Image: scamp 02 (straight down from above on the desk, two people leaning over it).
 // The drawing is lifted 224 px so its dark floor band holds the headline and the small type with room to spare.
-// Colourways: A as drawn, B vivid and mid swapped, C vivid and navy swapped. Sublines: the brief's second (no practical threat) on the right margin, and (Ben, 1 Dec) the first beside it on a column line, so the story has its full context.
+// Colourways: A as drawn, B vivid and mid swapped, C vivid and navy swapped. Sublines: the brief's second (no practical threat) on the right margin, and (Ben, 1 Dec) the first centred on the poster's middle, so the story has its full context.
 // Finish and paper: screen on newsprint (plans and paperwork). Mood: studious, reassuring.
 // The illustrated concept's template (copy to concepts/<issue>-cN.tpl.js). Scamp → poster: an image from the illustration machine (Nano Banana, styled on Ben's references) printed as a Daily
 // Poster. Every pixel is snapped to the day's palette, its tints and shades, black, white and the highlight, and each
@@ -82,12 +82,12 @@ window.POSTER = async () => {
   const fr = block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
   const sr = block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });
   // Ben, 1 Dec (060 2B): the brief's first subline too, so the story has its full context: a second block, the same
-  // number of lines, first cap line and last baseline, its left edge on the column line nearest the subline in place
+  // number of lines, first cap line and last baseline, centred on the poster's middle, so the three blocks read
+  // left aligned, centred, right aligned as the eye moves across
   if (C.subline1) {
     const s1 = balance(C.subline1, { ...t, minW: C.subMinW ?? COL * 1.3, maxW: COL * 3, lines: [C.furniture.length, C.furniture.length], strict: true });
-    const xs = [1, 2, 3, 4, 5, 6].map((c) => M + c * COL).filter((x) => x >= fr.x + fr.w + 32 && x + s1.w <= sr.x - 32);
-    if (!xs.length) throw new Error('subline1 does not fit between the furniture and the subline');
-    block(sm.g, s1.lines, Math.max(...xs), fb, { ...t, anchor: top ? 'top' : 'bottom' });
+    const r1 = block(sm.g, s1.lines, W / 2, fb, { ...t, align: 'center', anchor: top ? 'top' : 'bottom' });
+    if (r1.x - (r1.w / 2) < fr.x + fr.w + 24 || r1.x + r1.w / 2 > sr.x - 24) throw new Error('subline1 collides with its neighbours');
   }
   // Ben, 27 Nov: no flat band. A box across the zone cut the illustration off and made it less full bleed. Instead, only
   // just round the letters (and the small type), faint detail (snow texture, soft shading, anything close to the zone's

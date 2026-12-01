@@ -484,6 +484,18 @@ function pinInterlock(dst, lines, sides, split, gap = 6) {
   return R;
 }
 
+// Ben, 1 Dec 2026 (STYLE Round 46): one word per line, the leading stretched so the first line's cap height sits on the
+// top margin and the last line's ink (descenders included) on the bottom margin, the baselines evenly spaced between.
+// sides per line: 'L' | 'R' | 'C' (alternate L/R, or all C for the centred stretch). Returns the placed ink rects.
+function stretchStack(dst, lines, sides) {
+  const base = (t) => t.base - t.box.y, n = lines.length;
+  const b0 = M + base(lines[0]), bN = H - M - (lines[n - 1].box.h - base(lines[n - 1]));
+  return lines.map((t, i) => {
+    const b = n > 1 ? b0 + (bN - b0) * i / (n - 1) : b0, s = sides[i];
+    return place(dst, t, { ...(s === 'R' ? { right: W - M } : s === 'C' ? { cx: W / 2 } : { left: M }), top: b - base(t) });
+  });
+}
+
 // ---------- round 7: grid boxes and image treatments ----------
 // A rect on the brief's 8×8 grid: column, row, columns wide, rows tall.
 const cell = (c, r, cw = 1, rh = 1) => ({ x: M + c * COL, y: M + r * ROW, w: cw * COL, h: rh * ROW });

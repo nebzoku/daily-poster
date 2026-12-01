@@ -29,6 +29,19 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 46 (1 Dec 2026): the stretched one-word-per-line headline, a standing move
+- **Keep trying it** (Ben, 1 Dec, on 060 4B: "a technique that works really well time and time again for posters"):
+  one word per line, the leading stretched so the lines run from the top margin to the bottom margin (first cap height
+  on the top margin, last ink on the bottom margin, baselines evenly spaced), in one of three ways:
+  - alternating left and right (060 4B: →CRACKS / IN / THE / PERFECT / LOCK_);
+  - centred, every line on the centre line (the centred stretch);
+  - top and bottom: the words split into a block on the top margin and a block on the bottom margin.
+  The longest word runs edge to edge; the short words leave gaps where the small type can sit, first cap on a row line.
+- It works best over a **full-bleed collage or glitchy image** (060 4B: the illustration full bleed, darkened for the
+  type, with grid masks that duplicate it pixelated, zoomed and slit-scanned). Bring it into the mornings regularly,
+  on any style day, alongside the other arrangements (it counts as its own arrangement under Round 33, so still only
+  one concept a morning uses each variant). `stretchStack(dst, lines, sides)` in `lib.js` places the lines.
+
 ### Round 45 (1 Dec 2026): no videos until the final is agreed
 - **Never make the making-of reel (or a moving version) until Ben has confirmed the final pick in so many words**
   (Ben, 1 Dec: the 060 2B reel was made the moment he picked, but he still wanted the type changed and a new concept 4
@@ -270,7 +283,8 @@ Ben's notes on 059 in one place, so they never need repeating. Check every item 
   - the headline in the middle band, over or through the image, the image owning top and bottom;
   - all three brief headlines set small together, stepping a column (Round 7);
   - one word giant, the rest small;
-  - an illustrated concept's plain band, centred (`illo_concept.py`).
+  - an illustrated concept's plain band, centred (`illo_concept.py`);
+  - one word per line stretched margin to margin, alternating left and right, or centred (Round 46).
 - Check it on the overview before sending: if two concepts' type sits in the same place, re-set one. And vary from
   yesterday's arrangements too (log the arrangement in `log.md`).
 

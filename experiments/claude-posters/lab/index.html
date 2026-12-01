@@ -44,7 +44,8 @@ const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Frank
   'Spline Sans Mono': ['spline-sans-mono', [300,400,500,600,700]], 'Epilogue': ['epilogue', [100,200,300,400,500,600,700,800,900]],
   'Courier Prime': ['courier-prime', [400,700]], 'Nunito Sans': ['nunito-sans', [200,300,400,500,600,700,800,900]], 'Crimson Text': ['crimson-text', [400,600,700]],
   'Archivo Narrow': ['archivo-narrow', [400,500,600,700]], 'Commissioner': ['commissioner', [100,200,300,400,500,600,700,800,900]],
-  'Share Tech Mono': ['share-tech-mono', [400]], 'Orbitron': ['orbitron', [400,500,600,700,800,900]] };
+  'Share Tech Mono': ['share-tech-mono', [400]], 'Orbitron': ['orbitron', [400,500,600,700,800,900]],
+  'Major Mono Display': ['major-mono-display', [400]], 'Public Sans': ['public-sans', [100,200,300,400,500,600,700,800,900]] };
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;

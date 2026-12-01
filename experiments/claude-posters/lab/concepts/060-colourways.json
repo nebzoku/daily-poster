@@ -1,0 +1,591 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-01.png",
+   "font": "Major Mono Display",
+   "weight": 400,
+   "text_font": "Public Sans",
+   "caps": true,
+   "lines": [
+    "CRACKS",
+    "IN THE PERFECT LOCK"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "remap": {
+    "#FFFFFF": "#FFFFFF"
+   }
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-01.png",
+   "font": "Major Mono Display",
+   "weight": 400,
+   "text_font": "Public Sans",
+   "caps": true,
+   "lines": [
+    "CRACKS",
+    "IN THE PERFECT LOCK"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "remap": {
+    "#473CED": "#6E717E",
+    "#3229AE": "#4F515B",
+    "#3D34D1": "#60636E",
+    "#9E9CF3": "#ABADB2",
+    "#CFCEF8": "#D5D5D8",
+    "#6E717E": "#473CED",
+    "#4F515B": "#3229AE",
+    "#60636E": "#3D34D1",
+    "#ABADB2": "#9E9CF3",
+    "#D5D5D8": "#CFCEF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-01.png",
+   "font": "Major Mono Display",
+   "weight": 400,
+   "text_font": "Public Sans",
+   "caps": true,
+   "lines": [
+    "CRACKS",
+    "IN THE PERFECT LOCK"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "remap": {
+    "#473CED": "#161B40",
+    "#3229AE": "#0D112C",
+    "#3D34D1": "#121637",
+    "#9E9CF3": "#96979D",
+    "#CFCEF8": "#CCCCCE",
+    "#161B40": "#473CED",
+    "#0D112C": "#3229AE",
+    "#121637": "#3D34D1",
+    "#96979D": "#9E9CF3",
+    "#CCCCCE": "#CFCEF8"
+   }
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-02.png",
+   "font": "Public Sans",
+   "weight": 800,
+   "text_font": "Public Sans",
+   "caps": false,
+   "lines": [
+    "Unbreakable",
+    "on paper only"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 0,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "The AI company says the discovery poses no practical threat to the security of encrypted information.",
+   "finish": "screen",
+   "stock": "newsprint",
+   "remap": {
+    "#FFFFFF": "#FFFFFF"
+   },
+   "shiftY": 224
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-02.png",
+   "font": "Public Sans",
+   "weight": 800,
+   "text_font": "Public Sans",
+   "caps": false,
+   "lines": [
+    "Unbreakable",
+    "on paper only"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 0,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "The AI company says the discovery poses no practical threat to the security of encrypted information.",
+   "finish": "screen",
+   "stock": "newsprint",
+   "remap": {
+    "#473CED": "#6E717E",
+    "#3229AE": "#4F515B",
+    "#3D34D1": "#60636E",
+    "#9E9CF3": "#ABADB2",
+    "#CFCEF8": "#D5D5D8",
+    "#6E717E": "#473CED",
+    "#4F515B": "#3229AE",
+    "#60636E": "#3D34D1",
+    "#ABADB2": "#9E9CF3",
+    "#D5D5D8": "#CFCEF8"
+   },
+   "shiftY": 224
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-02.png",
+   "font": "Public Sans",
+   "weight": 800,
+   "text_font": "Public Sans",
+   "caps": false,
+   "lines": [
+    "Unbreakable",
+    "on paper only"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 0,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "The AI company says the discovery poses no practical threat to the security of encrypted information.",
+   "finish": "screen",
+   "stock": "newsprint",
+   "remap": {
+    "#473CED": "#161B40",
+    "#3229AE": "#0D112C",
+    "#3D34D1": "#121637",
+    "#9E9CF3": "#96979D",
+    "#CFCEF8": "#CCCCCE",
+    "#161B40": "#473CED",
+    "#0D112C": "#3229AE",
+    "#121637": "#3D34D1",
+    "#96979D": "#9E9CF3",
+    "#CCCCCE": "#CFCEF8"
+   },
+   "shiftY": 224
+  }
+ },
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-03-bands.png",
+   "font": "Public Sans",
+   "weight": 900,
+   "text_font": "Public Sans",
+   "caps": true,
+   "lines": [
+    "A KEY",
+    "WITHOUT A DOOR"
+   ],
+   "sides": [
+    "R",
+    "R"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives.",
+   "finish": "crisp",
+   "stock": "uncoated",
+   "remap": {
+    "#FFFFFF": "#FFFFFF"
+   },
+   "subMinW": 128
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-03-bands.png",
+   "font": "Public Sans",
+   "weight": 900,
+   "text_font": "Public Sans",
+   "caps": true,
+   "lines": [
+    "A KEY",
+    "WITHOUT A DOOR"
+   ],
+   "sides": [
+    "R",
+    "R"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives.",
+   "finish": "crisp",
+   "stock": "uncoated",
+   "remap": {
+    "#ABADB2": "#F3F1EC",
+    "#D5D5D8": "#F3F1EC"
+   },
+   "subMinW": 128
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/scamp-03-bands.png",
+   "font": "Public Sans",
+   "weight": 900,
+   "text_font": "Public Sans",
+   "caps": true,
+   "lines": [
+    "A KEY",
+    "WITHOUT A DOOR"
+   ],
+   "sides": [
+    "R",
+    "R"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives.",
+   "finish": "crisp",
+   "stock": "uncoated",
+   "remap": {
+    "#473CED": "#161B40",
+    "#3229AE": "#0D112C",
+    "#3D34D1": "#121637",
+    "#9E9CF3": "#96979D",
+    "#CFCEF8": "#CCCCCE",
+    "#161B40": "#473CED",
+    "#0D112C": "#3229AE",
+    "#121637": "#3D34D1",
+    "#96979D": "#9E9CF3",
+    "#CCCCCE": "#CFCEF8"
+   },
+   "subMinW": 128
+  }
+ }
+}

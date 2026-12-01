@@ -67,7 +67,7 @@ window.POSTER = async () => {
     g.putImageData(id, 0, 0);
     snap(`step-glitch-${++step}`, out);
   }
-  // Ben, 1 Dec (4B): a 10% black over the mask rectangles behind PERFECT, to darken them on purpose (exactly the boxes)
+  // Ben, 1 Dec (4B): a 20% black (first 10%) over the mask rectangles behind PERFECT, to darken them on purpose (exactly the boxes)
   for (const [i, a] of C.shade || []) {
     const r = boxes[i]; g.save(); g.globalAlpha = a; g.fillStyle = '#000000'; g.fillRect(r.x, r.y, r.w, r.h); g.restore();
   }

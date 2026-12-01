@@ -41,7 +41,7 @@ for n, pk in enumerate(picks):
         os.replace(f'deliver/reel/{issue}-{c}-{x}-making-of.mp4', f'{stem}-making-of.mp4')
     elif not os.path.exists(f'out/{issue}-{c}-{x}.png'): subprocess.run(['node', 'render.mjs', poster], check=True)
     subprocess.run(['python3', 'carousel.py', f'out/{issue}-{c}-{x}.png', stem], check=True)
-    print(f'{pk}: {stem}-zoom-2..5.jpg' + (', making-of reel' if n == 0 else ''))
+    print(f'{pk}: {stem}-zoom-2..5.jpg' + (', making-of reel' if n == 0 and VIDEO else ''))
 
 # moving days: the favourite moves
 c, x = fc, fx

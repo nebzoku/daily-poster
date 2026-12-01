@@ -78,7 +78,7 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    templates + log (not the renders).
 6b. Instagram extras, once Ben has picked and the picks are in the archive: `python3 lab/extras.py <issue> <picks, his
    favourite first>` (e.g. `1B 3A`) makes the close-ups only. The making-of reel (and on moving days the moving version)
-   waits until Ben confirms the final pick (STYLE.md Round 45), then `python3 lab/extras.py <issue> <picks> --video`. Every pick gets close-ups (`site/media/ig/<name>-zoom-2..5.jpg`, the poster in
+   waits until Ben says yes when asked (STYLE.md Round 45: ask every time), then `python3 lab/extras.py <issue> <picks> --video`. Every pick gets close-ups (`site/media/ig/<name>-zoom-2..5.jpg`, the poster in
    quarters), so it goes out as a five-frame carousel; his favourite also gets the making-of reel (`site/media/ig/<name>-making-of.mp4`). Send Ben
    the reel: he posts it by hand from the Instagram app so he can add music (the API can't); the auto-poster skips it.
 7. When Ben picks, copy the chosen PNGs to `site/showcase/<issue>-<slug>.jpg` (JPEG quality 90) and add entries to the

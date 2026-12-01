@@ -42,11 +42,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   on any style day, alongside the other arrangements (it counts as its own arrangement under Round 33, so still only
   one concept a morning uses each variant). `stretchStack(dst, lines, sides)` in `lib.js` places the lines.
 
-### Round 45 (1 Dec 2026): no videos until the final is agreed
-- **Never make the making-of reel (or a moving version) until Ben has confirmed the final pick in so many words**
-  (Ben, 1 Dec: the 060 2B reel was made the moment he picked, but he still wanted the type changed and a new concept 4
-  then became his favourite; renders burn credits). A pick starts the archive and the close-ups only; the video waits
-  for "that's final" or similar. `extras.py` makes close-ups only unless run with `--video`.
+### Round 45 (1 Dec 2026): ask before making any video
+- **Never make the making-of reel (or a moving version) without asking Ben first, every time** (Ben, 1 Dec: the 060
+  2B reel was made the moment he picked, but he still wanted changes and a new concept 4 then became his favourite;
+  renders burn credits). Once the picks are in the archive, ask "Shall I go ahead and make the making-of reel for
+  <Title>?" and only on a yes run `extras.py <issue> <picks> --video`. Without `--video`, `extras.py` makes close-ups only.
+- Ben doesn't want to edit automations himself: when a rule changes how the daily run works, update the scheduled task
+  and the toolkit directly.
 
 ### Round 44 (1 Dec 2026): Major Mono Display has its own rules
 Ben on 060 concept 1 ("I kind of hate it"): set in capitals it came out as the face's chunky alternate set, tightly

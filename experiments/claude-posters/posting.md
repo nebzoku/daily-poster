@@ -42,7 +42,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 058 Born Into Warm Water, making-of reel (artboard-first) | 29 Nov | 1 Dec | Tue 1 Dec, 17:00 | |
 | 059 Patience Beneath Our Feet, making-of reel (finished-first; Ben, 30 Nov: the other pick gets the making-of, so people see both) | 30 Nov | 2 Dec | Wed 2 Dec, 17:00 | |
 | 059 Worms Moved the Earth, moving poster as a Reel (9:16, deliver/motion/059-c5-a-motion-reel.mp4; Ben, 30 Nov: 059's one grid post) | 30 Nov | 1 Dec | Tue 1 Dec, 13:00 | |
-| 060 making-of reel (waiting for Ben's final pick; Round 45) | 1 Dec | 3 Dec | Thu 3 Dec, 17:00 once confirmed | |
+| 060 Cracks in the Perfect Lock, making-of reel (only if Ben says yes; Round 45) | 1 Dec | 3 Dec | Thu 3 Dec, 17:00 once confirmed | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -53,5 +53,5 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - From 27 Nov, one grid post a day: 055's picks (1A, 3C) together at 13:00 on 27 Nov; 056's on Sat 28 Nov: 6B illustrated Where No Road Reaches as the cover, then 7A, 2B and 3A.
 - Mon 30 Nov, 13:00: 058's picks as one carousel: 2C Born Into Warm Water as the cover, then 1C Forty Years Then One Calf, each with all four close-ups.
 - Sun 29 Nov, 13:00: 057's picks as one carousel: 1B A Millimetre at a Time as the cover, then 2C The Ground Gives Way Slowly and 3C Seen From Orbit Cities Settle, each with its close-ups.
-- Wed 2 Dec, 13:00: 060's pick, 2B Unbreakable on Paper Only, with its four close-ups.
+- Wed 2 Dec, 13:00: 060's pick, 4B Cracks in the Perfect Lock (on its own), with its four close-ups.
 - Tue 1 Dec: 059 posts nothing automatically. Ben posts 5A Worms Moved the Earth by hand as a Reel; 4A Patience Beneath Our Feet stays in the archive and is seen through its making-of reel on Wed.

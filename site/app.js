@@ -440,7 +440,8 @@
     if (isIntersecting) { if (!v.src) v.src = v.dataset.src; v.muted = true; v.play().catch(() => {}); } else v.pause();
   }), { rootMargin: "200px" }) : null;
   // The grid shows small copies (showcase/thumbs/, made by scripts/thumbs.mjs); the lightbox opens the full-size file.
-  const thumb = (x) => x.image.replace(/^showcase\//, "showcase/thumbs/");
+  const full = (x) => x.image + (x.v ? `?v=${x.v}` : "");
+  const thumb = (x) => x.image.replace(/^showcase\//, "showcase/thumbs/") + (x.v ? `?v=${x.v}` : "");
   function renderArchive() {
     $("archive").hidden = !posters.length;
     const list = shown();
@@ -453,7 +454,7 @@
         el("div", { class: "poster", ...(x.preview && !still ? { style: `background: #111 center / cover no-repeat url("${thumb(x)}")` } : {}) }, x.preview && !still
           ? el("video", { class: "snip", "data-src": x.preview, poster: thumb(x), muted: "", loop: "", playsinline: "", preload: "none", "aria-label": `${posterTitle(x)}, by ${x.designer}` })
           : el("img", { src: thumb(x), alt: `${posterTitle(x)}, by ${x.designer}`, loading: "lazy", decoding: "async",
-              onerror: (e) => { if (e.currentTarget.src.includes("/thumbs/")) e.currentTarget.src = x.image; } }),
+              onerror: (e) => { if (e.currentTarget.src.includes("/thumbs/")) e.currentTarget.src = full(x); } }),
           x.video ? el("span", { class: "tag-video" }, "Video") : null),
         el("p", { class: "cap" }, el("span", {}, `[${pad(x.issue)}] ${posterTitle(x)}`), el("span", {}, x.designer))))));
     $("archive-list").querySelectorAll("video.snip").forEach((v) => (snips ? snips.observe(v) : (v.src = v.dataset.src)));
@@ -487,15 +488,15 @@
     vid.pause();
     // A moving poster plays in place of the picture, with its sound.
     if (x.video) {
-      img.hidden = true; vid.hidden = false; vid.poster = x.image; vid.src = x.video;
-      vid.style.background = `center / contain no-repeat url("${x.image}")`;   // no white flash as it loops
+      img.hidden = true; vid.hidden = false; vid.poster = full(x); vid.src = x.video;
+      vid.style.background = `center / contain no-repeat url("${full(x)}")`;   // no white flash as it loops
       vid.setAttribute("aria-label", `${posterTitle(x)}, by ${x.designer}`);
       vid.play().catch(() => { vid.muted = true; vid.play().catch(() => {}); });
       requestAnimationFrame(() => vid.classList.add("on"));
     } else { vid.hidden = true; vid.removeAttribute("src"); img.hidden = false; }
     const next = new Image();
-    if (!x.video) next.onload = next.onerror = () => { img.src = x.image; img.alt = `${posterTitle(x)}, by ${x.designer}`; requestAnimationFrame(() => img.classList.add("on")); };
-    next.src = x.image;
+    if (!x.video) next.onload = next.onerror = () => { img.src = full(x); img.alt = `${posterTitle(x)}, by ${x.designer}`; requestAnimationFrame(() => img.classList.add("on")); };
+    next.src = full(x);
     // Fetch the neighbours too, so flicking through is instant.
     for (const d of [1, -1]) { const n = lb.list[(lb.i + d + lb.list.length) % lb.list.length]; if (n) new Image().src = n.image; }
     const one = lb.list.length < 2;
@@ -841,6 +842,10 @@ ${frames.join("\n")}
     brief = window.__BRIEF__ || (await loadJSON(d ? `data/${d}.json` : "data/latest.json")) || (await loadJSON("data/latest.json"));
     index = window.__INDEX__ || (await loadJSON("data/index.json", [])) || [];
     showcase = window.__SHOWCASE__ || (await loadJSON("data/showcase.json", [])) || [];
+    // each poster's file hash (from scripts/thumbs.mjs), added to its picture links so a poster replaced under the same
+    // name loads fresh instead of from a cache
+    const vers = (await loadJSON("showcase/thumbs/index.json", {})) || {};
+    showcase = showcase.map((x) => { const v = vers[(x.image || "").split("/").pop()]; return v ? { ...x, v } : x; });
     if (!brief) { $("hero-hl").textContent = "The first brief arrives tomorrow morning."; document.documentElement.classList.add("ready"); return; }
     palette = brief.palette || brief.palettes?.find((p) => p.name === "Vivid") || brief.palettes?.[0];
     document.documentElement.style.setProperty("--accent", palette.colours[0]);

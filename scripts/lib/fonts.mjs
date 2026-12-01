@@ -90,12 +90,25 @@ export const FONT_PAIRS = [
     libre: { foundry: "Tunera Type Foundry", designer: "Maksym Kobuzan", url: "https://www.tunera.xyz/" } },
 ];
 
+// The Twelve Posters of Christmas (Ben, 1 Dec 2026): on the twelve days (scripts/lib/festive.mjs) the pairing comes
+// from this festive set instead: blackletter, engraved and carol-book faces, no novelty Christmas fonts.
+export const FESTIVE_PAIRS = [
+  { id: "unifraktur", display: "UnifrakturMaguntia", text: "IM Fell English" },
+  { id: "grenze-gotisch", display: "Grenze Gotisch", text: "Grenze" },
+  { id: "cinzel-decorative", display: "Cinzel Decorative", text: "Cormorant Garamond" },
+  { id: "pirata", display: "Pirata One", text: "Spline Sans Mono" },
+  { id: "im-fell-sc", display: "IM Fell English SC", text: "Spectral" },
+  { id: "texturina", display: "Texturina", text: "DM Mono" },
+  { id: "bodoni-moda", display: "Bodoni Moda", text: "Jost" },
+  { id: "dm-serif", display: "DM Serif Display", text: "Courier Prime" },
+];
+
 // No typeface may appear in two briefs within this many days.
 export const TYPE_COOLDOWN_DAYS = 14;
 
 // Pairings whose faces haven't been used recently. `recent` is a list of earlier briefs.
 // If too few are left (it shouldn't happen with this list), relax to a week, then to anything.
-export function availablePairs(recent, date, daysBetween) {
+export function availablePairs(recent, date, daysBetween, list = FONT_PAIRS) {
   const usedWithin = (days) => {
     const used = new Set();
     for (const b of recent) {
@@ -107,14 +120,14 @@ export function availablePairs(recent, date, daysBetween) {
   };
   for (const days of [TYPE_COOLDOWN_DAYS, 7, 0]) {
     const used = usedWithin(days);
-    const ok = FONT_PAIRS.filter((f) => !used.has(f.display) && !used.has(f.text));
+    const ok = list.filter((f) => !used.has(f.display) && !used.has(f.text));
     if (ok.length >= 3) return ok;
   }
-  return FONT_PAIRS;
+  return list;
 }
 
 export function fontPair(id) {
-  return FONT_PAIRS.find((f) => f.id === id) || FONT_PAIRS[0];
+  return [...FONT_PAIRS, ...FESTIVE_PAIRS].find((f) => f.id === id) || FONT_PAIRS[0];
 }
 
 const plus = (n) => n.replace(/ /g, "+");

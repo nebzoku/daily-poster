@@ -45,7 +45,15 @@ const FS = { 'Manrope': ['manrope', [200,300,400,500,600,700,800]], 'Libre Frank
   'Courier Prime': ['courier-prime', [400,700]], 'Nunito Sans': ['nunito-sans', [200,300,400,500,600,700,800,900]], 'Crimson Text': ['crimson-text', [400,600,700]],
   'Archivo Narrow': ['archivo-narrow', [400,500,600,700]], 'Commissioner': ['commissioner', [100,200,300,400,500,600,700,800,900]],
   'Share Tech Mono': ['share-tech-mono', [400]], 'Orbitron': ['orbitron', [400,500,600,700,800,900]],
-  'Major Mono Display': ['major-mono-display', [400]], 'Public Sans': ['public-sans', [100,200,300,400,500,600,700,800,900]] };
+  'Major Mono Display': ['major-mono-display', [400]], 'Public Sans': ['public-sans', [100,200,300,400,500,600,700,800,900]],
+  // The Twelve Posters of Christmas (25 Dec to 5 Jan): the festive set (scripts/lib/fonts.mjs FESTIVE_PAIRS)
+  'UnifrakturMaguntia': ['unifrakturmaguntia', [400]], 'IM Fell English': ['im-fell-english', [400]],
+  'Grenze Gotisch': ['grenze-gotisch', [100,200,300,400,500,600,700,800,900]], 'Grenze': ['grenze', [100,200,300,400,500,600,700,800,900]],
+  'Cinzel Decorative': ['cinzel-decorative', [400,700,900]], 'Cormorant Garamond': ['cormorant-garamond', [300,400,500,600,700]],
+  'Pirata One': ['pirata-one', [400]], 'IM Fell English SC': ['im-fell-english-sc', [400]], 'Spectral': ['spectral', [200,300,400,500,600,700,800]],
+  'Texturina': ['texturina', [100,200,300,400,500,600,700,800,900]], 'DM Mono': ['dm-mono', [300,400,500]],
+  'Bodoni Moda': ['bodoni-moda', [400,500,600,700,800,900]], 'Jost': ['jost', [100,200,300,400,500,600,700,800,900]],
+  'DM Serif Display': ['dm-serif-display', [400]] };
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;

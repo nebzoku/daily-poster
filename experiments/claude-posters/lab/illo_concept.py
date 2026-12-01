@@ -42,7 +42,8 @@ split = {'top': len(lines), 'bottom': 0}.get(z, 1 if len(lines) > 1 else len(lin
 dt = datetime.date.fromisoformat(d)
 base = {'scamp': f'/experiments/claude-posters/scamps/{d}/scamp-{num}.png', 'font': display, 'weight': weight, 'text_font': text, 'caps': caps,
         'lines': lines, 'sides': ['C'] * len(lines), 'split': split, 'cols': cols, 'palette': pal,
-        'furniture': ['(Daily Poster)', f'(No. {issue})', f"({dt.strftime('%A')} {dt.day} {dt.strftime('%B')})", f"({b['story']['source']})"],
+        'furniture': ['(Daily Poster)', f'(No. {issue})', f"({dt.strftime('%A')} {dt.day} {dt.strftime('%B')})", f"({b['story']['source']})"]
+                     + ([f"(Day {b['festive']['day']} of 12)"] if b.get('festive') else []),   # the Twelve Posters of Christmas
         'subline': b['sublines'][0], 'finish': finish, 'stock': stock}
 swap = lambda a, c: {**{x: y for x, y in zip(fam[pal[a]], fam[pal[c]])}, **{y: x for x, y in zip(fam[pal[a]], fam[pal[c]])}}
 ways_path = f'concepts/{issue}-colourways.json'

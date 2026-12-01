@@ -29,6 +29,30 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
+Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on
+(`scripts/lib/festive.mjs`, `brief.festive`: day N of 12) and off again after 5 January.
+- **The story is always Christmas** (from 1 January, New Year and winter festivities count too), treated as a cultural
+  season; the usual avoid list still applies.
+- **Each day has its own red-and-green palette** (Holly, Spruce, Cranberry, Ivy, Poinsettia, Mistletoe, Robin, Fir,
+  Ruby, Mint, Scarlet, Laurel), a red lead and a green lead alternating, with tints and shades as usual. The
+  highlight is Frost (icy blue) or Sugarplum (violet). **Still no gold**, in any finish: no gold foil, no
+  gold-coloured lights.
+- **Festive typefaces** (`FESTIVE_PAIRS`: blackletter, engraved and carol-book faces, no novelty Christmas fonts).
+  Blackletter is caps-and-lowercase by nature: never all caps (unreadable). Serifs are fine as the headline these
+  days, a welcome exception to Rule 3.
+- **Fairy lights on every poster**, from the brief's real fairy-light photos (`images` with `role: "fairy-lights"`,
+  two a day) through `fairyLights(photo, cols, o)` in `lib.js`: the photo's brightest points are the bulbs, each
+  keeping its photographed shape, recoloured in turn in the day's reds, greens and pale, with a soft glow. Never
+  drawn in code. Where they go is part of each concept (strung along a grid line, round the headline, through the
+  image, a field behind the type), different on each concept; they never sit over small type.
+- **The style rotation keeps going** (Round 36), with the festive palette, faces and lights on top. Ben will adjust the
+  styles as we see how the festive pieces work.
+- Furniture adds the day: `(Day N of 12)` (illustrated concepts get it from `illo_concept.py`), and the subline
+  balances to the furniture's line count as usual.
+- The brief's site shows the twelve festive colours as the colour wheel on those days. The ordinary wheel keeps turning
+  underneath (colour name, profile picture), so nothing jumps after 5 January.
+
 ### Round 48 (1 Dec 2026): even gaps, crops on the grid, and the doubled grid
 - **Match the gaps around a block of small type** (Ben on 060 2B: it looked uneven and squashed at the bottom). When
   small type sits between an image and the headline, the gap from the image's edge to the small type's cap height

@@ -1355,3 +1355,42 @@ function subjectTones(im, crop, w, h, { body = 0.58, feat = 0.14, blur = 0.6 } =
   const b = lumMask(L, 1 - body, { blur, invert: true }), f = inter(lumMask(L, 1 - feat, { blur, invert: true }), b);
   return { img, body: b, feat: f };
 }
+
+// ---------- The Twelve Posters of Christmas (Ben, 1 Dec 2026; STYLE Round 49) ----------
+// fairyLights(photo, cols, o): the light pattern every festive poster carries, taken from one of the brief's real
+// fairy-light photos (images with role "fairy-lights"), never drawn. The photo's brightest points are the bulbs; each
+// bulb keeps its own photographed shape and is recoloured in turn from cols (the day's reds, greens and pale), with a
+// soft glow of the same colour. Returns a transparent layer to draw over (or under) the poster.
+//   o.rect   where the photo is laid (cover), default the whole sheet
+//   o.share  the brightest share of the photo that counts as bulbs (default 0.025)
+//   o.glow   glow radius in px (default 10; 0 for none)  o.glowAlpha (default 0.55)
+//   o.min    smallest bulb kept, in px of area (default 6); o.max largest (default 900: bigger bright patches, like a sky
+//            or a lit sign, aren't bulbs)
+function fairyLights(photo, cols, o = {}) {
+  const r = o.rect || { x: 0, y: 0, w: W, h: H }, share = o.share ?? 0.025, min = o.min ?? 6, max = o.max ?? 900;
+  const src = canvas(); cover(src.g, photo, r);
+  const WK = W * K, HK = H * K, sd = src.g.getImageData(0, 0, WK, HK).data;
+  // luminance threshold at the brightest `share` of the laid area
+  const hist = new Uint32Array(256); let n = 0;
+  const x0 = Math.round(r.x * K), y0 = Math.round(r.y * K), x1 = Math.round((r.x + r.w) * K), y1 = Math.round((r.y + r.h) * K);
+  const L = new Uint8Array(WK * HK);
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const q = y * WK + x, p = q * 4; const l = (0.2126 * sd[p] + 0.7152 * sd[p + 1] + 0.0722 * sd[p + 2]) | 0; L[q] = l; hist[l]++; n++; }
+  let acc = 0, thr = 255; for (let v = 255; v >= 0; v--) { acc += hist[v]; if (acc >= n * share) { thr = v; break; } }
+  thr = Math.max(thr, 150);
+  // label the bulbs (4-connected), then colour each one in turn
+  const lab = new Int32Array(WK * HK).fill(-1), rgb = cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
+  const out = canvas(), id = out.g.createImageData(WK, HK), d = id.data; let blob = 0;
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
+    const q0 = y * WK + x; if (L[q0] < thr || lab[q0] >= 0) continue;
+    const st = [q0], px = []; lab[q0] = blob;
+    while (st.length) { const q = st.pop(); px.push(q); const qx = q % WK; for (const t of [q - 1, q + 1, q - WK, q + WK]) { if (t < 0 || t >= WK * HK || lab[t] >= 0 || L[t] < thr) continue; if ((t === q - 1 && qx === 0) || (t === q + 1 && qx === WK - 1)) continue; lab[t] = blob; st.push(t); } }
+    if (px.length >= min * K * K && px.length <= max * K * K) { const c = rgb[blob % rgb.length]; for (const q of px) { const p = q * 4; d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2]; d[p + 3] = 255; } }
+    blob++;
+  }
+  out.g.putImageData(id, 0, 0);
+  const glow = o.glow ?? 10;
+  if (!glow) return out;
+  const res = canvas(); res.g.save(); res.g.filter = `blur(${glow * K}px)`; res.g.globalAlpha = o.glowAlpha ?? 0.55; draw(res.g, out); res.g.restore();
+  draw(res.g, out);
+  return res;
+}

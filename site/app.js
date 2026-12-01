@@ -187,13 +187,16 @@
   // The wheel runs in day order, past to future, with today in the middle at triple width.
   // The wheel steps backwards one place a day, so yesterday is the next colour along.
   function renderColour() {
-    const t = WHEEL.findIndex(([n]) => n === brief.colour.name);
-    const at = (k) => WHEEL[((t + k) % 12 + 12) % 12];
+    // The Twelve Posters of Christmas (25 Dec to 5 Jan): the wheel shows the twelve festive colours, today's day in the middle
+    const fw = brief.festive?.wheel, wheel = fw || WHEEL;
+    const t = fw ? brief.festive.day - 1 : WHEEL.findIndex(([n]) => n === brief.colour.name);
+    const at = fw ? (k) => wheel[((t - k) % 12 + 12) % 12] : (k) => WHEEL[((t + k) % 12 + 12) % 12];
     const order = [5, 4, 3, 2, 1, 0, -1, -2, -3, -4, -5, -6].map((k) => ({ k, c: at(k) }));
     $("wheel").replaceChildren(...order.map(({ k, c: [n, h] }) => el("i", { class: k === 0 ? "on" : "", title: n, style: `background: ${h}` })));
-    $("wheel").setAttribute("aria-label", `The colour wheel: ${brief.colour.yesterday} yesterday, ${brief.colour.name} today, ${brief.colour.tomorrow} tomorrow`);
+    $("wheel").setAttribute("aria-label", fw ? `${brief.festive.title}, day ${brief.festive.day} of 12: ${at(1)[0]} yesterday, ${at(0)[0]} today, ${at(-1)[0]} tomorrow`
+      : `The colour wheel: ${brief.colour.yesterday} yesterday, ${brief.colour.name} today, ${brief.colour.tomorrow} tomorrow`);
     const row = (label, [n, h], now) => el("span", { class: now ? "now" : "" }, el("i", { style: `background:${h}` }), `${label} · ${n}`);
-    $("wheel-key").replaceChildren(row("Yesterday", at(1)), row("Today", at(0), true), row("Tomorrow", at(-1)));
+    $("wheel-key").replaceChildren(row("Yesterday", at(1)), row(fw ? `Day ${brief.festive.day} of 12` : "Today", at(0), true), row("Tomorrow", at(-1)));
 
     // Text on each band: the palette's darkest or lightest, whichever reads better.
     const [, light, , dark] = palette.colours;

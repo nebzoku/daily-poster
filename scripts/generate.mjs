@@ -12,8 +12,9 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { XMLParser } from "fast-xml-parser";
 import { wheelFor, paletteFor, issueNumber, ALWAYS, daysBetween, highlightFor, shadesFor } from "./lib/palette.mjs";
-import { FONT_PAIRS, fontPair, fontAssets, availablePairs, TYPE_COOLDOWN_DAYS } from "./lib/fonts.mjs";
-import { gatherCandidates, gatherTextures, polyhavenFile, interleave, imageBlock } from "./lib/images.mjs";
+import { FONT_PAIRS, FESTIVE_PAIRS, fontPair, fontAssets, availablePairs, TYPE_COOLDOWN_DAYS } from "./lib/fonts.mjs";
+import { gatherCandidates, gatherTextures, polyhavenFile, interleave, imageBlock, unsplash } from "./lib/images.mjs";
+import { festiveFor, festivePrompt, FAIRY_QUERIES } from "./lib/festive.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "site", "data");
@@ -343,6 +344,20 @@ async function chooseImages(brief, story, colour) {
   return { images: picked.images.map(clean), textures: picked.textures.map(clean) };
 }
 
+// Festive days: two photos of fairy lights join the brief's images (role "fairy-lights"), for the light pattern
+// every Christmas poster carries (scripts/lib/festive.mjs).
+async function fairyLights(have) {
+  const seen = new Set(have.map((x) => x.id)), out = [];
+  for (const q of FAIRY_QUERIES) {
+    if (out.length >= 2) break;
+    try {
+      for (const c of await unsplash(q, 6)) if (!seen.has(c.id) && out.length < 2) { seen.add(c.id); const { query, polyId, block, ...rest } = c; out.push({ ...rest, role: "fairy-lights" }); }
+    } catch (e) { console.warn(`Fairy lights search "${q}" failed: ${e.message}`); }
+  }
+  if (out.length < 2) console.warn(`Only ${out.length} fairy-light photo(s) found.`);
+  return out;
+}
+
 async function writeIndex() {
   const files = (await readdir(DATA)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().reverse();
   const index = [];
@@ -379,14 +394,16 @@ async function main() {
 
   const wheel = wheelFor(date);
   const recent = await recentBriefs();
-  const pairsOk = availablePairs(recent, date, daysBetween);
+  const fest = festiveFor(date);   // the Twelve Posters of Christmas, 25 Dec to 5 Jan
+  const pairsOk = availablePairs(recent, date, daysBetween, fest ? FESTIVE_PAIRS : FONT_PAIRS);
   console.log(`${pairsOk.length} of ${FONT_PAIRS.length} typeface pairings available today.`);
-  let prompt = briefPrompt(stories, recent, wheel.name, pairsOk);
+  let prompt = briefPrompt(stories, recent, fest ? `${fest.name} (a Christmas red and green)` : wheel.name, pairsOk);
+  if (fest) prompt = `${festivePrompt(fest.day)}\n\n${prompt}`;
   let brief, problems = [];
   for (let attempt = 1; attempt <= 3; attempt++) {
     const ask = problems.length ? `${prompt}\n\nYour last attempt had these problems, fix them: ${problems.join("; ")}` : prompt;
     brief = normalise(await askClaude(ask));
-    problems = validate(brief, stories, pairsOk, recent);
+    problems = validate(brief, stories, pairsOk, fest ? [] : recent);   // festive days may share a theme
     if (!problems.length) break;
     // On a thin news day every story may overlap something recent; on the last try, accept it.
     if (attempt === 3 && problems.every((p) => p.startsWith("the theme"))) { console.warn(problems[0]); problems = []; break; }
@@ -411,14 +428,16 @@ async function main() {
     },
     headlines: brief.headlines.map((s) => s.trim()),
     sublines: brief.sublines.map((s) => s.trim()),
-    palette: paletteFor(date),
+    palette: fest ? fest.palette : paletteFor(date),
     always: ALWAYS,
-    highlight: highlightFor(date),
-    shades: shadesFor(paletteFor(date).colours),
+    highlight: fest ? fest.highlight : highlightFor(date),
+    shades: shadesFor((fest ? fest.palette : paletteFor(date)).colours),
+    ...(fest ? { festive: { day: fest.day, of: fest.of, title: fest.title, name: fest.name, wheel: fest.wheel } } : {}),
     type: { ...pair, reason: brief.fontReason, ...fontAssets(pair) },
     grid: { format: "A-size", size: [1080, 1528], columns: 8, rows: 8, margin: 16, gutter: 0, column: 131, row: 187, unit: "px" },
-    ...(await chooseImages(brief, story, wheel.name)),
+    ...(await chooseImages(brief, story, fest ? fest.name : wheel.name)),
   };
+  if (fest) result.images.push(...(await fairyLights(result.images)));
 
   await writeFile(out, JSON.stringify(result, null, 2) + "\n");
   await writeIndex();

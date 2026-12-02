@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-02",
+  "palette": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Red",
+    "hex": "#F33446",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Clear Water Remembers Its Way",
+      "angle": "very high looking down, straight onto a winding stream",
+      "headlineZone": "top",
+      "highlightElement": "a small kayak-less red wooden footbridge plank rail? no: a single red wellington boot standing on the bank",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, risograph print feel with paper grain. Very high angle looking straight down on a chalk stream newly restored: a clear, shallow, spring-fed channel meandering through water meadow, pale blue water (#D4E6FE and #2987F1) showing gravel bed, streaming water-crowfoot weed in thin ripple lines, short hatched blades of grass in slate grey (#6A727D) and deep navy (#041F3F) tones. Two small workers seen from above and behind in waders, one a broad older Black woman with a grey headwrap, the other a slim South Asian young man with a beanie, kneeling to place logs and gravel along the bank; hands drawn correctly with five fingers and full-length thumbs, faces barely visible, a few simple lines. Fine worn black contour lines, one cel-shadow tone per surface, hard-edged shadows. The top 20% of the image is plain flat pale blue (#D4E6FE) with no detail, left calm for a headline. The red wellington boot is solid red (#F33446), the only red thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Rare Rivers Run Clear Again",
+      "angle": "low angle at water level, looking along the stream toward the horizon",
+      "headlineZone": "top",
+      "highlightElement": "a small red kingfisher-sized float buoy? no: a red fishing-hat on a heron-watching angler",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, with paper grain and risograph feel. A very low, water-level one-point perspective down the middle of a clear chalk stream, ripples drawn as thin lines, translucent water in #2987F1 and #D4E6FE over pale gravel, waving green-blue weed strands in navy (#041F3F). Banks of hatched reeds and willows in slate grey (#6A727D) lead to a far vanishing point beneath a stepped-band sky in pale blue to white. In the distance on the bank a small elderly white man with a white moustache and glasses, seen in profile, sits on a folding stool fishing, absorbed, simple few-line face, hands correctly drawn with five fingers. A trout shadow slides under the surface. Hard-edged shadow shapes from the willows. Top 25% of the image is plain flat pale blue sky with no detail for a headline. The angler's hat is solid red (#F33446), the only red thing in the whole image; it is the focal point. Black fine worn ink contour lines. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Beneath the Chalk, a Current",
+      "angle": "cutaway cross-section showing ground beneath and stream above",
+      "headlineZone": "top",
+      "highlightElement": "a single red marker flag on a survey stake at the stream edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, risograph print feel, paper grain. A side cutaway diagram-like scene: top strip shows a gentle green-grey meadow and a clear stream; beneath, a cut-away of white chalk hills in pale blue-white (#D4E6FE, #FFFFFF) with layered hatched strata and grey (#6A727D) flints, with thin blue (#2987F1) veins of groundwater seeping upward through the chalk into the stream, stepped bands of colour, deep navy (#041F3F) underground cavities. On the meadow a small woman council ecologist, East Asian, middle-aged, short bob and hard hat, kneels in profile with a clipboard-free notebook, face a few simple lines, five-fingered hands correctly drawn. Fine worn black contour lines, one cel-shadow tone per surface, hard shadows. The top 22% of the image is plain flat pale blue with no detail for the headline. The survey stake flag is solid red (#F33446), the only red thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Clear Water Remembers Its Way",
+      "angle": "slight fish-eye from the middle of a stone footbridge looking along the stream and village",
+      "headlineZone": "bottom",
+      "highlightElement": "a red umbrella carried by a walking child on the bridge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, risograph print feel, paper grain. Slight fish-eye view from a low stone bridge over a restored chalk stream, curving flint-and-brick cottages and a church tower receding in two-point perspective, clear water in #2987F1 and #D4E6FE with thin ripple lines and weed, brick courses and hatched grass in navy (#041F3F) and slate (#6A727D), stepped pale-blue sky with white clouds. On the bridge, small figures seen from behind: a tall Black father in a flat cap and a small child, plus a South Asian woman in a long coat and headscarf leaning on the parapet looking at the water; faces absent or minimal, hands correctly drawn with five fingers and full thumbs. Hard-edged shadows across the lane. The bottom 22% of the image is plain flat deep navy (#041F3F) foreground with no detail for the headline. The child's umbrella is solid red (#F33446), the only red thing in the whole image; it is the focal point. Fine worn black ink contour lines. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    }
+  ]
+}

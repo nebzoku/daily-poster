@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-02",
+  "queries": [
+    "aerial view chalk stream",
+    "low angle stone bridge river",
+    "water wheel worm's eye",
+    "chalk boulder close up",
+    "wading volunteer hands clearing riverbank",
+    "top down clear shallow stream gravel",
+    "council worker kneeling riverbank planting",
+    "fisheye view river meadow"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "green moss on gray rocks in river",
+      "credit": "Elimende Inagella",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-moss-on-gray-rocks-in-river-i3gRsyQvjPo?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "a stream of water running over rocks in a stream",
+      "credit": "May Cloud",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-stream-of-water-running-over-rocks-in-a-stream-gSgPbMt90n0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "green moss on rocks on water",
+      "credit": "THLT LCX",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-moss-on-rocks-on-water-zLnD9CIgwAI?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "a body of water surrounded by dry grass",
+      "credit": "Caleb Wright",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-body-of-water-surrounded-by-dry-grass-CabRglVKPz0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "a close up of a stream of water with rocks",
+      "credit": "May Cloud",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-stream-of-water-with-rocks-qpr-0mMLys4?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "Dune Landscape with Oak Tree, 1650–55",
+      "credit": "Jacob van Ruisdael",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/337493",
+      "query": "aerial view chalk stream"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "The Salzach Valley with a View of the Watzmann Massif in the Background, ca. 1595–1600",
+      "credit": "Frederik van Valkenborch",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/343421",
+      "query": "aerial view chalk stream"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "Presentation Drawing of \"The Statue of Liberty Illuminating the World\", 1875",
+      "credit": "Frédéric-Auguste Bartholdi",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/654264",
+      "query": "aerial view chalk stream"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "a stone bridge over a stream in a forest",
+      "credit": "Fabien TWB",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-stone-bridge-over-a-stream-in-a-forest--mK2fgnHQ0Y?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle stone bridge river"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "a stone bridge over a small stream in the snow",
+      "credit": "Kristin O Karlsen",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-stone-bridge-over-a-small-stream-in-the-snow-1aPbGQpzwKw?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle stone bridge river"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "a stone wall with a stone arch",
+      "credit": "Brice Cooper",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-stone-wall-with-a-stone-arch-IfNvsC1IC8k?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle stone bridge river"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "brown wooden wheel with water",
+      "credit": "Drew Bae",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-wooden-wheel-with-water-gIl5b7JPREo?utm_source=daily_poster&utm_medium=referral",
+      "query": "water wheel worm's eye"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "brown wooden bridge over river",
+      "credit": "Huimin Cai",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-wooden-bridge-over-river-mx-DbkaBDRs?utm_source=daily_poster&utm_medium=referral",
+      "query": "water wheel worm's eye"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "a large metal structure",
+      "credit": "Fadi Rahmoun",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-large-metal-structure-rq9tx_u9qR0?utm_source=daily_poster&utm_medium=referral",
+      "query": "water wheel worm's eye"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "a close up of a rock with rocks in the background",
+      "credit": "Kelsey Todd",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-rock-with-rocks-in-the-background-3uZ1pVbCBKQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "chalk boulder close up"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "gray rock formation during daytime",
+      "credit": "Isaac Wolf",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/gray-rock-formation-during-daytime-2q8YBl_piOE?utm_source=daily_poster&utm_medium=referral",
+      "query": "chalk boulder close up"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "a bird is perched on a rock with its beak open",
+      "credit": "Kelsey Todd",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-bird-is-perched-on-a-rock-with-its-beak-open-uvP6jA0m4u4?utm_source=daily_poster&utm_medium=referral",
+      "query": "chalk boulder close up"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "Volunteers collecting trash along a riverbank",
+      "credit": "Vitaly Gariev",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/volunteers-collecting-trash-along-a-riverbank-tX-A7eBc45Q?utm_source=daily_poster&utm_medium=referral",
+      "query": "wading volunteer hands clearing riverbank"
+    }
+  ]
+}

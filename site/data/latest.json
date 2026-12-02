@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-01",
-  "issue": 60,
-  "generatedAt": "2026-12-01T05:08:43.309Z",
+  "date": "2026-12-02",
+  "issue": 61,
+  "generatedAt": "2026-12-02T03:41:48.628Z",
   "colour": {
-    "name": "Indigo",
-    "yesterday": "Violet",
-    "tomorrow": "Blue"
+    "name": "Blue",
+    "yesterday": "Indigo",
+    "tomorrow": "Teal"
   },
   "story": {
-    "title": "Anthropic unveils method to theoretically break post-quantum encryption",
-    "summary": "Anthropic has described a method that could, in theory, break the kinds of encryption designed to withstand quantum computers. The company says the finding poses no practical threat to the security of encrypted information today.",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
-    "published": "2026-12-01T04:02:53.000Z",
-    "theme": "cryptography and computing"
+    "title": "Chalk streams set to be restored as part of project",
+    "summary": "A city council is putting more than £150,000 into restoring chalk streams, the clear, spring-fed rivers found in only a few places in the world. The project aims to bring back the natural flow and habitat of these rare waterways.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm2d9rzy5wnjo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-01T06:22:38.000Z",
+    "theme": "rivers and habitat restoration"
   },
   "headlines": [
-    "Cracks in the Perfect Lock",
-    "Unbreakable, On Paper Only",
-    "A Key Without a Door"
+    "Clear Water Remembers Its Way",
+    "Rare Rivers Run Clear Again",
+    "Beneath the Chalk, a Current"
   ],
   "sublines": [
-    "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
-    "The AI company says the discovery poses no practical threat to the security of encrypted information.",
-    "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives."
+    "A city council is spending more than £150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+    "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+    "The restoration project aims to return natural flow, gravel beds and shelter for the wildlife that depends on these waters."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#473CED",
-      "#DDE3FF",
-      "#6E717E",
-      "#161B40"
+      "#2987F1",
+      "#D4E6FE",
+      "#6A727D",
+      "#041F3F"
     ]
   },
   "always": [
@@ -39,56 +39,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Rose",
-    "hex": "#F33496",
+    "name": "Red",
+    "hex": "#F33446",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#473CED",
+      "colour": "#2987F1",
       "steps": [
-        "#3229AE",
-        "#3D34D1",
-        "#9E9CF3",
-        "#CFCEF8"
+        "#1B62B1",
+        "#2376D4",
+        "#98B6F5",
+        "#CDD9FA"
       ]
     },
     {
-      "colour": "#DDE3FF",
+      "colour": "#D4E6FE",
       "steps": [
-        "#A2A7BC",
-        "#C2C8E1",
-        "#E8ECFF",
-        "#F2F4FF"
+        "#9BA9BB",
+        "#BACAE0",
+        "#E2EEFE",
+        "#EFF5FF"
       ]
     },
     {
-      "colour": "#6E717E",
+      "colour": "#6A727D",
       "steps": [
-        "#4F515B",
-        "#60636E",
-        "#ABADB2",
-        "#D5D5D8"
+        "#4C525A",
+        "#5C646D",
+        "#AAADB2",
+        "#D4D5D7"
       ]
     },
     {
-      "colour": "#161B40",
+      "colour": "#041F3F",
       "steps": [
-        "#0D112C",
-        "#121637",
-        "#96979D",
-        "#CCCCCE"
+        "#02142C",
+        "#031A36",
+        "#95979C",
+        "#CBCCCE"
       ]
     }
   ],
   "type": {
-    "id": "major-mono",
-    "display": "Major Mono Display",
-    "text": "Public Sans",
-    "reason": "Major Mono Display's blocky, grid-built letters feel like cipher and code, while Public Sans keeps the plain facts easy to read.",
-    "css": "https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Public+Sans&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Major+Mono+Display",
-    "textUrl": "https://fonts.google.com/specimen/Public+Sans"
+    "id": "ortica",
+    "display": "Ortica Linear",
+    "text": "Onest",
+    "libre": {
+      "foundry": "Collletttivo",
+      "designer": "Benedetta Bovani",
+      "url": "https://www.collletttivo.it/typefaces/ortica"
+    },
+    "reason": "Ortica Linear's fluid, flowing lines echo a stream's current, while Onest keeps the facts calm and legible.",
+    "css": "/fonts/libre/ortica.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/ortica",
+    "textUrl": "https://fonts.google.com/specimen/Onest",
+    "download": "/fonts/libre/ortica.zip"
   },
   "grid": {
     "format": "A-size",
@@ -106,254 +112,237 @@
   },
   "images": [
     {
-      "id": "unsplash:DnwICAl2Gzc",
+      "id": "unsplash:i3gRsyQvjPo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Glass block window with light filtering through",
-      "credit": "Aram Ramazyan",
-      "creditUrl": "https://unsplash.com/@aramazyan?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/glass-block-window-with-light-filtering-through-DnwICAl2Gzc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Glass block window with light filtering through",
-      "thumb": "https://images.unsplash.com/photo-1769622350438-4ad928d29e6e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1769622350438-4ad928d29e6e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-01/design-01-2160.jpg"
+      "title": "green moss on gray rocks in river",
+      "credit": "Elimende Inagella",
+      "creditUrl": "https://unsplash.com/@elimendeinagella?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-moss-on-gray-rocks-in-river-i3gRsyQvjPo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green moss on gray rocks in river",
+      "thumb": "https://images.unsplash.com/photo-1596466934119-6e23f0b60718?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1596466934119-6e23f0b60718?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-02/design-01-2160.jpg"
     },
     {
-      "id": "met:4763",
+      "id": "met:13315",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Latch Lock, Key, and Catch, 1700–1800",
-      "credit": "American",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/4763",
-      "page": "https://www.metmuseum.org/art/collection/search/4763",
-      "alt": "Latch Lock, Key, and Catch",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146145.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/146145.jpg",
-      "local": "media/2026-12-01/image-02-2160.jpg"
+      "title": "The Trout Pool, 1870",
+      "credit": "Worthington Whittredge",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/13315",
+      "page": "https://www.metmuseum.org/art/collection/search/13315",
+      "alt": "The Trout Pool",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11615.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/DT11615.jpg",
+      "local": "media/2026-12-02/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:JnQm3MT4d84",
+      "id": "unsplash:gSgPbMt90n0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a brightly lit room with a large screen in the background",
-      "credit": "ZENG YILI",
-      "creditUrl": "https://unsplash.com/@zengyili?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-brightly-lit-room-with-a-large-screen-in-the-background-JnQm3MT4d84?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a brightly lit room with a large screen in the background",
-      "thumb": "https://images.unsplash.com/photo-1703590588205-a0842ea6bc85?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1703590588205-a0842ea6bc85?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-01/design-03-2160.jpg"
+      "title": "a stream of water running over rocks in a stream",
+      "credit": "May Cloud",
+      "creditUrl": "https://unsplash.com/@maycloudbackup?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-stream-of-water-running-over-rocks-in-a-stream-gSgPbMt90n0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a stream of water running over rocks in a stream",
+      "thumb": "https://images.unsplash.com/photo-1688799401080-a4e6fe51a861?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1688799401080-a4e6fe51a861?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-02/design-03-2160.jpg"
     },
     {
-      "id": "met:4804",
+      "id": "met:12053",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Lock and Key, 1700–1730",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/4804",
-      "page": "https://www.metmuseum.org/art/collection/search/4804",
-      "alt": "Lock and Key",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/56278.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/56278.jpg",
-      "local": "media/2026-12-01/image-04-2160.jpg"
+      "title": "Brook and Meadow, ca. 1907",
+      "credit": "John Singer Sargent",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/12053",
+      "page": "https://www.metmuseum.org/art/collection/search/12053",
+      "alt": "Brook and Meadow",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DT235921.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/DT235921.jpg",
+      "local": "media/2026-12-02/image-04-2160.jpg"
     },
     {
-      "id": "unsplash:nqXrIWXt8GY",
+      "id": "unsplash:zLnD9CIgwAI",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Blue glass facade of a modern office building with several open windows",
-      "credit": "Rod Sot",
-      "creditUrl": "https://unsplash.com/@rodsot?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/blue-glass-office-building-facade-nqXrIWXt8GY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Blue glass facade of a modern office building with several open windows",
-      "thumb": "https://images.unsplash.com/photo-1788731696816-c6b8335c7f54?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1788731696816-c6b8335c7f54?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-01/design-05-2160.jpg"
+      "title": "green moss on rocks on water",
+      "credit": "THLT LCX",
+      "creditUrl": "https://unsplash.com/@thlt_lcx?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-moss-on-rocks-on-water-zLnD9CIgwAI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green moss on rocks on water",
+      "thumb": "https://images.unsplash.com/photo-1600719657215-d65d8668e142?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600719657215-d65d8668e142?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-02/design-05-2160.jpg"
     },
     {
-      "id": "met:4761",
+      "id": "met:348319",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Latch Lock, Key, and Catch, 1730–70",
-      "credit": "American",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/4761",
-      "page": "https://www.metmuseum.org/art/collection/search/4761",
-      "alt": "Latch Lock, Key, and Catch",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146135.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/146135.jpg",
-      "local": "media/2026-12-01/image-06-2160.jpg"
+      "title": "River Landscape, 17th century",
+      "credit": "Anthonie Waterloo",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/348319",
+      "page": "https://www.metmuseum.org/art/collection/search/348319",
+      "alt": "River Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820057.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP820057.jpg",
+      "local": "media/2026-12-02/image-06-2160.jpg"
     },
     {
-      "id": "met:191341",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Stove plate with cipher of George II, 1736",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/191341",
-      "page": "https://www.metmuseum.org/art/collection/search/191341",
-      "alt": "Stove plate with cipher of George II",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/7792.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/7792.jpg",
-      "local": "media/2026-12-01/image-07-2160.jpg"
-    },
-    {
-      "id": "unsplash:6AvrpIOM40s",
+      "id": "unsplash:CabRglVKPz0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Abstract blue geometric shapes with layered lines",
-      "credit": "Brecht Corbeel",
-      "creditUrl": "https://unsplash.com/@brechtcorbeel?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/abstract-blue-geometric-shapes-with-layered-lines-6AvrpIOM40s?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Abstract blue geometric shapes with layered lines",
-      "thumb": "https://images.unsplash.com/photo-1781707437441-045f14d9f5d3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1781707437441-045f14d9f5d3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-01/design-08-2160.jpg"
+      "title": "a body of water surrounded by dry grass",
+      "credit": "Caleb Wright",
+      "creditUrl": "https://unsplash.com/@calecrunchy?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-body-of-water-surrounded-by-dry-grass-CabRglVKPz0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a body of water surrounded by dry grass",
+      "thumb": "https://images.unsplash.com/photo-1644028932615-0c3e96b8d80b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2F0ZXIlMjByZWVkcyUyMGJsdWV8ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1644028932615-0c3e96b8d80b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2F0ZXIlMjByZWVkcyUyMGJsdWV8ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-02/design-07-2160.jpg"
     },
     {
-      "id": "unsplash:WfwqqHXySPk",
+      "id": "unsplash:qpr-0mMLys4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Modern glass skyscraper against a cloudy sky",
-      "credit": "Axville",
-      "creditUrl": "https://unsplash.com/@axville?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/modern-glass-skyscraper-against-a-cloudy-sky-WfwqqHXySPk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Modern glass skyscraper against a cloudy sky",
-      "thumb": "https://images.unsplash.com/photo-1774358382498-c5e637b009d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1774358382498-c5e637b009d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Ymx1ZSUyMGdsYXNzJTIwbGF0dGljZXxlbnwxfHx8fDE3OTYxMDE3MjN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-01/design-09-2160.jpg"
+      "title": "a close up of a stream of water with rocks",
+      "credit": "May Cloud",
+      "creditUrl": "https://unsplash.com/@maycloudbackup?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-stream-of-water-with-rocks-qpr-0mMLys4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a stream of water with rocks",
+      "thumb": "https://images.unsplash.com/photo-1688799445526-fdcfa8375087?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1688799445526-fdcfa8375087?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Y2xlYXIlMjBzdHJlYW18ZW58MXx8fHwxNzk2MTgyOTA5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-02/design-08-2160.jpg"
     },
     {
-      "id": "met:4762",
+      "id": "met:390073",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Latch Lock, Key, and Catch, 1730–70",
-      "credit": "American",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/4762",
-      "page": "https://www.metmuseum.org/art/collection/search/4762",
-      "alt": "Latch Lock, Key, and Catch",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/146136.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/146136.jpg",
-      "local": "media/2026-12-01/image-10-2160.jpg"
+      "title": "River Landscape, 1800–1900",
+      "credit": "Anonymous, Italian, 19th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/390073",
+      "page": "https://www.metmuseum.org/art/collection/search/390073",
+      "alt": "River Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP803771.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP803771.jpg",
+      "local": "media/2026-12-02/image-09-2160.jpg"
+    },
+    {
+      "id": "met:363844",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "\"The Riverside, Favourable Wind and the Trout Rising as Fast as Possible\", 1830–64",
+      "credit": "John Leech",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/363844",
+      "page": "https://www.metmuseum.org/art/collection/search/363844",
+      "alt": "\"The Riverside, Favourable Wind and the Trout Rising as Fast as Possible\"",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP804699.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP804699.jpg",
+      "local": "media/2026-12-02/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:kG-ZwDuQ8ME",
+      "id": "polyhaven:blue_plaster_wall",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Blue Plaster Wall",
+      "credit": "Dimitrios Savva",
+      "creditUrl": "https://polyhaven.com/a/blue_plaster_wall",
+      "page": "https://polyhaven.com/a/blue_plaster_wall",
+      "alt": "Blue Plaster Wall texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/blue_plaster_wall.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/blue_plaster_wall/blue_plaster_wall_diff_2k.jpg",
+      "local": "media/2026-12-02/texture-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:V6nzK_QYN4g",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "weathered teal concrete wall texture",
+      "title": "a blue and white textured background with small stars",
+      "credit": "Aaron Burden",
+      "creditUrl": "https://unsplash.com/@aaronburden?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-blue-and-white-textured-background-with-small-stars-V6nzK_QYN4g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a blue and white textured background with small stars",
+      "thumb": "https://images.unsplash.com/photo-1552332271-fcd3c889767e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjE4MjkwOXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1552332271-fcd3c889767e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjE4MjkwOXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:k4Lt0CjUnb0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjE4MjkwOXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjE4MjkwOXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:h-LcVG8W1XY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a blackboard",
       "credit": "Annie Spratt",
       "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/weathered-teal-concrete-wall-texture-kG-ZwDuQ8ME?utm_source=daily_poster&utm_medium=referral",
-      "alt": "weathered teal concrete wall texture",
-      "thumb": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:TnQE5X48FMA",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A fine-grained silver metallic texture with a subtle shimmering surface",
-      "credit": "Katie Harp",
-      "creditUrl": "https://unsplash.com/@kharp?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/silver-metallic-texture-with-shimmer-TnQE5X48FMA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A fine-grained silver metallic texture with a subtle shimmering surface",
-      "thumb": "https://images.unsplash.com/photo-1656055448548-e26753307fc7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1656055448548-e26753307fc7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:tRrIXmtOmL4",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
-      "credit": "apryan widodo",
-      "creditUrl": "https://unsplash.com/@apryan_cahyo?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brushed-metal-surface-with-light-reflection-tRrIXmtOmL4?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
-      "thumb": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMG1ldGFsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYxMDE3MjR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:JAkL58H0Xs0",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "Crumpled white paper with a grid pattern",
-      "credit": "Juliette Jardin",
-      "creditUrl": "https://unsplash.com/@juliette23_?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/crumpled-white-paper-with-a-grid-pattern-JAkL58H0Xs0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Crumpled white paper with a grid pattern",
-      "thumb": "https://images.unsplash.com/photo-1773848801744-8479aff48b10?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JhcGglMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTAxNzIzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1773848801744-8479aff48b10?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JhcGglMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MTAxNzIzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-blackboard-h-LcVG8W1XY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a blackboard",
+      "thumb": "https://images.unsplash.com/photo-1528459061998-56fd57ad86e3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Y2hhbGslMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjE4MjkwOXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1528459061998-56fd57ad86e3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Y2hhbGslMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjE4MjkwOXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "padlock",
-      "material": "brushed steel",
-      "image": "media/2026-12-01/object-1.png",
-      "thumb": "media/2026-12-01/object-1-thumb.png",
+      "name": "chalk boulder",
+      "material": "rough white chalk limestone",
+      "image": "media/2026-12-02/object-1.png",
+      "thumb": "media/2026-12-02/object-1-thumb.png",
       "model": {
-        "title": "Combination Padlock",
+        "title": "White rock",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-e3933a6ed40d4e9c87a9e204d6b049f7",
+        "url": "https://sketchfab.com/3d-models/none-f4928e4ac2bf4226880de5af129be31e",
         "licence": "CC Attribution",
-        "creator": "RED2000",
-        "creatorUrl": "https://sketchfab.com/RED2000"
+        "creator": "3dhdscan",
+        "creatorUrl": "https://sketchfab.com/3dhdscan"
+      },
+      "texture": null
+    },
+    {
+      "name": "stone bridge",
+      "material": "weathered stone",
+      "image": "media/2026-12-02/object-2.png",
+      "thumb": "media/2026-12-02/object-2-thumb.png",
+      "model": {
+        "title": "Stone Bridge",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-38879ba7169d4944ac3ef85580f5b1a5",
+        "licence": "CC Attribution",
+        "creator": "xplanepilot",
+        "creatorUrl": "https://sketchfab.com/xplanepilot"
       },
       "texture": {
-        "title": "Blue Metal Plate",
-        "url": "https://polyhaven.com/a/blue_metal_plate"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-01/object-1-spin/",
-        "ext": "webp"
+        "title": "Old Stone Wall",
+        "url": "https://polyhaven.com/a/old_stone_wall"
       }
     },
     {
-      "name": "key",
-      "material": "polished brass",
-      "image": "media/2026-12-01/object-2.png",
-      "thumb": "media/2026-12-01/object-2-thumb.png",
+      "name": "water wheel",
+      "material": "aged wrought iron",
+      "image": "media/2026-12-02/object-3.png",
+      "thumb": "media/2026-12-02/object-3-thumb.png",
       "model": {
-        "title": "Key",
+        "title": "Water Wheel",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-ad78fc71092849ca9cd2f264e14a8167",
+        "url": "https://sketchfab.com/3d-models/none-c895b1559f27483e8b1e6482ca5cc288",
         "licence": "CC Attribution",
-        "creator": "Mr NISHKE",
-        "creatorUrl": "https://sketchfab.com/Sjgtrudeau15"
+        "creator": "MaX3Dd",
+        "creatorUrl": "https://sketchfab.com/MaX3Dd"
       },
       "texture": {
-        "title": "Crepe Satin",
-        "url": "https://polyhaven.com/a/crepe_satin"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-01/object-2-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "chain link",
-      "material": "rusted iron",
-      "image": "media/2026-12-01/object-3.png",
-      "thumb": "media/2026-12-01/object-3-thumb.png",
-      "model": {
-        "title": "Chain",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-e028c056cd234ed981deac0da5e73167",
-        "licence": "CC Attribution",
-        "creator": "Jorada",
-        "creatorUrl": "https://sketchfab.com/Jorada"
-      },
-      "texture": {
-        "title": "Rusty Metal 04",
-        "url": "https://polyhaven.com/a/rusty_metal_04"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-01/object-3-spin/",
-        "ext": "webp"
+        "title": "Corrugated Iron",
+        "url": "https://polyhaven.com/a/corrugated_iron"
       }
     }
   ]

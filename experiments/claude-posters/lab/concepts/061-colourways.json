@@ -1,0 +1,547 @@
+{
+ "c1": {
+  "a": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "furniture5": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday)",
+    "(2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "RARE",
+    "RIVERS",
+    "RUN",
+    "CLEAR",
+    "AGAIN"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "riso",
+   "stock": "rough",
+   "bg": "#041F3F",
+   "tone": [
+    "#02142C",
+    "#041F3F",
+    "#1B62B1",
+    "#2987F1"
+   ],
+   "type": "#D4E6FE",
+   "clear": "#041F3F",
+   "photo": [
+    "#041F3F",
+    "#1B62B1"
+   ],
+   "pix": [
+    "#02142C",
+    "#041F3F",
+    "#1B62B1",
+    "#2987F1",
+    "#98B6F5",
+    "#D4E6FE"
+   ],
+   "tape": "#6A727D"
+  },
+  "b": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "furniture5": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday)",
+    "(2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "RARE",
+    "RIVERS",
+    "RUN",
+    "CLEAR",
+    "AGAIN"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "riso",
+   "stock": "rough",
+   "bg": "#2987F1",
+   "tone": [
+    "#2376D4",
+    "#2987F1",
+    "#98B6F5",
+    "#D4E6FE"
+   ],
+   "type": "#041F3F",
+   "clear": "#2987F1",
+   "photo": [
+    "#2987F1",
+    "#98B6F5"
+   ],
+   "pix": [
+    "#1B62B1",
+    "#2987F1",
+    "#98B6F5",
+    "#D4E6FE",
+    "#EFF5FF"
+   ],
+   "tape": "#FFFFFF"
+  },
+  "c": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "furniture5": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday)",
+    "(2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "RARE",
+    "RIVERS",
+    "RUN",
+    "CLEAR",
+    "AGAIN"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "riso",
+   "stock": "rough",
+   "bg": "#041F3F",
+   "tone": [
+    "#02142C",
+    "#041F3F",
+    "#4C525A",
+    "#6A727D"
+   ],
+   "type": "#FFFFFF",
+   "clear": "#041F3F",
+   "photo": [
+    "#041F3F",
+    "#4C525A"
+   ],
+   "pix": [
+    "#02142C",
+    "#041F3F",
+    "#4C525A",
+    "#6A727D",
+    "#AAADB2"
+   ],
+   "tape": "#D4E6FE"
+  }
+ },
+ "c2": {
+  "a": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "Clear water",
+    "remembers its way"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "paper": "#EFF5FF",
+   "type": "#041F3F",
+   "text": "#041F3F",
+   "remap": {},
+   "scrap": "#FFFFFF",
+   "grain": "#041F3F",
+   "tape": "#AAADB2"
+  },
+  "b": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "Clear water",
+    "remembers its way"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "paper": "#FFFFFF",
+   "type": "#2987F1",
+   "text": "#041F3F",
+   "remap": {},
+   "scrap": "#D4E6FE",
+   "grain": "#041F3F",
+   "tape": "#D4D5D7"
+  },
+  "c": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "Clear water",
+    "remembers its way"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "paper": "#D4E6FE",
+   "type": "#041F3F",
+   "text": "#041F3F",
+   "remap": {
+    "#2987F1": "#041F3F",
+    "#1B62B1": "#02142C",
+    "#2376D4": "#031A36",
+    "#98B6F5": "#95979C",
+    "#CDD9FA": "#CBCCCE",
+    "#041F3F": "#2987F1",
+    "#02142C": "#1B62B1",
+    "#031A36": "#2376D4",
+    "#95979C": "#98B6F5",
+    "#CBCCCE": "#CDD9FA"
+   },
+   "scrap": "#FFFFFF",
+   "grain": "#2987F1",
+   "tape": "#FFFFFF"
+  }
+ },
+ "c3": {
+  "a": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "Beneath the chalk",
+    "a current"
+   ],
+   "subline": "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "bg": "#041F3F",
+   "type": "#2987F1",
+   "text": "#D4E6FE",
+   "remap": {},
+   "water": [
+    "#2987F1",
+    "#D4E6FE"
+   ],
+   "scrap": "#FFFFFF",
+   "grain": "#041F3F",
+   "tape": "#6A727D"
+  },
+  "b": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "Beneath the chalk",
+    "a current"
+   ],
+   "subline": "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "bg": "#D4E6FE",
+   "type": "#041F3F",
+   "text": "#041F3F",
+   "remap": {},
+   "water": [
+    "#041F3F",
+    "#2987F1"
+   ],
+   "scrap": "#FFFFFF",
+   "grain": "#041F3F",
+   "tape": "#FFFFFF"
+  },
+  "c": {
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "lines": [
+    "Beneath the chalk",
+    "a current"
+   ],
+   "subline": "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "bg": "#2987F1",
+   "type": "#041F3F",
+   "text": "#041F3F",
+   "remap": {
+    "#2987F1": "#6A727D",
+    "#1B62B1": "#4C525A",
+    "#2376D4": "#5C646D",
+    "#98B6F5": "#AAADB2",
+    "#CDD9FA": "#D4D5D7",
+    "#6A727D": "#2987F1",
+    "#4C525A": "#1B62B1",
+    "#5C646D": "#2376D4",
+    "#AAADB2": "#98B6F5",
+    "#D4D5D7": "#CDD9FA"
+   },
+   "water": [
+    "#041F3F",
+    "#D4E6FE"
+   ],
+   "scrap": "#FFFFFF",
+   "grain": "#041F3F",
+   "tape": "#D4E6FE"
+  }
+ }
+}

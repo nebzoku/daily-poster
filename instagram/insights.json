@@ -475,7 +475,7 @@
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-02T10:10:05.094Z",
+  "updated": "2026-12-02T11:11:37.386Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -1998,6 +1998,19 @@
         },
         "2026-12-02": {
           "likes": 2,
+          "comments": 0
+        }
+      }
+    },
+    "18123775516757523": {
+      "id": "18123775516757523",
+      "permalink": "https://www.instagram.com/p/Dgcagy-jf1Y/",
+      "posted": "2026-12-02T11:09:49+0000",
+      "title": "Cracks in the Perfect Lock",
+      "issue": "060",
+      "history": {
+        "2026-12-02": {
+          "likes": 0,
           "comments": 0
         }
       }

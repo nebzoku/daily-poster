@@ -55,3 +55,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Sun 29 Nov, 13:00: 057's picks as one carousel: 1B A Millimetre at a Time as the cover, then 2C The Ground Gives Way Slowly and 3C Seen From Orbit Cities Settle, each with its close-ups.
 - Wed 2 Dec, 13:00: 060's picks as one carousel: 4B Cracks in the Perfect Lock as the cover, then 2B Unbreakable on Paper Only, each with all four close-ups.
 - Tue 1 Dec: 059 posts nothing automatically. Ben posts 5A Worms Moved the Earth by hand as a Reel; 4A Patience Beneath Our Feet stays in the archive and is seen through its making-of reel on Wed.
+- Thu 3 Dec, 13:00: 061's picks as one carousel: 3C Beneath the Chalk a Current as the cover, then 2A Clear Water Remembers Its Way and 1A Rare Rivers Run Clear Again, each with its top pair of close-ups.

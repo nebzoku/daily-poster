@@ -307,7 +307,12 @@
         "creator": "3dhdscan",
         "creatorUrl": "https://sketchfab.com/3dhdscan"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-02/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "stone bridge",
@@ -325,6 +330,11 @@
       "texture": {
         "title": "Old Stone Wall",
         "url": "https://polyhaven.com/a/old_stone_wall"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-02/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -343,6 +353,11 @@
       "texture": {
         "title": "Corrugated Iron",
         "url": "https://polyhaven.com/a/corrugated_iron"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-02/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

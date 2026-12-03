@@ -11,7 +11,10 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.abspath('../../..')
 issue, cn, num = sys.argv[1], sys.argv[2], sys.argv[3].zfill(2)
 finish = sys.argv[4] if len(sys.argv) > 4 else 'riso'; stock = sys.argv[5] if len(sys.argv) > 5 else 'uncoated'
-b = json.load(open(f'{ROOT}/site/data/latest.json')); d = b['date']
+# BRIEF_DATE=<date>: an earlier brief instead of today's; CONCEPT_PREFIX=<name>: write concepts/<name>-<cN>.tpl.js and
+# <name>-colourways.json instead of the issue's own files (tests on old briefs never touch their real concepts)
+b = json.load(open(f"{ROOT}/site/data/{os.environ['BRIEF_DATE']}.json" if os.environ.get('BRIEF_DATE') else f'{ROOT}/site/data/latest.json')); d = b['date']
+PFX = os.environ.get('CONCEPT_PREFIX') or issue
 # SCAMPS_SUB=<folder>: use scamps/<date>/<folder>/ (test runs, e.g. test-b) instead of the day's own scamps
 SD = f"{d}/{os.environ['SCAMPS_SUB']}" if os.environ.get('SCAMPS_SUB') else d
 sc = json.load(open(f'{ROOT}/experiments/claude-posters/scamps/{SD}/scamps.json'))
@@ -50,7 +53,7 @@ base = {'scamp': f'/experiments/claude-posters/scamps/{SD}/scamp-{num}.png', 'fo
                      + ([f"(Day {b['festive']['day']} of 12)"] if b.get('festive') else []),   # the Twelve Posters of Christmas
         'subline': b['sublines'][0], 'finish': finish, 'stock': stock}
 swap = lambda a, c: {**{x: y for x, y in zip(fam[pal[a]], fam[pal[c]])}, **{y: x for x, y in zip(fam[pal[a]], fam[pal[c]])}}
-ways_path = f'concepts/{issue}-colourways.json'
+ways_path = f'concepts/{PFX}-colourways.json'
 ways = json.load(open(ways_path)) if os.path.exists(ways_path) else {}
 ways[cn] = {'a': {**base, 'remap': {}}, 'b': {**base, 'remap': swap(0, 2)}, 'c': {**base, 'remap': swap(0, 1)}}
 json.dump(ways, open(ways_path, 'w'), indent=1)
@@ -59,7 +62,7 @@ note = f"""// No. {issue} · Concept {cn[1:]} · "{' / '.join(lines)}" · {displ
 // Scene: {s['angle']}.
 // Finish and paper: {finish} on {stock}. Colourways: A as drawn, B vivid and mid swapped, C vivid and pale swapped.
 """
-open(f'concepts/{issue}-{cn}.tpl.js', 'w').write(note + open('concepts/illo-scamp.tpl.js').read())
+open(f'concepts/{PFX}-{cn}.tpl.js', 'w').write(note + open('concepts/illo-scamp.tpl.js').read())
 if hl:
     from PIL import Image
     im = Image.open(f'{ROOT}/experiments/claude-posters/scamps/{SD}/scamp-{num}.png').convert('RGB').resize((424, 632))
@@ -68,4 +71,4 @@ if hl:
     others = [[int(c[i:i + 2], 16) for i in (1, 3, 5)] for c in cols if c != hl]
     n = sum(1 for p in im.get_flattened_data() if near(p, H) < min(near(p, c) for c in others))
     print(f'highlight {hl}: {n} px of {424 * 632} in the scamp' + ('' if n >= 6 else ' — MISSING: pick another scamp, or ask the machine for a re-draw'))
-print(f'concepts/{issue}-{cn}.tpl.js: "{" / ".join(lines)}" ({z}), colourways added to {ways_path}')
+print(f'concepts/{PFX}-{cn}.tpl.js: "{" / ".join(lines)}" ({z}), colourways added to {ways_path}')

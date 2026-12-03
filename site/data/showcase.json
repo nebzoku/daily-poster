@@ -18,7 +18,8 @@
     "date": "2026-12-03",
     "title": "The Dark Between the Stars",
     "designer": "Daily Poster",
-    "image": "showcase/062-the-dark-between-the-stars.jpg"
+    "image": "showcase/062-the-dark-between-the-stars.jpg",
+    "archiveOnly": true
   },
   {
     "issue": 61,

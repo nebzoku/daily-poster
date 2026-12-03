@@ -43,15 +43,18 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
 - The brief writer (`scripts/generate.mjs`) now asks for at least one borrowed-and-twisted headline a day, and rejects
   headlines with a comma or colon or that end on a qualifier. If a day's three headlines still read like news copy, a
   concept may set its own headline written to these rules, and the concept note says so.
-- **When a headline is re-set, set it fresh; don't patch the spacing** (Ben, 3 Dec, 062 1A, after five rounds of fixes).
-  The setter's own optical fit at its usual tight setting (gap 10, minimum gap 6) gives even, tight spacing; every
-  patch made it worse. Forcing the widest word margin to margin opened its tracking; raising the minimum gap to stop
-  the ink merging floored the pairs whose nearest points are corners (P–A, A–S, A–C, the I–V–E of PASSIVE), so exactly
-  those read loose, and hand kerns then fought the floor. So: if snapping to a multiple of 8 leaves the widest line
-  short, range it left rather than loosening it; if the ink would merge letters, thin the ink (`inkSafe`), never open
-  the spacing; and if a pair still looks wrong, look at it at full size (K=2) and adjust that pair by eye. Faces differ,
-  so no fixed kerning numbers carried from one face or headline to the next (Ben). Never swap to a heavier weight to
-  make a word fit.
+- **Kerning: start from spacing that worked, change one thing, judge at 1:1** (Ben, 3 Dec, 062 1A, after many rounds).
+  What went wrong: opening every line to push the widest word margin to margin; raising the minimum gap (which floors
+  corner pairs, so P–A, A–S, A–C read loose); a heavier weight (clumsy); and a "fresh" tight setting that had every
+  letter touching. That last one was judged on half-size crops, and `inkSafe`'s merge test prints with the Ink Machine
+  preset, not the PF finish the poster uses, so it passed letters that touch in the real print.
+  - The widest line need not reach the right margin if that costs loose tracking: range it left.
+  - Keep ONE tracking across every line. In `setOptical`, `gap` is steep: about 0.3 px of nearest gap per unit at 300 px
+    type, so "marginally tighter" is a few units (062: 40 to 34), not halving it.
+  - Then kern pairs by eye: corner and diagonal pairs (P–A, A–S, A–C, V–E, S–U) carry extra open space, so bring their
+    nearest points in closer than the upright pairs'. `pairGaps(t)` in `lib.js` logs each pair's nearest distance / mean
+    open gap as a guide, but the judgement is visual, per face and per headline: never carry kerning numbers over.
+  - Look at every line at 1:1 on the full-size print before sending, pair by pair, and keep a visible gap in every pair.
 
 ### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on

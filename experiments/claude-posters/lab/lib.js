@@ -320,7 +320,22 @@ function setOptical(text, o) {
   const pad = size * 0.6, c = canvas(inkW + pad * 2, size * 1.6 + pad * 2), g = c.g;
   const base = pad + size * 1.15; g.font = f; g.fillStyle = '#fff';
   [...chars].forEach((ch, i) => g.fillText(ch, pad + xs[i], base));
-  return { c, box: inkBox(c), base, text, o };
+  return { c, box: inkBox(c), base, text, o, xs, pad };
+}
+// Per-pair spacing of a set line, for judging kerning: the nearest distance between each pair of letters (px) and the
+// mean open gap across the cap band, deep openings counted only up to 10% of the size (roughly the area the eye reads).
+function pairGaps(t) {
+  const { font, size, weight = 400, style = 'normal' } = t.o, f = `${style} ${weight} ${size}px "${font}"`, chars = t.text.replace(/ /g, '');
+  const H = glyphProfile('H', f, size), band = []; for (let y = 0; y < H.rows; y++) if (!isNaN(H.L[y])) band.push(y);
+  const out = [];
+  for (let i = 1; i < chars.length; i++) {
+    const a = glyphProfile(chars[i - 1], f, size), b = glyphProfile(chars[i], f, size), xa = t.xs[i - 1], xb = t.xs[i];
+    let near = 1e9, sum = 0, n = 0; const cl = size * 0.1;
+    for (let y = 0; y < b.rows; y++) { if (isNaN(b.L[y])) continue; for (let k = Math.max(0, y - 60); k < Math.min(a.rows, y + 60); k++) if (!isNaN(a.R[k])) near = Math.min(near, Math.hypot(xb + b.L[y] - (xa + a.R[k]), (k - y) / K)); }
+    for (const y of band) { const r = a.R[y], l = b.L[y]; sum += isNaN(r) || isNaN(l) ? cl : Math.min(cl, xb + l - (xa + r)); n++; }
+    out.push(`${chars[i - 1]}${chars[i]} ${near.toFixed(1)}/${(sum / n).toFixed(1)}`);
+  }
+  return out.join('  ');
 }
 // One size for every line, set optically; size found so the widest line is maxW.
 function sameOptical(texts, o, maxW) {

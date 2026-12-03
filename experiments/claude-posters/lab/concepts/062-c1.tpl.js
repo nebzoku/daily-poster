@@ -34,14 +34,12 @@ window.POSTER = async () => {
   let Ls = HS.lines;
   let ink = HS.ink;
   if (C.ranged) {
-    // Ben, 3 Dec: set fresh, ranged left: every line with the standard optical fit at its usual tight setting (gap 10,
-    // minimum 6), no stretching the widest line to the margins and no hand kerns. If the ink would merge letters, thin
-    // the ink (as inkSafe does), never open the spacing.
-    const o2 = { ...HS.o, size: HS.size, gap: 10, minGap: 6 };
-    Ls = words.map((wd) => setOptical(wd, o2));
-    const merged = (k) => Ls.some((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, 'screen', { wear: k.wear, spread: Math.min(0.9, k.spread * 1.25), seed: sd }))));
-    for (const sp of [HS.ink.spread, 0.18, 0.12, 0.07, 0.03]) { ink = { ...HS.ink, spread: Math.min(HS.ink.spread, sp) }; if (!merged(ink)) break; }
-    console.log('ranged', Ls.map((t) => t.text + ' ' + Math.round(t.box.w)).join(' '), 'ink spread', ink.spread);
+    // Ben, 3 Dec: ranged left (the widest line need not reach the right margin), ONE tracking across every line, then
+    // pair kerns judged by eye at full size on the real print (C.kerns, per word: { index: thousandths }); pairGaps logs
+    // each pair's nearest distance / mean open gap to check against
+    const o2 = { ...HS.o, size: HS.size, gap: C.track ?? HS.gap, minGap: C.minGap ?? 6 };
+    Ls = words.map((wd) => setOptical(wd, { ...o2, kern: C.kerns?.[wd] || {} }));
+    Ls.forEach((t) => console.log(t.text, Math.round(t.box.w), '|', pairGaps(t)));
   }
   const base = (q) => q.base - q.box.y;
   const capH = Math.min(...Ls.map((q) => base(q))), pitch = Math.round(capH * 1.1);   // BLACK: no descender, its ink is the cap height

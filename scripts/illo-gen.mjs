@@ -198,11 +198,11 @@ anatomy: five fingers, natural knuckles, full-length thumb. No text, letters, lo
 name an artist. Start each prompt by saying it follows the attached style guide image (style only, not its subjects).`;
 const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
   headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
-  body: JSON.stringify({ model: process.env.CLAUDE_MODEL || "claude-sonnet-5-5", max_tokens: 4000, tools: [tool], tool_choice: { type: "auto" },
+  body: JSON.stringify({ model: process.env.CLAUDE_MODEL || "claude-sonnet-5-5", max_tokens: 16000, tools: [tool], tool_choice: { type: "auto" },
     messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: guide.toString("base64") } }, { type: "text", text: `${ask}\n\nReply only by calling the scenes tool.` }] }] }) });
 if (!res.ok) throw new Error(`Claude API ${res.status}: ${await res.text()}`);
-const scenes = (await res.json()).content.find((c) => c.type === "tool_use")?.input?.scenes;
-if (!scenes?.length) throw new Error("No scenes came back.");
+const sbody = await res.json(), scenes = sbody.content.find((c) => c.type === "tool_use")?.input?.scenes;
+if (!scenes?.length) throw new Error(`No scenes came back (stop: ${sbody.stop_reason}).`);
 
 // 4. the images
 async function openai(prompt) {

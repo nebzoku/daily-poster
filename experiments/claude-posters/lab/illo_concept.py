@@ -12,7 +12,9 @@ ROOT = os.path.abspath('../../..')
 issue, cn, num = sys.argv[1], sys.argv[2], sys.argv[3].zfill(2)
 finish = sys.argv[4] if len(sys.argv) > 4 else 'riso'; stock = sys.argv[5] if len(sys.argv) > 5 else 'uncoated'
 b = json.load(open(f'{ROOT}/site/data/latest.json')); d = b['date']
-sc = json.load(open(f'{ROOT}/experiments/claude-posters/scamps/{d}/scamps.json'))
+# SCAMPS_SUB=<folder>: use scamps/<date>/<folder>/ (test runs, e.g. test-b) instead of the day's own scamps
+SD = f"{d}/{os.environ['SCAMPS_SUB']}" if os.environ.get('SCAMPS_SUB') else d
+sc = json.load(open(f'{ROOT}/experiments/claude-posters/scamps/{SD}/scamps.json'))
 s = next(x for x in sc['scenes'] if x.get('file') == f'scamp-{num}.png')
 pal = b['palette']['colours']
 shades = b.get('shades') or json.loads(subprocess.run(['node', '-e', f"import('{ROOT}/scripts/lib/palette.mjs').then(m=>console.log(JSON.stringify(m.shadesFor({json.dumps(pal)}))))"], capture_output=True, text=True).stdout)
@@ -40,7 +42,7 @@ if display == 'Six Caps': lines = [' '.join(lines)]                      # conde
 z = s.get('headlineZone', 'top-and-bottom')
 split = {'top': len(lines), 'bottom': 0}.get(z, 1 if len(lines) > 1 else len(lines))
 dt = datetime.date.fromisoformat(d)
-base = {'scamp': f'/experiments/claude-posters/scamps/{d}/scamp-{num}.png', 'font': display, 'weight': weight, 'text_font': text, 'caps': caps,
+base = {'scamp': f'/experiments/claude-posters/scamps/{SD}/scamp-{num}.png', 'font': display, 'weight': weight, 'text_font': text, 'caps': caps,
         'lines': lines, 'sides': ['C'] * len(lines), 'split': split, 'cols': cols, 'palette': pal,
         'furniture': ['(Daily Poster)', f'(No. {issue})', f"({dt.strftime('%A')} {dt.day} {dt.strftime('%B')})", f"({b['story']['source']})"]
                      + ([f"(Day {b['festive']['day']} of 12)"] if b.get('festive') else []),   # the Twelve Posters of Christmas
@@ -58,7 +60,7 @@ note = f"""// No. {issue} · Concept {cn[1:]} · "{' / '.join(lines)}" · {displ
 open(f'concepts/{issue}-{cn}.tpl.js', 'w').write(note + open('concepts/illo-scamp.tpl.js').read())
 if hl:
     from PIL import Image
-    im = Image.open(f'{ROOT}/experiments/claude-posters/scamps/{d}/scamp-{num}.png').convert('RGB').resize((424, 632))
+    im = Image.open(f'{ROOT}/experiments/claude-posters/scamps/{SD}/scamp-{num}.png').convert('RGB').resize((424, 632))
     H = [int(hl[i:i + 2], 16) for i in (1, 3, 5)]
     near = lambda p, c: sum((a - b) ** 2 for a, b in zip(p, c))
     others = [[int(c[i:i + 2], 16) for i in (1, 3, 5)] for c in cols if c != hl]

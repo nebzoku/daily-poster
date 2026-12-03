@@ -951,9 +951,29 @@ function snap(name, c) {
   window.SNAPS.push([name, s.toDataURL('image/png')]);
 }
 // The headline's lines, one layer each, for typing them in (layer: the headline already in its colours).
+// Each letter goes whole to the line whose box it overlaps most (Ben, 3 Dec, the 062 reel: with interlocked lines a
+// plain box round one line also caught the ascenders of the next line, so they showed before that line was typed).
 function snapLines(layer, R) {
   if (!CAPTURE) return;
-  R.forEach((r, i) => { const one = canvas(); one.g.fillStyle = '#fff'; one.g.fillRect(r.x - 4, r.y - 4, r.w + 8, r.h + 8); snap(`line-${i}`, inter(layer, one)); });
+  const w = layer.width, h = layer.height, d = layer.getContext('2d').getImageData(0, 0, w, h).data;
+  const own = new Int8Array(w * h).fill(-1), seen = new Uint8Array(w * h);
+  const box = R.map((r) => [(r.x - 4) * K, (r.y - 4) * K, (r.x + r.w + 4) * K, (r.y + r.h + 4) * K]);
+  for (let i = 0; i < w * h; i++) {
+    if (seen[i] || d[i * 4 + 3] < 8) continue;
+    const st = [i], comp = []; seen[i] = 1; const cnt = new Float64Array(R.length);
+    while (st.length) {
+      const q = st.pop(); comp.push(q); const x = q % w, y = (q / w) | 0;
+      box.forEach((b, k) => { if (x >= b[0] && x < b[2] && y >= b[1] && y < b[3]) cnt[k]++; });
+      for (const r of [q - 1, q + 1, q - w, q + w]) { if (r < 0 || r >= w * h || seen[r] || d[r * 4 + 3] < 8) continue; if ((r === q - 1 && x === 0) || (r === q + 1 && x === w - 1)) continue; seen[r] = 1; st.push(r); }
+    }
+    let best = 0; for (let k = 1; k < R.length; k++) if (cnt[k] > cnt[best]) best = k;
+    if (cnt[best] > 0) for (const q of comp) own[q] = best;
+  }
+  R.forEach((_, k) => {
+    const one = canvas(), id = one.g.createImageData(w, h), o = id.data;
+    for (let p = 0; p < w * h; p++) if (own[p] === k) { o[p * 4] = d[p * 4]; o[p * 4 + 1] = d[p * 4 + 1]; o[p * 4 + 2] = d[p * 4 + 2]; o[p * 4 + 3] = d[p * 4 + 3]; }
+    one.g.putImageData(id, 0, 0); snap(`line-${k}`, one);
+  });
 }
 // Ink trials for the reel: fn(g, k) prints the sheet with the ink k× the chosen setting. Snaps lighter, much
 // heavier, then a bit heavier, before the real print (which the template snaps as 'printed').

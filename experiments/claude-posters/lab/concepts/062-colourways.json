@@ -12,7 +12,7 @@
    "text": "#B6F2F1",
    "t1": 0.42,
    "t2": 0.66,
-   "scale": 0.62,
+   "scale": 0.85,
    "words": [
     "SUPER",
     "PASSIVE",
@@ -37,7 +37,8 @@
      "2": 6,
      "3": -27
     }
-   }
+   },
+   "corners": true
   },
   "b": {
    "finish": "screen",
@@ -51,7 +52,7 @@
    "text": "#FFFFFF",
    "t1": 0.42,
    "t2": 0.66,
-   "scale": 0.62,
+   "scale": 0.85,
    "words": [
     "SUPER",
     "PASSIVE",
@@ -76,7 +77,8 @@
      "2": 6,
      "3": -27
     }
-   }
+   },
+   "corners": true
   },
   "c": {
    "finish": "screen",
@@ -90,7 +92,7 @@
    "text": "#012525",
    "t1": 0.42,
    "t2": 0.66,
-   "scale": 0.62,
+   "scale": 0.85,
    "words": [
     "SUPER",
     "PASSIVE",
@@ -115,7 +117,8 @@
      "2": 6,
      "3": -27
     }
-   }
+   },
+   "corners": true
   }
  },
  "c2": {

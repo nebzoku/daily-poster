@@ -60,7 +60,22 @@ window.POSTER = async () => {
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tone(L, [C.bg, C.halo, C.ring])); snap('step-thr-1', p); }
   // the bright star below the ring (image 0.524, 0.764) sits right behind BLACK's A and C: left out, so it can't read as a smudge
   const starOut = circleMask((0.524 * iw - crop[0] * iw) * s, (0.764 * ih - crop[1] * ih) * s, 70 * s);
-  const halo = cut(lumMask(L, C.t1, { blur: 1.2 }), starOut), core = cut(lumMask(L, C.t2, { blur: 0.8 }), starOut);
+  // Ben, 3 Dec: a lone field star that touches a letter reads as a defect up close, so any star (a speck of the threshold
+  // outside the ring) that comes within a few px of the headline is dropped whole; never a clearing cut round the type
+  const ringC = circleMask(W / 2, gapC, 560 * s), nearHead = alphaThr(blurred(head, 8), 0.04);
+  const dropTouching = (m) => {
+    const w = m.width, h = m.height, md = m.getContext('2d').getImageData(0, 0, w, h), d = md.data;
+    const rd = ringC.getContext('2d').getImageData(0, 0, w, h).data, nd = nearHead.getContext('2d').getImageData(0, 0, w, h).data, seen = new Uint8Array(w * h);
+    for (let i = 0; i < w * h; i++) {
+      if (seen[i] || d[i * 4 + 3] < 8) continue;
+      const st = [i], comp = []; seen[i] = 1; let touch = false, inRing = false;
+      while (st.length) { const q = st.pop(); comp.push(q); if (nd[q * 4 + 3] > 0) touch = true; if (rd[q * 4 + 3] > 0) inRing = true; const x = q % w;
+        for (const r of [q - 1, q + 1, q - w, q + w]) { if (r < 0 || r >= w * h || seen[r] || d[r * 4 + 3] < 8) continue; if ((r === q - 1 && x === 0) || (r === q + 1 && x === w - 1)) continue; seen[r] = 1; st.push(r); } }
+      if (touch && !inRing) for (const q of comp) d[q * 4 + 3] = 0;
+    }
+    m.getContext('2d').putImageData(md, 0, 0); return m;
+  };
+  const halo = dropTouching(cut(lumMask(L, C.t1, { blur: 1.2 }), starOut)), core = dropTouching(cut(lumMask(L, C.t2, { blur: 0.8 }), starOut));
   // the bright knot at the centre of the hole: the magenta focal point
   const knot = inter(lumMask(L, C.t1, { blur: 2 }), circleMask(W / 2, gapC, 80 * s));   // its own photographed edge
   const layer = canvas();
@@ -70,7 +85,7 @@ window.POSTER = async () => {
   snap('step-thr-2', out);
   draw(g, tint(knot, C.hl));
   snap('place-knot', out);
-  const ringM = cut(inter(alphaThr(blurred(lumMask(L, C.t1, { blur: 3 }), 16), 0.5), circleMask(W / 2, gapC, 560 * s)), knot);   // the ring only: bright field stars elsewhere stay under the letters   // where the ring is, the type flips colour (smoothed, so lone stars don't speck the letters)
+  const ringM = cut(inter(alphaThr(blurred(core, 18), 0.5), ringC), knot);   // the type flips only over the ring's solid bright body (smoothed); over the speckled halo it stays pale on top
 
   // the small type in the gap: furniture on the left margin, the subline ranged right, both clear of the ring's ink,
   // first caps on one line, the gap above and below them matched
@@ -80,8 +95,18 @@ window.POSTER = async () => {
   const bh = 16 * 0.9 * 3 + 11;
   const at = Math.round(gapC - bh / 2);
   const sm = canvas();
-  block(sm.g, furn, M, at, t);
-  block(sm.g, sub.lines, W - M, at, { ...t, align: 'right' });
+  if (C.corners) {
+    // Ben, 3 Dec: the ring now bleeds into the type and fills the gap, so the small type moves to the clean corners:
+    // see below
+    // the furniture beside SUPER (first cap on the top margin), the subline beside HOLE (last line on the bottom margin)
+    const room = W - M - (R[R.length - 1].x + R[R.length - 1].w) - 48;
+    const sub2 = balance(C.subline, { ...t, minW: 160, maxW: Math.min(room, COL * 2.4), lines: [4, 4], strict: true });
+    block(sm.g, furn, W - M, M, { ...t, align: 'right' });
+    block(sm.g, sub2.lines, W - M, H - M, { ...t, align: 'right', anchor: 'bottom' });
+  } else {
+    block(sm.g, furn, M, at, t);
+    block(sm.g, sub.lines, W - M, at, { ...t, align: 'right' });
+  }
   draw(g, sm);
   snap('text-small', out);
   window.__info = { gTop, gBot, at, size: HS.o.size };

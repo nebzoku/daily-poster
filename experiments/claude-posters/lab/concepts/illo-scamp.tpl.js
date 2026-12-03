@@ -10,7 +10,36 @@ window.POSTER = async () => {
   const out = canvas(), g = out.g;
   g.fillStyle = C.palette[3]; g.fillRect(0, 0, W, H);
   snap('bg', out);
-  cover(g, sc, { x: 0, y: 0, w: W, h: H });
+  if (C.inset) {
+    // Ben, 3 Dec (style B tests): the copy sits clear above (or below) the drawing, as on the other illustrated posters,
+    // not over the figure. The drawing keeps its own flat ground: the sheet is filled with that ground colour, and the
+    // drawing is anchored to the far edge (bleeding off it) and scaled down only as far as needed for its content to
+    // clear the headline block and small type. No box and no band: it is all the scamp's ground.
+    const HS0 = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
+    const R0 = pinInterlock(canvas(), HS0.lines, C.sides, C.split, C.caps ? 12 : 6), top = C.split > 0;
+    const edge = top ? Math.max(...R0.map((r) => r.y + r.h)) + 72 + 40 : Math.min(...R0.map((r) => r.y)) - 72 - 40;
+    const sw = sc.naturalWidth || sc.width, sh = sc.naturalHeight || sc.height, t = document.createElement('canvas'); t.width = sw; t.height = sh;
+    const tg = t.getContext('2d'); tg.drawImage(sc, 0, 0); const td = tg.getImageData(0, 0, sw, sh).data;
+    // the ground: the commonest colour along the edge the copy sits on
+    const gy = top ? 2 : sh - 3, cnt = new Map();
+    for (let x = 0; x < sw; x += 3) { const q = (gy * sw + x) * 4, k = [td[q], td[q + 1], td[q + 2]].map((v) => v >> 3).join(); cnt.set(k, (cnt.get(k) || 0) + 1); }
+    const gk = [...cnt.entries()].sort((a, b) => b[1] - a[1])[0][0].split(',').map((v) => (+v << 3) + 4);
+    const busy = (y) => { let n = 0; for (let x = 0; x < sw; x += 2) { const q = (y * sw + x) * 4; if (Math.abs(td[q] - gk[0]) + Math.abs(td[q + 1] - gk[1]) + Math.abs(td[q + 2] - gk[2]) > 60) n++; } return n > sw / 2 * 0.01; };
+    let cy = top ? 0 : sh - 1; while (top ? cy < sh - 1 && !busy(cy) : cy > 0 && !busy(cy)) cy += top ? 1 : -1;   // first row of content
+    // first slide the drawing (full width) away from the copy, cropping its far edge (a giant shoe or hand bleeding off
+    // the sheet is fine); only if that would lose more than a quarter of it, shrink it too (Ben: shrinking alone left a
+    // box where the scamp's ground had two tones)
+    const scale = W / sw, dh = sh * scale;
+    let y0 = (H - dh) / 2, f = 1;
+    const cTop = (yy, ff) => yy + cy * scale * ff, cBot = (yy, ff) => yy + (cy + 1) * scale * ff;
+    if (top && cTop(y0, 1) < edge) y0 += edge - cTop(y0, 1);
+    if (!top && cBot(y0, 1) > edge) y0 -= cBot(y0, 1) - edge;
+    const lost = top ? (y0 + dh - H) / dh : -y0 / dh;
+    if (lost > 0.25) { f = top ? (H - edge) / ((dh - cy * scale) * 0.75 / (1 - Math.min(0.25, lost)) ) : 1; f = Math.min(1, Math.max(0.6, f)); y0 = top ? edge - cy * scale * f : edge - (cy + 1) * scale * f; }
+    C._place = { x: (W - W * f) / 2, y: y0, w: W * f, h: dh * f };
+    g.fillStyle = `rgb(${gk.join(',')})`; g.fillRect(0, 0, W, H);
+    g.drawImage(sc, C._place.x, C._place.y, C._place.w, C._place.h);
+  } else cover(g, sc, { x: 0, y: 0, w: W, h: H });
   // colourways: snap every pixel to the day's colours, then swap palette roles (C.remap: {from: to}, with each colour's
   // tints and shades following it), so B and C are the same drawing in a different arrangement of the palette
   if (C.remap && Object.keys(C.remap).length) {
@@ -23,7 +52,7 @@ window.POSTER = async () => {
   // skin that slips through (warm hues, moderate saturation) is mapped onto the palette's tones by its depth (lighter
   // skin to lighter tones, deeper skin to deeper ones, never as dark as the line work), after the colourway swap.
   {
-    const sk = canvas(); cover(sk.g, sc, { x: 0, y: 0, w: W, h: H });
+    const sk = canvas(); if (C._place) sk.g.drawImage(sc, C._place.x, C._place.y, C._place.w, C._place.h); else cover(sk.g, sc, { x: 0, y: 0, w: W, h: H });   // the same placement as the drawing
     const sd2 = sk.g.getImageData(0, 0, W * K, H * K).data, id = g.getImageData(0, 0, W * K, H * K), dd = id.data;
     const lum3 = (c) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
     const hl3 = C.highlight || (C.cols.length ? C.cols[C.cols.length - 1] : null);

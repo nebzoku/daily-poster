@@ -30,6 +30,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
 ### Round 54 (3 Dec 2026): the limb checker
+- Still missing things (Ben, on the six style B tests: a turkey-drop hand turned the wrong way, mismatched shoes on
+  Clear Water): the hand check now also gets the whole picture with the hand boxed, so it can trace the arm; the shoe
+  check is the weakest part. Look at every hand and pair of feet yourself before using a scamp.
 - **Every scamp is checked before it's kept** (Ben: "some of the illustrations have three arms or legs!"). A vision check
   in `illo-gen.mjs` counts each person's arms, legs, hands and feet, traces every limb to exactly one body, and fails a
   drawing with extra or untraceable limbs, joints bending where there are none or the wrong way, looped or S-curved

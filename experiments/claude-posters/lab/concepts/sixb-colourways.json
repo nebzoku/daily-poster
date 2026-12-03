@@ -52,7 +52,8 @@
    "subline": "Mercury reached greatest western elongation on 20 November, giving a rare window to spot the smallest planet.",
    "finish": "riso",
    "stock": "uncoated",
-   "remap": {}
+   "remap": {},
+   "inset": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-24/six-b/scamp-01.png",
@@ -117,7 +118,8 @@
     "#61655A": "#9FCA3A",
     "#ACAEA9": "#CFEE9D",
     "#D5D6D3": "#E5F5CF"
-   }
+   },
+   "inset": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-24/six-b/scamp-01.png",
@@ -182,7 +184,8 @@
     "#C1D0AA": "#9FCA3A",
     "#E7F2D6": "#CFEE9D",
     "#F1F8E9": "#E5F5CF"
-   }
+   },
+   "inset": true
   }
  },
  "c2": {
@@ -240,7 +243,8 @@
    "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
    "finish": "screen",
    "stock": "rough",
-   "remap": {}
+   "remap": {},
+   "inset": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-25/six-b/scamp-03.png",
@@ -307,7 +311,8 @@
     "#666458": "#D4B63A",
     "#AEADA8": "#F5DF9D",
     "#D6D5D3": "#FAEDCF"
-   }
+   },
+   "inset": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-25/six-b/scamp-03.png",
@@ -374,7 +379,8 @@
     "#D4CAA2": "#D4B63A",
     "#F5EDD1": "#F5DF9D",
     "#FAF5E6": "#FAEDCF"
-   }
+   },
+   "inset": true
   }
  },
  "c3": {
@@ -433,7 +439,8 @@
    "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
    "finish": "letterpress",
    "stock": "smooth",
-   "remap": {}
+   "remap": {},
+   "inset": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b/scamp-01.png",
@@ -501,7 +508,8 @@
     "#6D5F5E": "#D62D3D",
     "#B2ABAB": "#F79A9E",
     "#D7D4D4": "#FACDCF"
-   }
+   },
+   "inset": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b/scamp-01.png",
@@ -569,7 +577,8 @@
     "#E1C1BF": "#D62D3D",
     "#FFE7E5": "#F79A9E",
     "#FFF1F1": "#FACDCF"
-   }
+   },
+   "inset": true
   }
  },
  "c4": {
@@ -628,7 +637,8 @@
    "subline": "New satellite data shows Lagos, Alexandria and other African cities are subsiding faster than earlier studies had estimated.",
    "finish": "stamp",
    "stock": "newsprint",
-   "remap": {}
+   "remap": {},
+   "inset": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-28/six-b/scamp-01.png",
@@ -696,7 +706,8 @@
     "#6C5F64": "#D62D83",
     "#B1ABAD": "#F79ABE",
     "#D7D4D5": "#FACDDD"
-   }
+   },
+   "inset": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-11-28/six-b/scamp-01.png",
@@ -764,7 +775,8 @@
     "#E1BFCA": "#D62D83",
     "#FFE5EE": "#F79ABE",
     "#FFF1F5": "#FACDDD"
-   }
+   },
+   "inset": true
   }
  },
  "c5": {
@@ -823,7 +835,8 @@
    "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
    "finish": "foil-colour",
    "stock": "smooth",
-   "remap": {}
+   "remap": {},
+   "inset": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-01/six-b/scamp-01.png",
@@ -891,7 +904,8 @@
     "#60636E": "#3D34D1",
     "#ABADB2": "#9E9CF3",
     "#D5D5D8": "#CFCEF8"
-   }
+   },
+   "inset": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-01/six-b/scamp-01.png",
@@ -959,7 +973,8 @@
     "#C2C8E1": "#3D34D1",
     "#E8ECFF": "#9E9CF3",
     "#F2F4FF": "#CFCEF8"
-   }
+   },
+   "inset": true
   }
  },
  "c6": {
@@ -1018,7 +1033,8 @@
    "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
    "finish": "inked-deboss",
    "stock": "uncoated",
-   "remap": {}
+   "remap": {},
+   "inset": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-02/six-b/scamp-01.png",
@@ -1086,7 +1102,8 @@
     "#5C646D": "#2376D4",
     "#AAADB2": "#98B6F5",
     "#D4D5D7": "#CDD9FA"
-   }
+   },
+   "inset": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-02/six-b/scamp-01.png",
@@ -1154,7 +1171,8 @@
     "#BACAE0": "#2376D4",
     "#E2EEFE": "#98B6F5",
     "#EFF5FF": "#CDD9FA"
-   }
+   },
+   "inset": true
   }
  }
 }

@@ -1,0 +1,1631 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-01.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "A trillion",
+    "glimpses of",
+    "home"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-01.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "A trillion",
+    "glimpses of",
+    "home"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#4CEBEB": "#657575",
+    "#35ADAD": "#485454",
+    "#42CFCF": "#586666",
+    "#A0F1F1": "#A8AEAE",
+    "#D0F7F7": "#D3D6D6",
+    "#657575": "#4CEBEB",
+    "#485454": "#35ADAD",
+    "#586666": "#42CFCF",
+    "#A8AEAE": "#A0F1F1",
+    "#D3D6D6": "#D0F7F7"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-01.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "A trillion",
+    "glimpses of",
+    "home"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#4CEBEB": "#B6F2F1",
+    "#35ADAD": "#85B2B1",
+    "#42CFCF": "#A0D5D4",
+    "#A0F1F1": "#D0F6F5",
+    "#D0F7F7": "#E5FAFA",
+    "#B6F2F1": "#4CEBEB",
+    "#85B2B1": "#35ADAD",
+    "#A0D5D4": "#42CFCF",
+    "#D0F6F5": "#A0F1F1",
+    "#E5FAFA": "#D0F7F7"
+   }
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-02.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "The dark",
+    "between the",
+    "stars"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-right",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-02.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "The dark",
+    "between the",
+    "stars"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-right",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#4CEBEB": "#657575",
+    "#35ADAD": "#485454",
+    "#42CFCF": "#586666",
+    "#A0F1F1": "#A8AEAE",
+    "#D0F7F7": "#D3D6D6",
+    "#657575": "#4CEBEB",
+    "#485454": "#35ADAD",
+    "#586666": "#42CFCF",
+    "#A8AEAE": "#A0F1F1",
+    "#D3D6D6": "#D0F7F7"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-02.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "The dark",
+    "between the",
+    "stars"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-right",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#4CEBEB": "#B6F2F1",
+    "#35ADAD": "#85B2B1",
+    "#42CFCF": "#A0D5D4",
+    "#A0F1F1": "#D0F6F5",
+    "#D0F7F7": "#E5FAFA",
+    "#B6F2F1": "#4CEBEB",
+    "#85B2B1": "#35ADAD",
+    "#A0D5D4": "#42CFCF",
+    "#D0F6F5": "#A0F1F1",
+    "#E5FAFA": "#D0F7F7"
+   }
+  }
+ },
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-03.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "Quiet black",
+    "holes loudly found"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-03.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "Quiet black",
+    "holes loudly found"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#4CEBEB": "#657575",
+    "#35ADAD": "#485454",
+    "#42CFCF": "#586666",
+    "#A0F1F1": "#A8AEAE",
+    "#D0F7F7": "#D3D6D6",
+    "#657575": "#4CEBEB",
+    "#485454": "#35ADAD",
+    "#586666": "#42CFCF",
+    "#A8AEAE": "#A0F1F1",
+    "#D3D6D6": "#D0F7F7"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-03.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "Quiet black",
+    "holes loudly found"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#4CEBEB": "#B6F2F1",
+    "#35ADAD": "#85B2B1",
+    "#42CFCF": "#A0D5D4",
+    "#A0F1F1": "#D0F6F5",
+    "#D0F7F7": "#E5FAFA",
+    "#B6F2F1": "#4CEBEB",
+    "#85B2B1": "#35ADAD",
+    "#A0D5D4": "#42CFCF",
+    "#D0F6F5": "#A0F1F1",
+    "#E5FAFA": "#D0F7F7"
+   }
+  }
+ },
+ "c4": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-04.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "A",
+    "trillion",
+    "glimpses",
+    "of",
+    "home"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-04.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "A",
+    "trillion",
+    "glimpses",
+    "of",
+    "home"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#4CEBEB": "#657575",
+    "#35ADAD": "#485454",
+    "#42CFCF": "#586666",
+    "#A0F1F1": "#A8AEAE",
+    "#D0F7F7": "#D3D6D6",
+    "#657575": "#4CEBEB",
+    "#485454": "#35ADAD",
+    "#586666": "#42CFCF",
+    "#A8AEAE": "#A0F1F1",
+    "#D3D6D6": "#D0F7F7"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-03/lay-a/scamp-04.png",
+   "font": "Apfel Grotezk",
+   "weight": 400,
+   "text_font": "EB Garamond",
+   "caps": false,
+   "lines": [
+    "A",
+    "trillion",
+    "glimpses",
+    "of",
+    "home"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#4CEBEB": "#B6F2F1",
+    "#35ADAD": "#85B2B1",
+    "#42CFCF": "#A0D5D4",
+    "#A0F1F1": "#D0F6F5",
+    "#D0F7F7": "#E5FAFA",
+    "#B6F2F1": "#4CEBEB",
+    "#85B2B1": "#35ADAD",
+    "#A0D5D4": "#42CFCF",
+    "#D0F6F5": "#A0F1F1",
+    "#E5FAFA": "#D0F7F7"
+   }
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-01.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "Forty years",
+    "then one",
+    "calf"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-01.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "Forty years",
+    "then one",
+    "calf"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F43BEC": "#796E77",
+    "#B329AD": "#574F56",
+    "#D733D0": "#6A6068",
+    "#F79CF2": "#B0ABAF",
+    "#FBCEF8": "#D7D5D6",
+    "#796E77": "#F43BEC",
+    "#574F56": "#B329AD",
+    "#6A6068": "#D733D0",
+    "#B0ABAF": "#F79CF2",
+    "#D7D5D6": "#FBCEF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-01.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "Forty years",
+    "then one",
+    "calf"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F43BEC": "#FCD7F8",
+    "#B329AD": "#B99EB6",
+    "#D733D0": "#DEBDDA",
+    "#F79CF2": "#FDE4FA",
+    "#FBCEF8": "#FEF0FC",
+    "#FCD7F8": "#F43BEC",
+    "#B99EB6": "#B329AD",
+    "#DEBDDA": "#D733D0",
+    "#FDE4FA": "#F79CF2",
+    "#FEF0FC": "#FBCEF8"
+   }
+  }
+ },
+ "c6": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-02.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "Born",
+    "into warm water"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-02.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "Born",
+    "into warm water"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F43BEC": "#796E77",
+    "#B329AD": "#574F56",
+    "#D733D0": "#6A6068",
+    "#F79CF2": "#B0ABAF",
+    "#FBCEF8": "#D7D5D6",
+    "#796E77": "#F43BEC",
+    "#574F56": "#B329AD",
+    "#6A6068": "#D733D0",
+    "#B0ABAF": "#F79CF2",
+    "#D7D5D6": "#FBCEF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-02.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "Born",
+    "into warm water"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F43BEC": "#FCD7F8",
+    "#B329AD": "#B99EB6",
+    "#D733D0": "#DEBDDA",
+    "#F79CF2": "#FDE4FA",
+    "#FBCEF8": "#FEF0FC",
+    "#FCD7F8": "#F43BEC",
+    "#B99EB6": "#B329AD",
+    "#DEBDDA": "#D733D0",
+    "#FDE4FA": "#F79CF2",
+    "#FEF0FC": "#FBCEF8"
+   }
+  }
+ },
+ "c7": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-03.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "The",
+    "long",
+    "wait",
+    "ends"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "screen",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-03.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "The",
+    "long",
+    "wait",
+    "ends"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "screen",
+   "stock": "smooth",
+   "remap": {
+    "#F43BEC": "#796E77",
+    "#B329AD": "#574F56",
+    "#D733D0": "#6A6068",
+    "#F79CF2": "#B0ABAF",
+    "#FBCEF8": "#D7D5D6",
+    "#796E77": "#F43BEC",
+    "#574F56": "#B329AD",
+    "#6A6068": "#D733D0",
+    "#B0ABAF": "#F79CF2",
+    "#D7D5D6": "#FBCEF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-29/lay-a/scamp-03.png",
+   "font": "Ribes",
+   "weight": 400,
+   "text_font": "Fragment Mono",
+   "caps": false,
+   "lines": [
+    "The",
+    "long",
+    "wait",
+    "ends"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F43BEC",
+    "#B329AD",
+    "#D733D0",
+    "#F79CF2",
+    "#FBCEF8",
+    "#FCD7F8",
+    "#B99EB6",
+    "#DEBDDA",
+    "#FDE4FA",
+    "#FEF0FC",
+    "#796E77",
+    "#574F56",
+    "#6A6068",
+    "#B0ABAF",
+    "#D7D5D6",
+    "#31102F",
+    "#210920",
+    "#2A0D28",
+    "#9A9699",
+    "#CDCCCD",
+    "#000000",
+    "#FFFFFF",
+    "#F1CF43"
+   ],
+   "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 058)",
+    "(Sunday 29 November)",
+    "(BBC News)"
+   ],
+   "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+   "finish": "screen",
+   "stock": "smooth",
+   "remap": {
+    "#F43BEC": "#FCD7F8",
+    "#B329AD": "#B99EB6",
+    "#D733D0": "#DEBDDA",
+    "#F79CF2": "#FDE4FA",
+    "#FBCEF8": "#FEF0FC",
+    "#FCD7F8": "#F43BEC",
+    "#B99EB6": "#B329AD",
+    "#DEBDDA": "#D733D0",
+    "#FDE4FA": "#F79CF2",
+    "#FEF0FC": "#FBCEF8"
+   }
+  }
+ },
+ "c8": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b2/scamp-02.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Where no",
+    "road reaches"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b2/scamp-02.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Where no",
+    "road reaches"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b2/scamp-02.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Where no",
+    "road reaches"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ }
+}

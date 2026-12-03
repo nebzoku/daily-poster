@@ -57,3 +57,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Wed 2 Dec, 13:00: 060's picks as one carousel: 4B Cracks in the Perfect Lock as the cover, then 2B Unbreakable on Paper Only, each with all four close-ups.
 - Tue 1 Dec: 059 posts nothing automatically. Ben posts 5A Worms Moved the Earth by hand as a Reel; 4A Patience Beneath Our Feet stays in the archive and is seen through its making-of reel on Wed.
 - Thu 3 Dec, 13:00: 061's picks as one carousel: 3C Beneath the Chalk a Current as the cover, then 2A Clear Water Remembers Its Way and 1A Rare Rivers Run Clear Again, each with its top pair of close-ups.
+- Fri 4 Dec, 13:00: 062's picks as one carousel: 2A A Trillion Glimpses of Home as the cover, then 1A Quiet Black Holes Loudly Found and 3C The Dark Between the Stars, each with its top pair of close-ups.

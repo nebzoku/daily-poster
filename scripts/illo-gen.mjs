@@ -32,6 +32,41 @@ const brief = JSON.parse(await readFile(join(SITE, "data", date ? `${date}.json`
 const STYLE = (process.env.ILLO_STYLE || "").toLowerCase() || (Math.abs(Math.ceil((brief.issue - 60) / 5)) % 2 ? "b" : "a");
 const out = join(CP, "scamps", brief.date, ...(process.env.ILLO_OUT ? [process.env.ILLO_OUT.replace(/[^a-z0-9-]/gi, "")] : []));
 console.log(`Illustration style ${STYLE.toUpperCase()} for No. ${brief.issue}`);
+// The limb checker (Ben, 3 Dec 2026: "some of the illustrations have three arms or legs! We need a limb checker").
+// Every scamp is looked at before it's kept: each person's arms, legs, hands and feet counted and traced to their body,
+// joints bending only the way real joints bend, five fingers per hand. A scamp that fails is drawn again (up to twice)
+// with the problems named; the result is recorded in scamps.json ("check"), so the morning run can see it.
+const CHECK_MODEL = process.env.CHECK_MODEL || "claude-opus-5-5";
+async function checkAnatomy(png) {
+  const tool = { name: "anatomy", description: "Report the anatomy check.", input_schema: { type: "object", required: ["people", "pass", "problems"], properties: {
+    people: { type: "array", items: { type: "object", required: ["who", "arms", "legs", "hands", "feet"], properties: {
+      who: { type: "string" }, arms: { type: "integer" }, legs: { type: "integer" }, hands: { type: "integer" }, feet: { type: "integer" },
+      notes: { type: "string" } } } },
+    pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } };
+  const ask = `You are checking an illustration for anatomy mistakes before it is printed. The style deliberately exaggerates scale (a giant foreground hand or foot, a small far-away head, limbs lengthened by perspective): that is fine. What is NOT fine:
+- any person with more than two arms, two legs, two hands or two feet, or fewer than are plausible for the pose (a limb hidden behind the body or cropped by the frame edge counts as present, so do not fail for that);
+- a hand, foot, arm or leg that is not clearly connected to a body, or that could belong to two people, or a body with a spare limb coming from the wrong place;
+- an arm or leg that bends where there is no joint, bends a joint backwards, or loops, coils, zigzags or makes an S-curve with no elbow or knee;
+- a hand with more or fewer than five fingers (count those visible; hidden fingers are fine), a thumb on the wrong side, fused or extra fingers.
+Go person by person. Trace every arm, leg, hand and foot in the picture back to the body it belongs to, and count. Any limb you cannot trace to exactly one body is a problem. Then report with the anatomy tool: pass is true only if there are no problems. Describe each problem so an illustrator could fix it (which person, which limb, what is wrong).`;
+  const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+    headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
+    body: JSON.stringify({ model: CHECK_MODEL, max_tokens: 2000, tools: [tool], tool_choice: { type: "tool", name: "anatomy" },
+      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: png.toString("base64") } }, { type: "text", text: ask }] }] }) });
+  if (!res.ok) throw new Error(`checker ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  const r = (await res.json()).content.find((c) => c.type === "tool_use")?.input;
+  if (!r) throw new Error("checker gave no report");
+  const extra = (r.people || []).filter((q) => q.arms > 2 || q.legs > 2 || q.hands > 2 || q.feet > 2).map((q) => `${q.who}: ${q.arms} arms, ${q.legs} legs, ${q.hands} hands, ${q.feet} feet`);
+  return { pass: !!r.pass && !extra.length, problems: [...(r.problems || []), ...extra], people: r.people };
+}
+// ILLO_CHECK_ONLY=1: check the scamps already in the output folder (scamps/<date>/<folder>/), write check.json, stop
+if (process.env.ILLO_CHECK_ONLY) {
+  const files = (await readdir(out)).filter((f) => /^scamp-\d+\.png$/.test(f)).sort(), report = {};
+  for (const f of files) { try { report[f] = await checkAnatomy(await sharp(join(out, f)).resize(1024, 1024, { fit: "inside" }).png().toBuffer()); } catch (e) { report[f] = { error: e.message }; } console.log(f, JSON.stringify(report[f]).slice(0, 300)); }
+  await writeFile(join(out, "check.json"), JSON.stringify(report, null, 2) + "\n");
+  process.exit(0);
+}
+
 const OPENAI = process.env.OPENAI_API_KEY, GEMINI = process.env.GEMINI_API_KEY;
 if (!OPENAI && !GEMINI) { console.log("No OPENAI_API_KEY or GEMINI_API_KEY: nothing to generate with. Add one as a repo secret."); process.exit(0); }
 
@@ -130,7 +165,16 @@ const made = [];
 for (const [i, s] of scenes.entries()) {
   const name = `scamp-${String(i + 1).padStart(2, "0")}.png`;
   try {
-    const buf = GEMINI ? await gemini(s.prompt) : await openai(s.prompt);
+    let buf, check = null, tries = 0, prompt = s.prompt;
+    for (; tries < 3; tries++) {
+      buf = GEMINI ? await gemini(prompt) : await openai(prompt);
+      try { check = await checkAnatomy(await sharp(buf).resize(1024, 1024, { fit: "inside" }).png().toBuffer()); }
+      catch (e) { console.warn(`Scene ${i + 1}: the limb checker failed (${e.message}); keeping this drawing unchecked.`); check = { pass: null, error: e.message }; break; }
+      if (check.pass) break;
+      console.log(`Scene ${i + 1}, draw ${tries + 1}: anatomy problems: ${check.problems.join("; ")}`);
+      prompt = `${s.prompt}\n\nANATOMY (a previous drawing of this scene had these mistakes; do not repeat them): ${check.problems.join("; ")}. Every person has exactly two arms and two legs, each traced clearly to their own body, bending only at real joints.`;
+    }
+    s.check = { ...check, draws: Math.min(tries + 1, 3) };
     await sharp(buf).png().toFile(join(out, name));
     made.push({ file: name, ...s, model: OPENAI && !GEMINI ? "openai" : process.env.GEMINI_IMAGE_MODEL || "gemini-nano-banana-2.1", style: useRefs ? "refs" : "own", illoStyle: STYLE }); console.log(`Saved ${name}: ${s.angle} · ${s.headline}`);
   } catch (e) { console.warn(`Scene ${i + 1} failed: ${e.message}`); made.push({ file: null, ...s, error: e.message }); }

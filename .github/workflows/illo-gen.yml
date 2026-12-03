@@ -94,6 +94,11 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then   # test runs from requests/illo-test.txt
             grep -v '^#' requests/illo-test.txt | while read -r x st n f; do
               [ -n "$x" ] || continue
+              if [ "$st" = "check" ]; then   # "<date> check - <folder>": run the limb checker on scamps already drawn
+                [ -f "experiments/claude-posters/scamps/$x/$f/check.json" ] && continue
+                ILLO_CHECK_ONLY=1 ILLO_OUT="$f" node scripts/illo-gen.mjs "$x" || echo "::warning::Couldn't check $x/$f"
+                continue
+              fi
               [ -f "experiments/claude-posters/scamps/$x/${f:-test-$st}/scamps.json" ] && continue   # already drawn
               ILLO_STYLE="$st" ILLO_OUT="${f:-test-$st}" node scripts/illo-gen.mjs "$x" "${n:-4}" || echo "::warning::No test scamps for $x"
             done

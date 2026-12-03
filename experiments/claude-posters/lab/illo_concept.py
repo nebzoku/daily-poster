@@ -16,6 +16,8 @@ b = json.load(open(f'{ROOT}/site/data/latest.json')); d = b['date']
 SD = f"{d}/{os.environ['SCAMPS_SUB']}" if os.environ.get('SCAMPS_SUB') else d
 sc = json.load(open(f'{ROOT}/experiments/claude-posters/scamps/{SD}/scamps.json'))
 s = next(x for x in sc['scenes'] if x.get('file') == f'scamp-{num}.png')
+if (s.get('check') or {}).get('pass') is False:   # the limb checker (STYLE.md Round 54)
+    print(f"WARNING scamp-{num} failed the limb check: {'; '.join(s['check'].get('problems', []))} — pick another scamp")
 pal = b['palette']['colours']
 shades = b.get('shades') or json.loads(subprocess.run(['node', '-e', f"import('{ROOT}/scripts/lib/palette.mjs').then(m=>console.log(JSON.stringify(m.shadesFor({json.dumps(pal)}))))"], capture_output=True, text=True).stdout)
 hl = (b.get('highlight') or b.get('pop') or {}).get('hex')

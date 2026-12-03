@@ -35,3 +35,4 @@
 2026-11-28 b 3 six-b Cast: the lead figure in most scenes is a man (vary his age and skin colour), with women in supporting roles; dress women from the womenswear outfits.
 2026-12-01 b 3 six-b Cast: the lead figure in most scenes is a woman (vary her age and skin colour), with men in supporting roles; dress women from the womenswear outfits.
 2026-12-02 b 3 six-b Cast: the lead figure in most scenes is a man (vary his age and skin colour), with women in supporting roles; dress women from the womenswear outfits.
+2026-11-27 check - six-b

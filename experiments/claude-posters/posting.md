@@ -44,6 +44,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 059 Worms Moved the Earth, moving poster as a Reel (9:16, deliver/motion/059-c5-a-motion-reel.mp4; Ben, 30 Nov: 059's one grid post) | 30 Nov | 1 Dec | Tue 1 Dec, 13:00 | |
 | 060 Cracks in the Perfect Lock, making-of reel | 1 Dec | 3 Dec | Thu 3 Dec, 17:00 | |
 | 061 Beneath the Chalk a Current, making-of reel (finished-first) | 2 Dec | 4 Dec | Fri 4 Dec, 17:00 | |
+| 062 A Trillion Glimpses of Home, making-of reel (artboard-first) | 3 Dec | 5 Dec | Sat 5 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

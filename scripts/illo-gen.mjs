@@ -53,8 +53,8 @@ async function claudeTool1(content, tool, max) {
     body: JSON.stringify({ model: CHECK_MODEL, max_tokens: max, tools: [tool], tool_choice: { type: "auto" },
       messages: [{ role: "user", content: [...content.slice(0, -1), { type: "text", text: `${content.at(-1).text}\n\nReply only by calling the ${tool.name} tool.` }] }] }) });
   if (!res.ok) throw new Error(`checker ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  const r = (await res.json()).content.find((c) => c.type === "tool_use")?.input;
-  if (!r) throw new Error("checker gave no report");
+  const body = await res.json(), r = body.content.find((c) => c.type === "tool_use")?.input;
+  if (!r) throw new Error(`checker gave no report (stop: ${body.stop_reason})`);
   return r;
 }
 const imgPart = (png) => ({ type: "image", source: { type: "base64", media_type: "image/png", data: png.toString("base64") } });
@@ -94,13 +94,27 @@ Go person by person. Trace every arm, leg, hand and foot back to the body it bel
       const [bl, bt, br, bb] = bx.map((v) => Math.max(0, Math.min(1, +v))), sm = await sharp(small).metadata();
       const boxed = await sharp(small).composite([{ input: Buffer.from(`<svg width="${sm.width}" height="${sm.height}"><rect x="${bl * sm.width}" y="${bt * sm.height}" width="${(br - bl) * sm.width}" height="${(bb - bt) * sm.height}" fill="none" stroke="red" stroke-width="5"/></svg>`), top: 0, left: 0 }]).png().toBuffer();
       const h = await claudeTool([imgPart(boxed), imgPart(c), { type: "text", text: `The first image is the whole illustration with one hand boxed in red; the second is that hand close up (${q.who}, hand ${k + 1}). First, in the whole picture, trace the boxed hand's arm back to the shoulder it comes from, and say whose arm it is and whether it is their left or right arm (from how their body faces: a person facing us has their right arm on the viewer's left). Then judge the close-up; other people's hands may be at its edges, judge only the main hand. Count its fingers ONE BY ONE, naming each (thumb, index, middle, ring, little); a finger hidden behind the palm or another object is fine, but there must never be more than five, and never two thumbs or a thumb on the wrong side for the way the hand is turned. Work the thumb out from which hand it is (left or right, from the arm it is attached to) and whether we see the palm or the back: a RIGHT hand held palm towards us, fingers up, has its thumb on the viewer's LEFT; palm towards us, the thumb points away from the person's own body, never in towards their torso (Ben, 3 Dec). State which hand it is and which side the thumb is on. Also fail fused, forked or extra fingers, or a wrist that looks broken.` }],
-        { name: "hand", description: "Report the hand check.", input_schema: { type: "object", required: ["arm", "fingers", "pass", "problems"], properties: { arm: { type: "string", description: "whose arm, left or right, palm or back of the hand towards us, and which side the thumb should be on" }, fingers: { type: "array", items: { type: "string" }, description: "each finger you can see, named, in order" }, pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } }, 1200);
+        { name: "hand", description: "Report the hand check.", input_schema: { type: "object", required: ["arm", "fingers", "pass", "problems"], properties: { arm: { type: "string", description: "whose arm, left or right, palm or back of the hand towards us, and which side the thumb should be on" }, fingers: { type: "array", items: { type: "string" }, description: "each finger you can see, named, in order" }, pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } }, 4000);
       closeups.push({ who: q.who, part: `hand ${k + 1}`, ...h });
       if (!h.pass || (h.fingers || []).length > 5) problems.push(`${q.who}, hand ${k + 1}: ${(h.problems || []).join("; ") || `${(h.fingers || []).length} fingers`}`);
     }
     const c = await crop(q.feetBox, 0.12); if (!c) continue;
-    const f = await claudeTool([imgPart(c), { type: "text", text: `A close-up of one person's legs and feet (${q.who}) from an illustration; judge only this person. Check that each shoe or foot is on the correct leg. A left shoe or foot belongs on the left leg: its inner side (the big toe, the inward curve of the arch, the inner ankle bone, the shoe's inner edge) faces the OTHER foot, and its outer side (little toe, the straighter outer edge) faces away from the body. Work out which leg is the person's left and which their right from how the hips, knees and body are turned, then look at each foot's inner and outer side. Mirror-image shoes on the wrong legs is a fail, as is a knee or ankle that bends the wrong way or looks broken, or a foot attached at an impossible angle. If only one foot shows, check its inner side faces where the other leg would be.` }],
-      { name: "feet", description: "Report the feet check.", input_schema: { type: "object", required: ["reasoning", "pass", "problems"], properties: { reasoning: { type: "string", description: "which leg is which, and which way each foot's inner side faces" }, pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } }, 1500);
+    // Ben, 3 Dec: shoes kept coming up on the wrong feet. His method: draw a line through the middle of each sole, toe
+    // to heel; the side with MORE sole is the outside of the foot (little-toe side), the thinner side is the inside
+    // (arch, big toe). The inside of each foot must face the other leg, and both shoes must be the same pair.
+    const fb = q.feetBox.map((v) => Math.max(0, Math.min(1, +v))), sm2 = await sharp(small).metadata();
+    const boxedF = await sharp(small).composite([{ input: Buffer.from(`<svg width="${sm2.width}" height="${sm2.height}"><rect x="${fb[0] * sm2.width}" y="${fb[1] * sm2.height}" width="${(fb[2] - fb[0]) * sm2.width}" height="${(fb[3] - fb[1]) * sm2.height}" fill="none" stroke="red" stroke-width="5"/></svg>`), top: 0, left: 0 }]).png().toBuffer();
+    const f = await claudeTool([imgPart(boxedF), imgPart(c), { type: "text", text: `The first image is the whole illustration with one person's legs and feet boxed in red (${q.who}); the second is that box close up. Judge only this person. Check each shoe is on the correct foot, step by step:
+1. Both legs: from the hips and knees, which leg is the person's LEFT and which their RIGHT, and on the picture which side of each leg faces the OTHER leg (the inner side).
+2. Each shoe or foot (sole or upper, whichever shows): imagine a straight line through the middle of the sole from the toe to the heel. The side of that line with MORE sole, the fuller outward curve, is the OUTSIDE of the foot (little-toe side); the side with less, where the sole curves in at the arch and the big toe sits, is the INSIDE. On an upper, the inside is also where the arch dips and the inner ankle bone sits. Say which side of the picture each foot's inside is on.
+3. A foot is on the correct leg when its INSIDE faces the other leg. If a foot's inside faces away from the other leg (the fuller outer curve towards the other foot), it is the wrong shoe for that leg: fail it and say "swap: draw the <left/right> shoe on the <left/right> leg".
+4. Both shoes must be a matching pair (same shoe, mirror images). Different shoes on each foot is a fail.
+Also fail a knee or ankle that bends the wrong way or looks broken. If only one foot shows, judge it against where the other leg is.` }],
+      { name: "feet", description: "Report the feet check.", input_schema: { type: "object", required: ["legs", "feet", "pass", "problems"], properties: {
+        legs: { type: "string", description: "which leg is left and right, and which side of each faces the other leg" },
+        feet: { type: "array", items: { type: "object", properties: { leg: { type: "string" }, insideSide: { type: "string", description: "which side of the picture this foot's inside (thinner side of the sole line) is on" }, facesOtherLeg: { type: "boolean" } } } },
+        pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } }, 4000);
+    if ((f.feet || []).some((x) => x.facesOtherLeg === false) && f.pass) { f.pass = false; f.problems = [...(f.problems || []), "a foot's inside faces away from the other leg: wrong shoe for that leg"]; }
     closeups.push({ who: q.who, part: "feet", ...f });
     if (!f.pass) problems.push(`${q.who}, feet: ${(f.problems || []).join("; ")}`);
   }
@@ -109,9 +123,10 @@ Go person by person. Trace every arm, leg, hand and foot back to the body it bel
 }
 // ILLO_CHECK_ONLY=1: check the scamps already in the output folder (scamps/<date>/<folder>/), write check.json, stop
 if (process.env.ILLO_CHECK_ONLY) {
-  const files = (await readdir(out)).filter((f) => /^scamp-\d+\.png$/.test(f)).sort(), report = {};
+  const only = (process.env.ILLO_ONLY || "").split(/[,\s]+/).filter(Boolean);   // e.g. scamp-01.png
+  const files = (await readdir(out)).filter((f) => /^scamp-\d+\.png$/.test(f) && (!only.length || only.includes(f))).sort(), report = {};
   for (const f of files) { try { report[f] = await checkAnatomy(await sharp(join(out, f)).png().toBuffer()); } catch (e) { report[f] = { error: e.message }; } console.log(f, JSON.stringify(report[f]).slice(0, 300)); }
-  await writeFile(join(out, "check.json"), JSON.stringify(report, null, 2) + "\n");
+  await writeFile(join(out, process.env.ILLO_CHECK_FILE || "check.json"), JSON.stringify(report, null, 2) + "\n");
   process.exit(0);
 }
 

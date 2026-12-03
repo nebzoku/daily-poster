@@ -36,3 +36,9 @@
 2026-12-01 b 3 six-b Cast: the lead figure in most scenes is a woman (vary her age and skin colour), with men in supporting roles; dress women from the womenswear outfits.
 2026-12-02 b 3 six-b Cast: the lead figure in most scenes is a man (vary his age and skin colour), with women in supporting roles; dress women from the womenswear outfits.
 2026-11-27 check - six-b
+2026-11-24 check shoes six-b scamp-01.png
+2026-11-28 check shoes six-b scamp-01.png
+2026-12-01 check shoes six-b scamp-01.png
+2026-12-02 check shoes six-b scamp-01.png
+2026-11-27 check shoes six-b scamp-01.png
+2026-11-27 b 3 six-b2 Cast: the lead figure in most scenes is a woman (vary her age and skin colour), with men in supporting roles; dress women from the womenswear outfits. Leave the top third of the picture as plain flat ground for the headline.

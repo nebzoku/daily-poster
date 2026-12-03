@@ -613,14 +613,20 @@
    "text_font": "Source Serif 4",
    "caps": true,
    "lines": [
-    "THE FASTEST",
-    "SHIP GOES DOWN"
+    "THE",
+    "FASTEST",
+    "SHIP",
+    "GOES",
+    "DOWN"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#B5E643",
@@ -659,8 +665,8 @@
     "(The Guardian)"
    ],
    "subline": "The SS United States, which set a transatlantic speed record in 1952, was sunk off Destin, Florida.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -670,14 +676,20 @@
    "text_font": "Source Serif 4",
    "caps": true,
    "lines": [
-    "THE FASTEST",
-    "SHIP GOES DOWN"
+    "THE",
+    "FASTEST",
+    "SHIP",
+    "GOES",
+    "DOWN"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#B5E643",
@@ -716,8 +728,8 @@
     "(The Guardian)"
    ],
    "subline": "The SS United States, which set a transatlantic speed record in 1952, was sunk off Destin, Florida.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#B5E643": "#6F7467",
     "#84A92F": "#50534A",
@@ -738,14 +750,20 @@
    "text_font": "Source Serif 4",
    "caps": true,
    "lines": [
-    "THE FASTEST",
-    "SHIP GOES DOWN"
+    "THE",
+    "FASTEST",
+    "SHIP",
+    "GOES",
+    "DOWN"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#B5E643",
@@ -784,8 +802,8 @@
     "(The Guardian)"
    ],
    "subline": "The SS United States, which set a transatlantic speed record in 1952, was sunk off Destin, Florida.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#B5E643": "#DBECC1",
     "#84A92F": "#A1AD8D",
@@ -1003,14 +1021,20 @@
    "text_font": "JetBrains Mono",
    "caps": true,
    "lines": [
-    "A PANEL",
-    "ON EVERY ROOF"
+    "A",
+    "PANEL",
+    "ON",
+    "EVERY",
+    "ROOF"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#8D2EEE",
@@ -1049,8 +1073,8 @@
     "(BBC News)"
    ],
    "subline": "Rooftop panels bought by ordinary households lifted solar from 1% to 28% of Pakistan's electricity.",
-   "finish": "copy",
-   "stock": "photocopy",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -1060,14 +1084,20 @@
    "text_font": "JetBrains Mono",
    "caps": true,
    "lines": [
-    "A PANEL",
-    "ON EVERY ROOF"
+    "A",
+    "PANEL",
+    "ON",
+    "EVERY",
+    "ROOF"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#8D2EEE",
@@ -1106,8 +1136,8 @@
     "(BBC News)"
    ],
    "subline": "Rooftop panels bought by ordinary households lifted solar from 1% to 28% of Pakistan's electricity.",
-   "finish": "copy",
-   "stock": "photocopy",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#8D2EEE": "#736F7C",
     "#661FAF": "#535059",
@@ -1128,14 +1158,20 @@
    "text_font": "JetBrains Mono",
    "caps": true,
    "lines": [
-    "A PANEL",
-    "ON EVERY ROOF"
+    "A",
+    "PANEL",
+    "ON",
+    "EVERY",
+    "ROOF"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#8D2EEE",
@@ -1174,8 +1210,8 @@
     "(BBC News)"
    ],
    "subline": "Rooftop panels bought by ordinary households lifted solar from 1% to 28% of Pakistan's electricity.",
-   "finish": "copy",
-   "stock": "photocopy",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#8D2EEE": "#E9DFFE",
     "#661FAF": "#ABA4BB",

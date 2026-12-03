@@ -46,6 +46,8 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - A purposeful panel squared to the layout is fine (The Dark Between the Stars, Born Into Warm Water); never a
   decorative frame. Type in a column stays inside the drawing's plain panel (measured on the scamp); never a lone word
   on either line of a two-line headline.
+- **Tall panel (column) layouts: one word per line, ranged left, large** (Ben, 3 Dec): the longest word fills the panel's
+  width; in a right-hand panel the type ranges left from the panel's left edge, small type under it, ranged left too.
 - Small type keeps at least 56 px clear of an image box in the middle band (Forty Years Then One Calf touched).
 - An empty bottom is space to use (Ben): when the bottom of a drawing is plain, the furniture and subline go there on the
   bottom margin; a large poster number is another option to try.

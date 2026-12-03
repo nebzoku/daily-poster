@@ -1,7 +1,7 @@
-// No. 056 · Concept 2 · "Where no / road reaches" · Alfa Slab One, sentence case, in the plain band the scamp left
+// No. 056 · Concept 2 · "Where / no / road / reaches" · Alfa Slab One, sentence case, in the plain band the scamp left
 // (column-left). Illustrated: scamp-02 from the illustration machine (Nano Banana, Ben's references + our kept set).
 // Scene: straight-down very high bird's-eye view over a winding frozen river valley.
-// Finish and paper: letterpress on smooth. Colourways: A as drawn, B vivid and mid swapped, C vivid and pale swapped.
+// Finish and paper: riso on uncoated. Colourways: A as drawn, B vivid and mid swapped, C vivid and pale swapped.
 // The illustrated concept's template (copy to concepts/<issue>-cN.tpl.js). Scamp → poster: an image from the illustration machine (Nano Banana, styled on Ben's references) printed as a Daily
 // Poster. Every pixel is snapped to the day's palette, its tints and shades, black, white and the highlight, and each
 // colour printed as a plate (printAll) like the rest of the toolkit; the headline goes in the plain band the scamp left
@@ -113,9 +113,9 @@ window.POSTER = async () => {
   const colW = !LAY.startsWith('column') ? COL * 4 - 24 : (() => {
     const id = g.getImageData(0, 0, W * K, H * K).data, WK = W * K, right = LAY === 'column-right';
     const flatCol = (x) => { const xs = Math.round(x * K); const c0 = [id[(Math.round(H * 0.3 * K) * WK + xs) * 4], id[(Math.round(H * 0.3 * K) * WK + xs) * 4 + 1], id[(Math.round(H * 0.3 * K) * WK + xs) * 4 + 2]]; let n = 0, t = 0;
-      for (let y = Math.round(M * K); y < H * 0.55 * K; y += 6) { const q = (y * WK + xs) * 4; t++; if (Math.abs(id[q] - c0[0]) + Math.abs(id[q + 1] - c0[1]) + Math.abs(id[q + 2] - c0[2]) < 24) n++; } return n / t > 0.95; };
+      for (let y = Math.round(M * K); y < H * 0.55 * K; y += 6) { const q = (y * WK + xs) * 4; t++; if (Math.abs(id[q] - c0[0]) + Math.abs(id[q + 1] - c0[1]) + Math.abs(id[q + 2] - c0[2]) < 40) n++; } return n / t > 0.9; };
     let w = 0; for (let x = right ? W - M - 2 : M + 2; right ? x > W / 4 : x < W * 0.75; x += right ? -4 : 4) { if (!flatCol(x)) break; w += 4; }
-    return Math.max(COL * 2.2, Math.min(COL * 5, w - 32));
+    return Math.max(COL * 2.5, Math.min(COL * 5, w - 40));
   })();
   // middle: find the scamp's own plain band first (the longest run of flat rows between 20% and 80% down)
   const band = LAY !== 'middle' ? null : (() => {
@@ -128,13 +128,21 @@ window.POSTER = async () => {
   const hsFor = (mw) => inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, mw, { preset: 'riso', wear: 0.12, spread: 0.18 });
   let HS = hsFor(LAY.startsWith('column') ? colW : LAY === 'stretch' ? Math.min(W - 2 * M, C.maxW || W - 2 * M) : W - 2 * M);
   const smallH = 28 + 16 * 0.9 * 3 + 12;   // the gap and the small type under the headline
+  if (LAY.startsWith('column')) {   // the one-word stack fits in about 70% of the sheet's height, with its small type
+    const stackH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'L'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - M; };
+    let mw = colW; for (let i = 0; i < 8 && stackH(HS) > H * 0.7; i++) { mw *= 0.9; HS = hsFor(mw); }
+  }
   if (band) {   // shrink the headline until it and its small type fit the band with 32 px clear above and below
     const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
     let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - 112; i++) { mw *= 0.88; HS = hsFor(mw); }
   }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
-  else if (LAY.startsWith('column')) { const sd = LAY === 'column-left' ? 'L' : 'R'; R = pinInterlock(head, HS.lines, HS.lines.map(() => sd), HS.lines.length, C.caps ? 12 : 6); }
+  else if (LAY.startsWith('column')) {
+    // one word per line, ranged LEFT in the panel (a right-hand panel: flush with its left edge), from the top margin
+    R = pinInterlock(head, HS.lines, HS.lines.map(() => 'L'), HS.lines.length, C.caps ? 12 : 6);
+    if (LAY === 'column-right') { const dx = Math.round(W - M - colW - M); const moved = canvas(); offset(moved.g, head, dx, 0); head = moved; R = R.map((r) => ({ ...r, x: r.x + dx })); }
+  }
   else R = pinInterlock(head, HS.lines, C.sides, LAY === 'middle' ? HS.lines.length : C.split, C.caps ? 12 : 6);
   if (LAY === 'middle') {   // the block AND its small type (Ben, 3 Dec: the hippo's subline was pushed into the drawing) centred in the band together
     const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)) + smallH, dy = Math.round((band[0] + band[1]) / 2 - (y0 + y1) / 2);
@@ -214,7 +222,7 @@ window.POSTER = async () => {
     block(sm.g, sub2.lines, W - M, H - M, { ...t, align: 'right', anchor: 'bottom' });
   } else if (LAY.startsWith('column')) {
     // under the column's block, ranged with it: furniture then the subline, one block, a gap of a half row between
-    const x0 = LAY === 'column-left' ? M : W - M, al = LAY === 'column-left' ? 'left' : 'right';
+    const x0 = LAY === 'column-left' ? M : W - M - colW, al = 'left';
     const sub2 = balance(C.subline, { ...t, minW: COL * 2, maxW: colW, lines: [3, 4] });
     const r1 = block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
     block(sm.g, sub2.lines, x0, r1.y + r1.h + 24, { ...t, align: al, anchor: 'top' });

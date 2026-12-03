@@ -7,15 +7,20 @@
    "text_font": "EB Garamond",
    "caps": false,
    "lines": [
-    "A trillion",
+    "A",
+    "trillion",
     "glimpses",
-    "of home"
+    "of",
+    "home"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#4CEBEB",
@@ -66,15 +71,20 @@
    "text_font": "EB Garamond",
    "caps": false,
    "lines": [
-    "A trillion",
+    "A",
+    "trillion",
     "glimpses",
-    "of home"
+    "of",
+    "home"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#4CEBEB",
@@ -136,15 +146,20 @@
    "text_font": "EB Garamond",
    "caps": false,
    "lines": [
-    "A trillion",
+    "A",
+    "trillion",
     "glimpses",
-    "of home"
+    "of",
+    "home"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#4CEBEB",
@@ -625,15 +640,20 @@
    "text_font": "EB Garamond",
    "caps": false,
    "lines": [
-    "A trillion",
+    "A",
+    "trillion",
     "glimpses",
-    "of home"
+    "of",
+    "home"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-right",
    "cols": [
     "#4CEBEB",
@@ -684,15 +704,20 @@
    "text_font": "EB Garamond",
    "caps": false,
    "lines": [
-    "A trillion",
+    "A",
+    "trillion",
     "glimpses",
-    "of home"
+    "of",
+    "home"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-right",
    "cols": [
     "#4CEBEB",
@@ -754,15 +779,20 @@
    "text_font": "EB Garamond",
    "caps": false,
    "lines": [
-    "A trillion",
+    "A",
+    "trillion",
     "glimpses",
-    "of home"
+    "of",
+    "home"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-right",
    "cols": [
     "#4CEBEB",
@@ -826,14 +856,18 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "Born into",
-    "warm water"
+    "Born",
+    "into",
+    "warm",
+    "water"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-right",
    "cols": [
     "#F43BEC",
@@ -884,14 +918,18 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "Born into",
-    "warm water"
+    "Born",
+    "into",
+    "warm",
+    "water"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-right",
    "cols": [
     "#F43BEC",
@@ -953,14 +991,18 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "Born into",
-    "warm water"
+    "Born",
+    "into",
+    "warm",
+    "water"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-right",
    "cols": [
     "#F43BEC",
@@ -1222,14 +1264,18 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "The long",
-    "wait ends"
+    "The",
+    "long",
+    "wait",
+    "ends"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#F43BEC",
@@ -1280,14 +1326,18 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "The long",
-    "wait ends"
+    "The",
+    "long",
+    "wait",
+    "ends"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#F43BEC",
@@ -1349,14 +1399,18 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "The long",
-    "wait ends"
+    "The",
+    "long",
+    "wait",
+    "ends"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#F43BEC",

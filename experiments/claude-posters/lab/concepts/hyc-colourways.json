@@ -205,14 +205,18 @@
    "text_font": "Sora",
    "caps": false,
    "lines": [
-    "Where no",
-    "road reaches"
+    "Where",
+    "no",
+    "road",
+    "reaches"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#F33446",
@@ -252,8 +256,8 @@
     "(BBC News)"
    ],
    "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
-   "finish": "letterpress",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -263,14 +267,18 @@
    "text_font": "Sora",
    "caps": false,
    "lines": [
-    "Where no",
-    "road reaches"
+    "Where",
+    "no",
+    "road",
+    "reaches"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#F33446",
@@ -310,8 +318,8 @@
     "(BBC News)"
    ],
    "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
-   "finish": "letterpress",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#F33446": "#7D6D6C",
     "#B32331": "#5A4E4D",
@@ -332,14 +340,18 @@
    "text_font": "Sora",
    "caps": false,
    "lines": [
-    "Where no",
-    "road reaches"
+    "Where",
+    "no",
+    "road",
+    "reaches"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#F33446",
@@ -379,8 +391,8 @@
     "(BBC News)"
    ],
    "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
-   "finish": "letterpress",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#F33446": "#FFDBD9",
     "#B32331": "#BCA19F",
@@ -1009,15 +1021,20 @@
    "text_font": "Schibsted Grotesk",
    "caps": false,
    "lines": [
-    "The forest",
+    "The",
+    "forest",
     "remembers",
-    "its giant"
+    "its",
+    "giant"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#F1CF43",
@@ -1067,15 +1084,20 @@
    "text_font": "Schibsted Grotesk",
    "caps": false,
    "lines": [
-    "The forest",
+    "The",
+    "forest",
     "remembers",
-    "its giant"
+    "its",
+    "giant"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#F1CF43",
@@ -1136,15 +1158,20 @@
    "text_font": "Schibsted Grotesk",
    "caps": false,
    "lines": [
-    "The forest",
+    "The",
+    "forest",
     "remembers",
-    "its giant"
+    "its",
+    "giant"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 3,
+   "split": 5,
    "layout": "column-left",
    "cols": [
     "#F1CF43",
@@ -1618,14 +1645,18 @@
    "text_font": "Newsreader",
    "caps": false,
    "lines": [
-    "Worms moved",
-    "the earth"
+    "Worms",
+    "moved",
+    "the",
+    "earth"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#8D2EEE",
@@ -1665,8 +1696,8 @@
     "(BBC News)"
    ],
    "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -1676,14 +1707,18 @@
    "text_font": "Newsreader",
    "caps": false,
    "lines": [
-    "Worms moved",
-    "the earth"
+    "Worms",
+    "moved",
+    "the",
+    "earth"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#8D2EEE",
@@ -1723,8 +1758,8 @@
     "(BBC News)"
    ],
    "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#8D2EEE": "#736F7C",
     "#661FAF": "#535059",
@@ -1745,14 +1780,18 @@
    "text_font": "Newsreader",
    "caps": false,
    "lines": [
-    "Worms moved",
-    "the earth"
+    "Worms",
+    "moved",
+    "the",
+    "earth"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 4,
    "layout": "column-left",
    "cols": [
     "#8D2EEE",
@@ -1792,8 +1831,8 @@
     "(BBC News)"
    ],
    "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#8D2EEE": "#E9DFFE",
     "#661FAF": "#ABA4BB",

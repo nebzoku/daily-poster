@@ -50,14 +50,8 @@ split = {'top': len(lines), 'bottom': 0}.get(z, 1 if len(lines) > 1 else len(lin
 # Ben, 3 Dec: the arrangements beyond top and bottom (illo-scamp.tpl.js C.layout)
 layout, sides, extra = 'block', ['C'] * len(lines), {}
 if z in ('column-left', 'column-right'):
-    ws = ' '.join(lines).split(); layout = z
-    lines = [ws[i:i + 2] for i in range(0, len(ws), 2)] if len(ws) > 3 else [[w] for w in ws]   # short stacked lines in the half
-    # no lone word in the middle of the stack (A PANEL / ON / EVERY ROOF): a one-word line joins the next one
-    i = 0
-    while len(ws) > 3 and i < len(lines) - 1:
-        if len(lines[i]) == 1 and i > 0: lines[i + 1] = lines[i] + lines[i + 1]; lines.pop(i)
-        else: i += 1
-    lines = [' '.join(l) for l in lines]
+    # Ben, 3 Dec: one word per line, ranged left in the panel, set as large as the panel allows
+    layout = z; lines = ' '.join(lines).split(); sides = ['L'] * len(lines)
 elif z == 'middle':
     layout = 'middle'
 elif z == 'stretch-sides':
@@ -85,7 +79,7 @@ def tidy(ls):
             i = min(opts, key=lambda i: ((ws[i - 1].lower() in SMALL) * 10 + abs(len(' '.join(ws[:i])) - len(' '.join(ws[i:])))))
             ls = [ws[:i], ws[i:]]
     return [' '.join(l) for l in ls]
-if layout != 'stretch': lines = tidy(lines)
+if layout not in ('stretch', 'column-left', 'column-right'): lines = tidy(lines)
 if layout != 'block': split = len(lines)
 dt = datetime.date.fromisoformat(d)
 base = {'scamp': f'/experiments/claude-posters/scamps/{SD}/scamp-{num}.png', 'font': display, 'weight': weight, 'text_font': text, 'caps': caps,

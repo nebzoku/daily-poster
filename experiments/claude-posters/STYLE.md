@@ -43,14 +43,14 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
 - The brief writer (`scripts/generate.mjs`) now asks for at least one borrowed-and-twisted headline a day, and rejects
   headlines with a comma or colon or that end on a qualifier. If a day's three headlines still read like news copy, a
   concept may set its own headline written to these rules, and the concept note says so.
-- **Kern by eye, not by measurement** (Ben, 3 Dec, on the re-set 062 1A). Snapping to a multiple of 8 can leave the
-  widest word short, and `sameOptical8` then opens the tracking on every line to push it edge to edge (24/1000 there),
-  which reads loose. Set every line at the tight tracking instead, and give the widest word's shortfall back only
-  inside that word, weighted pair by pair. Diagonals and the open A already carry extra blank space (the I–V–E of
-  PASSIVE, P–A, A–S, L–A), so they come in CLOSER than round and upright pairs (S–S, S–I), never further apart; equal
-  measured gaps look uneven. Hand kerns per word for a stray open pair (L–A), always run through the ink test so nothing
-  touches, and judged at full size (K=2): the preview at K=1 spaces and merges differently. `C.track`, `C.give` and
-  `C.kerns` in `062-c1.tpl.js`. Don't swap to a heavier weight to make a word fit (the Satt try looked clumsy).
+- **Kern by eye, and match it across the whole phrase** (Ben, 3 Dec, on the re-set 062 1A, after two wrong fixes).
+  Snapping to a multiple of 8 can leave the widest word short; opening its tracking (or only its spacing) to push it
+  margin to margin makes that word looser than the rest, and it shows. The widest line does NOT have to run margin to
+  margin when that's the cost: range it left with the others and keep ONE tight tracking across every line. Then kern
+  by eye: diagonals and the open A already carry extra blank space (I–V–E, P–A, A–S, L–A), so those pairs come in
+  closer than round and upright pairs (S–S, S–I); equal measured gaps look uneven. Run every kern through the ink
+  test so nothing touches, and judge at full size (K=2): the K=1 preview spaces and merges differently. Never swap
+  to a heavier weight to make a word fit (the Satt try looked clumsy). `C.track` and `C.kerns` in `062-c1.tpl.js`.
 
 ### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on

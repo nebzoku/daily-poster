@@ -30,21 +30,17 @@ window.POSTER = async () => {
   // the headline first (the image is placed into its gap): one word per line, one size, LOUDLY edge to edge
   const words = C.words || ['QUIET', 'BLACK', 'HOLES', 'LOUDLY', 'FOUND'], split = C.split || 3;   // lines in the top block
   const HS = inkSafe(words, { font: D, weight: 700, size: 240, gap: 10, minGap: 6, word: 0.25 }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
-  // Ben, 3 Dec: tighter, and PASSIVE even. With PASSIVE as the widest line, a size on a multiple of 8 left it short and the
-  // tracking was opened to 24/1000 on every line to push it edge to edge (S–I–V stayed cramped, P–A–S opened). Instead:
-  // every line at the tighter C.track, and PASSIVE's shortfall shared out over its pairs by the weights in C.give (more to the cramped S–I and I–V) (solved so
-  // it lands exactly on the margins); then checked through the ink so no letters merge.
+  // Ben, 3 Dec: the size comes from inkSafe (the widest line fitted at gap 10, snapped to 8); the tracking from C.track below
   let Ls = HS.lines;
   if (C.track != null) {
-    for (const mg of [C.minGap ?? 10, 14, 18, 22]) {   // the minimum gap opens only as far as the ink needs
+    // Ben, 3 Dec: PASSIVE doesn't have to run margin to margin; every line ranges left at ONE tracking so the spacing
+    // matches across the whole phrase, with the same by-eye kerns wherever a diagonal or an open A leaves extra space
+    // (C.kerns per word); the minimum gap opens only as far as the ink needs
+    for (const mg of [C.minGap ?? 18, 22, 26]) {
       const o2 = { ...HS.o, size: HS.size, gap: C.track, minGap: mg };
-      const wide = words.reduce((a, b) => (setOptical(b, o2).box.w > setOptical(a, o2).box.w ? b : a));
-      let lo = 0, hi = 120;
-      for (let i = 0; i < 25; i++) { const k = (lo + hi) / 2, kern = Object.fromEntries(Object.entries(C.give || {}).map(([j, wt]) => [j, k * wt])); if (setOptical(wide, { ...o2, kern }).box.w > W - 2 * M) hi = k; else lo = k; }
-      const kernW = Object.fromEntries(Object.entries(C.give || {}).map(([j, wt]) => [j, lo * wt]));
-      Ls = words.map((wd) => setOptical(wd, wd === wide ? { ...o2, kern: kernW } : { ...o2, kern: C.kerns?.[wd] || {} }));   // C.kerns: hand kerns per word (BLACK's L–A)
+      Ls = words.map((wd) => setOptical(wd, { ...o2, kern: C.kerns?.[wd] || {} }));
       const bad = Ls.filter((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, 'screen', { wear: HS.ink.wear, spread: Math.min(0.9, HS.ink.spread * 1.25), seed: sd })))).map((t) => t.text);
-      console.log('minGap', mg, 'give', lo.toFixed(1), 'merged', bad.join(',') || 'none', Ls.map((t) => t.text + ' ' + Math.round(t.box.w)).join(' '));
+      console.log('minGap', mg, 'merged', bad.join(',') || 'none', Ls.map((t) => t.text + ' ' + Math.round(t.box.w)).join(' '));
       if (!bad.length) break;
     }
   }

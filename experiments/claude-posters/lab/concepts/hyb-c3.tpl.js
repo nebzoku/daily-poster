@@ -220,6 +220,31 @@ window.POSTER = async () => {
     if (ns[p + 3] >= 128 || dist < (C.calm ?? 70)) { d2[p] = c[0]; d2[p + 1] = c[1]; d2[p + 2] = c[2]; }
   }
   g.putImageData(id2, 0, 0);
+  {
+    // Ben, 3 Dec (the arrangement tests): 1) speckled drawing behind type (The Long Wait Ends) is smoothed: inside each
+    // line's box and the small type's box, if the drawing is noisy, fine speckle is replaced by the drawing blurred a
+    // little and snapped back to the palette (shapes stay, specks go); 2) where a headline word sits on drawing that
+    // doesn't contrast with it (holes over the black hole), the drawing behind just that word is darkened 20% (lightened
+    // under dark type), in a rectangle squared to the doubled grid, as Ben did behind PERFECT on 060 4B
+    const WK = W * K, HK = H * K, smR = inkBox(sm), rects = [...R, ...(smR.w ? [smR] : [])];
+    const soft = blurred(out, 2.5), sfd = soft.g.getImageData(0, 0, WK, HK).data, id3 = g.getImageData(0, 0, WK, HK), d3 = id3.data;
+    for (const r of rects) {
+      const x0 = Math.max(0, Math.round((r.x - 12) * K)), x1 = Math.min(WK, Math.round((r.x + r.w + 12) * K)), y0 = Math.max(0, Math.round((r.y - 12) * K)), y1 = Math.min(HK, Math.round((r.y + r.h + 12) * K));
+      let noisy = 0, n = 0;
+      for (let y = y0; y < y1; y += 3) for (let x = x0; x < x1; x += 3) { const q = (y * WK + x) * 4; n++; if (Math.abs(d3[q] - sfd[q]) + Math.abs(d3[q + 1] - sfd[q + 1]) + Math.abs(d3[q + 2] - sfd[q + 2]) > 90) noisy++; }
+      if (n && noisy / n > (C.noise ?? 0.06)) for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const q = (y * WK + x) * 4, c = hexes[nearest(sfd[q], sfd[q + 1], sfd[q + 2])]; d3[q] = c[0]; d3[q + 1] = c[1]; d3[q + 2] = c[2]; }
+    }
+    g.putImageData(id3, 0, 0);
+    const hd = head.g.getImageData(0, 0, WK, HK).data, gd = g.getImageData(0, 0, WK, HK).data, tl = L(typeCol);
+    const lumPx = (q) => { const f = (v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(gd[q]) + 0.7152 * f(gd[q + 1]) + 0.0722 * f(gd[q + 2]); };
+    for (const r of R) {
+      let low = 0, n = 0;
+      for (let y = Math.round(r.y * K); y < (r.y + r.h) * K; y += 2) for (let x = Math.round(r.x * K); x < (r.x + r.w) * K; x += 2) { const q = (y * WK + x) * 4; if (hd[q + 3] < 128) continue; n++; const [a, b] = [tl, lumPx(q)].sort((u, v) => v - u); if ((a + 0.05) / (b + 0.05) < 3) low++; }
+      if (!n || low / n < (C.legible ?? 0.15)) continue;
+      const gx0 = M + Math.floor((r.x - 16 - M) / COL2) * COL2, gx1 = M + Math.ceil((r.x + r.w + 16 - M) / COL2) * COL2, gy0 = M + Math.floor((r.y - 16 - M) / ROW2) * ROW2, gy1 = M + Math.ceil((r.y + r.h + 16 - M) / ROW2) * ROW2;
+      g.save(); g.globalAlpha = 0.2; g.fillStyle = tl > 0.4 ? '#000000' : '#FFFFFF'; g.fillRect(Math.max(0, gx0), Math.max(0, gy0), Math.min(W, gx1) - Math.max(0, gx0), Math.min(H, gy1) - Math.max(0, gy0)); g.restore();
+    }
+  }
   draw(g, tint(sm, typeCol));
   snap('step-shadow-1', out);
   snapLines(tint(head, typeCol), R);

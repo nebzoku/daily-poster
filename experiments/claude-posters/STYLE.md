@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 56 (3 Dec 2026): style A with giant hands and shoes where they fit; legible type on illustrations
+- **Style A is the illustration style** (Ben: "more unique and ownable than B now"; "you don't want to lose what we have
+  with A"). Keep its drawing, line and colour, the wardrobe and palette skin; borrow style B's giant hand or shoe camera
+  ONLY in scenes where the story gives that hand or foot something to hold, reach for, kick or stand on; other scenes
+  keep A's own dramatic cameras. Style B stays paused.
+- **Line breaks on illustrated posters** (Ben): never a one-word last line (bring the penultimate word down) and never a
+  line ending on a little word (of, the, a, into ...): "A trillion / glimpses / of home". `illo_concept.py` tidies them.
+- **Legibility** (Ben): where a headline word sits on drawing it doesn't contrast with (holes over the black hole), the
+  drawing behind just that word is darkened 20% (lightened under dark type) in a rectangle on the doubled grid; where the
+  drawing behind any type is speckled (The Long Wait Ends), the specks are smoothed and snapped back to the palette.
+  `illo-scamp.tpl.js` does both automatically (thresholds `C.legible`, `C.noise`).
+- A purposeful panel squared to the layout is fine (The Dark Between the Stars, Born Into Warm Water); never a
+  decorative frame.
+
 ### Round 55 (3 Dec 2026): illustrations composed for every headline arrangement; copy clear of the drawing
 - **Not only top and bottom** (Ben: "quite limiting that we only ever have copy at the top or bottom"). The machine picks
   an arrangement for each scene first and draws plain ground exactly where its type goes: top, bottom, top-and-bottom,

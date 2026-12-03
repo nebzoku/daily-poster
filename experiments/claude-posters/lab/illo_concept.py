@@ -57,6 +57,19 @@ elif z == 'middle':
 elif z == 'stretch-sides':
     layout = 'stretch'; lines = ' '.join(lines).split(); sides = ['L' if i % 2 == 0 else 'R' for i in range(len(lines))]
     extra = {'maxW': 131 * 4}   # the widest word spans about half the sheet, the subject stays visible between
+# Ben, 3 Dec: no orphans and no line ending on a little word: bring the penultimate word down to the last line, and
+# carry a trailing 'of', 'the', 'a' (and the like) down to the next line
+SMALL = PAUSE | {'the', 'a', 'an', 'of', 'to', 'and', 'or'}
+def tidy(ls):
+    ls = [l.split() for l in ls]
+    for _ in range(6):
+        changed = False
+        for i in range(len(ls) - 1):
+            if len(ls[i]) > 1 and ls[i][-1].lower() in SMALL: ls[i + 1].insert(0, ls[i].pop()); changed = True
+        if len(ls) > 1 and len(ls[-1]) == 1 and len(ls[-2]) > 1: ls[-1].insert(0, ls[-2].pop()); changed = True
+        if not changed: break
+    return [' '.join(l) for l in ls if l]
+if layout != 'stretch': lines = tidy(lines)
 if layout != 'block': split = len(lines)
 dt = datetime.date.fromisoformat(d)
 base = {'scamp': f'/experiments/claude-posters/scamps/{SD}/scamp-{num}.png', 'font': display, 'weight': weight, 'text_font': text, 'caps': caps,

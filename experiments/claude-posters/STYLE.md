@@ -46,8 +46,10 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
 - **Kerning: start from spacing that worked, change one thing, judge at 1:1** (Ben, 3 Dec, 062 1A, after many rounds).
   What went wrong: opening every line to push the widest word margin to margin; raising the minimum gap (which floors
   corner pairs, so P–A, A–S, A–C read loose); a heavier weight (clumsy); and a "fresh" tight setting that had every
-  letter touching. That last one was judged on half-size crops, and `inkSafe`'s merge test prints with the Ink Machine
-  preset, not the PF finish the poster uses, so it passed letters that touch in the real print.
+  letter touching. That last one was judged on half-size crops, and `inkSafe`'s merge test printed with the Ink Machine
+  preset, not the PF finish the poster uses, so it passed letters that touch in the real print. Fixed 3 Dec: `inkSafe`
+  now tests the portfolio finishes through PF itself (`pfMask`), and since PF ignores wear and spread, it opens the
+  minimum gap rather than "thinning" ink that the print never thins.
   - The widest line need not reach the right margin if that costs loose tracking: range it left.
   - Keep ONE tracking across every line. In `setOptical`, `gap` is steep: about 0.3 px of nearest gap per unit at 300 px
     type, so "marginally tighter" is a few units (062: 40 to 34), not halving it.

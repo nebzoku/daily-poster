@@ -704,6 +704,17 @@ function blobs(c, minArea = 400) {
   }
   return n;
 }
+// A mask printed through a portfolio finish exactly as printHead does (white on black), back as a mask, for testing
+// whether letters merge in the real print.
+function pfMask(mask, style, seed = 11) {
+  const w = mask.width, h = mask.height, d = mask.getContext('2d').getImageData(0, 0, w, h).data, a = new Float32Array(w * h);
+  for (let i = 0; i < a.length; i++) a[i] = d[i * 4 + 3] / 255;
+  const px = PF.render({ mask: a, W: w, H: h, s: K / 2, seed, style, inkHex: '#FFFFFF', paperHex: '#000000', spotHex: '#FFFFFF', dark: true, light: 0.5 });
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const id = new ImageData(w, h);
+  // PF returns the ink on a transparent sheet (as printHead draws it): the ink is its alpha
+  for (let i = 0; i < w * h; i++) { id.data[i * 4] = id.data[i * 4 + 1] = id.data[i * 4 + 2] = 255; id.data[i * 4 + 3] = px[i * 4 + 3] > 128 ? 255 : 0; }
+  c.getContext('2d').putImageData(id, 0, 0); return c;
+}
 // Print each line through the given ink and check no letters have run together; if they have, open the tracking a
 // little (gap and minGap +6) and try again. Returns lines that survive the ink.
 function inkSafe(texts, o, maxW, ink = { preset: 'letterpress', wear: 0.35, spread: 0.25 }) {
@@ -713,9 +724,14 @@ function inkSafe(texts, o, maxW, ink = { preset: 'letterpress', wear: 0.35, spre
   const r = sameOptical8(texts, o, maxW);
   // tested with a little more ink than will be used and on two seeds, so a different seed on the poster can't close a
   // gap the test left open (053: the E and A of NEAR touched)
-  const merged = (lines, k) => lines.some((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, k.preset, { wear: k.wear, spread: Math.min(0.9, k.spread * 1.25), seed: sd }))));
+  // Ben, 3 Dec 2026 (062): the test must print the way the poster does. The portfolio finishes (printHead's PF_STYLES,
+  // which include 'letterpress', 'riso', 'screen' and 'stamp') render with Ben's fixed settings and ignore wear/spread,
+  // so they are tested through PF itself, and for them thinning the ink can't help: only the spacing can.
+  const style = ink.finish ?? ink.preset, viaPF = PF_STYLES.includes(style) && !/^varnish/.test(style);
+  const printed = (c, k, sd) => viaPF ? pfMask(c, style, sd) : IM.print(c, k.preset, { wear: k.wear, spread: Math.min(0.9, k.spread * 1.25), seed: sd });
+  const merged = (lines, k) => lines.some((t) => [7, 55].some((sd) => blobs(t.c) > blobs(printed(t.c, k, sd))));
   let k = { ...ink };
-  for (const sp of [ink.spread, 0.18, 0.12, 0.07, 0.03]) { k = { ...ink, spread: Math.min(ink.spread, sp) }; if (!merged(r.lines, k)) return { ...r, o, ink: k }; }
+  for (const sp of viaPF ? [ink.spread] : [ink.spread, 0.18, 0.12, 0.07, 0.03]) { k = { ...ink, spread: Math.min(ink.spread, sp) }; if (!merged(r.lines, k)) return { ...r, o, ink: k }; }
   let oo = { ...o };
   for (let i = 0; i < 6; i++) { oo = { ...oo, minGap: (oo.minGap ?? 18) + 3 }; const r2 = sameOptical8(texts, oo, maxW); if (!merged(r2.lines, k)) return { ...r2, o: oo, ink: k }; }
   return { ...sameOptical8(texts, oo, maxW), o: oo, ink: k };

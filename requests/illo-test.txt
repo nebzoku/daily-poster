@@ -20,3 +20,6 @@
 2026-11-26 check - test-b4
 2026-11-30 check - test-b4
 # checks again (12:54)
+2026-12-03 b 4 test-b5
+2026-11-26 b 3 test-b5
+2026-11-30 b 3 test-b5

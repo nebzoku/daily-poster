@@ -1,0 +1,64 @@
+{
+  "scamp-01.png": {
+    "pass": false,
+    "problems": [
+      "Surveyor man, standing (back) leg: the pale pink trouser leg behind the giant boot comes down to the right of the boot and stops at a cuff at about horizon height (around x 0.75–0.82, y 0.36–0.50). Below that there is only black shadow, with no shin, foot or shoe touching the ground. That leaves him held up by nothing, and the leg looks cut off. Fix: carry this leg down to a foot or shoe planted on the ground, or clearly hide the foot behind the giant boot or the leg in front.",
+      "Surveyor man in maroon jacket with tripod, stomping giant pink boot toward viewer, feet: Only one foot shows: the giant boot on the right leg. Its sole's arch and inner edge face picture-left, away from the other leg on picture-right. The fuller outer curve faces the other leg, so it's a left boot on the right leg. Swap: draw the right shoe on the right leg."
+    ],
+    "people": [
+      {
+        "who": "Surveyor man in maroon jacket with tripod, stomping giant pink boot toward viewer",
+        "arms": 2,
+        "legs": 2,
+        "hands": 1,
+        "feet": 1,
+        "handBoxes": [
+          [
+            0.82,
+            0.32,
+            0.93,
+            0.41
+          ]
+        ],
+        "feetBox": [
+          0.08,
+          0.28,
+          0.83,
+          0.88
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Surveyor man in maroon jacket with tripod, stomping giant pink boot toward viewer",
+        "part": "hand 1",
+        "arm": "The surveyor's LEFT arm. He faces us, and the sleeve comes down from the shoulder on the viewer's right. The hand hangs down with its back (knuckle side) mostly towards us, gripping the ruler. For a left hand seen from the back with fingers pointing down, the thumb belongs on the viewer's left, towards his body, and that is where it is: its tip shows below the ruler at lower left.",
+        "fingers": [
+          "thumb (lower left, tip showing below the ruler)",
+          "index (curled around the ruler, next to the thumb)",
+          "middle (curled)",
+          "ring (curled)",
+          "little (curled, far right)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Surveyor man in maroon jacket with tripod, stomping giant pink boot toward viewer",
+        "part": "feet",
+        "legs": "The man faces roughly toward the viewer and to the picture-left. The raised stomping leg, which wears the giant boot, is his RIGHT leg and sits on the picture-left. Its inner side faces picture-right. His LEFT leg is the pink trouser leg partly hidden behind it on the picture-right. Its inner side faces picture-left.",
+        "feet": [
+          {
+            "leg": "right (stomping leg, sole toward viewer)",
+            "insideSide": "picture-left (the sole dips in at the waist between the forefoot lugs and the heel on the lower-left edge; the fuller outer curve runs down the right edge)",
+            "facesOtherLeg": false
+          }
+        ],
+        "pass": false,
+        "problems": [
+          "Only one foot shows: the giant boot on the right leg. Its sole's arch and inner edge face picture-left, away from the other leg on picture-right. The fuller outer curve faces the other leg, so it's a left boot on the right leg. Swap: draw the right shoe on the right leg."
+        ]
+      }
+    ]
+  }
+}

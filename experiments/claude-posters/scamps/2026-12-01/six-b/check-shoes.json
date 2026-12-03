@@ -1,0 +1,64 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Woman in beanie and blue fleece stomping on a padlock",
+        "arms": 2,
+        "legs": 2,
+        "hands": 1,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.75,
+            0.28,
+            0.97,
+            0.4
+          ]
+        ],
+        "feetBox": [
+          0.07,
+          0.29,
+          0.74,
+          0.8
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Woman in beanie and blue fleece stomping on a padlock",
+        "part": "hand 1",
+        "arm": "The woman's left arm: she faces us and it comes from the shoulder on the viewer's right. We see the back of her left hand as it grips the pink shackle from above with the fingers pointing down and to the right. On a left hand seen from the back with the fingers hanging down, the thumb should be on the viewer's left, next to the wrist, and that is where it is.",
+        "fingers": [
+          "thumb (viewer's left, curled around the left side of the shackle)",
+          "index (curled over the top of the shackle)",
+          "middle (pointing down and to the right)",
+          "ring (pointing right)",
+          "little (top, pointing right)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in beanie and blue fleece stomping on a padlock",
+        "part": "feet",
+        "legs": "The woman faces the viewer. Her RIGHT leg is on the picture's left. It is raised high, with the knee bent, and she is stomping it toward the viewer onto the padlock. Its inner side faces picture-right. Her LEFT leg is on the picture's right. It is the standing leg, and its foot is planted behind. Its inner side faces picture-left.",
+        "feet": [
+          {
+            "leg": "right (raised, sole shown, toe pointing down at the padlock)",
+            "insideSide": "picture right",
+            "facesOtherLeg": true
+          },
+          {
+            "leg": "left (standing, foot turned out toward picture right)",
+            "insideSide": "picture left (toward viewer and the right leg)",
+            "facesOtherLeg": true
+          }
+        ],
+        "pass": true,
+        "problems": []
+      }
+    ]
+  }
+}

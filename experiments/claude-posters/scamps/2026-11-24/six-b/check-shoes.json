@@ -1,0 +1,84 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Woman in checked jacket and dark skirt, looking through a telescope while stepping down with a giant foreground sneaker",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.47,
+            0.05,
+            0.54,
+            0.105
+          ],
+          [
+            0.78,
+            0.045,
+            0.9,
+            0.125
+          ]
+        ],
+        "feetBox": [
+          0.07,
+          0.27,
+          0.83,
+          0.97
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Woman in checked jacket and dark skirt, looking through a telescope while stepping down with a giant foreground sneaker",
+        "part": "hand 1",
+        "arm": "The woman's right arm. She faces us, turned towards the viewer's left, and this arm comes up from the shoulder on the viewer's left. Her other arm reaches out to the viewer's right. Her right hand grips the telescope in a fist next to her right eye, with the curled fingers over the top of the tube and the back of the hand mostly towards us. The thumb wraps across the near side of the tube at the bottom of the fist, with its tip pointing to the viewer's left. That fits a right hand holding a tube.",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little (hidden behind the ring finger/tube)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in checked jacket and dark skirt, looking through a telescope while stepping down with a giant foreground sneaker",
+        "part": "hand 2",
+        "arm": "This is the woman's LEFT arm. She faces us, and the arm stretches out from her shoulder on the viewer's right. Her right hand holds the telescope on the viewer's left. The hand is held out to the side with the fingers pointing away from her (toward the viewer's right). We see the back of the hand, so the thumb should be on the lower side, pointing down. That is where it is.",
+        "fingers": [
+          "thumb (lower side, pointing down)",
+          "index (top, pointing up and right)",
+          "middle",
+          "ring",
+          "little (lowest of the four, nearly horizontal)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in checked jacket and dark skirt, looking through a telescope while stepping down with a giant foreground sneaker",
+        "part": "feet",
+        "legs": "She faces the viewer. Her RIGHT leg is on the picture's left: it's the foreground leg stepping down with the giant sneaker, and its inner side faces picture-right. Her LEFT leg is on the picture's right: it's the background leg with the small sneaker, and its inner side faces picture-left. Both knees and ankles bend naturally.",
+        "feet": [
+          {
+            "leg": "right (foreground, giant sneaker)",
+            "insideSide": "picture right / upper-right: the sole curves in at the arch along the upper-right edge, where the striped side wall and laces are; the fuller outer curve is on the lower-left",
+            "facesOtherLeg": true
+          },
+          {
+            "leg": "left (background, small sneaker)",
+            "insideSide": "picture left, toward the foreground leg (hard to read at this size)",
+            "facesOtherLeg": true
+          }
+        ],
+        "pass": true,
+        "problems": []
+      }
+    ]
+  }
+}

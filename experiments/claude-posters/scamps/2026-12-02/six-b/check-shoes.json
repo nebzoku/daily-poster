@@ -1,0 +1,72 @@
+{
+  "scamp-01.png": {
+    "pass": false,
+    "problems": [
+      "old man with shovel on shoulder, hand 1: The thumb is on the wrong side. It sits on the viewer's right and points in towards his torso, but a right hand with the palm towards us should have it on the viewer's left, pointing away from his body. It looks like a left hand drawn on his right arm.",
+      "old man with shovel on shoulder, feet: The shoes are not a matching pair. The raised right foot wears a big blue lug-sole rubber boot, and the standing left foot wears a grey chunky sneaker. Draw the same shoe on both feet.; On the raised right foot, the arch side of the sole faces away from the standing leg, and the fuller outer curve faces toward it. swap: draw the right shoe on the right leg, mirrored so the arch and big-toe side face picture-right, toward the other leg."
+    ],
+    "people": [
+      {
+        "who": "old man with shovel on shoulder",
+        "arms": 2,
+        "legs": 2,
+        "hands": 1,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.585,
+            0.3,
+            0.675,
+            0.375
+          ]
+        ],
+        "feetBox": [
+          0.03,
+          0.38,
+          0.92,
+          0.92
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "old man with shovel on shoulder",
+        "part": "hand 1",
+        "arm": "The old man's right arm. He faces us, and the arm comes up from his right shoulder, which is on the viewer's left. The hand grips the shovel handle in front of his chest, and we see the palm side of the fist (the curled fingertips and nails face us). For a right hand turned palm towards us, the thumb should be on the viewer's left, away from his body.",
+        "fingers": [
+          "thumb (top right, wrapped over the fingers)",
+          "index",
+          "middle",
+          "ring",
+          "little (far left)"
+        ],
+        "pass": false,
+        "problems": [
+          "The thumb is on the wrong side. It sits on the viewer's right and points in towards his torso, but a right hand with the palm towards us should have it on the viewer's left, pointing away from his body. It looks like a left hand drawn on his right arm."
+        ]
+      },
+      {
+        "who": "old man with shovel on shoulder",
+        "part": "feet",
+        "legs": "The man faces the viewer. His RIGHT leg is the raised leg on the picture's left, with the sole of its boot facing the viewer. Its inner side faces picture-right, toward the other leg. His LEFT leg is the standing leg on the picture's right, and its inner side faces picture-left.",
+        "feet": [
+          {
+            "leg": "right (raised, sole shown)",
+            "insideSide": "picture left. The arch dips in on the left edge, where the lugs stop before the heel, and the fuller outer curve bulges on the right",
+            "facesOtherLeg": false
+          },
+          {
+            "leg": "left (standing, sneaker)",
+            "insideSide": "picture left. The foot turns out toward picture-right, so its inner side faces the other leg",
+            "facesOtherLeg": true
+          }
+        ],
+        "pass": false,
+        "problems": [
+          "The shoes are not a matching pair. The raised right foot wears a big blue lug-sole rubber boot, and the standing left foot wears a grey chunky sneaker. Draw the same shoe on both feet.",
+          "On the raised right foot, the arch side of the sole faces away from the standing leg, and the fuller outer curve faces toward it. swap: draw the right shoe on the right leg, mirrored so the arch and big-toe side face picture-right, toward the other leg."
+        ]
+      }
+    ]
+  }
+}

@@ -104,13 +104,27 @@ window.POSTER = async () => {
   //   the top margin; middle: one block centred in a band across the middle; stretch: one word per line from the top
   //   margin to the bottom margin (Round 46), C.sides alternating L/R or all C. The scamp left plain ground there.
   const LAY = C.layout || 'block', colW = COL * 4 - 24;
-  const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, LAY.startsWith('column') ? colW : LAY === 'stretch' ? Math.min(W - 2 * M, C.maxW || W - 2 * M) : W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
+  // middle: find the scamp's own plain band first (the longest run of flat rows between 20% and 80% down)
+  const band = LAY !== 'middle' ? null : (() => {
+    const id = g.getImageData(0, 0, W * K, H * K).data, WK = W * K, flat = [];
+    for (let y = Math.round(H * 0.2); y < H * 0.8; y += 2) { const r0 = Math.round(y * K) * WK, c0 = [id[(r0 + (WK >> 1)) * 4], id[(r0 + (WK >> 1)) * 4 + 1], id[(r0 + (WK >> 1)) * 4 + 2]]; let n = 0, tot = 0;
+      for (let x = 0; x < WK; x += 8) { const q = (r0 + x) * 4; tot++; if (Math.abs(id[q] - c0[0]) + Math.abs(id[q + 1] - c0[1]) + Math.abs(id[q + 2] - c0[2]) < 24) n++; } flat.push([y, n / tot > 0.97]); }
+    let best = [H * 0.36, H * 0.64], st = null; for (const [y, f] of [...flat, [H, false]]) { if (f && st == null) st = y; if (!f && st != null) { if (y - st > best[1] - best[0]) best = [st, y]; st = null; } }
+    return best;
+  })();
+  const hsFor = (mw) => inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, mw, { preset: 'riso', wear: 0.12, spread: 0.18 });
+  let HS = hsFor(LAY.startsWith('column') ? colW : LAY === 'stretch' ? Math.min(W - 2 * M, C.maxW || W - 2 * M) : W - 2 * M);
+  const smallH = 28 + 16 * 0.9 * 3 + 12;   // the gap and the small type under the headline
+  if (band) {   // shrink the headline until it and its small type fit the band with 32 px clear above and below
+    const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
+    let mw = W - 2 * M; for (let i = 0; i < 6 && blockH(HS) + smallH > band[1] - band[0] - 64; i++) { mw *= 0.88; HS = hsFor(mw); }
+  }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
   else if (LAY.startsWith('column')) { const sd = LAY === 'column-left' ? 'L' : 'R'; R = pinInterlock(head, HS.lines, HS.lines.map(() => sd), HS.lines.length, C.caps ? 12 : 6); }
   else R = pinInterlock(head, HS.lines, C.sides, LAY === 'middle' ? HS.lines.length : C.split, C.caps ? 12 : 6);
-  if (LAY === 'middle') {   // the block moves to the middle of the sheet
-    const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)), dy = Math.round(H / 2 - (y0 + y1) / 2);
+  if (LAY === 'middle') {   // the block AND its small type (Ben, 3 Dec: the hippo's subline was pushed into the drawing) centred in the band together
+    const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)) + smallH, dy = Math.round((band[0] + band[1]) / 2 - (y0 + y1) / 2);
     const moved = canvas(); offset(moved.g, head, 0, dy); head = moved; R = R.map((r) => ({ ...r, y: r.y + dy }));
   }
   // each headline block's band: the scamp's most common colour there, made flat

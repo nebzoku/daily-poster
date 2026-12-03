@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-26",
+  "style": "b",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "One Hand, Two Wheels",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball in the giant open palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, seen from high above looking straight down. A GIANT open hand, a soft simplified palm with five sausage fingers, one line at each knuckle and a clear full-length thumb, fills the bottom half of the frame, cropped by the edge, in pale peach (#FFDCD1) with a cuff of orange (#F1592A). A rubber-hose arm stretches in a long curve up and away to a tiny passenger far below on a small motorbike, a young Pakistani man with a dark beard, a brown shawl (#7D6E69) and a flat cap, dot eyes, a single nose line, mouth a short dash, leaning out, absorbed. The bike is a small black and orange shape on a flat white ground with no horizon, two thin dark road lines. Sweeping hairline speed arcs around the hand, one small spiky impact burst at the fingertips. The ball in the palm is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Confident even black contour on every shape, no gradients, no hatching, one flat black shadow where the arm tucks behind. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF. The top fifth is plain flat white with no detail for the headline. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Ball Never Landed",
+      "angle": "worm's-eye on the ground looking up past a giant fist thrust at the lens",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "the cricket ball peeking from the giant fist",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme worm's-eye forced perspective, camera on the ground looking up. A GIANT fist thrust at the lens fills the middle third of the picture and more, in warm peach (#FFDCD1) with a few fine knuckle and crease lines, five fingers curled, full-length thumb clearly a thumb, a rust orange (#F1592A) sleeve stretching like rubber up and away to a tiny head and shoulders far above: a middle-aged Pakistani man with grey stubble, a white shalwar kameez top (#FFFFFF) and a dark waistcoat (#3A1004), dot eyes, a short mouth dash, wide-eyed and absorbed, riding pillion. A sliver of the motorbike wheel and brown tyre tread at one side. Flat single colour ground of deep brown (#3A1004), no horizon. Sweeping hairline speed arcs around the fist and a small spiky burst at the knuckles where the ball struck. The ball peeking out of the fist is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Even black outline on every shape, flat colour, no gradients, one flat black shadow under the sleeve. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF. Top and bottom bands left as plain flat brown, no detail, for headline. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Caught Between Road and Rope",
+      "angle": "worm's-eye on the ground looking up past a giant shoe sole",
+      "headlineZone": "left",
+      "highlightElement": "the small cricket ball in the air near the tiny hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme worm's-eye forced perspective. A GIANT sneaker sole of a running boundary fielder, a teenage Pakistani boy in a white kit and orange (#F1592A) cap, fills the right half and well over a third of the height, cropped by the frame edge, drawn lovingly with layered soles in bands of orange, peach (#FFDCD1) and taupe (#7D6E69), round tread dimples, laces and a dark brown (#3A1004) heel. His leg stretches like rubber up to a tiny hip and a very small head far away at the top right, dot eyes, a short nose line, mouth open in a small oval. Beyond him a tiny motorbike with two riders crosses a thin rope line, the passenger's tiny arm raised. Flat white ground, no horizon, a few hairline speed arcs, small spiky dust burst at the heel. The small cricket ball in the air near the tiny hand is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Bold even black outline, flat saturated colour, no gradients, one flat black shadow where the leg tucks behind the shoe. Five fingers with full-length thumb on the raised hand. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF. The left third is plain flat white with no detail for the headline. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

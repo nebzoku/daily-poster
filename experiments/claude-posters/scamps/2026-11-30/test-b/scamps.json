@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "style": "b",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "worm's-eye view from ground level looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a small earthworm curling out of the soil clump on the boot sole",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, drawn with a confident even medium-weight black ink contour on every shape, flat saturated colour, no gradients, no rendered light, one flat black shadow shape where the leg tucks behind the boot. Camera on the ground looking up: an enormous hiking boot sole, with detailed treads and layered bands of deep purple (#8D2EEE) and pale lilac (#E9DFFE), fills the bottom half of the frame and is cropped by the edge, clumps of soil stuck in the treads. A rubber-hose leg in dark indigo (#25163B) trousers stretches up and away to a tiny Black woman in her sixties, small head and shoulders far in the distance, grey (#736F7C) short curly hair, round glasses, dot eyes, single nose line, small calm mouth, kneeling to peer at the ground. Beside the boot sits a squat mossy standing stone with fine crease lines, and a few tiny wriggling worms with speed arcs and little spiky burst shapes where the boot lands. Plain flat white ground, no horizon. The earthworm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. The top fifth of the image is empty flat white with no detail for the headline. Correct anatomy, five fingers, full thumb. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "high bird's-eye view looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small measuring peg stuck in the ground beside the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme forced perspective, confident even black contour, flat saturated colour, no gradients, one flat shadow shape. Camera high above looking straight down: a giant soft hand of a South Asian man in his forties, sausage fingers with single knuckle lines and a clear full-length thumb, five fingers, in a dark indigo (#25163B) sleeve cuff, reaches in from the top corner and fills well over a third of the frame, resting its fingertips on a big round grey (#736F7C) stone sitting in a field of flat pale lilac (#E9DFFE) ground. The arm stretches like rubber far back up to a tiny head with a turban in purple (#8D2EEE), short beard, dash eyes, single nose line, small mouth, peering down, far away at the top edge. Around the stone, small tilted ring-like soil ripples in purple tints, tiny worms, hairline motion arcs and a small spiky burst where the fingers touch. The measuring peg is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. The bottom fifth is flat plain lilac with no detail for the headline. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "worm's-eye view from the ground looking up past a giant bare foot and sole",
+      "headlineZone": "left",
+      "highlightElement": "a tiny sprouting seedling between the toes of the foot",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, playful editorial illustration with extreme forced perspective, even medium black ink outline, flat saturated colour, no gradients, one flat black shadow where the leg tucks behind the foot. Camera on the ground looking up: a giant bare foot of a young East Asian woman with a short bob haircut and tiny dot eyes, big rounded toes with single crease lines, five toes, filling the right half and a third or more of the height, cropped by the frame edge, planted on a mound of dark soil in deep indigo (#25163B) with purple (#8D2EEE) layers. Her leg stretches like rubber up and curves away to her tiny head and shoulders far off, wearing a pale lilac (#E9DFFE) sweater, sitting patiently with chin in hand. Small grey (#736F7C) stone half buried beside the heel, a few little worms wriggling out of the soil, hairline speed arcs and a small spiky burst where the heel presses. Single flat black (#000000) ground, no horizon. The seedling is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. The left third of the image is flat plain black with no detail for the headline. Correct anatomy. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

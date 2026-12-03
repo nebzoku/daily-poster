@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "style": "b",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "top",
+      "highlightElement": "a tiny spiral-galaxy badge pinned to the astronomer's jacket",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, seen from high above looking straight down. A gigantic soft hand with five sausage fingers, one knuckle line each and a full-length thumb, enters from the bottom-right corner and fills over a third of the picture, cupping a small model of the Gaia telescope: a round sunshade disc with folded gold-foil panels in pale cyan #B6F2F1 and teal #4CEBEB. Far away at the top-left a tiny astronomer, an older Black woman with short white curls, round glasses and a teal #4CEBEB cardigan, looks up, her rubber-hose arm looping in a long curve around the scene to the giant hand. Dot eyes, one nose line, tiny mouth. Hairline speed arcs and little spiky bursts around the telescope, scattered small dots as observations. The ground is one flat deep teal-black #012525 with no horizon; the top area is plain empty flat colour for the headline. Flat saturated colour, no gradients, one flat black shadow shape where the arm tucks behind the hand, bold even black outline, grey #657575 for details, white highlights. The spiral-galaxy badge is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Correct anatomy, five fingers. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "worm's-eye view on the ground looking up past a giant shoe sole",
+      "headlineZone": "top",
+      "highlightElement": "a small glowing lantern held by the tiny stargazer",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme worm's-eye forced perspective. A colossal sneaker sole fills the lower half of the frame, cropped by the bottom and left edges, drawn lovingly with layered bands of teal #4CEBEB and pale cyan #B6F2F1, chunky zigzag treads, laces and a grey #657575 midsole, bold black outline. A rubber-hose leg stretches like elastic up and away to a tiny young South Asian man far in the distance, wearing a turban in teal, a big scarf and a puffy dark jacket, lying back on a small hill and pointing at the sky with a huge-fingered hand, five fingers, full thumb. Simple dot eyes, one nose line. The scene is a vast flat near-black #012525 night ground with no horizon, a few white four-point stars and tiny dot constellations, curved hairline arcs round the swinging foot, a small spiky burst at the toe. The top third is plain flat dark colour, empty for the headline. Flat saturated colour, no gradients, one flat black shadow under the heel. The lantern is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Correct anatomy. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "giant fist thrust at the lens, low angle",
+      "headlineZone": "bottom",
+      "highlightElement": "a small ring-shaped megaphone at the end of the pointing figure's other hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective: a gigantic soft fist with five sausage fingers and a clear full-length thumb is thrust straight at the lens from the lower-middle, filling nearly half the height, knuckle lines, cropped by the frame edge, pale cyan #B6F2F1 sleeve cuff with grey #657575 folds. In its grip it holds a round black #000000 sphere, a dormant black hole, with a thin teal #4CEBEB ring around it. A rubber-hose arm stretches back and up to a tiny East Asian woman far away at the top, with a bob haircut, bold round earrings and a teal #4CEBEB jumpsuit, mouth open shouting with a dash mouth and dot eyes, small wobble ticks by her head. Sweeping hairline speed arcs, spiky impact bursts and sound-wave arcs radiate from the black hole. Flat single ground of deep teal #012525 with white speck stars; the bottom area is plain flat colour, empty for the headline. No gradients, bold even black outline, one flat black shadow where the arm tucks behind the fist. The megaphone is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Correct anatomy, five fingers. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "extreme high bird's-eye looking down past a giant pointing finger",
+      "headlineZone": "left",
+      "highlightElement": "a tiny Earth-like planet dot on the fingertip's target",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme bird's-eye forced perspective. From the top-right a giant soft hand with a huge pointing index finger, four other sausage fingers, full-length thumb and single knuckle lines, fills more than a third of the picture and points across a swirl of the Milky Way drawn as a flat spiral of white, teal #4CEBEB and pale cyan #B6F2F1 dots and bands on a flat deep #012525 ground. The arm stretches like rubber in a long loop down to a tiny Latino boy far at the bottom-right in a grey #657575 hoodie and big headphones, with dot eyes, small nose line, looking up through a toy telescope. Hairline motion arcs trace the pointing finger, tiny spiky bursts where it lands, little wobble ticks by his head. The left third of the poster is plain flat dark colour with no detail for the headline. Flat saturated colour, no gradients, bold even black outline, one flat black shadow where the arm tucks behind the hand. The planet dot is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Correct anatomy, five fingers. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

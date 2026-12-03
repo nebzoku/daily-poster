@@ -52,8 +52,8 @@ async function checkAnatomy(png) {
 Go person by person. Trace every arm, leg, hand and foot in the picture back to the body it belongs to, and count. Any limb you cannot trace to exactly one body is a problem. Then report with the anatomy tool: pass is true only if there are no problems. Describe each problem so an illustrator could fix it (which person, which limb, what is wrong).`;
   const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
     headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
-    body: JSON.stringify({ model: CHECK_MODEL, max_tokens: 2000, tools: [tool], tool_choice: { type: "tool", name: "anatomy" },
-      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: png.toString("base64") } }, { type: "text", text: ask }] }] }) });
+    body: JSON.stringify({ model: CHECK_MODEL, max_tokens: 2000, tools: [tool], tool_choice: { type: "auto" },
+      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: png.toString("base64") } }, { type: "text", text: `${ask}\n\nReply only by calling the anatomy tool.` }] }] }) });
   if (!res.ok) throw new Error(`checker ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const r = (await res.json()).content.find((c) => c.type === "tool_use")?.input;
   if (!r) throw new Error("checker gave no report");

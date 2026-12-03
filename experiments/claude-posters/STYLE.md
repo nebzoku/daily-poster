@@ -75,7 +75,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   colours (Ben: the face one colour, the giant swooping arm another). Two passes (Ben: a 7-fingered hand and swapped
   shoes got past one look at the whole picture): the whole drawing first, then every hand and every person's feet
   cropped out at full size and checked up close (fingers counted one by one; each foot's inner side, big toe and arch,
-  facing the other foot). A failed scamp is redrawn up to twice with the problems named. `scamps.json` records each result
+  facing the other foot). A failed scamp is redrawn up to twice with the problems named.
+  Cost (Ben, 3 Dec): the checker runs on Sonnet; close-ups are skipped once the whole picture fails; the type-area
+  check judges the plain area the drawing actually leaves, not exact percentages. The checker matters less for style A. `scamps.json` records each result
   (`check`: pass, problems, draws); `illo_concept.py` warns on a scamp that still failed, and the morning run skips it.
 
 ### Round 53 (3 Dec 2026): a cooler wardrobe, from Ben's menswear board

@@ -40,7 +40,7 @@ console.log(`Illustration style ${STYLE.toUpperCase()} for No. ${brief.issue}`);
 // Every scamp is looked at before it's kept: each person's arms, legs, hands and feet counted and traced to their body,
 // joints bending only the way real joints bend, five fingers per hand. A scamp that fails is drawn again (up to twice)
 // with the problems named; the result is recorded in scamps.json ("check"), so the morning run can see it.
-const CHECK_MODEL = process.env.CHECK_MODEL || "claude-opus-5-5";
+const CHECK_MODEL = process.env.CHECK_MODEL || "claude-sonnet-5-5";   // Ben, 3 Dec: Sonnet, to keep the cost down (Opus was most of a day's spend)
 // Two passes (Ben, 3 Dec: a 7-fingered hand, shoes on the wrong feet and a broken-looking arm got past a single look at
 // the whole picture): 1) the whole picture: people, limbs, skin, joints, and boxes round every hand and every person's
 // legs and feet; 2) each of those boxes cropped from the full-size drawing and checked up close.
@@ -74,7 +74,7 @@ async function checkAnatomy(full, zone = "") {
 - a hand, foot, arm or leg not clearly connected to a body, or that could belong to two people, or a spare limb coming from the wrong place;
 - an arm or leg that bends where there is no joint, bends a joint backwards, looks broken, snapped or dislocated (an elbow or wrist at an impossible angle, a forearm that kinks), or loops, coils, zigzags or makes an S-curve with no elbow or knee;
 - a person, vehicle or object floating with no reason (not standing, sitting, riding or resting on anything, when the scene isn't in the air or in space), or a stray limb or garment whose owner is unclear;
-${zone ? `- anything (a hand, a limb, a figure, an object) reaching into the plain area kept for the type: ${ZONES[zone] || zone};\n` : ""}- an enlarged hand that shows its elbow (a giant hand should enter from the picture's edge, the sleeve cut off by the frame);
+${zone ? `- a hand, limb, figure or object clearly crossing into the open plain area the picture leaves for the type (roughly ${ZONES[zone] || zone}). Judge by the plain area the drawing actually leaves, not the exact percentage: a plain panel narrower or wider than that is fine, as long as it is clean and clearly big enough for a headline (about a quarter of the picture or more);\n` : ""}- an enlarged hand that shows its elbow (a giant hand should enter from the picture's edge, the sleeve cut off by the frame);
 - one person whose skin is more than one colour (face, neck, hands, arms, legs and feet must all be the same colour; a flat shadow shape is fine).
 Go person by person. Trace every arm, leg, hand and foot back to the body it belongs to, and count. Also give a box round every visible hand and round each person's legs and feet, for a close-up check of fingers and shoes that follows. pass is true only if there are no problems. Describe each problem so an illustrator could fix it (which person, which limb, what is wrong).`;
   const r = await claudeTool([imgPart(small), { type: "text", text: ask }], tool);

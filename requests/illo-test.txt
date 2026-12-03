@@ -1,2 +1,5 @@
 # Illustration test runs (pushing this file starts them): <date> <style a|b> <count> <folder>
 # Drawn into experiments/claude-posters/scamps/<date>/<folder>/; a line already drawn is skipped.
+2026-12-03 b 4 test-b
+2026-11-26 b 3 test-b
+2026-11-30 b 3 test-b

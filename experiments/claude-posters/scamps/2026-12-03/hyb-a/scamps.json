@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-03",
+  "style": "a",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "very low worm's-eye looking up past a giant reaching hand, limb foreshortened through a visible elbow",
+      "headlineZone": "column-left",
+      "highlightElement": "a tiny star held between the giant fingertips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band glows only, thin-line hatching, risograph print feel with paper grain. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF and their tints and shades. The left 45% of the picture, top to bottom, is plain flat #012525 ground with no detail at all. On the right 55%, a dramatic worm's-eye view from the ground: a giant astronomer's arm rises from the bottom right corner, foreshortened through a bent elbow, the hand reaching up toward a night sky and pinching a tiny star between thumb and forefinger, five fingers, natural knuckles, full-length thumb. Skin of the arm is one flat mid shade #657575, identical on hand and wrist. A rolled cuff of a chunky #B6F2F1 knit sleeve, loose and slightly undone, sits at the forearm. Above the hand, the Milky Way is drawn as a swirl of countless small dots and stepped bands of #4CEBEB and #B6F2F1 curving across the dark sky, with a small Gaia-style telescope satellite with a round sunshield drifting far off. Thin-line hatching on the sleeve. The star is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person whose arm reaches up from bottom right (only the arm in a puffy sleeve and the hand show, the rest is cropped by the frame)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.63,
+                0.22,
+                0.93,
+                0.58
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person whose arm reaches up from bottom right (only the arm in a puffy sleeve and the hand show, the rest is cropped by the frame)",
+            "part": "hand 1",
+            "arm": "The arm comes up from the bottom right in a puffy sleeve. It is the viewer's own (first-person) RIGHT arm, with no visible body, so the person faces the same way we do. We see the BACK of the right hand, fingers up, so the thumb should be on the viewer's LEFT, and it is.",
+            "fingers": [
+              "thumb (left, pinching the star)",
+              "index (bent over to meet the thumb)",
+              "middle (tallest, raised)",
+              "ring",
+              "little (far right)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "lone object in a vast sky, high wide establishing view looking straight at an empty void",
+      "headlineZone": "middle",
+      "highlightElement": "a small glowing probe light on the telescope",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with slight breaks, flat colour, one cel-shadow tone per surface, stepped-band glows, thin-line hatching, risograph print feel with paper grain. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF and tints and shades. A plain flat #012525 band across the middle third of the picture, edge to edge, with no detail and nothing crossing it. Above the band: the upper third shows a deep space field in #000000 and #012525 with stepped concentric bands of #657575 and #4CEBEB curving like the arm of a galaxy, tiny white dot stars, and a large dark round void with a thin ringed accretion halo drawn in fine line, a quiet black hole with lensed starlight bent around it. Below the band: the lower third shows a small Gaia-like telescope spacecraft seen from above, a flat round sunshield in #B6F2F1 with hatched ribs and a boxy body in #657575 with cel shadow, solar panel disc, floating alone against big empty dark space with a few distant dots. The small glowing probe light on the spacecraft is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Calm, observant mood. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "slight fish-eye from very high looking down on a rooftop observatory with people seen from behind",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the red-lit eyepiece cap on the telescope, small round",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, thin-line hatching on floorboards and brick, risograph print feel with paper grain. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF and tints and shades. The left 30% and right 30% strips are plain flat #012525 ground, the full height, with no detail. In the central 40% column, a slightly fish-eye, very high looking-down view into a round observatory dome room: slatted floorboards in #657575 radiating, a long brass-less telescope in #B6F2F1 pointing up through the open slit. Two people seen from behind, small and absorbed. One, an elderly woman with a white bun and round glasses, skin flat #B6F2F1, wears a long open double-breasted trench in #657575 with loose belt, a fitted knit vest over a micro-check shirt with collar out, light balloon-hem midi skirt, chunky shoes. The other, a broad young man with dark skin flat #657575, wears a dropped-shoulder chunky roll-neck in #4CEBEB with a raw hem, wide cuffed trousers, desert shoes, amber glasses, bending to a laptop screen showing only abstract dots. Five-fingered hands, correct anatomy, faces minimal in profile if visible. Hard shadow shapes from moonlight through the slit. The small eyepiece cap on the telescope is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Elderly woman in grey trench coat (left, seen from behind)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.4,
+                0.71,
+                0.45,
+                0.78
+              ]
+            ],
+            "feetBox": [
+              0.26,
+              0.81,
+              0.45,
+              0.93
+            ]
+          },
+          {
+            "who": "Man in cyan sweater bending over the laptop (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.82,
+                0.68,
+                0.9,
+                0.74
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.66,
+              0.78,
+              0.94
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly woman in grey trench coat (left, seen from behind)",
+            "part": "hand 1",
+            "arm": "The elderly woman's RIGHT arm. She is seen from behind, so her right arm is on the viewer's right, and the boxed hand comes down from her right shoulder and sleeve. It is her right hand, hanging relaxed at her side with the palm turned in towards her thigh, so we see it from behind and side-on (the back and outer edge). The thumb would sit at the front of the hand, away from us, so it is hidden behind the hand. That fits a right hand seen from behind; there is no thumb on the wrong side.",
+            "fingers": [
+              "little finger",
+              "ring finger",
+              "middle finger",
+              "index finger (small tip at the right edge)",
+              "thumb hidden in front of the hand, not visible"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Elderly woman in grey trench coat (left, seen from behind)",
+            "part": "feet",
+            "legs": "Seen from behind, facing away and slightly right. Her LEFT leg is on the picture's left, and its inner side faces right toward the other leg. Her RIGHT leg is on the picture's right, slightly lower and nearer the viewer, and its inner side faces left toward the left leg.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (lower-right, toward the right foot)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (toward the left foot)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cyan sweater bending over the laptop (right)",
+            "part": "hand 1",
+            "arm": "The man in the cyan sweater's RIGHT arm. He faces right and slightly away from us, so his right side is nearest the viewer, and this arm reaches from his near shoulder onto the desk. We see the back of the hand, palm down, with the fingers pointing to the viewer's right. For a right hand turned this way, the thumb should be on the upper side, towards the laptop. It is hidden under the hand, which is fine.",
+            "fingers": [
+              "index (top)",
+              "middle",
+              "ring",
+              "little (bottom)",
+              "thumb hidden under the palm, on the upper/laptop side"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cyan sweater bending over the laptop (right)",
+            "part": "feet",
+            "legs": "He is seen from behind and faces right and away, toward the desk. His left leg is on the picture's left, and its inner side faces the picture's right. His right leg is on the picture's right, and its inner side faces the picture's left (and toward the viewer).",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (toward the other leg; we see the heel and back of the shoe, with the toe pointing right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (the near side we see is the arch side, facing his left leg; toe points right)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "low one-point perspective from the ground past a giant boot sole, knee foreshortened",
+      "headlineZone": "column-right",
+      "highlightElement": "a small pebble-sized planet-shaped marker flag on the ground",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with worn breaks, flat colour, one cel-shadow tone per surface, stepped sky bands, thin-line hatched grass and ripples, risograph print feel with paper grain. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF and tints and shades. The right 45% of the picture, top to bottom, is plain flat #B6F2F1 ground with no detail. On the left 55%: a camera on the ground in one-point perspective looking past a giant chunky lug-sole trail sneaker in #012525 with a #FFFFFF short sock, a leg foreshortened through a raised bent knee, wide pleated olive-tone trousers in #657575 pooling over the shoe, a boxy fuzzy half-zip fleece far above. The wearer, a middle-aged Black woman with skin flat #657575, small profile face drawn with a few lines, round glasses and a snug light beanie, stands at a hilltop under a stepped-band night sky of #012525 into #4CEBEB, gazing up at a faint Milky Way band of tiny dots and a small satellite. Hatched short grass blades and ripples of dew around the sole. She steps beside a tiny survey stake with a flag. The tiny flag is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Anatomy correct, five fingers, full thumb. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person in beanie, glasses and fleece jacket, stepping toward viewer with a giant foreground sneaker",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.12,
+                0.47,
+                0.2,
+                0.54
+              ]
+            ],
+            "feetBox": [
+              0.14,
+              0.38,
+              0.8,
+              0.94
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person in beanie, glasses and fleece jacket, stepping toward viewer with a giant foreground sneaker",
+            "part": "hand 1",
+            "arm": "The man in the beanie, glasses and fleece jacket. It's his right arm: it hangs straight down from his shoulder on the viewer's left. We see the back of his hand, with knuckle tendon lines showing and fingers pointing down, so the thumb should be on the viewer's right, towards his body. It is.",
+            "fingers": [
+              "thumb (separate, on the viewer's right towards his torso, nail visible)",
+              "index",
+              "middle",
+              "ring",
+              "little (outermost, on the viewer's left)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person in beanie, glasses and fleece jacket, stepping toward viewer with a giant foreground sneaker",
+            "part": "feet",
+            "legs": "The person faces the viewer. Their LEFT leg is the raised foreground leg on the right of the picture, so its inner side faces picture-left. Their RIGHT leg is the back leg on the left of the picture, so its inner side faces picture-right. Both knees bend naturally.",
+            "feet": [
+              {
+                "leg": "left (foreground, giant sneaker)",
+                "insideSide": "picture-left (the arch/inner-ankle side is toward the back leg; the toe points out to picture-right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (back leg)",
+                "insideSide": "picture-right (toward the foreground leg; the toe points out to picture-left)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

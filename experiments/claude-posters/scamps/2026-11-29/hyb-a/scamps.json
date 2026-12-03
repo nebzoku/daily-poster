@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-29",
+  "style": "a",
+  "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Born Into Warm Water",
+      "angle": "very high angle looking straight down on the pool",
+      "headlineZone": "column-right",
+      "highlightElement": "small floating ball toy beside the calf",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small pen-lift breaks, flat colour, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking straight down into a hippo house pool. A large mother hippo in mid grey-mauve (#796E77) with pink-tinted (#F43BEC shade) ears and nostrils floats in warm water, and beside her a tiny calf nestles against her flank. Water is flat pale pink (#FCD7F8) and white (#FFFFFF) with stepped concentric ripple bands and thin ripple lines around the two animals, stone pool edge in deep plum (#31102F) with brick-course hatching and hard-edged shadow shapes. Faint steam rings drawn as stepped bands. The subject fills the left 55% of the picture and bleeds off the left, top and bottom edges. The right 45% of the picture, top to bottom, is plain flat pale pink (#FCD7F8) ground with no line detail, no texture and nothing in it, reserved for a headline. Calm, warm, quietly humorous mood. The small floating ball toy is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Forty Years, Then One Calf",
+      "angle": "giant reaching hand from above, foreshortened through a visible elbow, looking down",
+      "headlineZone": "middle",
+      "highlightElement": "apple held between the keeper's fingers",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small breaks, flat colour, one cel-shadow tone per surface, hatched texture, risograph print feel with paper grain. Giant-hand camera: from the top edge a keeper's huge forearm reaches down toward the viewer, foreshortened through a bent elbow, the hand large with exactly five fingers, natural knuckles and a full-length thumb, pinching a round apple as a treat. Skin is flat mid grey-mauve (#796E77), identical on hand and forearm. The sleeve is an unstructured dark plum (#31102F) chore jacket pushed up at the cuff, showing a pale pink (#FCD7F8) chambray work-shirt cuff, with thin fabric-fold lines. The top third holds this arm on a deep plum ground. A plain flat band across the middle third of the picture, edge to edge, is solid deep plum (#31102F) with no detail and nothing crossing it, reserved for a headline. Below the band, the lower third shows a baby hippo calf in pale pink and grey-mauve in shallow warm water with stepped ripple lines, lifting its open mouth toward the hand, its mother's back partly visible beside it. Calm, warm, wry mood. The apple is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person whose arm reaches in from top right, holding a yellow apple",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.21,
+                0.19,
+                0.71,
+                0.42
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person whose arm reaches in from top right, holding a yellow apple",
+            "part": "hand 1",
+            "arm": "The arm belongs to an off-frame person whose arm reaches in from the top right, with a dark sleeve and a pink shirt cuff. Their shoulder and body are out of frame. It reads as their LEFT arm and hand. We see the back of the hand, with the fingers hanging down and to the left. For a left hand seen from the back with the fingers pointing down, the thumb should be on the viewer's RIGHT, and it is. The thumb sits on the right, next to the wrist, and pinches the apple against the index finger.",
+            "fingers": [
+              "little (far left)",
+              "ring",
+              "middle",
+              "index (touching the left side of the apple)",
+              "thumb (right side, pinching the apple)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Long Wait Ends",
+      "angle": "one-point interior perspective down the length of a hippo house",
+      "headlineZone": "column-left",
+      "highlightElement": "small lamp above the nursery door",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small pen-lift breaks, flat colour, one cel-shadow tone per surface, thin-line hatching, risograph print feel with paper grain. Strong one-point perspective looking down the length of an indoor hippo house: a long pool of pale pink (#FCD7F8) water with ripple lines receding to a vanishing point, brick walls in grey-mauve (#796E77) with brick-course lines, tall arched windows casting hard-edged pools of white (#FFFFFF) light on the floorboards. In the pool a mother hippo and a tiny calf rest side by side. At the walkway edge stands a small distant keeper seen from behind, a woman with skin in flat deep shade (#796E77), wearing a long boxy small-check wool coat in plum over a longer dark drapey skirt, slouchy grey ribbed socks and chunky olive-grey trail sneakers, hair in a bun, hands drawn with five fingers. The left 45% of the picture, top to bottom, is plain flat deep plum (#31102F) ground with no detail, reserved for a headline; the scene fills the right side and bleeds off the right edge. The small lamp above the far nursery door is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. Calm, patient mood. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman in plaid coat and skirt standing on boardwalk, seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.69,
+                0.69,
+                0.735,
+                0.735
+              ]
+            ],
+            "feetBox": [
+              0.705,
+              0.82,
+              0.865,
+              0.915
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in plaid coat and skirt standing on boardwalk, seen from behind",
+            "part": "hand 1",
+            "arm": "The woman in the plaid coat. Her LEFT arm: she faces away from us, so her left arm is on the viewer's left. It hangs relaxed at her side, and we see the back and outer edge of the hand with the fingers pointing down. With a relaxed left hand seen from behind, the thumb points forward, away from us, and is hidden behind the hand.",
+            "fingers": [
+              "thumb (hidden behind hand, pointing forward)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in plaid coat and skirt standing on boardwalk, seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind: the woman's LEFT leg is on the picture's left, and its inner side faces picture right. Her RIGHT leg is on the picture's right, and its inner side faces picture left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (toward the other leg; the foot is turned outward, so its inner side faces the viewer)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Born Into Warm Water",
+      "angle": "vertical cutaway section through the pool, looking side-on from above surface to bottom",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "small bird perched on the mother's back",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small breaks, flat colour, one cel-shadow tone per surface, risograph print feel with paper grain. A tall vertical cutaway of a hippo pool in a central column 40% of the width, top to bottom. At the top, the water surface line with stepped bands of pale pink (#FCD7F8) and white (#FFFFFF) ripples, the mother hippo's grey-mauve (#796E77) back and ears breaking the surface, a small bird perched on her back. Below the surface, in water drawn as stepped bands from pale pink to magenta (#F43BEC) shade to deep plum (#31102F), the mother nudges her tiny calf upward with her snout, small bubbles rising in thin-line circles, hatched pool-floor tiles and stones at the bottom. The left 30% and right 30% strips are plain flat deep plum (#31102F) ground the whole height, with no detail, reserved for alternating headline words. Tender, warm, quietly humorous mood. The small bird is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

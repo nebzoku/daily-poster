@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-03",
+  "queries": [
+    "astronomer adjusting telescope eyepiece",
+    "low angle observatory dome telescope",
+    "armillary sphere brass close up",
+    "hand holding meteorite fragment",
+    "top down meteorite on table",
+    "worm's eye view telescope night sky",
+    "aerial view desert observatory",
+    "fisheye milky way stargazer silhouette"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "background pattern",
+      "credit": "Konstantinos Feggoulis",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/background-pattern-UK62OOxGn0E?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "worm's eye view of trees during night time",
+      "credit": "Ryan Hutton",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/worms-eye-view-of-trees-during-night-time-Jztmx9yqjBw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "A very large dome with a lot of stars in the sky",
+      "credit": "Ahmed Atef",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-very-large-dome-with-a-lot-of-stars-in-the-sky-b7lnMZqv1YE?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "snowy mountain peak under starry sky",
+      "credit": "Manuel Will",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/snowy-mountain-peak-under-starry-sky-gd3t5Dtbwkw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "Abstract pattern of small green and white dots radiating outwards",
+      "credit": "Logan Voss",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/abstract-pattern-of-small-green-and-white-dots-radiating-outwards-G__m5nhZVc4?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "the night sky is filled with stars",
+      "credit": "Jake Weirick",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/the-night-sky-is-filled-with-stars-Q_RBVFFXR_g?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "black and brown camera lens",
+      "credit": "Jennifer Lim-Tamkican",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/black-and-brown-camera-lens-jCfl1Fz1tSw?utm_source=daily_poster&utm_medium=referral",
+      "query": "astronomer adjusting telescope eyepiece"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "a man looking through a telescope at something",
+      "credit": "Maxim Tolchinskiy",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-man-looking-through-a-telescope-at-something--gZB64uZrIk?utm_source=daily_poster&utm_medium=referral",
+      "query": "astronomer adjusting telescope eyepiece"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "Man in hat looking through large telescope lens",
+      "credit": "Jonathan Borba",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/man-in-hat-looking-through-large-telescope-lens-uyuMbUtQxLI?utm_source=daily_poster&utm_medium=referral",
+      "query": "astronomer adjusting telescope eyepiece"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "telescope pointed at helicopter on mid air",
+      "credit": "Jaredd Craig",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/telescope-pointed-at-helicopter-on-mid-air-WYkl8rqaVUQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle observatory dome telescope"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "stardust on sky",
+      "credit": "Conner Baker",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/stardust-on-sky-bEX9z0Y4ZAI?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle observatory dome telescope"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "white dome building on top of mountain during daytime",
+      "credit": "Paxton Tomko",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/white-dome-building-on-top-of-mountain-during-daytime-_ynyDGTzTKU?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle observatory dome telescope"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "Pair-case quarter-repeating watch, ca. 1770–72",
+      "credit": "John Champion",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/194033",
+      "query": "armillary sphere brass close up"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "Figure group symbolic of Geography, ca. 1775",
+      "credit": "Unknown artist",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/845839",
+      "query": "armillary sphere brass close up"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "Le Sorti...intitolate giardino di pensieri, October 1540",
+      "credit": "Francesco Marcolini da Forli",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/353655",
+      "query": "armillary sphere brass close up"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "A hand holds a dark, rocky specimen in the desert",
+      "credit": "حامد طه",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-hand-holds-a-dark-rocky-specimen-in-the-desert-Ob708JwKIP8?utm_source=daily_poster&utm_medium=referral",
+      "query": "hand holding meteorite fragment"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "a person holding a piece of fruit in their hand",
+      "credit": "Gabriel Martin",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-holding-a-piece-of-fruit-in-their-hand-t-lb4LTSM7M?utm_source=daily_poster&utm_medium=referral",
+      "query": "hand holding meteorite fragment"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "Hand holding a gray rock with small holes",
+      "credit": "panpan ma",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/hand-holding-a-gray-rock-with-small-holes-cZ1_i8cpgGo?utm_source=daily_poster&utm_medium=referral",
+      "query": "hand holding meteorite fragment"
+    }
+  ]
+}

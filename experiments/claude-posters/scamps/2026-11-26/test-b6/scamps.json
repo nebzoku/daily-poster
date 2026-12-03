@@ -1,0 +1,514 @@
+{
+  "date": "2026-11-26",
+  "style": "b",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "One Hand, Two Wheels",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball held between the giant fingertips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, seen from high above looking straight down. A giant open hand fills the lower half of the frame, cropped by the bottom edge, reaching up toward the lens and snatching a small cricket ball between thumb and fingers. It is the passenger's own right arm, foreshortened, widening toward us through a clearly visible bent elbow; the other arm is drawn separately gripping the rider's coat. Hand has five soft sausage fingers, one knuckle line each, a full-length thumb. The passenger is a young Pakistani man far below, small head and shoulders on the back of a tiny motorbike, narrowed sideways eyes under heavy upper lids, a hooked nose with nostril, deadpan pursed lips, loose blown black hair strands with wobble ticks. His skin is #7D6E69 on face, neck, hands and arms. Outfit: oversized dropped-shoulder dark #3A1004 brushed-wool overcoat open to the mid-calf over a white tee, wide cuffed pleated trousers showing white socks, chunky suede boots, a tonal outfit with no other accent. The rider ahead wears a soft cap and a boxy chore jacket, skin #FFDCD1. Flat ground of solid #FFDCD1 with plain empty top area for the headline, no detail there. Sweeping hairline speed arcs around the hand and bike wheels, a small spiky burst at the fingertips. Bold even black contour, flat saturated colour, no gradients, palette #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Motorcycle rider in white with helmet (front, seen from above)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.395,
+                0.395,
+                0.45,
+                0.435
+              ],
+              [
+                0.55,
+                0.395,
+                0.61,
+                0.435
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Passenger in dark brown jacket reaching for the ball",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.6,
+                0.548,
+                0.65,
+                0.585
+              ],
+              [
+                0.405,
+                0.465,
+                0.46,
+                0.5
+              ]
+            ],
+            "feetBox": [
+              0.39,
+              0.5,
+              0.61,
+              0.63
+            ]
+          },
+          {
+            "who": "Giant foreground orange arm and hand catching the blue ball (viewer)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.6,
+                0.47,
+                0.97,
+                0.76
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Motorcycle rider in white with helmet (front, seen from above)",
+            "part": "hand 1",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Motorcycle rider in white with helmet (front, seen from above)",
+            "part": "hand 2",
+            "fingers": [
+              "index (curled around grip)",
+              "middle (curled around grip)",
+              "ring (curled around grip)",
+              "little (curled around grip)",
+              "thumb (extended along top of grip)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Passenger in dark brown jacket reaching for the ball",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (upper edge, marked by a short crease line, resting against the ball)",
+              "index, middle, ring and little fingers: hidden behind the ball, which is fine"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Passenger in dark brown jacket reaching for the ball",
+            "part": "hand 2",
+            "fingers": [
+              "index (partially visible black finger-like shape at right edge, uncertain)",
+              "middle (partially visible, uncertain)",
+              "ring (partially visible, uncertain)",
+              "little (partially visible, uncertain)"
+            ],
+            "pass": true,
+            "problems": [
+              "The hand is mostly cut off at the right edge of the crop. Only the dark brown sleeve and some black finger-like tips show, so I can't confirm the fingers one by one or check the thumb and wrist.",
+              "The black jagged shapes might be hair or another object rather than fingers."
+            ]
+          },
+          {
+            "who": "Passenger in dark brown jacket reaching for the ball",
+            "part": "feet",
+            "reasoning": "The passenger is seen mostly from behind: we see the back of the jacket, and the head turns to look over the shoulder. That means the leg on the viewer's right is the person's right leg, and the leg on the viewer's left is their left leg. Both knees are drawn up high on either side of the bike, with the shins dropping down toward the foot pegs. The right shoe sits on the right shin, and its sock and inner side face toward the bike's centre, where the other foot is. The left foot is mostly hidden near the left peg, and what shows is consistent with it pointing inward too. Nothing suggests the shoes are mirrored or on the wrong legs. The knees and ankles bend in a natural crouched riding pose.",
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant foreground orange arm and hand catching the blue ball (viewer)",
+            "part": "hand 1",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Ball Never Landed",
+      "angle": "worm's-eye from the ground looking up past a giant fist and hand thrust at the lens",
+      "headlineZone": "bottom",
+      "highlightElement": "the cricket ball flying high in the sky",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, playful figure illustration with extreme forced perspective, camera on the ground looking steeply up. A giant open palm and splayed fingers, cropped by the left and top edges, fills nearly half of the picture, thrust up toward the sky. It belongs to a middle-aged Pakistani batter's own arm, foreshortened and widening toward us through a clearly visible elbow; his other arm is drawn separately holding a bat low at his side. Hand has five soft sausage fingers, single knuckle lines, full-length thumb. The batter is a small figure far away, tilted, heavy-lidded eyes glancing up sideways, a long nose with nostril, furrowed brow, crow's feet, a stubbly jaw, mouth slightly parted with a hint of teeth, loose blown grey-black hair with motion ticks. Skin #FFDCD1 on face, neck, hands and arms. Outfit: very oversized boxy cream-white tee untucked over wide pleated #7D6E69 shorts above the knee, chunky loafers with bright #F1592A crew socks, low panel cap in #3A1004, slouchy canvas tote on the ground. A tiny motorbike with two riders zips across the far distance. Ground is flat solid #3A1004 with empty plain bottom area for the headline, no detail there. Hairline speed arcs trace the ball's path, small spiky burst by the fingertips. Bold even black contour, flat colour, no gradients, palette #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in cap, cream T-shirt and grey shorts holding a cricket bat",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.02,
+                0.01,
+                0.65,
+                0.43
+              ],
+              [
+                0.9,
+                0.63,
+                0.98,
+                0.71
+              ]
+            ],
+            "feetBox": [
+              0.6,
+              0.71,
+              0.96,
+              0.96
+            ]
+          },
+          {
+            "who": "Tiny motorcycle rider in the distance (front)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.41,
+                0.76,
+                0.44,
+                0.785
+              ]
+            ],
+            "feetBox": [
+              0.42,
+              0.77,
+              0.45,
+              0.8
+            ]
+          },
+          {
+            "who": "Tiny motorcycle passenger in the distance (back)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.44,
+                0.755,
+                0.475,
+                0.78
+              ]
+            ],
+            "feetBox": [
+              0.44,
+              0.77,
+              0.47,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in cap, cream T-shirt and grey shorts holding a cricket bat",
+            "part": "hand 1",
+            "fingers": [
+              "little",
+              "ring",
+              "middle",
+              "index",
+              "thumb"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cap, cream T-shirt and grey shorts holding a cricket bat",
+            "part": "hand 2",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cap, cream T-shirt and grey shorts holding a cricket bat",
+            "part": "feet",
+            "reasoning": "The person faces the viewer, so the leg on the image's left is their right leg and the leg on the image's right is their left leg. The right shoe's heel sits under the ankle on its image-right side, and the toe points out toward the image left, which is the person's right. The left shoe mirrors this: the heel is under the ankle on its image-left side and the toe points out toward the image right. That is a natural toes-out stance. Each shoe's inner edge and heel side face the other foot, and the longer, more rounded toe bulges point away from the body, so the shoes are on the correct legs. The knees face forward and bend normally. The ankles are straight and the feet join the legs at believable angles.",
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Tiny motorcycle rider in the distance (front)",
+            "part": "hand 1",
+            "fingers": [
+              "fingers drawn as a single mitten-like shape wrapped around the handlebar grip (thumb and individual fingers not drawn separately, as is normal for this flat icon style)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Tiny motorcycle rider in the distance (front)",
+            "part": "feet",
+            "reasoning": "Rider seen in side profile, facing left, sitting on a motorcycle. The near leg (blue jeans) bends at the knee and goes down to a brown shoe on the footpeg; the toe points left/forward, which fits the direction the body faces. The far foot is mostly hidden behind the bike, and only a bit of brown shoe shows at the right. Because the view is a flat side profile, the inner and outer sides of the shoes can't be told apart, and nothing suggests the shoes are on the wrong feet. The knee bends forward and the ankle angle looks natural.",
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Tiny motorcycle passenger in the distance (back)",
+            "part": "hand 1",
+            "fingers": [
+              "fist/mitten shape - fingers not individually drawn (simplified closed hand)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Tiny motorcycle passenger in the distance (back)",
+            "part": "feet",
+            "reasoning": "Side view of a passenger on a motorcycle facing left (the blue rider is in front). Only the passenger's near leg (green trousers) shows clearly. The thigh runs forward to a knee on the left, and the shin angles back and down to a brown shoe resting on the rear footpeg. The toe points forward, the same way as the bike. This is a natural seated passenger pose: the knee bends the right way, and the ankle and foot angles are plausible. The shoe is a simple flat shape with no clear inner or outer detail, so it doesn't contradict being the near-side foot, and in this view its inner side would face the hidden far leg. Nothing looks mirrored or broken.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Caught Between Road and Rope",
+      "angle": "worm's-eye on the road looking up past a giant boot sole of the passing motorbike passenger",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball held up in the passenger's raised hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, camera low on the road looking up. A giant chunky suede lug-sole boot with light laces, cropped by the bottom and right edges, fills nearly half of the picture; it is the end of the passenger's own leg, running up through a clearly visible bent knee, one gentle curve, to a small hip and a tiny head far away on a motorbike seat. His other leg is drawn separately, foot on a peg. Above, his raised arm bends once at the elbow, small hand holding up a cricket ball; the other arm grips the rider. Anatomy correct, five fingers, full thumb. Passenger is a young Pakistani man with skin #FFDCD1 on face, neck, hands, arms, legs, ankles; sideways narrowed eyes under heavy lids, snub nose with nostril, small deadpan pout, windblown black hair strands with motion ticks. Outfit: knee-length check overcoat in #7D6E69 and #3A1004 with funnel collar worn open, light cropped straight trousers with raw hem showing ankles and white socks, a washed cap in #F1592A. A boundary rope in white curls along the flat #7D6E69 ground in the distance, with a few small spectator figures. Plain empty flat colour top area for the headline, no detail. Hairline speed strokes around the wheels, small spiky dust burst by the boot. Bold even black contour, flat colour, no gradients, palette #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Giant: the top end of the giant's white trouser leg (top right, near the passenger's back) ends in a shirt-style cuff with a human hand coming out of it. A leg cannot end in a hand, so this is a spare hand coming from the wrong place. It also isn't clear who it belongs to: it could be the giant's or the passenger's missing left hand. Fix: either let the trouser leg run off the frame with no hand, or draw a separate giant arm and sleeve that clearly comes from a different direction than the leg. If it's meant to be the passenger's left hand, connect it to her own jacket sleeve.",
+          "Motorcycle rider (plaid shirt, orange cap), feet: Both legs appear on the same (near) side of the motorcycle instead of straddling it; Both shoes are near-identical side profiles; no left/right inner-side difference shows, so they look like duplicates of the same foot"
+        ],
+        "people": [
+          {
+            "who": "Motorcycle rider (plaid shirt, orange cap)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.31,
+                0.13,
+                0.37,
+                0.17
+              ],
+              [
+                0.41,
+                0.15,
+                0.47,
+                0.19
+              ]
+            ],
+            "feetBox": [
+              0.41,
+              0.18,
+              0.57,
+              0.33
+            ]
+          },
+          {
+            "who": "Passenger (herringbone jacket, orange cap, holding blue ball)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.75,
+                0.02,
+                0.82,
+                0.08
+              ]
+            ],
+            "feetBox": [
+              0.51,
+              0.19,
+              0.62,
+              0.31
+            ]
+          },
+          {
+            "who": "Giant (white trouser leg and brown boot)",
+            "arms": 1,
+            "legs": 1,
+            "hands": 1,
+            "feet": 1,
+            "handBoxes": [
+              [
+                0.61,
+                0.16,
+                0.71,
+                0.21
+              ]
+            ],
+            "feetBox": [
+              0.05,
+              0.08,
+              1,
+              0.95
+            ]
+          },
+          {
+            "who": "Small background spectators left",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": []
+          },
+          {
+            "who": "Small background spectators right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Motorcycle rider (plaid shirt, orange cap)",
+            "part": "hand 1",
+            "fingers": [
+              "index (curled over grip, front)",
+              "middle (curled over grip)",
+              "ring (curled over grip)",
+              "little (curled over grip, nearest wrist)",
+              "thumb (under the grip, below the lever)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Motorcycle rider (plaid shirt, orange cap)",
+            "part": "hand 2",
+            "fingers": [
+              "index",
+              "middle",
+              "ring",
+              "little",
+              "thumb (tip partly visible below the grip/lever)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Motorcycle rider (plaid shirt, orange cap)",
+            "part": "feet",
+            "reasoning": "The rider faces image-left and we see them from the side. Both legs appear on the near (viewer's) side of the motorcycle, one beside the other: the leg on the image-left is in front of the engine, and the leg on the image-right is further back but also in front of the orange side panel. If the rider were straddling the bike, the far leg would be hidden behind it. Both shoes are drawn as near-identical profiles with the toes pointing left and the laces on top. Because of this, neither shoe clearly shows an inner side facing the other foot. They look like copies of the same near-side foot, not a left and right pair.",
+            "pass": false,
+            "problems": [
+              "Both legs appear on the same (near) side of the motorcycle instead of straddling it",
+              "Both shoes are near-identical side profiles; no left/right inner-side difference shows, so they look like duplicates of the same foot"
+            ]
+          },
+          {
+            "who": "Passenger (herringbone jacket, orange cap, holding blue ball)",
+            "part": "hand 1",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Passenger (herringbone jacket, orange cap, holding blue ball)",
+            "part": "feet",
+            "reasoning": "The passenger sits side-on, facing left toward the front of the motorcycle. The large white-trousered leg in the centre is the leg nearer the viewer. Its brown lace-up boot points forward (left) and rests on the footpeg. From this side view we see the boot's outer side, with the laces on top, so its inner side faces away from the viewer, toward the far leg. That is consistent. The far foot is only partly visible at the left edge and shows nothing contradictory. The knee bends naturally at about a right angle while seated, the ankle is in line with the shin, and the boot is attached at a plausible angle.",
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant (white trouser leg and brown boot)",
+            "part": "hand 1",
+            "fingers": [
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant (white trouser leg and brown boot)",
+            "part": "feet",
+            "reasoning": "Only one of the giant's legs shows: a white trouser leg coming in from the upper right, ending in a brown lace-up boot that is stepping down toward the lower left. The rest of the body is off-frame, so I can't tell from the hips or torso whether this is the left or right leg. The boot is seen from the side, with the sole tilted toward the viewer and the toe pointing down-left. The side we see could be either the inner or outer side, and nothing contradicts where the missing leg would be. The ankle bends naturally at the cuff and white sock, and the boot joins the leg at a plausible angle. Nothing looks broken.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

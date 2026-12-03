@@ -1,0 +1,201 @@
+{
+  "scamp-01.png": {
+    "pass": false,
+    "problems": [],
+    "people": [
+      {
+        "who": "dark-haired man in brown coat (passenger, closest to viewer)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.03,
+            0.35,
+            0.83,
+            0.95
+          ],
+          [
+            0.6,
+            0.4,
+            0.71,
+            0.45
+          ]
+        ],
+        "feetBox": [
+          [
+            0.56,
+            0.4,
+            0.82,
+            0.56
+          ]
+        ]
+      },
+      {
+        "who": "rider in mustard ribbed sweater and cream cap (behind)",
+        "arms": 1,
+        "legs": 0,
+        "hands": 1,
+        "feet": 0,
+        "handBoxes": [
+          [
+            0.42,
+            0.28,
+            0.49,
+            0.33
+          ]
+        ],
+        "feetBox": []
+      }
+    ],
+    "closeups": [
+      {
+        "who": "dark-haired man in brown coat (passenger, closest to viewer)",
+        "part": "hand 1",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "dark-haired man in brown coat (passenger, closest to viewer)",
+        "part": "hand 2",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "rider in mustard ribbed sweater and cream cap (behind)",
+        "part": "hand 1",
+        "fingers": [
+          "thumb (wrapped over the top of the grip)",
+          "index (curled around the grip)",
+          "middle (curled around the grip)",
+          "ring (curled, partly visible)",
+          "little (hidden behind the fist/grip)"
+        ],
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "error": "checker gave no report"
+  },
+  "scamp-03.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Woman in headscarf and plaid jacket riding behind on the motorcycle (giant fist arm rising from her shoulder)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.18,
+            0.71,
+            0.235,
+            0.75
+          ],
+          [
+            0.36,
+            0.06,
+            0.9,
+            0.45
+          ]
+        ],
+        "feetBox": [
+          0.18,
+          0.77,
+          0.33,
+          0.865
+        ]
+      },
+      {
+        "who": "Small rider in front driving the motorcycle (green jacket, jeans)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 1,
+        "feet": 1,
+        "handBoxes": [
+          [
+            0.13,
+            0.755,
+            0.17,
+            0.79
+          ]
+        ],
+        "feetBox": [
+          0.16,
+          0.78,
+          0.23,
+          0.855
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Woman in headscarf and plaid jacket riding behind on the motorcycle (giant fist arm rising from her shoulder)",
+        "part": "hand 1",
+        "fingers": [
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in headscarf and plaid jacket riding behind on the motorcycle (giant fist arm rising from her shoulder)",
+        "part": "hand 2",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in headscarf and plaid jacket riding behind on the motorcycle (giant fist arm rising from her shoulder)",
+        "part": "feet",
+        "reasoning": "The bike faces left and the woman sits behind the driver, also facing left, so her left side is toward the viewer. The leg we can see in rolled brown trousers is her left leg. Its brown moccasin-style shoe points forward (to the left) and shows its plain, straighter outer edge to the viewer. That means its inner side faces in toward the bike and her far leg, which is correct for a left foot. The white sock at the ankle lines up with the shoe's heel collar. The dark sock just in front most likely belongs to her far (right) leg, which is mostly hidden. The ankle and knee bend naturally, with the foot resting on the footpeg area. The teal jeans and beige shoe belong to the driver, so I did not judge them.",
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Small rider in front driving the motorcycle (green jacket, jeans)",
+        "part": "hand 1",
+        "fingers": [
+          "fingers drawn as a single curled mitten shape wrapped around the black handlebar grip (individual fingers not drawn, which fits the simple cartoon style)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Small rider in front driving the motorcycle (green jacket, jeans)",
+        "part": "feet",
+        "reasoning": "Only one leg of the small front rider shows: the blue jeans leg ending in a beige shoe with a white sock, resting on the footpeg and pointing forward (to the left of the frame). The rider is seated sideways to the viewer and faces left, so this is the near-side leg. The other leg is hidden behind the bike. The shoe sits naturally on the end of the shin, and the ankle angle looks like a normal seated riding pose. The shoe is drawn simply, with no clear inner or outer markers, but nothing about its shape contradicts the near-side leg. Its far edge would face the hidden leg. The grey-trousered leg and the moccasin belong to the other person and were not judged.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  }
+}

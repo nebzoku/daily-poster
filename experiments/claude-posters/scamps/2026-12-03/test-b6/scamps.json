@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-03",
+  "style": "b",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye on the ground looking up past a giant sneaker sole",
+      "headlineZone": "top",
+      "highlightElement": "tiny star-shaped sticker on the telescope's mirror panel held in the astronomer's hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme worm's-eye forced perspective, camera almost on the floor. A giant chunky retro runner sole fills the lower-left half of the frame, drawn with love: layered bands of #4CEBEB and #FFFFFF, deep tread lines, slouched white sock and bare ankle at the cuff. The foot belongs to a small astronomer far away, an older woman with skin #B6F2F1, seen as head and shoulders at upper right, her leg running from the shoe up through a clearly visible bent knee to a hip. She wears an oversized boxy dark #012525 herringbone overcoat open to the calf, a chunky cream knit under it, wide cropped #657575 trousers, round thin glasses. Her face is three-quarter, heavy upper eyelids, narrowed sideways glance, hooked nose with a nostril, small deadpan pursed lips, crow's feet, grey loose blown hair strands with two wobble ticks. Her other arm separately holds up a small model of the Gaia telescope, a flat hexagonal sunshield disc, with five-fingered hand, full thumb. Tiny dots and hairline arcs scatter around like countless observations. Flat saturated colour, no gradients, one flat black shadow shape, bold even black outline, no hatching. Ground is flat #012525 with a calm empty top area for the headline. The tiny star-shaped sticker on the model is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Grey-haired person with round glasses, cable-knit sweater and long dark coat, balancing a hat on the raised hand and kicking one giant sneaker toward the viewer",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.515,
+                0.19,
+                0.65,
+                0.27
+              ]
+            ],
+            "feetBox": [
+              0.03,
+              0.28,
+              0.96,
+              0.93
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Grey-haired person with round glasses, cable-knit sweater and long dark coat, balancing a hat on the raised hand and kicking one giant sneaker toward the viewer",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (right side, reaching up to the hat brim)",
+              "index (touching the hat underside)",
+              "middle (tallest, touching the hat brim)",
+              "ring (raised toward the left)",
+              "little (leftmost, angled outward)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Grey-haired person with round glasses, cable-knit sweater and long dark coat, balancing a hat on the raised hand and kicking one giant sneaker toward the viewer",
+            "part": "feet",
+            "reasoning": "The person faces the viewer, so their right leg is on the image's left and their left leg is on the image's right. The right leg is raised, with the knee bent naturally, and kicks the giant sneaker toward the viewer. Its sole faces us, toe up and to the left, and the visible upper and side panel open toward the image's right. That is the person's left, toward the standing leg, so this is the shoe's inner side and it fits a right shoe. The left leg is standing, and its sneaker points out to the image's right (the person's left), turned outward. In that pose the side facing the viewer is the inner side, which fits a left shoe. Neither knee nor either ankle bends the wrong way, and both feet are attached at believable angles.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "small glowing star-dot held between the giant thumb and finger",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme bird's-eye forced perspective, camera high above looking straight down. A giant soft hand with simplified sausage fingers, one line at each knuckle, five fingers and a clearly full-length thumb, reaches in from the top-left corner toward the lens and fills over a third of the frame, skin #657575. It is the end of the person's own right arm, foreshortened and widening toward us through a visible bent elbow. The person is a small young man far below at upper right, same #657575 skin on face, neck and arms, head tiny, tilted back, with heavy lidded eyes glancing sideways, a long snub-nosed profile with nostril, slightly parted straining lips, short blown curly hair strands with motion ticks. He wears a cropped boxy mohair cardigan in #B6F2F1 buttoned to the neck, a small printed neckerchief, high-rise barrel-leg #012525 trousers, glossy chunky loafers with white socks showing. His other arm is drawn separately with its own hand pointing out. The hand pinches at the dark, scattered #4CEBEB and #FFFFFF star dots drifting on a flat #000000-to-#012525 void ground, with a few hairline speed arcs and a small spiky burst. Flat colour, no gradients, bold even black outline, one flat shadow. Keep the bottom area plain flat ground colour for the headline. The small star-dot is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Curly-haired person in a mint shirt, neckerchief and dark trousers, reaching toward the viewer with a giant foreshortened hand",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.02,
+                0.02,
+                0.6,
+                0.68
+              ],
+              [
+                0.88,
+                0.31,
+                0.98,
+                0.39
+              ]
+            ],
+            "feetBox": [
+              0.62,
+              0.24,
+              0.83,
+              0.51
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Curly-haired person in a mint shirt, neckerchief and dark trousers, reaching toward the viewer with a giant foreshortened hand",
+            "part": "hand 1",
+            "fingers": [
+              "little (leftmost, extended, nail visible at lower left)",
+              "ring (partly curled, knuckle creases visible)",
+              "middle (curled, mostly hidden behind the others)",
+              "index (curled down, nail touching near the star)",
+              "thumb (right side, nail visible, pinching toward the star)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Curly-haired person in a mint shirt, neckerchief and dark trousers, reaching toward the viewer with a giant foreshortened hand",
+            "part": "hand 2",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle (curled)",
+              "ring (curled, partly hidden)",
+              "little (hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Curly-haired person in a mint shirt, neckerchief and dark trousers, reaching toward the viewer with a giant foreshortened hand",
+            "part": "feet",
+            "reasoning": "The person faces the viewer: the shirt buttons and trouser fly are visible from the front. That makes the image-left leg the person's right leg and the image-right leg their left leg. The image-left loafer is turned out, with its toe pointing down and to the image left, so we see its inner side, which faces the other foot. That fits a right foot. The image-right loafer points mostly toward the viewer and turns slightly out to the image right. Its toe box and inner edge sit toward the centre, which fits a left foot. Both ankles join the trouser hems naturally, and nothing looks bent the wrong way or broken.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "low-angle worm's-eye past a giant fist thrust at the lens",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "small ring of light around the black hole sphere held in the fist",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective from near ground level looking up. A giant fist thrust at the lens fills the middle-left and over a third of the picture height, five curled fingers with a single knuckle line each and a clear thumb, skin #4CEBEB, gripping a round black sphere (a dormant black hole, solid #000000) with a thin ring around it. The fist is at the end of the person's own left arm, foreshortened, widening toward us through a clearly visible bent elbow; her other arm is drawn separately, hand cupped to her mouth shouting. She is a small woman far away at the upper right, skin #4CEBEB on face, neck, hands, arms and legs, with a heavy-lidded narrowed eye, a straight nose with nostril, mouth open slightly showing a hint of teeth, a furrowed brow, loose blown strands of dark hair with wobble ticks. She wears an oversized glossy #657575 duster open over a hooded shirt-jacket, cropped #012525 tailored trousers, chunky white trainers, snug ribbed beanie. Sweeping hairline speed strokes and a spiky impact burst around the fist. Flat saturated colour, no gradients, bold even black outline, one flat shadow. Ground is flat #B6F2F1, with the top and bottom bands left empty and plain for the headline. The ring around the sphere is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in grey beanie and long grey coat, shouting with one hand at his mouth and reaching forward with a giant foreshortened hand gripping a black ringed ball",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.06,
+                0.31,
+                0.63,
+                0.7
+              ],
+              [
+                0.79,
+                0.17,
+                0.87,
+                0.26
+              ]
+            ],
+            "feetBox": [
+              0.62,
+              0.31,
+              0.94,
+              0.58
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in grey beanie and long grey coat, shouting with one hand at his mouth and reaching forward with a giant foreshortened hand gripping a black ringed ball",
+            "part": "hand 1",
+            "fingers": [
+              "little (far left)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (lower right, wrapping under the ball)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in grey beanie and long grey coat, shouting with one hand at his mouth and reaching forward with a giant foreshortened hand gripping a black ringed ball",
+            "part": "hand 2",
+            "fingers": [
+              "index (against cheek)",
+              "middle",
+              "ring",
+              "little",
+              "thumb (mostly hidden/folded along lower palm edge)"
+            ],
+            "pass": true,
+            "problems": [
+              "Note: the visible hand is cupped at the mouth, not gripping a ball; the ball-gripping hand isn't in this crop"
+            ]
+          },
+          {
+            "who": "Man in grey beanie and long grey coat, shouting with one hand at his mouth and reaching forward with a giant foreshortened hand gripping a black ringed ball",
+            "part": "feet",
+            "reasoning": "The person faces the viewer: the coat hangs open and the shirt front shows. So the leg on the image's left is his right leg, and the leg on the image's right is his left. His right foot (image left) points down and out to the image left. His left foot (image right) points out to the image right. The feet are turned out in a natural splayed stance, and each shoe's inner edge and arch side faces the other foot. Both ankles connect normally, and the knees and pant legs hang straight with no strange bends.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "high angle looking down past a giant outstretched palm",
+      "headlineZone": "left",
+      "highlightElement": "tiny Earth-like dot on the palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme high-angle forced perspective, looking down from far above. A giant open palm, five soft sausage fingers with knuckle lines and a full-length thumb, skin #B6F2F1 deeper shade #4CEBEB tint, thrust toward the lens on the right side of the frame, filling nearly half the height and cropped by the edge. It is the end of the person's own arm, foreshortened, widening toward us through a visible bent elbow. The person is a small tall bearded man far below at the top right, same skin on face, neck, arms and legs, heavy hooded eyes squinting, a hooked nose with nostril, deadpan pressed lips, crow's feet, blown hair strands and wobble ticks. He wears an oversized sand-coloured (#B6F2F1) trench open and unbelted over a pale hoodie with the hood out, scarf fringe below the hem, dark #012525 tapered joggers stacked over chunky white sneakers, round sunglasses; his other arm is drawn separately holding a folded program. On the palm sits a tiny spiral galaxy drawn as swirling #FFFFFF and #657575 dots and arcs, with a few small impact ticks. Ground is flat #012525, the left side kept calm and empty for the headline. Flat colour, no gradients, bold even black outline, one flat shadow. The tiny Earth-like dot is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Bearded old man in tan coat and sunglasses",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.5,
+                0.26,
+                0.57,
+                0.315
+              ],
+              [
+                0.33,
+                0.54,
+                0.92,
+                0.965
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.27,
+              0.74,
+              0.455
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Bearded old man in tan coat and sunglasses",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (pressing on the front of the newspaper; the other fingers are hidden behind the paper)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Bearded old man in tan coat and sunglasses",
+            "part": "hand 2",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Bearded old man in tan coat and sunglasses",
+            "part": "feet",
+            "reasoning": "The man faces the viewer, as the open coat front shows, so the leg on the image's left is his right leg and the leg on the image's right is his left leg. The right shoe (image left) turns outward toward the image's left. That puts its inner side, with the curved arch edge, facing forward toward the viewer and the other foot, which fits a right foot turned out. The left shoe (image right) points down toward the viewer and toes out slightly to the image's right. Its inner edge faces the other foot. Both ankles sit naturally under the gathered trouser cuffs, and neither foot is attached at an impossible angle.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

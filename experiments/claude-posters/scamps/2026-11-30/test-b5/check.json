@@ -1,0 +1,206 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Older woman with grey hair, sunglasses and lilac fleece jacket, stepping toward viewer",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.43,
+            0.19,
+            0.53,
+            0.27
+          ],
+          [
+            0.82,
+            0.41,
+            0.93,
+            0.5
+          ]
+        ],
+        "feetBox": [
+          0.06,
+          0.35,
+          0.88,
+          0.85
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Older woman with grey hair, sunglasses and lilac fleece jacket, stepping toward viewer",
+        "part": "hand 1",
+        "fingers": [
+          "index (extended along the sunglasses arm)",
+          "middle (curled)",
+          "ring (curled)",
+          "little (curled, outermost)",
+          "thumb (under the lens)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Older woman with grey hair, sunglasses and lilac fleece jacket, stepping toward viewer",
+        "part": "hand 2",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Older woman with grey hair, sunglasses and lilac fleece jacket, stepping toward viewer",
+        "part": "feet",
+        "reasoning": "The woman faces the viewer, so her right side is on the viewer's left. Her raised front leg comes down from the hip toward the viewer's left, which makes it her right leg. We see the bottom of that boot, with the toe pointing up. The sole's inward curve at the arch is on the viewer's right, which is her left side, toward her other leg. That's correct for a right foot. Her back leg, on the viewer's right, is her left leg. Its boot is planted on the ground in a three-quarter side view, toe pointing forward and to the viewer's left, and nothing about it looks mirrored. The bent knee and both ankles look natural, and both feet are attached at believable angles.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "crouching man in grey jacket and khaki trousers",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.06,
+            0.47,
+            0.62,
+            0.89
+          ],
+          [
+            0.82,
+            0.32,
+            0.93,
+            0.39
+          ]
+        ],
+        "feetBox": [
+          0.52,
+          0.21,
+          0.89,
+          0.43
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "crouching man in grey jacket and khaki trousers",
+        "part": "hand 1",
+        "fingers": [
+          "little",
+          "ring (wearing band)",
+          "middle",
+          "index",
+          "thumb"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "crouching man in grey jacket and khaki trousers",
+        "part": "hand 2",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "crouching man in grey jacket and khaki trousers",
+        "part": "feet",
+        "reasoning": "The man faces the viewer in a crouch. His right leg (on the viewer's left) kneels, with the knee near the ground at lower left. His right foot is tucked behind it, resting on its toes, and shows between the legs. Its inner side faces the other foot, toward the viewer's right. His left leg (on the viewer's right) is raised, with the knee up and the shin coming down to the boot in the center. That left boot points forward and slightly out to his left. Its inner edge and arch side face toward the kneeling leg, on the viewer's left, and the outer edge faces away. Both feet are on the correct legs, and the knees and ankles bend naturally.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Old bearded man in cap, brown coat and lilac cardigan",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.02,
+            0.4,
+            0.77,
+            0.98
+          ],
+          [
+            0.83,
+            0.22,
+            0.94,
+            0.31
+          ]
+        ],
+        "feetBox": [
+          0.68,
+          0.32,
+          0.9,
+          0.58
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Old bearded man in cap, brown coat and lilac cardigan",
+        "part": "hand 1",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Old bearded man in cap, brown coat and lilac cardigan",
+        "part": "hand 2",
+        "fingers": [
+          "thumb (left side, behind cup)",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Old bearded man in cap, brown coat and lilac cardigan",
+        "part": "feet",
+        "reasoning": "Only one shoe is fully visible: a brown loafer on the leg on the image's right, which is the figure's left leg. The figure faces roughly toward the viewer and is turned slightly toward the image's right. The other leg is mostly hidden behind the orange foreground shape on the image's left. The loafer is shown in profile with the toe pointing to the image's right, so we see its side. The sole edge facing the viewer is fairly straight, which fits the outer side. The inner side would then face toward the hidden leg, so the shoe is consistent with that leg. The ankle sits naturally above the shoe and the pant hem breaks normally. No twisted or broken joints are visible.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Woman in cap and teal shirt, raised giant foreground foot, holding microphone",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.56,
+            0.26,
+            0.68,
+            0.33
+          ],
+          [
+            0.89,
+            0.49,
+            0.96,
+            0.57
+          ]
+        ],
+        "feetBox": [
+          0.02,
+          0.35,
+          0.96,
+          0.97
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Woman in cap and teal shirt, raised giant foreground foot, holding microphone",
+        "part": "hand 1",
+        "fingers": [
+          "thumb (extending left, nail at far left)",
+          "index (tall, nail at upper left)",
+          "middle (tall, center)",
+          "ring (shorter, near the mic ball)",
+          "little (hidden behind the hand/mic ball)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in cap and teal shirt, raised giant foreground foot, holding microphone",
+        "part": "hand 2",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little (partly hidden, no nail visible)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman in cap and teal shirt, raised giant foreground foot, holding microphone",
+        "part": "feet",
+        "reasoning": "The woman faces the viewer. Her raised leg, with the giant foreshortened sole, is on the viewer's left, so it is her right leg. Her standing leg is on the viewer's right, so it is her left leg. On the raised right foot, the sole faces the viewer with the toe at the top. The shoe's upper, the laces and the ankle are on the viewer's right side, which is her left, toward the standing leg. That means the inner side of the right foot faces the other leg, which is correct. The standing left foot is turned outward toward her left, so its inner side faces the viewer and points back toward the body's midline, which is consistent. The raised knee bends naturally and the planted ankle looks normal. Neither foot is attached at an impossible angle.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": false,
+    "problems": [
+      "young man with dark hair, neckerchief and tote bag (his right arm is the giant foreground arm and hand holding the pink pill), hand 1: More than five fingers: there is a thumb, a pinching index, two more straight fingers above it, plus two or three curled fingers in the fist on the left, so 6 to 7 digits in total; The curled fingers and the straight fingers come from the same knuckle area, so the hand reads as having extra fingers; The knuckle area where the straight top fingers meet the curled fist doesn't make sense anatomically"
+    ],
+    "people": [
+      {
+        "who": "young man with dark hair, neckerchief and tote bag (his right arm is the giant foreground arm and hand holding the pink pill)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.2,
+            0.03,
+            0.91,
+            0.39
+          ],
+          [
+            0.69,
+            0.59,
+            0.79,
+            0.66
+          ]
+        ],
+        "feetBox": [
+          0.42,
+          0.6,
+          0.69,
+          0.84
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "young man with dark hair, neckerchief and tote bag (his right arm is the giant foreground arm and hand holding the pink pill)",
+        "part": "hand 1",
+        "fingers": [
+          "thumb (bottom, pressing the pink pill from below)",
+          "index (bent down, pinching the pill against the thumb)",
+          "extra extended finger (straight, pointing right, nail near the right tip)",
+          "extra extended finger (top, straight, pointing right)",
+          "curled finger 1 (in the folded fist area on the left)",
+          "curled finger 2 (in the folded fist area on the left)",
+          "possible curled finger 3 (in the folded fist area)"
+        ],
+        "pass": false,
+        "problems": [
+          "More than five fingers: there is a thumb, a pinching index, two more straight fingers above it, plus two or three curled fingers in the fist on the left, so 6 to 7 digits in total",
+          "The curled fingers and the straight fingers come from the same knuckle area, so the hand reads as having extra fingers",
+          "The knuckle area where the straight top fingers meet the curled fist doesn't make sense anatomically"
+        ]
+      },
+      {
+        "who": "young man with dark hair, neckerchief and tote bag (his right arm is the giant foreground arm and hand holding the pink pill)",
+        "part": "hand 2",
+        "fingers": [
+          "thumb (pointed shape at lower-left, partly tucked toward the bag)",
+          "index (lowest fingertip with nail)",
+          "middle",
+          "ring",
+          "little (top fingertip near the strap)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "young man with dark hair, neckerchief and tote bag (his right arm is the giant foreground arm and hand holding the pink pill)",
+        "part": "feet",
+        "reasoning": "The figure faces the viewer: the shirt buttons, fly area and keys hanging from the belt front are all visible. So the leg on the viewer's left (straighter, lower) is his right leg, and the bent leg on the viewer's right is his left leg. Both loafers are drawn side-on with the toes turned outward: the right shoe points to the viewer's left and the left shoe points to the viewer's right. With the feet turned out like this, the side of each shoe facing the viewer is its inner edge, and the arch and heel shapes fit that. Each shoe matches its leg and the two mirror each other. The bent left knee points outward to the side, which is a natural bend, and both ankles join the shins at believable angles.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Elderly woman with white hair, glasses and fuzzy cyan sweater, throwing the black ball",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.73,
+            0.04,
+            0.89,
+            0.15
+          ],
+          [
+            0.08,
+            0.48,
+            0.83,
+            0.95
+          ]
+        ],
+        "feetBox": [
+          0.48,
+          0.37,
+          0.93,
+          0.69
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Elderly woman with white hair, glasses and fuzzy cyan sweater, throwing the black ball",
+        "part": "hand 1",
+        "fingers": [
+          "thumb",
+          "index",
+          "middle",
+          "ring",
+          "little"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Elderly woman with white hair, glasses and fuzzy cyan sweater, throwing the black ball",
+        "part": "hand 2",
+        "fingers": [
+          "index (top center, nail near top of ball)",
+          "middle (large left finger curling down to nail mid-left)",
+          "ring (lower left nail)",
+          "little (bottom left nail)",
+          "thumb (lower right, pressing ball)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Elderly woman with white hair, glasses and fuzzy cyan sweater, throwing the black ball",
+        "part": "feet",
+        "reasoning": "Only one leg shows, coming out from under the cyan sweater. The thigh runs to the right, the knee bends toward the right, and the shin drops to an ankle with the foot also pointing right. So the knee and foot point the same way, which means the knee bends the right way. The shoe is seen from the side, and its flat side faces the viewer. That fits the outer side of the near leg, with the hidden other leg behind it, which is where the inner side should face. The ankle joins the foot at a normal angle and the shoe sits naturally under the shin. Nothing looks mirrored, broken or impossible.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-04.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Dark-haired man in a long dark coat with a white sweater over his shoulders, holding a coffee cup and reaching a giant foreshortened hand toward the viewer",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.36,
+            0.2,
+            0.49,
+            0.285
+          ],
+          [
+            0.32,
+            0.43,
+            0.99,
+            0.98
+          ]
+        ],
+        "feetBox": [
+          0.49,
+          0.26,
+          0.71,
+          0.5
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Dark-haired man in a long dark coat with a white sweater over his shoulders, holding a coffee cup and reaching a giant foreshortened hand toward the viewer",
+        "part": "hand 1",
+        "fingers": [
+          "thumb (front of cup, near the sleeve)",
+          "index (wrapping around left side of cup, top)",
+          "middle",
+          "ring",
+          "little (bottom)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Dark-haired man in a long dark coat with a white sweater over his shoulders, holding a coffee cup and reaching a giant foreshortened hand toward the viewer",
+        "part": "hand 2",
+        "fingers": [
+          "thumb (right side)",
+          "index",
+          "middle",
+          "ring",
+          "little (far left)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Dark-haired man in a long dark coat with a white sweater over his shoulders, holding a coffee cup and reaching a giant foreshortened hand toward the viewer",
+        "part": "feet",
+        "reasoning": "The man faces the viewer, so his right leg is on the image's left and his left leg is on the image's right. The image-left shoe (his right foot) is the higher of the two and turns a little outward to the image left. Its rounded inner side faces toward the other foot, which looks natural. The image-right shoe (his left foot) is lower and points straight forward and down, with its toe cap facing the viewer. Both are simple, fairly symmetrical cartoon sneakers. Neither shows a reversed inner or outer edge. Each shoe sits under its own trouser leg, and the ankles look plausible. No broken joints or impossible angles.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  }
+}

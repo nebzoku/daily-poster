@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-30",
+  "style": "b",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "high angle looking straight down past a giant reaching hand with a clearly visible elbow",
+      "headlineZone": "top",
+      "highlightElement": "a single small earthworm curled on the stone's top",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, seen from high above looking straight down onto a flat deep-violet ground (#25163B). Giant in the lower foreground: the enormous right hand of an elderly Victorian-era naturalist, skin solid pale lilac (#E9DFFE) identical on face, neck, hands and arms, reaching straight at the lens, the arm foreshortened and widening towards us through a clearly visible bent elbow. Big sausage fingers, one knuckle line each, five fingers and a full-length thumb, pressing a grey flat-topped stone (#736F7C) into the soil, with small black impact bursts and hairline speed arcs. The man's head is tiny and far away at the top of the picture, three-quarter view, heavy half-closed upper eyelids glancing sideways at the stone, long hooked nose with nostril, small deadpan lips, crow's feet and furrowed brow, loose white wind-blown hair strands with wobble ticks. His other arm is drawn separately, holding a small notebook in its own hand. Outfit: oversized brushed-wool herringbone overcoat in tonal greys worn open with a high turned-up collar, dark knit at the neck, raw dark denim trousers cuffed once, chunky tassel loafers with light socks, soft navy cap with frayed hem. Soil lumps in purple (#8D2EEE) tints around the stone. The earthworm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Flat saturated colour, no gradients, bold even black outline, one flat black shadow under the hand. The top area is plain flat ground colour with no detail for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "old man in beanie and grey coat",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.15,
+                0.46,
+                0.72,
+                0.82
+              ],
+              [
+                0.71,
+                0.27,
+                0.8,
+                0.33
+              ]
+            ],
+            "feetBox": [
+              0.53,
+              0.33,
+              0.71,
+              0.51
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "old man in beanie and grey coat",
+            "part": "hand 1",
+            "fingers": [
+              "little (far left, curled)",
+              "ring (curled)",
+              "middle (nail on stone)",
+              "index (nail on stone)",
+              "thumb (right side, pressing stone)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "old man in beanie and grey coat",
+            "part": "hand 2",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "old man in beanie and grey coat",
+            "part": "feet",
+            "reasoning": "The man faces the viewer: his coat hangs open at the front and we see the front of his jeans. That makes the leg on the viewer's left his right leg and the leg on the viewer's right his left leg. His feet point outward. The right shoe (viewer's left) angles down and to the viewer's left, with its toe pointing outward. The left shoe (viewer's right) turns out toward the viewer's right, so its inner edge faces forward and toward the other foot, and its heel sits under the ankle nearest the centre. Each shoe's inner side faces the other foot and its outer side faces away from the body, so neither shoe is on the wrong foot. Both ankles sit naturally inside the turned-up cuffs, and neither ankle nor foot is bent at an impossible angle.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "worm's-eye view from the ground looking up past a giant boot sole with a visible knee",
+      "headlineZone": "top",
+      "highlightElement": "a small lime moss tuft on the stone's top edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, joyful, elastic editorial illustration, extreme worm's-eye forced perspective on a single flat pale lilac ground (#E9DFFE), no horizon. Giant in the foreground: a huge lug-sole hiking boot of a young woman, the sole filling nearly half the picture and cropped by the frame, planted on top of a tall standing grey stone (#736F7C) on a hill, layered soles in bands of deep violet (#25163B) and purple (#8D2EEE), laces and treads drawn with love, white socks showing at the ankle. Her leg runs up from the boot through a clearly visible single-bending knee to a hip far away, anatomically possible with one gentle curve. Her skin is solid mid-purple shade (#8D2EEE) tint identical on face, neck, arms, legs and feet. Far away and tiny, her head leans over the knee, three-quarter profile, heavy lidded narrowed eyes glancing down at the stone, snub nose with nostril, small pouting lips, loose blown dark strands with motion ticks. She wears a boxy sherpa-pile zip fleece with a funnel collar zipped to the top in white, light straight work trousers cropped above the boots with a raw hem, tortoiseshell-style sunglasses pushed up in hair in dark shades. Her other arm is drawn separately, hand in pocket. Black impact burst and hairline speed arcs where the boot lands. The tiny moss tuft is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Flat saturated colour, no gradients, bold even black outline, one flat black shadow shape. The top area is plain flat ground colour, no detail, for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker gave no report",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "giant palm thrust at the lens, low angle from the ground looking up through an open hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small lime sprout in the palm's soil",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective on a flat black ground (#000000), no horizon. Giant in the foreground: an enormous open palm of a middle-aged man, thrust towards the lens from the upper part of the frame, filling over a third of the picture, skin solid pale lilac (#E9DFFE)... use deep shade instead: skin solid deep purple (#8D2EEE) shade, identical on face, neck, arms and hands. Five big sausage fingers with single knuckle lines, full-length clear thumb, the arm foreshortened and widening towards us through a clearly visible bent elbow, belonging to his own right arm. A heap of dark soil (#25163B) with grey crumbs (#736F7C) sits in the palm, a few small white worm shapes (#FFFFFF) wriggling in it, with tiny black-and-white impact bursts and hairline arcs. His head is tiny and far away at the top, tilted, in three-quarter view: heavy half-closed lids with sideways glance, long nose with nostril, deadpan small lips, furrowed brow and cheek lines, loose blown grey strands with wobble ticks. His other arm is drawn separately, holding a paper coffee cup in its own hand. Outfit: oversized crinkled linen duster in pale lilac worn open over a white tee, relaxed straight jeans with a thin belt, glossy dark loafers with no socks, round thin glasses, crossbody strap with small bag. The tiny sprout is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Flat saturated colour, no gradients, bold even black outline with white contours where needed, one flat shadow. The bottom area is plain flat black with no detail for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Grey-haired man with glasses in a lab coat, holding a coffee cup and reaching his giant foreground hand toward the viewer",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.02,
+                0.28,
+                0.68,
+                0.81
+              ],
+              [
+                0.73,
+                0.26,
+                0.87,
+                0.34
+              ]
+            ],
+            "feetBox": [
+              0.56,
+              0.33,
+              0.95,
+              0.73
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Grey-haired man with glasses in a lab coat, holding a coffee cup and reaching his giant foreground hand toward the viewer",
+            "part": "hand 1",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Grey-haired man with glasses in a lab coat, holding a coffee cup and reaching his giant foreground hand toward the viewer",
+            "part": "hand 2",
+            "fingers": [
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Grey-haired man with glasses in a lab coat, holding a coffee cup and reaching his giant foreground hand toward the viewer",
+            "part": "feet",
+            "reasoning": "The man faces the viewer, so his right leg is on the image left and his left leg is on the image right. Each loafer joins its leg at the side nearer the middle and its toe points outward, away from the other foot (image-left shoe toward the left, image-right shoe toward the right). This is a natural, slightly splayed stance. Each shoe's inner edge faces the other foot. The image-left shoe is partly hidden behind the giant purple hand, but what shows matches. Knees and ankles are straight and look normal, and the feet are attached at believable angles.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

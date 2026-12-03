@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-26",
+  "style": "b",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "One Hand, Two Wheels",
+      "angle": "worm's-eye view from the ground looking up past a giant open palm thrust toward the lens",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball pinched between the giant fingers",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera on the ground looking up. A gigantic one-hand catch fills the lower half of the frame: a huge soft open palm and five sausage fingers with single knuckle lines and a full-length thumb, cropped by the frame edge, the ball pinched between fingertips. The hand belongs to a lean young Pakistani man, one skin tone throughout in pale peach (#FFDCD1), who sits tiny and far away on the pillion of a small motorbike, head a fraction of the hand's size. His arm runs from his shoulder in one gentle curve, bending once at the elbow. Face in three-quarter: heavy upper eyelid, narrowed sideways glance, hooked nose with nostril, small deadpan lips with a hint of teeth, a furrowed brow, loose blown black hair strands with motion ticks. Outfit: oversized boxy corduroy blazer in dark brown (#3A1004) over a wide-striped rugby polo with white collar out, thick-cuffed slouchy trousers in grey-brown (#7D6E69), chunky retro runners in orange (#F1592A) with dark socks, snug cuffed beanie. A small black motorbike with big wheels, rider in front far off. Sweeping hairline speed strokes and a small spiky burst at the fingertips. Flat saturated colour, no gradients, bold even black outline, one flat black shadow. Ground is one flat plain #7D6E69-dark tone with no horizon, top area calm and empty. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, black, white. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepKTpUUdCiawbyCy665\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Ball Never Landed",
+      "angle": "high bird's-eye view looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "the cricket ball in mid-air above the stadium grass",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, joyful editorial illustration with extreme high-angle forced perspective, camera far above looking straight down. A giant reaching hand fills the top third of the frame, cropped by the edge: huge soft pale-peach (#FFDCD1) palm, five sausage fingers with single knuckle lines, a clear full-length thumb, stretched toward a ball. It belongs to a tall older Pakistani woman fielder far below, tiny head and shoulders, her arm lengthened in one gentle curve, bending once at the elbow. Her face is three-quarter and tilted up: heavy lids, narrowed eyes, a long snub nose with nostril, small pursed lips, crow's feet and cheek lines, loose grey-streaked hair strands blown by motion, wobble ticks by the head. Outfit: floor-grazing oversized brushed-wool overcoat in earthy brown (#3A1004) worn open, a light chunky sweater in #FFDCD1 knotted over the shoulders with sleeves hanging, wide tonal trousers in #7D6E69, low suede sneakers with gum sole and white socks, dark sunglasses pushed up, paper coffee cup dropped and spilling in the other hand. Ground is a single flat orange (#F1592A) field with no horizon, a few simple white boundary-rope arcs. Hairline speed arcs around the arm, a small spiky burst near the fingers. Flat saturated colour, no gradients, bold even black outline. Bottom area plain flat colour, empty. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, black, white. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Caught Between Road and Rope",
+      "angle": "worm's-eye view from road level looking up past a giant motorbike boot and foot",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball held in the raised far hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, playful editorial illustration with extreme forced perspective, camera on the road surface looking up. A giant foot in a chunky glossy black lug-sole hiking boot with light laces and a white sock fills the bottom-left third of the frame, planted on a motorbike footpeg, tread drawn lovingly in layered bands of #7D6E69 and black. From it a long wide cropped light trouser leg (#FFDCD1 tint, raw hem, deep cuff) runs in one gentle curve up to a tiny hip, bending once at the knee. Far above, a small young Pakistani man rides pillion, head a fraction of the boot size, with oversized boxy sherpa-pile zip fleece in #F1592A with funnel collar, tortoiseshell sunglasses held at the face. Face in profile: heavy upper lid, sideways glance, long nose with nostril, parted lips with a hint of teeth, loose blown dark hair strands and motion ticks. One arm shoots up bending once at the elbow, his pale-peach (#FFDCD1) hand open with five fingers and full thumb, gripping the ball. The bike's black wheel edge and a thin white boundary rope with a tiny cheering crowd of dark silhouettes along the edge. Sweeping hairline speed strokes, small spiky dust burst by the tyre. Flat saturated colour, no gradients, bold even black outline, one flat shadow. Ground single flat #3A1004 colour, top area plain and empty. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, black, white. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepQ8H7bnyJNWszMLCoh\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

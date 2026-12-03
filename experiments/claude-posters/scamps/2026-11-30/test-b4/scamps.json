@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "style": "b",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "worm's-eye view from ground level looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a small earthworm curled on the stone's edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, worm's-eye camera on the ground looking up. Filling the bottom third and cropped by the frame edge is a ENORMOUS lug-soled hiking boot sole in layered bands of deep purple (#8D2EEE) and dark aubergine (#25163B), with pale lavender (#E9DFFE) laces, grey (#736F7C) wool sock cuff showing above the ankle, planted on a big flat grey-lavender Leith Hill stone. Far above, a small elderly Victorian-inspired naturalist with Black skin rendered in pale lavender (#E9DFFE) like his giant foot, leans down with a long gentle leg line from ankle to knee to tiny hip, tiny head and shoulders. Outfit: oversized boxy sherpa-pile zip fleece with funnel collar zipped to the top in grey, light straight work trousers cropped above the boots with worn raw hems, tortoiseshell sunglasses held at the face. Face drawn with few lines: heavy curved upper eyelids, narrowed sideways glance, a long hooked nose with nostril, small deadpan lips, crow's feet, blown loose white hair strands with wobble ticks. Hairline speed arcs around the boot and small black spiky impact burst where the heel lands on the stone. A few small earth crumbs fall. Bold even black outline, flat saturated colour, no gradients, one flat black shadow under the boot. Plain flat near-black (#25163B) ground, top area calm and empty for the headline. Correct anatomy, two arms, two legs. The earthworm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepTNJ53bt7aAei9ssW3\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "high angle looking straight down past a giant reaching hand holding a measuring stick toward the stone",
+      "headlineZone": "bottom",
+      "highlightElement": "a small measuring peg at the top of the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, bird's-eye camera high above looking straight down. A GIANT reaching hand with huge sausage fingers, single knuckle lines, a clear full-length thumb, five fingers, in pale lavender (#E9DFFE) with black outline, fills the upper left third of the frame, cropped by the edge, pinching a thin grey (#736F7C) measuring rod toward a round grey stone half-sunk in a flat white ground. The arm stretches in one gentle curve with a single elbow bend to a tiny shoulder and a small head far at the top right corner: a young South Asian woman researcher with brown-black hair loose strands blown and wobble ticks, thick heavy upper eyelids, narrowed sideways glance, a snub nose with nostril, slightly pursed lips, a furrowed brow. Outfit: chunky roll-neck wool sweater in purple (#8D2EEE) with raw curled hem and chest pocket, thin white collar, wide dark twill trousers cuffed thick above the ankle, suede moc lace-ups over bare ankles, clear-framed glasses. Around the stone, concentric purple ground rings and tiny soil crumbs show layers slowly rising; speed hairlines around the hand and a small spiky burst where the rod touches the stone. Bold even black outline, flat saturated colour, no gradients, one flat dark (#25163B) shadow tucked under the stone. Palette only purple, lavender, grey, dark aubergine, black, white. Bottom area plain white and calm for the headline. The measuring peg is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepWAk8EuapJYgm27qcf\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "worm's-eye view from the soil looking up at a giant palm and fist thrust toward the lens",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a tiny sprout in the cupped palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, worm's-eye camera from under the soil looking up. A GIANT cupped open palm in pale lavender (#E9DFFE), black outline, huge soft sausage fingers with single knuckle lines, clear full-length thumb, five fingers, fills the middle third and is cropped by the right frame edge, holding a handful of dark crumbly soil (#25163B) and a small grey (#736F7C) pebble. The arm runs in one gentle curve with one elbow bend up to a far tiny head: an older white-haired Black woman gardener kneeling, small head and shoulders, heavy-lidded narrowed eyes glancing sideways down at the palm, a broad nose with nostril, small deadpan lips, cheek lines and crow's feet, loose blown hair strands with wobble ticks. Outfit: mid-calf crinkled linen duster in grey worn open over a plain white tee, relaxed straight jeans in purple (#8D2EEE) with a thin belt, glossy dark loafers with no socks visible at the cropped hem, round thin glasses, crossbody strap with small bag. Two fat earthworms in purple and lavender wriggle through the soil crumbs, with hairline motion arcs and tiny soil bursts. Bold even black outline, flat saturated colour, no gradients. Flat single-colour deep purple (#8D2EEE tint-dark) ground; the top and bottom bands are calm and empty for the headline. The tiny sprout in the palm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepXxbSAsVYRW7BsCZLo\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

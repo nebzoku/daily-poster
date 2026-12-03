@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-03",
+  "style": "b",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye on the ground looking up past a giant sneaker sole",
+      "headlineZone": "top",
+      "highlightElement": "a tiny Earth-sized dot on the telescope's star chart held in her hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, worm's-eye camera on the ground. A gigantic chunky retro runner sole fills the lower half of the frame, cropped by the edge: layered soles in bands of #4CEBEB and #B6F2F1, tread lines, laces, a slouched white sock above the ankle. A single limb runs in one gentle curve up past the shoe, bending only at the knee, to a tiny far-off figure: a middle-aged Black woman lounging on her back, small head and shoulders, wearing outfit 2: boxy oversized oxford shirt in #657575 untucked and open at the collar with sleeves pushed up, knee-length faded denim shorts in #012525, a dark cap, dark sunglasses pushed up, metal watch. Her skin is #B6F2F1 everywhere, matching the giant foot. Her face is drawn in few lines: heavy curved upper eyelid, narrowed sideways glance, a real nose with nostril, small deadpan pout, crow's feet, loose blown hair strands with a wobble tick. She holds up a big folded star chart toward the sky, scattered with a trillion tiny white specks and spiral Milky Way arcs. The tiny Earth-sized dot on the star chart is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Flat saturated colour, no gradients, one flat black shadow shape, sweeping hairline speed arcs, a small spiky burst. Plain flat #012525 ground, no horizon, the top third left calm and empty for the headline. Anatomically correct hands: five fingers, natural knuckles, full-length thumb. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011Chep96QbM7KvUB3BRtiKz\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small ringed planet pinched between the thumb and finger tips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme forced perspective, bird's-eye camera looking straight down from high above. A huge soft simplified hand, skin #B6F2F1, with sausage fingers, a single line at each knuckle and a clearly full-length thumb, five fingers, reaches in from the upper left corner and fills over a third of the picture, its thick sleeve cuff of an oversized brushed-wool overcoat in #657575 with raw frayed hem (outfit 3: floor-grazing open overcoat, light chunky sweater knotted over the shoulders in #B6F2F1). The arm extends in one gentle curve, bending only at the elbow, down to a tiny elderly Southeast Asian man far below, small head and shoulders, in a flat colour void. His face: heavy half-closed lids, narrowed sideways squint, hooked nose with nostril, small sullen lips, cheek lines, furrowed brow, wispy white hair blown with motion ticks; thick round dark glasses. Around the hand drift a scatter of #4CEBEB star specks and thin arcs showing the dark gaps between them, dormant black holes drawn as flat black discs with white rim outlines. Between thumb and fingertips the hand pinches a small ringed planet; it is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Chunky gum-sole suede sneakers on the tiny man with visible socks. Flat saturated colour, no gradients, one flat shadow, speed strokes, a small spiky burst. Ground is flat #012525, bottom third left plain and empty for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepB1f9d8HnzJMduQLZV\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "fist and giant pointing finger thrust at the lens, low angle",
+      "headlineZone": "top",
+      "highlightElement": "a small pennant flag planted on the black hole disc",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme forced perspective, low camera looking up. A giant fist with a huge pointing index finger, skin #B6F2F1, thrust almost at the lens fills the lower half of the frame, big sausage fingers with a single knuckle line each, a clear full-length thumb, five fingers total, cropped by the frame. The finger points past the lens toward a flat black disc ringed in #4CEBEB, a dormant black hole, floating in the middle distance. The arm runs in one gentle curve, bending only at the elbow, back to a tiny young Indian woman far away, small head and shoulders, shouting with parted lips and a hint of teeth, straining. Her face: heavy upper lids, narrowed sideways eyes, a snub nose with nostril, furrowed brow, loose black hair strands blown back with wobble ticks. She wears outfit 6: oversized dark #012525 wool overcoat with raglan sleeves, a #657575 hoodie with hood up over a beanie and outside the collar, slim joggers stacked at the ankle, chunky white leather sneakers, thin round tinted glasses, phone in hand. A small pennant flag planted on the black hole disc is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Sound-burst spikes and hairline speed arcs radiating, spiky impact bursts in white. Flat saturated colour, no gradients, one flat black shadow. Single flat ground colour #657575, top third plain and empty for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepDQvvMynfvqrEys7mR\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "high angle looking down past a giant palm holding the world",
+      "headlineZone": "left",
+      "highlightElement": "a small camera-eye telescope lens glint on the satellite model",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme forced perspective, bird's-eye camera from high above. A giant open palm, skin #B6F2F1, five sausage fingers with single knuckle lines and a clear full-length thumb, enters from the right edge and fills over a third of the image height, cropped by the frame. On the palm stands a small chunky model of the Gaia telescope, a flat #657575 drum with white sun-shield disc and #4CEBEB panels, and around it a tiny spiral of the Milky Way in white and #4CEBEB specks. The small lens on the model is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. The arm sweeps in one gentle curve, bending only at the elbow, up to a tiny Black man far away at the top right, small head and shoulders, wearing outfit 11: dark navy beret, cropped boxy band-collar chore jacket in #012525 over an untucked pale shirt, very wide pleated sand twill trousers stacked over glossy lace-up shoes with visible socks, round wire glasses, compact camera at his hip. His face: heavy half-closed lids, sideways glance, long nose with nostril, small deadpan lips, cheek lines, loose curly strands with wobble ticks. Flat saturated colour, no gradients, one flat black shadow where thumb tucks, sweeping hairline speed arcs, a small spiky burst. Flat #012525 ground with no horizon, the left third kept plain empty colour for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChepFKz5fQHuCud82PfEm\"}",
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

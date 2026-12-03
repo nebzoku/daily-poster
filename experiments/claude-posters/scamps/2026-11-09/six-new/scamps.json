@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-09",
+  "style": "a",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Seeds Wake After Years Asleep",
+      "angle": "very high looking straight down, with a giant hand entering from the top edge",
+      "headlineZone": "middle",
+      "highlightElement": "the first tiny open flower on the central seedling",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine, slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, no soft gradients, thin-line hatching texture, risograph print feel with paper grain. Palette only: #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF and their tints and shades. A plain flat #B6F2F1 band fills the middle third of the picture edge to edge, with no line detail and nothing crossing it. In the top third a giant hand enters from the top edge, only hand, wrist and a short forearm in a cropped twill chore jacket sleeve in dark #012525 with a cuff, the sleeve cut off by the frame, no elbow. The hand is skin colour #657575, five fingers, natural knuckles, full-length thumb, palm tipped open as a few tiny seeds tumble from it. In the bottom third, seen from directly above, is cracked pale desert ground in flat #FFFFFF and #B6F2F1 with hard #657575 crack lines and hatched shadow; small seedlings with thin leaves and pale-tint blossoms push up, casting hard shadows. The first tiny open flower on the central seedling is solid #4CEBEB, the only #4CEBEB thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Sower: an enlarged hand holding seeds, entering from the top-right edge with a dark sleeve cut off by the frame",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.26,
+                0.09,
+                0.7,
+                0.39
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Sower: an enlarged hand holding seeds, entering from the top-right edge with a dark sleeve cut off by the frame",
+            "part": "hand 1",
+            "arm": "The sower's LEFT arm. It enters from the top-right edge in a dark sleeve, and the person and shoulder are off-frame to the upper right. We see the palm, which is turned up towards us with seeds resting on it. For a left hand seen palm-on with the fingers pointing down-left, the thumb should be on the upper-left side, pointing away from the body. That is where it is.",
+            "fingers": [
+              "thumb (upper left, pointing left)",
+              "index (leftmost of the lower fingers)",
+              "middle",
+              "ring",
+              "little (rightmost, nearest the wrist side)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Driest Place Blooms",
+      "angle": "very low worm's-eye view among flower stems, looking up and across the bloom toward distant mountains",
+      "headlineZone": "column-left",
+      "highlightElement": "the snug beanie on the woman",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour lines with small pen-lift breaks, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, hard graphic shadows, risograph print feel with paper grain. Palette only: #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF and tints and shades. The left 45% of the picture, top to bottom, is plain flat #B6F2F1 ground with no detail. The subject fills the right side and bleeds off the right edge: a very low camera at ground level, huge foreground flower stems and blossoms in white and pale tints with hatched blades, rising to a rolling desert carpet of blooms and far dark #012525 mountains under a stepped pale sky. Walking in small profile in the middle distance: a woman in #657575 skin, absorbed, with a few-line face and round glasses, in a chunky boxy crewneck over a white shirt with the tail hanging out, high-waisted wide trousers cropped above the ankle, buckled suede clogs, pale socks; behind her a man with deep #2F4A4A skin in an unstructured dark chore jacket over a work shirt, rolled khaki work pants, hiking boots, and an older man with #B6F2F1 skin in a beret, cropped chore jacket, wide sand trousers, wire glasses, a camera at his hip. Correct anatomy, five fingers, no smiles. Her snug beanie is solid #4CEBEB, the only #4CEBEB thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The type area (left 45% of the picture, top to bottom) is not clear. The illustration panel starts at about 37% of the width, so the mountains, the meadow, the sky bands and the woman's left side all sit between 37% and 45%. Fix: move the panel's left edge to at least 45% of the width.",
+          "The large foreground flowers and leaves at bottom left (the tall white flower stem and leaves at about 29% to 45% of the width, from about 45% of the height down to the bottom) reach past the panel edge into the plain type area. Fix: trim them or move them right, so nothing crosses the 45% line.",
+          "Anatomy: no problems. All three people have two arms, two legs, two hands and two feet, all joined to their bodies, standing on the ground, with one skin colour each.",
+          "Woman in teal beanie and dark sweater, front centre, hand 1: The hand is a grey mitten-like shape with no separate fingers and no clear thumb: the fingers look fused into one lump.; Nothing shows the fingers going into a pocket or behind an object, so it doesn't read as a hand that is simply hidden.; No fingers can be counted, and you can't tell which way the hand is turned.",
+          "Older man in cap and glasses with camera, back right, hand 1: The hand has no skin colour. It's filled with the same pale blue as the background, so it looks see-through and unfinished.; No separate fingers can be counted. The hand is one mitten-like outline with a single inner line, so the index, middle, ring and little fingers aren't drawn.; I can't confirm the thumb's position because it's only hinted at by that one line.; The hand is cut off: the outline stops at the trouser leg and doesn't form a proper fingertip edge."
+        ],
+        "people": [
+          {
+            "who": "Woman in teal beanie and dark sweater, front centre",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.555,
+                0.52,
+                0.6,
+                0.57
+              ],
+              [
+                0.615,
+                0.535,
+                0.665,
+                0.585
+              ]
+            ],
+            "feetBox": [
+              0.52,
+              0.52,
+              0.79,
+              0.76
+            ]
+          },
+          {
+            "who": "Man in dark jacket and tan trousers, middle",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.73,
+                0.51,
+                0.765,
+                0.56
+              ],
+              [
+                0.79,
+                0.5,
+                0.83,
+                0.55
+              ]
+            ],
+            "feetBox": [
+              0.72,
+              0.51,
+              0.88,
+              0.66
+            ]
+          },
+          {
+            "who": "Older man in cap and glasses with camera, back right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.855,
+                0.505,
+                0.89,
+                0.545
+              ],
+              [
+                0.925,
+                0.5,
+                0.96,
+                0.545
+              ]
+            ],
+            "feetBox": [
+              0.855,
+              0.5,
+              0.97,
+              0.635
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in teal beanie and dark sweater, front centre",
+            "part": "hand 1",
+            "arm": "The woman in the teal beanie, walking towards the viewer's left with her body turned in profile. The boxed arm hangs at the front edge of her torso, on the far side, so it is her RIGHT arm. Her left hand is the one in front of her trousers at about x≈440. It is the back of her right hand, not the palm, that faces us. With her arm hanging, the thumb should be towards the front of her body, on the viewer's left. No thumb can be made out.",
+            "fingers": [],
+            "pass": false,
+            "problems": [
+              "The hand is a grey mitten-like shape with no separate fingers and no clear thumb: the fingers look fused into one lump.",
+              "Nothing shows the fingers going into a pocket or behind an object, so it doesn't read as a hand that is simply hidden.",
+              "No fingers can be counted, and you can't tell which way the hand is turned."
+            ]
+          },
+          {
+            "who": "Woman in teal beanie and dark sweater, front centre",
+            "part": "hand 2",
+            "arm": "The front-centre woman in the teal beanie. Her LEFT arm, the one nearer the viewer, since she is walking towards the viewer's left in three-quarter view. The hand hangs down at her hip with the back of the hand towards us and the fingers pointing down, so the thumb should be on the viewer's left, towards the front of her body.",
+            "fingers": [
+              "thumb (short, viewer's left, partly tucked)",
+              "index",
+              "middle",
+              "ring",
+              "little (viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in teal beanie and dark sweater, front centre",
+            "part": "feet",
+            "legs": "She walks toward picture-left in near-profile, so we see her LEFT side. The near leg is her LEFT leg. It is the trailing leg, on the picture right, and its inner side faces away from the viewer toward the far leg. The far leg is her RIGHT leg. It is the leading leg, on the picture left, and its inner side faces toward the viewer and the near leg. In the flat picture, the inner sides face each other across the gap between the feet: the right leg's inner side points picture-right and the left leg's inner side points picture-left.",
+            "feet": [
+              {
+                "leg": "left (near, trailing, picture right)",
+                "insideSide": "Away from the viewer (picture-left, toward the other foot). We see its outer side, where the clog's buckle sits.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far, leading, picture left)",
+                "insideSide": "Toward the viewer (picture-right, toward the other foot). We see its inner side, with the strap end and rivet and no buckle.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in dark jacket and tan trousers, middle",
+            "part": "hand 1",
+            "arm": "The man in the dark jacket and tan trousers (middle figure). He faces mostly towards us while walking towards the viewer's left, so this arm on the viewer's left is his RIGHT arm. It hangs relaxed at his side and comes down from his right shoulder, out of the jacket sleeve. We see the outer side or back of the hand, with the palm turned in towards his thigh. The thumb should be at the front of the hand, towards the viewer and pointing forward, partly hidden by the curled fingers. That fits a relaxed right hand at the side.",
+            "fingers": [
+              "index (curled, front edge of the loose fist)",
+              "middle (curled, suggested by an inner line)",
+              "ring (curled, merged into the fist outline)",
+              "little (curled, lower back edge of the fist)",
+              "thumb (hidden at the front/inner side, against the thigh)"
+            ],
+            "pass": true,
+            "problems": [
+              "The hand is drawn as a simplified loose fist with little detail. The fingers are only hinted at by contour lines, which is normal for a small background figure in this style. There are no extra, forked or fused fingers, no second thumb, and the wrist is not broken."
+            ]
+          },
+          {
+            "who": "Man in dark jacket and tan trousers, middle",
+            "part": "hand 2",
+            "arm": "The middle man (dark jacket, tan trousers) is turned roughly towards us, angled to the viewer's left. The boxed arm comes from the shoulder on the viewer's right, so it is his LEFT arm. The hand hangs relaxed at his side, fingers pointing down, seen mostly from the outer side (the back of the hand). The thumb sits on the viewer's left, towards the front and inner side by his thigh, which is correct for a left hand hanging like this.",
+            "fingers": [
+              "thumb (short separate lobe at lower left)",
+              "index",
+              "middle",
+              "ring",
+              "little (partly hidden along the outer edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in dark jacket and tan trousers, middle",
+            "part": "feet",
+            "legs": "He walks toward picture-left in a three-quarter front view. His RIGHT leg is the forward leg on picture-left, and its inner side faces picture-right. His LEFT leg is the back leg on picture-right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in cap and glasses with camera, back right",
+            "part": "hand 1",
+            "arm": "The older man's right arm (in the cap and glasses, with the camera, back right). He faces us, so this arm hangs at his side on the viewer's left. The hand hangs down with its side towards us, so we see neither the palm nor the back clearly. The thumb should be at the front edge, on the viewer's left of the hand.",
+            "fingers": [
+              "thumb (maybe — only suggested by one inner line, not clearly drawn)",
+              "rest of the fingers merged into one shape with no outline between them"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand has no skin colour. It's filled with the same pale blue as the background, so it looks see-through and unfinished.",
+              "No separate fingers can be counted. The hand is one mitten-like outline with a single inner line, so the index, middle, ring and little fingers aren't drawn.",
+              "I can't confirm the thumb's position because it's only hinted at by that one line.",
+              "The hand is cut off: the outline stops at the trouser leg and doesn't form a proper fingertip edge."
+            ]
+          },
+          {
+            "who": "Older man in cap and glasses with camera, back right",
+            "part": "hand 2",
+            "arm": "The older man's LEFT arm (back right, cap and glasses, with camera). He mostly faces us, so his left arm is on the viewer's right. The arm hangs at his side with the back and outer edge of the hand towards us and the fingers pointing down. On a left hand in this pose, the thumb sits at the front, on the viewer's left, towards his body, and that is where it is drawn.",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in cap and glasses with camera, back right",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the picture's left, so its inner side faces picture-right. His LEFT leg is on the picture's right, so its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

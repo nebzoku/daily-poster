@@ -1,0 +1,273 @@
+{
+  "date": "2026-11-06",
+  "style": "a",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Five Centuries Later, the Builders Return",
+      "angle": "very high angle looking straight down at a loch shore",
+      "headlineZone": "column-left",
+      "highlightElement": "the ribbed beanie on the ranger's head",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, thin-line hatching on grass and water ripples, risograph print feel, paper grain. Portrait 1:1.41. The left 45% of the picture, top to bottom, is plain flat #E9DFFE ground with no detail at all. On the right 55%, a steep bird's-eye view down onto a Scottish Highland loch shore: dark #25163B water with stepped ripple lines on the right, a grassy bank in #736F7C tints with short hatched blades, a few rocks. A wooden transport crate lies open at the water's edge; six small beavers waddle out of it toward the water in a loose line, flat tails, drawn simply. Crouched beside the crate, seen in profile from above, is a middle-aged male ranger with skin #736F7C, heavy brow, grey stubble, dot eye, one-line nose; he wears a long herringbone overcoat open over a black hoodie with the hood folded down and a white collar, loose near-white track trousers with a side stripe, chunky grey sneakers, round dark sunglasses pushed up, folded papers in hand. Behind him stands an older woman with skin #E9DFFE, round glasses, in a long open trench with loose belt over a knit vest, balloon-hem midi skirt, small hoops, hair pulled back, watching the water. Correct anatomy: five fingers, natural knuckles, full-length thumbs. The ranger's beanie is solid violet (#8D2EEE), the only violet thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Crouching man in purple beanie: the back of his tweed coat and his back/hip reach about x=0.37–0.45 of the image width, so he extends into the plain area kept for type (the left 45%). Move him or the whole scene right, or trim the coat, so nothing of him crosses x=0.45.",
+          "The scene panel's left edge (rocks, grass and the cliff edge near the bottom-left of the panel) begins at about x=0.41, which is also inside the left 45% type area. Move the panel border to x≥0.45."
+        ],
+        "people": [
+          {
+            "who": "Older woman in a long light coat with glasses, standing at the top",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.59,
+                0.28,
+                0.65,
+                0.33
+              ],
+              [
+                0.62,
+                0.28,
+                0.68,
+                0.33
+              ]
+            ],
+            "feetBox": [
+              0.52,
+              0.39,
+              0.68,
+              0.47
+            ]
+          },
+          {
+            "who": "Crouching man in purple beanie, tweed coat and sunglasses, reading",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.56,
+                0.6,
+                0.63,
+                0.645
+              ],
+              [
+                0.63,
+                0.595,
+                0.69,
+                0.635
+              ]
+            ],
+            "feetBox": [
+              0.45,
+              0.62,
+              0.66,
+              0.77
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman in a long light coat with glasses, standing at the top",
+            "part": "hand 1",
+            "arm": "The older woman's LEFT arm. She faces us, and this hand comes from the sleeve on the viewer's right. It is her left hand with the back towards us, lying on top of her right hand, fingers pointing down and to the viewer's left. For this angle the thumb belongs on the lower, inner side, towards the hand underneath, where it is tucked out of sight. That placement is correct.",
+            "fingers": [
+              "index (top edge, back of hand visible)",
+              "middle",
+              "ring",
+              "little (lowest, near the cuff side)",
+              "thumb hidden beneath, wrapped around the lower hand"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman in a long light coat with glasses, standing at the top",
+            "part": "hand 2",
+            "arm": "The older woman's LEFT arm. She faces us, so it comes from the sleeve on the viewer's right. We see the back of the hand as it rests over her other hand. Its fingers drape down and toward the viewer's left, so the thumb belongs on the lower, palm side (toward the viewer's left when the hand is upright). Here the thumb is tucked out of sight, which is fine.",
+            "fingers": [
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman in a long light coat with glasses, standing at the top",
+            "part": "feet",
+            "legs": "She faces the viewer, so her RIGHT leg is on the left of the picture and her LEFT leg is on the right. The inner side of the right leg faces picture-right, and the inner side of the left leg faces picture-left. Her right leg and foot are mostly hidden behind the man's purple beanie.",
+            "feet": [
+              {
+                "leg": "left (picture right)",
+                "insideSide": "picture left / lower-front edge toward the other leg; the fuller outer curve is the top contour sweeping out to the toe on picture right",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Crouching man in purple beanie, tweed coat and sunglasses, reading",
+            "part": "hand 1",
+            "arm": "The crouching man's RIGHT arm in the purple beanie and tweed coat. It comes from his right shoulder, which is on the viewer's left. He reaches across his knee to hold the lower edge of the book's pages. We see the BACK of his right hand, with the fingers pointing to the viewer's right, so the thumb should be on the top edge. It is tucked behind the pages there, which is correct.",
+            "fingers": [
+              "thumb (top edge, mostly hidden behind the pages)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Crouching man in purple beanie, tweed coat and sunglasses, reading",
+            "part": "hand 2",
+            "arm": "The crouching man's LEFT arm. He faces us, turned slightly towards the box on the viewer's right, so his left arm is on the viewer's right. It runs from his left shoulder down to the right edge of the book. The hand grips the book's right edge: the four fingers curl around the front of the cover with their tips pointing to the viewer's left, and the thumb is hidden behind the book on the inner side of the cover. For a left hand gripping like this, that thumb position is correct.",
+            "fingers": [
+              "index (top curled finger)",
+              "middle",
+              "ring",
+              "little (bottom)",
+              "thumb hidden behind book cover"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Crouching man in purple beanie, tweed coat and sunglasses, reading",
+            "part": "feet",
+            "legs": "The man faces the viewer and is turned a little towards the box on the right. The front leg on the picture's left, with the pant stripe on its outer (left) side, is his RIGHT leg. Its inner side faces picture right. The back leg on the picture's right is his LEFT leg. Its inner side faces picture left.",
+            "feet": [
+              {
+                "leg": "right (front, lower-left shoe)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (back, right shoe)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Teeth, Timber and Deep Water",
+      "angle": "cutaway cross-section, half above and half below the waterline, seen straight on",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a single freshly gnawed branch stick held in the beaver's teeth",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, thin-line hatching, bark grooves and water ripple lines, risograph print feel, paper grain. Portrait 1:1.41. The subject stands in a central column 40% wide, top to bottom; the left 30% and right 30% strips are plain flat #E9DFFE ground with no detail, the whole height. In the central column, a vertical cutaway of a Highland loch: at the top, a sliver of sky in stepped #E9DFFE and white bands, a tiny distant woman in profile on the bank in a boxy twill chore jacket open over a flared dark denim midi skirt, loosely tied dark scarf, moccasin lace-ups, skin #736F7C, simple few-line face, watching. Below the waterline, deep stepped water in #25163B and #736F7C bands with ripple hatching. A domed lodge of criss-crossed logs sits at mid height with a dark underwater entrance. In the foreground, a large beaver swims toward us in side view, big orange-free incisor teeth drawn in white, flat paddle tail, fur in #736F7C with one shadow tone, holding a pale gnawed stick in its teeth. Stacked cut logs and a half-felled birch line the sides of the column. The gnawed stick is solid violet (#8D2EEE), the only violet thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "woman standing on the ridge at top",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.565,
+                0.165,
+                0.585,
+                0.19
+              ],
+              [
+                0.607,
+                0.165,
+                0.63,
+                0.19
+              ]
+            ],
+            "feetBox": [
+              0.565,
+              0.17,
+              0.635,
+              0.252
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "woman standing on the ridge at top",
+            "part": "hand 1",
+            "arm": "The woman's RIGHT arm. She stands on the ridge turned three-quarters towards us and the viewer's left, so the arm on the viewer's left comes from her right shoulder. Her right hand hangs relaxed at her side below the coat cuff, and we see its outer, back-of-hand side. Her thumb would sit at the front of the hand, towards the viewer's left and away from her body, but it is tucked out of sight behind the curled fingers.",
+            "fingers": [
+              "index (curled, outline only)",
+              "middle (curled, outline only)",
+              "ring (curled, outline only)",
+              "little (curled, outline only)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman standing on the ridge at top",
+            "part": "hand 2",
+            "arm": "The woman standing on the ridge. Her body faces us, turned slightly towards the viewer's left. The boxed arm comes down from the shoulder on the viewer's right, so it is her LEFT arm. The arm hangs relaxed at her side with the fingers pointing down. We see the back and outer edge of the hand, and the palm faces her thigh. For a left hand in that position, the thumb sits at the front and inner edge, which puts it on the viewer's LEFT, next to her body. That is where the thumb is drawn.",
+            "fingers": [
+              "thumb (shorter digit on the viewer's left, slightly apart)",
+              "index",
+              "middle",
+              "ring",
+              "little (partly hidden behind the ring finger at the outer edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman standing on the ridge at top",
+            "part": "feet",
+            "legs": "The figure's body faces the viewer, with her head and feet turned toward picture-left. Her RIGHT leg is on picture-left and its inner side faces picture-right. Her LEFT leg is on picture-right and its inner side faces picture-left. The two legs face each other across the gap between them.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "picture-right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "picture-left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

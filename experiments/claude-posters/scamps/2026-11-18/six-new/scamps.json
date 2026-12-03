@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-18",
+  "style": "a",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Panel on Every Roof",
+      "angle": "very high looking down, near top-down view of a neighbourhood of flat roofs",
+      "headlineZone": "column-left",
+      "highlightElement": "the single solar panel the man is lifting into place",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with tiny pen-lift breaks, flat colour, one cel-shadow tone per surface, risograph feel with paper grain, thin-line hatching. Palette only #E9DFFE, #736F7C, #25163B, black, white and their tints. The left 45% of the picture, top to bottom, is plain flat #E9DFFE ground with no lines or detail at all. On the right 55%, bleeding off the right edge, a very high camera looks steeply down on the flat concrete roofs of a Pakistani town: parapet walls, a round water tank, a washing line, hatched concrete texture, hard graphic shadows. Nearly every roof carries rows of dark #25163B solar panels with fine grid lines. On the nearest roof a middle-aged man with a heavy brow and grey-flecked moustache, skin #736F7C on face, neck, hands, forearms, seen from above in profile, wears a small woven prayer cap, an unstructured dark chore jacket open over a dark work shirt with chambray cuff, faded khaki work pants with deep rolled cuffs, chunky dark boots with light laces. He lifts a panel; beside him a younger woman, skin #E9DFFE, in profile, steadies it, in a cropped twill chore jacket open over a flared dark denim midi skirt, a dupatta draped over her hair, moccasin lace-ups over slouchy socks. Anatomically correct hands, five fingers, full-length thumbs, faces of a few simple lines, no smiles. The panel they lift is solid #8D2EEE, the only #8D2EEE thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Background artwork reaches into the plain area kept for type. The illustrated panel begins at about 42.7% of the image width (x≈293px), but the left 45% (up to x≈309px) must stay clear. Rooftops, the parapet wall and the floor along the left edge of the panel fall inside that strip. Fix: move the panel's left edge to at least 45% of the width, or crop the scene so nothing appears left of that line. Both figures are fine: they are already right of 45%."
+        ],
+        "people": [
+          {
+            "who": "older man in dark jacket and knit cap, left",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.655,
+                0.62,
+                0.725,
+                0.672
+              ]
+            ],
+            "feetBox": [
+              0.465,
+              0.65,
+              0.675,
+              0.87
+            ]
+          },
+          {
+            "who": "woman in headscarf and long skirt, right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.735,
+                0.49,
+                0.8,
+                0.53
+              ],
+              [
+                0.775,
+                0.58,
+                0.845,
+                0.625
+              ]
+            ],
+            "feetBox": [
+              0.77,
+              0.57,
+              0.97,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older man in dark jacket and knit cap, left",
+            "part": "hand 1",
+            "arm": "The older man's RIGHT arm. He stands with his back partly to us, turned to face the woman on the right, so his right arm is on the viewer's right. It reaches forward from his right shoulder to grip the panel's lower edge. We see the back of the hand, and the curled fingers point down and to the right. That puts the thumb on the upper side of the hand, lying along the top of the panel edge, which is correct for this hand.",
+            "fingers": [
+              "thumb (upper right, resting along the top of the panel edge)",
+              "index (curled, rightmost knuckle)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, leftmost knuckle near the wrist side)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older man in dark jacket and knit cap, left",
+            "part": "feet",
+            "legs": "Seen from behind, the man faces right, into the picture, toward the woman. His LEFT leg is on the picture's left, and its inner side faces right. His RIGHT leg is on the picture's right, and its inner side faces left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (toward the right leg); the camera mostly sees the outer side of this boot",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (toward the left leg); the camera mostly sees the inner side of this boot, where the arch dips",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in headscarf and long skirt, right",
+            "part": "hand 1",
+            "arm": "The woman in the headscarf, her RIGHT arm. She faces left towards the man, so her right arm is the far one and reaches over the top edge of the panel. We see the back and side of the hand from above. The thumb lies on top of the panel and points along it to the viewer's left, away from her body. Her other fingers curl under the frame, out of sight.",
+            "fingers": [
+              "thumb (on top of the panel, pointing to the viewer's left)",
+              "index (only the tip shows at the frame edge below the thumb; the rest is hidden)",
+              "middle, ring and little hidden under the panel frame"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in headscarf and long skirt, right",
+            "part": "hand 2",
+            "arm": "The woman in the headscarf, her LEFT arm. She is turned toward the man (viewer's left) and partly toward us, so her left side is nearer to us. The boxed lower hand comes from that near shoulder, and her right hand reaches farther back to the upper edge of the panel. We see the back of the hand, mostly from the outside, with the fingers pointing left toward the man. Gripping the panel's edge, the thumb should lie along the top, on the upper side facing forward, with the fingers curled underneath. That is where it is.",
+            "fingers": [
+              "thumb (along the top of the panel edge, upper left)",
+              "index (curled under the edge)",
+              "middle (curled under)",
+              "ring (curled under)",
+              "little (curled under, lowest/rightmost)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in headscarf and long skirt, right",
+            "part": "feet",
+            "legs": "She faces the viewer and is turned toward the man on the left. Her RIGHT leg is the one on the picture's left, and its inner side faces right, toward the other leg. Her LEFT leg is the one on the picture's right, and its inner side faces left, toward the other leg.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "right/lower side of the picture, toward the other foot (toe points left)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "left/upper side of the picture, toward the other foot (toe points left)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Sun Outran the Grid",
+      "angle": "extreme worm's-eye, very low looking straight up a tall electricity pylon",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the lineman's dark cap, painted violet",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, risograph feel with paper grain, thin-line hatching. Palette only #E9DFFE, #736F7C, #25163B, black, white and their tints. The subject stands in a central column 40% wide running top to bottom; the left 30% and right 30% strips are completely plain flat #25163B ground, no lines, no detail, nothing crossing into them. In the column, the camera lies on the ground looking up a tall lattice steel pylon in strong one-point perspective, its cross-arms, ceramic insulators and a few short slack cables staying inside the column, converging toward a pale stepped-band sky of #E9DFFE and white with a small white sun. At the foot of the pylon, seen small from below in profile, stands a lanky man with a long nose and stubble, skin #736F7C on face, neck, hands, forearms, legs, wearing an oversized oxford shirt open and untucked with sleeves rolled, baggy faded shorts, white socks pushed down over retro runners, a metal watch, sunglasses. He looks up, absorbed, a young woman beside him in profile, skin #E9DFFE, in a cropped fuzzy half-zip fleece, very wide balloon-leg trousers, chunky trail sneakers, snug light beanie, small hoop earring, holding a clipboard. Correct hands, five fingers, no smiles. Hatched dry grass at the base. The man's dark cap is solid #8D2EEE, the only #8D2EEE thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": null,
+        "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.\"},\"request_id\":\"req_011ChfQBTUPC",
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "date": "2026-11-12",
+  "style": "a",
+  "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Fastest Ship Goes Down",
+      "angle": "worm's-eye from sea level looking up at the towering bow",
+      "headlineZone": "column-left",
+      "highlightElement": "a small lifebuoy ring hung on the bow rail",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, risograph print feel with paper grain. Very low worm's-eye camera at the waterline, looking steeply up at the colossal bow of a 1950s ocean liner, its hull tilting as the stern sinks, two tall raked funnels leaning behind it, rows of portholes, railings and lifeboat davits in strong one-point perspective. The ship fills the right side and bleeds off the right and top edges. Choppy sea in the bottom right drawn with ripple lines and foam hatching; one small tug far off. The left 45% of the picture, top to bottom, is plain flat pale green ground (#DBECC1) with no line detail, no waves, no texture, kept completely calm for the headline. Hull in deep green-black #192400, superstructure in #6F7467 and #FFFFFF, water in tints of #6F7467 and #DBECC1, hard-edged shadow shapes. No people. The lifebuoy ring is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Liner Becomes a Reef",
+      "angle": "very high looking straight down from a dive boat deck into clear water",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small marker buoy floating above the wreck",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small breaks, flat colour, one cel-shadow tone per surface, stepped-band glow in the water, thin-line ripple hatching, risograph print feel with paper grain. Very high angle looking down in a central column 40% wide running top to bottom; the left 30% and right 30% strips are plain flat dark green ground (#192400), no detail at all. In the column's top part, the corner of a dive boat deck with a rail: an older man seen in profile from the side, deep skin #4F5548, short white beard, round wire glasses, wearing a long light slubby duster coat open over an untucked plain tee, straight jeans, penny loafers, hands gripping the rail with five natural fingers each; beside him a younger woman in profile, pale skin #DBECC1, hair in a high topknot, round glasses, wearing a bright-free cropped cable-knit with balloon sleeves in #6F7467 over a long striped oversized shirt, wide pleated trousers over lug-sole loafers. Faces tiny: dot eyes, one-line nose, short mouth, absorbed. Below them, clear water with wave lines revealing the sunken liner's long deck, funnels and railings in tints of #6F7467 and #DBECC1, schools of small fish, coral blobs in #B5E643-free tones. The marker buoy is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "older man with grey beard, glasses and long light coat (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.32,
+                0.215,
+                0.37,
+                0.25
+              ],
+              [
+                0.42,
+                0.255,
+                0.475,
+                0.295
+              ]
+            ],
+            "feetBox": [
+              0.4,
+              0.21,
+              0.51,
+              0.395
+            ]
+          },
+          {
+            "who": "woman with hair bun, glasses and grey cable sweater (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.535,
+                0.25,
+                0.575,
+                0.285
+              ],
+              [
+                0.65,
+                0.228,
+                0.69,
+                0.262
+              ]
+            ],
+            "feetBox": [
+              0.52,
+              0.21,
+              0.64,
+              0.39
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older man with grey beard, glasses and long light coat (left)",
+            "part": "hand 1",
+            "arm": "The older man's RIGHT arm. He faces us and the arm comes down from the shoulder on the viewer's left. We see the back of the hand as it grips the rail. Its thumb belongs on the viewer's right, toward his body, where it wraps under the rail and is hidden.",
+            "fingers": [
+              "little (viewer's far left)",
+              "ring",
+              "middle",
+              "index (viewer's right, next to the hidden thumb)",
+              "thumb – hidden under/behind the rail"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older man with grey beard, glasses and long light coat (left)",
+            "part": "hand 2",
+            "arm": "The older man's LEFT arm. He faces us, and the sleeve runs up to the shoulder on the viewer's right; his right hand is the other one on the rail at the viewer's left. We see the back of the hand. It grips the rail with the fingers curled downward, so the thumb belongs on the viewer's left, wrapped behind the rail out of sight.",
+            "fingers": [
+              "index (viewer's leftmost, curled over rail)",
+              "middle",
+              "ring",
+              "little (viewer's rightmost)",
+              "thumb hidden behind rail"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older man with grey beard, glasses and long light coat (left)",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the picture's left, and its inner side faces picture-right. His LEFT leg is on the picture's right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right",
+                "insideSide": "picture right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left",
+                "insideSide": "picture left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with hair bun, glasses and grey cable sweater (right)",
+            "part": "hand 1",
+            "arm": "The woman's (hair bun, glasses, grey cable sweater) RIGHT arm. She faces us, and this arm hangs down at her side on the viewer's left. We see the back of the hand with the fingers pointing down, so the thumb should be on the viewer's right, towards her body. That is where it is.",
+            "fingers": [
+              "little",
+              "ring",
+              "middle",
+              "index",
+              "thumb"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with hair bun, glasses and grey cable sweater (right)",
+            "part": "hand 2",
+            "arm": "The woman's (hair bun, glasses, grey cable sweater) LEFT arm. She faces us, and this arm comes down from the shoulder on the viewer's right. The left hand grips the side rail, and we see mostly the back and outer edge of the hand, with the fingers curled around the rail. The thumb should be on the far/inner side of the rail, toward her body and the viewer's left, so it is hidden behind the rail and palm.",
+            "fingers": [
+              "index (curled over rail)",
+              "middle (curled over rail)",
+              "ring (curled over rail)",
+              "little (curled over rail, outermost)",
+              "thumb hidden behind rail/palm"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with hair bun, glasses and grey cable sweater (right)",
+            "part": "feet",
+            "legs": "She faces the viewer. Her RIGHT leg is on the picture-left, and its inner side faces picture-right. Her LEFT leg is on the picture-right, and its inner side faces picture-left. The hips and knees read naturally.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

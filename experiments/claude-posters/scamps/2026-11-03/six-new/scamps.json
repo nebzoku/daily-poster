@@ -1,0 +1,201 @@
+{
+  "date": "2026-11-03",
+  "style": "a",
+  "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Nine Stones Against The Trawl",
+      "angle": "very high angle looking straight down from a ship's crane, cutaway of deck and sea",
+      "headlineZone": "column-left",
+      "highlightElement": "a small marker buoy floating beside the boulder being lowered",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line slightly worn with small pen breaks, flat colour, one cel-shadow tone per surface, stepped-band glows, thin-line hatching and ripples, risograph feel with paper grain. The left 45% of the picture, top to bottom, is plain flat #FFDBD9 ground with no detail at all. The subject fills the right 55%, bleeding off the right edge: a steep top-down view onto the steel deck of a campaign ship, with a crane arm lowering one huge rough grey-brown boulder on a chain over the rail toward dark water drawn with ripple lines in #7D6D6C and #3A0E0F. In the water, eight more boulders are faintly visible below the surface in a curved row. On deck, seen from above and behind, a woman in profile, skin #7D6D6C, small simple dot eye, short nose line, grey hair in a high bun, wears a long boxy small-check wool coat in #3A0E0F and #7D6D6C tints over a long dark drapey skirt, grey ribbed socks, chunky trail sneakers in a pale tint; she watches the chain, five-fingered hands gripping the rail. Beside her an older man, skin #FFDBD9 tint with age lines, heavy brow, moustache, dark chore jacket open over work shirt, rolled khaki trousers, chunky boots, coils rope. Hard shadows across deck. The marker buoy is solid red (#F33446), the only red thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The plain pink type area only covers about the left 31% of the picture (to x≈0.31). The water scene fills the band from x≈0.31 to 0.45, and several things sit inside the left 45% that must stay clear: the stepping-stone rocks on the far left (x≈0.31–0.41, y≈0.27–0.46), the red buoy (x≈0.37–0.46, y≈0.59–0.68) and the left edge of the hanging boulder (x≈0.43–0.45). Widen the plain area to 45% of the width, or move the rocks, buoy and boulder to the right of x=0.45."
+        ],
+        "people": [
+          {
+            "who": "elderly woman in plaid coat at the railing",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.655,
+                0.537,
+                0.706,
+                0.571
+              ],
+              [
+                0.614,
+                0.61,
+                0.667,
+                0.643
+              ]
+            ],
+            "feetBox": [
+              0.713,
+              0.78,
+              0.932,
+              0.88
+            ]
+          },
+          {
+            "who": "elderly man in dark jacket holding rope",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.827,
+                0.418,
+                0.873,
+                0.451
+              ],
+              [
+                0.873,
+                0.43,
+                0.924,
+                0.461
+              ]
+            ],
+            "feetBox": [
+              0.841,
+              0.44,
+              0.983,
+              0.59
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "elderly woman in plaid coat at the railing",
+            "part": "hand 1",
+            "arm": "The elderly woman's right arm (the far arm reaching to the upper rail; she faces the viewer's left toward the water). We see the back of the right hand. Fingers curl around the rail toward the viewer's left, so the thumb is on the underside and inner side of the grip, hidden behind the rail.",
+            "fingers": [
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly woman in plaid coat at the railing",
+            "part": "hand 2",
+            "arm": "The elderly woman's LEFT arm, the one nearer the viewer. She faces left toward the water, three-quarter away from us. Her right arm is the one reaching higher up the rail. We see the back of this hand, fingers curled to the viewer's left around the railing post, so the thumb belongs on the upper side, wrapped around behind the post and out of sight.",
+            "fingers": [
+              "index (top, curled around post)",
+              "middle",
+              "ring",
+              "little (bottom)",
+              "thumb hidden behind the railing post"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly woman in plaid coat at the railing",
+            "part": "feet",
+            "legs": "She faces up-left toward the railing, seen from behind and to the right. Her left leg is the one on the picture's left (lower-left), and its inner side faces right, toward the other leg. Her right leg is the one on the picture's right, and its inner side faces left, toward the left leg.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (toward the other leg, hidden side; we see the outer side of the shoe)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (toward the other leg; we see the outer side of the shoe)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly man in dark jacket holding rope",
+            "part": "hand 1",
+            "arm": "The elderly man in the dark jacket. He faces us and looks down at the rope. The boxed hand is on the viewer's left of his body, at his waist, and its sleeve leads up to his shoulder on that side, so it is his RIGHT arm. The hand is a fist around the rope, with the curled fingers facing us and the palm turned towards the rope and his body. The thumb sits on top of the grip, wrapped over the rope towards the viewer's right (his body's centre). That is correct for a right fist held like this.",
+            "fingers": [
+              "thumb (tucked on top of the grip over the rope, mostly hidden)",
+              "index (top curled finger, rounded knuckle)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (bottom curled finger, partly hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly man in dark jacket holding rope",
+            "part": "hand 2",
+            "arm": "The elderly man's LEFT arm. He faces us, so it comes from the sleeve on the viewer's right. We see the back of the hand as it grips the rope, with the fingers curling to the viewer's left. With the back of a left hand towards us, the thumb would be on the side towards his body (viewer's left/top) and is hidden behind the rope.",
+            "fingers": [
+              "index (top, curling over rope)",
+              "middle",
+              "ring",
+              "little (bottom)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly man in dark jacket holding rope",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the left of the picture, and its inner side faces right. His LEFT leg is on the right of the picture, and its inner side faces left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Wall Built Underwater",
+      "angle": "one-point perspective along the seabed, looking up through the water at a trawler's hull",
+      "headlineZone": "middle",
+      "highlightElement": "a small flag on a pole atop the nearest boulder",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line slightly worn with small pen breaks, flat colour, one cel-shadow tone per surface, stepped-band gradients only in water light, thin-line hatching and ripples, risograph feel with paper grain. A plain flat #FFDBD9 band across the middle third of the picture, edge to edge, has no detail and nothing crosses it. Above the band: the top third shows the underside of the sea surface in stepped bands of #7D6D6C and #FFDBD9 tints with ripple lines, and the dark hull of a bottom-trawling fishing vessel seen from below, a heavy net and weighted trawl doors trailing from it, cut off by the band. Below the band: the bottom third is the seabed in strong one-point perspective, fine hatched sand ridges in #7D6D6C and #3A0E0F, with a long receding row of nine enormous rough boulders, hard black shadow shapes, small fish and seaweed blades drawn with thin lines, the row vanishing toward the horizon centre. No people. A tiny flag on a thin pole stands on the nearest boulder; the flag is solid red (#F33446), the only red thing in the whole image; it is the focal point. Calm, observant, quietly humorous mood. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "date": "2026-11-15",
+  "style": "a",
+  "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Let the Water Back In",
+      "angle": "high angle looking down, with a giant hand entering from the top edge",
+      "headlineZone": "middle",
+      "highlightElement": "a tiny kingfisher perched on a reed below the band",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine, slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, thin hatched texture, risograph print feel with paper grain. Palette only #F33446, #FFDBD9, #7D6D6C, #3A0E0F, black, white and their tints. A plain flat #FFDBD9 band across the middle third of the picture, edge to edge, with no line detail and nothing crossing it. ABOVE the band: a giant hand (skin #7D6D6C, five fingers, natural knuckles, full-length thumb) enters from the top edge, only hand, wrist and a short cuffed twill sleeve in #3A0E0F cut off by the frame, no elbow, pinching the corner of a lifted square concrete paving slab. BELOW the band: seen from high above, a grey pavement of slabs with brick-course lines, one slab missing to reveal dark rippled water, reeds and lily pads. A woman in profile, skin #FFDBD9, small dot eye, single nose line, round glasses, crouches at the edge of the hole in a boxy cropped twill chore jacket open over a flared dark denim midi skirt with contrast stitching, a loosely tied dark scarf with long tails, moccasin lace-ups over slouchy ribbed socks, large suede slouchy tote beside her. Hard shadow shapes across the pavement. The kingfisher is solid #F33446, the only #F33446 thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Giant hand in the top panel placing a tile, entering from the top-right edge with the sleeve cut off by the frame",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.24,
+                0.07,
+                0.67,
+                0.25
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Crouching woman with glasses in the bottom panel, next to the pond",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.58,
+                0.58,
+                0.69,
+                0.64
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.6,
+              0.92,
+              0.81
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Giant hand in the top panel placing a tile, entering from the top-right edge with the sleeve cut off by the frame",
+            "part": "hand 1",
+            "arm": "The woman's right arm (she wears the same dark jacket, and in the top panel it reaches in off-frame from the top-right). It is her right hand, seen from the back, fingers pointing down and to the left. The thumb should be on the viewer's right, pinching the tile edge, and it is.",
+            "fingers": [
+              "thumb (far right, pinching the tile edge)",
+              "index (gripping the tile edge, next to the thumb)",
+              "middle (gripping the tile edge)",
+              "ring (bent, tip resting further left)",
+              "little (furthest left, held out loosely)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Crouching woman with glasses in the bottom panel, next to the pond",
+            "part": "hand 1",
+            "arm": "The crouching woman with glasses. She faces left in profile, so the arm nearest us, coming from her near shoulder in the jacket sleeve, is her LEFT arm. We see the back of the hand as it rests palm-down over her knee with the fingers curling down to the left. The thumb should be on the far, inner side, hidden from us.",
+            "fingers": [
+              "little (nearest the viewer)",
+              "ring",
+              "middle",
+              "index (thumb hidden behind the hand/knee on the far side)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Crouching woman with glasses in the bottom panel, next to the pond",
+            "part": "feet",
+            "legs": "She faces picture-left in a side view from slightly in front, so her LEFT leg is the near one (lower-left foot, front knee) and her RIGHT leg is the far one (upper-right foot, behind). The left leg's inner side faces up and right, away from the viewer, towards the far leg. The right leg's inner side faces down and left, towards the viewer and the near leg.",
+            "feet": [
+              {
+                "leg": "left (near, lower-left)",
+                "insideSide": "upper/far side, away from the viewer, towards the right foot; we see its outer side with the side lacing facing us",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far, upper-right)",
+                "insideSide": "lower/near side, towards the viewer and the left foot",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A City Learns to Hold Water",
+      "angle": "very high angle looking straight down a one-point canyon of terraced streets",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the woman's snug beanie",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour lines with small breaks, one cel-shadow tone per surface, thin-line hatching on brick and ripples on water, stepped tonal bands, risograph print feel with paper grain. Palette only #F33446, #FFDBD9, #7D6D6C, #3A0E0F, black, white and their tints. The left 30% and right 30% strips of the picture are plain flat #FFDBD9 ground the whole height, with no detail. The subject stands in a central column 40% wide, top to bottom: a dramatic vertical one-point view looking down from above onto a Bristol street of tall terraced houses with pitched roofs and chimneys on either side, whose road has been turned into a stepped wetland channel of shallow pools, reed beds and stepping-stone paths receding to the bottom. On a small footbridge in profile stands a woman, skin #7D6D6C, small dash eye, one nose line, heavy brow, wearing a snug beanie, a chunky boxy crewneck sweater over a white shirt with the tail hanging out, high-waisted wide trousers cropped above the ankle, buckled suede clogs and tonal socks. Beside her a older man, skin #FFDBD9, grey moustache, in an open dark chore jacket with deep rolled khaki work trousers, points at the water. Five fingers on each hand, natural knuckles. The beanie is solid #F33446, the only #F33446 thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The illustration panel runs from about 18% to 82% of the image width, so it reaches into the left 30% and right 30% strips that should stay plain for type. The rows of houses with chimneys, the bridge ends, the reeds and the stepping-stone path all extend into both strips from top to bottom. Fix: narrow the scene so that all drawn content stays between 30% and 70% of the width, and leave the side strips plain.",
+          "The older man's right hand and jacket elbow sit at about 69–70% of the width, right at the edge of the right type strip. Move him slightly left so no part of him crosses into it."
+        ],
+        "people": [
+          {
+            "who": "younger person in red beanie and grey sweater (left on bridge)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.345,
+                0.505,
+                0.385,
+                0.545
+              ],
+              [
+                0.43,
+                0.5,
+                0.465,
+                0.538
+              ]
+            ],
+            "feetBox": [
+              0.345,
+              0.5,
+              0.47,
+              0.66
+            ]
+          },
+          {
+            "who": "older bald man in dark jacket pointing (right on bridge)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.51,
+                0.508,
+                0.56,
+                0.54
+              ],
+              [
+                0.655,
+                0.515,
+                0.695,
+                0.548
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.5,
+              0.69,
+              0.655
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "younger person in red beanie and grey sweater (left on bridge)",
+            "part": "hand 1",
+            "arm": "The younger person in the red beanie and grey sweater (left on the bridge) faces us. The boxed hand hangs at their side on the viewer's left, so it is their RIGHT arm. The arm hangs down and the hand is turned so we see its back. For a right hand held like this, the thumb should be on the side towards the torso, which is the viewer's RIGHT. That is where the thumb is.",
+            "fingers": [
+              "thumb (separate, on the viewer's right, towards the torso)",
+              "index",
+              "middle",
+              "ring",
+              "little (outer edge, on the viewer's left)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "younger person in red beanie and grey sweater (left on bridge)",
+            "part": "hand 2",
+            "arm": "The younger person's LEFT arm (the person in the red beanie and grey sweater). They face us at a three-quarter angle, turned towards the old man, and this arm hangs relaxed on the viewer's right side of their body. We see the hand from the side and back, with the palm turned in towards the thigh. On a relaxed left arm the thumb sits at the front of the hand, towards the viewer and slightly towards the body, which matches the drawing.",
+            "fingers": [
+              "thumb (front edge, partly visible)",
+              "index (curled)",
+              "middle (curled)",
+              "ring (hidden behind the others)",
+              "little (hidden behind the others)"
+            ],
+            "pass": true,
+            "problems": [
+              "The fingers are drawn as one mitten-like curled shape, so they are hard to tell apart one by one, but nothing is extra, fused or forked and the wrist looks normal."
+            ]
+          },
+          {
+            "who": "younger person in red beanie and grey sweater (left on bridge)",
+            "part": "feet",
+            "legs": "The person faces the viewer. Their RIGHT leg is on the left of the picture, and its inner side faces right. Their LEFT leg is on the right of the picture, and its inner side faces left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older bald man in dark jacket pointing (right on bridge)",
+            "part": "hand 1",
+            "arm": "The older bald man in the dark jacket (right side of the bridge). He faces us, turned slightly toward the other person, and reaches out to the viewer's left, so this is his RIGHT arm. The right hand points down and we see mostly the back of it. The thumb should be on the viewer's right, the side toward his body. It is: it's tucked in against the curled fingers, to the right of the pointing finger.",
+            "fingers": [
+              "index (stretched out, pointing down-left)",
+              "thumb (tucked in against the curled fingers, to the right of the index finger)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, partly hidden)"
+            ],
+            "pass": true,
+            "problems": [
+              "Small messy hatch marks where the index finger meets the hand make the thumb a little hard to read, but there are no extra, fused or forked fingers and the wrist looks normal."
+            ]
+          },
+          {
+            "who": "older bald man in dark jacket pointing (right on bridge)",
+            "part": "hand 2",
+            "arm": "The older bald man's LEFT arm. He faces us, so his left arm is on the viewer's right; his right arm is the one pointing at the path. The hand hangs relaxed at his side, mostly back-of-hand and outer side towards us. The thumb is on the viewer's LEFT, turned forward and in towards the front of his thigh, which is normal for a relaxed hanging hand rather than a palm-out pose.",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older bald man in dark jacket pointing (right on bridge)",
+            "part": "feet",
+            "legs": "He faces the viewer, so his RIGHT leg is on the picture's left and his LEFT leg is on the picture's right. The right leg's inner side faces picture-right, and the left leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "right side of picture",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "left side of picture",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

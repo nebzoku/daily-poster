@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 53 (3 Dec 2026): a cooler wardrobe, from Ben's menswear board
+- **People wear outfits from Ben's own taste** (Ben: "the outfits need to look cooler too"). His Pinterest board
+  "menswear" is read into `illo-wardrobe.md`, in words only (the look, 20 to 30 outfit recipes, what to avoid), and the
+  illustration machine dresses every person from it, a different outfit each, in both styles: roomy boxy shapes,
+  layering, tonal colour with one bright accent (often the beanie or cap), worn-in fabrics, chunky shoes, cuffed or
+  cropped trousers showing socks. Never generic hoodie-and-jeans or stock office wear.
+- To reread the board (or switch boards): change `requests/pinterest-wardrobe.txt` (the board's name on its first line)
+  and push; the Pinterest workflow rewrites the guide. Outfits are written as roles (dark, light, accent) because the
+  poster recolours everything to the day's palette.
+
 ### Round 52 (3 Dec 2026): skin in the lightest colour; limbs that could really bend
 - **Skin always renders in the palette's lightest colour** (Ben, on the style B test: the hand snapped to grey on an
   all-teal day). Any skin tone, with its shading, becomes the lightest of the day's four colours in every colourway; the

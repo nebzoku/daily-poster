@@ -80,6 +80,9 @@ Go person by person. Trace every arm, leg, hand and foot back to the body it bel
   const r = await claudeTool([imgPart(small), { type: "text", text: ask }], tool);
   const problems = [...(r.problems || [])];
   for (const q of r.people || []) if (q.arms > 2 || q.legs > 2 || q.hands > 2 || q.feet > 2) problems.push(`${q.who}: ${q.arms} arms, ${q.legs} legs, ${q.hands} hands, ${q.feet} feet`);
+  // cost (Ben, 3 Dec: "why have we spent so much on API today?"): when the whole-picture look already fails, the drawing
+  // is redrawn anyway, so skip the close-ups
+  if (!r.pass || problems.length) return { pass: false, problems: problems.length ? problems : ["the checker failed the drawing without naming a problem"], people: r.people, closeups: [] };
   const crop = async (bx, pad) => {
     if (!Array.isArray(bx) || bx.length !== 4) return null;
     let [l, t, rr, bb] = bx.map((v) => Math.max(0, Math.min(1, +v))); if (!(rr > l && bb > t)) return null;

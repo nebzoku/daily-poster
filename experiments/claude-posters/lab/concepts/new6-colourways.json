@@ -1,0 +1,1193 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-03/six-new/scamp-02.png",
+   "font": "Anton",
+   "weight": 400,
+   "text_font": "IBM Plex Mono",
+   "caps": true,
+   "lines": [
+    "A WALL",
+    "BUILT UNDERWATER"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 032)",
+    "(Tuesday 3 November)",
+    "(BBC News)"
+   ],
+   "subline": "Greenpeace has dropped nine large boulders off the coast to form a barrier against bottom-trawling fishing vessels.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-03/six-new/scamp-02.png",
+   "font": "Anton",
+   "weight": 400,
+   "text_font": "IBM Plex Mono",
+   "caps": true,
+   "lines": [
+    "A WALL",
+    "BUILT UNDERWATER"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 032)",
+    "(Tuesday 3 November)",
+    "(BBC News)"
+   ],
+   "subline": "Greenpeace has dropped nine large boulders off the coast to form a barrier against bottom-trawling fishing vessels.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-03/six-new/scamp-02.png",
+   "font": "Anton",
+   "weight": 400,
+   "text_font": "IBM Plex Mono",
+   "caps": true,
+   "lines": [
+    "A WALL",
+    "BUILT UNDERWATER"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 032)",
+    "(Tuesday 3 November)",
+    "(BBC News)"
+   ],
+   "subline": "Greenpeace has dropped nine large boulders off the coast to form a barrier against bottom-trawling fishing vessels.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-06/six-new/scamp-02.png",
+   "font": "Fraunces",
+   "weight": 500,
+   "text_font": "Manrope",
+   "caps": false,
+   "lines": [
+    "Teeth",
+    "timber",
+    "and",
+    "deep",
+    "water"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 035)",
+    "(Friday 6 November)",
+    "(BBC News)"
+   ],
+   "subline": "A family of six beavers has been released near Loch Ness, the first recorded there in around 500 years.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-06/six-new/scamp-02.png",
+   "font": "Fraunces",
+   "weight": 500,
+   "text_font": "Manrope",
+   "caps": false,
+   "lines": [
+    "Teeth",
+    "timber",
+    "and",
+    "deep",
+    "water"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 035)",
+    "(Friday 6 November)",
+    "(BBC News)"
+   ],
+   "subline": "A family of six beavers has been released near Loch Ness, the first recorded there in around 500 years.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#8D2EEE": "#736F7C",
+    "#661FAF": "#535059",
+    "#7B27D2": "#64616C",
+    "#B999F3": "#ADACB1",
+    "#DBCDF8": "#D5D5D7",
+    "#736F7C": "#8D2EEE",
+    "#535059": "#661FAF",
+    "#64616C": "#7B27D2",
+    "#ADACB1": "#B999F3",
+    "#D5D5D7": "#DBCDF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-06/six-new/scamp-02.png",
+   "font": "Fraunces",
+   "weight": 500,
+   "text_font": "Manrope",
+   "caps": false,
+   "lines": [
+    "Teeth",
+    "timber",
+    "and",
+    "deep",
+    "water"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 035)",
+    "(Friday 6 November)",
+    "(BBC News)"
+   ],
+   "subline": "A family of six beavers has been released near Loch Ness, the first recorded there in around 500 years.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#8D2EEE": "#E9DFFE",
+    "#661FAF": "#ABA4BB",
+    "#7B27D2": "#CDC4E0",
+    "#B999F3": "#F0E9FE",
+    "#DBCDF8": "#F7F3FF",
+    "#E9DFFE": "#8D2EEE",
+    "#ABA4BB": "#661FAF",
+    "#CDC4E0": "#7B27D2",
+    "#F0E9FE": "#B999F3",
+    "#F7F3FF": "#DBCDF8"
+   }
+  }
+ },
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-09/six-new/scamp-01.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "Seeds wake",
+    "after years asleep"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 038)",
+    "(Monday 9 November)",
+    "(NPR)"
+   ],
+   "subline": "El Ni\u00f1o rains have carpeted Chile's Atacama Desert in flowers, its largest display in decades.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-09/six-new/scamp-01.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "Seeds wake",
+    "after years asleep"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 038)",
+    "(Monday 9 November)",
+    "(NPR)"
+   ],
+   "subline": "El Ni\u00f1o rains have carpeted Chile's Atacama Desert in flowers, its largest display in decades.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#4CEBEB": "#657575",
+    "#35ADAD": "#485454",
+    "#42CFCF": "#586666",
+    "#A0F1F1": "#A8AEAE",
+    "#D0F7F7": "#D3D6D6",
+    "#657575": "#4CEBEB",
+    "#485454": "#35ADAD",
+    "#586666": "#42CFCF",
+    "#A8AEAE": "#A0F1F1",
+    "#D3D6D6": "#D0F7F7"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-09/six-new/scamp-01.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "Seeds wake",
+    "after years asleep"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#4CEBEB",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#B6F2F1",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#657575",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#012525",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 038)",
+    "(Monday 9 November)",
+    "(NPR)"
+   ],
+   "subline": "El Ni\u00f1o rains have carpeted Chile's Atacama Desert in flowers, its largest display in decades.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#4CEBEB": "#B6F2F1",
+    "#35ADAD": "#85B2B1",
+    "#42CFCF": "#A0D5D4",
+    "#A0F1F1": "#D0F6F5",
+    "#D0F7F7": "#E5FAFA",
+    "#B6F2F1": "#4CEBEB",
+    "#85B2B1": "#35ADAD",
+    "#A0D5D4": "#42CFCF",
+    "#D0F6F5": "#A0F1F1",
+    "#E5FAFA": "#D0F7F7"
+   }
+  }
+ },
+ "c4": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-12/six-new/scamp-01.png",
+   "font": "Oswald",
+   "weight": 600,
+   "text_font": "Source Serif 4",
+   "caps": true,
+   "lines": [
+    "THE FASTEST",
+    "SHIP GOES DOWN"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 041)",
+    "(Thursday 12 November)",
+    "(The Guardian)"
+   ],
+   "subline": "The SS United States, which set a transatlantic speed record in 1952, was sunk off Destin, Florida.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-12/six-new/scamp-01.png",
+   "font": "Oswald",
+   "weight": 600,
+   "text_font": "Source Serif 4",
+   "caps": true,
+   "lines": [
+    "THE FASTEST",
+    "SHIP GOES DOWN"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 041)",
+    "(Thursday 12 November)",
+    "(The Guardian)"
+   ],
+   "subline": "The SS United States, which set a transatlantic speed record in 1952, was sunk off Destin, Florida.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#B5E643": "#6F7467",
+    "#84A92F": "#50534A",
+    "#9FCA3A": "#61655A",
+    "#CFEE9D": "#ACAEA9",
+    "#E5F5CF": "#D5D6D3",
+    "#6F7467": "#B5E643",
+    "#50534A": "#84A92F",
+    "#61655A": "#9FCA3A",
+    "#ACAEA9": "#CFEE9D",
+    "#D5D6D3": "#E5F5CF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-12/six-new/scamp-01.png",
+   "font": "Oswald",
+   "weight": 600,
+   "text_font": "Source Serif 4",
+   "caps": true,
+   "lines": [
+    "THE FASTEST",
+    "SHIP GOES DOWN"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 041)",
+    "(Thursday 12 November)",
+    "(The Guardian)"
+   ],
+   "subline": "The SS United States, which set a transatlantic speed record in 1952, was sunk off Destin, Florida.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#B5E643": "#DBECC1",
+    "#84A92F": "#A1AD8D",
+    "#9FCA3A": "#C1D0AA",
+    "#CFEE9D": "#E7F2D6",
+    "#E5F5CF": "#F1F8E9",
+    "#DBECC1": "#B5E643",
+    "#A1AD8D": "#84A92F",
+    "#C1D0AA": "#9FCA3A",
+    "#E7F2D6": "#CFEE9D",
+    "#F1F8E9": "#E5F5CF"
+   }
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-15/six-new/scamp-01.png",
+   "font": "Young Serif",
+   "weight": 400,
+   "text_font": "Instrument Sans",
+   "caps": false,
+   "lines": [
+    "Let the water",
+    "back in"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 044)",
+    "(Sunday 15 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Bristol could become the UK's first wetland city under a five-year charity project to reshape its edges.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-15/six-new/scamp-01.png",
+   "font": "Young Serif",
+   "weight": 400,
+   "text_font": "Instrument Sans",
+   "caps": false,
+   "lines": [
+    "Let the water",
+    "back in"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 044)",
+    "(Sunday 15 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Bristol could become the UK's first wetland city under a five-year charity project to reshape its edges.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-15/six-new/scamp-01.png",
+   "font": "Young Serif",
+   "weight": 400,
+   "text_font": "Instrument Sans",
+   "caps": false,
+   "lines": [
+    "Let the water",
+    "back in"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 044)",
+    "(Sunday 15 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Bristol could become the UK's first wetland city under a five-year charity project to reshape its edges.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c6": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-18/six-new/scamp-01.png",
+   "font": "Big Shoulders Display",
+   "weight": 800,
+   "text_font": "JetBrains Mono",
+   "caps": true,
+   "lines": [
+    "A PANEL",
+    "ON EVERY ROOF"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 047)",
+    "(Wednesday 18 November)",
+    "(BBC News)"
+   ],
+   "subline": "Rooftop panels bought by ordinary households lifted solar from 1% to 28% of Pakistan's electricity.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-18/six-new/scamp-01.png",
+   "font": "Big Shoulders Display",
+   "weight": 800,
+   "text_font": "JetBrains Mono",
+   "caps": true,
+   "lines": [
+    "A PANEL",
+    "ON EVERY ROOF"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 047)",
+    "(Wednesday 18 November)",
+    "(BBC News)"
+   ],
+   "subline": "Rooftop panels bought by ordinary households lifted solar from 1% to 28% of Pakistan's electricity.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "remap": {
+    "#8D2EEE": "#736F7C",
+    "#661FAF": "#535059",
+    "#7B27D2": "#64616C",
+    "#B999F3": "#ADACB1",
+    "#DBCDF8": "#D5D5D7",
+    "#736F7C": "#8D2EEE",
+    "#535059": "#661FAF",
+    "#64616C": "#7B27D2",
+    "#ADACB1": "#B999F3",
+    "#D5D5D7": "#DBCDF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-18/six-new/scamp-01.png",
+   "font": "Big Shoulders Display",
+   "weight": 800,
+   "text_font": "JetBrains Mono",
+   "caps": true,
+   "lines": [
+    "A PANEL",
+    "ON EVERY ROOF"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 047)",
+    "(Wednesday 18 November)",
+    "(BBC News)"
+   ],
+   "subline": "Rooftop panels bought by ordinary households lifted solar from 1% to 28% of Pakistan's electricity.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "remap": {
+    "#8D2EEE": "#E9DFFE",
+    "#661FAF": "#ABA4BB",
+    "#7B27D2": "#CDC4E0",
+    "#B999F3": "#F0E9FE",
+    "#DBCDF8": "#F7F3FF",
+    "#E9DFFE": "#8D2EEE",
+    "#ABA4BB": "#661FAF",
+    "#CDC4E0": "#7B27D2",
+    "#F0E9FE": "#B999F3",
+    "#F7F3FF": "#DBCDF8"
+   }
+  }
+ }
+}

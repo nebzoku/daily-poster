@@ -51,7 +51,13 @@ split = {'top': len(lines), 'bottom': 0}.get(z, 1 if len(lines) > 1 else len(lin
 layout, sides, extra = 'block', ['C'] * len(lines), {}
 if z in ('column-left', 'column-right'):
     ws = ' '.join(lines).split(); layout = z
-    lines = [' '.join(ws[i:i + 2]) for i in range(0, len(ws), 2)] if len(ws) > 3 else ws   # short stacked lines in the half
+    lines = [ws[i:i + 2] for i in range(0, len(ws), 2)] if len(ws) > 3 else [[w] for w in ws]   # short stacked lines in the half
+    # no lone word in the middle of the stack (A PANEL / ON / EVERY ROOF): a one-word line joins the next one
+    i = 0
+    while len(ws) > 3 and i < len(lines) - 1:
+        if len(lines[i]) == 1 and i > 0: lines[i + 1] = lines[i] + lines[i + 1]; lines.pop(i)
+        else: i += 1
+    lines = [' '.join(l) for l in lines]
 elif z == 'middle':
     layout = 'middle'
 elif z == 'stretch-sides':
@@ -67,6 +73,9 @@ def tidy(ls):
         for i in range(len(ls) - 1):
             if len(ls[i]) > 2 and ls[i][-1].lower() in SMALL: ls[i + 1].insert(0, ls[i].pop()); changed = True   # never leaves a one-word line
         if len(ls) > 1 and len(ls[-1]) == 1 and len(ls[-2]) > 1: ls[-1].insert(0, ls[-2].pop()); changed = True
+        for i in range(1, len(ls) - 1):   # a lone word in the middle of a stack joins the line after it
+            if len(ls[i]) == 1: ls[i + 1] = ls[i] + ls[i + 1]; ls[i] = []; changed = True; break
+        ls = [l for l in ls if l]
         if not changed: break
     ls = [l for l in ls if l]
     if len(ls) == 2 and min(len(l) for l in ls) == 1:   # a lone word on either line: re-split, no one-word lines, prefer not ending on a little word

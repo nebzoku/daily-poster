@@ -1,0 +1,546 @@
+{
+  "date": "2026-11-29",
+  "style": "a",
+  "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Forty Years, Then One Calf",
+      "angle": "very high angle looking straight down into the enclosure pool",
+      "headlineZone": "column-left",
+      "highlightElement": "a small yellow plastic feeding bucket held by the keeper",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Very high bird's-eye view looking straight down at a hippo enclosure at a English safari park. The left 45% of the picture, top to bottom, is plain flat pale pink (#FCD7F8) ground with no detail at all. The subject fills the right 55% and bleeds off the right edge: a muddy pool in mauve-grey (#796E77) with thin-line ripple texture, a huge adult hippo in deep plum (#31102F) and grey shade lying at the water's edge, and beside her a tiny calf in lighter grey-pink tones nudging her flank. On a concrete bank in the upper right stands a zookeeper seen from behind and above, an older Black woman with skin #796E77, small simply drawn face in profile, hair in a high topknot, round glasses, wearing outfit: bright magenta (#F43BEC) cropped cable-knit with balloon sleeves over a long striped oversized shirt with hem out, wide pleated trousers over chunky lug-sole loafers, slouchy bag. Five fingers on each hand, natural knuckles, full-length thumbs. Hard graphic shadows, hatched grass blades on the bank. The small bucket in her hand is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "older woman in pink sweater holding yellow bucket",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.63,
+                0.29,
+                0.68,
+                0.335
+              ],
+              [
+                0.83,
+                0.32,
+                0.885,
+                0.37
+              ]
+            ],
+            "feetBox": [
+              0.68,
+              0.33,
+              0.87,
+              0.5
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older woman in pink sweater holding yellow bucket",
+            "part": "hand 1",
+            "arm": "The older woman's RIGHT arm. She faces us, and this arm hangs on the viewer's left side of her body, holding the yellow bucket. We see the back/outer side of the hand, with the palm turned in towards her thigh. Her thumb wraps over the front of the handle, towards us, and shows at the lower-left tip of the hand. That is the right place for a right hand hanging down at her side.",
+            "fingers": [
+              "thumb (lower-left tip, wrapping over handle)",
+              "index (curled around handle)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, partly hidden at right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older woman in pink sweater holding yellow bucket",
+            "part": "hand 2",
+            "arm": "The older woman's LEFT arm. She faces us, so her left arm is on the viewer's right, and it hangs from her left shoulder beside the shoulder bag. Her right hand holds the yellow bucket. We see the left hand mostly from the back and outer side, with the palm turned in towards her thigh. Her thumb should be on the viewer's left, towards her body and pointing forward, which matches the drawing.",
+            "fingers": [
+              "thumb (short digit with a visible nail, on the viewer's left)",
+              "index (long finger hanging down past the bag strap)",
+              "middle (curled, shown by a crease line)",
+              "ring (curled, shown by a crease line)",
+              "little (curled, on the viewer's right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older woman in pink sweater holding yellow bucket",
+            "part": "feet",
+            "legs": "She faces the viewer, so her RIGHT leg is on the picture left (the bucket side) and her LEFT leg is on the picture right. The inner side of her right leg is its picture-right side, and the inner side of her left leg is its picture-left side.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "picture right (inner wall facing viewer and toward the other foot; toe turned out to picture left)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "picture left (straighter arch side faces the other foot; fuller outer curve on picture right)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Born Into Warm Water",
+      "angle": "low angle at water level, half above and half below the surface, cutaway",
+      "headlineZone": "middle",
+      "highlightElement": "a small yellow heat lamp bulb glowing on the barn ceiling above",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped bands for glows, risograph print feel, paper grain. A plain flat band across the middle third of the picture, edge to edge, is solid pale pink (#FCD7F8) with no detail and nothing crossing it. Above the band: the upper third shows the interior of a hippo house roof with dark plum (#31102F) steel beams in one-point perspective, hanging pipes, and a single small lamp. Below the band: the bottom third is a cutaway of the warm pool seen at water level, a mother hippo in grey-mauve (#796E77) submerged with her eyes, and a newborn calf in magenta-tinted pink (#F43BEC tint) paddling beside her, thin-line ripples and rising bubbles drawn in white (#FFFFFF) and pink tints, a pool wall of tiles drawn with fine lines. Hard-edged light pools on the water. No people. The heat lamp bulb is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Long Wait Ends",
+      "angle": "fish-eye view from low inside the barn looking along the corridor, one-point perspective",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small yellow hard hat worn by the vet",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone, stepped light bands, risograph print feel, paper grain. The left 30% and right 30% strips are plain flat dark plum (#31102F) ground for the whole height with no detail. The subject stands in a central column 40% wide, top to bottom: a slight fish-eye one-point view down a hippo house corridor with barred pens, fine hatched concrete floor in grey-mauve (#796E77) and pink tints, a hose coiled. At the far end, a big hippo calf shape rests by its mother behind bars. In the middle foreground two staff seen from behind, walking away and leaning to look: a stocky middle-aged South Asian man with skin #796E77, heavy brow in profile, wearing outfit: oversized dark chore jacket open over a work shirt, faded light work pants with deep rolled cuffs, chunky boots; and a young pale woman with skin #FCD7F8, claw-clip updo, round glasses, wearing a chunky black zip-neck knit over a striped tee with hem out, black balloon skirt, light trail sneakers. Faces tiny, a few lines, no smiles. Five fingers, natural knuckles, full thumbs. Hard window shadows on floor. The man's hard hat is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "man in yellow hard hat and dark jacket (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.1,
+                0.355,
+                0.18,
+                0.415
+              ],
+              [
+                0.38,
+                0.595,
+                0.45,
+                0.665
+              ]
+            ],
+            "feetBox": [
+              0.1,
+              0.57,
+              0.43,
+              0.9
+            ]
+          },
+          {
+            "who": "woman in black sweater and skirt (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.83,
+                0.38,
+                0.89,
+                0.44
+              ],
+              [
+                0.59,
+                0.605,
+                0.655,
+                0.67
+              ]
+            ],
+            "feetBox": [
+              0.64,
+              0.67,
+              0.9,
+              0.91
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "man in yellow hard hat and dark jacket (left)",
+            "part": "hand 1",
+            "arm": "The man in the yellow hard hat. He faces away from us, so the arm on the viewer's left is his LEFT arm, raised to grip a cage bar. We see the back of his left hand, so the thumb should be on the viewer's right, and it is.",
+            "fingers": [
+              "thumb (viewer's right, nail visible, wrapping around the bar)",
+              "index (curled over the bar, upper left)",
+              "middle (curled, below index)",
+              "ring (curled, below middle)",
+              "little (hidden behind the others or the bar)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in yellow hard hat and dark jacket (left)",
+            "part": "hand 2",
+            "arm": "This is the right arm of the man in the yellow hard hat. He faces away from us, so his right arm is on the viewer's right. The arm hangs at his side with the palm turned in towards his thigh, and we see the back and outer edge of the hand. The thumb is on the front side, pointing away from us. It is hidden behind the hand, with only a slight bulge at the base on the viewer's left.",
+            "fingers": [
+              "thumb (hidden behind the hand, base just visible on the viewer's left)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in yellow hard hat and dark jacket (left)",
+            "part": "feet",
+            "legs": "Seen from behind, walking away. His left leg is on the picture's left and his right leg is on the picture's right. The inner side of the left leg faces picture right, and the inner side of the right leg faces picture left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in black sweater and skirt (right)",
+            "part": "hand 1",
+            "arm": "The woman in the black sweater (right). Her back is to us, so this is her right arm, raised from her right shoulder on the viewer's right. It is her right hand and we see the back of it. With the fingers up, the thumb should be on the viewer's left, towards her body's midline.",
+            "fingers": [
+              "thumb (separate short digit on the viewer's left, nail visible)",
+              "index (the tallest fingertip, at the top)",
+              "middle (marked by a line inside the grouped fingers)",
+              "ring (marked by a line inside the grouped fingers)",
+              "little (on the far right edge, partly hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in black sweater and skirt (right)",
+            "part": "hand 2",
+            "arm": "The woman in the black sweater and skirt, with her back to us. It is her LEFT arm (on the viewer's left of her body, hanging down at her side). We see the back of her left hand, so the thumb is on the viewer's RIGHT, the side towards her body, where it is hidden or turned forward.",
+            "fingers": [
+              "little (viewer's far left, outer edge)",
+              "ring",
+              "middle",
+              "index (viewer's right, next to the skirt; the thumb is hidden in front of the hand)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in black sweater and skirt (right)",
+            "part": "feet",
+            "legs": "She is seen from behind, so her LEFT leg is on the picture's left and her RIGHT leg is on the picture's right. The left leg's inner side faces picture-right, and the right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (heel and arch side toward the right leg; the foot is turned out with the toe pointing picture-left, so the outer side shows)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (the sole is shown from behind with the heel raised; its arch side faces the left leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Forty Years, Then One Calf",
+      "angle": "lone object in a big sky, very low worm's-eye looking up at a hillside sign and visitors",
+      "headlineZone": "column-right",
+      "highlightElement": "a small yellow flag on a pole at the top of the viewing platform",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, flat colour, one cel-shadow tone, stepped sky bands, risograph print feel, paper grain. The right 45% of the picture, top to bottom, is plain flat pale pink (#FCD7F8) ground with no detail. The subject fills the left 55%: a very low worm's-eye view of a wooden viewing platform at a safari park looking up, thin-line plank grain, rails in dark plum (#31102F), against a stepped sky in pink tints. On the platform lean three visitors seen from below and behind, looking over at the hippo pool: an elderly East Asian woman with skin #796E77 in profile, wearing outfit: long boxy small-check wool coat over a dark drapey skirt, grey ribbed socks, olive trail sneakers; a tall Black man with skin #31102F tint dark, wearing a long camel-toned (grey-mauve) overcoat open over a quilted vest and a magenta (#F43BEC) ribbed beanie, rust pleated trousers; and a child with skin #FCD7F8 in a boxy fleece and wide balloon trousers. Faces tiny, few lines, absorbed, no smiles. Five fingers, natural knuckles. Hard shadow shapes, hatched grass blades at the bottom. The small flag at the top of the pole is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "child in pink jacket (right), hand 1: The fingers draped over the rail look like a coil of 5-6 thin, identical parallel segments, more than the four fingers that should show in an overhand grip; There's no clear thumb, so I can't place it on the correct side; The hand blends into the child's chin and jaw outline, with no clear wrist or palm; The fingers look like ridges stuck together rather than separate fingers"
+        ],
+        "people": [
+          {
+            "who": "elderly woman in plaid coat (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.25,
+                0.27,
+                0.3,
+                0.31
+              ],
+              [
+                0.36,
+                0.32,
+                0.41,
+                0.36
+              ]
+            ],
+            "feetBox": [
+              0.11,
+              0.57,
+              0.33,
+              0.66
+            ]
+          },
+          {
+            "who": "man in pink beanie and beige coat (middle)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.43,
+                0.36,
+                0.49,
+                0.4
+              ],
+              [
+                0.55,
+                0.42,
+                0.6,
+                0.46
+              ]
+            ],
+            "feetBox": [
+              0.39,
+              0.44,
+              0.55,
+              0.69
+            ]
+          },
+          {
+            "who": "child in pink jacket (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.58,
+                0.44,
+                0.63,
+                0.47
+              ],
+              [
+                0.65,
+                0.47,
+                0.69,
+                0.5
+              ]
+            ],
+            "feetBox": [
+              0.53,
+              0.54,
+              0.66,
+              0.71
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "elderly woman in plaid coat (left)",
+            "part": "hand 1",
+            "arm": "Elderly woman's RIGHT arm. She faces us, and the arm rises from her right shoulder on the viewer's left. The hand is draped palm-down over the rail with the back of the hand towards us and the fingers curling down. On a right hand seen from the back like this, the thumb would be on the viewer's right, towards her body's midline. Here it is hidden behind the rail.",
+            "fingers": [
+              "little",
+              "ring",
+              "middle",
+              "index"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly woman in plaid coat (left)",
+            "part": "hand 2",
+            "arm": "Elderly woman in plaid coat, her LEFT arm (on the viewer's right, reaching along the rail). Back of the hand towards us, fingers draped down over the rail; the thumb should be on the viewer's left.",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly woman in plaid coat (left)",
+            "part": "feet",
+            "legs": "She faces the viewer, turned slightly toward picture-right. Her RIGHT leg is on the picture-left, and its inner side faces right. Her LEFT leg is on the picture-right, and its inner side faces left.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "right (toward the other leg, turned away from the viewer as the foot points right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "left (toward the other leg; the inner side is partly toward the viewer)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in pink beanie and beige coat (middle)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the pink beanie and beige coat in the middle. He faces us, and the arm comes from the shoulder on the viewer's left, so it is his RIGHT arm. His right hand rests on the top rail with the fingers curled over it, so we see the back of the hand and fingers. In that pose the thumb should be on the side towards his body, which is the viewer's RIGHT.",
+            "fingers": [
+              "little (curled over the rail, far left as we look)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (small tip on the viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in pink beanie and beige coat (middle)",
+            "part": "hand 2",
+            "arm": "The middle man's (pink beanie, beige coat) LEFT arm. He faces us, so his left arm is on the viewer's right. It reaches from his left shoulder down to the rail next to the child. We see the back of the hand gripping over the top of the rail, with the fingers curling down towards us. The thumb should be on his midline side, which is the viewer's LEFT, and that's where it is.",
+            "fingers": [
+              "thumb (upper left, resting on top of the rail)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in pink beanie and beige coat (middle)",
+            "part": "feet",
+            "legs": "The man faces the viewer, so his RIGHT leg is on the picture-left side, partly hidden behind the post. His LEFT leg is on the picture-right side. The right leg's inner side faces picture-right, and the left leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture right)",
+                "insideSide": "picture left",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture left, mostly hidden behind post)",
+                "insideSide": "picture right",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "child in pink jacket (right)",
+            "part": "hand 1",
+            "arm": "The child in the pink jacket. It's his RIGHT arm: he faces us, and it comes up from his shoulder on the viewer's left. We see the back of the fingers curled over the top of the rail. A thumb would be under the rail on the viewer's right, pointing away from his body.",
+            "fingers": [
+              "index (curled over rail)",
+              "middle (curled over rail)",
+              "ring (curled over rail)",
+              "little (curled over rail)",
+              "extra finger-like segment (fifth/sixth parallel stripe)"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers draped over the rail look like a coil of 5-6 thin, identical parallel segments, more than the four fingers that should show in an overhand grip",
+              "There's no clear thumb, so I can't place it on the correct side",
+              "The hand blends into the child's chin and jaw outline, with no clear wrist or palm",
+              "The fingers look like ridges stuck together rather than separate fingers"
+            ]
+          },
+          {
+            "who": "child in pink jacket (right)",
+            "part": "hand 2",
+            "arm": "The child in the pink jacket's LEFT arm. The child faces mostly towards us but is turned towards the viewer's right, and this hand is on the viewer's right of their body. The fingers curl over the top of the rail towards us, so we see the back of the hand with the fingers pointing down. That puts the thumb on the viewer's LEFT, towards the child's middle.",
+            "fingers": [
+              "thumb (small, partly hidden bump at the far left)",
+              "index",
+              "middle",
+              "ring",
+              "little (rightmost, smallest)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "child in pink jacket (right)",
+            "part": "feet",
+            "legs": "The child is facing mostly toward the viewer and turned toward the picture's right. Their right leg is on the picture's left, and its inner side faces right. Their left leg is on the picture's right, and its inner side faces left. The baggy pants hide the knees, but the legs look straight and natural.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

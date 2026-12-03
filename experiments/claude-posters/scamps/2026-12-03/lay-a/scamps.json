@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-03",
+  "style": "a",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "very high looking down, cutaway of an observatory control room floor",
+      "headlineZone": "column-left",
+      "highlightElement": "a small star marker pin on the big wall-sized sky map",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking down into a mission control room at the European space agency. The left 45% of the picture, top to bottom, is plain flat deep teal-black (#012525) ground with no detail at all. The subject fills the right side and bleeds off the right edge: a huge circular floor map of the Milky Way spiral drawn in thin concentric lines and dotted stars in #4CEBEB and #B6F2F1, desks with monitors in #657575 arranged in arcs around it. Two small people seen from above and behind. Astronomer one: an older woman with skin #B6F2F1, silver topknot, round glasses, wearing a cropped fuzzy half-zip fleece in #4CEBEB over very wide balloon-leg trousers in #657575, chunky trail sneakers, leaning over a desk. Astronomer two: a heavyset man with skin #657575, soft-crown cap, in a long dark oversized overcoat in #012525 worn open over a camp-collar shirt, wide light trousers cuffed once, pointing at the map. Faces tiny, a few lines only, no smiles. Correct anatomy: five fingers, full-length thumbs. Thin-line hatching on floor tiles, hard shadow shapes. The star marker pin is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman with bun and glasses in teal sweater, leaning over console at upper left",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.43,
+                0.165,
+                0.5,
+                0.205
+              ],
+              [
+                0.43,
+                0.215,
+                0.48,
+                0.245
+              ]
+            ],
+            "feetBox": [
+              0.5,
+              0.18,
+              0.63,
+              0.335
+            ]
+          },
+          {
+            "who": "Man in cap and dark coat standing on the galaxy map, pointing",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.74,
+                0.225,
+                0.785,
+                0.25
+              ],
+              [
+                0.915,
+                0.255,
+                0.95,
+                0.278
+              ]
+            ],
+            "feetBox": [
+              0.815,
+              0.24,
+              0.93,
+              0.355
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman with bun and glasses in teal sweater, leaning over console at upper left",
+            "part": "hand 1",
+            "arm": "The woman with the bun and glasses in the teal sweater. Her RIGHT arm: she leans toward the console on the viewer's left with her back partly to us, so her right arm is the upper (far) one. It is a right hand with its back towards us, palm down on the keyboard and fingers pointing left. The thumb should be on the lower side (toward the viewer), and it is.",
+            "fingers": [
+              "little (top)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (bottom, tucked toward keys)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with bun and glasses in teal sweater, leaning over console at upper left",
+            "part": "hand 2",
+            "arm": "The woman with the bun and glasses. She faces left toward the console with her back turned partly to us, and this lower arm comes from her near-side shoulder, so it is her LEFT arm. We see the back of her left hand, palm down on the console with the fingers pointing to the viewer's left. Her thumb should be on the upper side of the hand in the image, which is the side away from her body.",
+            "fingers": [
+              "index (top)",
+              "middle",
+              "ring",
+              "little (bottom)",
+              "thumb (hidden under the hand on the upper side, not visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with bun and glasses in teal sweater, leaning over console at upper left",
+            "part": "feet",
+            "legs": "She faces the console toward the upper left, and we see her from behind and to the right. Her LEFT leg is on the picture-left (lower, nearer foot). Its inner side faces right and upward, toward the other leg. Her RIGHT leg is on the picture-right (upper, farther foot). Its inner side faces left and downward, toward the left leg.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right/upper side (away from the viewer, toward the right foot); we see the fuller outer side facing the viewer",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left/lower side (toward the left foot), with the arch side facing the viewer",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cap and dark coat standing on the galaxy map, pointing",
+            "part": "hand 1",
+            "arm": "The pointing man's RIGHT arm (the man in the cap and dark coat). He faces roughly towards us and reaches out to the viewer's left, while his left hand hangs at his side on the viewer's right. The hand is turned palm-down and slightly away from us, so we mostly see the back and side of the hand, pointing down-left. For a right hand held like this, the thumb sits on the upper or inner side, tucked over the curled fingers next to the extended index finger.",
+            "fingers": [
+              "index (extended, pointing down-left)",
+              "thumb (tucked, its tip curling over the folded fingers at the loop)",
+              "middle (curled under)",
+              "ring (curled under)",
+              "little (curled, partly hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cap and dark coat standing on the galaxy map, pointing",
+            "part": "hand 2",
+            "arm": "The man in the cap and dark coat. He faces us, and this arm hangs down at his side on the viewer's right, so it is his LEFT arm; his right arm is the one pointing. We see the back of his left hand, fingers pointing down. With a hanging left hand turned back-out, the thumb points in towards his body, which is on the viewer's LEFT. That is where it is drawn.",
+            "fingers": [
+              "thumb (viewer's left, separate and angled out)",
+              "index (longest, next to thumb)",
+              "middle",
+              "ring",
+              "little (small, at viewer's right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cap and dark coat standing on the galaxy map, pointing",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the picture's left, and its inner side faces picture-right. His LEFT leg is on the picture's right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "very low worm's-eye looking up from a desert ground at the night sky",
+      "headlineZone": "column-right",
+      "highlightElement": "a tiny distant star-like light on the telescope dome's slit",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band sky gradient, risograph print feel with paper grain. Very low worm's-eye view looking up. The right 45% of the picture, top to bottom, is plain flat #012525 ground with no detail. The subject fills the left side: a tall rugged observatory tower and a white-and-#B6F2F1 dome rising steeply overhead in strong perspective, its slit open to a sky in stepped bands of #012525, #657575 and #4CEBEB, scattered with small dots and thin ink-line star trails, a faint arc of the Milky Way as hatched bands. At the foot of the tower, a small figure seen from behind, a young woman with skin #657575, claw-clip updo, round glasses, wearing a chunky black zip-neck knit cropped over a striped long-sleeve tee with hem out, black balloon skirt gathered at the ankle, chunky light trail sneakers with white socks, olive-grey nylon sling bag, craning her head up. Hand on the strap drawn with five fingers. Thin-line hatching on gravel and rock. Calm mood. The tiny light in the dome slit is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "woman with hair bun, seen from behind, black sweater and skirt, shoulder bag",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.19,
+                0.66,
+                0.24,
+                0.72
+              ],
+              [
+                0.415,
+                0.655,
+                0.46,
+                0.72
+              ]
+            ],
+            "feetBox": [
+              0.22,
+              0.82,
+              0.42,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "woman with hair bun, seen from behind, black sweater and skirt, shoulder bag",
+            "part": "hand 1",
+            "arm": "The woman's LEFT arm. She has her back to us, so her left arm hangs down on the viewer's left, from her left shoulder through the black ribbed sleeve to the boxed hand. The hand hangs relaxed with the palm towards her thigh, so we see mostly its outer (little-finger) side and back. On a left hand seen from behind like this, the thumb is on the side facing forward and away from us, towards the viewer's right if it showed at all. It is hidden, which is expected.",
+            "fingers": [
+              "little finger (outer edge, curled slightly, lower left)",
+              "ring finger (curled, line behind the little finger)",
+              "middle finger (curled, tip at bottom)",
+              "index finger (mostly hidden, partly suggested near the skirt edge)",
+              "thumb hidden on the far side of the hand, facing forward away from the viewer"
+            ],
+            "pass": true,
+            "problems": [
+              "The fingers are drawn in a very simplified way, as curved lines on a mitten-like shape, so they are hard to tell apart one by one",
+              "The sharp light sliver between the hand and the skirt looks a little odd, but it reads as a gap rather than an extra or forked finger"
+            ]
+          },
+          {
+            "who": "woman with hair bun, seen from behind, black sweater and skirt, shoulder bag",
+            "part": "hand 2",
+            "arm": "This is the woman's right arm. She is seen from behind, so her right arm is on the viewer's right, and the arm runs straight up from the boxed hand to her right shoulder. The hand hangs relaxed with the fingers pointing down and slightly curled. The palm side seems to face backwards towards us, as a turned-in hanging arm would. For a right hand seen this way from behind, the thumb should be on the side towards her body, which is the viewer's left. The 'thumb points away from the body' rule is for people facing us, so it doesn't apply here.",
+            "fingers": [
+              "thumb (short stroke along the viewer's left/top, towards her body)",
+              "index",
+              "middle",
+              "ring",
+              "little (rightmost, partly overlapped)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with hair bun, seen from behind, black sweater and skirt, shoulder bag",
+            "part": "feet",
+            "legs": "Seen from behind, so the person's LEFT leg is on picture-left and their RIGHT leg is on picture-right. The left leg's inner side faces picture-right; the right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture-left)",
+                "insideSide": "picture-right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture-right)",
+                "insideSide": "picture-left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "one-point perspective looking down a vast tunnel-like corridor toward a black sphere, symmetrical",
+      "headlineZone": "middle",
+      "highlightElement": "a small warning beacon lamp hung on the railing near the black hole",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped glow bands, risograph print feel with paper grain. A plain flat band of #012525 across the middle third of the picture, edge to edge, holds nothing at all. Above the band: the upper third shows a giant pitch-black (#000000) sphere, a dormant black hole, with thin stepped rings of #4CEBEB and #657575 bent around it, and a few tiny stars, drawn in strong symmetric one-point perspective. Below the band: the lower third shows a metal gantry walkway in #657575 and #B6F2F1 with railings receding up toward the band, thin-line hatched grating and rivets. On the walkway, seen from behind at a distance, a small observer: a tall elderly man with skin #4CEBEB tint-shade mid teal, wire glasses, beret, cropped boxy chore jacket over a pale oxford shirt with tail out, very wide pleated sand-pale trousers stacking over glossy derby shoes, hands in pockets with five fingers visible on one hand, face a few lines only. The warning beacon lamp on the railing is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Quietly humorous mood. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in beret and green jacket standing on the catwalk, seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.39,
+                0.68,
+                0.46,
+                0.75
+              ],
+              [
+                0.54,
+                0.69,
+                0.6,
+                0.76
+              ]
+            ],
+            "feetBox": [
+              [
+                0.42,
+                0.72,
+                0.6,
+                0.94
+              ]
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in beret and green jacket standing on the catwalk, seen from behind",
+            "part": "hand 1",
+            "arm": "The man in the beret and green jacket. He is seen from behind, so the viewer's left is also his left. This is his LEFT arm, and it comes down from his left shoulder. The hand is tucked into his trouser pocket or behind his hip, so neither the palm nor the back of the hand shows. If the back of a left hand were visible from this angle, the thumb would be on the side towards his body, the viewer's right.",
+            "fingers": [],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in beret and green jacket standing on the catwalk, seen from behind",
+            "part": "hand 2",
+            "arm": "The man in the beret and green jacket, seen from behind. The boxed hand is on the viewer's right, and that is his right side, so it is his RIGHT arm. The arm hangs down from his right shoulder with the elbow slightly bent, and the hand goes into his right trouser pocket. We see the back/outer edge of the hand. With a right hand seen from behind like this, the thumb would be on the side towards his body (viewer's left), but it is hidden in the pocket.",
+            "fingers": [],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "fish-eye wide view from inside a telescope hall, central column",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small planet-shaped pendant model dangling from the telescope's rig",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, risograph print feel with paper grain. The left 30% and right 30% strips of the picture are plain flat #012525 ground, top to bottom, with no detail. The subject stands in a central column 40% wide, full height, drawn with slight fish-eye curvature: a tall clean-room where a model of the Gaia spacecraft, a round sunshield disc in #B6F2F1 with a drum body in #657575 and golden-less #4CEBEB mirrors and panels, hangs on a rig in the middle, with cables and ceiling beams curving up and down in vertical perspective. Floor tiles with thin hatched lines at the bottom. Two engineers at the base, small, seen in profile: a young woman with skin #B6F2F1 in a long light mac with cuffs turned back over a pale knit, wide dark jeans with turn-ups, lug-sole loafers, hair in a headscarf; and a middle-aged man with skin #657575, moustache, in a plum-free dark fleece jacket with funnel collar, off-white cropped trousers, chunky black boots, both looking up. Faces drawn with few lines, wry, no smiles. Correct anatomy, five fingers, full thumbs. The pendant planet model is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "woman in long white lab coat and headscarf, left",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.295,
+                0.775,
+                0.345,
+                0.81
+              ],
+              [
+                0.39,
+                0.765,
+                0.42,
+                0.8
+              ]
+            ],
+            "feetBox": [
+              0.29,
+              0.73,
+              0.435,
+              0.96
+            ]
+          },
+          {
+            "who": "man in maroon jacket and white trousers, right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.6,
+                0.765,
+                0.635,
+                0.8
+              ],
+              [
+                0.69,
+                0.77,
+                0.73,
+                0.81
+              ]
+            ],
+            "feetBox": [
+              0.595,
+              0.76,
+              0.74,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "woman in long white lab coat and headscarf, left",
+            "part": "hand 1",
+            "arm": "The woman in the long white lab coat and headscarf (left figure), her RIGHT arm. She is facing us, and the arm hangs on the viewer's left, coming down from her right shoulder. The hand points down, slightly turned in, with the BACK of the hand towards us, so the thumb should be on the viewer's RIGHT, towards her body. That is where it is.",
+            "fingers": [
+              "little (outermost, viewer's left)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (shorter, set apart on viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in long white lab coat and headscarf, left",
+            "part": "hand 2",
+            "arm": "The woman in the lab coat and headscarf, her LEFT arm. She faces us, so her left arm is on the viewer's right. The hand hangs at her side, seen edge-on with the palm turned in towards her thigh, so the thumb is at the front, nearest the viewer, on the side facing out from her body.",
+            "fingers": [
+              "thumb (inner curved line, front edge)",
+              "index, middle, ring and little drawn together as one simplified mitten shape behind the thumb"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in long white lab coat and headscarf, left",
+            "part": "feet",
+            "legs": "She faces the viewer, turned slightly toward picture-right. Her RIGHT leg is on picture-left and sits forward and lower; its inner side faces picture-right. Her LEFT leg is on picture-right and sits back and higher; its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in maroon jacket and white trousers, right",
+            "part": "hand 1",
+            "arm": "The man in the maroon jacket faces us, so this is his RIGHT arm, hanging at his side on the viewer's left. The hand is relaxed: the palm faces his thigh and the thumb side faces forward, towards us. The thumb lies along the front of the hand, mostly lined up with the outer (viewer's left) edge, which is correct for a relaxed right hand seen from the front.",
+            "fingers": [
+              "thumb (front of the hand, the long shape marked by the inner line on the viewer's left)",
+              "index (curled, its tip showing at the bottom left)",
+              "middle (curled, beside the index towards the trouser leg)",
+              "ring (partly showing at the right edge against the trousers)",
+              "little (hidden behind the other fingers)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in maroon jacket and white trousers, right",
+            "part": "hand 2",
+            "arm": "The man in the maroon jacket's LEFT arm. He faces us, so his left arm is on the viewer's right. It hangs straight down from his left shoulder to his side. The hand is shown in side view with the fingers pointing down, the palm turned in towards his thigh and the back of the hand mostly facing outwards. The thumb sits at the front, on the viewer's left (the side towards his body). That is where the thumb belongs on a relaxed left hand hanging at the side.",
+            "fingers": [
+              "thumb (separate digit at the front, on the viewer's left)",
+              "index",
+              "middle",
+              "ring",
+              "little (at the back, on the viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in maroon jacket and white trousers, right",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the picture's left, and its inner side faces picture-right. His LEFT leg is on the picture's right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

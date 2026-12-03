@@ -1,0 +1,311 @@
+{
+  "date": "2026-11-27",
+  "style": "b",
+  "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Turkeys Fall From Alaskan Skies",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "top",
+      "highlightElement": "the parachute-wrapped turkey's small canopy ribbon tag, a tiny tag on the falling turkey",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, looking steeply DOWN from high above. The top 30% of the picture is plain flat deep-brown (#3A0E0F) ground with no detail at all. Below it, an enormous hand fills the lower-left, about 40% of the picture height, cropped by the frame edge: palm open and reaching up at the lens to catch a falling roast turkey, big soft sausage fingers with one line at each knuckle, five fingers and a full-length thumb. The hand belongs to a woman in her sixties far below, shown as a small head and shoulders; her right arm is foreshortened, widening towards us through a clearly bent elbow, her left arm drawn separately holding her hood. Her skin is flat pale pink (#FFDBD9) identically on face, neck, arms and hands. Her face in three-quarter view: heavy half-lidded upper eyes squinting upward, a long hooked nose with a nostril, small deadpan pursed lips, crow's feet, grey blown strands of hair with motion ticks. She wears a cropped boxy twill chore jacket in #7D6D6C worn open over a flared dark denim midi skirt in #3A0E0F with contrast stitching, a loosely tied dark scarf with long tails, moccasin lace-ups over slouchy ribbed socks, a large suede slouchy tote. Three plump turkeys tumble down on small parachutes in #F33446 and white. The tag on the lead turkey is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Hairline speed strokes, a spiky impact burst near the fingertips, flat saturated colour, no gradients, even black outline, one flat black shadow shape. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Elderly woman: the giant foreground hand on her right arm, which reaches toward the viewer, is a strong saturated pink. Her face and the left hand raised to her head are a pale off-white. Skin should be one colour, so recolour the giant hand to match her face and other hand, or change the face and other hand to match it.",
+          "Elderly woman in headscarf, grey jacket and dark red skirt, hand 1: The thumb is on the wrong side. This is her right hand with the palm towards us, so the thumb should be on the viewer's left, but it is drawn on the viewer's right, pointing in towards her torso. That is the layout of a left hand, or of the back of a right hand.; The finger count is fine: five digits, one thumb, and no fused, forked or extra fingers. The wrist looks normal."
+        ],
+        "people": [
+          {
+            "who": "Elderly woman in headscarf, grey jacket and dark red skirt",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.02,
+                0.37,
+                0.54,
+                0.82
+              ],
+              [
+                0.76,
+                0.41,
+                0.87,
+                0.5
+              ]
+            ],
+            "feetBox": [
+              0.63,
+              0.84,
+              0.82,
+              0.95
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly woman in headscarf, grey jacket and dark red skirt",
+            "part": "hand 1",
+            "arm": "The elderly woman's RIGHT arm. She faces us, and the grey sleeve runs from the hand up to the shoulder on the viewer's left of her torso. Her other arm is raised to her head. We see the palm (the palm creases show), fingers pointing up. For a right hand held palm towards us, the thumb should be on the viewer's LEFT, pointing away from her body.",
+            "fingers": [
+              "little (far left)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (far right, next to the sleeve)"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is on the wrong side. This is her right hand with the palm towards us, so the thumb should be on the viewer's left, but it is drawn on the viewer's right, pointing in towards her torso. That is the layout of a left hand, or of the back of a right hand.",
+              "The finger count is fine: five digits, one thumb, and no fused, forked or extra fingers. The wrist looks normal."
+            ]
+          },
+          {
+            "who": "Elderly woman in headscarf, grey jacket and dark red skirt",
+            "part": "hand 2",
+            "arm": "The elderly woman's LEFT arm. She faces us, and the arm comes up from her shoulder on the viewer's right. The giant outstretched hand is her right arm. We see the back of her left hand resting on top of her head, with the fingers pointing to the viewer's left. With the back of a left hand towards us, the thumb should be on the lower (forehead) side, and it is hidden behind her head.",
+            "fingers": [
+              "little (top, wrapping over the crown)",
+              "ring",
+              "middle",
+              "index (lowest, against the hair)",
+              "thumb hidden behind the head on the forehead side"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Elderly woman in headscarf, grey jacket and dark red skirt",
+            "part": "feet",
+            "legs": "She faces the viewer. Her RIGHT leg is on the picture's left, and its inner side faces picture-right. Her LEFT leg is on the picture's right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Where No Road Reaches",
+      "angle": "worm's-eye on the ground looking up past a giant boot sole",
+      "headlineZone": "column-left",
+      "highlightElement": "the small lime-coloured door of a distant cabin",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme worm's-eye forced perspective. The left 45% of the picture, top to bottom, is plain flat white ground with no detail. The subject fills the right side and bleeds off the right edge: a giant chunky trail sneaker sole, about 45% of the picture height, rises in the bottom right, layered soles in bands of #F33446, #7D6D6C and white with round lugs and treads, laces drawn with love. It belongs to a Black Alaskan bush pilot, a man in his forties, with flat skin colour deep brown (#3A0E0F) on face, neck, hands, legs and feet. His leg runs up from the shoe through a clearly bent knee and the wide leg of his trousers to a small hip, torso and tiny head far above, tilted, in profile: heavy narrowed lids, a broad snub nose with a nostril, a slight sullen pout, a short beard, a snug light beanie. He wears a boxy dark fleece jacket with a funnel collar unzipped at the neck, off-white straight trousers cropped at the ankle, round tinted sunglasses pushed up at the temple. One arm swings out holding a cardboard box with a turkey, the other arm drawn separately with its own hand gripping a rope. Below the sole, a tiny cabin and a single line of snowy ground, no horizon beyond. The door of the distant cabin is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Hairline speed arcs, small wobble ticks, flat saturated colour, no gradients, even black outline. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "man in beanie and dark fleece, carrying a box and holding a rope",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.38,
+                0.32,
+                0.48,
+                0.45
+              ],
+              [
+                0.78,
+                0.33,
+                0.97,
+                0.48
+              ]
+            ],
+            "feetBox": [
+              0.27,
+              0.28,
+              0.97,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "man in beanie and dark fleece, carrying a box and holding a rope",
+            "part": "hand 1",
+            "arm": "The man's right arm. He faces us, so his right arm is on the viewer's left; it comes down from his right shoulder, under the arm holding the box. The hand hangs relaxed with the fingers pointing down. It is turned edge-on towards us, slightly palm-side, with the thumb at the front. The thumb sits in the middle of the hand, curled forward with its nail showing, and leans towards the viewer's left, away from his body. The index finger is on the outer (viewer's left) side and the little finger is on the inner (viewer's right) side, towards his thigh.",
+            "fingers": [
+              "thumb (curled at front, nail visible, middle of hand)",
+              "index (outermost, viewer's left)",
+              "middle",
+              "ring",
+              "little (shortest, viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in beanie and dark fleece, carrying a box and holding a rope",
+            "part": "hand 2",
+            "arm": "The man in the beanie's LEFT arm. He faces us, and the arm comes down from the shoulder on the viewer's right. We see the back of the hand, hanging down and curled around the rope, so the thumb should be on the viewer's left, towards his body. It is.",
+            "fingers": [
+              "thumb (viewer's left, resting on the rope)",
+              "index (curled around the rope)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man in beanie and dark fleece, carrying a box and holding a rope",
+            "part": "feet",
+            "legs": "The man faces the viewer, so his right side is on the picture's left. His RIGHT leg is the raised leg on the picture's left, with the big sole pushed toward the viewer. Its inner side faces the picture's right. His LEFT leg is the back leg on the picture's right. Its inner side faces the picture's left.",
+            "feet": [
+              {
+                "leg": "right (raised, big sole toward viewer)",
+                "insideSide": "picture's right: the fuller outer curve of the sole is on the left edge, and the arch gap in the midsole and the inner upper show on the right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (back foot)",
+                "insideSide": "picture's left: the toe points down-left, the outer side faces the picture's right, and the inside faces toward the raised leg",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Dinner Arrives by Parachute",
+      "angle": "high angle looking down past a giant fist and pointing hand thrust at the lens",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small lime-coloured pull-handle ring on the parachute lines",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, looking down from high above. The left 30% and right 30% strips are plain flat #FFDBD9 pale pink ground the whole height with no detail. The subject stands in a central column 40% wide, top to bottom. At the top of the column a giant hand, about 35% of the picture height, is thrust down at the lens gripping the cords of a white-and-#F33446 parachute that carries a roast turkey, big soft sausage fingers, one line per knuckle, five fingers and a clear full-length thumb. The arm is foreshortened, widening towards us through a clearly visible bent elbow, belonging to a young South Asian woman far below, shown as a small head and shoulders; her other arm is drawn separately holding a tote. Her skin is flat mid-tone #7D6D6C identically on face, neck, hands and arms. Face in three-quarter view tilted upward: heavy upper eyelids, glancing sideways, a long straight nose with a nostril, small pouting lips, loose blown black strands of hair in a high topknot, round glasses. She wears a bright #F33446 cropped cable-knit with balloon sleeves over a long striped oversized shirt with the hem out, high-rise wide pleated trousers breaking over chunky lug-sole loafers, a slouchy shoulder bag. Below her, a tiny snowy landing spot and a spiky impact burst. The pull-handle ring on the parachute lines is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Hairline speed arcs, flat saturated colour, no gradients, even black outline, one flat shadow. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman in red cable-knit sweater and glasses, standing on snow, with an exaggerated giant right arm reaching up to hold the parachute strings, hand 1: Thumb is on the wrong side: this is a right hand seen palm-side towards us, so the thumb should be on the viewer's left. It is drawn on the viewer's right instead, pointing in towards her torso. The hand reads as a left hand stuck on a right arm."
+        ],
+        "people": [
+          {
+            "who": "Woman in red cable-knit sweater and glasses, standing on snow, with an exaggerated giant right arm reaching up to hold the parachute strings",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.23,
+                0.24,
+                0.55,
+                0.49
+              ],
+              [
+                0.61,
+                0.74,
+                0.69,
+                0.81
+              ]
+            ],
+            "feetBox": [
+              0.41,
+              0.71,
+              0.67,
+              0.95
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in red cable-knit sweater and glasses, standing on snow, with an exaggerated giant right arm reaching up to hold the parachute strings",
+            "part": "hand 1",
+            "arm": "The woman's RIGHT arm. The giant red-sleeved arm comes from her right shoulder, which is on the viewer's left since she faces us. We see the palm side of the fist (the curled fingertips and nails face us), so for a right hand the thumb should be on the viewer's LEFT, pointing away from her body.",
+            "fingers": [
+              "thumb (upright at the viewer's right, pinching the parachute strings)",
+              "index (top curled finger, pinching the strings against the thumb)",
+              "middle (curled, nail visible)",
+              "ring (curled, nail visible)",
+              "little (lowest curled finger, nail visible, viewer's left)"
+            ],
+            "pass": false,
+            "problems": [
+              "Thumb is on the wrong side: this is a right hand seen palm-side towards us, so the thumb should be on the viewer's left. It is drawn on the viewer's right instead, pointing in towards her torso. The hand reads as a left hand stuck on a right arm."
+            ]
+          },
+          {
+            "who": "Woman in red cable-knit sweater and glasses, standing on snow, with an exaggerated giant right arm reaching up to hold the parachute strings",
+            "part": "hand 2",
+            "arm": "The woman's own LEFT arm. She faces us, so her left arm is on the viewer's right. Her other arm, the right one on the viewer's left, is the giant arm holding the parachute strings. Her left arm hangs down at her side and the hand grips the bag handle, with the curled fingers and a bit of the back of the hand towards us. Her thumb would sit on her body side (towards the viewer's left), and here it is hidden inside the handle.",
+            "fingers": [
+              "index (curled over handle, leftmost)",
+              "middle (curled over handle)",
+              "ring (curled over handle)",
+              "little (curled over handle, rightmost and narrowest)",
+              "thumb hidden inside/behind the handle"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in red cable-knit sweater and glasses, standing on snow, with an exaggerated giant right arm reaching up to hold the parachute strings",
+            "part": "feet",
+            "legs": "She faces the viewer, so her RIGHT leg is on the left of the picture and her LEFT leg is on the right. The inner side of her right leg faces right on the picture, and the inner side of her left leg faces left. The hips and knees line up naturally under the straight trousers.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right side of picture",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left side of picture",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

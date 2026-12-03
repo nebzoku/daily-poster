@@ -21,7 +21,7 @@ window.POSTER = async () => {
   const C = __CW__;
   seed(6201);
   const D = 'Apfel Grotezk', T = 'EB Garamond';
-  await fonts([`${C.weight || 700} 100px "${D}"`, `500 16px "${T}"`]);
+  await fonts([`700 100px "${D}"`, `500 16px "${T}"`]);
   const lyra = await media('media/2026-12-03/image-05-2160.jpg');
   const out = canvas(), g = out.g;
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
@@ -29,9 +29,26 @@ window.POSTER = async () => {
 
   // the headline first (the image is placed into its gap): one word per line, one size, LOUDLY edge to edge
   const words = C.words || ['QUIET', 'BLACK', 'HOLES', 'LOUDLY', 'FOUND'], split = C.split || 3;   // lines in the top block
-  const HS = inkSafe(words, { font: D, weight: C.weight || 700, size: 240, gap: C.gap ?? 10, minGap: C.minGap ?? 6, word: 0.25, kern: C.kern || {} }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
-  // hand-kerned pairs per word on top of the optical fit (Ben, 3 Dec: the L–A of BLACK sat open): { WORD: { index: thousandths } }
-  const Ls = HS.lines.map((q) => (C.kerns?.[q.text] ? setOptical(q.text, { ...HS.o, size: HS.size, gap: HS.gap, kern: C.kerns[q.text] }) : q)), base = (q) => q.base - q.box.y;
+  const HS = inkSafe(words, { font: D, weight: 700, size: 240, gap: 10, minGap: 6, word: 0.25 }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
+  // Ben, 3 Dec: tighter, and PASSIVE even. With PASSIVE as the widest line, a size on a multiple of 8 left it short and the
+  // tracking was opened to 24/1000 on every line to push it edge to edge (S–I–V stayed cramped, P–A–S opened). Instead:
+  // every line at the tighter C.track, and PASSIVE's shortfall shared out over its pairs by the weights in C.give (more to the cramped S–I and I–V) (solved so
+  // it lands exactly on the margins); then checked through the ink so no letters merge.
+  let Ls = HS.lines;
+  if (C.track != null) {
+    for (const mg of [C.minGap ?? 10, 14, 18, 22]) {   // the minimum gap opens only as far as the ink needs
+      const o2 = { ...HS.o, size: HS.size, gap: C.track, minGap: mg };
+      const wide = words.reduce((a, b) => (setOptical(b, o2).box.w > setOptical(a, o2).box.w ? b : a));
+      let lo = 0, hi = 120;
+      for (let i = 0; i < 25; i++) { const k = (lo + hi) / 2, kern = Object.fromEntries(Object.entries(C.give || {}).map(([j, wt]) => [j, k * wt])); if (setOptical(wide, { ...o2, kern }).box.w > W - 2 * M) hi = k; else lo = k; }
+      const kernW = Object.fromEntries(Object.entries(C.give || {}).map(([j, wt]) => [j, lo * wt]));
+      Ls = words.map((wd) => setOptical(wd, wd === wide ? { ...o2, kern: kernW } : { ...o2, kern: C.kerns?.[wd] || {} }));   // C.kerns: hand kerns per word (BLACK's L–A)
+      const bad = Ls.filter((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, 'screen', { wear: HS.ink.wear, spread: Math.min(0.9, HS.ink.spread * 1.25), seed: sd })))).map((t) => t.text);
+      console.log('minGap', mg, 'give', lo.toFixed(1), 'merged', bad.join(',') || 'none', Ls.map((t) => t.text + ' ' + Math.round(t.box.w)).join(' '));
+      if (!bad.length) break;
+    }
+  }
+  const base = (q) => q.base - q.box.y;
   const capH = Math.min(...Ls.map((q) => base(q))), pitch = Math.round(capH * 1.1);   // BLACK: no descender, its ink is the cap height
   const head = canvas(), R = [];
   // top block: first cap height on the top margin, baselines a pitch apart

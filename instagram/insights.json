@@ -559,9 +559,23 @@
         }
       },
       "trial": "finished-first"
+    },
+    "18064592960799913": {
+      "id": "18064592960799913",
+      "permalink": "https://www.instagram.com/reel/DgfqtsqRzWN/",
+      "posted": "2026-12-03T17:29:25+0000",
+      "issue": "060",
+      "makingOf": true,
+      "history": {
+        "2026-12-03": {
+          "likes": 2,
+          "comments": 0
+        }
+      },
+      "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-03T17:10:17.843Z",
+  "updated": "2026-12-03T18:10:36.536Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -2325,7 +2339,7 @@
       "issue": "061",
       "history": {
         "2026-12-03": {
-          "likes": 1,
+          "likes": 2,
           "comments": 0
         }
       }

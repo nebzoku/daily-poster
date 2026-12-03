@@ -11,6 +11,11 @@ name: Pinterest moodboard
 on:
   schedule:
     - cron: "41 3 * * 1"
+  # The illustrations' wardrobe (Ben, 3 Dec 2026): pushing requests/pinterest-wardrobe.txt (the board's name on its first
+  # line, e.g. menswear) reads that board's outfits into experiments/claude-posters/illo-wardrobe.md, words only.
+  push:
+    branches: [main]
+    paths: [requests/pinterest-wardrobe.txt]
   workflow_dispatch:
     inputs:
       code:
@@ -43,6 +48,9 @@ jobs:
           CODE: ${{ github.event.inputs.code }}
         run: |
           if [ -n "$CODE" ]; then echo "::add-mask::$CODE"; node scripts/inspiration-pinterest.mjs connect "$CODE"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            b=$(grep -v '^#' requests/pinterest-wardrobe.txt | head -1 | tr -d '[:space:]')
+            PINTEREST_BOARD="${b:-menswear}" WARDROBE=1 node scripts/inspiration-pinterest.mjs
           else node scripts/inspiration-pinterest.mjs; fi
       - name: Save the renewed token
         if: always()
@@ -62,7 +70,7 @@ jobs:
         run: |
           git config user.name "daily-poster-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add experiments/claude-posters/inspiration/pinterest 2>/dev/null || exit 0
+          git add experiments/claude-posters/inspiration/pinterest experiments/claude-posters/illo-wardrobe.md 2>/dev/null || git add experiments/claude-posters/inspiration/pinterest 2>/dev/null || exit 0
           git diff --cached --quiet && exit 0
           git commit -m "Pinterest notes"
           for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

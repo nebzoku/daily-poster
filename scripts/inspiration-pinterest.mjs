@@ -69,6 +69,36 @@ for (let i = 0; i < 4; i++) {   // up to 100 pins, newest first
   pins.push(...(page.items || [])); bookmark = page.bookmark; if (!bookmark) break;
 }
 pins.sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
+
+// WARDROBE=1 (Ben, 3 Dec 2026: "the outfits the people are wearing need to look cooler; map them from my menswear
+// board"): read the board's pins and write the outfits up IN WORDS ONLY as experiments/claude-posters/illo-wardrobe.md,
+// which the illustration machine dresses its people from. No images are kept.
+if (process.env.WARDROBE) {
+  const ask = async (content, max = 700) => {
+    const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+      headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
+      body: JSON.stringify({ model: MODEL, max_tokens: max, messages: [{ role: "user", content }] }) });
+    const body = await res.json(); if (!res.ok) throw new Error(body.error?.message || `Claude ${res.status}`);
+    return body.content.filter((c) => c.type === "text").map((c) => c.text).join("\n").trim();
+  };
+  const imgUrl = (p) => { const im = p.media?.images || {}; return (im["600x"] || im["1200x"] || Object.values(im)[0] || {}).url; };
+  const OUTFIT = `This is a pin from an illustrator's menswear reference board. Describe ONLY the outfit, so an illustrator could dress a character in it: each garment (type, cut, fit, length, fabric, how it is worn: tucked, rolled, cropped, layered), footwear, headwear, bags and accessories, and the overall silhouette in one phrase. Colours as roles (dark, light, one bright accent, tonal) rather than exact names. 3 to 6 short lines starting with "- ". Never describe the person's face, body, age, ethnicity or the brand; no hashtags. If there is no outfit in the image, reply "none".`;
+  const notes = [];
+  for (const p of pins.slice(0, 60)) {
+    try {
+      const url = imgUrl(p); if (!url) continue;
+      const r = await fetch(url); if (!r.ok) continue;
+      const type = (r.headers.get("content-type") || "image/jpeg").split(";")[0], data = Buffer.from(await r.arrayBuffer()).toString("base64");
+      const t = await ask([{ type: "image", source: { type: "base64", media_type: /^image\/(jpeg|png|gif|webp)$/.test(type) ? type : "image/jpeg", data } }, { type: "text", text: OUTFIT }]);
+      if (!/^none/i.test(t)) notes.push(t);
+    } catch (e) { console.warn("pin skipped:", e.message); }
+  }
+  if (!notes.length) { console.log("No outfits read from the board."); process.exit(1); }
+  const guide = await ask([{ type: "text", text: `Here are outfit descriptions from an illustrator's own menswear reference board (${notes.length} pins):\n\n${notes.map((n, i) => `Pin ${i + 1}:\n${n}`).join("\n\n")}\n\nWrite the wardrobe guide an illustration prompt writer will dress characters from. First "## The look" (4 to 6 lines: what makes this wardrobe feel current and cool: silhouettes, proportions, layering, fabrics, footwear, how things are worn). Then "## Outfits": 20 to 30 numbered outfit recipes, one line each, garment by garment, specific enough to draw (e.g. "Boxy cropped chore jacket over a long white tee, wide pleated trousers rolled once, chunky trail shoes, small crossbody bag"), drawn from the pins and varied. Colours as roles (dark, light, bright accent) because the illustrations recolour everything to the day's palette. Outfits work on anyone; never mention gender, body or age. Then "## Never": 4 to 6 lines of what to avoid (generic hoodies and jeans, stock-photo office wear, logos and so on). Plain words, no brands, no hashtags.` }], 3000);
+  const file = join(ROOT, "experiments/claude-posters/illo-wardrobe.md");
+  await writeFile(file, `# Wardrobe for illustrated people\n\nMade by scripts/inspiration-pinterest.mjs (WARDROBE=1) from Ben's Pinterest board "${board.name}" (${notes.length} pins, ${new Date().toISOString().slice(0, 10)}). Words only: the photos stay on Pinterest. The illustration machine (scripts/illo-gen.mjs) dresses every person in a scene from these outfits (STYLE.md Round 53).\n\n${guide}\n`);
+  console.log("wrote", file); process.exit(0);
+}
 const firstRun = !(await readdir(OUT_DIR).catch(() => [])).some((f) => /^\d{4}-w\d\d\.md$/.test(f));
 const since = Date.now() - DAYS * 864e5;
 const picked = (firstRun ? pins.slice(0, 30) : pins.filter((p) => Date.parse(p.created_at) >= since)).slice(0, 30);

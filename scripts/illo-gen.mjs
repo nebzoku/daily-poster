@@ -62,6 +62,9 @@ if (!useRefs && files.length) await writeFile(join(out, "style-guide.png"), guid
 
 // 2. the style description
 const style = await readFile(join(CP, STYLE === "b" ? "illo-style-b.md" : "illo-style.md"), "utf8");
+// the wardrobe (Ben, 3 Dec 2026: cooler outfits, from his menswear Pinterest board, in words): every person is dressed
+// from it, both styles
+const WF = join(CP, "illo-wardrobe.md"), wardrobe = existsSync(WF) ? (await readFile(WF, "utf8")).replace(/^#[^\n]*\n+Made by[^\n]*\n+/, "") : "";
 
 // 3. the prompts, from Claude
 const palette = [...brief.palette.colours, ...(brief.always || [])], hl = brief.highlight || brief.pop;
@@ -79,7 +82,7 @@ Highlight colour: ${hl ? `${hl.name} ${hl.hex}` : "none"}. EVERY scene must use 
 The style, which every prompt must restate in its own words:
 ${style}
 
-Write ${COUNT} different scenes. Each: a subject anyone connects to the story in a second (people, the key object, the place),
+${wardrobe ? `The wardrobe every person must be dressed from (choose a different outfit for each person, follow "The look", avoid everything under "Never"; describe the chosen outfit garment by garment in the prompt, recoloured to the palette):\n${wardrobe}\n\n` : ""}Write ${COUNT} different scenes. Each: a subject anyone connects to the story in a second (people, the key object, the place),
 ${STYLE === "b" ? `an EXTREME forced-perspective camera, different each time: on the ground looking up past a giant shoe sole or foot, or from high above looking down past a giant reaching hand, or a giant fist or palm thrust at the lens. The nearest hand or foot fills at least a third of the image height (cropped by the edge if need be); the person it belongs to recedes to a small head far away, the limb lengthened between them but anatomically possible: it bends only at real joints (shoulder, elbow, wrist, hip, knee, ankle) and only in the direction those joints bend, at most one gentle curve along its length, never looped, coiled, knotted or bent backwards; the story's object is held, kicked, reached for, carried or stood on by that giant hand or foot. Never eye level, never a medium shot. Faces as the style's Faces section describes: heavy upper eyelids and sideways or narrowed eyes, a real nose shape with a nostril, small drawn lips with a deadpan, sullen or straining expression, age lines, hair in loose blown strands; never dot eyes and a smile. Bold even black outline, flat saturated colour, speed lines and impact bursts, a white or single flat colour ground,` : `a DIFFERENT dramatic camera angle (very low looking up, very high looking down, fish-eye, a lone object in a big sky, a
 one-point interior, a cutaway),`} portrait format 1:1.41, the named headline zone kept as flat plain colour with no detail,
 the palette by hex, black ink line, and the highlight stated plainly in the prompt as: "The <element> is solid ${hl ? hl.name.toLowerCase() : ""} (${hl ? hl.hex : ""}), the only ${hl ? hl.name.toLowerCase() : ""} thing in the whole image; it is the focal point." If people appear: name a specific, diverse cast true to the story's place (skin tones, ages, builds, genders, dress and head coverings), each face individual and drawn with very few lines as the faces section of the style says (no generic pretty faces, no toothy smiles); and ask for correct

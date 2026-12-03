@@ -74,7 +74,7 @@ for (const bd of process.env.WARDROBE ? wardrobeBoards : [board]) {
   let bookmark = "", got = [];
   for (let i = 0; i < 4; i++) {   // up to 100 pins a board, newest first
     const page = await get(`boards/${bd.id}/pins?page_size=25${bookmark ? "&bookmark=" + bookmark : ""}`);
-    got.push(...(page.items || [])); bookmark = page.bookmark; if (!bookmark) break;
+    got.push(...(page.items || []).map((x) => ({ ...x, _board: bd.name }))); bookmark = page.bookmark; if (!bookmark) break;
   }
   got.sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at));
   pins.push(...(process.env.WARDROBE ? got.slice(0, 60) : got));   // each board gets its share
@@ -102,12 +102,12 @@ if (process.env.WARDROBE) {
       const r = await fetch(url); if (!r.ok) continue;
       const type = (r.headers.get("content-type") || "image/jpeg").split(";")[0], data = Buffer.from(await r.arrayBuffer()).toString("base64");
       const t = await ask([{ type: "image", source: { type: "base64", media_type: /^image\/(jpeg|png|gif|webp)$/.test(type) ? type : "image/jpeg", data } }, { type: "text", text: OUTFIT }]);
-      if (!/^none/i.test(t)) notes.push(t);
+      if (!/^none/i.test(t)) notes.push(`(board: ${p._board})\n${t}`);
     } catch (e) { console.warn("pin skipped:", e.message); }
   }
   if (!notes.length) { console.log("No outfits read from the board."); process.exit(1); }
-  const guide = await ask([{ type: "text", text: `Here are outfit descriptions from an illustrator's own fashion reference boards (${notes.length} pins):\n\n${notes.map((n, i) => `Pin ${i + 1}:\n${n}`).join("\n\n")}\n\nWrite the wardrobe guide an illustration prompt writer will dress characters from. First "## The look" (4 to 6 lines: what makes this wardrobe feel current and cool: silhouettes, proportions, layering, fabrics, footwear, how things are worn). Then "## Outfits": 20 to 30 numbered outfit recipes, one line each, garment by garment, specific enough to draw (e.g. "Boxy cropped chore jacket over a long white tee, wide pleated trousers rolled once, chunky trail shoes, small crossbody bag"), drawn from the pins and varied. Colours as roles (dark, light, bright accent) because the illustrations recolour everything to the day's palette. Mix the boards' outfits evenly (menswear and womenswear pieces both, freely, on anyone); never mention gender, body or age. Then "## Never": 4 to 6 lines of what to avoid (generic hoodies and jeans, stock-photo office wear, logos and so on). Plain words, no brands, no hashtags.` }], 12000);
-  if (!/## Outfits[\s\S]*## Never/.test(guide)) throw new Error("the wardrobe guide came back incomplete");
+  const guide = await ask([{ type: "text", text: `Here are outfit descriptions from an illustrator's own fashion reference boards (${notes.length} pins):\n\n${notes.map((n, i) => `Pin ${i + 1}:\n${n}`).join("\n\n")}\n\nWrite the wardrobe guide an illustration prompt writer will dress characters from. First "## The look" (4 to 6 lines: what makes this wardrobe feel current and cool: silhouettes, proportions, layering, fabrics, footwear, how things are worn). Then one outfits section per board, headed "## <Board name> outfits" (e.g. "## Menswear outfits", "## Womenswear outfits"): 20 to 30 numbered outfit recipes each, one line each, garment by garment, specific enough to draw (e.g. "Boxy cropped chore jacket over a long white tee, wide pleated trousers rolled once, chunky trail shoes, small crossbody bag"), drawn from that board's pins and varied. Colours as roles (dark, light, bright accent) because the illustrations recolour everything to the day's palette. Never mention body or age. Then "## Never": 4 to 6 lines of what to avoid (generic hoodies and jeans, stock-photo office wear, logos and so on). Plain words, no brands, no hashtags.` }], 12000);
+  if (!/outfits[\s\S]*## Never/i.test(guide) || wardrobeBoards.some((bd) => !new RegExp(`## ${bd.name}[^\\n]*outfits`, "i").test(guide))) throw new Error("the wardrobe guide came back incomplete");
   const file = join(ROOT, "experiments/claude-posters/illo-wardrobe.md");
   await writeFile(file, `# Wardrobe for illustrated people\n\nMade by scripts/inspiration-pinterest.mjs (WARDROBE=1) from Ben's Pinterest boards "${wardrobeBoards.map((b) => b.name).join('", "')}" (${notes.length} pins, ${new Date().toISOString().slice(0, 10)}). Words only: the photos stay on Pinterest. The illustration machine (scripts/illo-gen.mjs) dresses every person in a scene from these outfits (STYLE.md Round 53).\n\n${guide}\n`);
   console.log("wrote", file); process.exit(0);

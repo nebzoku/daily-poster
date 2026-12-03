@@ -1,0 +1,1160 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-24/six-b/scamp-01.png",
+   "font": "Six Caps",
+   "weight": 400,
+   "text_font": "Work Sans",
+   "caps": true,
+   "lines": [
+    "THE SMALLEST PLANET STEPS OUT"
+   ],
+   "sides": [
+    "C"
+   ],
+   "split": 1,
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 053)",
+    "(Tuesday 24 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Mercury reached greatest western elongation on 20 November, giving a rare window to spot the smallest planet.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-24/six-b/scamp-01.png",
+   "font": "Six Caps",
+   "weight": 400,
+   "text_font": "Work Sans",
+   "caps": true,
+   "lines": [
+    "THE SMALLEST PLANET STEPS OUT"
+   ],
+   "sides": [
+    "C"
+   ],
+   "split": 1,
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 053)",
+    "(Tuesday 24 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Mercury reached greatest western elongation on 20 November, giving a rare window to spot the smallest planet.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#B5E643": "#6F7467",
+    "#84A92F": "#50534A",
+    "#9FCA3A": "#61655A",
+    "#CFEE9D": "#ACAEA9",
+    "#E5F5CF": "#D5D6D3",
+    "#6F7467": "#B5E643",
+    "#50534A": "#84A92F",
+    "#61655A": "#9FCA3A",
+    "#ACAEA9": "#CFEE9D",
+    "#D5D6D3": "#E5F5CF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-24/six-b/scamp-01.png",
+   "font": "Six Caps",
+   "weight": 400,
+   "text_font": "Work Sans",
+   "caps": true,
+   "lines": [
+    "THE SMALLEST PLANET STEPS OUT"
+   ],
+   "sides": [
+    "C"
+   ],
+   "split": 1,
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 053)",
+    "(Tuesday 24 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Mercury reached greatest western elongation on 20 November, giving a rare window to spot the smallest planet.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#B5E643": "#DBECC1",
+    "#84A92F": "#A1AD8D",
+    "#9FCA3A": "#C1D0AA",
+    "#CFEE9D": "#E7F2D6",
+    "#E5F5CF": "#F1F8E9",
+    "#DBECC1": "#B5E643",
+    "#A1AD8D": "#84A92F",
+    "#C1D0AA": "#9FCA3A",
+    "#E7F2D6": "#CFEE9D",
+    "#F1F8E9": "#E5F5CF"
+   }
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/six-b/scamp-03.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "A century",
+    "after the blight"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/six-b/scamp-03.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "A century",
+    "after the blight"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/six-b/scamp-03.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "A century",
+    "after the blight"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  }
+ },
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b/scamp-01.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b/scamp-01.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/six-b/scamp-01.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c4": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-28/six-b/scamp-01.png",
+   "font": "Necto Mono",
+   "weight": 400,
+   "text_font": "Libre Baskerville",
+   "caps": false,
+   "lines": [
+    "A millimetre",
+    "at a time"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F33496",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#FFD9E6",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#7C6D72",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#370E21",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761"
+   ],
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 057)",
+    "(Saturday 28 November)",
+    "(BBC News)"
+   ],
+   "subline": "New satellite data shows Lagos, Alexandria and other African cities are subsiding faster than earlier studies had estimated.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-28/six-b/scamp-01.png",
+   "font": "Necto Mono",
+   "weight": 400,
+   "text_font": "Libre Baskerville",
+   "caps": false,
+   "lines": [
+    "A millimetre",
+    "at a time"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F33496",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#FFD9E6",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#7C6D72",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#370E21",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761"
+   ],
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 057)",
+    "(Saturday 28 November)",
+    "(BBC News)"
+   ],
+   "subline": "New satellite data shows Lagos, Alexandria and other African cities are subsiding faster than earlier studies had estimated.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#F33496": "#7C6D72",
+    "#B3236D": "#594E52",
+    "#D62D83": "#6C5F64",
+    "#F79ABE": "#B1ABAD",
+    "#FACDDD": "#D7D4D5",
+    "#7C6D72": "#F33496",
+    "#594E52": "#B3236D",
+    "#6C5F64": "#D62D83",
+    "#B1ABAD": "#F79ABE",
+    "#D7D4D5": "#FACDDD"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-28/six-b/scamp-01.png",
+   "font": "Necto Mono",
+   "weight": 400,
+   "text_font": "Libre Baskerville",
+   "caps": false,
+   "lines": [
+    "A millimetre",
+    "at a time"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#F33496",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#FFD9E6",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#7C6D72",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#370E21",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761"
+   ],
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 057)",
+    "(Saturday 28 November)",
+    "(BBC News)"
+   ],
+   "subline": "New satellite data shows Lagos, Alexandria and other African cities are subsiding faster than earlier studies had estimated.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#F33496": "#FFD9E6",
+    "#B3236D": "#BC9FA9",
+    "#D62D83": "#E1BFCA",
+    "#F79ABE": "#FFE5EE",
+    "#FACDDD": "#FFF1F5",
+    "#FFD9E6": "#F33496",
+    "#BC9FA9": "#B3236D",
+    "#E1BFCA": "#D62D83",
+    "#FFE5EE": "#F79ABE",
+    "#FFF1F5": "#FACDDD"
+   }
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/six-b/scamp-01.png",
+   "font": "Major Mono Display",
+   "weight": 400,
+   "text_font": "Public Sans",
+   "caps": false,
+   "lines": [
+    "Cracks",
+    "in the perfect lock"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/six-b/scamp-01.png",
+   "font": "Major Mono Display",
+   "weight": 400,
+   "text_font": "Public Sans",
+   "caps": false,
+   "lines": [
+    "Cracks",
+    "in the perfect lock"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "remap": {
+    "#473CED": "#6E717E",
+    "#3229AE": "#4F515B",
+    "#3D34D1": "#60636E",
+    "#9E9CF3": "#ABADB2",
+    "#CFCEF8": "#D5D5D8",
+    "#6E717E": "#473CED",
+    "#4F515B": "#3229AE",
+    "#60636E": "#3D34D1",
+    "#ABADB2": "#9E9CF3",
+    "#D5D5D8": "#CFCEF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-01/six-b/scamp-01.png",
+   "font": "Major Mono Display",
+   "weight": 400,
+   "text_font": "Public Sans",
+   "caps": false,
+   "lines": [
+    "Cracks",
+    "in the perfect lock"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#473CED",
+    "#3229AE",
+    "#3D34D1",
+    "#9E9CF3",
+    "#CFCEF8",
+    "#DDE3FF",
+    "#A2A7BC",
+    "#C2C8E1",
+    "#E8ECFF",
+    "#F2F4FF",
+    "#6E717E",
+    "#4F515B",
+    "#60636E",
+    "#ABADB2",
+    "#D5D5D8",
+    "#161B40",
+    "#0D112C",
+    "#121637",
+    "#96979D",
+    "#CCCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 060)",
+    "(Tuesday 1 December)",
+    "(Al Jazeera)"
+   ],
+   "subline": "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "remap": {
+    "#473CED": "#DDE3FF",
+    "#3229AE": "#A2A7BC",
+    "#3D34D1": "#C2C8E1",
+    "#9E9CF3": "#E8ECFF",
+    "#CFCEF8": "#F2F4FF",
+    "#DDE3FF": "#473CED",
+    "#A2A7BC": "#3229AE",
+    "#C2C8E1": "#3D34D1",
+    "#E8ECFF": "#9E9CF3",
+    "#F2F4FF": "#CFCEF8"
+   }
+  }
+ },
+ "c6": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-02/six-b/scamp-01.png",
+   "font": "Ortica Linear",
+   "weight": 400,
+   "text_font": "Onest",
+   "caps": false,
+   "lines": [
+    "Clear water",
+    "remembers its way"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "palette": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-02/six-b/scamp-01.png",
+   "font": "Ortica Linear",
+   "weight": 400,
+   "text_font": "Onest",
+   "caps": false,
+   "lines": [
+    "Clear water",
+    "remembers its way"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "palette": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#2987F1": "#6A727D",
+    "#1B62B1": "#4C525A",
+    "#2376D4": "#5C646D",
+    "#98B6F5": "#AAADB2",
+    "#CDD9FA": "#D4D5D7",
+    "#6A727D": "#2987F1",
+    "#4C525A": "#1B62B1",
+    "#5C646D": "#2376D4",
+    "#AAADB2": "#98B6F5",
+    "#D4D5D7": "#CDD9FA"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-02/six-b/scamp-01.png",
+   "font": "Ortica Linear",
+   "weight": 400,
+   "text_font": "Onest",
+   "caps": false,
+   "lines": [
+    "Clear water",
+    "remembers its way"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "cols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "palette": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "subline": "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#2987F1": "#D4E6FE",
+    "#1B62B1": "#9BA9BB",
+    "#2376D4": "#BACAE0",
+    "#98B6F5": "#E2EEFE",
+    "#CDD9FA": "#EFF5FF",
+    "#D4E6FE": "#2987F1",
+    "#9BA9BB": "#1B62B1",
+    "#BACAE0": "#2376D4",
+    "#E2EEFE": "#98B6F5",
+    "#EFF5FF": "#CDD9FA"
+   }
+  }
+ }
+}

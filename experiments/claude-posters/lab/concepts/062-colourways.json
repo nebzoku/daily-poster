@@ -38,7 +38,9 @@
      "3": -27
     }
    },
-   "corners": true
+   "corners": true,
+   "multi": true,
+   "cross2": "#FFFFFF"
   },
   "b": {
    "finish": "screen",
@@ -78,7 +80,9 @@
      "3": -27
     }
    },
-   "corners": true
+   "corners": true,
+   "multi": true,
+   "cross2": "#B6F2F1"
   },
   "c": {
    "finish": "screen",
@@ -118,7 +122,9 @@
      "3": -27
     }
    },
-   "corners": true
+   "corners": true,
+   "multi": true,
+   "cross2": "#012525"
   }
  },
  "c2": {

@@ -111,12 +111,20 @@ window.POSTER = async () => {
   snap('text-small', out);
   window.__info = { gTop, gBot, at, size: HS.o.size };
 
-  const cross = inter(head, ringM), rest = cut(head, ringM);
-  snapLines(union(tint(rest, C.type), tint(cross, C.cross)), R);
+  // Ben, 3 Dec: the mask in several colours, following the nebula's own rough edge: each part of a letter takes the
+  // colour that reads against what is under it (pale over the ground, C.cross2 over the grey halo, C.cross over the
+  // bright body). Unsmoothed, so the letters carry the photograph's edge; C.multi off falls back to the single flip.
+  let cross, rest, cross2 = canvas();
+  if (C.multi) {
+    const bodyM = cut(inter(core, ringC), knot), haloM = cut(cut(inter(halo, ringC), core), knot);
+    cross = inter(head, bodyM); cross2 = inter(head, haloM); rest = cut(cut(head, bodyM), haloM);
+  } else { cross = inter(head, ringM); rest = cut(head, ringM); }
+  snapLines(union(tint(rest, C.type), tint(cross2, C.cross2 || C.type), tint(cross, C.cross)), R);
   const pr = (gg, k) => {
     printAll(gg, C, { seed: 621, wear: 0.2 * k, spread: Math.min(0.85, 0.35 * k) });
     printHead(gg, rest, C.type, C.finish, { bg: C.bg, seed: 622, wear: ink.wear * k, spread: Math.min(0.85, ink.spread * k) });
     printHead(gg, cross, C.cross, C.finish, { bg: C.ring, seed: 623, wear: ink.wear * k, spread: Math.min(0.85, ink.spread * k) });
+    if (C.multi) printHead(gg, cross2, C.cross2, C.finish, { bg: C.halo, seed: 625, wear: ink.wear * k, spread: Math.min(0.85, ink.spread * k) });
   };
   inkTrials(out, pr);
   pr(g, 1);

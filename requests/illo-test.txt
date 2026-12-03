@@ -42,3 +42,5 @@
 2026-12-02 check shoes six-b scamp-01.png
 2026-11-27 check shoes six-b scamp-01.png
 2026-11-27 b 3 six-b2 Cast: the lead figure in most scenes is a woman (vary her age and skin colour), with men in supporting roles; dress women from the womenswear outfits. Leave the top third of the picture as plain flat ground for the headline.
+2026-12-03 a 4 lay-a Compose each scene for a different headline arrangement, using column-left, column-right, middle and stretch-sides.
+2026-11-29 a 4 lay-a Compose each scene for a different headline arrangement, using column-left, column-right, middle and stretch-sides.

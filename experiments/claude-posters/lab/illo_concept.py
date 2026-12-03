@@ -45,10 +45,22 @@ else:   # sentence case, but proper nouns keep their capital (words the story it
     lines = [lines[0][0].upper() + low(lines[0])[1:]] + [low(l) for l in lines[1:]]
 if display == 'Six Caps': lines = [' '.join(lines)]                      # condensed faces in one band go on one line
 z = s.get('headlineZone', 'top-and-bottom')
+z = {'left': 'column-left', 'right': 'column-right'}.get(z, z)
 split = {'top': len(lines), 'bottom': 0}.get(z, 1 if len(lines) > 1 else len(lines))
+# Ben, 3 Dec: the arrangements beyond top and bottom (illo-scamp.tpl.js C.layout)
+layout, sides, extra = 'block', ['C'] * len(lines), {}
+if z in ('column-left', 'column-right'):
+    ws = ' '.join(lines).split(); layout = z
+    lines = [' '.join(ws[i:i + 2]) for i in range(0, len(ws), 2)] if len(ws) > 3 else ws   # short stacked lines in the half
+elif z == 'middle':
+    layout = 'middle'
+elif z == 'stretch-sides':
+    layout = 'stretch'; lines = ' '.join(lines).split(); sides = ['L' if i % 2 == 0 else 'R' for i in range(len(lines))]
+    extra = {'maxW': 131 * 4}   # the widest word spans about half the sheet, the subject stays visible between
+if layout != 'block': split = len(lines)
 dt = datetime.date.fromisoformat(d)
 base = {'scamp': f'/experiments/claude-posters/scamps/{SD}/scamp-{num}.png', 'font': display, 'weight': weight, 'text_font': text, 'caps': caps,
-        'lines': lines, 'sides': ['C'] * len(lines), 'split': split, 'cols': cols, 'palette': pal,
+        'lines': lines, 'sides': sides, 'split': split, 'layout': layout, **extra, 'cols': cols, 'palette': pal,
         'furniture': ['(Daily Poster)', f'(No. {issue})', f"({dt.strftime('%A')} {dt.day} {dt.strftime('%B')})", f"({b['story']['source']})"]
                      + ([f"(Day {b['festive']['day']} of 12)"] if b.get('festive') else []),   # the Twelve Posters of Christmas
         'subline': b['sublines'][0], 'finish': finish, 'stock': stock}

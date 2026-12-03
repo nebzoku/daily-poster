@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 55 (3 Dec 2026): illustrations composed for every headline arrangement; copy clear of the drawing
+- **Not only top and bottom** (Ben: "quite limiting that we only ever have copy at the top or bottom"). The machine picks
+  an arrangement for each scene first and draws plain ground exactly where its type goes: top, bottom, top-and-bottom,
+  column-left / column-right (a plain half, short stacked lines from the top margin, small type under them), middle (a
+  plain band across the middle third, the subject above and below), stretch-sides (the subject in a central column, plain
+  side strips, one word per line alternating left and right margin to margin, small type in the gaps). At least three
+  different arrangements across a day's scamps; `illo_concept.py` sets the type to match (`C.layout`).
+- **Copy sits clear above or below the drawing** (Ben, on the style B tests: like the other illustrated posters, "the
+  6th option is closest"): `C.inset` slides the drawing away from the copy at full width, bleeding off the far edge, its
+  own ground filling the copy's space; it shrinks only if sliding would lose more than a quarter.
+- **The line signature** (Ben chose it as the next ownable element): `C.lineSig` reprints the scamp's thin black
+  contours as our worn ink (`wornLines`: rough edges, faint mottle, breaks where the pen lifts, each break filled with
+  the colour beneath). On trial with style B.
+
 ### Round 54 (3 Dec 2026): the limb checker
 - Still missing things (Ben, on the six style B tests: a turkey-drop hand turned the wrong way, mismatched shoes on
   Clear Water): the hand check now also gets the whole picture with the hand boxed, so it can trace the arm; the shoe

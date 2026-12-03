@@ -68,15 +68,57 @@ window.POSTER = async () => {
     if (ramp.length) for (let p = 0; p < dd.length; p += 4) if (skin(sd2[p], sd2[p + 1], sd2[p + 2])) { const c = tone(lum3([sd2[p], sd2[p + 1], sd2[p + 2]])); dd[p] = c[0]; dd[p + 1] = c[1]; dd[p + 2] = c[2]; }
     g.putImageData(id, 0, 0);
   }
+  // The line signature (Ben, 3 Dec: the ownable style, option 2): whatever line the image model drew, the poster's line
+  // work is ours: the scamp's dark contours are found and reprinted as our worn ink (illo.js wornLines: edges a little
+  // rough, the ink faintly mottled, short breaks where the pen lifts, each break filled with the colour beneath).
+  if (C.lineSig) {
+    const WK = W * K, HK = H * K, id = g.getImageData(0, 0, WK, HK), dd = id.data, N = WK * HK;
+    const lineM = canvas(), lm = lineM.g.createImageData(WK, HK), ld = lm.data;
+    for (let q = 0; q < N; q++) { const l = 0.2126 * dd[q * 4] + 0.7152 * dd[q * 4 + 1] + 0.0722 * dd[q * 4 + 2]; if (l < 48) { ld[q * 4] = ld[q * 4 + 1] = ld[q * 4 + 2] = 255; ld[q * 4 + 3] = 255; } }
+    lineM.g.putImageData(lm, 0, 0);
+    // only thin strokes are line work (big black fills, shadows and soles stay): what survives an opening is a fill
+    const solid = alphaThr(blurred(alphaThr(blurred(lineM, 3), 0.92), 3), 0.08);
+    const lines = cut(lineM, solid), worn = wornLines(lines, C.lineSeed || 7, C.lineAmount ?? 1, { gaps: C.lineGaps ?? 1 });
+    // the colour beneath each break: the commonest colour among the nearest non-line pixels in 8 directions
+    const lnd = lines.g.getImageData(0, 0, WK, HK).data, wnd = worn.g.getImageData(0, 0, WK, HK).data, orig = new Uint8ClampedArray(dd);
+    const isLine = (q) => lnd[q * 4 + 3] >= 40;   // the line mask only (dark fills like navy are not line)
+    const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+    for (let q = 0; q < N; q++) {
+      if (lnd[q * 4 + 3] < 128) continue;
+      const a = wnd[q * 4 + 3] / 255; if (a > 0.97) continue;
+      const x = q % WK, y = (q / WK) | 0, votes = new Map();
+      for (const [dx, dy] of dirs) for (let r = 1; r <= 14 * K; r++) {
+        const xx = x + dx * r, yy = y + dy * r; if (xx < 0 || yy < 0 || xx >= WK || yy >= HK) break;
+        const p2 = yy * WK + xx; if (isLine(p2)) continue;
+        const key = (orig[p2 * 4] << 16) | (orig[p2 * 4 + 1] << 8) | orig[p2 * 4 + 2]; votes.set(key, (votes.get(key) || 0) + 1); break;
+      }
+      if (!votes.size) continue;
+      const key = [...votes.entries()].sort((m, n) => n[1] - m[1])[0][0], c = [key >> 16, (key >> 8) & 255, key & 255];
+      for (let k = 0; k < 3; k++) dd[q * 4 + k] = c[k] * (1 - a);   // the ink is black: beneath × (1 − ink)
+    }
+    g.putImageData(id, 0, 0);
+  }
   snap('place-illustration', out);
-  const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
-  const head = canvas(); const R = pinInterlock(head, HS.lines, C.sides, C.split, C.caps ? 12 : 6);
+  // Ben, 3 Dec: illustrations work with all our headline arrangements, not only top and bottom. C.layout:
+  //   block (default): pinInterlock top / bottom / split; column-left, column-right: a stacked block in one half, from
+  //   the top margin; middle: one block centred in a band across the middle; stretch: one word per line from the top
+  //   margin to the bottom margin (Round 46), C.sides alternating L/R or all C. The scamp left plain ground there.
+  const LAY = C.layout || 'block', colW = COL * 4 - 24;
+  const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, LAY.startsWith('column') ? colW : LAY === 'stretch' ? Math.min(W - 2 * M, C.maxW || W - 2 * M) : W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
+  let head = canvas(), R;
+  if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
+  else if (LAY.startsWith('column')) { const sd = LAY === 'column-left' ? 'L' : 'R'; R = pinInterlock(head, HS.lines, HS.lines.map(() => sd), HS.lines.length, C.caps ? 12 : 6); }
+  else R = pinInterlock(head, HS.lines, C.sides, LAY === 'middle' ? HS.lines.length : C.split, C.caps ? 12 : 6);
+  if (LAY === 'middle') {   // the block moves to the middle of the sheet
+    const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)), dy = Math.round(H / 2 - (y0 + y1) / 2);
+    const moved = canvas(); offset(moved.g, head, 0, dy); head = moved; R = R.map((r) => ({ ...r, y: r.y + dy }));
+  }
   // each headline block's band: the scamp's most common colour there, made flat
   const d = g.getImageData(0, 0, W * K, H * K).data, hexes = C.cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
   const nearest = (r, gg, b) => { let bi = 0, bd = 1e9; hexes.forEach((c, i) => { const dd = (r - c[0]) ** 2 + (gg - c[1]) ** 2 + (b - c[2]) ** 2; if (dd < bd) { bd = dd; bi = i; } }); return bi; };
-  const blocks = C.split > 0 && C.split < R.length ? [R.slice(0, C.split), R.slice(C.split)] : [R];
+  const blocks = LAY === 'block' && C.split > 0 && C.split < R.length ? [R.slice(0, C.split), R.slice(C.split)] : [R];
   const bands = blocks.map((z, bi) => {
-    const isTop = blocks.length > 1 ? bi === 0 : C.split > 0;
+    const isTop = blocks.length > 1 ? bi === 0 : (LAY !== 'block' || C.split > 0);   // the new layouts: small type under the block
     let y0 = Math.max(0, Math.min(...z.map((r) => r.y)) - 28), y1 = Math.min(H, Math.max(...z.map((r) => r.y + r.h)) + 28);
     if (bi === 0) { if (isTop) y1 += 72; else y0 -= 72; }   // room for the furniture and subline, on the band
     const cnt = new Array(hexes.length).fill(0);
@@ -119,8 +161,26 @@ window.POSTER = async () => {
   const fb = top ? Math.max(...blocks[0].map((r) => r.y + r.h)) + 28 : Math.min(...blocks[0].map((r) => r.y)) - 28;
   const sm = canvas();
   const subLines = balance(C.subline, { ...t, minW: COL * 1.8, maxW: COL * 4, lines: [C.furniture.length, C.furniture.length], strict: true }).lines;
-  block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
-  block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });
+  if (LAY === 'stretch') {
+    // in the gaps beside the short words (as on 060 4B): furniture beside a line on the left, the subline beside one on
+    // the right, first cap on a row line, clear of every word by 24 px
+    const fits = (r) => R.every((q) => r.x > q.x + q.w + 24 || r.x + r.w < q.x - 24 || r.y > q.y + q.h + 24 || r.y + r.h < q.y - 24);
+    const mw = (ls) => Math.max(...ls.map((l) => { const c = canvas(10, 10).g; c.font = `500 16px "${C.text_font}"`; return c.measureText(l).width; }));
+    const sub2 = balance(C.subline, { ...t, minW: COL * 1.4, maxW: COL * 2.6, lines: [C.furniture.length, C.furniture.length], strict: true });
+    const spot = (w, side) => { for (let y = M; y < H - 80; y += ROW2) { const r = { x: side === 'L' ? M : W - M - w, y, w, h: 64 }; if (fits(r)) return r; } return null; };
+    const fBox = spot(mw(C.furniture), 'L'), sBox = spot(sub2.w, 'R');
+    if (fBox) block(sm.g, C.furniture, M, fBox.y, { ...t, anchor: 'top' });
+    if (sBox) block(sm.g, sub2.lines, W - M, sBox.y, { ...t, align: 'right', anchor: 'top' });
+  } else if (LAY.startsWith('column')) {
+    // under the column's block, ranged with it: furniture then the subline, one block, a gap of a half row between
+    const x0 = LAY === 'column-left' ? M : W - M, al = LAY === 'column-left' ? 'left' : 'right';
+    const sub2 = balance(C.subline, { ...t, minW: COL * 2, maxW: colW, lines: [3, 4] });
+    const r1 = block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
+    block(sm.g, sub2.lines, x0, r1.y + r1.h + 24, { ...t, align: al, anchor: 'top' });
+  } else {
+    block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
+    block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });
+  }
   // Ben, 27 Nov: no flat band. A box across the zone cut the illustration off and made it less full bleed. Instead, only
   // just round the letters (and the small type), faint detail (snow texture, soft shading, anything close to the zone's
   // own colour) is calmed into that colour, while the drawing's real lines and shapes stay. The illustration still runs

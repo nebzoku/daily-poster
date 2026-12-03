@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-03",
+  "issue": 62,
+  "generatedAt": "2026-12-03T04:53:44.722Z",
+  "colour": {
+    "name": "Teal",
+    "yesterday": "Blue",
+    "tomorrow": "Jade"
+  },
+  "story": {
+    "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
+    "summary": "The European Space Agency's Gaia telescope has produced a huge body of data from more than a trillion observations of the Milky Way. Astronomers have found dozens of dormant black holes, including the nearest known to Earth, and thousands of potential planets, with more results to come.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
+    "published": "2026-12-02T09:00:26.000Z",
+    "theme": "space and astronomy"
+  },
+  "headlines": [
+    "A Trillion Glimpses of Home",
+    "The Dark Between the Stars",
+    "Quiet Black Holes, Loudly Found"
+  ],
+  "sublines": [
+    "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+    "The European Space Agency mission has found the nearest black hole to Earth, with more discoveries to come.",
+    "A star-mapping telescope's vast archive is giving astronomers a new, three-dimensional portrait of our home galaxy."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#4CEBEB",
+      "#B6F2F1",
+      "#657575",
+      "#012525"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#4CEBEB",
+      "steps": [
+        "#35ADAD",
+        "#42CFCF",
+        "#A0F1F1",
+        "#D0F7F7"
+      ]
+    },
+    {
+      "colour": "#B6F2F1",
+      "steps": [
+        "#85B2B1",
+        "#A0D5D4",
+        "#D0F6F5",
+        "#E5FAFA"
+      ]
+    },
+    {
+      "colour": "#657575",
+      "steps": [
+        "#485454",
+        "#586666",
+        "#A8AEAE",
+        "#D3D6D6"
+      ]
+    },
+    {
+      "colour": "#012525",
+      "steps": [
+        "#011818",
+        "#011F1F",
+        "#959898",
+        "#CBCDCD"
+      ]
+    }
+  ],
+  "type": {
+    "id": "apfel-grotezk",
+    "display": "Apfel Grotezk",
+    "text": "EB Garamond",
+    "libre": {
+      "foundry": "Collletttivo",
+      "designer": "Luigi Gorlero",
+      "url": "https://www.collletttivo.it/typefaces/apfel-grotezk"
+    },
+    "reason": "Apfel Grotezk's slightly quirky, precise letterforms feel like a modern star catalogue, while the EB Garamond body nods to the long history of mapping the heavens.",
+    "css": "/fonts/libre/apfel-grotezk.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/apfel-grotezk",
+    "textUrl": "https://fonts.google.com/specimen/EB+Garamond",
+    "download": "/fonts/libre/apfel-grotezk.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "met:358366",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "The Celestial Map- Northern Hemisphere, 1515",
+      "credit": "Albrecht Dürer",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/358366",
+      "page": "https://www.metmuseum.org/art/collection/search/358366",
+      "alt": "The Celestial Map- Northern Hemisphere",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP102235.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP102235.jpg",
+      "local": "media/2026-12-03/image-01-2160.jpg"
+    },
+    {
+      "id": "met:283255",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "A Section of the Constellation Cygnus (August 13, 1885), 1885",
+      "credit": "Paul Henry",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/283255",
+      "page": "https://www.metmuseum.org/art/collection/search/283255",
+      "alt": "A Section of the Constellation Cygnus (August 13, 1885)",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP156450.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP156450.jpg",
+      "local": "media/2026-12-03/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:UK62OOxGn0E",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "background pattern",
+      "credit": "Konstantinos Feggoulis",
+      "creditUrl": "https://unsplash.com/@kostasfeg?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/background-pattern-UK62OOxGn0E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "background pattern",
+      "thumb": "https://images.unsplash.com/photo-1631974474717-d69d3646d5df?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1631974474717-d69d3646d5df?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-03/design-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:Jztmx9yqjBw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "worm's eye view of trees during night time",
+      "credit": "Ryan Hutton",
+      "creditUrl": "https://unsplash.com/@ryan_hutton_?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/worms-eye-view-of-trees-during-night-time-Jztmx9yqjBw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "worm's eye view of trees during night time",
+      "thumb": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-03/design-04-2160.jpg"
+    },
+    {
+      "id": "met:266895",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Nebuleuse de la Lyre, ca. 1885",
+      "credit": "Paul Henry",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/266895",
+      "page": "https://www.metmuseum.org/art/collection/search/266895",
+      "alt": "Nebuleuse de la Lyre",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DT7041.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DT7041.jpg",
+      "local": "media/2026-12-03/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:b7lnMZqv1YE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A very large dome with a lot of stars in the sky",
+      "credit": "Ahmed Atef",
+      "creditUrl": "https://unsplash.com/@ahmedatef19?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-very-large-dome-with-a-lot-of-stars-in-the-sky-b7lnMZqv1YE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A very large dome with a lot of stars in the sky",
+      "thumb": "https://images.unsplash.com/photo-1727034393564-dc7b0275686d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2JzZXJ2YXRvcnklMjBkb21lfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1727034393564-dc7b0275686d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2JzZXJ2YXRvcnklMjBkb21lfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-03/design-06-2160.jpg"
+    },
+    {
+      "id": "met:941604",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Le telescope de la place de la Bastille, ca. 1900",
+      "credit": "Louis Vert",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/941604",
+      "page": "https://www.metmuseum.org/art/collection/search/941604",
+      "alt": "Le telescope de la place de la Bastille",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-45617-020.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP-45617-020.jpg",
+      "local": "media/2026-12-03/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:gd3t5Dtbwkw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "snowy mountain peak under starry sky",
+      "credit": "Manuel Will",
+      "creditUrl": "https://unsplash.com/@manufactured?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/snowy-mountain-peak-under-starry-sky-gd3t5Dtbwkw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "snowy mountain peak under starry sky",
+      "thumb": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-03/design-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:G__m5nhZVc4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Abstract pattern of small green and white dots radiating outwards",
+      "credit": "Logan Voss",
+      "creditUrl": "https://unsplash.com/@loganvoss?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/abstract-pattern-of-small-green-and-white-dots-radiating-outwards-G__m5nhZVc4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Abstract pattern of small green and white dots radiating outwards",
+      "thumb": "https://images.unsplash.com/photo-1768326947896-9f3f291ddbe9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1768326947896-9f3f291ddbe9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-03/design-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:Q_RBVFFXR_g",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "the night sky is filled with stars",
+      "credit": "Jake Weirick",
+      "creditUrl": "https://unsplash.com/@weirick?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/the-night-sky-is-filled-with-stars-Q_RBVFFXR_g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "the night sky is filled with stars",
+      "thumb": "https://images.unsplash.com/photo-1520034475321-cbe63696469a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1520034475321-cbe63696469a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-03/design-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:bP2tnerweOc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Vibrant teal and green oxidized metal surface with reddish-brown streaks",
+      "credit": "Tim Mossholder",
+      "creditUrl": "https://unsplash.com/@timmossholder?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/vibrant-teal-and-green-oxidized-metal-surface-with-reddish-brown-streaks-bP2tnerweOc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Vibrant teal and green oxidized metal surface with reddish-brown streaks",
+      "thumb": "https://images.unsplash.com/photo-1781021541218-3968570b173f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVyZGlncmlzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1781021541218-3968570b173f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVyZGlncmlzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:6a3nqQ1YwBw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "dark textured plaster wall",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/dark-textured-plaster-wall-6a3nqQ1YwBw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "dark textured plaster wall",
+      "thumb": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:XXuVXLy5gHU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "gray concrete floor",
+      "credit": "František G.",
+      "creditUrl": "https://unsplash.com/@fandyus?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/gray-concrete-floor-XXuVXLy5gHU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "gray concrete floor",
+      "thumb": "https://images.unsplash.com/photo-1575722290270-626b0208df99?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1575722290270-626b0208df99?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "telescope",
+      "material": "brushed aluminium",
+      "image": "media/2026-12-03/object-1.png",
+      "thumb": "media/2026-12-03/object-1-thumb.png",
+      "model": {
+        "title": "Telescope",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-fd6863dd22874707b99b00af620fdfcc",
+        "licence": "CC Attribution",
+        "creator": "sieminskaola",
+        "creatorUrl": "https://sketchfab.com/sieminskaola"
+      },
+      "texture": null
+    },
+    {
+      "name": "armillary sphere",
+      "material": "polished brass",
+      "image": "media/2026-12-03/object-2.png",
+      "thumb": "media/2026-12-03/object-2-thumb.png",
+      "model": {
+        "title": "Armillary Sphere",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-22e92fc349eb4f8f9091d9d081d57177",
+        "licence": "CC Attribution",
+        "creator": "ChloeRobynSmith",
+        "creatorUrl": "https://sketchfab.com/chloerobyn"
+      },
+      "texture": null
+    },
+    {
+      "name": "meteorite",
+      "material": "dark pitted iron",
+      "image": "media/2026-12-03/object-3.png",
+      "thumb": "media/2026-12-03/object-3-thumb.png",
+      "model": {
+        "title": "“Morasko” iron meteorite",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-37fd0d100a3246f2892ece5f8d178c06",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+      },
+      "texture": null
+    }
+  ]
+}

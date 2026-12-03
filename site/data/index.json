@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-03",
+    "issue": 62,
+    "colour": "Teal",
+    "headline": "A Trillion Glimpses of Home",
+    "bg": "#4CEBEB",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP102235.jpg",
+    "display": "Apfel Grotezk",
+    "text": "EB Garamond",
+    "css": "/fonts/libre/apfel-grotezk.css"
+  },
+  {
     "date": "2026-12-02",
     "issue": 61,
     "colour": "Blue",

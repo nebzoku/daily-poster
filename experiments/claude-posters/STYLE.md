@@ -29,6 +29,18 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 52 (3 Dec 2026): skin in the lightest colour; limbs that could really bend
+- **Skin always renders in the palette's lightest colour** (Ben, on the style B test: the hand snapped to grey on an
+  all-teal day). Any skin tone, with its shading, becomes the lightest of the day's four colours in every colourway; the
+  line work stays black. `illo-scamp.tpl.js` does it for every illustrated poster, both styles.
+- **Limbs bend only where and how real joints bend** (Ben). Stretch them, foreshorten them, but no loops, coils, knots,
+  zigzags or backwards elbows and knees (the test's coiled pointing arm). In the style notes and the machine's prompt;
+  check every scamp for it and skip one that fails, like a bad hand.
+- **Faces with a mood, not the generic AI face** (Ben, with two crops of his style B references): heavy upper eyelids,
+  eyes glancing sideways or narrowed, a real nose shape with a nostril, small drawn lips (deadpan, sullen, straining,
+  never a beaming grin), age lines, hair in loose blown strands. Never dot eyes and a smile. In `illo-style-b.md` (Faces)
+  and the machine's style B prompt; style A's faces section asks for the same specificity.
+
 ### Round 51 (3 Dec 2026): a second illustration style, alternating
 - **Two illustration styles take turns on illustrated days** (style day 4): **A** (`illo-style.md`, the first
   reference pack: ink line, architectural perspective, cel shading) on 060, 070, 080 …, and **B** (`illo-style-b.md`,
@@ -36,8 +48,8 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   the combined day's spot illustrations match it. `illo-gen.mjs` picks the style; `scamps.json` records it (`style`).
 - **Style B succeeds on two things** (Ben): super low or super high perspectives, and LARGE hands and feet. The camera
   sits on the ground looking up past a giant shoe sole, or high above looking down past a giant reaching hand; the
-  nearest hand or foot fills a third of the picture or more and the person recedes to a small head; limbs stretch like
-  rubber; the story's object is held, kicked or reached for by the giant hand or foot. Bold even black outline, flat
+  nearest hand or foot fills a third of the picture or more and the person recedes to a small head; limbs lengthen
+  but bend only at real joints (Round 52); the story's object is held, kicked or reached for by the giant hand or foot. Bold even black outline, flat
   saturated colour, speed lines and impact bursts, white or one flat colour ground. Rank B's scamps by how extreme the
   perspective and how big the near hand or foot is, before anything else; skip one that's eye level.
 - B's references are other artists' work: only ever in the encrypted pack `illo-refs/b.tar.enc` (`scripts/illo-pack.mjs`

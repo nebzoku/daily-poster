@@ -19,6 +19,23 @@ window.POSTER = async () => {
     for (let p = 0; p < dd.length; p += 4) { let bi = 0, bd = 1e9; for (let i = 0; i < hx.length; i++) { const c = hx[i], v = (dd[p] - c[0]) ** 2 + (dd[p + 1] - c[1]) ** 2 + (dd[p + 2] - c[2]) ** 2; if (v < bd) { bd = v; bi = i; } } [dd[p], dd[p + 1], dd[p + 2]] = to[bi]; }
     g.putImageData(id, 0, 0);
   }
+  // Ben, 3 Dec 2026: skin always renders in the palette's lightest colour (any skin tone, light or dark, and its shading;
+  // the line work stays black). Found on the scamp as drawn (warm hues, moderate saturation), painted after the
+  // colourway swap so it is the lightest colour in every colourway.
+  {
+    const sk = canvas(); cover(sk.g, sc, { x: 0, y: 0, w: W, h: H });
+    const sd2 = sk.g.getImageData(0, 0, W * K, H * K).data, id = g.getImageData(0, 0, W * K, H * K), dd = id.data;
+    const lum3 = (c) => 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+    const light = C.palette.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))).sort((a, b) => lum3(b) - lum3(a))[0];
+    const skin = (r, gg, b) => {
+      const mx = Math.max(r, gg, b), mn = Math.min(r, gg, b), v = mx / 255, sat = mx ? (mx - mn) / mx : 0;
+      if (mx !== r || sat < 0.18 || sat > 0.72 || v < 0.28) return false;
+      const hue = (60 * (gg - b) / (mx - mn) + 360) % 360;   // red is the max here
+      return hue >= 8 && hue <= 38;
+    };
+    for (let p = 0; p < dd.length; p += 4) if (skin(sd2[p], sd2[p + 1], sd2[p + 2])) { dd[p] = light[0]; dd[p + 1] = light[1]; dd[p + 2] = light[2]; }
+    g.putImageData(id, 0, 0);
+  }
   snap('place-illustration', out);
   const HS = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
   const head = canvas(); const R = pinInterlock(head, HS.lines, C.sides, C.split, C.caps ? 12 : 6);

@@ -50,8 +50,8 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
 3b. **The illustrated concept** (Ben, 26 Nov 2026): most days, one of the three concepts is an illustration. The
    Illustration machine workflow (05:53 UTC, `scripts/illo-gen.mjs`) draws four Nano Banana scamps of the day's brief,
    styled on Ben's references and the illustrations he has kept, into `experiments/claude-posters/scamps/<date>/`
-   (`git pull` first; if they aren't there, skip the illustrated concept that day and say so). Two styles alternate
-   every other illustrated day (STYLE.md Round 51): A on 060, 070 …, B (giant hands and feet, extreme low/high
+   (`git pull` first; if they aren't there, skip the illustrated concept that day and say so). Two styles will alternate
+   every other illustrated day once style B is approved (STYLE.md Round 51; paused: A only for now): A on 060, 070 …, B (giant hands and feet, extreme low/high
    perspective) on 065, 075 …; `scamps.json` says which (`style`). Look at all four, pick
    the strongest that has the highlight and a different move from the last illustrated concept (`log.md`), and run
    `python3 lab/illo_concept.py <issue> <cN> <scamp-number> <finish> <stock>`: it writes `concepts/<issue>-cN.tpl.js` and

@@ -29,7 +29,11 @@ const brief = JSON.parse(await readFile(join(SITE, "data", date ? `${date}.json`
 // A (illo-style.md, the encrypted refs pack) on 060, 070, 080 …; B (illo-style-b.md, pack "b": extreme low/high
 // perspective, giant hands and feet) on 065, 075, 085 … The days between follow the next illustrated day's style.
 // ILLO_STYLE=a|b forces one (test runs); ILLO_OUT=<sub> writes into scamps/<date>/<sub>/ so tests never touch a day's scamps.
-const STYLE = (process.env.ILLO_STYLE || "").toLowerCase() || (Math.abs(Math.ceil((brief.issue - 60) / 5)) % 2 ? "b" : "a");
+// PAUSED (Ben, 3 Dec 2026: "let's not add this illustration style to the automated generation yet until we are happy
+// with it"): the daily run always draws style A; style B only on test runs (ILLO_STYLE=b). To switch the alternation
+// back on, set ALTERNATE = true.
+const ALTERNATE = false;
+const STYLE = (process.env.ILLO_STYLE || "").toLowerCase() || (ALTERNATE && Math.abs(Math.ceil((brief.issue - 60) / 5)) % 2 ? "b" : "a");
 const out = join(CP, "scamps", brief.date, ...(process.env.ILLO_OUT ? [process.env.ILLO_OUT.replace(/[^a-z0-9-]/gi, "")] : []));
 console.log(`Illustration style ${STYLE.toUpperCase()} for No. ${brief.issue}`);
 // The limb checker (Ben, 3 Dec 2026: "some of the illustrations have three arms or legs! We need a limb checker").

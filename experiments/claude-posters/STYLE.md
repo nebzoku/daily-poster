@@ -68,6 +68,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   and the machine's style B prompt; style A's faces section asks for the same specificity.
 
 ### Round 51 (3 Dec 2026): a second illustration style, alternating
+- **PAUSED (Ben, 3 Dec, after six test posters): style B stays on test runs only until he's happy with it.** Every
+  illustrated day uses style A. The alternation below is how it will work once switched back on (`ALTERNATE` in
+  `illo-gen.mjs`).
 - **Two illustration styles take turns on illustrated days** (style day 4): **A** (`illo-style.md`, the first
   reference pack: ink line, architectural perspective, cel shading) on 060, 070, 080 …, and **B** (`illo-style-b.md`,
   Ben's second reference pack, 3 Dec) on 065, 075, 085 … The days between follow the next illustrated day's style, so

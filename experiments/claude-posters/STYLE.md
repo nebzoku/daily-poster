@@ -34,6 +34,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   with A"). Keep its drawing, line and colour, the wardrobe and palette skin; borrow style B's giant hand or shoe camera
   ONLY in scenes where the story gives that hand or foot something to hold, reach for, kick or stand on; other scenes
   keep A's own dramatic cameras. Style B stays paused.
+- **Giant hands enter from the edge, no elbows; nothing over the type** (Ben, 3 Dec: showing the elbow makes it more
+  likely to go wrong): only the hand, wrist and a short sleeved forearm, the sleeve cut off by the frame. The hand (and
+  everything else) stays out of the type's plain areas. The machine asks for both and the limb checker fails either.
 - **Line breaks on illustrated posters** (Ben): never a one-word last line (bring the penultimate word down) and never a
   line ending on a little word (of, the, a, into ...): "A trillion / glimpses / of home". `illo_concept.py` tidies them.
 - **Legibility** (Ben, revised the same day): where a headline word sits on drawing it doesn't contrast with (holes

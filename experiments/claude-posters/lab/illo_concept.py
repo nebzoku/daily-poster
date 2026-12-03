@@ -35,7 +35,7 @@ def score(i):
     return (3 if nxt in PAUSE else 0) - (4 if prv in ('the', 'a', 'an', 'of', 'to', 'in') else 0) - abs(i - len(words) / 2) * 0.4
 lines = [s['headline']] if len(words) < 3 else (lambda i: [' '.join(words[:i]), ' '.join(words[i:])])(max(range(1, len(words)), key=score))
 t = b['type']; display, text = t['display'], t['text']
-FONTS = {'Six Caps': (400, True), 'Mattone': (900, True), 'Anybody': (900, True), 'Terminal Grotesque': (400, True), 'Schibsted Grotesk': (900, True), 'Work Sans': (800, True)}
+FONTS = {'Anton': (400, True), 'Oswald': (600, True), 'Big Shoulders Display': (800, True), 'Fraunces': (500, False), 'Six Caps': (400, True), 'Mattone': (900, True), 'Anybody': (900, True), 'Terminal Grotesque': (400, True), 'Schibsted Grotesk': (900, True), 'Work Sans': (800, True)}
 weight, caps = FONTS.get(display, (400, False))
 if caps or display in ('Six Caps',): lines = [l.upper() for l in lines]
 else:   # sentence case, but proper nouns keep their capital (words the story itself capitalises mid-sentence: Alaskan)

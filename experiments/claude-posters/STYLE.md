@@ -29,6 +29,21 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 50 (3 Dec 2026): poster headlines, not newspaper headlines
+Ben on 062 (Quiet Black Holes, Loudly Found) and 060 (Unbreakable, On Paper Only): the words tacked on the end make a
+headline weaker, "a bit pedantic", more newspaper than poster. The pattern: a statement, a comma, then a qualifier or
+correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a trailing adverb (Slowly, Again, Only).
+- **One clean thought, ending on its strongest word** (a noun or a strong verb). No comma turns, no hedges at the end.
+  Accuracy and context go in the subline.
+- **Borrow and twist:** the best headlines take a phrase people already know (a song or film title, a lyric, a nursery
+  rhyme, a saying) and bend it to the story, ideally sounding almost the same. Ben's example: Muse's Supermassive Black
+  Hole, which became Super Passive Black Hole for Gaia's dormant black holes (062 1A, re-set). Others for that story: How
+  I Wonder Where You Are; Every Star You Take. It must still read for someone who doesn't know the source, and never make
+  light of the story.
+- The brief writer (`scripts/generate.mjs`) now asks for at least one borrowed-and-twisted headline a day, and rejects
+  headlines with a comma or colon or that end on a qualifier. If a day's three headlines still read like news copy, a
+  concept may set its own headline written to these rules, and the concept note says so.
+
 ### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on
 (`scripts/lib/festive.mjs`, `brief.festive`: day N of 12) and off again after 5 January.

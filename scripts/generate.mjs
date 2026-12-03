@@ -182,7 +182,10 @@ Pick ONE story from the list below. Choose something with real weight or a stron
 Stay well clear of anything politically, emotionally or legally sensitive. Never pick a story about war, armed conflict or occupation (or a story set in a current conflict zone, even a hopeful one), terrorism, party politics, elections, governments and politicians, protests, crime of any kind, violence or aggression, sexual violence or abuse, injury, death or dying, disasters with casualties, courts, lawsuits, police investigations, allegations or accusations against real people or companies, immigration, religion or any contested social issue. Never name or depict a real private individual in connection with wrongdoing. Designers of every background should be happy to make a poster from it and share it publicly. Favour science, nature, space, history and archaeology, art, design and architecture, technology, invention, food, sport as a feat rather than a result, and quietly remarkable human stories. The headlines must never take a side, and must not mock or trivialise anyone.
 
 Then write:
-- Three headlines of 3 to 6 words. Count the words before you answer; seven is too many. They should be evocative and feel at home set huge on a poster: compressed, rhythmic, a little poetic, with tension or a turn in them. No puns that trivialise, no clickbait, no colons. Make the three genuinely different in angle.
+- Three headlines of 3 to 6 words. Count the words before you answer; seven is too many. Write poster headlines, not newspaper headlines: each is ONE clean thought that ends on its strongest word (a noun or a strong verb), and would look right set huge on a wall. Compressed, rhythmic, a little poetic. Make the three genuinely different in angle.
+  - At least one of the three borrows a phrase people already know (a song, film or book title, a lyric, a nursery rhyme, a saying or idiom) and bends it to the story, ideally so it sounds almost the same but now means the news. For example, for dormant black holes found by a star-mapping telescope: "Super Passive Black Hole" (Muse's Supermassive Black Hole; the holes are dormant), "How I Wonder Where You Are" (the telescope measures where the stars are). It must read well to someone who doesn't know the source, and it must never make light of the story.
+  - No tacked-on qualifiers: no comma in the headline, no "X, Y" turn or correction after the main statement, and never end on an adverb or a hedge (slowly, again, only, loudly, at last, on paper). Avoid: "Quiet Black Holes, Loudly Found", "Unbreakable, On Paper Only", "Seen From Orbit, Cities Settle". Accuracy and context belong in the sublines, not the headline.
+  - No puns that trivialise, no clickbait, no colons.
 - Three sublines that give the facts plainly, so the poster still informs.
 - Three Unsplash search terms for atmospheric photography. Unsplash has no news photos, so ask for textures, places, objects and light that evoke the story. Today's colour is ${colour}; lean towards imagery that would sit well with it.
 - Three search terms for museum collections (the Art Institute of Chicago and The Met), to find public-domain prints, paintings, posters and archive photographs that echo the story. Think in motifs and objects a museum would hold: "procession", "ledger", "banner", "crowd", "map".
@@ -241,6 +244,8 @@ function validate(out, stories, pairsOk = FONT_PAIRS, recent = []) {
   out.headlines?.forEach((h, i) => {
     const n = words(h);
     if (n < 3 || n > 6) problems.push(`headline ${i + 1} is ${n} words: "${h}"`);
+    if (/[,:;]/.test(h)) problems.push(`headline ${i + 1} has a comma or colon (one clean thought, no tacked-on qualifier): "${h}"`);
+    if (/\b(slowly|again|only|loudly|quietly|finally|at last)$/i.test(h.trim())) problems.push(`headline ${i + 1} ends on a qualifier; end on its strongest word: "${h}"`);
   });
   if (out.headlines?.length !== 3) problems.push("need exactly 3 headlines");
   if (out.sublines?.length !== 3) problems.push("need exactly 3 sublines");
@@ -406,7 +411,8 @@ async function main() {
     problems = validate(brief, stories, pairsOk, fest ? [] : recent);   // festive days may share a theme
     if (!problems.length) break;
     // On a thin news day every story may overlap something recent; on the last try, accept it.
-    if (attempt === 3 && problems.every((p) => p.startsWith("the theme"))) { console.warn(problems[0]); problems = []; break; }
+    // Headline style (a comma, a trailing qualifier) is a preference, not a reason to miss the day: accept it on the last try too.
+    if (attempt === 3 && problems.every((p) => p.startsWith("the theme") || / has a comma or colon | ends on a qualifier/.test(p))) { console.warn(problems.join("; ")); problems = []; break; }
     console.warn(`Attempt ${attempt} had problems: ${problems.join("; ")}`);
   }
   if (problems.length) throw new Error("Brief failed checks: " + problems.join("; "));

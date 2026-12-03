@@ -12,7 +12,15 @@
    "text": "#B6F2F1",
    "t1": 0.42,
    "t2": 0.66,
-   "scale": 0.62
+   "scale": 0.62,
+   "words": [
+    "SUPER",
+    "PASSIVE",
+    "BLACK",
+    "HOLE"
+   ],
+   "split": 2,
+   "subline": "Gaia\u2019s trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets."
   },
   "b": {
    "finish": "screen",
@@ -26,7 +34,15 @@
    "text": "#FFFFFF",
    "t1": 0.42,
    "t2": 0.66,
-   "scale": 0.62
+   "scale": 0.62,
+   "words": [
+    "SUPER",
+    "PASSIVE",
+    "BLACK",
+    "HOLE"
+   ],
+   "split": 2,
+   "subline": "Gaia\u2019s trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets."
   },
   "c": {
    "finish": "screen",
@@ -40,7 +56,15 @@
    "text": "#012525",
    "t1": 0.42,
    "t2": 0.66,
-   "scale": 0.62
+   "scale": 0.62,
+   "words": [
+    "SUPER",
+    "PASSIVE",
+    "BLACK",
+    "HOLE"
+   ],
+   "split": 2,
+   "subline": "Gaia\u2019s trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets."
   }
  },
  "c2": {

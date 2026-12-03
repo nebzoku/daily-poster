@@ -1,3 +1,7 @@
+// Re-set 3 Dec (Ben: tacked-on qualifiers like "loudly found" read as a newspaper headline; STYLE Round 50): the headline
+// is now SUPER / PASSIVE // BLACK / HOLE, Muse's Supermassive Black Hole bent to the story (Gaia's finds are dormant,
+// passive holes), two words in each block, PASSIVE edge to edge, the ring's hole in the gap between them. The colourways
+// pass words and split; the notes below describe the first setting.
 // No. 062 · Concept 1 · "QUIET / BLACK / HOLES // LOUDLY / FOUND" · Apfel Grotezk Fett, all caps, the stretched one
 // word per line in its TOP AND BOTTOM form (Round 46): QUIET / BLACK / HOLES a block on the top margin, LOUDLY / FOUND a
 // block on the bottom margin, ranged left, LOUDLY edge to edge, lines close (about 10% leading). The ring owns the gap
@@ -24,18 +28,17 @@ window.POSTER = async () => {
   snap('bg', out);
 
   // the headline first (the image is placed into its gap): one word per line, one size, LOUDLY edge to edge
-  const words = ['QUIET', 'BLACK', 'HOLES', 'LOUDLY', 'FOUND'];
+  const words = C.words || ['QUIET', 'BLACK', 'HOLES', 'LOUDLY', 'FOUND'], split = C.split || 3;   // lines in the top block
   const HS = inkSafe(words, { font: D, weight: 700, size: 240, gap: 10, minGap: 6, word: 0.25 }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
   const Ls = HS.lines, base = (q) => q.base - q.box.y;
-  const capH = Ls[1].box.h, pitch = Math.round(capH * 1.1);   // BLACK: no descender, its ink is the cap height
+  const capH = Math.min(...Ls.map((q) => base(q))), pitch = Math.round(capH * 1.1);   // BLACK: no descender, its ink is the cap height
   const head = canvas(), R = [];
   // top block: first cap height on the top margin, baselines a pitch apart
-  for (let i = 0; i < 3; i++) R.push(place(head, Ls[i], { left: M, top: M + capH + i * pitch - base(Ls[i]) }));
-  // bottom block: the last line's ink on the bottom margin, the line above a pitch higher
-  const bL = H - M - (Ls[4].box.h - base(Ls[4]));
-  R.push(place(head, Ls[3], { left: M, top: bL - pitch - base(Ls[3]) }));
-  R.push(place(head, Ls[4], { left: M, top: bL - base(Ls[4]) }));
-  const gTop = R[2].y + R[2].h, gBot = R[3].y, gapC = (gTop + gBot) / 2;
+  for (let i = 0; i < split; i++) R.push(place(head, Ls[i], { left: M, top: M + capH + i * pitch - base(Ls[i]) }));
+  // bottom block: the last line's ink on the bottom margin, the lines above a pitch apart
+  const n = Ls.length, bL = H - M - (Ls[n - 1].box.h - base(Ls[n - 1]));
+  for (let i = split; i < n; i++) R.push(place(head, Ls[i], { left: M, top: bL - (n - 1 - i) * pitch - base(Ls[i]) }));
+  const gTop = R[split - 1].y + R[split - 1].h, gBot = R[split].y, gapC = (gTop + gBot) / 2;
 
   // the photograph, scaled so the outer ring is about 4.5 columns across, its centre (image 1160, 1440) in the gap
   const s = C.scale, ix = 1160, iy = 1440, iw = 2160, ih = 2961;
@@ -60,7 +63,7 @@ window.POSTER = async () => {
   // first caps on one line, the gap above and below them matched
   const t = { font: T, size: 16, weight: 500, lead: 0.9, color: C.text };
   const furn = ['(Daily Poster)', '(No. 062)', '(Thursday 3 December)', '(The Guardian)'];
-  const sub = balance('The European Space Agency mission has found the nearest black hole to Earth, with more discoveries to come.', { ...t, minW: COL * 1.4, maxW: COL * 2.2, lines: [4, 4], strict: true });
+  const sub = balance(C.subline || 'The European Space Agency mission has found the nearest black hole to Earth, with more discoveries to come.', { ...t, minW: COL * 1.4, maxW: COL * 2.2, lines: [4, 4], strict: true });
   const bh = 16 * 0.9 * 3 + 11;
   const at = Math.round(gapC - bh / 2);
   const sm = canvas();

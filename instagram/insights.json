@@ -561,7 +561,7 @@
       "trial": "finished-first"
     }
   },
-  "updated": "2026-12-03T10:10:16.833Z",
+  "updated": "2026-12-03T11:12:27.442Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -2313,6 +2313,19 @@
         },
         "2026-12-03": {
           "likes": 7,
+          "comments": 0
+        }
+      }
+    },
+    "18107005991037256": {
+      "id": "18107005991037256",
+      "permalink": "https://www.instagram.com/p/Dge_TgADm-x/",
+      "posted": "2026-12-03T11:09:50+0000",
+      "title": "Beneath the Chalk a Current",
+      "issue": "061",
+      "history": {
+        "2026-12-03": {
+          "likes": 0,
           "comments": 0
         }
       }

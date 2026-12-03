@@ -520,6 +520,23 @@
       "slot": "2026-12-03 08:00",
       "at": "2026-12-03T08:09:41.579Z",
       "id": "18197263090406063,18117176030181125,18081932375427091,18018275940003127,18121946882150191,18026615750942490,18579869230075995,18147582548034446,17996211045065291"
+    },
+    "poster:showcase/061-beneath-the-chalk-a-current.jpg": {
+      "slot": "2026-12-03 10:30",
+      "at": "2026-12-03T11:09:54.816Z",
+      "id": "18107005991037256"
+    },
+    "poster:showcase/061-clear-water-remembers-its-way.jpg": {
+      "slot": "2026-12-03 10:30",
+      "at": "2026-12-03T11:09:54.816Z",
+      "id": "18107005991037256",
+      "in": "poster:showcase/061-beneath-the-chalk-a-current.jpg"
+    },
+    "poster:showcase/061-rare-rivers-run-clear-again.jpg": {
+      "slot": "2026-12-03 10:30",
+      "at": "2026-12-03T11:09:54.816Z",
+      "id": "18107005991037256",
+      "in": "poster:showcase/061-beneath-the-chalk-a-current.jpg"
     }
   },
   "slots": {
@@ -557,7 +574,8 @@
     "2026-12-01 08:00": "stories:2026-12-01",
     "2026-12-02 08:00": "stories:2026-12-02",
     "2026-12-02 10:30": "poster:showcase/060-cracks-in-the-perfect-lock-glitch.jpg",
-    "2026-12-03 08:00": "stories:2026-12-03"
+    "2026-12-03 08:00": "stories:2026-12-03",
+    "2026-12-03 10:30": "poster:showcase/061-beneath-the-chalk-a-current.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

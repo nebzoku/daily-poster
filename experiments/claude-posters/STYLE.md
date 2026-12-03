@@ -29,6 +29,21 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 51 (3 Dec 2026): a second illustration style, alternating
+- **Two illustration styles take turns on illustrated days** (style day 4): **A** (`illo-style.md`, the first
+  reference pack: ink line, architectural perspective, cel shading) on 060, 070, 080 …, and **B** (`illo-style-b.md`,
+  Ben's second reference pack, 3 Dec) on 065, 075, 085 … The days between follow the next illustrated day's style, so
+  the combined day's spot illustrations match it. `illo-gen.mjs` picks the style; `scamps.json` records it (`style`).
+- **Style B succeeds on two things** (Ben): super low or super high perspectives, and LARGE hands and feet. The camera
+  sits on the ground looking up past a giant shoe sole, or high above looking down past a giant reaching hand; the
+  nearest hand or foot fills a third of the picture or more and the person recedes to a small head; limbs stretch like
+  rubber; the story's object is held, kicked or reached for by the giant hand or foot. Bold even black outline, flat
+  saturated colour, speed lines and impact bursts, white or one flat colour ground. Rank B's scamps by how extreme the
+  perspective and how big the near hand or foot is, before anything else; skip one that's eye level.
+- B's references are other artists' work: only ever in the encrypted pack `illo-refs/b.tar.enc` (`scripts/illo-pack.mjs`
+  encrypts to a key pair derived from the existing secret, so no new secret). Our own kept B illustrations go in
+  `lab/illo-guide-b/`. Test runs: add `<date> <a|b> <count> <folder>` to `requests/illo-test.txt` and push.
+
 ### Round 50 (3 Dec 2026): poster headlines, not newspaper headlines
 Ben on 062 (Quiet Black Holes, Loudly Found) and 060 (Unbreakable, On Paper Only): the words tacked on the end make a
 headline weaker, "a bit pedantic", more newspaper than poster. The pattern: a statement, a comma, then a qualifier or

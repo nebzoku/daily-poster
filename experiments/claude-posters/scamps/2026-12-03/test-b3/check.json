@@ -1,0 +1,14 @@
+{
+  "scamp-01.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowDfZTu76PmBoMBye8\"}"
+  },
+  "scamp-02.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowExCepf4eDfz41MHQ\"}"
+  },
+  "scamp-03.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowFtGB1mCJ98DozySb\"}"
+  },
+  "scamp-04.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowGkc9SU8udbTcuKGn\"}"
+  }
+}

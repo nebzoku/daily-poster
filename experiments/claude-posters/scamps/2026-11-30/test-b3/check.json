@@ -1,0 +1,11 @@
+{
+  "scamp-01.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowMX6heTQZF5WHwHFb\"}"
+  },
+  "scamp-02.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowNSADpTojFVVtQtgh\"}"
+  },
+  "scamp-03.png": {
+    "error": "checker 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011CheowPTB7XuKWZAbVHnYU\"}"
+  }
+}

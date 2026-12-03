@@ -57,6 +57,11 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
     nearest points in closer than the upright pairs'. `pairGaps(t)` in `lib.js` logs each pair's nearest distance / mean
     open gap as a guide, but the judgement is visual, per face and per headline: never carry kerning numbers over.
   - Look at every line at 1:1 on the full-size print before sending, pair by pair, and keep a visible gap in every pair.
+- **Masks where type crosses an image: several tones along the image's own edge** (Ben, 3 Dec, 062 1A: "perfect"). Each
+  part of a letter takes the colour that reads against what's under it, cut on the image's real rough edge, unsmoothed
+  (062: pale over the ground, white over the grey halo, dark over the bright body). Avoid a tone that matches the
+  neighbouring image colour (teal letters beside the teal ring lost their edges). Field stars or specks that touch a
+  letter outside the masked area are dropped whole, never cut round the type. `C.multi` in `062-c1.tpl.js`.
 
 ### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on

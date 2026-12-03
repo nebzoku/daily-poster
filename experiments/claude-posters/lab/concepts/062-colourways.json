@@ -1,0 +1,203 @@
+{
+ "c1": {
+  "a": {
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#F43BEC",
+   "bg": "#012525",
+   "halo": "#657575",
+   "ring": "#4CEBEB",
+   "type": "#B6F2F1",
+   "cross": "#012525",
+   "text": "#B6F2F1",
+   "t1": 0.42,
+   "t2": 0.66,
+   "scale": 0.62
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#F43BEC",
+   "bg": "#657575",
+   "halo": "#012525",
+   "ring": "#B6F2F1",
+   "type": "#4CEBEB",
+   "cross": "#012525",
+   "text": "#FFFFFF",
+   "t1": 0.42,
+   "t2": 0.66,
+   "scale": 0.62
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#F43BEC",
+   "bg": "#B6F2F1",
+   "halo": "#4CEBEB",
+   "ring": "#012525",
+   "type": "#012525",
+   "cross": "#B6F2F1",
+   "text": "#012525",
+   "t1": 0.42,
+   "t2": 0.66,
+   "scale": 0.62
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "hl": "#F43BEC",
+   "thr": 0.55,
+   "n": 16,
+   "bg": "#F4FCFC",
+   "disc": "#4CEBEB",
+   "mid": "#35ADAD",
+   "line": "#012525",
+   "text": "#012525",
+   "type": "#012525",
+   "steps": [
+    [
+     0.35,
+     "#42CFCF"
+    ],
+    [
+     0.62,
+     "#35ADAD"
+    ],
+    [
+     0.86,
+     "#012525"
+    ]
+   ]
+  },
+  "b": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "hl": "#F43BEC",
+   "thr": 0.55,
+   "n": 16,
+   "bg": "#FFFFFF",
+   "disc": "#012525",
+   "mid": "#485454",
+   "line": "#B6F2F1",
+   "text": "#012525",
+   "type": "#012525",
+   "steps": [
+    [
+     0.35,
+     "#011F1F"
+    ],
+    [
+     0.62,
+     "#485454"
+    ],
+    [
+     0.86,
+     "#B6F2F1"
+    ]
+   ]
+  },
+  "c": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "hl": "#F43BEC",
+   "thr": 0.55,
+   "n": 16,
+   "bg": "#012525",
+   "disc": "#4CEBEB",
+   "mid": "#35ADAD",
+   "line": "#012525",
+   "text": "#B6F2F1",
+   "type": "#B6F2F1",
+   "steps": [
+    [
+     0.35,
+     "#42CFCF"
+    ],
+    [
+     0.62,
+     "#35ADAD"
+    ],
+    [
+     0.86,
+     "#012525"
+    ]
+   ]
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "stamp",
+   "stock": "newsprint",
+   "hl": "#F43BEC",
+   "starPct": 0.985,
+   "t2a": 0.32,
+   "t2b": 0.55,
+   "dy": 0,
+   "headDrop": 40,
+   "bg": "#012525",
+   "star": "#B6F2F1",
+   "tones": [
+    "#D0F7F7",
+    "#A0F1F1",
+    "#4CEBEB",
+    "#35ADAD"
+   ],
+   "boxBg": "#D0F7F7",
+   "boxMid": "#A0F1F1",
+   "boxHi": "#42CFCF",
+   "text": "#B6F2F1",
+   "type": "#4CEBEB",
+   "cross": "#012525"
+  },
+  "b": {
+   "finish": "stamp",
+   "stock": "newsprint",
+   "hl": "#F43BEC",
+   "starPct": 0.985,
+   "t2a": 0.32,
+   "t2b": 0.55,
+   "dy": 0,
+   "headDrop": 40,
+   "bg": "#657575",
+   "star": "#FFFFFF",
+   "tones": [
+    "#D0F7F7",
+    "#A0F1F1",
+    "#4CEBEB",
+    "#35ADAD"
+   ],
+   "boxBg": "#D0F7F7",
+   "boxMid": "#A0F1F1",
+   "boxHi": "#42CFCF",
+   "text": "#FFFFFF",
+   "type": "#FFFFFF",
+   "cross": "#012525"
+  },
+  "c": {
+   "finish": "stamp",
+   "stock": "newsprint",
+   "hl": "#F43BEC",
+   "starPct": 0.985,
+   "t2a": 0.32,
+   "t2b": 0.55,
+   "dy": 0,
+   "headDrop": 40,
+   "bg": "#4CEBEB",
+   "star": "#012525",
+   "tones": [
+    "#012525",
+    "#485454",
+    "#35ADAD",
+    "#B6F2F1"
+   ],
+   "boxBg": "#012525",
+   "boxMid": "#485454",
+   "boxHi": "#35ADAD",
+   "text": "#012525",
+   "type": "#012525",
+   "cross": "#B6F2F1"
+  }
+ }
+}

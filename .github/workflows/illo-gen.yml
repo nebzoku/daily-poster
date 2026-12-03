@@ -15,8 +15,21 @@ on:
     - cron: "53 5 * * *"
     - cron: "29 6 * * *"
     - cron: "11 8 * * *"
+  # Test runs (Ben, 3 Dec 2026: try the second illustration style): each line of requests/illo-test.txt is
+  # "<date> <style a|b> <count> <folder>", drawn into scamps/<date>/<folder>/ so a day's real scamps are untouched.
+  push:
+    branches: [main]
+    paths: [requests/illo-test.txt]
   workflow_dispatch:
     inputs:
+      style:
+        description: "Illustration style: a, b, or empty for the day's own (they alternate every other illustrated day)"
+        required: false
+        default: ""
+      folder:
+        description: "Subfolder of scamps/<date>/ to draw into (empty = the day's scamps)"
+        required: false
+        default: ""
       dates:
         description: "Briefs to draw scamps for (YYYY-MM-DD, separated by commas or spaces); empty = today"
         required: false
@@ -57,12 +70,35 @@ jobs:
               echo "ILLO_REFS_DIR=$RUNNER_TEMP/illo-refs" >> "$GITHUB_ENV"; echo "Unlocked $(ls "$RUNNER_TEMP/illo-refs" | wc -l) references"
             else echo "::warning::ILLO_REFS_KEY didn't unlock the references (check the secret); using our own illustrations instead."; fi
           else echo "No ILLO_REFS_KEY: using our own illustrations as the style guide."; fi
+      - name: Unlock the style B references (pack b, encrypted to a key derived from ILLO_REFS_KEY, see scripts/illo-pack.mjs)
+        env:
+          ILLO_REFS_KEY: ${{ secrets.ILLO_REFS_KEY }}
+        run: |
+          [ -n "$ILLO_REFS_KEY" ] || { echo "No ILLO_REFS_KEY: style B uses its style text alone."; exit 0; }
+          # first run: publish the pack's PUBLIC key, so packs can be encrypted to it without the secret
+          [ -f experiments/claude-posters/illo-refs/b.pub ] || node scripts/illo-pack.mjs pubkey b
+          if [ -f experiments/claude-posters/illo-refs/b.tar.enc ]; then
+            mkdir -p "$RUNNER_TEMP/illo-refs-b"
+            if node scripts/illo-pack.mjs decrypt b "$RUNNER_TEMP/refs-b.tar" && tar -x -C "$RUNNER_TEMP/illo-refs-b" -f "$RUNNER_TEMP/refs-b.tar"; then
+              echo "ILLO_REFS_B_DIR=$RUNNER_TEMP/illo-refs-b" >> "$GITHUB_ENV"; echo "Unlocked $(ls "$RUNNER_TEMP/illo-refs-b" | wc -l) style B references"
+            else echo "::warning::The style B pack didn't open; style B uses its style text alone."; fi
+          fi
       - name: Draw the scamps
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ILLO_STYLE: ${{ github.event.inputs.style }}
+          ILLO_OUT: ${{ github.event.inputs.folder }}
         run: |
+          if [ "${{ github.event_name }}" = "push" ]; then   # test runs from requests/illo-test.txt
+            grep -v '^#' requests/illo-test.txt | while read -r x st n f; do
+              [ -n "$x" ] || continue
+              [ -f "experiments/claude-posters/scamps/$x/${f:-test-$st}/scamps.json" ] && continue   # already drawn
+              ILLO_STYLE="$st" ILLO_OUT="${f:-test-$st}" node scripts/illo-gen.mjs "$x" "${n:-4}" || echo "::warning::No test scamps for $x"
+            done
+            exit 0
+          fi
           d=$(node -e "console.log(JSON.parse(require('fs').readFileSync('site/data/latest.json','utf8')).date)")
           dates="$(echo "${{ github.event.inputs.dates }}" | tr ',;' '  ')"; [ -z "$(echo $dates)" ] && dates="$d"   # commas or spaces
           for x in $dates; do
@@ -73,7 +109,7 @@ jobs:
         run: |
           git config user.name "daily-poster-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add experiments/claude-posters/scamps
+          git add experiments/claude-posters/scamps experiments/claude-posters/illo-refs/*.pub
           git diff --cached --quiet && exit 0
           git commit -m "Illustration scamps"
           for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

@@ -25,35 +25,43 @@ const ROOT = new URL("../", import.meta.url).pathname, SITE = join(ROOT, "site")
 const date = process.argv[2] && /^\d{4}-/.test(process.argv[2]) ? process.argv[2] : null;
 const COUNT = +(process.argv[3] || process.env.ILLO_COUNT || 4);
 const brief = JSON.parse(await readFile(join(SITE, "data", date ? `${date}.json` : "latest.json"), "utf8"));
-const out = join(CP, "scamps", brief.date);
+// Two illustration styles (Ben, 3 Dec 2026), alternating every other illustrated day (style day 4 of the rotation):
+// A (illo-style.md, the encrypted refs pack) on 060, 070, 080 …; B (illo-style-b.md, pack "b": extreme low/high
+// perspective, giant hands and feet) on 065, 075, 085 … The days between follow the next illustrated day's style.
+// ILLO_STYLE=a|b forces one (test runs); ILLO_OUT=<sub> writes into scamps/<date>/<sub>/ so tests never touch a day's scamps.
+const STYLE = (process.env.ILLO_STYLE || "").toLowerCase() || (Math.abs(Math.ceil((brief.issue - 60) / 5)) % 2 ? "b" : "a");
+const out = join(CP, "scamps", brief.date, ...(process.env.ILLO_OUT ? [process.env.ILLO_OUT.replace(/[^a-z0-9-]/gi, "")] : []));
+console.log(`Illustration style ${STYLE.toUpperCase()} for No. ${brief.issue}`);
 const OPENAI = process.env.OPENAI_API_KEY, GEMINI = process.env.GEMINI_API_KEY;
 if (!OPENAI && !GEMINI) { console.log("No OPENAI_API_KEY or GEMINI_API_KEY: nothing to generate with. Add one as a repo secret."); process.exit(0); }
 
 // 1. the style guide: Ben's references when unlocked, else our own; a different pick each date (seeded)
-const RD = process.env.ILLO_REFS_DIR, useRefs = RD && existsSync(RD);
-const gdir = useRefs ? RD : join(CP, "lab", "illo-guide");
-const all = (await readdir(gdir)).filter((f) => /\.(jpe?g|png)$/i.test(f)).sort();
+const RD = STYLE === "b" ? process.env.ILLO_REFS_B_DIR : process.env.ILLO_REFS_DIR, useRefs = RD && existsSync(RD);
+const OURS = join(CP, "lab", STYLE === "b" ? "illo-guide-b" : "illo-guide");   // the illustrations of ours Ben has kept, per style
+const gdir = useRefs ? RD : OURS;
+const all = existsSync(gdir) ? (await readdir(gdir)).filter((f) => /\.(jpe?g|png)$/i.test(f)).sort() : [];
+if (!all.length) console.log(`::warning::No style ${STYLE.toUpperCase()} references unlocked and none of ours kept yet: the style text alone guides the drawing.`);
 let sd = [...brief.date].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) >>> 0;
 const rnd = () => ((sd = (sd * 1103515245 + 12345) >>> 0) / 4294967296);
 // Ben's references (8, shuffled by date) plus the illustrations of ours he has kept (lab/illo-guide, up to 6): the
 // reference images can go in 14 at a time. As more of ours are kept they take over; then the references go.
-const ours = (await readdir(join(CP, "lab", "illo-guide"))).filter((f) => /\.(jpe?g|png)$/i.test(f)).sort();
+const ours = existsSync(OURS) ? (await readdir(OURS)).filter((f) => /\.(jpe?g|png)$/i.test(f)).sort() : [];
 const faces = all.filter((f) => f.startsWith("face-")), rest = all.filter((f) => !f.startsWith("face-"));
-const pick = useRefs ? [...rest].sort(() => rnd() - 0.5).slice(0, 5).concat(faces.slice(0, 3 + (sd % 3))) : all.slice(0, 4);
+const pick = useRefs ? [...rest].sort(() => rnd() - 0.5).slice(0, faces.length ? 5 : 8).concat(faces.slice(0, 3 + (sd % 3))) : all.slice(0, 4);
 const oursPick = useRefs ? [...ours].sort(() => rnd() - 0.5).slice(0, 6) : [];
 const files = pick.filter((f) => !f.startsWith("face-")).slice(0, 4);
 console.log(`Style guide from ${useRefs ? "Ben's references" : "our own illustrations"}: ${pick.join(", ")}`);
-const refImgs = await Promise.all([...pick.map((f) => join(gdir, f)), ...oursPick.map((f) => join(CP, "lab", "illo-guide", f))]
+const refImgs = await Promise.all([...pick.map((f) => join(gdir, f)), ...oursPick.map((f) => join(OURS, f))]
   .map((f) => sharp(f).resize(768, 768, { fit: "inside" }).jpeg({ quality: 85 }).toBuffer()));
 if (oursPick.length) console.log(`Plus ours: ${oursPick.join(", ")}`);
 const tiles = await Promise.all(files.map((f) => sharp(join(gdir, f)).resize(512, 512, { fit: "cover" }).toBuffer()));
 const guide = await sharp({ create: { width: 1024, height: 1024, channels: 3, background: "#ffffff" } })
   .composite(tiles.map((input, i) => ({ input, left: (i % 2) * 512, top: Math.floor(i / 2) * 512 }))).png().toBuffer();
 await mkdir(out, { recursive: true });
-if (!useRefs) await writeFile(join(out, "style-guide.png"), guide);   // Ben's references are never written to the repo
+if (!useRefs && files.length) await writeFile(join(out, "style-guide.png"), guide);   // Ben's references are never written to the repo
 
 // 2. the style description
-const style = await readFile(join(CP, "illo-style.md"), "utf8");
+const style = await readFile(join(CP, STYLE === "b" ? "illo-style-b.md" : "illo-style.md"), "utf8");
 
 // 3. the prompts, from Claude
 const palette = [...brief.palette.colours, ...(brief.always || [])], hl = brief.highlight || brief.pop;
@@ -72,8 +80,8 @@ The style, which every prompt must restate in its own words:
 ${style}
 
 Write ${COUNT} different scenes. Each: a subject anyone connects to the story in a second (people, the key object, the place),
-a DIFFERENT dramatic camera angle (very low looking up, very high looking down, fish-eye, a lone object in a big sky, a
-one-point interior, a cutaway), portrait format 1:1.41, the named headline zone kept as flat plain colour with no detail,
+${STYLE === "b" ? `an EXTREME forced-perspective camera, different each time: on the ground looking up past a giant shoe sole or foot, or from high above looking down past a giant reaching hand, or a giant fist or palm thrust at the lens. The nearest hand or foot fills at least a third of the image height (cropped by the edge if need be); the person it belongs to recedes to a small head far away, the limb stretching like rubber between them; the story's object is held, kicked, reached for, carried or stood on by that giant hand or foot. Never eye level, never a medium shot. Bold even black outline, flat saturated colour, speed lines and impact bursts, a white or single flat colour ground,` : `a DIFFERENT dramatic camera angle (very low looking up, very high looking down, fish-eye, a lone object in a big sky, a
+one-point interior, a cutaway),`} portrait format 1:1.41, the named headline zone kept as flat plain colour with no detail,
 the palette by hex, black ink line, and the highlight stated plainly in the prompt as: "The <element> is solid ${hl ? hl.name.toLowerCase() : ""} (${hl ? hl.hex : ""}), the only ${hl ? hl.name.toLowerCase() : ""} thing in the whole image; it is the focal point." If people appear: name a specific, diverse cast true to the story's place (skin tones, ages, builds, genders, dress and head coverings), each face individual and drawn with very few lines as the faces section of the style says (no generic pretty faces, no toothy smiles); and ask for correct
 anatomy: five fingers, natural knuckles, full-length thumb. No text, letters, logos or signatures in the image. Never
 name an artist. Start each prompt by saying it follows the attached style guide image (style only, not its subjects).`;
@@ -121,8 +129,8 @@ for (const [i, s] of scenes.entries()) {
   try {
     const buf = GEMINI ? await gemini(s.prompt) : await openai(s.prompt);
     await sharp(buf).png().toFile(join(out, name));
-    made.push({ file: name, ...s, model: OPENAI && !GEMINI ? "openai" : process.env.GEMINI_IMAGE_MODEL || "gemini-nano-banana-2.1", style: useRefs ? "refs" : "own" }); console.log(`Saved ${name}: ${s.angle} · ${s.headline}`);
+    made.push({ file: name, ...s, model: OPENAI && !GEMINI ? "openai" : process.env.GEMINI_IMAGE_MODEL || "gemini-nano-banana-2.1", style: useRefs ? "refs" : "own", illoStyle: STYLE }); console.log(`Saved ${name}: ${s.angle} · ${s.headline}`);
   } catch (e) { console.warn(`Scene ${i + 1} failed: ${e.message}`); made.push({ file: null, ...s, error: e.message }); }
 }
-await writeFile(join(out, "scamps.json"), JSON.stringify({ date: brief.date, palette, highlight: hl || null, scenes: made }, null, 2) + "\n");
+await writeFile(join(out, "scamps.json"), JSON.stringify({ date: brief.date, style: STYLE, palette, highlight: hl || null, scenes: made }, null, 2) + "\n");
 console.log(`${made.filter((m) => m.file).length} scamps for ${brief.date}`);

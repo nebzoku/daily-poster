@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "very high looking down, near-vertical view from a rooftop observation deck",
+      "headlineZone": "top",
+      "highlightElement": "a small telescope-shaped marker lamp on the tripod beside the figures",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly broken black contour lines, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking straight down on a round observatory rooftop terrace at night, tiled in concentric rings of thin-line paving. Three small figures seen from above and behind: an elderly South Asian woman in a shawl with a white bun, a young Black man with short locs and a tall build, and a stocky East Asian teenager in a beanie, all gathered around a brass tripod telescope pointing at the sky, faces barely visible, hands drawn with five fingers and full-length thumbs. Long hard-edged shadows stretch across the tiles. The top 25% of the image is plain flat deep teal #012525 with no detail. Palette only: #4CEBEB, #B6F2F1, #657575, #012525, black, white and their tints. Stepped bands of pale cyan glow near the horizon ring. The telescope's small lens cap is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "lone object in a huge empty sky, tiny spacecraft seen from far below",
+      "headlineZone": "bottom",
+      "highlightElement": "a tiny star-like marker light on the spacecraft",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, cel shading with one shadow tone, stepped-band glows, risograph feel with paper grain. A lone small Gaia-like spacecraft, a flat round sunshield disc with a boxy body and two angular antennae, drifts in the upper third of a vast dark sky, seen from a low angle as if from far below. Surrounding it, a huge field of deep #012525 space with stepped concentric bands of dark teal and #657575, a sweeping Milky Way ribbon drawn as banded pale cyan #B6F2F1 and #4CEBEB shapes with tiny hatched star dots and a few ink-outlined dust clouds. Big simple space against small precise detail. The bottom 28% of the image is plain flat solid #012525 with no line detail. Palette only: #4CEBEB, #B6F2F1, #657575, #012525, black, white and tints. The antenna tip light is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No people. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "fish-eye interior, one-point perspective down a long corridor of a data centre",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a single small indicator light on one server rack in the middle distance",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly broken black contour lines, one cel-shadow tone per surface, thin-line hatching on floor tiles, risograph print feel with paper grain. Slight fish-eye one-point perspective down a long observatory data hall lined with tall server racks, cable trays overhead, a round porthole window at the far end showing a black circle ringed with stepped bands of cyan, a dormant black hole drawn as a plain dark disc. Two small figures far down the aisle seen from behind: a middle-aged Latina woman with thick grey-streaked braid and glasses, and a tall older man with a Nigerian-style cap, both studying a wall screen of dots, hands correct with five fingers. Hard-edged pools of light on the floor. The top 20% and bottom 20% of the image are plain flat solid #012525 and #B6F2F1 respectively, no detail. Palette only: #4CEBEB, #B6F2F1, #657575, #012525, black, white and tints. The indicator light is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "very low worm's-eye looking up from a garden lawn",
+      "headlineZone": "top",
+      "highlightElement": "a small paper star lantern hanging from the branch",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, cel shading with one shadow tone, short hatched blades of grass, risograph print feel with paper grain. Very low worm's-eye view from the grass of a back garden at dusk, looking up past a family lying on a picnic blanket: a Pakistani grandfather with white beard and embroidered cap, a mother in a teal headscarf, and a small child with a round bob haircut, all in profile or from behind, faces small with dot eyes and single-line mouths, hands with five fingers and true thumbs. A wooden fence and a tall tree frame the edges. Above them a vast sky in stepped bands of cyan and deep teal fading to dark, with a pale Milky Way band and tiny stars. The top 30% is plain flat sky colour #012525 with no detail. Palette only: #4CEBEB, #B6F2F1, #657575, #012525, black, white and tints. A paper star lantern hung from the tree branch is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs"
+    }
+  ]
+}

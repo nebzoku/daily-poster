@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-03",
+  "style": "b",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye from the ground, looking up past a giant sneaker sole",
+      "headlineZone": "top",
+      "highlightElement": "a tiny star-shaped sticker on the telescope model held in the figure's far hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, even medium-weight black contour on every shape, a few fine fold lines, no hatching. Worm's-eye camera on the ground: an enormous chunky retro-runner sole with layered bands of colour, treads and laces fills the lower-left half of the frame, cropped by the edge, belonging to the person's own leg that rises through a clearly visible bent knee to a small hip and a far-away small torso and head. The person is a middle-aged Black woman astronomer with heavy-lidded sideways-glancing eyes, a real nose with a nostril, deadpan small lips, loose blown grey-streaked curls with little wobble ticks. She wears outfit: boxy oversized oxford shirt untucked and open at the collar with sleeves pushed up, knee-length faded denim shorts, slouched white socks, dark cap, metal watch, all in teal and deep green-black tones. Skin is the palest tint (#B6F2F1) on face, hands and legs, with exactly two arms and two legs, five fingers, full thumbs. Her one hand holds up a small model of a space telescope, with a sweeping dotted arc of tiny stars swirling around it like a spiral galaxy. Speed strokes and a small spiky impact burst by the heel. Ground is one flat deep #012525 colour with no horizon; top third is plain empty ground for the headline. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF. The tiny star sticker on the telescope model is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman in teal shirt and grey shorts",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "Right arm raised, palm up, with the floating microphone above it; left arm hangs down with a wristwatch. Right leg is kicked toward the viewer: the thigh comes out of the shorts, bends at the knee, and the shin with its white sock leads to the giant foreground sneaker sole. Left leg stands, with a sock and sneaker. Every limb traces back to her body, joints bend correctly, and the skin tone matches on her face, arms, hands and legs."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small glowing speck of a planet resting between the fingertips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, confident even black outline, fine knuckle and fold lines, no hatching. Bird's-eye camera from high above looking straight down: a gigantic soft hand with five sausage fingers, a clear full-length thumb and single knuckle lines fills the top half of the frame, cropped by the edge, reaching toward the lens. It is at the end of the person's own right arm, foreshortened and widening toward us through a clearly visible bent elbow; the left arm is drawn separately with its own hand, steadying a tote. Far below, small, is a young South Asian man stargazer lying on a flat #4CEBEB ground, head tiny, narrowed sideways eyes under heavy lids, a hooked nose with nostril, a sullen pout, blown black hair strands with motion ticks. Outfit: cropped boxy mohair cardigan buttoned to the neck in pale teal, small knotted neckerchief, high-rise barrel-leg wool trousers in dark #012525 with a slim belt and keys, glossy chunky loafers, round wire glasses. Skin is palest tint #B6F2F1 everywhere. Scatter small white stars and a few dark circular voids on the ground, hairline arcs around the hand. Hand pinches a tiny planet speck. Keep the bottom third plain flat #4CEBEB for the headline. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF. The tiny planet speck between the fingertips is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Floating young man with dark hair, neckerchief and bag",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "The arm on the viewer's left reaches out from his shoulder, bends at an elbow-like turn inside the big sleeve and ends in the giant foreground hand pinching the pink pill. This is deliberate exaggerated perspective, and the arm traces back to his body. The giant hand shows a thumb, a pinching index finger, an extended finger and curled fingers, which is plausibly five. His other hand holds the bag. Both legs and both loafers are present. His face and hands are the same pale tone."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "giant fist thrust at the lens from low angle",
+      "headlineZone": "top",
+      "highlightElement": "a small ring-shaped marker badge pinned on the black hole sphere",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, bold even black contour, fine knuckle lines, one flat shadow shape, no hatching. Low camera: an enormous fist, five fingers curled with a clearly visible full thumb and one line at each knuckle, is thrust at the lens and fills the bottom half of the frame, cropped by the edge, gripping a big matte black sphere, a dormant black hole, with a thin white ring of speed arcs and a spiky impact burst around it. The fist is at the end of the person's own foreshortened right arm, widening toward us through a clearly visible elbow; her left arm is drawn separately, her other hand raised with fingers spread. Far behind, small, is an older East Asian woman astronomer, shouting with a slightly parted mouth showing a hint of teeth, furrowed brow, crow's feet, narrowed sideways eyes with heavy lids, a snub nose with nostril, loose white hair strands blown back. Outfit: oversized fuzzy chunky roll-neck wool sweater with a raw curled hem and chest pocket, thin white collar, wide high-rise dark twill trousers cuffed above the ankle, suede moc lace-ups over bare ankles, translucent teal glasses. Skin is the palest tint #B6F2F1 on every part. Flat ground #657575 darkened toward #012525, no horizon, with a few small white stars; top third empty plain ground for the headline. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF. The small ring badge on the black sphere is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Elderly woman with white hair, glasses and a teal fuzzy sweater",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "Her left arm is raised and the hand shows five fingers. Her right arm comes forward out of the big sleeve to the giant foreground hand on the bowling ball, which shows four fingers plus a thumb, with the thumb on the correct side. Her left leg (on the viewer's right) has a cuffed trouser and a shoe. Her right leg and foot are plausibly hidden behind the foreground arm and the ball. Her face and both hands are the same pale cyan skin tone."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "high angle looking down past a giant open palm held out toward the lens",
+      "headlineZone": "left",
+      "highlightElement": "a tiny Earth-like dot floating above the palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, even black outline, simple knuckle lines, no hatching. High-angle camera looking down: a giant open palm with five soft sausage fingers and a full-length thumb fills the right half and bottom of the frame, cropped by the edge, held up toward the lens. It is at the end of the person's own arm, foreshortened and widening toward us through a clearly visible bent elbow; the other arm is drawn separately holding a paper coffee cup. Far away at the top right, small, a young Latino man with heavy-lidded narrowed eyes glancing sideways, a long nose with nostril, deadpan lips, tousled blown dark hair with wobble ticks, tilts back to look. Outfit: floor-grazing oversized brushed-wool overcoat worn open in dark #012525, light chunky sweater knotted over his shoulders, wide tonal trousers, low suede sneakers with gum soles, dark sunglasses pushed up. Skin is palest tint #B6F2F1 throughout. Above the palm a spiral of tiny white and #4CEBEB dots forms the Milky Way, with hairline arcs. Flat ground #657575, left third plain empty for the headline. Palette only #4CEBEB, #B6F2F1, #657575, #012525, #000000, #FFFFFF. The tiny Earth dot above the palm is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Young man with dark tousled hair, sunglasses on head, dark coat and white sweater draped over shoulders",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "His right arm (viewer's left) holds a coffee cup. His left arm (viewer's right) reaches toward the viewer in exaggerated perspective and ends in the giant palm-up hand holding the galaxy. That hand has five fingers, with the thumb correctly on the viewer's right. Both legs end in sneakers. His face and both hands are the same pale cyan skin tone."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

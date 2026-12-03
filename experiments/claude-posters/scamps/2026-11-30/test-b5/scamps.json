@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "style": "b",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "worm's-eye view from the ground looking up past a giant hiking-boot sole",
+      "headlineZone": "top",
+      "highlightElement": "one small earthworm wriggling out of the soil beside the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration, extreme forced perspective, confident even black contour, flat saturated colour, no gradients, one flat black shadow shape. Camera lies on the ground looking up. An older Black woman naturalist with grey cropped hair strides over a mossy flat stone on a hill; her raised right boot sole is ENORMOUS, filling nearly half the frame, cropped by the bottom edge, lug tread drawn in layered bands of #25163B and #736F7C. Her leg runs through a clearly bent knee to a small hip, tiny torso and a small distant head far up, three-quarter profile: heavy half-closed upper lids, sideways glance, a real long nose with nostril, small deadpan lips, crow's feet, loose blown grey strands with wobble ticks. Outfit: boxy sherpa-pile zip fleece in #E9DFFE zipped to the funnel collar, light straight work trousers cropped above the boots showing ankles and white socks, tortoiseshell sunglasses held at her face, her other arm separately swinging with its own five-finger hand. One natural brown skin tone everywhere. Flat stone in #736F7C, a few worm-cast crumbs, speed arcs and a small spiky impact burst where the other foot lands. Ground flat #8D2EEE violet, no horizon. The earthworm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Top area plain flat colour, empty. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Older woman with grey hair, sunglasses, white fleece jacket, grey trousers",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "Right arm raised, hand lowering sunglasses; left arm swinging down at her side; front leg raised with knee bent and giant boot sole toward the viewer; back leg planted with a boot. Skin tone matches across face, hands and ankles."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "high-angle bird's-eye view looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a tiny measuring peg with a small flag stuck beside the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, playful editorial figure illustration with extreme forced perspective, even black outline, flat saturated colour, no gradients, one flat shadow, hairline speed strokes. Camera high above looking straight down. A young South Asian man crouches far below as a small head and shoulders, tilted, in three-quarter view: heavy upper eyelids, narrowed squinting eyes, a hooked nose with nostril, small pouting lips, messy black hair in loose strands with wobble ticks. His right arm stretches toward the lens, foreshortened, widening through one clearly visible bent elbow into a GIANT palm and five sausage fingers with knuckle lines and a full-length thumb, pressing flat on a big weathered stone, filling over a third of the frame. His other arm is drawn separately, holding a small notebook in its own hand. Outfit: washed unstructured chore jacket in #736F7C over an open work shirt in #E9DFFE with lighter lining at the cuffs, faded patched canvas work pants with deep cuffs, leather lace-up work boots with light laces, a plain ring. One natural medium-brown skin tone everywhere. Stone in #736F7C with black crack lines, small worm casts in #8D2EEE. Ground flat #25163B, no horizon. The measuring peg flag is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Bottom area plain flat colour, empty. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Crouching man in grey jacket",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "His right arm reaches toward the viewer in exaggerated perspective and bends at the elbow near the top left. The giant hand has five fingers (pinky, ring finger with a band, middle, index and thumb), and the thumb is on the correct side for a right hand resting palm down. His left hand holds a notepad. He kneels on one leg, and both knees and both brown shoes are visible. The giant hand matches the skin tone of his face and other hand."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "giant open palm thrust at the lens from low and close, head tiny far behind",
+      "headlineZone": "bottom",
+      "highlightElement": "one small sprouting seedling leaf growing from the soil on the palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration, extreme forced perspective, confident even black contour, flat saturated colour, no gradients, one flat shadow where fingers tuck behind. Camera is low and close, an enormous open palm thrust straight at the lens filling over half the frame, cropped by the edges. The arm of an elderly white man with a white beard runs back through one clearly visible foreshortened elbow and a small shoulder to a tiny head far behind: furrowed brow, heavy half-closed lids, eyes narrowed and glancing sideways at the palm, a long snub-ended nose with nostril, small dry lips, cheek lines, loose blown white hair strands with wobble ticks. Five sausage fingers with knuckle lines, full-length thumb. His other arm is drawn separately, tucked at his side holding a paper coffee cup in its own hand. Outfit: camel brushed-wool overcoat in #736F7C worn open over a chunky knit cardigan in #E9DFFE, checked collared shirt with collar out, mid-wash straight jeans cropped at the ankle with leather belt, penny loafers with white crew socks, dark #25163B cap worn straight. One natural pale skin tone everywhere. On the palm sits a crumbly mound of dark soil in #25163B with two pale worms in #E9DFFE and a small grey pebble, speed arcs and tiny dust bursts. Ground flat #8D2EEE, no horizon. The seedling leaf is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Bottom area plain flat colour, empty. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Old bearded man in cap and brown coat",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "His right arm reaches toward the viewer, foreshortened into the giant foreground hand. The palm faces up, with the thumb on the correct side and 4 fingers, so 5 digits in total. His left hand holds a coffee cup. One leg and loafer are visible. The other leg is plausibly hidden behind the coat and the outstretched arm. His skin tone is the same on his face and both hands."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

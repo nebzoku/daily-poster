@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-26",
+  "style": "b",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "One Hand, Two Wheels",
+      "angle": "high angle looking down past a giant reaching hand, foreshortened arm with a visible elbow",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball held between the giant fingertips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, drawn from high above looking straight down. A giant open right hand of a young Pakistani man fills the lower half of the frame, reaching at the lens, cropped by the bottom edge: huge soft sausage fingers with one knuckle line each, a full-length thumb, five fingers, palm in the light peach #FFDCD1. His arm foreshortens back through a clearly visible bent elbow to a tiny shoulder and a small head far away, riding as pillion on a small orange #F1592A motorbike seen from above on a flat white ground. His other arm is separate, gripping the rider's waist. Face in three-quarter: heavy upper eyelids, narrowed eyes glancing up, a hooked nose with nostril, small pursed lips, loose blown black hair strands with wobble ticks. Outfit: oversized drop-shoulder dark brown #3A1004 brushed-wool overcoat flapping open over a pale tee, wide pleated cuffed grey-brown #7D6E69 trousers, chunky retro runners with slouched white socks. Rider is a small figure in a boxy corduroy jacket and cream beanie. Sweeping hairline speed strokes trail the bike, a small spiky burst at the fingertips. Flat saturated colour, bold even black outline, no gradients. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Top quarter is plain flat white with no detail. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, black, white. No text, letters or logos. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Dark-haired man in brown jacket (passenger, foreground giant hand)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "Right arm reaches toward viewer, foreshortened into the giant palm-out hand: five fingers, thumb on the correct side, same skin tone as his face. Left arm crosses his chest, and that hand grips at chest level. Two grey-trousered legs with two sneakers on the footrests."
+          },
+          {
+            "who": "Rider in cream cap and orange sweater (front)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "One gloved hand is visible on the handlebar. The other arm and hand are hidden behind his body, and his legs and feet are hidden by the passenger and the vehicle, which is fine."
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Ball Never Landed",
+      "angle": "worm's-eye view from the ground looking up past a giant sneaker sole of a running fielder",
+      "headlineZone": "top",
+      "highlightElement": "the small cricket ball high in the sky above the tiny head",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera almost on the ground looking up. A giant chunky white leather sneaker sole, with layered bands of tread and a tiny dark sock above it, fills the bottom half of the frame, cropped by the edge. The leg runs through a clearly visible bent knee and a long gentle curve up to a tiny hip and a small distant torso of an older Pakistani boundary-rope fielder with a grey moustache, crow's feet, furrowed brow, heavy-lidded sideways-glancing eyes, a snub nose with nostril, mouth slightly parted with hint of teeth, loose blown grey hair strands and a few wobble ticks. His other leg is separate, trailing behind in a stride. Outfit: oversized sand-coloured trench coat flapping open over a pale hooded sweater, wide cropped dark #3A1004 trousers cuffed once, soft orange #F1592A cap. Both arms are separate and flung up, with five-finger simple hands. Flat plain #7D6E69 ground with no horizon, a short strip of cricket boundary rope as a prop, hairline speed arcs around the leg and a small spiky burst at the heel. Skin in peach #FFDCD1 everywhere. Flat saturated colour, bold even black outline, no gradients. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Top third is plain flat colour with no detail. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, black, white. No text, letters or logos. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Old man in orange cap and trench coat",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "Both arms raised, with five fingers on each hand. The giant foreground leg (trouser, bare shin, sock, white sneaker) connects to the hip. The back leg bends at the knee and ends in the second white sneaker. The skin on the face, hands and shin is the same tone."
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Caught Between Road and Rope",
+      "angle": "giant fist thrust at the lens, foreshortened arm with clear elbow, low three-quarter angle",
+      "headlineZone": "bottom",
+      "highlightElement": "the cricket ball peeking out of the giant fist",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective. A giant raised fist of a young Pakistani woman passenger on a motorbike is thrust straight at the lens, filling the upper half of the frame and cropped by the edge: huge soft sausage fingers with one knuckle line each, a full-length thumb wrapped over, five fingers, peach #FFDCD1 skin. Her arm widens toward us through a clearly visible bent elbow back to a small head and shoulders far away, riding pillion behind a tiny rider on a small dark motorbike with orange #F1592A mudguard. Her other arm is separate, holding the rider's shoulder. Face in profile: heavy upper lids, narrowed delighted-yet-deadpan eyes, a long straight nose with nostril, small pout, loose black hair strands blown from under a loose pale scarf, wobble ticks by her head. Outfit: oversized boxy quilted chore jacket over a long tunic, wide cropped #7D6E69 trousers with deep cuffs, chunky moc-toe crepe-sole shoes with white socks. Sweeping hairline speed strokes, a short strip of rope boundary and a spiky burst by the fist. Flat single colour #3A1004 ground, no horizon. Flat saturated colour, bold even black outline, no gradients. The cricket ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Bottom third is plain flat colour with no detail. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, black, white. No text, letters or logos. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman in headscarf and plaid jacket (rider, rear)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "Left arm wraps around the child, and its hand rests on the child's chest. The right arm is the giant foreground arm. It comes from her right shoulder and rises to a clenched fist showing four curled fingers and a thumb. Its skin tone matches her face. The far leg is hidden by the bike. The near leg in grey trousers has a brown shoe on the footpeg."
+          },
+          {
+            "who": "Child in front (holding handlebars)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "notes": "The visible arm reaches the handlebar, and the other is hidden by the woman and the bike. The near leg in jeans ends in a white shoe, and the far leg is hidden behind the bike. Skin tone matches."
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

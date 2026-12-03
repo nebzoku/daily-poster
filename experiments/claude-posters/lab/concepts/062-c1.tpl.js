@@ -36,7 +36,7 @@ window.POSTER = async () => {
     // Ben, 3 Dec: PASSIVE doesn't have to run margin to margin; every line ranges left at ONE tracking so the spacing
     // matches across the whole phrase, with the same by-eye kerns wherever a diagonal or an open A leaves extra space
     // (C.kerns per word); the minimum gap opens only as far as the ink needs
-    for (const mg of [C.minGap ?? 18, 22, 26]) {
+    for (const mg of [C.minGap ?? 18]) {
       const o2 = { ...HS.o, size: HS.size, gap: C.track, minGap: mg };
       Ls = words.map((wd) => setOptical(wd, { ...o2, kern: C.kerns?.[wd] || {} }));
       const bad = Ls.filter((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, 'screen', { wear: HS.ink.wear, spread: Math.min(0.9, HS.ink.spread * 1.25), seed: sd })))).map((t) => t.text);

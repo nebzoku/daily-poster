@@ -1,7 +1,7 @@
 // No. 062 · Concept 3 · "Quiet / black / holes / loudly / found" · Apfel Grotezk, sentence case, in the plain band the scamp left
 // (stretch-sides). Illustrated: scamp-03 from the illustration machine (Nano Banana, Ben's references + our kept set).
 // Scene: slight fish-eye from very high looking down on a rooftop observatory with people seen from behind.
-// Finish and paper: letterpress on smooth. Colourways: A as drawn, B vivid and mid swapped, C vivid and pale swapped.
+// Finish and paper: riso on uncoated. Colourways: A as drawn, B vivid and mid swapped, C vivid and pale swapped.
 // The illustrated concept's template (copy to concepts/<issue>-cN.tpl.js). Scamp → poster: an image from the illustration machine (Nano Banana, styled on Ben's references) printed as a Daily
 // Poster. Every pixel is snapped to the day's palette, its tints and shades, black, white and the highlight, and each
 // colour printed as a plate (printAll) like the rest of the toolkit; the headline goes in the plain band the scamp left
@@ -107,7 +107,16 @@ window.POSTER = async () => {
   //   block (default): pinInterlock top / bottom / split; column-left, column-right: a stacked block in one half, from
   //   the top margin; middle: one block centred in a band across the middle; stretch: one word per line from the top
   //   margin to the bottom margin (Round 46), C.sides alternating L/R or all C. The scamp left plain ground there.
-  const LAY = C.layout || 'block', colW = COL * 4 - 24;
+  const LAY = C.layout || 'block';
+  // column layouts: the plain panel's width is measured on the drawing (the run of flat columns from that edge, over
+  // the top half where the headline goes), so the type stays inside it (Ben, 3 Dec: Born Into Warm Water ran out of it)
+  const colW = !LAY.startsWith('column') ? COL * 4 - 24 : (() => {
+    const id = g.getImageData(0, 0, W * K, H * K).data, WK = W * K, right = LAY === 'column-right';
+    const flatCol = (x) => { const xs = Math.round(x * K); const c0 = [id[(Math.round(H * 0.3 * K) * WK + xs) * 4], id[(Math.round(H * 0.3 * K) * WK + xs) * 4 + 1], id[(Math.round(H * 0.3 * K) * WK + xs) * 4 + 2]]; let n = 0, t = 0;
+      for (let y = Math.round(M * K); y < H * 0.55 * K; y += 6) { const q = (y * WK + xs) * 4; t++; if (Math.abs(id[q] - c0[0]) + Math.abs(id[q + 1] - c0[1]) + Math.abs(id[q + 2] - c0[2]) < 24) n++; } return n / t > 0.95; };
+    let w = 0; for (let x = right ? W - M - 2 : M + 2; right ? x > W / 4 : x < W * 0.75; x += right ? -4 : 4) { if (!flatCol(x)) break; w += 4; }
+    return Math.max(COL * 2.2, Math.min(COL * 5, w - 32));
+  })();
   // middle: find the scamp's own plain band first (the longest run of flat rows between 20% and 80% down)
   const band = LAY !== 'middle' ? null : (() => {
     const id = g.getImageData(0, 0, W * K, H * K).data, WK = W * K, flat = [];
@@ -121,7 +130,7 @@ window.POSTER = async () => {
   const smallH = 28 + 16 * 0.9 * 3 + 12;   // the gap and the small type under the headline
   if (band) {   // shrink the headline until it and its small type fit the band with 32 px clear above and below
     const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
-    let mw = W - 2 * M; for (let i = 0; i < 6 && blockH(HS) + smallH > band[1] - band[0] - 64; i++) { mw *= 0.88; HS = hsFor(mw); }
+    let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - 112; i++) { mw *= 0.88; HS = hsFor(mw); }
   }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
@@ -178,6 +187,14 @@ window.POSTER = async () => {
   const first = bands[0], top = first.isTop;
   const fb = top ? Math.max(...blocks[0].map((r) => r.y + r.h)) + 28 : Math.min(...blocks[0].map((r) => r.y)) - 28;
   const sm = canvas();
+  // is the bottom of the sheet plain (one colour across, at least 1.2 rows up from the bottom margin, clear of the headline)?
+  const bottomFree = LAY !== 'block' && LAY !== 'stretch' && (() => {
+    const id = g.getImageData(0, 0, W * K, H * K).data, WK = W * K;
+    const flatRow = (y) => { const r0 = Math.round(y * K) * WK, c0 = [id[(r0 + (WK >> 1)) * 4], id[(r0 + (WK >> 1)) * 4 + 1], id[(r0 + (WK >> 1)) * 4 + 2]]; let n = 0, t = 0;
+      for (let x = 0; x < WK; x += 8) { const q = (r0 + x) * 4; t++; if (Math.abs(id[q] - c0[0]) + Math.abs(id[q + 1] - c0[1]) + Math.abs(id[q + 2] - c0[2]) < 24) n++; } return n / t > 0.97; };
+    let y = H - 4; while (y > H / 2 && flatRow(y)) y -= 4;
+    return H - y > ROW * 1.2 && Math.max(...R.map((r) => r.y + r.h)) < y - 24;
+  })();
   const subLines = balance(C.subline, { ...t, minW: COL * 1.8, maxW: COL * 4, lines: [C.furniture.length, C.furniture.length], strict: true }).lines;
   if (LAY === 'stretch') {
     // in the gaps beside the short words (as on 060 4B): furniture beside a line on the left, the subline beside one on
@@ -189,6 +206,12 @@ window.POSTER = async () => {
     const fBox = spot(mw(C.furniture), 'L'), sBox = spot(sub2.w, 'R');
     if (fBox) block(sm.g, C.furniture, M, fBox.y, { ...t, anchor: 'top' });
     if (sBox) block(sm.g, sub2.lines, W - M, sBox.y, { ...t, align: 'right', anchor: 'top' });
+  } else if (bottomFree) {
+    // Ben, 3 Dec: the bottom of these drawings is often empty and can hold the small type: furniture bottom left, subline
+    // bottom right, last baselines on the bottom margin
+    const sub2 = balance(C.subline, { ...t, minW: COL * 1.8, maxW: COL * 3.2, lines: [C.furniture.length, C.furniture.length], strict: true });
+    block(sm.g, C.furniture, M, H - M, { ...t, anchor: 'bottom' });
+    block(sm.g, sub2.lines, W - M, H - M, { ...t, align: 'right', anchor: 'bottom' });
   } else if (LAY.startsWith('column')) {
     // under the column's block, ranged with it: furniture then the subline, one block, a gap of a half row between
     const x0 = LAY === 'column-left' ? M : W - M, al = LAY === 'column-left' ? 'left' : 'right';
@@ -237,13 +260,15 @@ window.POSTER = async () => {
     g.putImageData(id3, 0, 0);
     const hd = head.g.getImageData(0, 0, WK, HK).data, gd = g.getImageData(0, 0, WK, HK).data, tl = L(typeCol);
     const lumPx = (q) => { const f = (v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(gd[q]) + 0.7152 * f(gd[q + 1]) + 0.0722 * f(gd[q + 2]); };
+    let dim = false;
     for (const r of R) {
       let low = 0, n = 0;
       for (let y = Math.round(r.y * K); y < (r.y + r.h) * K; y += 2) for (let x = Math.round(r.x * K); x < (r.x + r.w) * K; x += 2) { const q = (y * WK + x) * 4; if (hd[q + 3] < 128) continue; n++; const [a, b] = [tl, lumPx(q)].sort((u, v) => v - u); if ((a + 0.05) / (b + 0.05) < 3) low++; }
       if (!n || low / n < (C.legible ?? 0.15)) continue;
-      const gx0 = M + Math.floor((r.x - 16 - M) / COL2) * COL2, gx1 = M + Math.ceil((r.x + r.w + 16 - M) / COL2) * COL2, gy0 = M + Math.floor((r.y - 16 - M) / ROW2) * ROW2, gy1 = M + Math.ceil((r.y + r.h + 16 - M) / ROW2) * ROW2;
-      g.save(); g.globalAlpha = 0.2; g.fillStyle = tl > 0.4 ? '#000000' : '#FFFFFF'; g.fillRect(Math.max(0, gx0), Math.max(0, gy0), Math.min(W, gx1) - Math.max(0, gx0), Math.min(H, gy1) - Math.max(0, gy0)); g.restore();
+      dim = true; break;
     }
+    // Ben, 3 Dec: the whole illustration, not squares: 20% darker (lighter under dark type) whenever a word doesn't read
+    if (dim) { g.save(); g.globalAlpha = 0.2; g.fillStyle = tl > 0.4 ? '#000000' : '#FFFFFF'; g.fillRect(0, 0, W, H); g.restore(); }
   }
   draw(g, tint(sm, typeCol));
   snap('step-shadow-1', out);

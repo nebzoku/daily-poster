@@ -36,12 +36,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   keep A's own dramatic cameras. Style B stays paused.
 - **Line breaks on illustrated posters** (Ben): never a one-word last line (bring the penultimate word down) and never a
   line ending on a little word (of, the, a, into ...): "A trillion / glimpses / of home". `illo_concept.py` tidies them.
-- **Legibility** (Ben): where a headline word sits on drawing it doesn't contrast with (holes over the black hole), the
-  drawing behind just that word is darkened 20% (lightened under dark type) in a rectangle on the doubled grid; where the
+- **Legibility** (Ben, revised the same day): where a headline word sits on drawing it doesn't contrast with (holes
+  over the black hole), the WHOLE illustration is darkened 20% (lightened under dark type), not squares behind words; where the
   drawing behind any type is speckled (The Long Wait Ends), the specks are smoothed and snapped back to the palette.
   `illo-scamp.tpl.js` does both automatically (thresholds `C.legible`, `C.noise`).
 - A purposeful panel squared to the layout is fine (The Dark Between the Stars, Born Into Warm Water); never a
-  decorative frame.
+  decorative frame. Type in a column stays inside the drawing's plain panel (measured on the scamp); never a lone word
+  on either line of a two-line headline.
+- Small type keeps at least 56 px clear of an image box in the middle band (Forty Years Then One Calf touched).
+- An empty bottom is space to use (Ben): when the bottom of a drawing is plain, the furniture and subline go there on the
+  bottom margin; a large poster number is another option to try.
 
 ### Round 55 (3 Dec 2026): illustrations composed for every headline arrangement; copy clear of the drawing
 - **Not only top and bottom** (Ben: "quite limiting that we only ever have copy at the top or bottom"). The machine picks

@@ -255,8 +255,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "screen",
-   "stock": "rough",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -313,8 +313,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "screen",
-   "stock": "rough",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#4CEBEB": "#657575",
     "#35ADAD": "#485454",
@@ -382,8 +382,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "screen",
-   "stock": "rough",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#4CEBEB": "#B6F2F1",
     "#35ADAD": "#85B2B1",
@@ -460,8 +460,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "letterpress",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -525,8 +525,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "letterpress",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#4CEBEB": "#657575",
     "#35ADAD": "#485454",
@@ -601,8 +601,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "letterpress",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#4CEBEB": "#B6F2F1",
     "#35ADAD": "#85B2B1",
@@ -673,8 +673,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -732,8 +732,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#4CEBEB": "#657575",
     "#35ADAD": "#485454",
@@ -802,8 +802,8 @@
     "(The Guardian)"
    ],
    "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-   "finish": "stamp",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#4CEBEB": "#B6F2F1",
     "#35ADAD": "#85B2B1",
@@ -826,8 +826,8 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "Born",
-    "into warm water"
+    "Born into",
+    "warm water"
    ],
    "sides": [
     "C",
@@ -873,7 +873,7 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "inked-deboss",
+   "finish": "riso",
    "stock": "uncoated",
    "remap": {}
   },
@@ -884,8 +884,8 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "Born",
-    "into warm water"
+    "Born into",
+    "warm water"
    ],
    "sides": [
     "C",
@@ -931,7 +931,7 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "inked-deboss",
+   "finish": "riso",
    "stock": "uncoated",
    "remap": {
     "#F43BEC": "#796E77",
@@ -953,8 +953,8 @@
    "text_font": "Fragment Mono",
    "caps": false,
    "lines": [
-    "Born",
-    "into warm water"
+    "Born into",
+    "warm water"
    ],
    "sides": [
     "C",
@@ -1000,7 +1000,7 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "inked-deboss",
+   "finish": "riso",
    "stock": "uncoated",
    "remap": {
     "#F43BEC": "#FCD7F8",
@@ -1072,7 +1072,7 @@
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
    "finish": "riso",
-   "stock": "rough",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -1130,7 +1130,7 @@
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
    "finish": "riso",
-   "stock": "rough",
+   "stock": "uncoated",
    "remap": {
     "#F43BEC": "#796E77",
     "#B329AD": "#574F56",
@@ -1199,7 +1199,7 @@
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
    "finish": "riso",
-   "stock": "rough",
+   "stock": "uncoated",
    "remap": {
     "#F43BEC": "#FCD7F8",
     "#B329AD": "#B99EB6",
@@ -1269,8 +1269,8 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "screen",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -1327,8 +1327,8 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "screen",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#F43BEC": "#796E77",
     "#B329AD": "#574F56",
@@ -1396,8 +1396,8 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "screen",
-   "stock": "smooth",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#F43BEC": "#FCD7F8",
     "#B329AD": "#B99EB6",
@@ -1472,8 +1472,8 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "letterpress",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {}
   },
   "b": {
@@ -1535,8 +1535,8 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "letterpress",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#F43BEC": "#796E77",
     "#B329AD": "#574F56",
@@ -1609,8 +1609,8 @@
     "(BBC News)"
    ],
    "subline": "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
-   "finish": "letterpress",
-   "stock": "newsprint",
+   "finish": "riso",
+   "stock": "uncoated",
    "remap": {
     "#F43BEC": "#FCD7F8",
     "#B329AD": "#B99EB6",

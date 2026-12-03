@@ -65,10 +65,17 @@ def tidy(ls):
     for _ in range(6):
         changed = False
         for i in range(len(ls) - 1):
-            if len(ls[i]) > 1 and ls[i][-1].lower() in SMALL: ls[i + 1].insert(0, ls[i].pop()); changed = True
+            if len(ls[i]) > 2 and ls[i][-1].lower() in SMALL: ls[i + 1].insert(0, ls[i].pop()); changed = True   # never leaves a one-word line
         if len(ls) > 1 and len(ls[-1]) == 1 and len(ls[-2]) > 1: ls[-1].insert(0, ls[-2].pop()); changed = True
         if not changed: break
-    return [' '.join(l) for l in ls if l]
+    ls = [l for l in ls if l]
+    if len(ls) == 2 and min(len(l) for l in ls) == 1:   # a lone word on either line: re-split, no one-word lines, prefer not ending on a little word
+        ws = ls[0] + ls[1]
+        opts = [i for i in range(2, len(ws) - 1)]
+        if opts:
+            i = min(opts, key=lambda i: ((ws[i - 1].lower() in SMALL) * 10 + abs(len(' '.join(ws[:i])) - len(' '.join(ws[i:])))))
+            ls = [ws[:i], ws[i:]]
+    return [' '.join(l) for l in ls]
 if layout != 'stretch': lines = tidy(lines)
 if layout != 'block': split = len(lines)
 dt = datetime.date.fromisoformat(d)

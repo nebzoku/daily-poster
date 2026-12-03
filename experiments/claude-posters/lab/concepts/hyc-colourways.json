@@ -1,0 +1,2420 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-01.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-01.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-01.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-02.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Where no",
+    "road reaches"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-02.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Where no",
+    "road reaches"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-02.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Where no",
+    "road reaches"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-03.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Dinner",
+    "arrives",
+    "by",
+    "parachute"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-03.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Dinner",
+    "arrives",
+    "by",
+    "parachute"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-03.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Dinner",
+    "arrives",
+    "by",
+    "parachute"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c4": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-04.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 0,
+   "layout": "block",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-04.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 0,
+   "layout": "block",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F33446": "#7D6D6C",
+    "#B32331": "#5A4E4D",
+    "#D62D3D": "#6D5F5E",
+    "#F79A9E": "#B2ABAB",
+    "#FACDCF": "#D7D4D4",
+    "#7D6D6C": "#F33446",
+    "#5A4E4D": "#B32331",
+    "#6D5F5E": "#D62D3D",
+    "#B2ABAB": "#F79A9E",
+    "#D7D4D4": "#FACDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-27/hyb-a/scamp-04.png",
+   "font": "Alfa Slab One",
+   "weight": 400,
+   "text_font": "Sora",
+   "caps": false,
+   "lines": [
+    "Turkeys fall",
+    "from Alaskan skies"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 0,
+   "layout": "block",
+   "cols": [
+    "#F33446",
+    "#B32331",
+    "#D62D3D",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFDBD9",
+    "#BCA19F",
+    "#E1C1BF",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#7D6D6C",
+    "#5A4E4D",
+    "#6D5F5E",
+    "#B2ABAB",
+    "#D7D4D4",
+    "#3A0E0F",
+    "#280708",
+    "#320B0C",
+    "#9B9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 056)",
+    "(Friday 27 November)",
+    "(BBC News)"
+   ],
+   "subline": "Alaska's volunteer flying team drops Thanksgiving turkeys from small planes to residents of remote, off-grid communities.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F33446": "#FFDBD9",
+    "#B32331": "#BCA19F",
+    "#D62D3D": "#E1C1BF",
+    "#F79A9E": "#FFE7E5",
+    "#FACDCF": "#FFF1F1",
+    "#FFDBD9": "#F33446",
+    "#BCA19F": "#B32331",
+    "#E1C1BF": "#D62D3D",
+    "#FFE7E5": "#F79A9E",
+    "#FFF1F1": "#FACDCF"
+   }
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-01.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "Back from",
+    "functional extinction"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-01.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "Back from",
+    "functional extinction"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-01.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "Back from",
+    "functional extinction"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  }
+ },
+ "c6": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-02.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "The forest",
+    "remembers",
+    "its giant"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-02.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "The forest",
+    "remembers",
+    "its giant"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-02.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "The forest",
+    "remembers",
+    "its giant"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 3,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  }
+ },
+ "c7": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-03.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "A",
+    "century",
+    "after",
+    "the",
+    "blight"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-03.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "A",
+    "century",
+    "after",
+    "the",
+    "blight"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-03.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "A",
+    "century",
+    "after",
+    "the",
+    "blight"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R",
+    "L"
+   ],
+   "split": 5,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "screen",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  }
+ },
+ "c8": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-04.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "The forest",
+    "remembers its giant"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-04.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "The forest",
+    "remembers its giant"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-25/hyb-a/scamp-04.png",
+   "font": "Gloock",
+   "weight": 400,
+   "text_font": "Schibsted Grotesk",
+   "caps": false,
+   "lines": [
+    "The forest",
+    "remembers its giant"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 054)",
+    "(Wednesday 25 November)",
+    "(The Guardian)"
+   ],
+   "subline": "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  }
+ },
+ "c9": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-01.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Worms moved",
+    "the earth"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-01.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Worms moved",
+    "the earth"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#8D2EEE": "#736F7C",
+    "#661FAF": "#535059",
+    "#7B27D2": "#64616C",
+    "#B999F3": "#ADACB1",
+    "#DBCDF8": "#D5D5D7",
+    "#736F7C": "#8D2EEE",
+    "#535059": "#661FAF",
+    "#64616C": "#7B27D2",
+    "#ADACB1": "#B999F3",
+    "#D5D5D7": "#DBCDF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-01.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Worms moved",
+    "the earth"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "column-left",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "remap": {
+    "#8D2EEE": "#E9DFFE",
+    "#661FAF": "#ABA4BB",
+    "#7B27D2": "#CDC4E0",
+    "#B999F3": "#F0E9FE",
+    "#DBCDF8": "#F7F3FF",
+    "#E9DFFE": "#8D2EEE",
+    "#ABA4BB": "#661FAF",
+    "#CDC4E0": "#7B27D2",
+    "#F0E9FE": "#B999F3",
+    "#F7F3FF": "#DBCDF8"
+   }
+  }
+ },
+ "c10": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-02.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "A slow proof",
+    "in stone"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-02.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "A slow proof",
+    "in stone"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#8D2EEE": "#736F7C",
+    "#661FAF": "#535059",
+    "#7B27D2": "#64616C",
+    "#B999F3": "#ADACB1",
+    "#DBCDF8": "#D5D5D7",
+    "#736F7C": "#8D2EEE",
+    "#535059": "#661FAF",
+    "#64616C": "#7B27D2",
+    "#ADACB1": "#B999F3",
+    "#D5D5D7": "#DBCDF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-02.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "A slow proof",
+    "in stone"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#8D2EEE": "#E9DFFE",
+    "#661FAF": "#ABA4BB",
+    "#7B27D2": "#CDC4E0",
+    "#B999F3": "#F0E9FE",
+    "#DBCDF8": "#F7F3FF",
+    "#E9DFFE": "#8D2EEE",
+    "#ABA4BB": "#661FAF",
+    "#CDC4E0": "#7B27D2",
+    "#F0E9FE": "#B999F3",
+    "#F7F3FF": "#DBCDF8"
+   }
+  }
+ },
+ "c11": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-03.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Patience",
+    "beneath",
+    "our",
+    "feet"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-03.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Patience",
+    "beneath",
+    "our",
+    "feet"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "remap": {
+    "#8D2EEE": "#736F7C",
+    "#661FAF": "#535059",
+    "#7B27D2": "#64616C",
+    "#B999F3": "#ADACB1",
+    "#DBCDF8": "#D5D5D7",
+    "#736F7C": "#8D2EEE",
+    "#535059": "#661FAF",
+    "#64616C": "#7B27D2",
+    "#ADACB1": "#B999F3",
+    "#D5D5D7": "#DBCDF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-03.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Patience",
+    "beneath",
+    "our",
+    "feet"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "maxW": 524,
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "remap": {
+    "#8D2EEE": "#E9DFFE",
+    "#661FAF": "#ABA4BB",
+    "#7B27D2": "#CDC4E0",
+    "#B999F3": "#F0E9FE",
+    "#DBCDF8": "#F7F3FF",
+    "#E9DFFE": "#8D2EEE",
+    "#ABA4BB": "#661FAF",
+    "#CDC4E0": "#7B27D2",
+    "#F0E9FE": "#B999F3",
+    "#F7F3FF": "#DBCDF8"
+   }
+  }
+ },
+ "c12": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-04.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Worms moved",
+    "the earth"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-04.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Worms moved",
+    "the earth"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#8D2EEE": "#736F7C",
+    "#661FAF": "#535059",
+    "#7B27D2": "#64616C",
+    "#B999F3": "#ADACB1",
+    "#DBCDF8": "#D5D5D7",
+    "#736F7C": "#8D2EEE",
+    "#535059": "#661FAF",
+    "#64616C": "#7B27D2",
+    "#ADACB1": "#B999F3",
+    "#D5D5D7": "#DBCDF8"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-11-30/hyb-a/scamp-04.png",
+   "font": "Familjen Grotesk",
+   "weight": 400,
+   "text_font": "Newsreader",
+   "caps": false,
+   "lines": [
+    "Worms moved",
+    "the earth"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#8D2EEE",
+    "#661FAF",
+    "#7B27D2",
+    "#B999F3",
+    "#DBCDF8",
+    "#E9DFFE",
+    "#ABA4BB",
+    "#CDC4E0",
+    "#F0E9FE",
+    "#F7F3FF",
+    "#736F7C",
+    "#535059",
+    "#64616C",
+    "#ADACB1",
+    "#D5D5D7",
+    "#25163B",
+    "#180D29",
+    "#1F1233",
+    "#98969C",
+    "#CDCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#B5E643"
+   ],
+   "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#8D2EEE": "#E9DFFE",
+    "#661FAF": "#ABA4BB",
+    "#7B27D2": "#CDC4E0",
+    "#B999F3": "#F0E9FE",
+    "#DBCDF8": "#F7F3FF",
+    "#E9DFFE": "#8D2EEE",
+    "#ABA4BB": "#661FAF",
+    "#CDC4E0": "#7B27D2",
+    "#F0E9FE": "#B999F3",
+    "#F7F3FF": "#DBCDF8"
+   }
+  }
+ }
+}

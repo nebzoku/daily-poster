@@ -29,6 +29,14 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 54 (3 Dec 2026): the limb checker
+- **Every scamp is checked before it's kept** (Ben: "some of the illustrations have three arms or legs!"). A vision check
+  in `illo-gen.mjs` counts each person's arms, legs, hands and feet, traces every limb to exactly one body, and fails a
+  drawing with extra or untraceable limbs, joints bending where there are none or the wrong way, looped or S-curved
+  limbs, hands without five fingers, or one person in two skin tones (Ben: the face one colour, the giant swooping arm
+  another). A failed scamp is redrawn up to twice with the problems named. `scamps.json` records each result
+  (`check`: pass, problems, draws); `illo_concept.py` warns on a scamp that still failed, and the morning run skips it.
+
 ### Round 53 (3 Dec 2026): a cooler wardrobe, from Ben's menswear board
 - **People wear outfits from Ben's own taste** (Ben: "the outfits need to look cooler too"). His Pinterest board
   "menswear" is read into `illo-wardrobe.md`, in words only (the look, 20 to 30 outfit recipes, what to avoid), and the

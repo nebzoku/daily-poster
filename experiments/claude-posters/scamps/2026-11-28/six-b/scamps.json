@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-28",
+  "style": "b",
+  "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Green",
+    "hex": "#4BF761",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Millimetre at a Time",
+      "angle": "worm's-eye view from the ground looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a tiny surveyor's survey marker disc pinned on the ground under the boot toe",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, camera almost on the ground looking up. A giant boot sole, a chunky lug-sole trail sneaker seen from underneath, fills the bottom half of the frame, cropped by the lower and right edges, drawn with love: layered soles in bands of #F33496 and #FFD9E6, deep treads, loose laces. It belongs to a lean middle-aged Nigerian surveyor, skin flat #7C6D72 on face, neck, hands, arms, legs, identical everywhere. His leg runs from the huge foot through a clearly visible knee, bending once, up to a tiny hip, and a small torso and small head far away at the top centre-right, leaning over a small tripod. He wears menswear outfit 8 recoloured: an unstructured #370E21 chore jacket worn open over a dark work shirt with a pale cuff, faded #FFD9E6 khaki work pants with deep rolled cuffs, chunky dark boots. Face in three-quarter profile: heavy curved upper eyelids, narrowed sideways glance, hooked nose with a nostril, small deadpan pursed lips, crow's feet, loose blown hair strands with wobble ticks. His other arm is separate, holding a small measuring rod. Small black spiky impact burst where the heel presses cracked ground, hairline speed arcs around the boot. The tiny survey marker disc under the toe is solid green (#4BF761), the only green thing in the whole image; it is the focal point. Flat saturated colour, no gradients, one flat black shadow shape, bold even black outline, medium weight. Ground is one flat #370E21 colour with no horizon; the top area is calm plain flat colour with no detail for the headline. Portrait 1:1.41. Five fingers, natural knuckles, full-length thumb. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Surveyor in maroon jacket and pink trousers, stepping toward viewer with giant pink boot",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 1,
+            "handBoxes": [
+              [
+                0.82,
+                0.33,
+                0.94,
+                0.42
+              ]
+            ],
+            "feetBox": [
+              0.08,
+              0.27,
+              0.83,
+              0.88
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Surveyor in maroon jacket and pink trousers, stepping toward viewer with giant pink boot",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (lower left, wrapped under the ruler)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Surveyor in maroon jacket and pink trousers, stepping toward viewer with giant pink boot",
+            "part": "feet",
+            "reasoning": "The surveyor faces the viewer. The near leg, the one wearing the giant pink boot, sits left of centre in the image, so it is the person's right leg. The far leg in pink trousers sits on the image's right, so it is the person's left. We see the bottom of the boot, with the toe toward the upper left and the heel at the lower right. For a right foot held this way, the inner (big-toe/arch) side should face the viewer's right, toward the other leg. The laces and inner edge are on that side, and the outer edge on the image's left is the straighter one. That fits a right boot on the right leg. The trousers bend smoothly at the knee, the ankle angle is plausible for a foot thrust toward the viewer, and the far leg looks natural.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Ground Gives Way Slowly",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small bracelet-sized satellite-style toy marker held between thumb and finger... a tiny sphere of a model satellite on a stick",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, camera high above looking straight down. A giant reaching hand fills the upper half of the frame, cropped by the top edge: big soft sausage fingers with single knuckle lines, a clearly full-length thumb, five fingers, pinching a small model of a tilted apartment block. The hand is at the end of the man's own right arm, foreshortened, widening towards the lens through a clearly visible bent elbow; his other arm is drawn separately with its own hand holding a rolled map. He is an elderly Egyptian man from Alexandria, small head and shoulders far below at the lower centre, skin flat #FFD9E6 on face, neck, hands and arms, identical everywhere. Outfit, menswear 3 recoloured: long #370E21 oversized overcoat worn open over matching wide trousers, a pale #FFFFFF knit knotted over the shoulders like a scarf, low suede sneakers. Face tilted up in three-quarter view: heavy half-closed lids, sideways squint, long nose with nostril, small sullen lips, furrowed brow, cheek lines, white blown hair strands, wobble ticks. The tiny sphere of a model satellite on top of the model block is solid green (#4BF761), the only green thing in the whole image; it is the focal point. Flat ground #F33496 colour, a few thin black cracks radiating around him, small spiky burst where his shoes shuffle, hairline speed arcs. Flat saturated colour, no gradients, one flat shadow, bold even black outline. The bottom area is calm plain flat colour with no detail for the headline. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Old man with white hair, dark coat and white sweater tied round his shoulders, standing on cracked pink ground; his left arm is exaggerated into a giant arm reaching up to hold a small building",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.21,
+                0.03,
+                0.88,
+                0.4
+              ],
+              [
+                0.2,
+                0.76,
+                0.31,
+                0.83
+              ]
+            ],
+            "feetBox": [
+              0.38,
+              0.71,
+              0.63,
+              0.92
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Old man with white hair, dark coat and white sweater tied round his shoulders, standing on cracked pink ground; his left arm is exaggerated into a giant arm reaching up to hold a small building",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (lower edge, pinching the top of the building from below)",
+              "index (leftmost, bent down, nail visible, pressing on the green dome)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, rightmost)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Old man with white hair, dark coat and white sweater tied round his shoulders, standing on cracked pink ground; his left arm is exaggerated into a giant arm reaching up to hold a small building",
+            "part": "hand 2",
+            "fingers": [
+              "index (top curled finger, nearest the upper end of the scroll)",
+              "middle",
+              "ring",
+              "little (bottom curled finger, nearest the lower end of the scroll)",
+              "thumb (hidden behind the scroll, wrapped round the far side)"
+            ],
+            "pass": true,
+            "problems": [
+              "Not a problem: the man's LEFT hand, coming out of the dark sleeve at upper right. We see the back of the hand in a closed fist around the rolled scroll. The four curled fingers are stacked along the scroll and their tips sit on the viewer's side. The thumb is on the far side of the scroll, hidden from view, which is where it should be for a left-hand fist seen from the back. There are no extra, fused or forked fingers, and the wrist joins the sleeve naturally."
+            ]
+          },
+          {
+            "who": "Old man with white hair, dark coat and white sweater tied round his shoulders, standing on cracked pink ground; his left arm is exaggerated into a giant arm reaching up to hold a small building",
+            "part": "feet",
+            "reasoning": "The man faces the viewer, so his right leg is on the image's left and his left leg is on the image's right. Both feet turn outward in a natural splayed stance: the right shoe's toe points to the lower left and the left shoe's toe points to the lower right. Because the feet turn out, the side of each shoe we see is its inner side, and the inner edges face toward the other foot. The shoes look like matching mirror images, with nothing to suggest they are on the wrong feet. The ankles sit naturally under the wide trouser cuffs, and there are no bent-backward joints or impossible angles.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Seen From Orbit, Cities Settle",
+      "angle": "worm's-eye view from the ground looking up past a giant foot and leg",
+      "headlineZone": "top",
+      "highlightElement": "a small satellite dish held in her hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, camera on the ground looking steeply up. A giant bare-ankled foot in a sleek pointed flat, sole angled to the lens, fills the lower third and corner of the frame, cropped by the edge, standing on a small flat grey-pink block of city rooftops with tiny buildings. A long leg runs from it through a clearly visible knee, bending once, to a small hip, and a small torso and small head far above at upper right. She is a young Lagosian woman, skin flat #370E21 on face, neck, hands, arms, legs and foot, identical everywhere, wearing womenswear outfit 11 recoloured: an oversized #7C6D72 utility jacket with funnel collar and scrunched sleeves open over a pale #FFD9E6 gathered poplin shirt-dress above the knee, fine ankle chain and bracelet, slouchy drawstring pouch. Her face in profile looking up: heavy upper lids, narrowed sideways eyes, snub nose with nostril, small pout, high topknot of loose strands blown, motion ticks. Her two arms are separate: one raised holding a small satellite dish model aloft, the other holding the pouch. The small satellite dish is solid green (#4BF761), the only green thing in the whole image; it is the focal point. Plain flat #F33496 ground with no horizon, tiny black orbit arcs and hairline speed strokes, a small spiky burst by the landing foot. Flat saturated colour, no gradients, one flat black shadow, bold even black outline. The top area is calm plain flat colour with no detail for the headline. Portrait 1:1.41. Five fingers, natural knuckles, full-length thumb. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "giant woman in grey jacket holding satellite dish and bag",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.42,
+                0.11,
+                0.53,
+                0.17
+              ],
+              [
+                0.82,
+                0.45,
+                0.9,
+                0.53
+              ]
+            ],
+            "feetBox": [
+              0.04,
+              0.42,
+              0.88,
+              0.91
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "giant woman in grey jacket holding satellite dish and bag",
+            "part": "hand 1",
+            "fingers": [
+              "thumb – not visible, hidden behind the green object being held",
+              "index – rightmost visible finger, curled over the green bar",
+              "middle – centre visible finger, the tallest",
+              "ring – leftmost visible finger",
+              "little – not visible, hidden behind the ring finger or the object"
+            ],
+            "pass": true,
+            "problems": [
+              "Not a fault, just a note: only three fingertips can be seen. The thumb and one other finger are hidden behind the object, so it's hard to be sure whether this is the left or right hand. The arm comes in from the bottom right, and the hidden thumb seems to be behind the object on the right. No extra, fused or forked fingers, and the wrist looks fine."
+            ]
+          },
+          {
+            "who": "giant woman in grey jacket holding satellite dish and bag",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (viewer's left, curled around the bag handles)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "giant woman in grey jacket holding satellite dish and bag",
+            "part": "feet",
+            "reasoning": "The figure faces and walks toward the left of the frame. The front leg, which wears the anklet, comes down from the knee near the top center. Its foot is lifted with the sole toward the viewer, the toe points up and to the left, and the heel comes down on the miniature city. The back leg goes down and to the right, and its flat shoe stands on the toes with the toe pointing left, like a normal walking step. From what I can see of the hips and the legs crossing, the stomping foot's inner edge (the arch side of the sole) faces right, toward the back leg, and the back foot's inner side faces toward the front leg. Neither shoe looks like a mirror image on the wrong leg. The stomping ankle is bent sharply so the sole faces forward, but it reads as a believable heel strike, and neither knee bends the wrong way. The sole's inner and outer edges are hard to tell apart, so the left/right call is not fully certain.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

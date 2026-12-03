@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-02",
+  "style": "b",
+  "palette": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Red",
+    "hex": "#F33446",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Clear Water Remembers Its Way",
+      "angle": "worm's-eye from the stream bed looking up past a giant wading boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a small trout leaping beside the boot",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera almost on the ground looking up. A giant lug-soled wellington-style trail boot sole, cropped by the bottom-left frame edge, fills nearly half the picture height, layered soles in bands of #2987F1 and #D4E6FE with chunky tread blocks, sitting in a shallow clear chalk stream drawn as flat ribbons of #D4E6FE and #2987F1 with a few pale pebbles. The boot belongs to an older Black man, skin solid #041F3F everywhere (face, neck, hands, arms, legs), seen far away as a small head and shoulders: deep crow's feet, furrowed heavy brows, heavy half-closed upper lids glancing sideways, a long nose with a drawn nostril, small deadpan pursed lips, grey-white loose blown hair strands with wobble ticks. His leg runs from the boot through one clearly visible bent knee to a tiny hip; the other leg is separate. He wears a long boxy small-check wool coat in #6A727D over a longer dark drapey skirt-like hem of #041F3F, slouchy grey ribbed socks, chunky olive-toned trail sneakers recoloured #6A727D, no other accessories; he carries a wooden spade over one shoulder with his other hand, five fingers, full thumb. Bold even black outline, flat saturated colour, no gradients, one flat black shadow shape, hairline speed arcs and a small spiky splash burst around the boot. The trout is solid red (#F33446), the only red thing in the whole image; it is the focal point. Ground is flat #FFFFFF; the top third is plain empty white for the headline, no detail. No text, letters or logos. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Old man with white hair holding a shovel on his shoulder, giant boot stepping toward viewer",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.58,
+                0.3,
+                0.67,
+                0.37
+              ]
+            ],
+            "feetBox": [
+              0.03,
+              0.38,
+              0.92,
+              0.9
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Old man with white hair holding a shovel on his shoulder, giant boot stepping toward viewer",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (wrapped over the curled fingers, on the viewer's right/upper side of the fist, toward the shaft)",
+              "index (curled around the handle, top knuckle row)",
+              "middle (curled around the handle)",
+              "ring (curled around the handle)",
+              "little (curled around the handle, lowest/leftmost near the D-grip)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Old man with white hair holding a shovel on his shoulder, giant boot stepping toward viewer",
+            "part": "feet",
+            "reasoning": "The man faces roughly toward the viewer. His raised leg, with the giant boot, is on the viewer's left, so it is his right leg. Its sole faces the viewer, with the heel touching the water and the toe tipped up. The sole's outer edge bulges out toward the viewer's left, away from his body. The narrower arch side sits toward the viewer's right, facing the standing leg, which is correct for a right foot. The standing leg, in the grey sneaker on the viewer's right, is his left leg. The shoe is turned out toward his left, so the side we see is roughly the inner side, which fits a left foot turned outward. The raised knee bends forward naturally, the ankle on the boot looks plausible, and nothing seems broken or attached at an impossible angle.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Rare Rivers Run Clear Again",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small kingfisher perched on the hand's cuff",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera high above looking straight down. A huge soft hand with sausage fingers, a single knuckle line each and a clear full-length thumb, reaches toward the lens and dips down into a winding chalk stream, filling over a third of the frame height, cropped by the top edge. It is the hand of a young woman, skin solid #D4E6FE on face, neck, hands and arms, seen far below as a small head and shoulders; the arm foreshortens, widening toward us through a clearly visible bent elbow, and her other arm is separate with its own small hand holding a slouchy tote. Her face: heavy slightly curved upper lids over small dark pupils, narrowed sideways glance, a snub nose with a nostril, small pouting lips, loose blown dark strands of #041F3F hair in a high topknot, round glasses. Outfit: bright cropped cable-knit with balloon sleeves in #2987F1 over a long striped oversized shirt in #FFFFFF and #6A727D with hem out, high-rise wide pleated trousers in #041F3F breaking over chunky lug-sole loafers, metallic slouchy shoulder bag in #6A727D. The stream is a flat curving ribbon of #2987F1 and #D4E6FE with swaying weed shapes in #041F3F on a flat #6A727D ground. Bold even black outline, flat colour, no gradients, one flat black shadow under the hand, hairline motion arcs and small spiky ripple bursts. The kingfisher is solid red (#F33446), the only red thing in the whole image; it is the focal point. Bottom third of the ground is plain flat colour with no detail for the headline. No text, letters or logos. Portrait 1:1.41.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman, right arm (the giant cable-knit sleeve from her shoulder): it rises from her shoulder, curves up into a big upside-down U across the top of the picture and comes back down to the giant hand in the river. It is one smooth bendy curve like a hose, with no elbow anywhere. Redraw it as a proper arm with a clear upper arm, a visible elbow bend and a forearm leading to the wrist cuff. A giant arm stretched by perspective is fine, but it should bend only at the shoulder, elbow and wrist."
+        ],
+        "people": [
+          {
+            "who": "Woman with glasses, hair bun, striped shirt, blue cable-knit cardigan and navy trousers, standing on the right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.05,
+                0.29,
+                0.53,
+                0.65
+              ],
+              [
+                0.81,
+                0.4,
+                0.88,
+                0.445
+              ]
+            ],
+            "feetBox": [
+              0.66,
+              0.4,
+              0.9,
+              0.76
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman with glasses, hair bun, striped shirt, blue cable-knit cardigan and navy trousers, standing on the right",
+            "part": "hand 1",
+            "fingers": [
+              "little (far left, nail at lower left)",
+              "ring",
+              "middle",
+              "index (nail touching the water at bottom centre)",
+              "thumb (viewer's right, nail resting at the stream edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses, hair bun, striped shirt, blue cable-knit cardigan and navy trousers, standing on the right",
+            "part": "hand 2",
+            "fingers": [
+              "index (top curled finger, wrapped around the pole)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (bottom curled finger)",
+              "thumb – not visible, hidden behind the pole on the far side of the grip"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses, hair bun, striped shirt, blue cable-knit cardigan and navy trousers, standing on the right",
+            "part": "feet",
+            "reasoning": "The person faces the viewer, so their right leg is on the left side of the image and their left leg is on the right. The right foot (image left) is turned outward, with the toe pointing toward the viewer's left and the heel under the leg. That means its inner side faces forward and toward the other leg, which is a natural turned-out stance. The left foot (image right) points down and toward the viewer, and its loafer shape is symmetrical, with nothing pointing the wrong way. Both shoes come out of the trouser hems at plausible angles. The ankles are hidden and nothing looks broken.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Beneath the Chalk, a Current",
+      "angle": "low angle fist and pointing finger thrust at the lens",
+      "headlineZone": "right",
+      "highlightElement": "a small flag marker stuck in the riverbank",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera low looking up and forward. A giant fist with a thrust-out pointing index finger, sausage fingers with single knuckle lines and a clear full-length thumb, fills the left and lower half of the frame, cropped by the edge, pointing at the lens. It belongs to a middle-aged South Asian man far behind it as a small head and shoulders, skin solid #6A727D on face, neck, hands, arms; the arm foreshortens, widening toward us through a clearly visible bent elbow, his other arm drawn separately with its own hand holding rolled papers. Face: heavy upper lids, narrowed sideways glance, a hooked nose with nostril, small sullen lips, stubble lines, furrowed brow, loose blown black hair strands with wobble ticks, round tinted glasses. Outfit: long muted wool overcoat in #041F3F worn open with raglan shoulders over a chunky roll-neck in #2987F1 with raw hem, wide cuffed chinos in #D4E6FE, loosely laced crepe-sole desert shoes. Behind, a small flat chalk stream ribbon in #2987F1 and #D4E6FE curls over a flat #041F3F ground with a few white pebbles. Bold even black outline, flat colour, no gradients, one flat black shadow, hairline speed arcs and a spiky burst at the fingertip. The flag marker is solid red (#F33446), the only red thing in the whole image; it is the focal point. The right third of the picture is flat plain #041F3F with no detail for the headline. No text, letters or logos. Portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "man with glasses, turtleneck and long coat, pointing at viewer",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.05,
+                0.07,
+                0.6,
+                0.53
+              ],
+              [
+                0.72,
+                0.42,
+                0.83,
+                0.51
+              ]
+            ],
+            "feetBox": [
+              0.14,
+              0.5,
+              0.85,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "man with glasses, turtleneck and long coat, pointing at viewer",
+            "part": "hand 1",
+            "fingers": [
+              "index (extended toward the viewer, nail visible at top)",
+              "middle (curled, at the centre-left)",
+              "ring (curled, on the left)",
+              "little (curled, at the far left and bottom)",
+              "thumb (at the lower right, nail visible, folded over the curled middle finger)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "man with glasses, turtleneck and long coat, pointing at viewer",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (wrapped over the top-left of the fist, nail visible, on the viewer's left)",
+              "index (top curled finger)",
+              "middle (second curled finger)",
+              "ring (third curled finger)",
+              "little (bottom curled finger)"
+            ],
+            "pass": true,
+            "problems": [
+              "Not an anatomy fault: the brief says this hand is pointing at the viewer, but the drawing shows a closed fist gripping a white cloth or rod. Check that this is the right hand from the right panel.",
+              "Anatomy is fine: it reads as a RIGHT hand in a fist, with the curled fingers and palm side towards the viewer. The thumb is on the viewer's LEFT, which is correct for that turn. There are five fingers, none fused, forked or extra, and the wrist is not broken."
+            ]
+          },
+          {
+            "who": "man with glasses, turtleneck and long coat, pointing at viewer",
+            "part": "feet",
+            "reasoning": "The man is facing the viewer, so the leg on the image's left is his right leg and the leg on the image's right is his left. Both feet are turned outward. His right shoe (image left) points toward the lower left. His left shoe (image right) points toward the right. Because each foot is turned out to the side, the side we see on each shoe is its inner edge, and those inner edges face toward each other and the middle of his body. The two shoes are mirror images of each other, which fits a natural turned-out stance. Both ankles sit at believable angles where they meet the rolled trouser cuffs, and no joint bends the wrong way.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

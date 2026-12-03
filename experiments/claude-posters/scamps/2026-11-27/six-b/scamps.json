@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-27",
+  "style": "b",
+  "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Turkeys Fall From Alaskan Skies",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "top",
+      "highlightElement": "a small ribbon bow tied on the lead turkey's leg",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, seen from high above looking straight down. A giant open palm and five sausage fingers, with one knuckle line each and a clear full-length thumb, fills the bottom third of the frame, reaching up at the lens from a woman's own right arm. The arm is foreshortened and widens toward us through one clearly bent elbow. Her left arm is drawn separately with its own hand, gripping a rope. She is a small figure far below, a bush pilot in her sixties with skin #FFDBD9 on face, neck, hands, arms and legs. She leans out of a tiny red-and-white plane door. Her face is in three-quarter view: heavy half-closed upper lids, narrowed sideways glance, a hooked nose with a nostril, small pursed lips, crow's feet, and loose grey-brown blown hair strands with motion ticks. Outfit: cropped boxy twill bomber jacket in #3A0E0F with patch pockets over a hoodie with the hood out and drawstrings tied in a floppy bow, pinstripe Bermuda shorts, chunky loafers over scrunched ribbed socks, striped headband pushed back. Three plump turkeys in #F33446 and #7D6D6C tumble from the plane on tiny parachutes of #FFFFFF, with hairline speed strokes and a small spiky burst where one lands. The ground is flat plain #7D6D6C with no horizon, and the top fifth is calm and empty for the headline. The ribbon bow is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Bold even black outline, flat saturated colour, no gradients, no text, portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Older woman in the brown jacket and striped shorts standing in the plane doorway",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.23,
+                0.58,
+                0.9,
+                0.98
+              ],
+              [
+                0.86,
+                0.37,
+                0.94,
+                0.46
+              ]
+            ],
+            "feetBox": [
+              0.61,
+              0.46,
+              0.87,
+              0.66
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman in the brown jacket and striped shorts standing in the plane doorway",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (viewer's right, pointing right)",
+              "index (rightmost of the four fingers)",
+              "middle (longest, pointing down)",
+              "ring",
+              "little (leftmost, shortest)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman in the brown jacket and striped shorts standing in the plane doorway",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (curled over the front of the fist, on the viewer's left next to the wrist)",
+              "index (top curled finger, against the rope)",
+              "middle (second curled finger)",
+              "ring (third curled finger)",
+              "little (bottom curled finger)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman in the brown jacket and striped shorts standing in the plane doorway",
+            "part": "feet",
+            "reasoning": "Both brown loafers point toward the lower right, so the woman is facing right and partly toward the viewer as she steps down. That makes the lower-left leg, the one nearer the viewer, her right leg. The upper leg, which sits further back and higher on the step, is her left. On the near right foot we mostly see the outer side, and its inner edge faces back toward the other foot. On the far left foot we see more of the inner side, which faces the near leg. The loafers are drawn almost the same on both sides, so there is no clear sign that they are swapped. Both knees bend forward normally. The ankles sit naturally in the slouched socks, and each foot joins its leg at a believable angle for someone stepping down.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Where No Road Reaches",
+      "angle": "worm's-eye on the ground looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a small tag on the turkey's wing",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, joyful editorial illustration with an extreme worm's-eye camera on the snow-dusted ground looking up. A giant chunky trail sneaker sole in #3A0E0F and #7D6D6C fills the lower half of the frame, with deep lug treads in layered bands, its toe cropped by the frame edge. It belongs to a Yup'ik man in his forties, skin #7D6D6C on face, neck, hands, arms, legs and feet. His leg runs from the huge foot through one clearly visible bent knee up to a small hip and torso, with a tiny head far away. He strides along a narrow dirt trail and carries a frozen turkey under one arm. His other arm is drawn separately with its own five-fingered hand holding a rope. His face is in profile: heavy narrowed lids, a long nose with a nostril, a deadpan small mouth, furrowed brow, and blown black hair strands under a low-worn #F33446 knit cap. Outfit: long dark oversized overcoat in #3A0E0F worn open over a camp-collar shirt and tee, wide cuffed trousers, large fuzzy tote. A few small cabins and a faraway tiny plane sit in the distance as simple flat shapes. Speed arcs and a small spiky burst mark the footstep. The ground is flat #FFDBD9 with no horizon, and the top third stays plain and empty for the headline. The tag is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Bold even black outline, flat saturated colour, no gradients, no text, portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Giant man in orange beanie and long dark coat, holding a raw chicken and a coiled rope",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.5,
+                0.2,
+                0.6,
+                0.29
+              ],
+              [
+                0.8,
+                0.33,
+                0.9,
+                0.41
+              ]
+            ],
+            "feetBox": [
+              0.05,
+              0.27,
+              0.84,
+              0.98
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Giant man in orange beanie and long dark coat, holding a raw chicken and a coiled rope",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (viewer's left, pointing up against the chicken)",
+              "index (curled around the right side of the chicken)",
+              "middle (curled, next to index)",
+              "ring (curled, lowest visible)",
+              "little (hidden behind the other fingers/chicken)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant man in orange beanie and long dark coat, holding a raw chicken and a coiled rope",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (wrapped around the rope coil on the viewer's left, toward the body)",
+              "index (curled over the rope)",
+              "middle (curled over the rope)",
+              "ring (curled over the rope)",
+              "little (slightly extended, on the viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant man in orange beanie and long dark coat, holding a raw chicken and a coiled rope",
+            "part": "feet",
+            "reasoning": "The man faces the viewer. His right leg is the raised one on the viewer's left, with the sole of the boot turned toward the viewer. The heel is near the top, where the leg joins, and the toe points down. The outer edge of the sole bulges out toward the viewer's left, away from the body. The flatter, inward-curving inner edge faces the viewer's right, toward the other leg, so this is a right boot on the right leg. His left leg is the planted one on the viewer's right. Its boot points forward and slightly outward, with the inner side facing toward the raised leg, which fits a left boot. Both knees bend naturally and both ankles join the boots at believable angles. The angle of the raised sole makes it a little hard to read, but nothing looks wrong.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Dinner Arrives by Parachute",
+      "angle": "worm's-eye looking up past a giant reaching hand with a parachute overhead",
+      "headlineZone": "bottom",
+      "highlightElement": "a small bobble on the parachute's top",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with an extreme low worm's-eye camera looking up. A giant hand reaches straight at the lens and fills the upper-left third of the frame, with sausage fingers, single knuckle lines and a clear thumb, cropped by the frame edge. It belongs to a young woman's own arm, foreshortened and widening toward us through one bent elbow. Her other arm is drawn separately, with its own hand shielding her eyes. She is a small figure far off in the middle distance, in her twenties, with skin #F33446 on face, neck, hands and arms. Her face is in three-quarter view: heavy upper lids, a sideways glance upward, a snub nose with a nostril, a slight pout, and loose windblown hair strands with wobble ticks. Outfit: bright cropped rib-knit funnel-neck sweater over a gingham shirt with the tails out, full dark drawstring midi skirt, chunky lace-up work boots, oversized square glasses. Above her a big white parachute in #FFFFFF with black outline lines floats down, carrying a roasted-brown turkey crate in #3A0E0F. Hairline speed strokes and small spiky bursts surround the falling crate. The ground is flat #FFDBD9, with no horizon. The bottom third is plain and empty for the headline. The bobble is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Bold even black outline, flat saturated colour, no gradients, no text, portrait 1:1.41.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman with glasses, orange sweater and dark skirt, shading her eyes",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0,
+                0.03,
+                0.54,
+                0.49
+              ],
+              [
+                0.55,
+                0.44,
+                0.66,
+                0.495
+              ]
+            ],
+            "feetBox": [
+              0.43,
+              0.6,
+              0.67,
+              0.815
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman with glasses, orange sweater and dark skirt, shading her eyes",
+            "part": "hand 1",
+            "fingers": [
+              "little (far left, partly cut off by the frame edge)",
+              "ring (left, partly cut off)",
+              "middle (tall, centre-left)",
+              "index (tall, centre-right)",
+              "thumb (sticking out to the viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses, orange sweater and dark skirt, shading her eyes",
+            "part": "hand 2",
+            "fingers": [
+              "index (top edge of the hand, tip near the hair)",
+              "middle (longest, tip furthest left on the forehead)",
+              "ring",
+              "little (bottom of the stack of fingers)",
+              "thumb (short bump on the underside near the glasses, folded toward the palm, mostly hidden)"
+            ],
+            "pass": true,
+            "problems": [
+              "Minor: this is the woman's LEFT hand. Her arm comes in from the viewer's right, and her hand is held flat over her brow with the back of the hand toward us and the palm turned down toward her face. So the thumb belongs on the underside, toward her face, and that's where the small thumb bump is. Only one thumb and no more than five fingers. The finger separation lines are a bit loose and the thumb is only suggested, but nothing is fused, forked or extra, and the wrist joins the sleeve naturally."
+            ]
+          },
+          {
+            "who": "Woman with glasses, orange sweater and dark skirt, shading her eyes",
+            "part": "feet",
+            "reasoning": "The person faces the viewer: the front of the skirt and its drawstring are visible. That makes the boot on the image's left the person's right foot, and the boot on the image's right their left foot. Both feet point outward, away from each other. The image-left boot points its toe left, and the image-right boot points its toe right. With the feet turned out like this, the side of each boot facing the viewer is its inner (arch) side, and the heels and inner edges face toward the centre, toward the other foot. The two boots mirror each other correctly. The ankles meet the legs at natural angles, and no joint bends the wrong way.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "date": "2026-11-25",
+  "style": "b",
+  "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Forest Remembers Its Giant",
+      "angle": "worm's-eye from ground level looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a single spiky chestnut burr hanging from the sapling",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Extreme worm's-eye view, camera on the ground. An enormous hiking-boot sole fills the bottom 45% of the frame, cropped by the edge: chunky lug treads, layered sole bands in white, grey #757265 and dark #261F01, light laces. It belongs to a weathered older man, skin flat #757265 on face, neck, hands, forearms and ankle, one colour everywhere. His raised leg runs from the boot up through one clearly bent knee to a small hip; his head is tiny, far away in the middle of the frame, tilted, three-quarter view: heavy half-closed eyelids glancing sideways, hooked nose with a nostril, deadpan pressed lips, crow's feet, loose blown white hair strands, little wobble ticks. He is stepping over a vast pale chestnut stump while pressing soil round a thin young sapling. He wears an unstructured dark chore jacket open over a dark work shirt with a pale cuff showing, faded cream work trousers with deep rolled cuffs and a clip at the hip. His other arm is separate, with its own hand, holding a trowel; five fingers, full thumb. Speed arcs around the boot, a small impact burst in the soil. Flat cream #F1E5B8 ground, no horizon, top fifth empty and plain for the headline. Bold even black outline, flat colour, no gradients. The burr is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Old man with white hair, dark jacket and cream trousers, stomping with a giant foreground boot and holding a trowel",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.86,
+                0.4,
+                0.98,
+                0.5
+              ],
+              [
+                0.66,
+                0.59,
+                0.8,
+                0.69
+              ]
+            ],
+            "feetBox": [
+              0.03,
+              0.29,
+              0.84,
+              0.95
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Old man with white hair, dark jacket and cream trousers, stomping with a giant foreground boot and holding a trowel",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (viewer's left, wrapped over the handle with its nail showing)",
+              "index (curled around the handle)",
+              "middle (curled around the handle)",
+              "ring (curled around the handle)",
+              "little (curled, at the far right edge, partly hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Old man with white hair, dark jacket and cream trousers, stomping with a giant foreground boot and holding a trowel",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (upper right, angled out on its own toward the soil, nail visible)",
+              "index (tip touching the soil, rightmost of the four lower fingertips)",
+              "middle",
+              "ring",
+              "little (leftmost fingertip on the wooden surface)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Old man with white hair, dark jacket and cream trousers, stomping with a giant foreground boot and holding a trowel",
+            "part": "feet",
+            "reasoning": "The man faces the viewer. His raised foreground leg sits on the viewer's left, so it is his right leg, with the boot sole turned toward us and the toe pointing up and to the left. His left leg (cream trousers, partly hidden behind the jacket and arm) is on the viewer's right. On a right foot seen sole-on, the inner edge and arch should face the viewer's right, toward the other leg. Here the narrower waist of the sole and the laced instep side face right, toward his body and the other leg. The shin comes down from the upper right into the boot collar, which fits a right foot. The knee bends naturally and the ankle joins the boot at a believable angle. The standing foot is not visible, so there is nothing to compare it against.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Back From Functional Extinction",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small ribbon tag tied to the sapling's stem",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Extreme bird's-eye view from high above. A giant open palm and sausage fingers, with a clear full-length thumb and a single line at each knuckle, reaches straight at the lens and fills the top 40% of the frame, cropped by the edge, cupping a clump of soil with a young chestnut sapling, serrated leaves in white and grey. The hand is at the end of the young man's own right arm, foreshortened and widening toward us through a clearly visible elbow, one gentle curve. He is far below, small head tilted up, three-quarter view: skin flat #3B3322 on face, neck, hands and arms, one colour everywhere; heavy upper lids, narrowed sideways glance, a straight nose with nostril, small sullen lips, short loose strands of black hair with wobble ticks. Outfit: cropped mohair-look cardigan in cream open at the neck over a dark tee, wide pleated olive-grey trousers stacking over chunky dark loafers, keys clipped at the belt. His left arm is separate, with its own hand holding a spade. A tiny woman beside him in a boxy twill chore jacket in grey over a flared dark midi skirt, loose dark scarf, moccasin lace-ups, pale skin #F1E5B8, kneels with a clipboard. Hairline speed strokes, small burst where roots hit soil. Flat grey #757265 ground, bottom fifth plain and empty. Bold black outline, flat colour. The ribbon tag is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "small kneeling woman with clipboard (right), feet: The visible foot behind the kneeling figure shows its top (laces and front panel) to the viewer when it should show its heel or sole, so the foot is attached at an impossible, twisted angle; Which way the foot's inner and outer sides face can't be matched to the hidden leg; it reads like a shoe stuck on backward"
+        ],
+        "people": [
+          {
+            "who": "young man in cream fleece jacket holding shovel (centre)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.06,
+                0.02,
+                0.88,
+                0.42
+              ],
+              [
+                0.21,
+                0.61,
+                0.3,
+                0.69
+              ]
+            ],
+            "feetBox": [
+              0.4,
+              0.61,
+              0.62,
+              0.79
+            ]
+          },
+          {
+            "who": "small kneeling woman with clipboard (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 1,
+            "handBoxes": [
+              [
+                0.67,
+                0.68,
+                0.72,
+                0.73
+              ],
+              [
+                0.7,
+                0.71,
+                0.75,
+                0.75
+              ]
+            ],
+            "feetBox": [
+              0.64,
+              0.7,
+              0.82,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "young man in cream fleece jacket holding shovel (centre)",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (top edge of the hand, upper right, partly behind the seedling's leaves, pointing up and away from his body)",
+              "index (top finger pointing up-left)",
+              "middle (second finger pointing left)",
+              "ring (third finger pointing left)",
+              "little (bottom finger pointing left)"
+            ],
+            "pass": true,
+            "problems": [
+              "It's his LEFT hand: the cream sleeve comes in at the viewer's right, which is his left side. The palm faces us and the fingers point up-left, so the thumb should be at the top, towards the viewer's right. It is there and points away from his body, which is correct.",
+              "The thumb is not clearly drawn. It shows only as a rounded bulge at the top of the palm, partly hidden by the leaves. That's acceptable but unclear.",
+              "I found no extra, fused or forked fingers and no broken-looking wrist. There are four fingers plus the thumb."
+            ]
+          },
+          {
+            "who": "young man in cream fleece jacket holding shovel (centre)",
+            "part": "hand 2",
+            "fingers": [
+              "index (top curled finger, upper left of the fist)",
+              "middle (second curled finger)",
+              "ring (third curled finger)",
+              "little (lowest curled finger, next to where the handle comes out)",
+              "thumb: hidden on the far side of the grip"
+            ],
+            "pass": true,
+            "problems": [
+              "I can't tell for sure whether this is the left or right hand from this crop. The arm comes in from the upper right, and we see the back of the fist and the knuckles. The thumb is fully hidden behind the grip, on the far side of the handle, so it can't be on the wrong side.",
+              "Four curled fingers are visible as separate knuckle sections. None look extra, fused or forked, and the wrist looks normal."
+            ]
+          },
+          {
+            "who": "young man in cream fleece jacket holding shovel (centre)",
+            "part": "feet",
+            "reasoning": "The person faces the viewer, so the leg on the viewer's left is their right leg and the leg on the viewer's right is their left leg. Both shoes are mirror images that turn slightly outward. The right shoe's toe points toward the viewer's left and the left shoe's toe points toward the viewer's right. Each shoe's heel and inner edge face the other foot, and the outer edges face away. The knees and ankles hang straight with no odd bends, and the feet sit naturally under the trouser hems.",
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "small kneeling woman with clipboard (right)",
+            "part": "hand 1",
+            "fingers": [
+              "index (top, curled over the clipboard edge)",
+              "middle (curled over the edge)",
+              "ring (curled over the edge)",
+              "little (bottom, curled over the edge)",
+              "thumb (hidden behind the clipboard)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "small kneeling woman with clipboard (right)",
+            "part": "hand 2",
+            "fingers": [
+              "index (top, curled over the clipboard's edge)",
+              "middle",
+              "ring",
+              "little (bottom)",
+              "thumb: hidden behind the clipboard, on the far side of the board (this is the figure's right hand, seen from the back while gripping the board's right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "small kneeling woman with clipboard (right)",
+            "part": "feet",
+            "reasoning": "The woman is kneeling and turned slightly toward the viewer's left, with the clipboard in front of her. The long skirt covers both legs. Only one foot shows, sticking out behind her on the viewer's right, near hip height. From her body angle, this should be the back end of a tucked foot. We should see the heel or sole, with the top of the foot pressed against the floor or hidden by the leg. Instead, the moccasin's top, with its laces and stitched front panel, faces the viewer. The ankle points up and the toe points down. To show its top like this, the foot would have to be twisted about 180° at the ankle compared with her kneeling shin. It's also unclear which way the foot's inner side faces, so it doesn't clearly point toward where the hidden leg should be.",
+            "pass": false,
+            "problems": [
+              "The visible foot behind the kneeling figure shows its top (laces and front panel) to the viewer when it should show its heel or sole, so the foot is attached at an impossible, twisted angle",
+              "Which way the foot's inner and outer sides face can't be matched to the hidden leg; it reads like a shoe stuck on backward"
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "A Century After the Blight",
+      "angle": "giant palm thrust at the lens from low front, foreshortened arm",
+      "headlineZone": "top",
+      "highlightElement": "one tiny sprouting leaf on the trunk slice",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Extreme forced perspective: an enormous palm and fingers thrust at the lens fill the lower half of the frame, cropped by the bottom edge, holding up a thick round slice of chestnut trunk with black growth rings, grey bark edge and a dark blighted crack. The hand is at the end of a middle-aged man's own right arm, foreshortened and widening toward us through a clearly visible elbow, one gentle curve, five soft sausage fingers, knuckle lines, full-length thumb. His head is tiny, far behind in the middle distance, leaning in: skin flat #F1E5B8 on face, neck, hands and arms, one colour everywhere; heavy lids, narrowed sideways eyes, a long nose with nostril, deadpan pursed lips, furrowed brow, cheek lines, round wire glasses, blown grey strands, wobble ticks. He wears a long light slubby duster coat open over an untucked plain tee, straight jeans in grey stacking slightly, thin belt, loafers. His other arm is separate with its own hand holding a small mallet. Behind him a tiny woman in a long boxy small-check wool coat over a dark drapey skirt, grey ribbed socks, trail sneakers, skin #757265, points up. Speed strokes, small impact burst. Flat dark #261F01 ground, no horizon, top fifth plain for headline. Bold black outline, flat colour. The leaf is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Giant grey-haired man in white lab coat holding a log slice and a mallet",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.02,
+                0.46,
+                0.72,
+                0.97
+              ],
+              [
+                0.86,
+                0.33,
+                0.94,
+                0.42
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.3,
+              0.86,
+              0.6
+            ]
+          },
+          {
+            "who": "Small woman in checked coat pointing up, lower right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.77,
+                0.625,
+                0.81,
+                0.665
+              ]
+            ],
+            "feetBox": [
+              0.78,
+              0.87,
+              0.96,
+              0.95
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Giant grey-haired man in white lab coat holding a log slice and a mallet",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (viewer's left, resting along the left edge of the log slice)",
+              "index (long finger at bottom left, curled under the slice)",
+              "middle (centre, under the slice)",
+              "ring (right of middle, nail visible)",
+              "little (far right, shortest, nail visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant grey-haired man in white lab coat holding a log slice and a mallet",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (wrapped over the front of the mallet handle, on the viewer's left/upper side of the fist)",
+              "index (curled around the handle, top of the row of fingertips on the viewer's right)",
+              "middle (curled, next fingertip down)",
+              "ring (curled, next fingertip down)",
+              "little (curled, lowest fingertip, mostly tucked in)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Giant grey-haired man in white lab coat holding a log slice and a mallet",
+            "part": "feet",
+            "reasoning": "The figure faces the viewer, so the leg on the image's right is his left leg. That left leg ends in a loafer turned outward, with the toe pointing to the image's right. Because the foot is turned out, the side facing the viewer would be the inner side, and the shoe's shape fits that without any clear signs of being reversed. The knee and ankle bend naturally, and the foot joins the leg at a believable angle. His right leg is on the image's left and mostly hidden by the coat and the log slice. Only a bit of white sock and shoe shows, so there is nothing that contradicts the left shoe. Neither leg shows a wrong-way bend or a broken-looking joint.",
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Small woman in checked coat pointing up, lower right",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (small tucked bump on the viewer's right, beside the base of the index finger)",
+              "index (extended, pointing up and to the left)",
+              "middle (curled, top of the three folded fingers on the left)",
+              "ring (curled, middle of the folded fingers)",
+              "little (curled, lowest folded finger)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Small woman in checked coat pointing up, lower right",
+            "part": "feet",
+            "reasoning": "The person is shown in profile, walking toward the left of the picture, so her left side faces the viewer. The front foot (on the left of the image) is most likely her near-side left leg. We see that shoe's outer side, which has a straight outer edge and a smooth profile. The back foot (on the right of the image) is her far-side right leg, seen in three-quarter view from slightly above. Its laces and ankle collar are turned the way a right shoe's should be, and its inner side faces the other foot. Both shoes point the same way as she walks. The ankles bend naturally: the back heel is lifting as she steps. Neither foot is attached at an odd angle. I found no sign that the shoes are on the wrong feet.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

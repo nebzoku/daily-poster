@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-01",
+  "style": "b",
+  "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Cracks in the Perfect Lock",
+      "angle": "worm's-eye from the ground looking up past a giant shoe sole",
+      "headlineZone": "top",
+      "highlightElement": "a small padlock hanging from the woman's hand, with a crack running through it",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic editorial figure illustration with extreme forced perspective, camera on the ground looking up. A giant chunky trail-sneaker sole, in bands of #473CED and #DDE3FF with black tread blocks and loose laces, fills the bottom half of the frame, cropped by the edge; it belongs to the left leg of a middle-aged woman with skin #DDE3FF, same on face, neck, hands, arms, legs. The leg runs from the sneaker up through a clearly visible bent knee to a small hip and tiny torso far away, then a small head with heavy upper eyelids, narrowed sideways glance, a hooked nose with nostril, small deadpan pursed lips, crow's feet, loose blown strands of dark #161B40 hair with wobble ticks. She wears outfit 9: cropped fuzzy half-zip fleece in #473CED with kangaroo pocket, very wide balloon-leg trousers in #6E717E pooling over her shoes, small crossbody pouch, small hoop earring, snug light beanie. Her other arm, separate with its own five-fingered hand and full thumb, dangles a big padlock in the distance. Under her sneaker a giant plain lock-shaped slab in #161B40 is splitting, with a spiky black impact burst and hairline cracks and speed arcs. The padlock is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. Flat saturated colour, no gradients, bold even black outline, one flat black shadow, plain flat #161B40 ground with the top area empty and calm for the headline. No text or logos. Palette only #473CED, #DDE3FF, #6E717E, #161B40, #000000, #FFFFFF plus rose.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Young woman in beanie, blue fleece and grey trousers, stomping on a padlock",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.75,
+                0.28,
+                0.97,
+                0.4
+              ]
+            ],
+            "feetBox": [
+              0.07,
+              0.28,
+              0.74,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Young woman in beanie, blue fleece and grey trousers, stomping on a padlock",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (lower left, hooked down beside the pink loop, nail visible)",
+              "index (curled around the pink loop, nail at bottom)",
+              "middle (bent down, nail lower centre-right)",
+              "ring (extended right, nail at right)",
+              "little (top, extended right, nail at upper right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Young woman in beanie, blue fleece and grey trousers, stomping on a padlock",
+            "part": "feet",
+            "reasoning": "The woman faces the viewer, so her right side is on the image's left. The foreground leg comes down from her right hip (image left) to the big stomping shoe, so that is her right foot. Its sole is tipped toward the viewer, and the upper and laces show on the image-right side, toward where her left leg is. The back leg comes down on the image's right to a small sneaker, so that is her left foot. That shoe stands normally and points slightly outward. Because of the strong foreshortening, the side of the big shoe is hard to read, but nothing clearly shows mirrored shoes. Both knees bend naturally under the wide trousers, and both feet join the legs at believable angles.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Unbreakable, On Paper Only",
+      "angle": "high angle looking straight down past a giant reaching hand and palm",
+      "headlineZone": "bottom",
+      "highlightElement": "a small wax-seal stamp on the paper sheet",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic editorial figure illustration with extreme forced perspective, camera high above looking straight down. A giant hand in skin #6E717E, reaching at the lens with big soft sausage fingers, one line at each knuckle, five fingers and a full-length thumb, fills the top half of the frame, cropped by the edge. It is the end of the right arm of an older woman with the same #6E717E skin on face, neck and both arms; the arm is foreshortened, widening toward us through a clearly visible bent elbow and a small shoulder far below. Her small head far down shows heavy half-closed lids, sideways squint, long nose with nostril, small sullen lips, cheek lines and furrowed brow, grey-white loose blown hair strands in #FFFFFF with motion ticks. She wears outfit 3: long quilted coat in #161B40 open over a relaxed blazer and knotted patterned scarf, full grey checked midi skirt, chunky rain boots, chunky beanie in #473CED, thin round glasses. Her other arm, separate with its own hand, holds a corner of a huge flat white sheet of paper on the ground, drawn as a big blueprint of a padlock with simple lines of #473CED. The giant hand pinches the paper's edge, which is crumpling with speed arcs. The wax seal stamp on the paper is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. Flat saturated colour, no gradients, bold even black outline, one flat shadow, flat #DDE3FF ground with the bottom area empty and plain for the headline. No text, letters or logos. Palette only #473CED, #DDE3FF, #6E717E, #161B40, #000000, #FFFFFF plus rose.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Elderly woman in blue beanie and quilted navy coat (her raised arm is the giant foreground arm holding the paper)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.14,
+                0.04,
+                0.83,
+                0.35
+              ],
+              [
+                0.54,
+                0.59,
+                0.6,
+                0.66
+              ]
+            ],
+            "feetBox": [
+              0.38,
+              0.63,
+              0.56,
+              0.77
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly woman in blue beanie and quilted navy coat (her raised arm is the giant foreground arm holding the paper)",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (lower side, slipping under the paper to pinch it)",
+              "index (bending down, nail pressing on top of the paper)",
+              "middle (outlined between the index and the top finger, no nail shown)",
+              "ring (top finger reaching to the right, nail visible)",
+              "little (curled into the palm near the middle of the hand, knuckle showing)"
+            ],
+            "pass": true
+          },
+          {
+            "who": "Elderly woman in blue beanie and quilted navy coat (her raised arm is the giant foreground arm holding the paper)",
+            "part": "hand 2",
+            "fingers": [
+              "thumb – the digit hanging down at the front of the paper, with the nail oval at its tip",
+              "index – curled over the top edge of the paper, marked off by a contour line",
+              "middle – curled next to it, marked off by the second contour line",
+              "ring – curled behind the paper's edge, hidden or merged into the simplified glove shape",
+              "little – hidden behind the paper / palm"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Elderly woman in blue beanie and quilted navy coat (her raised arm is the giant foreground arm holding the paper)",
+            "part": "feet",
+            "reasoning": "The woman faces roughly toward the viewer. The nearer boot on the image's left is her right foot, and the farther boot on the image's right is her left foot. Her right boot's toe turns out to the image-left, so its inner edge and heel side face the other boot. Her left boot's toe turns out to the image-right (partly hidden behind the paper), so its inner side faces back toward her right boot. The feet splay naturally outward, with the inner sides facing each other. The ankles and lower legs, mostly hidden by the coat and skirt, look normal, with no broken angles.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "A Key Without a Door",
+      "angle": "giant fist thrust at the lens from low angle, looking up",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small key held in the fist's fingers",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic editorial figure illustration with extreme forced perspective, camera low looking up. A giant open palm and fingers in deep skin #473CED thrust straight at the lens fill the middle-lower half of the frame, cropped by the edge, big soft sausage fingers with single knuckle lines, five fingers and full thumb, holding up a small key between thumb and forefinger. It is the end of the right arm of a young woman with skin #473CED shade on face, neck, hands, arms and legs; the arm is foreshortened, widening toward the lens through a clearly visible bent elbow, shoulder far back. Her small head in the distance has heavy upper eyelids, narrowed sideways glance, snub nose with nostril, small pouting lips, dark #000000 high topknot with loose strands and wobble ticks. She wears outfit 10: bright cropped cable-knit with balloon sleeves in #DDE3FF over a long striped oversized shirt with hem out in #FFFFFF and #6E717E, high-rise wide pleated trousers in #161B40 breaking over chunky lug-sole loafers, slouchy metallic shoulder bag, round glasses. Her other arm, separate with its own hand, rests on her hip. Behind her stands a lone freestanding door frame in #161B40 and #6E717E with nothing but empty ground behind it, far away and tiny, and a few speed strokes around the hand. The key is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. Flat saturated colour, no gradients, bold even black outline, one flat shadow, single flat #DDE3FF ground, top and bottom bands left empty and plain for the headline. No text or logos. Palette only #473CED, #DDE3FF, #6E717E, #161B40, #000000, #FFFFFF plus rose.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman with glasses, hair bun, cable-knit sweater and crossbody bag, holding a key toward the viewer",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.21,
+                0.28,
+                0.3,
+                0.36
+              ],
+              [
+                0.43,
+                0.29,
+                0.96,
+                0.63
+              ]
+            ],
+            "feetBox": [
+              0.1,
+              0.27,
+              0.92,
+              0.97
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman with glasses, hair bun, cable-knit sweater and crossbody bag, holding a key toward the viewer",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (curved line at upper part of hand, mostly hidden against the hand, towards the body/pants side)",
+              "index (small tip peeking out at top of curled fingers)",
+              "middle (curled finger, upper-left)",
+              "ring (larger curled finger, lower-left)",
+              "little (mostly hidden, edge visible at bottom near pants)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses, hair bun, cable-knit sweater and crossbody bag, holding a key toward the viewer",
+            "part": "hand 2",
+            "fingers": [
+              "index (leftmost curled finger, pinching the key with the hidden thumb)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, rightmost)",
+              "thumb (hidden behind the key/fingers, on the viewer's left)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses, hair bun, cable-knit sweater and crossbody bag, holding a key toward the viewer",
+            "part": "feet",
+            "reasoning": "The woman is facing the viewer. Her right leg is the back leg on the viewer's left, and her left leg is the front, stepping leg on the viewer's right, under her left fist holding the key. The right loafer points out toward the viewer's left, so its inner side faces the viewer and toward the other leg. The left loafer points forward and out toward the viewer's right, so its inner side also faces the viewer and toward the other leg. Both feet turn outward in a natural way and sit on the correct legs. The knees and ankles bend normally, and the feet attach at believable angles.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

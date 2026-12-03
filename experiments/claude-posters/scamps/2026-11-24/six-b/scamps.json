@@ -1,0 +1,265 @@
+{
+  "date": "2026-11-24",
+  "style": "b",
+  "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Smallest Planet Steps Out",
+      "angle": "worm's-eye, on the ground looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a tiny round Mercury disc in the sky near her telescope",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, bold even black contour, fine interior fold lines, sweeping hairline speed arcs and small spiky impact bursts. Camera on the ground looking steeply up. A giant chunky trail-sneaker sole, in pale #DBECC1 and #6F7467 layered bands with detailed treads and loose laces, fills the bottom third of the frame, cropped by the edge, at the end of her raised leg that bends once at a clearly visible knee. Far above, a small woman in her thirties, skin #6F7467 identical on face, neck, hands and legs, leans back on tiptoe on her other leg, squinting through a small telescope held in one hand while her other arm hangs separately with a five-finger hand, full thumb. Her face: heavy upper lids, narrowed sideways glance, a hooked nose with nostril, small deadpan pout, blown loose strands of dark #192400 hair with wobble ticks. She wears a long boxy small-check wool coat in #6F7467 and #DBECC1 over a longer dark #192400 drapey skirt, slouchy grey ribbed socks, olive-grey trail sneakers, nothing else. Flat white ground, no horizon, the top area plain white and empty. The Mercury disc is solid lime green (#B5E643), the only lime green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "woman with telescope in checked jacket and dark skirt",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.47,
+                0.05,
+                0.54,
+                0.1
+              ],
+              [
+                0.78,
+                0.05,
+                0.9,
+                0.12
+              ]
+            ],
+            "feetBox": [
+              0.07,
+              0.27,
+              0.83,
+              0.97
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "woman with telescope in checked jacket and dark skirt",
+            "part": "hand 1",
+            "fingers": [
+              "index (curled over top of tube, closest to the face/eyepiece end)",
+              "middle (curled over top of tube)",
+              "ring (curled over top of tube)",
+              "little (curled over top of tube, towards the objective end)",
+              "thumb (wrapped across the front of the tube, starts on viewer's right of the fist and points left)"
+            ],
+            "pass": true
+          },
+          {
+            "who": "woman with telescope in checked jacket and dark skirt",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (pointing down, below the palm)",
+              "index (top, pointing up and right)",
+              "middle",
+              "ring",
+              "little (lowest, pointing right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with telescope in checked jacket and dark skirt",
+            "part": "feet",
+            "reasoning": "Only the legs and skirt are visible. The far leg, on the right, wears a small shoe that points to the right, so the person seems to be walking to the right and away from the viewer. The near leg is bent at the knee, and its foot is kicked up and strongly foreshortened, so its sole faces the viewer. Its heel is at the upper left and its toe at the lower right. The laces and the side of this shoe show on the right, which is the side facing the far leg, so its inner side faces the other foot. Neither leg is clearly the person's left or right, because the body turn can't be seen. Within that limit, I see no mirrored shoe. The knee bends in a believable direction, and the ankle and foot angle work as an exaggerated perspective kick. The far shoe is too small to show clear inner-side detail, but nothing about it looks wrong.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Catch Mercury Before Sunrise",
+      "angle": "high angle, straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small Mercury disc pinched between giant finger and thumb",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, bold even black outline, fine knuckle and fold lines, hairline speed arcs and small burst shapes. Camera high above looking straight down. A giant soft hand with five sausage fingers, one knuckle line each, and a clear full-length thumb reaches at the lens, pinching a tiny round planet between forefinger and thumb. It belongs to a small older woman far away in the upper left corner, skin pale #EEF6E0 identical on face, neck, both hands and arms; her reaching arm widens towards us through a clearly visible elbow, and her other arm is drawn separately holding her hem with its own hand. Her face seen from above in three-quarter: heavy half-closed lids, glance sideways, long snub nose with nostril, crow's feet, furrowed brow, small sullen lips, silver-grey #DBECC1 hair in loose blown strands. Outfit: bright-less cropped rib-knit funnel-neck sweater in #6F7467 over a gingham shirt in #FFFFFF and #192400 with tails out, full dark #192400 drawstring midi skirt, chunky lace-up work boots, oversized square glasses, small collar brooch. Single flat #DBECC1 ground, no horizon, bottom area calm and empty. The Mercury disc is solid lime green (#B5E643), the only lime green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "elderly woman with grey hair and glasses, reaching toward viewer with giant foreground hand",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.05,
+                0.27,
+                0.12,
+                0.33
+              ],
+              [
+                0.42,
+                0.26,
+                0.95,
+                0.6
+              ]
+            ],
+            "feetBox": [
+              0.13,
+              0.34,
+              0.35,
+              0.43
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "elderly woman with grey hair and glasses, reaching toward viewer with giant foreground hand",
+            "part": "hand 1",
+            "fingers": [
+              "thumb (viewer's right, pressed on the dark fabric, tip near the fabric edge)",
+              "index (curled around the fabric, forms the lower bulk of the fist)",
+              "middle (curled, visible as a contour line)",
+              "ring (curled, visible as a contour line)",
+              "little (extended downward on the viewer's left)"
+            ],
+            "pass": true,
+            "problems": [
+              "Hand appears to be the LEFT hand seen from the back with fingers pointing down, so the thumb on the viewer's right is correct.",
+              "The curled fingers are drawn only as loose contour lines, so the count of middle, ring and little fingers is somewhat ambiguous, but it does not go over five.",
+              "Stiff extended little finger looks a bit awkward but is not fused, forked or extra; the wrist looks fine."
+            ]
+          },
+          {
+            "who": "elderly woman with grey hair and glasses, reaching toward viewer with giant foreground hand",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (viewer's far left, pinching the ball)",
+              "index (pressing the top of the ball)",
+              "middle (curled, no nail visible)",
+              "ring (curled)",
+              "little (viewer's far right, extended, nail visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly woman with grey hair and glasses, reaching toward viewer with giant foreground hand",
+            "part": "feet",
+            "reasoning": "The figure faces the viewer, so the boot on the image's left is on her right leg, and the boot on the image's right is on her left leg. Each boot's toe box points slightly outward, away from the other boot, so she is standing with her feet splayed. Each boot's straighter inner edge faces the other boot, and the rounder outer side faces away from the body. The laces sit toward the inner side of each boot, which fits feet that point outward. The ankles meet the legs naturally, and nothing is bent or broken.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Chasing Light Near the Sun",
+      "angle": "giant open palm thrust at the lens, low three-quarter",
+      "headlineZone": "left",
+      "highlightElement": "a small Mercury disc resting on the giant palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): bold, elastic, joyful editorial figure illustration with extreme forced perspective, flat saturated colour, no gradients, bold even black outline, a few fine interior lines, sweeping hairline speed strokes and spiky impact bursts. A running man in his forties, skin #A8B096 identical on face, neck, hands and arms, sprints toward the lens, his far-off small head and shoulders at upper left of centre, leaning hard into the run. His right arm bends once at a clearly visible elbow and thrusts a giant open palm at us, filling the right half and over a third of the height, cropped by the edge: huge soft sausage fingers with single knuckle lines, a clear full-length thumb; his other arm swings separately, a five-finger hand clutching folded papers. Face: heavy narrowed lids, sideways glance, strong long nose with nostril, deadpan straining mouth with a hint of teeth, stubble lines, blown hair strands under a bright-less ribbed beanie. Outfit: long herringbone double-breasted overcoat in #6F7467 flapping open over a black hoodie with a white collar, loose near-white #DBECC1 track trousers with a side stripe, chunky grey sneakers with dark socks, round dark sunglasses. Flat #192400 ground, a big white circle sun behind, left area plain and empty. The Mercury disc is solid lime green (#B5E643), the only lime green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Man in beanie, sunglasses and herringbone coat running toward viewer, hand 2: The hand sits to the viewer's right of the man's head, and the coat sleeve comes in from the bottom right, so it is his LEFT hand.; It is held palm towards us with the fingers up. On a left hand turned this way the thumb should be on the viewer's RIGHT, but here it is on the viewer's LEFT.; So the thumb is on the wrong side and points in towards his own torso, which breaks the rule that the thumb must point away from the body.; Five digits in total, none fused, forked or extra, and the wrist looks fine. The only problem is the thumb side, which makes this look like a right hand on a left arm."
+        ],
+        "people": [
+          {
+            "who": "Man in beanie, sunglasses and herringbone coat running toward viewer",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.11,
+                0.36,
+                0.26,
+                0.47
+              ],
+              [
+                0.58,
+                0.04,
+                0.98,
+                0.52
+              ]
+            ],
+            "feetBox": [
+              0.05,
+              0.45,
+              0.62,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in beanie, sunglasses and herringbone coat running toward viewer",
+            "part": "hand 1",
+            "fingers": [
+              "index (curled around the bills, lower right of fist)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, upper left of fist, where the bills stick out)",
+              "thumb (hidden behind the bills on the lower-right/thumb side)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in beanie, sunglasses and herringbone coat running toward viewer",
+            "part": "hand 2",
+            "fingers": [
+              "thumb (viewer's left)",
+              "index",
+              "middle",
+              "ring",
+              "little (viewer's right)"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand sits to the viewer's right of the man's head, and the coat sleeve comes in from the bottom right, so it is his LEFT hand.",
+              "It is held palm towards us with the fingers up. On a left hand turned this way the thumb should be on the viewer's RIGHT, but here it is on the viewer's LEFT.",
+              "So the thumb is on the wrong side and points in towards his own torso, which breaks the rule that the thumb must point away from the body.",
+              "Five digits in total, none fused, forked or extra, and the wrist looks fine. The only problem is the thumb side, which makes this look like a right hand on a left arm."
+            ]
+          },
+          {
+            "who": "Man in beanie, sunglasses and herringbone coat running toward viewer",
+            "part": "feet",
+            "reasoning": "The man is running toward the viewer, so his right leg is on the viewer's left. That is the front leg, landing heel-first with the sole showing. His left leg is on the viewer's right, bent and kicked up behind him. Front (right) foot: the toe points slightly out toward the viewer's left, which is his outer side. The shoe's upper and laces show on the side toward the other leg, so the inner side faces inward. The heel-strike angle looks natural. Back (left) foot: it is tucked behind the bent knee, seen mostly from the sole and heel, and sits in line with the shin. Both knees bend the right way and both ankles look plausible.",
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

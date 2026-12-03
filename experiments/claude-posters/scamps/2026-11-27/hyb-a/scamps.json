@@ -1,0 +1,517 @@
+{
+  "date": "2026-11-27",
+  "style": "a",
+  "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Turkeys Fall From Alaskan Skies",
+      "angle": "very high angle looking down past a giant foreshortened hand and forearm with a visible elbow, tiny village far below",
+      "headlineZone": "middle",
+      "highlightElement": "the small folded parachute canopy bunched in the pilot's hand, attached to the turkey package",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour lines with tiny pen-lift breaks, one cel-shadow tone per surface, stepped-band skies, thin hatching texture, risograph print feel with paper grain. Palette only #F33446, #FFDBD9, #7D6D6C, #3A0E0F, #000000, #FFFFFF plus tints and shades. Composition: a plain flat band of #FFDBD9 across the middle third of the picture, edge to edge, with no line detail at all. In the top third, a giant pilot's hand and forearm reach down from an open plane window toward camera, strongly foreshortened through a visible bent elbow at the top edge, sleeve of a dark oversized chore jacket over a dark work shirt with a chambray cuff rolled back, skin #FFDBD9 identical on hand and wrist, anatomically correct hand with five fingers, natural knuckles, full-length thumb, gripping a plump turkey wrapped in a string net, just about to let go. In the bottom third, seen from very high above, a tiny remote snowy Alaskan village: a few cabins with red roofs, spruce trees in dark maroon, a frozen river, no roads, three tiny figures in profile looking up, faces just a few dashes. Calm, wry mood. The small folded parachute canopy bunched in the pilot's hand is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Giant person leaning out of the aircraft hatch, dropping the parachute package (mostly cropped by the top edge)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.34,
+                0.28,
+                0.61,
+                0.55
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Small figure on the left of the group of three on the snowy ground, looking up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.342,
+              0.92,
+              0.37,
+              0.955
+            ]
+          },
+          {
+            "who": "Small middle figure of the group of three (shortest), looking up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.37,
+              0.93,
+              0.4,
+              0.96
+            ]
+          },
+          {
+            "who": "Small figure on the right of the group of three, looking up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.4,
+              0.92,
+              0.432,
+              0.955
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Giant person leaning out of the aircraft hatch, dropping the parachute package (mostly cropped by the top edge)",
+            "part": "hand 1",
+            "arm": "The giant leaning out of the aircraft hatch. Their body faces down towards us, and this arm comes from the shoulder on the viewer's left, so it is their RIGHT arm. We see the back of the hand with the fingers pointing down. On a right hand seen from the back with the fingers down, the thumb belongs on the viewer's RIGHT, and that is where it is, reaching towards the parachute.",
+            "fingers": [
+              "little (viewer's far left)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (viewer's right, by the green parachute)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Small figure on the left of the group of three on the snowy ground, looking up",
+            "part": "feet",
+            "legs": "The figure stands at three-quarter view, turned towards the picture's right. The leg on the picture's left is the person's RIGHT leg, and its inner side faces right in the picture. The leg on the picture's right is the person's LEFT leg, and its inner side faces left in the picture.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "right side of picture, toward the other foot",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "left side of picture, toward the other foot",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": [
+              "Very small, simplified figure; the shoes are plain rounded shapes with no clear arch, so the inside/outside call is only an estimate. Nothing looks wrong: the shoes match, and the knees and ankles bend normally."
+            ]
+          },
+          {
+            "who": "Small middle figure of the group of three (shortest), looking up",
+            "part": "feet",
+            "legs": "The figure is tiny and seems to be seen from behind, turned slightly to the right of the picture. If so, the leg on the picture's left is the person's LEFT and the leg on the picture's right is their RIGHT. The left leg's inner side faces picture-right, and the right leg's inner side faces picture-left. Both legs are straight with no broken or reversed knees.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (toward the other leg; the sole is a plain rounded shape, with no clear arch drawn)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (toward the other leg; the sole is a plain rounded shape, with no clear arch drawn)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Small figure on the right of the group of three, looking up",
+            "part": "feet",
+            "legs": "The figure is seen from behind, so their left leg is on the picture's left and their right leg is on the picture's right. The left leg's inner side faces picture-right and the right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Where No Road Reaches",
+      "angle": "straight-down very high bird's-eye view over a winding frozen river valley",
+      "headlineZone": "column-left",
+      "highlightElement": "the windsock at the tiny gravel airstrip",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour lines with small pen-lift breaks, flat colour areas, one cel-shadow tone per surface, no soft gradients, thin-line hatching texture, risograph print feel with paper grain. Palette only #F33446, #FFDBD9, #7D6D6C, #3A0E0F, #000000, #FFFFFF plus tints and shades. Composition: the left 45% of the picture, top to bottom, is plain flat #FFDBD9 ground with no detail and no line work. The right side and bleeding off the right edge shows a dramatic straight-down aerial view of a remote Alaskan valley: a wide frozen river curling in S-bends in white and pale pink with ripple lines, snow-covered ground hatched with short blades of dry grass, dense spruce forest in dark maroon #3A0E0F and grey #7D6D6C with hard-edged shadow shapes, a tight cluster of six small cabins with red #F33446 roofs and woodsmoke, a short gravel airstrip, and not a single road anywhere. High above, the small shadow and the tiny shape of a bush plane crossing the river. Quiet, vast, observant mood, big simple spaces against small precise detail. The windsock at the tiny gravel airstrip is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Dinner Arrives by Parachute",
+      "angle": "very low worm's-eye view looking up from the snow at figures and a descending parachute",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the small child's knitted beanie",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour lines with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, thin hatching on snow and bark, risograph print feel with paper grain. Palette only #F33446, #FFDBD9, #7D6D6C, #3A0E0F, #000000, #FFFFFF plus tints and shades. Composition: the left 30% and right 30% strips are plain flat #FFDBD9 ground the whole height, no detail; all the drawing sits in a central column 40% wide. Very low camera in the snow looking up: in the lower part, three villagers from a remote Alaskan community seen from behind and in profile, faces tiny and simply drawn, all gazing up. An elderly Yup'ik man, skin #7D6D6C, deep-set heavy brow, wears a long funnel-collar checked wool overcoat, cropped light jeans, suede hiking boots, washed dad cap pulled low. A broad woman, skin #B58F8C, round glasses, wears a long boxy small-check wool coat over a long dark drapey skirt, slouchy ribbed socks, chunky trail sneakers. A small child, skin #5A3A39, in a chunky oversized knit, wide trousers and boots, points up. Above them, tall spruce trunks and a stepped-band pink sky, and a plump turkey dangling under a white parachute drifting down, drawn small and precise. Warm, quietly humorous. The small child's knitted beanie is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Five fingers, natural hands. No text or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Elderly man in cap and plaid coat (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.3,
+                0.66,
+                0.37,
+                0.72
+              ]
+            ],
+            "feetBox": [
+              0.13,
+              0.77,
+              0.38,
+              0.94
+            ]
+          },
+          {
+            "who": "Woman with glasses and bun in checked coat (center)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.6,
+                0.66,
+                0.66,
+                0.72
+              ]
+            ],
+            "feetBox": [
+              0.41,
+              0.84,
+              0.65,
+              0.95
+            ]
+          },
+          {
+            "who": "Child in yellow beanie pointing (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.64,
+                0.54,
+                0.69,
+                0.59
+              ],
+              [
+                0.84,
+                0.76,
+                0.88,
+                0.8
+              ]
+            ],
+            "feetBox": [
+              0.7,
+              0.76,
+              0.87,
+              0.94
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly man in cap and plaid coat (left)",
+            "part": "hand 1",
+            "arm": "The elderly man's RIGHT arm. He faces away from us, so his right side is on the viewer's right, and the arm hangs down from his right shoulder. We see the back of the hand with the fingers pointing down. The thumb belongs on the outer side, the viewer's right, turned forward and out of sight.",
+            "fingers": [
+              "little (leftmost, shortest)",
+              "ring",
+              "middle",
+              "index (rightmost)",
+              "thumb hidden on the viewer's right, in front of the hand"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Elderly man in cap and plaid coat (left)",
+            "part": "feet",
+            "legs": "He's seen from behind, turned toward picture-right. His LEFT leg is on the picture's left and his RIGHT leg is on the picture's right. The left leg's inner side faces picture-right and the right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "facing away from the viewer (boot is side-on with the toe pointing picture-right, so the inside points into the picture, toward the right leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "facing the viewer, toward picture-left (boot is side-on with the toe pointing picture-right, so the inside turns back toward the left leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses and bun in checked coat (center)",
+            "part": "hand 1",
+            "arm": "The woman with glasses and a bun in the centre. She faces away from us, so we see her back, and her right arm is on the viewer's right. The boxed hand comes from the sleeve on the viewer's right, so it is her RIGHT arm. The hand hangs relaxed at her side, and we see the back and outer edge of the hand. Her thumb should be on the far side of the hand, towards her front and away from us, so it is naturally hidden behind the hand.",
+            "fingers": [
+              "index (hidden or overlapped, far side)",
+              "middle",
+              "ring",
+              "little",
+              "fourth visible finger (the outermost curled finger, consistent with the index/middle overlap)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses and bun in checked coat (center)",
+            "part": "feet",
+            "legs": "Seen from behind: her LEFT leg is on the picture's left and her RIGHT leg is on the picture's right. The inner side of the left leg faces picture-right, and the inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Child in yellow beanie pointing (right)",
+            "part": "hand 1",
+            "arm": "The child in the yellow beanie's LEFT arm. The child has their back to us, so their left shoulder is on the viewer's left, and the raised arm comes up from that shoulder. It is a left hand, seen from the back (knuckles towards us), fingers up, so the thumb should be on the viewer's RIGHT.",
+            "fingers": [
+              "index (raised and pointing up, on the viewer's right side of the fist, next to where the thumb is)",
+              "thumb (tucked in, only its outline shows at the lower right beside the index; not fully visible)",
+              "middle (curled, first knuckle bump to the left of the index)",
+              "ring (curled, next knuckle bump)",
+              "little (curled, last knuckle bump on the viewer's far left)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Child in yellow beanie pointing (right)",
+            "part": "hand 2",
+            "arm": "The child in the yellow beanie's RIGHT arm. The child has their back to us, so their right arm is on the viewer's right; the raised pointing arm is their left. This right arm hangs straight down at their side. We see mostly the back and outer edge of the hand, and the thumb should be on the front side, facing away from us, so it is hidden.",
+            "fingers": [
+              "index (curled)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Child in yellow beanie pointing (right)",
+            "part": "feet",
+            "legs": "The child is seen from behind (back pockets show), so the child's LEFT leg is on the picture's left and the RIGHT leg is on the picture's right. The inner side of the left leg faces picture right, and the inner side of the right leg faces picture left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (toe angled toward picture left, so the inner arch side faces toward the viewer and picture right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (toe angled toward picture left; the outer heel-counter curve shows on the picture-right side)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Turkeys Fall From Alaskan Skies",
+      "angle": "one-point interior cutaway looking down the length of a bush plane's cargo bay toward the open door",
+      "headlineZone": "bottom",
+      "highlightElement": "the cargo strap on the box nearest the open door",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour lines with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, thin hatching texture and rivet lines, hard-edged light pools, risograph print feel with paper grain. Palette only #F33446, #FFDBD9, #7D6D6C, #3A0E0F, #000000, #FFFFFF plus tints and shades. Composition: the bottom 30% of the picture is plain flat #3A0E0F ground with no detail. In the upper 70%, a strong one-point perspective inside the narrow cargo bay of a small bush plane, ribbed fuselage converging on a big open door at the far end showing a stepped-band pink-and-white sky and snowy peaks. Stacked cardboard boxes of turkeys line both walls. Two crew seen from behind and in profile, faces drawn with a few dashes, absorbed in the work: a pilot woman, skin #B58F8C, with a heavy brow and small hoop earring, in a cropped fuzzy half-zip fleece with kangaroo pocket, very wide balloon-leg trousers pooling over chunky trail sneakers, snug light beanie; and a stocky older man, skin #5A3A39, moustache, in a boxy dark fleece jacket with funnel collar, off-white trousers cropped at the ankle, chunky black lug-sole boots, sliding a box toward the door. Five fingers, natural knuckles, full-length thumbs. Light pours through the door in a hard-edged pool. The cargo strap on the box nearest the open door is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person in pink fleece and beanie, back to viewer, left",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.37,
+                0.49,
+                0.43,
+                0.55
+              ]
+            ],
+            "feetBox": [
+              0.15,
+              0.43,
+              0.47,
+              0.78
+            ]
+          },
+          {
+            "who": "Older man in dark jacket and white trousers carrying box, right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.53,
+                0.45,
+                0.62,
+                0.51
+              ]
+            ],
+            "feetBox": [
+              0.6,
+              0.45,
+              0.96,
+              0.74
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person in pink fleece and beanie, back to viewer, left",
+            "part": "hand 1",
+            "arm": "The arm belongs to the person in the pink fleece and beanie, who stands with her back to us. It is her RIGHT arm, which is on the viewer's right because she faces away. The arm hangs at her side and we see the back and outer edge of her right hand. Her thumb would be at the front of the hand, away from us and on the far side, so it is hidden.",
+            "fingers": [
+              "index (leftmost tip, nearest the thigh)",
+              "middle",
+              "ring",
+              "little (rightmost, slim outer edge)",
+              "thumb hidden on the far side of the hand"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person in pink fleece and beanie, back to viewer, left",
+            "part": "feet",
+            "legs": "The person faces away from the viewer, so their LEFT leg is on the picture's left and their RIGHT leg is on the picture's right. The left leg's inner side faces picture-right, and the right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in dark jacket and white trousers carrying box, right",
+            "part": "hand 1",
+            "arm": "The older man's LEFT arm. He faces the viewer's left, so his left side is the one nearest us, and this arm comes from his near shoulder. We see the back of the hand with the fingers pointing down and to the left, so the thumb should be on the upper side. It is.",
+            "fingers": [
+              "thumb",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in dark jacket and white trousers carrying box, right",
+            "part": "feet",
+            "legs": "The man faces picture-left and is turned partly away from us (back pocket showing), so his left side is nearer the viewer. The forward leg on the picture left is his RIGHT leg; its inner side faces picture right. The trailing leg on the picture right, with its heel lifted, is his LEFT leg; its inner side faces picture left.",
+            "feet": [
+              {
+                "leg": "right (front, picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (rear, picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

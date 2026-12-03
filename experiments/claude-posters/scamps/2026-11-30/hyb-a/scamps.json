@@ -1,0 +1,275 @@
+{
+  "date": "2026-11-30",
+  "style": "a",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "side-on cutaway cross-section of soil, slightly high",
+      "headlineZone": "column-left",
+      "highlightElement": "one earthworm curled in its burrow",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine dark worn contour lines with tiny pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Portrait 1:1.41. The left 45% of the picture, top to bottom, is plain flat deep violet (#25163B) ground with no detail at all, left clear for a headline. On the right 55% a cutaway cross-section of English heathland soil: a strip of grass with short hatched blades along the top, a big weathered mossy stone half sunk into the turf, and below it layered soil bands in #736F7C, #8D2EEE shades and #E9DFFE tints, each layer drawn with thin-line hatching and pebbles. Many winding earthworm burrows and small coiled worm casts show how the stone is slowly sinking, with tiny pale arrows-free, text-free detail. The worms are drawn in pale lilac #E9DFFE and mauve outlines in black ink. Colours only from #8D2EEE, #E9DFFE, #736F7C, #25163B, #000000, #FFFFFF and their tints and shades. The one earthworm curled in its burrow beneath the stone is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "very high looking down, giant reaching hand foreshortened through a visible elbow",
+      "headlineZone": "middle",
+      "highlightElement": "small marker peg beside the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine dark worn contour lines with small breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Portrait 1:1.41. A plain flat band across the middle third of the picture, edge to edge, is solid pale lilac (#E9DFFE) with no detail and nothing crossing it. Above the band, a giant human arm reaches down from the top edge in a rolled-up cuffed chore-jacket sleeve of dark #25163B twill, the limb strongly foreshortened with a clearly bent visible elbow, the hand open toward the lower scene with five fingers, natural knuckles and a full-length thumb; skin is flat mid shade #736F7C on hand and wrist, with one hard shadow shape. Below the band, a lone mossy boulder sits in a field of short hatched grass and tiny worm casts, drawn in #8D2EEE shades, #736F7C and #25163B with a hard cast shadow, the hand's reach implied toward it. Only palette colours #8D2EEE, #E9DFFE, #736F7C, #25163B, #000000, #FFFFFF with tints and shades. The small marker peg beside the stone is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Reaching person (only the arm in a dark sleeve, coming from the top edge)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.26,
+                0.24,
+                0.65,
+                0.5
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Reaching person (only the arm in a dark sleeve, coming from the top edge)",
+            "part": "hand 1",
+            "arm": "The reaching person's RIGHT arm, in a dark sleeve, coming in from the top-right edge; their body is off-panel above. We see the back of the hand (nails and knuckles show) with the fingers pointing down, so the thumb should be on the viewer's RIGHT, and it is.",
+            "fingers": [
+              "little (leftmost)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (viewer's right, spread apart)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "straight down bird's-eye view along a narrow path",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "woman's knitted beanie",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine dark worn contour lines with small pen-lift breaks, one cel-shadow tone per surface, thin-line hatching, risograph print feel with paper grain. Portrait 1:1.41. The left 30% and right 30% strips are plain flat deep violet (#25163B) ground, with no detail, the full height. The subject occupies a central column 40% wide, top to bottom, seen from very high looking straight down: a sandy woodland path on Leith Hill in pale #E9DFFE with bracken fronds in #8D2EEE and #736F7C hatched, small mounds of worm casts, and at the bottom a lone grey stone with a hard shadow. An older woman of about sixty, stocky, skin flat mid shade #736F7C on face, neck and hands, walks slowly along the path seen from above and slightly behind, her small face in near profile drawn with a dash eye, a single nose line and short mouth line, round glasses. She wears a snug knitted beanie, a chunky boxy crewneck sweater in #25163B over a white shirt with the tail hanging out, high-waisted wide trousers cropped above the ankle in #736F7C, buckled suede clogs and violet #8D2EEE socks. Five fingers, natural hands. Palette only #8D2EEE, #E9DFFE, #736F7C, #25163B, #000000, #FFFFFF with tints and shades. The woman's beanie is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "older person in neon beanie, glasses, navy sweater and grey trousers walking on path",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.315,
+                0.475,
+                0.375,
+                0.545
+              ],
+              [
+                0.605,
+                0.505,
+                0.67,
+                0.575
+              ]
+            ],
+            "feetBox": [
+              0.38,
+              0.46,
+              0.62,
+              0.785
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older person in neon beanie, glasses, navy sweater and grey trousers walking on path",
+            "part": "hand 1",
+            "arm": "The older person's right arm. They face us, so the arm on the viewer's left is their right, and it runs straight up to their right shoulder. It hangs relaxed at their side, fingers pointing down. We mostly see the back and outer edge of the hand, and the thumb is on the viewer's right, towards the body, pointing forward. That is normal for a right hand hanging at the side.",
+            "fingers": [
+              "thumb (viewer's right, separate, nail showing)",
+              "index (longest tip, at the bottom)",
+              "middle (small tip peeking between index and thumb)",
+              "ring (curled, shown by an outline on the viewer's left)",
+              "little (curled, outer edge on the viewer's left)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older person in neon beanie, glasses, navy sweater and grey trousers walking on path",
+            "part": "hand 2",
+            "arm": "The older person's LEFT arm. They face the viewer, so it hangs on the viewer's right from their left shoulder. Back of the hand faces us, fingers point down and the arm hangs relaxed, so the thumb should be toward their body, on the viewer's LEFT.",
+            "fingers": [
+              "thumb (separate digit on viewer's left, toward the body)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older person in neon beanie, glasses, navy sweater and grey trousers walking on path",
+            "part": "feet",
+            "legs": "The person walks toward the viewer, so their RIGHT leg is on the picture's left and is stepping forward (lower in the frame). Their LEFT leg is on the picture's right and is set back. The inner side of the right leg faces picture-right, and the inner side of the left leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "picture right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "picture left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "one-point interior perspective down a long study",
+      "headlineZone": "top",
+      "highlightElement": "desk lamp shade",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine dark worn contour lines with small breaks, one cel-shadow tone per surface, stepped light shapes, risograph print feel with paper grain. Portrait 1:1.41. The top 30% of the picture is plain flat deep violet (#25163B) ground with no detail. Below it, a strict one-point perspective view down a long Victorian naturalist's study: floorboards in #736F7C and #8D2EEE shades converging to a tall window at the far end, hard-edged pools of pale #E9DFFE sunlight and window-bar shadows across the floor, bookshelves with thin-line spines along the side walls, and a long table holding flowerpots of soil and glass jars with worm casts. At the table an elderly man with a white beard and heavy brow, skin flat deep shade #4A3A63 on face, neck and hands, stands in profile absorbed in a pot, face drawn with a dot eye and few lines. He wears an unstructured dark chore jacket open over a dark work shirt with a chambray cuff showing, faded light khaki work trousers with deep rolled cuffs, chunky dark hiking boots with light laces. Hands have five fingers and natural knuckles. Palette only #8D2EEE, #E9DFFE, #736F7C, #25163B, #000000, #FFFFFF with tints and shades. The desk lamp shade is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "elderly bearded man in dark jacket and khaki trousers, standing at the table potting plants",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.62,
+                0.53,
+                0.73,
+                0.59
+              ],
+              [
+                0.63,
+                0.55,
+                0.72,
+                0.6
+              ]
+            ],
+            "feetBox": [
+              0.41,
+              0.6,
+              0.61,
+              0.88
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "elderly bearded man in dark jacket and khaki trousers, standing at the table potting plants",
+            "part": "hand 1",
+            "arm": "The elderly bearded man's RIGHT arm. It comes from his near shoulder: he faces right, towards the table, so his right side is towards us. We see the back and outer edge of the right hand with the fingers curled down into the pot. The thumb is on the far side, away from us, hidden behind the hand, which is correct for a right hand seen from his right side.",
+            "fingers": [
+              "index (curled down into the pot, front)",
+              "middle (curled, partly visible)",
+              "ring (curled, partly visible)",
+              "little (curled, nearest the outer edge of the hand)",
+              "thumb (hidden on the far side of the hand, as expected)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly bearded man in dark jacket and khaki trousers, standing at the table potting plants",
+            "part": "hand 2",
+            "arm": "The elderly bearded man's RIGHT arm. He stands in profile facing right, toward the table, so his right side is towards us, and the boxed hand comes from the near sleeve with the visible cuff. We see the back of the hand as it reaches forward and grips into the pot. The thumb should be on the far, upper side of the hand, away from us, and it is mostly hidden.",
+            "fingers": [
+              "index (curled down over the pot rim)",
+              "middle (curled, partly visible beside the index)",
+              "ring (hidden inside the pot / behind the fist)",
+              "little (hidden inside the pot / behind the fist)",
+              "thumb (hidden on the far side of the hand)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "elderly bearded man in dark jacket and khaki trousers, standing at the table potting plants",
+            "part": "feet",
+            "legs": "The man faces picture-right in profile, so his left side is toward the viewer. The near leg, lower in the picture with the foot at the bottom left, is his LEFT leg. The far leg, higher and behind it, is his RIGHT leg. The left leg's inner side faces up and back into the picture, toward the right leg. The right leg's inner side faces down and toward the viewer, toward the left leg.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "upper/back side of the foot, away from the viewer, toward the far right leg. We see its outer side in profile, with the toe pointing right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "lower/front side of the foot, toward the viewer and the near left leg. Its inner side shows, with the toe pointing right",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

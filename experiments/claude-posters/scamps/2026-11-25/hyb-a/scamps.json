@@ -1,0 +1,300 @@
+{
+  "date": "2026-11-25",
+  "style": "a",
+  "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": null,
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Back From Functional Extinction",
+      "angle": "high angle past a giant reaching hand, forearm foreshortened through a visible elbow, over a tiny hillside far below",
+      "headlineZone": "middle",
+      "highlightElement": "a single small chestnut leaf on the sapling held in the giant hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine, slightly worn black contour lines with tiny breaks, one cel-shadow tone per surface, no soft gradients, thin hatched texture, risograph print feel with paper grain. A plain flat cream (#F1E5B8) band fills the middle third of the picture edge to edge, with absolutely no detail or line in it, nothing crossing it. In the top third, a giant bare forearm and hand reach in from the top edge, the arm bending at a clearly drawn elbow and foreshortened toward us, fingers gently cupping a small chestnut sapling in a ball of soil; five fingers, natural knuckles, full-length thumb; skin flat #9C988A on hand and arm, sleeve a rolled cuff of dark brown #261F01 twill. In the bottom third, a steep Appalachian hillside seen from above, cream and grey (#757265) with hatched grass blades and rows of tiny saplings with tubes, and one small woman in profile planting: skin #4A4535, simple dot eye, short mouth line, hair in a high topknot, round glasses, boxy cropped twill chore jacket open over a flared dark denim midi skirt, loose dark scarf with tails, moccasins with slouchy ribbed socks, slouchy suede tote at her feet. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The chestnut leaf is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Giant foreground arm and hand holding the seedling (arm cropped by the top frame edge)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.48,
+                0.3,
+                0.84,
+                0.48
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Woman with glasses and scarf planting a seedling on the hillside",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.38,
+                0.74,
+                0.46,
+                0.8
+              ]
+            ],
+            "feetBox": [
+              0.43,
+              0.85,
+              0.63,
+              0.95
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Giant foreground arm and hand holding the seedling (arm cropped by the top frame edge)",
+            "part": "hand 1",
+            "arm": "The giant foreground figure's RIGHT arm. The figure is off-frame at the top left, and the sleeved arm reaches down and to the right across the picture. The hand is cupped palm-up and seen from the side, holding the root ball. If the arm points to the viewer's right with the palm up, a right hand's thumb sits on the side nearest the viewer, away from the body. That is what we see: the thumb is on the near side, at the upper left of the hand, curled over the front of the soil, and the fingers wrap around the right side.",
+            "fingers": [
+              "thumb (near side, curled over the soil, nail visible)",
+              "index (fingertip at upper right, around the soil)",
+              "middle (fingertip next to the index)",
+              "ring (curled under, partly hidden)",
+              "little (lowest curled finger, partly hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses and scarf planting a seedling on the hillside",
+            "part": "hand 1",
+            "arm": "The woman with glasses and scarf. She faces the viewer's left, so her left side is nearer to us. The main hand comes from the nearer, lower sleeve cuff, so it is her LEFT arm. We see the back and outer side of the hand as it cups the soil ball from below, with the fingers pointing to the viewer's left and curling under. The thumb should be on the upper side, lying over the top of the soil ball, and that is where it is.",
+            "fingers": [
+              "thumb (over the top of the soil ball)",
+              "index",
+              "middle",
+              "ring",
+              "little (lowest, curling under the soil)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman with glasses and scarf planting a seedling on the hillside",
+            "part": "feet",
+            "legs": "She faces picture-left in near-profile, so we see her left side. The picture-right leg is lower and nearer the viewer, so it is her LEFT leg. The picture-left leg is further away and steps uphill, so it is her RIGHT leg. The inner side of the picture-left leg faces picture-right, and the inner side of the picture-right leg faces picture-left, so the inner sides face each other.",
+            "feet": [
+              {
+                "leg": "right (picture-left leg)",
+                "insideSide": "right (toward the other leg; the side away from the viewer, with the toe pointing left)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right leg, partly hidden by the bag)",
+                "insideSide": "left (toward the other leg; we see the outer side nearest the viewer)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Forest Remembers Its Giant",
+      "angle": "very low worm's-eye looking straight up the trunk of an enormous tree, slight fish-eye at the edges",
+      "headlineZone": "column-left",
+      "highlightElement": "one spiky chestnut burr hanging on a branch",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour lines with small pen-lift breaks, flat colour with one cel-shadow tone per surface, stepped-band sky, thin-line bark grooves and hatched grass, risograph print feel with paper grain. The left 45% of the picture, top to bottom, is plain flat cream (#F1E5B8) with no detail at all. On the right side, a colossal American chestnut trunk rises from the bottom edge, seen from very low and looking up, its deeply grooved bark in dark brown #261F01 and grey #757265 with hatched lines, huge limbs spreading and bleeding off the right and top edges into a canopy of long toothed leaves in flat grey and dark shades, pale white (#FFFFFF) sky patches in stepped bands between. At the base, tiny in scale, an elderly man seen from behind in three-quarter profile gazing upward, skin #F1E5B8 tint slightly shaded, small dash eye, heavy brow, long funnel-collar checked wool overcoat closed at the chest, light cropped straight jeans, suede hiking boots, washed dad cap pulled low; hands at his sides with five fingers each. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The chestnut burr is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "older man in flat cap and checked overcoat standing at base of tree, looking up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.72,
+                0.805,
+                0.765,
+                0.85
+              ]
+            ],
+            "feetBox": [
+              0.73,
+              0.865,
+              0.865,
+              0.965
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older man in flat cap and checked overcoat standing at base of tree, looking up",
+            "part": "hand 1",
+            "arm": "The older man's LEFT arm. We see him mostly from behind as he faces the tree to the upper left, so his left arm hangs on the viewer's left. The hand hangs down with its back towards us, so the thumb should be on the viewer's right, on the side towards his coat/torso.",
+            "fingers": [
+              "little (viewer's far left)",
+              "ring",
+              "middle",
+              "index",
+              "thumb (viewer's right, beside the coat)"
+            ],
+            "pass": true,
+            "problems": [
+              "Minor: the thumb is drawn almost like a fifth parallel finger instead of a clearly separate thumb, but it is on the correct side and the count is five"
+            ]
+          },
+          {
+            "who": "older man in flat cap and checked overcoat standing at base of tree, looking up",
+            "part": "feet",
+            "legs": "Seen from behind (the coat's back vent is centred), turned three-quarters to his left towards the tree. His LEFT leg is on the picture's left, and its inner side faces right towards the other leg. His RIGHT leg is on the picture's right, and its inner side faces left. Both boots point to the picture's left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right (towards the other boot; the visible near side is the inside/arch side because he is turned to his left)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left (towards the left boot, partly hidden behind it; the visible side is the outer side)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "A Century After the Blight",
+      "angle": "very high straight-down bird's-eye view of a forest floor",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small survey tag tied to the young sapling",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour lines with small breaks, flat colour areas, one cel-shadow tone per surface, thin-line hatching, hard-edged shadow shapes, risograph print feel with paper grain. The left 30% and right 30% strips are plain flat cream (#F1E5B8), perfectly empty, the whole height. The subject stays in a central column 40% wide, top to bottom, looking straight down on a forest floor in grey #757265 and dark brown #261F01: fallen leaves drawn as short hatched strokes, a long grey fallen silvery dead chestnut log running down the column with bark grooves and a few pale (#FFFFFF) fungus shelves, and in the middle a slender young chestnut sapling with long toothed leaves casting a hard shadow. Beside it kneels a field researcher seen from above and behind, face in tiny profile with a few lines, glasses, skin deep shade #4A4535, hands carefully holding a protective mesh tube with five clear fingers and true thumb; unstructured dark chore jacket open over a dark work shirt with chambray cuff, faded light khaki work pants with deep rolled cuffs, chunky dark hiking boots with light laces. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The survey tag is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person crouching at right in dark jacket and khaki trousers, fitting a mesh guard round a sapling",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.61,
+                0.52,
+                0.7,
+                0.6
+              ],
+              [
+                0.53,
+                0.56,
+                0.64,
+                0.67
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.63,
+              0.81,
+              0.93
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person crouching at right in dark jacket and khaki trousers, fitting a mesh guard round a sapling",
+            "part": "hand 1",
+            "arm": "The crouching person's RIGHT arm. They face the viewer's left in profile, so their left side is nearest us. The boxed arm comes from the upper, far shoulder (the lower arm holding the mesh is the near left arm). The hand points left, held in a pinch grip with the thumb on top. We see mostly the palm/inner side, with the thumb uppermost, on the side away from the torso, pressing the tag against the fingers. That is correct for a right hand turned this way.",
+            "fingers": [
+              "thumb (on top, pressing the yellow tag)",
+              "index (curled under the tag, opposite the thumb)",
+              "middle, ring and little (curled into the fist, hidden behind the palm/tag)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person crouching at right in dark jacket and khaki trousers, fitting a mesh guard round a sapling",
+            "part": "hand 2",
+            "arm": "The crouching man's LEFT arm. He faces the viewer's left, so his left side is toward us. This is the near arm, coming from the lower jacket sleeve. We see the back of his left hand, fingers pointing up, so the thumb should be on the viewer's RIGHT, and it is.",
+            "fingers": [
+              "thumb (upper right, separate from the fingers, gripping the mesh)",
+              "index (top left, curled round the mesh)",
+              "middle",
+              "ring",
+              "little (lowest on the left edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person crouching at right in dark jacket and khaki trousers, fitting a mesh guard round a sapling",
+            "part": "feet",
+            "legs": "The person crouches facing picture-left, so we see their LEFT side. The near, visible bent leg (knee forward to the left, shin down to the shoe) is their LEFT leg. Their RIGHT leg is hidden behind it, on the far side away from the viewer, so the inner side of the left leg faces away from the viewer, into the picture.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "away from viewer (hidden far side); the visible profile is the outer side, with a full, straight sole edge and no arch dip",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "The Forest Remembers Its Giant",
+      "angle": "side-on cutaway cross-section of the ground, with a one-point view into the soil",
+      "headlineZone": "top",
+      "highlightElement": "a single new shoot of leaves sprouting from the old stump",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine black contour lines slightly worn with small breaks, flat colour with one cel-shadow tone per surface, thin-line hatching for soil and bark, risograph print feel with paper grain. The top 30% of the picture is plain flat cream (#F1E5B8) with no detail or line. Below it, a cutaway slice of the forest floor runs edge to edge: at the surface, a vast, weathered, hollow grey (#757265) stump of a long-dead giant chestnut, its rings and bark grooves drawn in thin lines, with a few young shoots with toothed leaves rising from its edge. Underground, the cutaway reveals a great spreading root system in dark brown #261F01 and grey, reaching wide like a ghost of the old tree, with hatched soil layers, small stones, earthworms and thin white (#FFFFFF) fungal threads. Around the stump, low grassy hillside blades in hatching and the ghostly outline of far-off ridges in stepped grey bands. No people. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The new shoot of leaves is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

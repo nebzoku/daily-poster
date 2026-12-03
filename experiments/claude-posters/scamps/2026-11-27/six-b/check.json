@@ -1,0 +1,142 @@
+{
+  "scamp-01.png": {
+    "error": "checker gave no report"
+  },
+  "scamp-02.png": {
+    "pass": false,
+    "problems": [
+      "Giant man in orange beanie and long dark coat, stepping toward viewer, hand 2: 0 fingers"
+    ],
+    "people": [
+      {
+        "who": "Giant man in orange beanie and long dark coat, stepping toward viewer",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0.5,
+            0.21,
+            0.59,
+            0.29
+          ],
+          [
+            0.81,
+            0.33,
+            0.89,
+            0.4
+          ]
+        ],
+        "feetBox": [
+          0.05,
+          0.26,
+          0.83,
+          0.97
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Giant man in orange beanie and long dark coat, stepping toward viewer",
+        "part": "hand 1",
+        "arm": "The man's RIGHT arm. He faces us, so his right side is on the viewer's left. The coat sleeve bends across his chest, and the hand cradles the turkey from underneath. Palm turned up into the turkey; we mostly see the underside and side of the hand. The thumb points up in front of the turkey, on the side nearest the viewer (left-centre in the close-up). That's consistent with a right hand cupped under an object with its fingers pointing toward his left side.",
+        "fingers": [
+          "thumb (pointing up into the front of the turkey)",
+          "index (curling around the turkey to the right)",
+          "middle",
+          "ring",
+          "little (mostly hidden behind the ring finger and the turkey)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Giant man in orange beanie and long dark coat, stepping toward viewer",
+        "part": "hand 2",
+        "arm": "The giant man in the orange beanie and long dark coat is facing us. The boxed hand comes from the shoulder on the viewer's right, so it is his LEFT arm. It hangs at his side holding a coiled rope. We see the back of the hand, with the fingers pointing down. A left hand seen from the back with the fingers down has its thumb on the viewer's left, towards his body, and that's where it is here: it curls around the rope."
+      },
+      {
+        "who": "Giant man in orange beanie and long dark coat, stepping toward viewer",
+        "part": "feet",
+        "reasoning": "The man faces the viewer. His raised leg, with the sole of the boot pushed toward us, is on the viewer's left, so it's his right leg. His planted leg on the viewer's right is his left leg. On the raised right boot, the toe points up and the heel down. The shoe's upper and laces show along the viewer's right edge, which is the side toward the other leg, so the inner side faces inward as it should. The sole outline doesn't clearly show a mirrored arch. The planted left boot sits under the left leg with its toe angled slightly outward, and the ankle and rolled cuff look natural. The raised knee bends forward the right way, and neither ankle joint looks broken.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": false,
+    "problems": [
+      "Woman with glasses, orange sweater and dark skirt, reaching toward the viewer with a giant foreshortened hand, hand 1: The thumb is on the wrong side. This is her right hand with the palm towards us, so the thumb should be on the viewer's left. Instead it is on the viewer's right and points in towards her own torso. That makes the hand look like a left hand on a right arm."
+    ],
+    "people": [
+      {
+        "who": "Woman with glasses, orange sweater and dark skirt, reaching toward the viewer with a giant foreshortened hand",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "handBoxes": [
+          [
+            0,
+            0.03,
+            0.54,
+            0.49
+          ],
+          [
+            0.55,
+            0.435,
+            0.66,
+            0.485
+          ]
+        ],
+        "feetBox": [
+          0.43,
+          0.6,
+          0.69,
+          0.815
+        ]
+      }
+    ],
+    "closeups": [
+      {
+        "who": "Woman with glasses, orange sweater and dark skirt, reaching toward the viewer with a giant foreshortened hand",
+        "part": "hand 1",
+        "arm": "The woman's RIGHT arm. The orange sleeve comes from the shoulder on the viewer's left, and she is facing us. We see the palm (it has palm creases) with the fingers pointing up. For a right hand held this way, the thumb should be on the viewer's LEFT, pointing away from her body.",
+        "fingers": [
+          "thumb (on the viewer's right, sticking out sideways towards her torso)",
+          "index (next to the thumb, tall finger)",
+          "middle (tallest, centre-left)",
+          "ring (cut off at the left edge, top)",
+          "little (cut off at the left edge, lower down)"
+        ],
+        "pass": false,
+        "problems": [
+          "The thumb is on the wrong side. This is her right hand with the palm towards us, so the thumb should be on the viewer's left. Instead it is on the viewer's right and points in towards her own torso. That makes the hand look like a left hand on a right arm."
+        ]
+      },
+      {
+        "who": "Woman with glasses, orange sweater and dark skirt, reaching toward the viewer with a giant foreshortened hand",
+        "part": "hand 2",
+        "arm": "The woman's LEFT arm (it rises from the shoulder on the viewer's right, and she faces us). The hand is held flat across her forehead to shade her eyes, palm down towards her face, so we see the back and edge of the hand. Her fingers point towards the viewer's left. The thumb should be tucked underneath on the side nearest her face, so it's mostly hidden.",
+        "fingers": [
+          "index",
+          "middle",
+          "ring",
+          "little",
+          "thumb (mostly hidden under the hand against her forehead)"
+        ],
+        "pass": true,
+        "problems": []
+      },
+      {
+        "who": "Woman with glasses, orange sweater and dark skirt, reaching toward the viewer with a giant foreshortened hand",
+        "part": "feet",
+        "reasoning": "The person faces the viewer, so the leg on the image's left is her right leg and the leg on the image's right is her left leg. Both boots point outward in a toe-out stance: the right boot points down and to the left, and the left boot points to the right. Their heels and inner ankle sides face each other in the middle, and their outer edges face away from the body. The boots mirror each other correctly. Both ankles join the legs at believable angles, and nothing looks bent or broken.",
+        "pass": true,
+        "problems": []
+      }
+    ]
+  }
+}

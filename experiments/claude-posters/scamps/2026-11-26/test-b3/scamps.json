@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-26",
+  "style": "b",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "One Hand, Two Wheels",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "the cricket ball pinched between the giant fingertips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration, extreme bird's-eye forced perspective, looking straight down from high above. In the foreground an ENORMOUS open hand, cropped by the top-right frame edge and filling over a third of the picture height, reaches toward the lens: big soft sausage fingers, one line at each knuckle, five fingers, a full-length clear thumb, skin flat pale peach (#FFDCD1). The ball is pinched between thumb and fingertips. The arm runs in one gentle curve down through a boxy sleeve of an oversized brushed-wool overcoat in earthy brown (#7D6E69) worn open over a pale tee with a raw hem, bending only at the real shoulder and elbow, to a tiny far-off passenger, a young Pakistani man with dark windblown strands of hair and a stubbled jaw, heavy upper eyelids, eyes narrowed sideways, a long hooked nose with nostril, small parted lips straining. He sits sideways on the back of a small motorbike (black #000000 with orange #F1592A tank) far below, wide cuffed trousers in #3A1004 showing white socks and chunky retro runners. Sweeping hairline speed strokes and arcs trail the bike, a small spiky burst near the fingertips, wobble ticks by his head. Flat single ground of white (#FFFFFF), no horizon, no gradients, even black outline, one flat black shadow shape under the hand. The bottom of the frame is plain flat white with no detail for the headline. The ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Correct anatomy, no text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Ball Never Landed",
+      "angle": "worm's-eye on the ground looking up past a giant shoe sole",
+      "headlineZone": "top",
+      "highlightElement": "the cricket ball in the sky above the boundary",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme worm's-eye forced perspective, camera almost on the ground looking up. In the foreground a GIANT sneaker sole of a cricket fielder fills the lower half of the picture, cropped by the bottom and left edges: chunky retro runner with layered bands of orange (#F1592A), pale peach (#FFDCD1) and brown (#7D6E69), tread bumps drawn with love, slouched white sock and bare ankle above it. The leg runs in one gentle curve up through a wide, cuffed, pleated pale trouser leg, bending once at the knee, to a tiny far-away fielder at the top right: an older Pakistani man with a grey beard, crow's feet, furrowed brow, heavy lids, eyes narrowed upward, a snub nose with nostril, small deadpan lips, wearing a boxy dark corduroy blazer over a striped rugby polo, a snug beanie, one arm stretched up open-handed with five fingers and full thumb. Skin pale peach (#FFDCD1). Hairline speed arcs, small spiky burst by the shoe, wobble ticks by the head. A ball flies high in the sky. Single flat ground of off-white (#FFFFFF), no horizon, no gradients, bold even black outline, one flat black shadow. The top of the frame is plain flat white with no detail for the headline. The ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Correct anatomy, no text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Caught Between Road and Rope",
+      "angle": "giant fist thrust at the lens from the left, low angle",
+      "headlineZone": "right",
+      "highlightElement": "the cricket ball clutched in the giant fist",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective: a GIANT fist thrust toward the lens from the left edge, cropped by the frame, filling more than a third of the picture height, tilted slightly upward as seen from low on the ground. Big soft sausage fingers curled round a ball with one line at each knuckle, five fingers, a clearly full-length thumb, skin flat pale peach (#FFDCD1), a plain ring and a wristwatch in #7D6E69 on the wrist. The arm tapers in one gentle curve back through an oversized sherpa-pile fleece sleeve in #7D6E69 with a raw cuff, bending once at the elbow, to a tiny far-off head and shoulders of a young Pakistani woman in the distance on the back of a motorbike, wearing a dark headscarf and tortoiseshell sunglasses pushed up, heavy-lidded sideways glance, long nose with nostril, small pouting lips, a furrowed brow of effort. Small black motorbike with orange (#F1592A) mudguard and a chunky glossy boot with white sock near the frame bottom. A thin white boundary rope line arcs behind. Sweeping hairline speed strokes, a small spiky impact burst around the fist, wobble ticks by the head. Flat single ground of deep brown (#3A1004), no horizon, no gradients, bold even black outline. The right side of the frame is plain flat deep brown with no detail for the headline. The ball is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Correct anatomy, no text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "style": "b",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "worm's-eye view from ground level looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a small worm curling on the top of the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera almost on the ground looking up. A gigantic hiking boot sole fills the lower half of the frame, cropped by the bottom and left edges, drawn lovingly with chunky lug treads in layered bands of violet (#8D2EEE) and deep aubergine (#25163B), a slouched white sock and bare pale ankle above it. The boot is planted on a squat grey (#736F7C) standing stone with a few black cracks. Far above, small and receding, a weathered older woman with a long slightly curved leg rising from the ankle to a bent knee and tiny hip. She wears a long herringbone overcoat with a high turned-up collar, open, hands in deep pockets, raw dark denim cuffed once, soft navy cap in deep aubergine. Her face is three-quarter, small: heavy upper eyelids, narrowed sideways glance, long nose with a drawn nostril, small deadpan pursed lips, crow's feet, loose blown grey hair strands with motion ticks. Skin is pale lavender-white (#E9DFFE). Hand with five fingers and full-length thumb rests on the stone. Tiny worms in tinted lavender wriggle in soil around it, with small spiky impact bursts and hairline speed arcs. Bold even black outline, flat saturated colour, no gradients, one flat black shadow under the boot. Ground is flat plain #25163B with the top third completely empty and calm for the headline. The worm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "high angle looking straight down past a giant reaching hand with a measuring stick",
+      "headlineZone": "bottom",
+      "highlightElement": "a small flat marker peg stuck in the top of the stone",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration, extreme bird's-eye forced perspective looking straight down. A huge soft hand with five sausage fingers, single knuckle lines, clearly shaped full-length thumb, in pale lavender-white (#E9DFFE) with black contour, thrusts in from the upper left, cropped by the frame, covering a third of the picture height, pinching a thin black measuring rod over a round grey (#736F7C) stone sunk in a patch of violet (#8D2EEE) soil. The arm lengthens in one gentle curve with a single elbow bend, back to a small figure far away in the upper right: a young Black man crouched, seen small from above, wearing a cropped boxy mohair cardigan buttoned to the neck in deep aubergine (#25163B), a small printed neckerchief, high-rise barrel-leg wool trousers with slim belt and keys, glossy chunky loafers with visible socks. His face is tiny, three-quarter: heavy lids, narrowed sideways glance, short snub nose with nostril, small sullen lips, short tight curls with a motion tick. Around the stone, small worm casts and wriggling pale worms, hairline speed strokes, a small spiky burst where the rod touches. Bold even black outline, flat saturated colour, no gradients, one flat black shadow tucked beside the stone. Background flat plain deep aubergine #25163B; keep the bottom third completely empty and calm for the headline. The marker peg is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "low worm's-eye view looking up at a giant palm and fist thrust toward the lens",
+      "headlineZone": "left",
+      "highlightElement": "a single earthworm held between the thumb and finger",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with an extreme low worm's-eye perspective. A giant open palm and curled fingers, cropped by the right and bottom edges and filling nearly half the picture, thrust toward the lens, in pale lavender-white (#E9DFFE) with bold black contour, five sausage fingers with one line per knuckle and a full-length thumb, a plain ring on one finger. Cupped in the palm lie crumbs of violet (#8D2EEE) soil and a small grey (#736F7C) pebble; the thumb and forefinger pinch a single earthworm up toward the viewer. The forearm runs back in one gentle curve with a single elbow bend to a small head and shoulders far away at the top right: a South Asian woman in her thirties kneeling, wearing a washed chore jacket over an open work shirt with lighter lining at the cuffs, a soft head scarf in aubergine (#25163B), face tiny and three-quarter: heavy upper lids, narrowed sideways look, long straight nose with a drawn nostril, small deadpan lips, a furrowed brow, loose strands escaping the scarf with motion ticks. Faint hairline speed arcs and tiny spiky bursts of soil. Flat black one-shadow under the thumb. Flat saturated colour, no gradients. Background flat plain deep aubergine #25163B; the left third is completely empty and calm for the headline. The worm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

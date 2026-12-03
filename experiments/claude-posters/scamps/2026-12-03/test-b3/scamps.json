@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "style": "b",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye from the ground looking up past a giant sneaker sole",
+      "headlineZone": "top",
+      "highlightElement": "a tiny Earth-like planet dot held between the thumb and finger of the astronomer's giant hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera on the floor looking up. In the foreground a gigantic chunky retro runner sole fills the lower-left third of the frame, layered bands of #4CEBEB and #B6F2F1 with black tread blocks, slouched white sock and bare ankle above it. A long leg in wide pleated cropped trousers (pale #B6F2F1 twill, cuffed once) rises in one gentle curve to a tiny hip and a small distant torso: an older South Asian woman astronomer, oversized boxy dark #012525 chore jacket with big flap pockets over a #657575 knit, dark round glasses, grey hair in loose blown strands with two wobble ticks. Her face is three-quarter, heavy upper eyelids, narrowed sideways glance, hooked nose with a nostril, small deadpan pursed lips, crow's feet. Her other giant hand, huge sausage fingers with single knuckle lines, five fingers and a full-length thumb, reaches into the right side of the frame, pinching a tiny glowing planet-dot. Around her float small flat spiral-galaxy shapes and tiny star dots in #4CEBEB on a flat #012525 ground. Sweeping hairline speed arcs, one small spiky burst. Skin in lightest palette tint. Bold even black outline, flat saturated colour, no gradients, one flat black shadow. The tiny planet dot is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Top area kept flat plain #012525 with no detail for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "high-angle bird's-eye looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small knitted bobble on the beanie of the tiny stargazer far below",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera high above looking straight down. A huge soft hand with big sausage fingers, single knuckle lines, five fingers and a clear full-length thumb, reaches in from the top-left corner and fills nearly half the frame, palm open over a vast flat #012525 void scattered with tiny #B6F2F1 and #4CEBEB star dots and a few pale hairline arcs. The sleeve is a boxy oversized brushed-wool overcoat in #657575 with raw frayed cuff and a chunky light sweater cuff beneath. The arm lengthens in one gentle curve from the shoulder through a single elbow to a very small figure far below: a young Black man lying on his back on a tiny ground patch, head the size of the thumbnail, wearing a cream ribbed beanie, thick round dark glasses, a nubby raglan knit over a white tee hem, wide grey trousers cropped to show white socks, chunky black suede loafers. Face in three-quarter: heavy upper lids, narrowed sideways glance, short snub nose with nostril, small sullen lips, furrowed brow. Under the giant palm a round black-hole shape in #000000 with a thin #4CEBEB ring, drawn with flat black shadow. Speed arcs, a small spiky burst. Skin in lightest palette tint. Bold even black outline, flat colour, no gradients. The beanie bobble is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Bottom area kept flat plain #012525 with no detail for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "giant fist and pointing finger thrust at the lens from low angle",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small bright ring of light around the dark sphere held in the fist",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera low and close. A gigantic fist and pointing index finger thrust toward the lens from the lower right, filling about half the frame height, five fingers with sausage knuckles, single lines at each knuckle, full-length thumb, drawn in the lightest palette tint with a cuffed #657575 sleeve of a crinkled linen duster. Between finger and thumb it pinches a black sphere (#000000) with a thin ring. The arm runs back in one gentle curve with a single elbow bend to a small distant figure at the upper left: a middle-aged East Asian woman with a short grey bob blown in loose strands, tortoiseshell-look sunglasses pushed up, #4CEBEB fleece zip with funnel collar, light straight cropped trousers, glossy black lug-sole hiking boots. Face tiny, profile, heavy lid, narrowed eye, long straight nose with nostril, mouth slightly parted in a shout, cheek lines. Loud speed lines and spiky bursts radiate from the sphere, wobble ticks by her head. Flat #012525 ground with a few small #B6F2F1 star dots. Skin lightest tint. Bold even black outline, flat saturated colour, no gradients, one flat black shadow. The ring of light around the sphere is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. Top and bottom bands kept flat plain #012525 with no detail for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye from ground level looking up past a giant boot heel and sole",
+      "headlineZone": "right",
+      "highlightElement": "a small paper coffee cup lid held in the tiny figure's hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera almost on the ground looking up. A giant suede lug-sole boot sole and heel fills the lower-left half of the picture, bands of #657575 and #B6F2F1 with black tread blocks, white sock showing above, trouser cuff stacked. The leg, in wide light cropped twill trousers, rises in one gentle curve to a single knee bend and a tiny hip and small torso at the upper left: an older Latino man with heavy brows, grey stubble, soft navy cap, oversized herringbone overcoat with high turned-up collar in #012525 and #657575, warm round sunglasses. Face in profile with half-closed lids, big hooked nose with nostril, deadpan lips, crow's feet. He looks up at a small flat model of the Milky Way spiral in #4CEBEB and #B6F2F1 swirling above, with tiny star dots, speed arcs and one small impact burst beside the boot. His raised giant-ish hand, five fingers with knuckle lines and full thumb, holds a paper coffee cup. Ground is flat #012525, no horizon. Skin lightest tint. Bold even black outline, flat saturated colour, no gradients, one flat shadow. The coffee cup lid is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. The right side kept flat plain #012525 with no detail for the headline. No text, letters, logos or signatures. Portrait 1:1.41.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

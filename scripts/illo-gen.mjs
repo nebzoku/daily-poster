@@ -40,7 +40,10 @@ const CHECK_MODEL = process.env.CHECK_MODEL || "claude-opus-5-5";
 // Two passes (Ben, 3 Dec: a 7-fingered hand, shoes on the wrong feet and a broken-looking arm got past a single look at
 // the whole picture): 1) the whole picture: people, limbs, skin, joints, and boxes round every hand and every person's
 // legs and feet; 2) each of those boxes cropped from the full-size drawing and checked up close.
-async function claudeTool(content, tool, max = 2000) {
+async function claudeTool(content, tool, max = 2000, tries = 2) {   // one retry: a check that errors is not a pass
+  try { return await claudeTool1(content, tool, max); } catch (e) { if (tries > 1) return claudeTool(content, tool, max, tries - 1); throw e; }
+}
+async function claudeTool1(content, tool, max) {
   const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
     headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
     body: JSON.stringify({ model: CHECK_MODEL, max_tokens: max, tools: [tool], tool_choice: { type: "auto" },
@@ -92,6 +95,7 @@ Go person by person. Trace every arm, leg, hand and foot back to the body it bel
     closeups.push({ who: q.who, part: "feet", ...f });
     if (!f.pass) problems.push(`${q.who}, feet: ${(f.problems || []).join("; ")}`);
   }
+  if (!r.pass && !problems.length) problems.push("the checker failed the drawing without naming a problem");
   return { pass: !!r.pass && !problems.length, problems, people: r.people, closeups };
 }
 // ILLO_CHECK_ONLY=1: check the scamps already in the output folder (scamps/<date>/<folder>/), write check.json, stop

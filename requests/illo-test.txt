@@ -16,3 +16,6 @@
 2026-11-26 b 3 test-b4
 2026-11-30 b 3 test-b4
 # rerun the checks after the fix
+2026-12-03 check - test-b4
+2026-11-26 check - test-b4
+2026-11-30 check - test-b4

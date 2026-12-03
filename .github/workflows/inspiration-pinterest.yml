@@ -49,8 +49,8 @@ jobs:
         run: |
           if [ -n "$CODE" ]; then echo "::add-mask::$CODE"; node scripts/inspiration-pinterest.mjs connect "$CODE"
           elif [ "${{ github.event_name }}" = "push" ]; then
-            b=$(grep -v '^#' requests/pinterest-wardrobe.txt | head -1 | tr -d '[:space:]')
-            PINTEREST_BOARD="${b:-menswear}" WARDROBE=1 node scripts/inspiration-pinterest.mjs
+            b=$(grep -v '^#' requests/pinterest-wardrobe.txt | tr -s '[:space:]' ' ')   # one board per line
+            PINTEREST_BOARDS="${b:-menswear}" WARDROBE=1 node scripts/inspiration-pinterest.mjs
           else node scripts/inspiration-pinterest.mjs; fi
       - name: Save the renewed token
         if: always()

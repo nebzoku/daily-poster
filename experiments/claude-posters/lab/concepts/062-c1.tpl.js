@@ -21,7 +21,7 @@ window.POSTER = async () => {
   const C = __CW__;
   seed(6201);
   const D = 'Apfel Grotezk', T = 'EB Garamond';
-  await fonts([`700 100px "${D}"`, `500 16px "${T}"`]);
+  await fonts([`${C.weight || 700} 100px "${D}"`, `500 16px "${T}"`]);
   const lyra = await media('media/2026-12-03/image-05-2160.jpg');
   const out = canvas(), g = out.g;
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
@@ -29,8 +29,9 @@ window.POSTER = async () => {
 
   // the headline first (the image is placed into its gap): one word per line, one size, LOUDLY edge to edge
   const words = C.words || ['QUIET', 'BLACK', 'HOLES', 'LOUDLY', 'FOUND'], split = C.split || 3;   // lines in the top block
-  const HS = inkSafe(words, { font: D, weight: 700, size: 240, gap: 10, minGap: 6, word: 0.25 }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
-  const Ls = HS.lines, base = (q) => q.base - q.box.y;
+  const HS = inkSafe(words, { font: D, weight: C.weight || 700, size: 240, gap: C.gap ?? 10, minGap: C.minGap ?? 6, word: 0.25, kern: C.kern || {} }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
+  // hand-kerned pairs per word on top of the optical fit (Ben, 3 Dec: the L–A of BLACK sat open): { WORD: { index: thousandths } }
+  const Ls = HS.lines.map((q) => (C.kerns?.[q.text] ? setOptical(q.text, { ...HS.o, size: HS.size, gap: HS.gap, kern: C.kerns[q.text] }) : q)), base = (q) => q.base - q.box.y;
   const capH = Math.min(...Ls.map((q) => base(q))), pitch = Math.round(capH * 1.1);   // BLACK: no descender, its ink is the cap height
   const head = canvas(), R = [];
   // top block: first cap height on the top margin, baselines a pitch apart
@@ -47,7 +48,9 @@ window.POSTER = async () => {
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, src); snap('place-photo', p); }
   const L = levels(src, 0.02, 0.995);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tone(L, [C.bg, C.halo, C.ring])); snap('step-thr-1', p); }
-  const halo = lumMask(L, C.t1, { blur: 1.2 }), core = lumMask(L, C.t2, { blur: 0.8 });
+  // the bright star below the ring (image 0.524, 0.764) sits right behind BLACK's A and C: left out, so it can't read as a smudge
+  const starOut = circleMask((0.524 * iw - crop[0] * iw) * s, (0.764 * ih - crop[1] * ih) * s, 70 * s);
+  const halo = cut(lumMask(L, C.t1, { blur: 1.2 }), starOut), core = cut(lumMask(L, C.t2, { blur: 0.8 }), starOut);
   // the bright knot at the centre of the hole: the magenta focal point
   const knot = inter(lumMask(L, C.t1, { blur: 2 }), circleMask(W / 2, gapC, 80 * s));   // its own photographed edge
   const layer = canvas();

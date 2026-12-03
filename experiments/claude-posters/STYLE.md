@@ -43,6 +43,11 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
 - The brief writer (`scripts/generate.mjs`) now asks for at least one borrowed-and-twisted headline a day, and rejects
   headlines with a comma or colon or that end on a qualifier. If a day's three headlines still read like news copy, a
   concept may set its own headline written to these rules, and the concept note says so.
+- **Watch the tracking when a headline is re-set** (Ben on the re-set 062 1A: PASSIVE uneven and loose). Snapping to a
+  multiple of 8 can leave the widest word short, and `sameOptical8` then opens the tracking to push it edge to edge (here
+  24/1000 at 304 px, since 312 was too wide even at the tightest). If that happens, try the face's other weights for a
+  size that fits with tight tracking (Apfel Grotezk Satt 900 at 288 px, gap 5), and hand-kern the open pairs per word
+  (L–A, P–A, the `kerns` map in `062-c1.tpl.js`).
 
 ### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on

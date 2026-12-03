@@ -1,0 +1,50 @@
+{
+  "scamp-01.png": {
+    "pass": false,
+    "problems": [
+      "Man on motorcycle, giant arm: the brown sleeve comes out of the lower back or coat tail near his hip and seat, not out of a shoulder. It reads as a spare limb attached in the wrong place. Start the sleeve at his far shoulder (behind his head and neck) so it clearly belongs to his upper body.",
+      "Man on motorcycle, giant arm: the arm sweeps up in one long, smooth C-shaped curve, about half a circle, from the bike to the hand at the top of the image, with no elbow anywhere. An arm can't bend like that. Redraw it as a straight upper arm, a clear elbow bend and a straight forearm running to the wrist, foreshortened toward the viewer if you need the scale."
+    ],
+    "people": [
+      {
+        "who": "Man riding the orange motorcycle (brown coat, dark trousers)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "One normal arm bent in front of his chest toward the handlebars. The second arm is the giant brown-sleeved arm that ends in the huge hand pinching the blue ball. Both legs are in dark trousers with sneakers: one knee is raised with that foot near the handlebars, and the other foot is on the lower peg. The giant hand's skin matches his face."
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Bearded older man in beanie, pinstripe jacket, cream trousers and orange sneaker",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Raised right arm and hand reach toward the blue ball; the left arm reaches down to the right. The foreground leg is heavily foreshortened, with the knee at the top left, the shin coming down to the cuff, then the sock and the giant sneaker. The second leg is hidden behind it, which is plausible for the pose. The skin on the ankle matches the face and hands."
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": false,
+    "problems": [
+      "Woman on motorcycle, right arm (the long fuzzy grey sleeve): the arm leaves her shoulder and runs left, then dips into a U-shaped bend near the bottom of the picture and turns sharply up to the wrist. That makes a snake-like S-curve with no elbow. Redraw it as a straight upper arm and forearm with one clear elbow bend (foreshortening toward the viewer is fine), so it doesn't loop like a rubber tube.",
+      "Woman on motorcycle, right hand (giant fist gripping the blue ball): it has six digits. There are four fingertips with nails along the top of the ball, a thumb across the front, and one more ringed finger curled at the lower left. Remove one finger so there are four fingers plus the thumb. For example, make the ringed finger the pinky and keep only three fingertips along the top."
+    ],
+    "people": [
+      {
+        "who": "Woman in headscarf on the motorcycle (owner of the giant foreground hand)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Right arm in a fuzzy grey sleeve runs from her shoulder to the giant fist holding the blue ball. Her other arm and hand are hidden behind the bike or body. One boot is visible on the left of the bike; the other leg shows as a white sock at the right frame edge. The hand's skin tone matches her face."
+      }
+    ]
+  }
+}

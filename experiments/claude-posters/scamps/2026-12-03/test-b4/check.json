@@ -1,0 +1,78 @@
+{
+  "scamp-01.png": {
+    "pass": false,
+    "problems": [
+      "Lying person, the leg that ends in the giant foreground sneaker: from the shorts it rises up and to the left, then bends over in a smooth, rubbery upside-down U and comes down into the sock and shoe. It has no knee, so it looks like a hose rather than a leg. Fix: draw it as a thigh and a shin that meet at one clear, sharp knee bend. For example, put the knee at the top of the arch with the shin dropping straight down to the sock, and keep the giant foot as foreshortening if you want."
+    ],
+    "people": [
+      {
+        "who": "Person lying on the ground holding the galaxy map",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Both arms run up from the shoulders to the hands holding the map; the right wrist wears a watch. One leg comes out of the shorts and goes left to a bare foot near the left edge. The other leg comes out of the shorts and arches up and over into the giant foreground sneaker with a white sock. Every limb traces back to this one person, and the skin tone matches across the face, hands and legs."
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": false,
+    "problems": [
+      "Giant man at top: the giant foreground hand is a pale mint/cyan colour, but his face is peach/orange. Repaint the hand (and any visible wrist) in the same peach skin tone as his face, keeping only flat shadow shapes for shading."
+    ],
+    "people": [
+      {
+        "who": "Giant man at top (grey coat, light cyan sweater tied around shoulders, face cropped at top edge)",
+        "arms": 1,
+        "legs": 0,
+        "hands": 1,
+        "feet": 0,
+        "notes": "One arm visible: the grey sleeve sweeps from the shoulder around to a ragged cuff, and the giant hand comes out of it. The hand has five fingers (thumb and index pinching the pink planet) with the thumb on the correct side. The other arm and both legs are cropped by the frame or hidden, which is acceptable. The skin is NOT consistent: the face is peach/orange, but the hand is pale mint/cyan."
+      },
+      {
+        "who": "Small old man with glasses and white hair (seen from above, lower right)",
+        "arms": 0,
+        "legs": 2,
+        "hands": 0,
+        "feet": 2,
+        "notes": "Top-down foreshortened view: the head with two brown shoes just below it. Arms and legs are hidden under the head and body because of the steep angle, which is plausible. The visible skin tone is consistent."
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": false,
+    "problems": [
+      "Hooded woman, right arm: the arm runs from her shoulder in one long noodle-like arc, sweeping left and then down and around to the foreground fist. It has no elbow or wrist, so it curves and loops where there is no joint. Fix: redraw it as an arm made of an upper arm and forearm with a clear elbow bend, using perspective foreshortening to explain the size of the foreground hand instead of a rubbery curve.",
+      "Hooded woman, skin tone: her face is a warm brown, but her giant right arm and hand are pale mint/aqua. Fix: colour the whole arm and the giant foreground hand in the same brown skin tone as her face (a flat shadow shape is fine), or clearly show it as a sleeve or glove if that is intended."
+    ],
+    "people": [
+      {
+        "who": "Hooded woman with glasses (background, holding phone)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Her left arm holds a phone and is drawn normally. Her right arm stretches from the shoulder into a huge rubbery curve that ends in the giant pointing hand in the foreground. Both legs and both sneakers are fine. The giant hand has four fingers and a thumb (5 total), with the index finger pointing."
+      }
+    ]
+  },
+  "scamp-04.png": {
+    "pass": false,
+    "problems": [
+      "Man (top right): extra limb. He already has two normal arms hanging at his sides, both with hands. The giant foreground arm also comes out of his right shoulder (viewer's left), so he has three arms and three hands. Either remove one of his normal arms so the giant arm replaces it, or attach the giant arm to a different person.",
+      "Giant foreground arm: it bends in a long S-curve, like a snake, with no elbow and no visible shoulder or wrist joints. Redraw it as an upper arm and a forearm with one clear elbow bend, using perspective to show the large scale.",
+      "Giant foreground arm and hand: wrong skin tone. They are pale cyan, but the man's face and his other hands are brown. If this arm belongs to him, colour it in his brown skin tone. A flat shadow shape is fine, but a different skin colour is not.",
+      "Man in beret, glasses, dark green jacket and khaki trousers (top right): 3 arms, 2 legs, 3 hands, 2 feet"
+    ],
+    "people": [
+      {
+        "who": "Man in beret, glasses, dark green jacket and khaki trousers (top right)",
+        "arms": 3,
+        "legs": 2,
+        "hands": 3,
+        "feet": 2,
+        "notes": "Both normal arms hang at his sides with brown-skinned hands. A third, giant pale-cyan arm comes out of his right shoulder (viewer's left) and snakes down to the big foreground hand holding the device."
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Older woman in herringbone coat and beanie sitting on the rock",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Her left hand rests on the rock and has five fingers. Her right arm is bent against the coat, with the hand hidden or in a pocket. Her near leg in jeans bends at the knee and comes toward the viewer; the giant purple boot is that leg's foot, enlarged by perspective, and it connects to her body through the cuff and slouch sock. Her other leg is hidden behind the coat and rock. Her face and visible hand are the same pale skin tone; the lavender area above the boot is the sock."
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": false,
+    "problems": [
+      "Crouching person, giant foreground arm and hand: the skin is pale lavender/white, but the person's face, neck and other hand are medium-dark brown. Repaint the giant arm and hand in the same brown tone as the face. Add shading only as a flat shadow shape.",
+      "Crouching person, giant foreground arm: it fades into the side of the person's face and head instead of coming from a shoulder, so it doesn't clearly connect to the body. Redraw it so it starts at the person's right shoulder (under the jacket sleeve) and runs in perspective to the foreground hand."
+    ],
+    "people": [
+      {
+        "who": "Crouching person (dark cropped jacket, grey trousers, neckerchief)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Left hand rests on knee (brown skin). The other arm is the giant pale lavender foreground arm/hand reaching toward the rock; it starts at the person's cheek/jaw rather than a shoulder. Legs and loafers read correctly in a crouch. The giant hand shows five digits."
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": false,
+    "problems": [
+      "Kneeling woman, giant foreground arm/hand: she already has two arms, with both hands flat on the ground. The huge pale arm that snakes down to the foreground hand comes from behind her right side, so it is a third arm, and it isn't clearly attached to any shoulder. Fix: either make it one of her two arms coming from a shoulder (and remove one of the hands on the ground), or remove it.",
+      "Giant foreground arm: from her body down to the wrist it bends in a long, boneless S-curve with no elbow. Fix: draw it as an upper arm and forearm joined at a real elbow, with the length exaggerated by foreshortening instead of a bend.",
+      "Giant foreground arm and hand: the skin is pale lavender-white, but the woman's face, neck and the hands on the ground are medium brown. If this limb is hers, recolour the whole arm and hand to her brown skin tone.",
+      "Kneeling woman in purple headscarf and grey-blue work jacket (top right): 3 arms, 2 legs, 3 hands, 2 feet"
+    ],
+    "people": [
+      {
+        "who": "Kneeling woman in purple headscarf and grey-blue work jacket (top right)",
+        "arms": 3,
+        "legs": 2,
+        "hands": 3,
+        "feet": 2,
+        "notes": "Two normal arms with brown-skinned hands resting on the ground, plus a giant pale lavender arm that starts behind/beside her body and ends in the large foreground hand. Legs are folded under her in the kneel, and one foot shows behind her."
+      }
+    ]
+  }
+}

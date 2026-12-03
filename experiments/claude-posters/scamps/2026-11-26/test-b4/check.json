@@ -1,0 +1,62 @@
+{
+  "scamp-01.png": {
+    "pass": false,
+    "problems": [
+      "Man in brown jacket, right arm (the giant foreground arm): the arm bends twice with only one elbow. It runs diagonally down-left from the shoulder and bends sharply to horizontal at about (290,350). Then it turns sharply again near (130,370) and drops down to the wrist. Redraw it as a straight upper arm, one elbow, and a straight forearm to the hand. Remove the extra kink in the upper arm or forearm."
+    ],
+    "people": [
+      {
+        "who": "Man in brown jacket and grey hat (passenger on motorcycle)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "His right arm is drawn as the giant foreground arm that ends in the open palm holding the blue ball. That hand has 5 digits, the thumb is on the correct side, and the skin tone matches his face. His left arm, other hand and other leg are hidden behind his body or the bike, which is fine. One leg is visible, in grey trousers with an orange sneaker."
+      },
+      {
+        "who": "Child in green top and helmet (riding the motorcycle)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Both arms reach the handlebars. One leg in blue jeans is visible, and the other is hidden by the bike."
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Older person in brown coat with sweater tied over shoulders",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "The right arm is the giant foreground arm. It rises from the right shoulder, bends once at the elbow and reaches toward the ball. The palm faces the viewer, the thumb is on the correct side and there are five fingers. The left arm hangs down on the viewer's right, and its hand has just dropped the coffee cup. The face and both hands are the same skin tone. Both legs are in grey trousers and end in two shoes. The pink shape at the left side of the body is the tied sweater, not an extra limb."
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Rider in orange fleece jacket on the motorcycle",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Right hand holds sunglasses at the face; left arm is raised with a blue ball in the hand. You can see one leg in the foreground, drawn huge by perspective in pale pink trousers rolled at the ankle, with a white sock and a black boot on the footpeg. It joins the hip at the seat and bends correctly at the knee. The other leg is hidden behind the bike, which is plausible. The pink shape is trousers, not skin, so there's no clash in skin tone. The visible fingers look right."
+      },
+      {
+        "who": "Crowd silhouettes in background",
+        "arms": 0,
+        "legs": 0,
+        "hands": 0,
+        "feet": 0,
+        "notes": "Small dark silhouettes in the far background. There's too little detail to count limbs, and nothing stands out as wrong."
+      }
+    ]
+  }
+}

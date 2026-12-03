@@ -1,0 +1,68 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Elderly woman with glasses and grey hair, dark jacket, pale wide trousers, giant cyan sneaker",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Right arm reaches forward in perspective to the giant foreground hand pinching the magenta ball (5 fingers, thumb on the correct side). Left arm bends at the elbow by her side, and the hand is hidden. One leg is in the foreground, lengthened by perspective, ending in a sock and giant sneaker. The other leg is hidden behind it. Face, hand and ankle are all the same pale skin tone."
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": false,
+    "problems": [
+      "Reclining man: extra arm. Both of his own arms are already behind his head, but a third giant arm in a grey sleeve grows out of his upper back or shoulder. That makes three arms and three hands. Either remove the giant arm or make it one of his two arms, with the matching arm no longer behind his head.",
+      "Reclining man, giant arm: the long grey sleeve curves in a boneless S-shape from his shoulder up and around to the giant hand. There is no elbow anywhere along it. Redraw it with a clear upper arm, elbow and forearm, using perspective to make it big instead of a tube-like curve.",
+      "Reclining man, giant hand: the skin is pale or light pink, but his face is dark brown. Repaint the giant hand in the same skin tone as his face.",
+      "Reclining man, giant arm sleeve: the cuff under the grey sleeve is cream knit, but the grey sleeve itself doesn't match his cream sweater. If it stays his arm, make the clothing consistent (optional, but it makes the arm's owner clearer).",
+      "Reclining man in glasses, cream beanie with pink pom-pom, cream sweater, grey trousers, black loafers: 3 arms, 2 legs, 3 hands, 2 feet"
+    ],
+    "people": [
+      {
+        "who": "Reclining man in glasses, cream beanie with pink pom-pom, cream sweater, grey trousers, black loafers",
+        "arms": 3,
+        "legs": 2,
+        "hands": 3,
+        "feet": 2,
+        "notes": "Both of his own arms are bent behind his head, with elbows showing on each side. A third, giant arm in a grey sleeve comes out of his upper back or shoulder and ends in the large pale hand at the top left. His legs and feet (two loafers) look fine."
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": false,
+    "problems": [
+      "Woman, giant foreground arm: the arm leaves her chest, rises in a long hump, then curves back down to the fist. It makes a coiling S-curve with no elbow, like a tentacle. Redraw it as a straight upper arm and forearm with a clear elbow bend, foreshortened toward the viewer.",
+      "Woman, giant foreground arm: it starts at the front of her chest/collar instead of her far shoulder, and its sleeve is dark grey while her jacket is turquoise. It reads as a spare limb that could belong to someone else. Attach it at her far shoulder and make the sleeve the same turquoise as her jacket.",
+      "Woman, giant fist: the hand is pale white/grey but her face and her visible hand are peach. Recolour the giant fist to her peach skin tone so it clearly belongs to her."
+    ],
+    "people": [
+      {
+        "who": "Grey-haired woman in turquoise jacket and white trousers (left)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Her near arm hangs at her side with a peach-toned hand. The giant grey-sleeved arm comes out of the front of her chest and ends in the giant white fist holding the black planet. It is the only candidate for her far arm, but it is hard to trace to her."
+      }
+    ]
+  },
+  "scamp-04.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Older bearded man in beanie, sunglasses and herringbone coat holding a coffee cup",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "One arm/hand visible holding the cup (thumb and four fingers, correct orientation); the other arm is hidden behind the body/coat. Raised front leg bends correctly at the knee down to the giant foreground boot; back leg stands on the small rear boot. Face, hand and exposed ankle skin are the same tone."
+      }
+    ]
+  }
+}

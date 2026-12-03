@@ -1,0 +1,52 @@
+{
+  "scamp-01.png": {
+    "pass": true,
+    "problems": [],
+    "people": [
+      {
+        "who": "Elderly man in sunglasses, grey fleece jacket and light trousers, stepping toward the viewer",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "His right hand is raised to his sunglasses and his left arm hangs down with an open hand; both hands look like normal hands. The forward leg comes toward the viewer in strong perspective and ends in the giant purple boot. The other leg and foot are hidden behind the forward leg and the boot, which counts as present. His face, hands and the bit of ankle that shows are all the same lavender skin tone."
+      }
+    ]
+  },
+  "scamp-02.png": {
+    "pass": false,
+    "problems": [
+      "Skin tone mismatch on the woman in the purple sweater: her giant foreground right hand (the one pinching the green straw) is a pale lavender/lilac colour, but her face and neck are a medium brown. Recolour the giant hand to the same brown skin tone as her face. Its shading can be a darker brown, but not a different hue."
+    ],
+    "people": [
+      {
+        "who": "Woman with glasses in purple sweater (background, right)",
+        "arms": 2,
+        "legs": 2,
+        "hands": 2,
+        "feet": 2,
+        "notes": "Her right arm (viewer's left) stretches toward the foreground as the giant purple-sleeved arm and ends in the giant hand pinching the green straw. Her left arm hangs at her side, and the small hand shows near her hip. She has two legs in rolled-up dark trousers and two dark shoes. The giant hand has five fingers (four fingers plus the thumb), which is correct."
+      }
+    ]
+  },
+  "scamp-03.png": {
+    "pass": false,
+    "problems": [
+      "Elderly woman: extra arm. She already has two brown hands (one on her knee, one on the ground), yet a third giant arm starts behind her shoulder and leads to the cupped foreground hand. Either remove one of her visible arms so the giant arm is her real second arm coming from the correct shoulder, or connect the giant hand to a separate, clearly drawn body.",
+      "Giant foreground arm: unclear connection. Its base disappears behind the woman's head and shoulder instead of joining a shoulder in a believable way, so it isn't clearly attached to her body.",
+      "Giant foreground arm: impossible bend. It runs up, arches over and comes back down in a smooth S-shaped curve like a hose, with no elbow or wrist joint. Redraw it as an upper arm and forearm with a clear elbow bend (perspective foreshortening is fine).",
+      "Skin tone mismatch: the giant arm and cupped hand are pale lavender, but the woman's face and hands are brown. If this is her hand, paint the giant arm and hand the same brown as her face and other hands.",
+      "Elderly woman with white hair and glasses, kneeling (grey coat, purple trousers): 3 arms, 2 legs, 3 hands, 2 feet"
+    ],
+    "people": [
+      {
+        "who": "Elderly woman with white hair and glasses, kneeling (grey coat, purple trousers)",
+        "arms": 3,
+        "legs": 2,
+        "hands": 3,
+        "feet": 2,
+        "notes": "Her own two brown arms are visible: right hand resting on her raised knee, left hand flat on the ground. A third, giant pale lavender arm comes out from behind her shoulder and ends in the cupped hand holding the soil, sprout and worms."
+      }
+    ]
+  }
+}

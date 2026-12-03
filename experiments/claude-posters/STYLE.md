@@ -43,14 +43,15 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
 - The brief writer (`scripts/generate.mjs`) now asks for at least one borrowed-and-twisted headline a day, and rejects
   headlines with a comma or colon or that end on a qualifier. If a day's three headlines still read like news copy, a
   concept may set its own headline written to these rules, and the concept note says so.
-- **Kern by eye, and match it across the whole phrase** (Ben, 3 Dec, on the re-set 062 1A, after two wrong fixes).
-  Snapping to a multiple of 8 can leave the widest word short; opening its tracking (or only its spacing) to push it
-  margin to margin makes that word looser than the rest, and it shows. The widest line does NOT have to run margin to
-  margin when that's the cost: range it left with the others and keep ONE tight tracking across every line. Then kern
-  by eye: diagonals and the open A already carry extra blank space (I–V–E, P–A, A–S, L–A), so those pairs come in
-  closer than round and upright pairs (S–S, S–I); equal measured gaps look uneven. Run every kern through the ink
-  test so nothing touches, and judge at full size (K=2): the K=1 preview spaces and merges differently. Never swap
-  to a heavier weight to make a word fit (the Satt try looked clumsy). `C.track` and `C.kerns` in `062-c1.tpl.js`.
+- **When a headline is re-set, set it fresh; don't patch the spacing** (Ben, 3 Dec, 062 1A, after five rounds of fixes).
+  The setter's own optical fit at its usual tight setting (gap 10, minimum gap 6) gives even, tight spacing; every
+  patch made it worse. Forcing the widest word margin to margin opened its tracking; raising the minimum gap to stop
+  the ink merging floored the pairs whose nearest points are corners (P–A, A–S, A–C, the I–V–E of PASSIVE), so exactly
+  those read loose, and hand kerns then fought the floor. So: if snapping to a multiple of 8 leaves the widest line
+  short, range it left rather than loosening it; if the ink would merge letters, thin the ink (`inkSafe`), never open
+  the spacing; and if a pair still looks wrong, look at it at full size (K=2) and adjust that pair by eye. Faces differ,
+  so no fixed kerning numbers carried from one face or headline to the next (Ben). Never swap to a heavier weight to
+  make a word fit.
 
 ### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on

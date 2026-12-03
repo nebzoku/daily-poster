@@ -32,17 +32,16 @@ window.POSTER = async () => {
   const HS = inkSafe(words, { font: D, weight: 700, size: 240, gap: 10, minGap: 6, word: 0.25 }, W - 2 * M, { preset: 'screen', wear: 0.1, spread: 0.2 });
   // Ben, 3 Dec: the size comes from inkSafe (the widest line fitted at gap 10, snapped to 8); the tracking from C.track below
   let Ls = HS.lines;
-  if (C.track != null) {
-    // Ben, 3 Dec: PASSIVE doesn't have to run margin to margin; every line ranges left at ONE tracking so the spacing
-    // matches across the whole phrase, with the same by-eye kerns wherever a diagonal or an open A leaves extra space
-    // (C.kerns per word); the minimum gap opens only as far as the ink needs
-    for (const mg of [C.minGap ?? 18]) {
-      const o2 = { ...HS.o, size: HS.size, gap: C.track, minGap: mg };
-      Ls = words.map((wd) => setOptical(wd, { ...o2, kern: C.kerns?.[wd] || {} }));
-      const bad = Ls.filter((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, 'screen', { wear: HS.ink.wear, spread: Math.min(0.9, HS.ink.spread * 1.25), seed: sd })))).map((t) => t.text);
-      console.log('minGap', mg, 'merged', bad.join(',') || 'none', Ls.map((t) => t.text + ' ' + Math.round(t.box.w)).join(' '));
-      if (!bad.length) break;
-    }
+  let ink = HS.ink;
+  if (C.ranged) {
+    // Ben, 3 Dec: set fresh, ranged left: every line with the standard optical fit at its usual tight setting (gap 10,
+    // minimum 6), no stretching the widest line to the margins and no hand kerns. If the ink would merge letters, thin
+    // the ink (as inkSafe does), never open the spacing.
+    const o2 = { ...HS.o, size: HS.size, gap: 10, minGap: 6 };
+    Ls = words.map((wd) => setOptical(wd, o2));
+    const merged = (k) => Ls.some((t) => [7, 55].some((sd) => blobs(t.c) > blobs(IM.print(t.c, 'screen', { wear: k.wear, spread: Math.min(0.9, k.spread * 1.25), seed: sd }))));
+    for (const sp of [HS.ink.spread, 0.18, 0.12, 0.07, 0.03]) { ink = { ...HS.ink, spread: Math.min(HS.ink.spread, sp) }; if (!merged(ink)) break; }
+    console.log('ranged', Ls.map((t) => t.text + ' ' + Math.round(t.box.w)).join(' '), 'ink spread', ink.spread);
   }
   const base = (q) => q.base - q.box.y;
   const capH = Math.min(...Ls.map((q) => base(q))), pitch = Math.round(capH * 1.1);   // BLACK: no descender, its ink is the cap height
@@ -93,8 +92,8 @@ window.POSTER = async () => {
   snapLines(union(tint(rest, C.type), tint(cross, C.cross)), R);
   const pr = (gg, k) => {
     printAll(gg, C, { seed: 621, wear: 0.2 * k, spread: Math.min(0.85, 0.35 * k) });
-    printHead(gg, rest, C.type, C.finish, { bg: C.bg, seed: 622, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
-    printHead(gg, cross, C.cross, C.finish, { bg: C.ring, seed: 623, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
+    printHead(gg, rest, C.type, C.finish, { bg: C.bg, seed: 622, wear: ink.wear * k, spread: Math.min(0.85, ink.spread * k) });
+    printHead(gg, cross, C.cross, C.finish, { bg: C.ring, seed: 623, wear: ink.wear * k, spread: Math.min(0.85, ink.spread * k) });
   };
   inkTrials(out, pr);
   pr(g, 1);

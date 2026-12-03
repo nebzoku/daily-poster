@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "style": "b",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Worms Moved the Earth",
+      "angle": "worm's-eye on the ground looking up past a giant muddy boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a small round worm-cast stone resting on the boot toe",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial figure illustration with extreme forced perspective, camera lying on the ground looking up. A giant boot sole fills the bottom half of the frame, cropped by the edges, drawn lovingly with layered sole bands in #8D2EEE and #25163B, deep tread blocks, laces in #E9DFFE. Above it, a long leg in #736F7C trousers bends once at the knee and recedes to a tiny hip and a small head far away: an elderly bearded Victorian naturalist, white skin rendered in #E9DFFE, heavy drooping upper eyelids, narrowed sideways glance down at the ground, long hooked nose with nostril, furrowed brow, crow's feet, deadpan small lips, wind-blown loose strands of grey hair with wobble ticks. Under the boot, a cross-section of soil with a few plump worms in #E9DFFE and #8D2EEE curling out. Sweeping hairline speed arcs and a small spiky burst where the boot lands. The ground is flat #25163B with a very plain top area kept empty for the headline, no detail. Bold even black outline, flat saturated colour, no gradients, one flat black shadow shape under the boot. Correct anatomy: five fingers, natural knuckles, full-length thumb. The small round worm-cast stone is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Slow Proof in Stone",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small flat stone being touched by the fingertip",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme forced perspective, camera high above looking straight down. A huge soft hand in #E9DFFE with big sausage fingers, one line at each knuckle, a clear full-length thumb, five fingers, reaches in from the top-left corner and fills over a third of the picture, a fingertip pressing toward a small flat stone half-sunk in a patch of ground. The arm in a #8D2EEE sleeve stretches back through one gentle curve, bending once at the elbow, to a tiny shoulder and a small head in the far corner: a young Black woman scientist with a head wrap in #736F7C, skin rendered in #E9DFFE, heavy upper lids, narrowed sideways glance, short snub nose with nostril, small pouting lips, a straining deadpan look, a few loose hair strands and wobble ticks. Around the stone, a scatter of tiny worm casts and two worms in #25163B and #736F7C, a measuring stick, hairline speed arcs, a small spiky burst at the fingertip. The ground is flat #25163B, with the lower area plain and empty for the headline, no detail. Bold even black outline, flat saturated colour, no gradients, one flat black shadow under the hand. The small flat stone is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Patience Beneath Our Feet",
+      "angle": "worm's-eye on the ground looking up past a giant palm held toward the lens",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a single small worm resting on the palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful figure illustration with extreme forced perspective, camera on the ground looking up. A giant open palm with five sausage fingers, one knuckle line each, full-length thumb, in #E9DFFE, is thrust toward the lens and fills the middle of the frame, cropped by the sides, holding a heap of crumbly soil in #736F7C and #8D2EEE with a few worms in #25163B. The arm in a #25163B sleeve sweeps in one gentle curve and bends once at the elbow, up to a tiny shoulder and a small head far away: a middle-aged South Asian gardener in a wide-brimmed #736F7C hat, small round glasses, skin rendered in #E9DFFE, heavy half-closed eyelids, patient sideways glance, long straight nose with nostril, small deadpan lips, cheek lines and crow's feet, loose hair strands blown by the wind with a wobble tick. A pair of small boots with banded soles at the edge. Hairline speed arcs around the palm and a small spiky burst where soil falls. The ground is flat #8D2EEE, with the top and bottom bands plain and empty for headlines, no detail. Bold even black outline, flat saturated colour, no gradients, one flat black shadow where the thumb tucks behind. The single small worm resting on the palm is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. Portrait 1:1.41. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

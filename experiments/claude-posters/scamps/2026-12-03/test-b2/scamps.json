@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "style": "b",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye from the ground, looking up past a giant boot sole",
+      "headlineZone": "top",
+      "highlightElement": "a tiny Earth-like planet dot cradled in the astronomer's fingertips",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective, camera almost on the ground looking up. In the lower foreground a ENORMOUS boot sole with layered bands of tread in teal #4CEBEB and dark teal #012525 fills nearly half the frame, cropped by the bottom edge, laces and stitching drawn lovingly. A long leg bends once at the knee and rises to a small, far-away young astronomer, a South Asian woman in her sixties with a grey braid blown by motion, heavy-lidded narrowed sideways eyes, a hooked nose with a nostril, deadpan pursed lips, crow's feet, wearing a chunky jacket in #657575. Her giant open hand reaches toward the lens, five sausage fingers, one knuckle line each, full-length thumb, pale skin in #B6F2F1, holding a glowing swarm of tiny star dots and a little telescope. The Milky Way is a flat spiral of white and #B6F2F1 dots on the ground. Flat saturated colour, no gradients, bold even black outline, a few speed arcs and small spiky bursts. Flat plain #012525 ground, no horizon; the top third stays empty plain colour for the headline. The tiny planet is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Dark Between the Stars",
+      "angle": "high angle looking straight down past a giant reaching hand",
+      "headlineZone": "bottom",
+      "highlightElement": "a small star-like lantern held by the floating child",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration, extreme bird's-eye forced perspective from high above looking down. A giant reaching hand with five soft sausage fingers, knuckle lines, clear full-length thumb, skin in pale #B6F2F1, black contour, enters from the top-left corner and fills nearly half the picture height, its sleeve in #4CEBEB. The arm bends once at the elbow and runs to a tiny Black teenage boy far below with short twisted hair blown by motion ticks, round glasses, heavy-lidded sideways-glancing eyes, a broad nose with nostril, a slight sullen pout, in a #657575 hoodie, drifting in space with limbs outstretched at real joints. The ground is a flat vast #012525 dark with scattered white and #B6F2F1 star dots and a few dormant black holes drawn as flat black discs ringed with a thin #657575 line. Fine hairline speed arcs around the hand, a small spiky burst. Flat saturated colour, no gradients, bold even black outline. The bottom third is plain flat #012525 with no detail for the headline. The lantern is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Quiet Black Holes, Loudly Found",
+      "angle": "giant fist and palm thrust at the lens, low three-quarter angle",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a tiny ring of light around the black hole held in the palm",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration with extreme forced perspective: a ENORMOUS open palm thrust toward the lens fills the lower half of the frame, cropped by the edge, pale #B6F2F1 skin, five fat sausage fingers with single knuckle lines and a clearly full-length thumb, black even contour. On the palm sits a flat black sphere, a dormant black hole. The arm bends once at the elbow and recedes to a small, far-away Middle Eastern man in his fifties in the middle distance, wearing a #4CEBEB lab coat and a #657575 flat cap, bushy grey brows, furrowed forehead, narrowed eyes with heavy lids glancing sideways, a long hooked nose with nostril, mouth slightly parted as he shouts, crow's feet, hair strands blown. Sweeping hairline sound arcs and spiky burst shapes radiate from the black hole to show it being loudly found. Flat plain #012525 ground, no horizon, flat saturated colour, no gradients. Keep the top and bottom bands plain flat colour with no detail for the headline. The ring of light is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Trillion Glimpses of Home",
+      "angle": "worm's-eye from the ground, looking up past a giant bare foot and ankle",
+      "headlineZone": "left",
+      "highlightElement": "the small planet pinched between the toes of the giant foot... instead a tiny planet held in the girl's other hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Bold, elastic, joyful editorial illustration, extreme worm's-eye forced perspective. A ENORMOUS foot in a chunky sneaker with thick layered sole bands in white, #4CEBEB and #657575, laces drawn in detail, fills the lower right and half the frame height, cropped by the edge. The leg bends once at the knee and rises to a tiny far-away East Asian girl of about twelve lying back on a floating rock, short blunt hair in blown strands with wobble ticks, heavy lidded narrowed eyes looking sideways, a snub nose with a nostril, deadpan small lips, wearing a #012525 jumpsuit; one hand with five fingers and full-length thumb points a long arm up toward a swirl of stars. Tiny telescope satellite, flat and simple, sails past with speed arcs and one small spiky burst. Ground is flat plain #012525 with white dot stars sparingly; the left third stays empty plain colour for the headline. Flat saturated colour, no gradients, bold even black outline, pale #B6F2F1 skin. The tiny planet in her other hand is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "b"
+    }
+  ]
+}

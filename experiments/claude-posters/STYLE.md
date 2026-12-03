@@ -33,8 +33,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **Every scamp is checked before it's kept** (Ben: "some of the illustrations have three arms or legs!"). A vision check
   in `illo-gen.mjs` counts each person's arms, legs, hands and feet, traces every limb to exactly one body, and fails a
   drawing with extra or untraceable limbs, joints bending where there are none or the wrong way, looped or S-curved
-  limbs, hands without five fingers, or one person in two skin tones (Ben: the face one colour, the giant swooping arm
-  another). A failed scamp is redrawn up to twice with the problems named. `scamps.json` records each result
+  limbs, broken-looking elbows or wrists, hands without five fingers, shoes on the wrong feet, or one person in two skin
+  colours (Ben: the face one colour, the giant swooping arm another). Two passes (Ben: a 7-fingered hand and swapped
+  shoes got past one look at the whole picture): the whole drawing first, then every hand and every person's feet
+  cropped out at full size and checked up close (fingers counted one by one; each foot's inner side, big toe and arch,
+  facing the other foot). A failed scamp is redrawn up to twice with the problems named. `scamps.json` records each result
   (`check`: pass, problems, draws); `illo_concept.py` warns on a scamp that still failed, and the morning run skips it.
 
 ### Round 53 (3 Dec 2026): a cooler wardrobe, from Ben's menswear board
@@ -50,9 +53,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   poster recolours everything to the day's palette.
 
 ### Round 52 (3 Dec 2026): skin in the lightest colour; limbs that could really bend
-- **Skin always renders in the palette's lightest colour** (Ben, on the style B test: the hand snapped to grey on an
-  all-teal day). Any skin tone, with its shading, becomes the lightest of the day's four colours in every colourway; the
-  line work stays black. `illo-scamp.tpl.js` does it for every illustrated poster, both styles.
+- **Skin is drawn in the palette, one colour per person** (Ben, on the style B tests; revised the same day from "always
+  the lightest colour"): natural skin tones look ordinary, palette skin looks ownable. Each person gets ONE colour from the
+  palette's tints and shades, pale tints for lighter skin and mid or deeper shades for darker skin, so the cast still
+  ranges, the same colour on face, hands, arms, legs and feet. The machine asks for it by hex, the limb checker fails a
+  person in two colours, and `illo-scamp.tpl.js` maps any natural skin that slips through onto the palette's tones by
+  its depth (lighter skin to lighter tones), in every colourway.
 - **Limbs bend only where and how real joints bend** (Ben). Stretch them, foreshorten them, but no loops, coils, knots,
   zigzags or backwards elbows and knees (the test's coiled pointing arm). In the style notes and the machine's prompt;
   check every scamp for it and skip one that fails, like a bad hand.

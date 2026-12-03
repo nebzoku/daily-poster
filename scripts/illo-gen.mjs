@@ -37,33 +37,67 @@ console.log(`Illustration style ${STYLE.toUpperCase()} for No. ${brief.issue}`);
 // joints bending only the way real joints bend, five fingers per hand. A scamp that fails is drawn again (up to twice)
 // with the problems named; the result is recorded in scamps.json ("check"), so the morning run can see it.
 const CHECK_MODEL = process.env.CHECK_MODEL || "claude-opus-5-5";
-async function checkAnatomy(png) {
-  const tool = { name: "anatomy", description: "Report the anatomy check.", input_schema: { type: "object", required: ["people", "pass", "problems"], properties: {
-    people: { type: "array", items: { type: "object", required: ["who", "arms", "legs", "hands", "feet"], properties: {
-      who: { type: "string" }, arms: { type: "integer" }, legs: { type: "integer" }, hands: { type: "integer" }, feet: { type: "integer" },
-      notes: { type: "string" } } } },
-    pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } };
-  const ask = `You are checking an illustration for anatomy mistakes before it is printed. The style deliberately exaggerates scale (a giant foreground hand or foot, a small far-away head, limbs lengthened by perspective): that is fine. What is NOT fine:
-- any person with more than two arms, two legs, two hands or two feet, or fewer than are plausible for the pose (a limb hidden behind the body or cropped by the frame edge counts as present, so do not fail for that);
-- a hand, foot, arm or leg that is not clearly connected to a body, or that could belong to two people, or a body with a spare limb coming from the wrong place;
-- an arm or leg that bends where there is no joint, bends a joint backwards, or loops, coils, zigzags or makes an S-curve with no elbow or knee;
-- a hand with more or fewer than five fingers (count those visible; hidden fingers are fine), a thumb on the wrong side, fused or extra fingers.
-- one person's skin in more than one tone: their face, neck, hands, arms, legs and feet must all be the same skin colour (a giant foreground hand or arm the same tone as that person's face); a flat shadow shape is fine, a different skin tone is not.
-Go person by person. Trace every arm, leg, hand and foot in the picture back to the body it belongs to, and count. Any limb you cannot trace to exactly one body is a problem. Then report with the anatomy tool: pass is true only if there are no problems. Describe each problem so an illustrator could fix it (which person, which limb, what is wrong).`;
+// Two passes (Ben, 3 Dec: a 7-fingered hand, shoes on the wrong feet and a broken-looking arm got past a single look at
+// the whole picture): 1) the whole picture: people, limbs, skin, joints, and boxes round every hand and every person's
+// legs and feet; 2) each of those boxes cropped from the full-size drawing and checked up close.
+async function claudeTool(content, tool, max = 2000) {
   const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
     headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
-    body: JSON.stringify({ model: CHECK_MODEL, max_tokens: 2000, tools: [tool], tool_choice: { type: "auto" },
-      messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: png.toString("base64") } }, { type: "text", text: `${ask}\n\nReply only by calling the anatomy tool.` }] }] }) });
+    body: JSON.stringify({ model: CHECK_MODEL, max_tokens: max, tools: [tool], tool_choice: { type: "auto" },
+      messages: [{ role: "user", content: [...content.slice(0, -1), { type: "text", text: `${content.at(-1).text}\n\nReply only by calling the ${tool.name} tool.` }] }] }) });
   if (!res.ok) throw new Error(`checker ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const r = (await res.json()).content.find((c) => c.type === "tool_use")?.input;
   if (!r) throw new Error("checker gave no report");
-  const extra = (r.people || []).filter((q) => q.arms > 2 || q.legs > 2 || q.hands > 2 || q.feet > 2).map((q) => `${q.who}: ${q.arms} arms, ${q.legs} legs, ${q.hands} hands, ${q.feet} feet`);
-  return { pass: !!r.pass && !extra.length, problems: [...(r.problems || []), ...extra], people: r.people };
+  return r;
+}
+const imgPart = (png) => ({ type: "image", source: { type: "base64", media_type: "image/png", data: png.toString("base64") } });
+const BOX = { type: "array", items: { type: "number" }, description: "[left, top, right, bottom] as fractions of the image width and height (0 to 1)" };
+async function checkAnatomy(full) {
+  const meta = await sharp(full).metadata(), W0 = meta.width, H0 = meta.height;
+  const small = await sharp(full).resize(1024, 1024, { fit: "inside" }).png().toBuffer();
+  const tool = { name: "anatomy", description: "Report the anatomy check.", input_schema: { type: "object", required: ["people", "pass", "problems"], properties: {
+    people: { type: "array", items: { type: "object", required: ["who", "arms", "legs", "hands", "feet", "handBoxes", "feetBox"], properties: {
+      who: { type: "string" }, arms: { type: "integer" }, legs: { type: "integer" }, hands: { type: "integer" }, feet: { type: "integer" },
+      handBoxes: { type: "array", items: BOX, description: "one box round each visible hand of this person, with a little margin" },
+      feetBox: { ...BOX, description: "one box round this person's legs and feet together (both legs, hips to toes); [] if no feet show" } } } },
+    pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } };
+  const ask = `You are checking an illustration for anatomy mistakes before it is printed. The style deliberately exaggerates scale (a giant foreground hand or foot, a small far-away head, limbs lengthened by perspective): that is fine. What is NOT fine:
+- any person with more than two arms, two legs, two hands or two feet (a limb hidden behind the body or cropped by the frame edge counts as present, so do not fail for that);
+- a hand, foot, arm or leg not clearly connected to a body, or that could belong to two people, or a spare limb coming from the wrong place;
+- an arm or leg that bends where there is no joint, bends a joint backwards, looks broken, snapped or dislocated (an elbow or wrist at an impossible angle, a forearm that kinks), or loops, coils, zigzags or makes an S-curve with no elbow or knee;
+- one person whose skin is more than one colour (face, neck, hands, arms, legs and feet must all be the same colour; a flat shadow shape is fine).
+Go person by person. Trace every arm, leg, hand and foot back to the body it belongs to, and count. Also give a box round every visible hand and round each person's legs and feet, for a close-up check of fingers and shoes that follows. pass is true only if there are no problems. Describe each problem so an illustrator could fix it (which person, which limb, what is wrong).`;
+  const r = await claudeTool([imgPart(small), { type: "text", text: ask }], tool);
+  const problems = [...(r.problems || [])];
+  for (const q of r.people || []) if (q.arms > 2 || q.legs > 2 || q.hands > 2 || q.feet > 2) problems.push(`${q.who}: ${q.arms} arms, ${q.legs} legs, ${q.hands} hands, ${q.feet} feet`);
+  const crop = async (bx, pad) => {
+    if (!Array.isArray(bx) || bx.length !== 4) return null;
+    let [l, t, rr, bb] = bx.map((v) => Math.max(0, Math.min(1, +v))); if (!(rr > l && bb > t)) return null;
+    const pw = (rr - l) * pad, ph = (bb - t) * pad; l = Math.max(0, l - pw); t = Math.max(0, t - ph); rr = Math.min(1, rr + pw); bb = Math.min(1, bb + ph);
+    const left = Math.round(l * W0), top = Math.round(t * H0), width = Math.max(16, Math.round((rr - l) * W0)), height = Math.max(16, Math.round((bb - t) * H0));
+    return sharp(full).extract({ left, top, width: Math.min(width, W0 - left), height: Math.min(height, H0 - top) }).resize(900, 900, { fit: "inside" }).png().toBuffer();
+  };
+  const closeups = [];
+  for (const q of r.people || []) {
+    for (const [k, bx] of (q.handBoxes || []).entries()) {
+      const c = await crop(bx, 0.2); if (!c) continue;
+      const h = await claudeTool([imgPart(c), { type: "text", text: `A close-up of one hand (${q.who}, hand ${k + 1}) from an illustration; other people's hands may be at the edges, judge only the main hand. Count its fingers ONE BY ONE, naming each (thumb, index, middle, ring, little); a finger hidden behind the palm or another object is fine, but there must never be more than five, and never two thumbs or a thumb on the wrong side for the way the hand is turned. Also fail fused, forked or extra fingers, or a wrist that looks broken.` }],
+        { name: "hand", description: "Report the hand check.", input_schema: { type: "object", required: ["fingers", "pass", "problems"], properties: { fingers: { type: "array", items: { type: "string" }, description: "each finger you can see, named, in order" }, pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } }, 1200);
+      closeups.push({ who: q.who, part: `hand ${k + 1}`, ...h });
+      if (!h.pass || (h.fingers || []).length > 5) problems.push(`${q.who}, hand ${k + 1}: ${(h.problems || []).join("; ") || `${(h.fingers || []).length} fingers`}`);
+    }
+    const c = await crop(q.feetBox, 0.12); if (!c) continue;
+    const f = await claudeTool([imgPart(c), { type: "text", text: `A close-up of one person's legs and feet (${q.who}) from an illustration; judge only this person. Check that each shoe or foot is on the correct leg. A left shoe or foot belongs on the left leg: its inner side (the big toe, the inward curve of the arch, the inner ankle bone, the shoe's inner edge) faces the OTHER foot, and its outer side (little toe, the straighter outer edge) faces away from the body. Work out which leg is the person's left and which their right from how the hips, knees and body are turned, then look at each foot's inner and outer side. Mirror-image shoes on the wrong legs is a fail, as is a knee or ankle that bends the wrong way or looks broken, or a foot attached at an impossible angle. If only one foot shows, check its inner side faces where the other leg would be.` }],
+      { name: "feet", description: "Report the feet check.", input_schema: { type: "object", required: ["reasoning", "pass", "problems"], properties: { reasoning: { type: "string", description: "which leg is which, and which way each foot's inner side faces" }, pass: { type: "boolean" }, problems: { type: "array", items: { type: "string" } } } } }, 1500);
+    closeups.push({ who: q.who, part: "feet", ...f });
+    if (!f.pass) problems.push(`${q.who}, feet: ${(f.problems || []).join("; ")}`);
+  }
+  return { pass: !!r.pass && !problems.length, problems, people: r.people, closeups };
 }
 // ILLO_CHECK_ONLY=1: check the scamps already in the output folder (scamps/<date>/<folder>/), write check.json, stop
 if (process.env.ILLO_CHECK_ONLY) {
   const files = (await readdir(out)).filter((f) => /^scamp-\d+\.png$/.test(f)).sort(), report = {};
-  for (const f of files) { try { report[f] = await checkAnatomy(await sharp(join(out, f)).resize(1024, 1024, { fit: "inside" }).png().toBuffer()); } catch (e) { report[f] = { error: e.message }; } console.log(f, JSON.stringify(report[f]).slice(0, 300)); }
+  for (const f of files) { try { report[f] = await checkAnatomy(await sharp(join(out, f)).png().toBuffer()); } catch (e) { report[f] = { error: e.message }; } console.log(f, JSON.stringify(report[f]).slice(0, 300)); }
   await writeFile(join(out, "check.json"), JSON.stringify(report, null, 2) + "\n");
   process.exit(0);
 }
@@ -119,9 +153,9 @@ The style, which every prompt must restate in its own words:
 ${style}
 
 ${wardrobe ? `The wardrobe every person must be dressed from (choose a different outfit for each person, follow "The look", avoid everything under "Never"; describe the chosen outfit garment by garment in the prompt, recoloured to the palette):\n${wardrobe}\n\n` : ""}Write ${COUNT} different scenes. Each: a subject anyone connects to the story in a second (people, the key object, the place),
-${STYLE === "b" ? `an EXTREME forced-perspective camera, different each time: on the ground looking up past a giant shoe sole or foot, or from high above looking down past a giant reaching hand, or a giant fist or palm thrust at the lens. The nearest hand or foot fills at least a third of the image height (cropped by the edge if need be); the person it belongs to recedes to a small head far away, the limb lengthened between them but anatomically possible: it bends only at real joints (shoulder, elbow, wrist, hip, knee, ankle) and only in the direction those joints bend, at most one gentle curve along its length, never looped, coiled, knotted or bent backwards; the story's object is held, kicked, reached for, carried or stood on by that giant hand or foot. Never eye level, never a medium shot. Each person is one natural skin tone everywhere (the giant hand or foot the same tone as their face, never a palette colour: the poster recolours skin itself), exactly two arms and two legs. The giant hand is at the end of one of the person's OWN two arms, reaching straight at the lens: that arm is foreshortened, widening towards us through a clearly visible elbow, and the person's other arm is drawn separately with its own hand; the giant foot is at the end of one of their own two legs, through a clearly visible knee. Never draw a person's two normal arms plus a third giant one, and never a long arm with no elbow. Faces as the style's Faces section describes: heavy upper eyelids and sideways or narrowed eyes, a real nose shape with a nostril, small drawn lips with a deadpan, sullen or straining expression, age lines, hair in loose blown strands; never dot eyes and a smile. Bold even black outline, flat saturated colour, speed lines and impact bursts, a white or single flat colour ground,` : `a DIFFERENT dramatic camera angle (very low looking up, very high looking down, fish-eye, a lone object in a big sky, a
+${STYLE === "b" ? `an EXTREME forced-perspective camera, different each time: on the ground looking up past a giant shoe sole or foot, or from high above looking down past a giant reaching hand, or a giant fist or palm thrust at the lens. The nearest hand or foot fills at least a third of the image height (cropped by the edge if need be); the person it belongs to recedes to a small head far away, the limb lengthened between them but anatomically possible: it bends only at real joints (shoulder, elbow, wrist, hip, knee, ankle) and only in the direction those joints bend, at most one gentle curve along its length, never looped, coiled, knotted or bent backwards; the story's object is held, kicked, reached for, carried or stood on by that giant hand or foot. Never eye level, never a medium shot. Each person's skin is ONE colour everywhere (the giant hand or foot exactly the same colour as their face), exactly two arms and two legs. The giant hand is at the end of one of the person's OWN two arms, reaching straight at the lens: that arm is foreshortened, widening towards us through a clearly visible elbow, and the person's other arm is drawn separately with its own hand; the giant foot is at the end of one of their own two legs, through a clearly visible knee. Never draw a person's two normal arms plus a third giant one, and never a long arm with no elbow. Faces as the style's Faces section describes: heavy upper eyelids and sideways or narrowed eyes, a real nose shape with a nostril, small drawn lips with a deadpan, sullen or straining expression, age lines, hair in loose blown strands; never dot eyes and a smile. Bold even black outline, flat saturated colour, speed lines and impact bursts, a white or single flat colour ground,` : `a DIFFERENT dramatic camera angle (very low looking up, very high looking down, fish-eye, a lone object in a big sky, a
 one-point interior, a cutaway),`} portrait format 1:1.41, the named headline zone kept as flat plain colour with no detail,
-the palette by hex, black ink line, and the highlight stated plainly in the prompt as: "The <element> is solid ${hl ? hl.name.toLowerCase() : ""} (${hl ? hl.hex : ""}), the only ${hl ? hl.name.toLowerCase() : ""} thing in the whole image; it is the focal point." If people appear: name a specific, diverse cast true to the story's place (skin tones, ages, builds, genders, dress and head coverings), each face individual and drawn with very few lines as the faces section of the style says (no generic pretty faces, no toothy smiles); and ask for correct
+the palette by hex, black ink line, and the highlight stated plainly in the prompt as: "The <element> is solid ${hl ? hl.name.toLowerCase() : ""} (${hl ? hl.hex : ""}), the only ${hl ? hl.name.toLowerCase() : ""} thing in the whole image; it is the focal point." Skin is drawn in the palette, not in natural skin tones (Ben, 3 Dec: it makes the people feel more unique): each person gets ONE skin colour from the palette's tints and shades, a pale tint for lighter skin and mid or deeper shades for darker skin, so the cast still ranges widely; name each person's skin colour by hex in the prompt and keep it identical on their face, neck, hands, arms, legs and feet. If people appear: name a specific, diverse cast true to the story's place (skin tones, ages, builds, genders, dress and head coverings), each face individual and drawn with very few lines as the faces section of the style says (no generic pretty faces, no toothy smiles); and ask for correct
 anatomy: five fingers, natural knuckles, full-length thumb. No text, letters, logos or signatures in the image. Never
 name an artist. Start each prompt by saying it follows the attached style guide image (style only, not its subjects).`;
 const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
@@ -169,7 +203,7 @@ for (const [i, s] of scenes.entries()) {
     let buf, check = null, tries = 0, prompt = s.prompt;
     for (; tries < 3; tries++) {
       buf = GEMINI ? await gemini(prompt) : await openai(prompt);
-      try { check = await checkAnatomy(await sharp(buf).resize(1024, 1024, { fit: "inside" }).png().toBuffer()); }
+      try { check = await checkAnatomy(await sharp(buf).png().toBuffer()); }
       catch (e) { console.warn(`Scene ${i + 1}: the limb checker failed (${e.message}); keeping this drawing unchecked.`); check = { pass: null, error: e.message }; break; }
       if (check.pass) break;
       console.log(`Scene ${i + 1}, draw ${tries + 1}: anatomy problems: ${check.problems.join("; ")}`);

@@ -58,8 +58,9 @@ arcs, impact bursts, white or single-colour ground, characterful simple faces, e
 - Limbs are long but possible: joints bend only where and the way real joints do; no loops, coils or knots.
 
 ## Colour on the poster
-Skin, whatever the person's skin tone, renders in the palette's lightest colour on the poster (Ben, 3 Dec; the poster
-template does this). The day's palette (four colours, their tints and shades), black for line, white, and the ONE highlight colour on a
+Skin is drawn in the palette (Ben, 3 Dec: more distinctive than natural tones): each person one colour from the
+palette's tints and shades, pale tints for lighter skin, mid and deeper shades for darker skin, identical on face,
+hands, arms, legs and feet. The day's palette (four colours, their tints and shades), black for line, white, and the ONE highlight colour on a
 single small focal element. Big flat areas; the ground is white or one flat palette colour.
 
 ## Composition rules for posters (as style A)

@@ -29,6 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 57 (4 Dec 2026): no cut-outs plonked on a picture; everything in one visual language
+Ben on 063 concept 1 (Bridge over / troubled traffic; picked 3C and 2B): the headline was strong but "the composition
+feels a bit forced and artificial with the cut out deer plonked on top of the road", the road "having no real connection
+stylistically with the background", and the images "slightly too busy".
+- **Never drop a cut-out subject onto another picture to make the story** (a bronze deer pasted on a thresholded
+  freeway, standing on a drawn band). Two images joined by placement read as a collage made by a machine. Find ONE image
+  that carries the story, or merge the two properly (the subject inside a shape, in the type, through a mask: Round 39),
+  so it reads as one made thing.
+- **Everything on the sheet shares one visual language.** A thresholded photo, a flat vector band and a crisp silhouette
+  are three styles; on 063 1 none of them belonged with the paper ground. Treat every element the same way (same
+  threshold grain, same ink, same edge) or leave it out.
+- **Busy images: calm them down.** A full photo threshold (hills, lanes, cars, specks) is too much detail next to a
+  strong headline. Crop in to one clear thing, threshold coarser, or let the type carry the poster.
+- What worked that day: the sign turned round (3C, his favourite) and the type flipping over one big subject (2B), both
+  a single image with one idea.
+
 ### Round 56 (3 Dec 2026): style A with giant hands and shoes where they fit; legible type on illustrations
 - **Style A is the illustration style** (Ben: "more unique and ownable than B now"; "you don't want to lose what we have
   with A"). Keep its drawing, line and colour, the wardrobe and palette skin; borrow style B's giant hand or shoe camera

@@ -304,6 +304,11 @@
       "texture": {
         "title": "Painted Concrete 02",
         "url": "https://polyhaven.com/a/painted_concrete_02"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-04/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -322,6 +327,11 @@
       "texture": {
         "title": "Corrugated Iron 02",
         "url": "https://polyhaven.com/a/corrugated_iron_02"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-04/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -340,6 +350,11 @@
       "texture": {
         "title": "Concrete Layers 02",
         "url": "https://polyhaven.com/a/concrete_layers_02"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-04/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

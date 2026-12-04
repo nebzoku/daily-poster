@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-03",
-  "issue": 62,
-  "generatedAt": "2026-12-03T04:53:44.722Z",
+  "date": "2026-12-04",
+  "issue": 63,
+  "generatedAt": "2026-12-04T05:11:19.357Z",
   "colour": {
-    "name": "Teal",
-    "yesterday": "Blue",
-    "tomorrow": "Jade"
+    "name": "Jade",
+    "yesterday": "Teal",
+    "tomorrow": "Green"
   },
   "story": {
-    "title": "‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way",
-    "summary": "The European Space Agency's Gaia telescope has produced a huge body of data from more than a trillion observations of the Milky Way. Astronomers have found dozens of dormant black holes, including the nearest known to Earth, and thousands of potential planets, with more results to come.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way",
-    "published": "2026-12-02T09:00:26.000Z",
-    "theme": "space and astronomy"
+    "title": "Watch: World's largest wildlife crossing opens in California",
+    "summary": "The Wallis Annenberg Wildlife Crossing, near Los Angeles, has opened as the largest wildlife crossing in the world. It cost $114 million and took more than four years to build, giving animals a safe route over a busy road.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-03T20:03:29.000Z",
+    "theme": "wildlife crossing infrastructure"
   },
   "headlines": [
-    "A Trillion Glimpses of Home",
-    "The Dark Between the Stars",
-    "Quiet Black Holes, Loudly Found"
+    "Bridge Over Troubled Traffic",
+    "The Wild Gets Right of Way",
+    "A Bridge for the Wild"
   ],
   "sublines": [
-    "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
-    "The European Space Agency mission has found the nearest black hole to Earth, with more discoveries to come.",
-    "A star-mapping telescope's vast archive is giving astronomers a new, three-dimensional portrait of our home galaxy."
+    "The Wallis Annenberg Wildlife Crossing near Los Angeles is now open, the largest of its kind anywhere.",
+    "It took more than four years and $114 million to build a safe passage for animals above the traffic.",
+    "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#4CEBEB",
-      "#B6F2F1",
-      "#657575",
-      "#012525"
+      "#4CF1B7",
+      "#C0F2DB",
+      "#67756F",
+      "#002619"
     ]
   },
   "always": [
@@ -39,62 +39,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Magenta",
-    "hex": "#F43BEC",
+    "name": "Rose",
+    "hex": "#F33496",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#4CEBEB",
+      "colour": "#4CF1B7",
       "steps": [
-        "#35ADAD",
-        "#42CFCF",
-        "#A0F1F1",
-        "#D0F7F7"
+        "#35B186",
+        "#42D4A1",
+        "#A0F5D0",
+        "#D0FAE6"
       ]
     },
     {
-      "colour": "#B6F2F1",
+      "colour": "#C0F2DB",
       "steps": [
-        "#85B2B1",
-        "#A0D5D4",
-        "#D0F6F5",
-        "#E5FAFA"
+        "#8CB2A1",
+        "#A9D5C1",
+        "#D6F6E7",
+        "#E8FAF1"
       ]
     },
     {
-      "colour": "#657575",
+      "colour": "#67756F",
       "steps": [
-        "#485454",
-        "#586666",
-        "#A8AEAE",
-        "#D3D6D6"
+        "#4A5450",
+        "#5A6661",
+        "#A9AEAC",
+        "#D3D6D5"
       ]
     },
     {
-      "colour": "#012525",
+      "colour": "#002619",
       "steps": [
-        "#011818",
-        "#011F1F",
-        "#959898",
-        "#CBCDCD"
+        "#00190F",
+        "#002015",
+        "#959896",
+        "#CBCDCC"
       ]
     }
   ],
   "type": {
-    "id": "apfel-grotezk",
-    "display": "Apfel Grotezk",
-    "text": "EB Garamond",
-    "libre": {
-      "foundry": "Collletttivo",
-      "designer": "Luigi Gorlero",
-      "url": "https://www.collletttivo.it/typefaces/apfel-grotezk"
-    },
-    "reason": "Apfel Grotezk's slightly quirky, precise letterforms feel like a modern star catalogue, while the EB Garamond body nods to the long history of mapping the heavens.",
-    "css": "/fonts/libre/apfel-grotezk.css",
-    "displayUrl": "https://www.collletttivo.it/typefaces/apfel-grotezk",
-    "textUrl": "https://fonts.google.com/specimen/EB+Garamond",
-    "download": "/fonts/libre/apfel-grotezk.zip"
+    "id": "bricolage",
+    "display": "Bricolage Grotesque",
+    "text": "Geist",
+    "reason": "Bricolage Grotesque has a sturdy, slightly quirky character that suits a big piece of infrastructure built for living things.",
+    "css": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque&family=Geist&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+    "textUrl": "https://fonts.google.com/specimen/Geist"
   },
   "grid": {
     "format": "A-size",
@@ -112,245 +106,240 @@
   },
   "images": [
     {
-      "id": "met:358366",
+      "id": "unsplash:pONdVrm8LOk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Cars driving on a highway with green mountains",
+      "credit": "Christine Zhang",
+      "creditUrl": "https://unsplash.com/@christineezhaang?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/cars-driving-on-a-highway-with-green-mountains-pONdVrm8LOk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Cars driving on a highway with green mountains",
+      "thumb": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:wbUe6DvxxOw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A cougar sits alertly in a natural setting",
+      "credit": "Sam",
+      "creditUrl": "https://unsplash.com/@samtakespictures?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-cougar-sits-alertly-in-a-natural-setting-wbUe6DvxxOw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A cougar sits alertly in a natural setting",
+      "thumb": "https://images.unsplash.com/photo-1777573284790-a6f7d32f49c5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1777573284790-a6f7d32f49c5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-02-2160.jpg"
+    },
+    {
+      "id": "met:195178",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The Celestial Map- Northern Hemisphere, 1515",
-      "credit": "Albrecht Dürer",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/358366",
-      "page": "https://www.metmuseum.org/art/collection/search/358366",
-      "alt": "The Celestial Map- Northern Hemisphere",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP102235.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP102235.jpg",
-      "local": "media/2026-12-03/image-01-2160.jpg"
+      "title": "Deer, late 15th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/195178",
+      "page": "https://www.metmuseum.org/art/collection/search/195178",
+      "alt": "Deer",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-22270-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-22270-001.jpg",
+      "local": "media/2026-12-04/image-03-2160.jpg"
     },
     {
-      "id": "met:283255",
+      "id": "unsplash:LPiHATY-5hI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "close-up photography of green-leafed plant",
+      "credit": "Pavel Nekoranec",
+      "creditUrl": "https://unsplash.com/@sur_le_misanthrope?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-photography-of-green-leafed-plant-LPiHATY-5hI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "close-up photography of green-leafed plant",
+      "thumb": "https://images.unsplash.com/photo-1549878744-9e5a99fc0298?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8amFkZSUyMGZvbGlhZ2UlMjBtaXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1549878744-9e5a99fc0298?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8amFkZSUyMGZvbGlhZ2UlMjBtaXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-04-2160.jpg"
+    },
+    {
+      "id": "met:359362",
       "source": "The Met",
       "licence": "CC0",
-      "title": "A Section of the Constellation Cygnus (August 13, 1885), 1885",
-      "credit": "Paul Henry",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/283255",
-      "page": "https://www.metmuseum.org/art/collection/search/283255",
-      "alt": "A Section of the Constellation Cygnus (August 13, 1885)",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP156450.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP156450.jpg",
-      "local": "media/2026-12-03/image-02-2160.jpg"
+      "title": "Landscape, 1892",
+      "credit": "Edgar Degas",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/359362",
+      "page": "https://www.metmuseum.org/art/collection/search/359362",
+      "alt": "Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP815958.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP815958.jpg",
+      "local": "media/2026-12-04/image-05-2160.jpg"
     },
     {
-      "id": "unsplash:UK62OOxGn0E",
+      "id": "unsplash:xf0b0d8zayA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "background pattern",
-      "credit": "Konstantinos Feggoulis",
-      "creditUrl": "https://unsplash.com/@kostasfeg?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/background-pattern-UK62OOxGn0E?utm_source=daily_poster&utm_medium=referral",
-      "alt": "background pattern",
-      "thumb": "https://images.unsplash.com/photo-1631974474717-d69d3646d5df?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1631974474717-d69d3646d5df?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-03/design-03-2160.jpg"
+      "title": "A mountain lion perched on a thick pine tree branch",
+      "credit": "Nathaniel Dunn",
+      "creditUrl": "https://unsplash.com/@nathaniel2010?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/mountain-lion-in-pine-tree-xf0b0d8zayA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A mountain lion perched on a thick pine tree branch",
+      "thumb": "https://images.unsplash.com/photo-1789356515807-c6348a25792d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1789356515807-c6348a25792d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-06-2160.jpg"
     },
     {
-      "id": "unsplash:Jztmx9yqjBw",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "worm's eye view of trees during night time",
-      "credit": "Ryan Hutton",
-      "creditUrl": "https://unsplash.com/@ryan_hutton_?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/worms-eye-view-of-trees-during-night-time-Jztmx9yqjBw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "worm's eye view of trees during night time",
-      "thumb": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-03/design-04-2160.jpg"
-    },
-    {
-      "id": "met:266895",
+      "id": "met:436011",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Nebuleuse de la Lyre, ca. 1885",
-      "credit": "Paul Henry",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/266895",
-      "page": "https://www.metmuseum.org/art/collection/search/266895",
-      "alt": "Nebuleuse de la Lyre",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DT7041.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DT7041.jpg",
-      "local": "media/2026-12-03/image-05-2160.jpg"
+      "title": "The Deer, ca. 1865",
+      "credit": "Gustave Courbet",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/436011",
+      "page": "https://www.metmuseum.org/art/collection/search/436011",
+      "alt": "The Deer",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-46543-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-46543-001.jpg",
+      "local": "media/2026-12-04/image-07-2160.jpg"
     },
     {
-      "id": "unsplash:b7lnMZqv1YE",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A very large dome with a lot of stars in the sky",
-      "credit": "Ahmed Atef",
-      "creditUrl": "https://unsplash.com/@ahmedatef19?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-very-large-dome-with-a-lot-of-stars-in-the-sky-b7lnMZqv1YE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A very large dome with a lot of stars in the sky",
-      "thumb": "https://images.unsplash.com/photo-1727034393564-dc7b0275686d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2JzZXJ2YXRvcnklMjBkb21lfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1727034393564-dc7b0275686d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2JzZXJ2YXRvcnklMjBkb21lfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-03/design-06-2160.jpg"
-    },
-    {
-      "id": "met:941604",
+      "id": "met:48983",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Le telescope de la place de la Bastille, ca. 1900",
-      "credit": "Louis Vert",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/941604",
-      "page": "https://www.metmuseum.org/art/collection/search/941604",
-      "alt": "Le telescope de la place de la Bastille",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP-45617-020.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP-45617-020.jpg",
-      "local": "media/2026-12-03/image-07-2160.jpg"
+      "title": "Deer, 19th century",
+      "credit": "Suzuki Kiitsu",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/48983",
+      "page": "https://www.metmuseum.org/art/collection/search/48983",
+      "alt": "Deer",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP260463.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP260463.jpg",
+      "local": "media/2026-12-04/image-08-2160.jpg"
     },
     {
-      "id": "unsplash:gd3t5Dtbwkw",
+      "id": "unsplash:_ljwCa_U-pg",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "snowy mountain peak under starry sky",
-      "credit": "Manuel Will",
-      "creditUrl": "https://unsplash.com/@manufactured?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/snowy-mountain-peak-under-starry-sky-gd3t5Dtbwkw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "snowy mountain peak under starry sky",
-      "thumb": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-03/design-08-2160.jpg"
+      "title": "A cougar with golden fur sits in the shadows",
+      "credit": "Sam",
+      "creditUrl": "https://unsplash.com/@samtakespictures?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-cougar-with-golden-fur-sits-in-the-shadows-_ljwCa_U-pg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A cougar with golden fur sits in the shadows",
+      "thumb": "https://images.unsplash.com/photo-1777573287893-eea56d46c6db?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1777573287893-eea56d46c6db?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-09-2160.jpg"
     },
     {
-      "id": "unsplash:G__m5nhZVc4",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "Abstract pattern of small green and white dots radiating outwards",
-      "credit": "Logan Voss",
-      "creditUrl": "https://unsplash.com/@loganvoss?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/abstract-pattern-of-small-green-and-white-dots-radiating-outwards-G__m5nhZVc4?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Abstract pattern of small green and white dots radiating outwards",
-      "thumb": "https://images.unsplash.com/photo-1768326947896-9f3f291ddbe9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1768326947896-9f3f291ddbe9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8dGVhbCUyMGdhbGF4eXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-03/design-09-2160.jpg"
-    },
-    {
-      "id": "unsplash:Q_RBVFFXR_g",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "the night sky is filled with stars",
-      "credit": "Jake Weirick",
-      "creditUrl": "https://unsplash.com/@weirick?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/the-night-sky-is-filled-with-stars-Q_RBVFFXR_g?utm_source=daily_poster&utm_medium=referral",
-      "alt": "the night sky is filled with stars",
-      "thumb": "https://images.unsplash.com/photo-1520034475321-cbe63696469a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1520034475321-cbe63696469a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-03/design-10-2160.jpg"
+      "id": "met:10181",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Landscape, 1885–95",
+      "credit": "Ralph Albert Blakelock",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/10181",
+      "page": "https://www.metmuseum.org/art/collection/search/10181",
+      "alt": "Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/ap29.35.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/ap29.35.jpg",
+      "local": "media/2026-12-04/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:bP2tnerweOc",
+      "id": "unsplash:qiWaWWhehTo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Vibrant teal and green oxidized metal surface with reddish-brown streaks",
-      "credit": "Tim Mossholder",
-      "creditUrl": "https://unsplash.com/@timmossholder?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/vibrant-teal-and-green-oxidized-metal-surface-with-reddish-brown-streaks-bP2tnerweOc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Vibrant teal and green oxidized metal surface with reddish-brown streaks",
-      "thumb": "https://images.unsplash.com/photo-1781021541218-3968570b173f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVyZGlncmlzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1781021541218-3968570b173f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVyZGlncmlzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTYyNzM2MjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "credit": "Nicholas Bullett",
+      "creditUrl": "https://unsplash.com/@munkstt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/vibrant-green-moss-texture-qiWaWWhehTo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "thumb": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:6a3nqQ1YwBw",
+      "id": "unsplash:UuBR5kbvt4Y",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "dark textured plaster wall",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/dark-textured-plaster-wall-6a3nqQ1YwBw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "dark textured plaster wall",
-      "thumb": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a black and white photo of a concrete wall",
+      "credit": "Yan Ots",
+      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a concrete wall",
+      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:vS3idIiYxX0",
+      "id": "unsplash:k4Lt0CjUnb0",
       "source": "Unsplash",
       "licence": "Unsplash License",
       "title": "white textured paper or plaster surface",
-      "credit": "Olga Thelavart",
-      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:XXuVXLy5gHU",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "gray concrete floor",
-      "credit": "František G.",
-      "creditUrl": "https://unsplash.com/@fandyus?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/gray-concrete-floor-XXuVXLy5gHU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "gray concrete floor",
-      "thumb": "https://images.unsplash.com/photo-1575722290270-626b0208df99?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1575722290270-626b0208df99?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c2xhdGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjI3MzYyNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "id": "polyhaven:aerial_rocks_02",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Aerial Rocks 02",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/aerial_rocks_02",
+      "page": "https://polyhaven.com/a/aerial_rocks_02",
+      "alt": "Aerial Rocks 02 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_rocks_02.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
+      "local": "media/2026-12-04/texture-04-2160.jpg"
     }
   ],
   "objects": [
     {
-      "name": "telescope",
-      "material": "brushed aluminium",
-      "image": "media/2026-12-03/object-1.png",
-      "thumb": "media/2026-12-03/object-1-thumb.png",
+      "name": "traffic cone",
+      "material": "weathered painted metal",
+      "image": "media/2026-12-04/object-1.png",
+      "thumb": "media/2026-12-04/object-1-thumb.png",
       "model": {
-        "title": "Telescope",
+        "title": "Traffic Cone",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-fd6863dd22874707b99b00af620fdfcc",
+        "url": "https://sketchfab.com/3d-models/none-573feef839d7450cb3e12da9986e7a98",
         "licence": "CC Attribution",
-        "creator": "sieminskaola",
-        "creatorUrl": "https://sketchfab.com/sieminskaola"
+        "creator": "hinndia",
+        "creatorUrl": "https://sketchfab.com/hinndia"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-03/object-1-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Painted Concrete 02",
+        "url": "https://polyhaven.com/a/painted_concrete_02"
       }
     },
     {
-      "name": "armillary sphere",
-      "material": "polished brass",
-      "image": "media/2026-12-03/object-2.png",
-      "thumb": "media/2026-12-03/object-2-thumb.png",
+      "name": "street lamp",
+      "material": "weathered cast iron",
+      "image": "media/2026-12-04/object-2.png",
+      "thumb": "media/2026-12-04/object-2-thumb.png",
       "model": {
-        "title": "Armillary Sphere",
+        "title": "Low-Poly Lamp Post",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-22e92fc349eb4f8f9091d9d081d57177",
+        "url": "https://sketchfab.com/3d-models/none-c466684e819a4428b6d8ed50537615e4",
         "licence": "CC Attribution",
-        "creator": "ChloeRobynSmith",
-        "creatorUrl": "https://sketchfab.com/chloerobyn"
+        "creator": "Memorie",
+        "creatorUrl": "https://sketchfab.com/Memorie"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-03/object-2-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Corrugated Iron 02",
+        "url": "https://polyhaven.com/a/corrugated_iron_02"
       }
     },
     {
-      "name": "meteorite",
-      "material": "dark pitted iron",
-      "image": "media/2026-12-03/object-3.png",
-      "thumb": "media/2026-12-03/object-3-thumb.png",
+      "name": "concrete barrier",
+      "material": "weathered concrete",
+      "image": "media/2026-12-04/object-3.png",
+      "thumb": "media/2026-12-04/object-3-thumb.png",
       "model": {
-        "title": "“Morasko” iron meteorite",
+        "title": "Simple Jersey Barrier",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-37fd0d100a3246f2892ece5f8d178c06",
-        "licence": "CC0 Public Domain",
-        "creator": "Virtual Museums of Małopolska",
-        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+        "url": "https://sketchfab.com/3d-models/none-3064d9fb498c459e8f94e621dc7e9936",
+        "licence": "CC Attribution",
+        "creator": "Blender3D",
+        "creatorUrl": "https://sketchfab.com/Blender3D"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-03/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Concrete Layers 02",
+        "url": "https://polyhaven.com/a/concrete_layers_02"
       }
     }
   ]

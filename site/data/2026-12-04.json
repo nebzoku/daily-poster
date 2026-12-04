@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-04",
+  "issue": 63,
+  "generatedAt": "2026-12-04T05:11:19.357Z",
+  "colour": {
+    "name": "Jade",
+    "yesterday": "Teal",
+    "tomorrow": "Green"
+  },
+  "story": {
+    "title": "Watch: World's largest wildlife crossing opens in California",
+    "summary": "The Wallis Annenberg Wildlife Crossing, near Los Angeles, has opened as the largest wildlife crossing in the world. It cost $114 million and took more than four years to build, giving animals a safe route over a busy road.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-03T20:03:29.000Z",
+    "theme": "wildlife crossing infrastructure"
+  },
+  "headlines": [
+    "Bridge Over Troubled Traffic",
+    "The Wild Gets Right of Way",
+    "A Bridge for the Wild"
+  ],
+  "sublines": [
+    "The Wallis Annenberg Wildlife Crossing near Los Angeles is now open, the largest of its kind anywhere.",
+    "It took more than four years and $114 million to build a safe passage for animals above the traffic.",
+    "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#4CF1B7",
+      "#C0F2DB",
+      "#67756F",
+      "#002619"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#4CF1B7",
+      "steps": [
+        "#35B186",
+        "#42D4A1",
+        "#A0F5D0",
+        "#D0FAE6"
+      ]
+    },
+    {
+      "colour": "#C0F2DB",
+      "steps": [
+        "#8CB2A1",
+        "#A9D5C1",
+        "#D6F6E7",
+        "#E8FAF1"
+      ]
+    },
+    {
+      "colour": "#67756F",
+      "steps": [
+        "#4A5450",
+        "#5A6661",
+        "#A9AEAC",
+        "#D3D6D5"
+      ]
+    },
+    {
+      "colour": "#002619",
+      "steps": [
+        "#00190F",
+        "#002015",
+        "#959896",
+        "#CBCDCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "bricolage",
+    "display": "Bricolage Grotesque",
+    "text": "Geist",
+    "reason": "Bricolage Grotesque has a sturdy, slightly quirky character that suits a big piece of infrastructure built for living things.",
+    "css": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque&family=Geist&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Bricolage+Grotesque",
+    "textUrl": "https://fonts.google.com/specimen/Geist"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:pONdVrm8LOk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Cars driving on a highway with green mountains",
+      "credit": "Christine Zhang",
+      "creditUrl": "https://unsplash.com/@christineezhaang?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/cars-driving-on-a-highway-with-green-mountains-pONdVrm8LOk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Cars driving on a highway with green mountains",
+      "thumb": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:wbUe6DvxxOw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A cougar sits alertly in a natural setting",
+      "credit": "Sam",
+      "creditUrl": "https://unsplash.com/@samtakespictures?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-cougar-sits-alertly-in-a-natural-setting-wbUe6DvxxOw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A cougar sits alertly in a natural setting",
+      "thumb": "https://images.unsplash.com/photo-1777573284790-a6f7d32f49c5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1777573284790-a6f7d32f49c5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-02-2160.jpg"
+    },
+    {
+      "id": "met:195178",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Deer, late 15th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/195178",
+      "page": "https://www.metmuseum.org/art/collection/search/195178",
+      "alt": "Deer",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-22270-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-22270-001.jpg",
+      "local": "media/2026-12-04/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:LPiHATY-5hI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "close-up photography of green-leafed plant",
+      "credit": "Pavel Nekoranec",
+      "creditUrl": "https://unsplash.com/@sur_le_misanthrope?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-photography-of-green-leafed-plant-LPiHATY-5hI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "close-up photography of green-leafed plant",
+      "thumb": "https://images.unsplash.com/photo-1549878744-9e5a99fc0298?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8amFkZSUyMGZvbGlhZ2UlMjBtaXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1549878744-9e5a99fc0298?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8amFkZSUyMGZvbGlhZ2UlMjBtaXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-04-2160.jpg"
+    },
+    {
+      "id": "met:359362",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Landscape, 1892",
+      "credit": "Edgar Degas",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/359362",
+      "page": "https://www.metmuseum.org/art/collection/search/359362",
+      "alt": "Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP815958.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP815958.jpg",
+      "local": "media/2026-12-04/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:xf0b0d8zayA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A mountain lion perched on a thick pine tree branch",
+      "credit": "Nathaniel Dunn",
+      "creditUrl": "https://unsplash.com/@nathaniel2010?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/mountain-lion-in-pine-tree-xf0b0d8zayA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A mountain lion perched on a thick pine tree branch",
+      "thumb": "https://images.unsplash.com/photo-1789356515807-c6348a25792d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1789356515807-c6348a25792d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-06-2160.jpg"
+    },
+    {
+      "id": "met:436011",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "The Deer, ca. 1865",
+      "credit": "Gustave Courbet",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/436011",
+      "page": "https://www.metmuseum.org/art/collection/search/436011",
+      "alt": "The Deer",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-46543-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-46543-001.jpg",
+      "local": "media/2026-12-04/image-07-2160.jpg"
+    },
+    {
+      "id": "met:48983",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Deer, 19th century",
+      "credit": "Suzuki Kiitsu",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/48983",
+      "page": "https://www.metmuseum.org/art/collection/search/48983",
+      "alt": "Deer",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP260463.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP260463.jpg",
+      "local": "media/2026-12-04/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:_ljwCa_U-pg",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A cougar with golden fur sits in the shadows",
+      "credit": "Sam",
+      "creditUrl": "https://unsplash.com/@samtakespictures?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-cougar-with-golden-fur-sits-in-the-shadows-_ljwCa_U-pg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A cougar with golden fur sits in the shadows",
+      "thumb": "https://images.unsplash.com/photo-1777573287893-eea56d46c6db?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1777573287893-eea56d46c6db?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-04/design-09-2160.jpg"
+    },
+    {
+      "id": "met:10181",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Landscape, 1885–95",
+      "credit": "Ralph Albert Blakelock",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/10181",
+      "page": "https://www.metmuseum.org/art/collection/search/10181",
+      "alt": "Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/ap29.35.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/ap29.35.jpg",
+      "local": "media/2026-12-04/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:qiWaWWhehTo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "credit": "Nicholas Bullett",
+      "creditUrl": "https://unsplash.com/@munkstt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/vibrant-green-moss-texture-qiWaWWhehTo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "thumb": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:UuBR5kbvt4Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a concrete wall",
+      "credit": "Yan Ots",
+      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a concrete wall",
+      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:k4Lt0CjUnb0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:aerial_rocks_02",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Aerial Rocks 02",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/aerial_rocks_02",
+      "page": "https://polyhaven.com/a/aerial_rocks_02",
+      "alt": "Aerial Rocks 02 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_rocks_02.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
+      "local": "media/2026-12-04/texture-04-2160.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "traffic cone",
+      "material": "weathered painted metal",
+      "image": "media/2026-12-04/object-1.png",
+      "thumb": "media/2026-12-04/object-1-thumb.png",
+      "model": {
+        "title": "Traffic Cone",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-573feef839d7450cb3e12da9986e7a98",
+        "licence": "CC Attribution",
+        "creator": "hinndia",
+        "creatorUrl": "https://sketchfab.com/hinndia"
+      },
+      "texture": {
+        "title": "Painted Concrete 02",
+        "url": "https://polyhaven.com/a/painted_concrete_02"
+      }
+    },
+    {
+      "name": "street lamp",
+      "material": "weathered cast iron",
+      "image": "media/2026-12-04/object-2.png",
+      "thumb": "media/2026-12-04/object-2-thumb.png",
+      "model": {
+        "title": "Low-Poly Lamp Post",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-c466684e819a4428b6d8ed50537615e4",
+        "licence": "CC Attribution",
+        "creator": "Memorie",
+        "creatorUrl": "https://sketchfab.com/Memorie"
+      },
+      "texture": {
+        "title": "Corrugated Iron 02",
+        "url": "https://polyhaven.com/a/corrugated_iron_02"
+      }
+    },
+    {
+      "name": "concrete barrier",
+      "material": "weathered concrete",
+      "image": "media/2026-12-04/object-3.png",
+      "thumb": "media/2026-12-04/object-3-thumb.png",
+      "model": {
+        "title": "Simple Jersey Barrier",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-3064d9fb498c459e8f94e621dc7e9936",
+        "licence": "CC Attribution",
+        "creator": "Blender3D",
+        "creatorUrl": "https://sketchfab.com/Blender3D"
+      },
+      "texture": {
+        "title": "Concrete Layers 02",
+        "url": "https://polyhaven.com/a/concrete_layers_02"
+      }
+    }
+  ]
+}

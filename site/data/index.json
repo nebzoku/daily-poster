@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-04",
+    "issue": 63,
+    "colour": "Jade",
+    "headline": "Bridge Over Troubled Traffic",
+    "bg": "#4CF1B7",
+    "thumb": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Bricolage Grotesque",
+    "text": "Geist",
+    "css": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque&family=Geist&display=swap"
+  },
+  {
     "date": "2026-12-03",
     "issue": 62,
     "colour": "Teal",

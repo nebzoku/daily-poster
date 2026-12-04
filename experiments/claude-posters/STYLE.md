@@ -42,6 +42,7 @@ stylistically with the background", and the images "slightly too busy".
   threshold grain, same ink, same edge) or leave it out.
 - **Busy images: calm them down.** A full photo threshold (hills, lanes, cars, specks) is too much detail next to a
   strong headline. Crop in to one clear thing, threshold coarser, or let the type carry the poster.
+- **A repeated headline is one pattern** (Ben, on the 063 1 remakes): repeat the WHOLE headline in every row (not one line of it), with ONE leading across every row (varying it between the headline and the repeats looked silly), each row staggered along so they don't stack. Shapes (a strip, a silhouette) then act as masks over the pattern: inside them the same type prints in another colour, so they read as part of the typographic pattern, not things laid on top.
 - What worked that day: the sign turned round (3C, his favourite) and the type flipping over one big subject (2B), both
   a single image with one idea.
 

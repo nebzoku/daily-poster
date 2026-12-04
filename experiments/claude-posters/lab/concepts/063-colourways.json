@@ -6,7 +6,7 @@
    "bandRow": 4,
    "gap2": 20,
    "deerCol": 5,
-   "deerH": 240,
+   "deerH": 300,
    "deerAspect": 0.77,
    "deerCrop": [
     0.24,
@@ -29,7 +29,8 @@
    "ghost": "#A9D5C1",
    "field": "#4CF1B7",
    "tape": "#A9AEAC",
-   "hand": "#000000"
+   "hand": "#000000",
+   "stagger": 0.37
   },
   "b": {
    "finish": "riso",
@@ -37,7 +38,7 @@
    "bandRow": 4,
    "gap2": 20,
    "deerCol": 5,
-   "deerH": 240,
+   "deerH": 300,
    "deerAspect": 0.77,
    "deerCrop": [
     0.24,
@@ -60,7 +61,8 @@
    "ghost": "#D3D6D5",
    "field": "#C0F2DB",
    "tape": "#4CF1B7",
-   "hand": "#000000"
+   "hand": "#000000",
+   "stagger": 0.37
   },
   "c": {
    "finish": "riso",
@@ -68,7 +70,7 @@
    "bandRow": 4,
    "gap2": 20,
    "deerCol": 5,
-   "deerH": 240,
+   "deerH": 300,
    "deerAspect": 0.77,
    "deerCrop": [
     0.24,
@@ -92,7 +94,8 @@
    "field": "#67756F",
    "tape": "#67756F",
    "hand": "#FFFFFF",
-   "handOp": "screen"
+   "handOp": "screen",
+   "stagger": 0.37
   }
  },
  "c2": {

@@ -5,8 +5,8 @@
    "stock": "uncoated",
    "bandRow": 4,
    "gap2": 20,
-   "deerCol": 5,
-   "deerH": 300,
+   "deerCol": 6,
+   "deerH": 260,
    "deerAspect": 0.77,
    "deerCrop": [
     0.24,
@@ -37,8 +37,8 @@
    "stock": "uncoated",
    "bandRow": 4,
    "gap2": 20,
-   "deerCol": 5,
-   "deerH": 300,
+   "deerCol": 6,
+   "deerH": 260,
    "deerAspect": 0.77,
    "deerCrop": [
     0.24,
@@ -69,8 +69,8 @@
    "stock": "uncoated",
    "bandRow": 4,
    "gap2": 20,
-   "deerCol": 5,
-   "deerH": 300,
+   "deerCol": 6,
+   "deerH": 260,
    "deerAspect": 0.77,
    "deerCrop": [
     0.24,

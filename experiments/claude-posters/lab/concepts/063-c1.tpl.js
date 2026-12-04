@@ -27,29 +27,36 @@ window.POSTER = async () => {
   const out = canvas(), g = out.g;
   sheet(g, C.paper, N);
   snap('bg', out);
-  pencilGrid(g, [0, 8], [0, 1, C.bandRow, C.bandRow + 1, 8], N, 0.22);
+  pencilGrid(g, [0, 8], [0, 1, C.bandRow, 8], N, 0.22);
   const txt = canvas();
 
-  // the headline as a pattern (Ben, 4 Dec): the whole headline repeated in rows, one size, ONE leading everywhere (a
-  // half-row of the grid per line), every row staggered along so they don't stack, cropped by the edges. One row
-  // reads it edge to edge from the left margin.
-  const HS = inkSafe(['Bridge over troubled traffic'], { font: D, weight: 700, size: 80, gap: 14, minGap: 7, word: 0.2 }, W - 2 * M, { finish: 'riso' });
-  const [L] = HS.lines, base = (t) => t.base - t.box.y, pitch = ROW2;
-  const run = setOptical('Bridge over troubled traffic Bridge over troubled traffic Bridge over troubled traffic Bridge over troubled traffic', { ...HS.o, size: HS.size });
-  const period = run.xs[25] - run.xs[0];                                  // to the next "Bridge"
-  const H0 = setOptical('Bh', { ...HS.o, size: HS.size }), asc = base(H0);  // ascender height, for centring each line in its half-row
-  const desc = L.box.h - base(L), lineH = asc + desc;
-  const rows = canvas(), j0 = C.bandRow * 2;
-  for (let j = 2; j <= 16; j++) {
-    const top = M + j * pitch + (pitch - lineH) / 2 + (asc - base(L));    // ink of the line centred in its half-row
-    const off = (((j - j0) * C.stagger) % 1 + 1) % 1 * period;
-    place(rows, run, { left: M - period * 2 + off, top });
+  // the headline as a pattern (Ben, 4 Dec): the whole headline runs on and on through every row at the large size
+  // (the first remake's), one leading everywhere, each row staggered so they never stack and cropped by the edges, so
+  // any two rows read as fragments (Bridge over troubled / troubled traffic ...). Only the highlighted pair reads clean.
+  const HS = inkSafe(['troubled traffic'], { font: D, weight: 700, size: 136, gap: 14, minGap: 7, word: 0.2 }, W - 2 * M, { finish: 'riso' });
+  const o = { ...HS.o, size: HS.size }, base = (t) => t.base - t.box.y;
+  const run = setOptical(Array(6).fill('Bridge over troubled traffic').join(' '), o);
+  const at = (i) => run.xs[i] - run.xs[0];                                 // a letter's position along the run
+  const period = at(25), wBO = setOptical('Bridge over', o).box.w;
+  const pitch = ROW2 * 1.5;                                                // one leading: the strip's two rows sit on doubled-grid lines
+  const Bh = setOptical('Bh', o), asc = base(Bh), lineH = asc + (setOptical('gy', o).box.h - base(setOptical('gy', o)));
+  const y0 = gy(C.bandRow), rowY = (n) => y0 + n * pitch, rbase = (n) => rowY(n) + (pitch - lineH) / 2 + asc;
+  const rows = canvas(), placeRow = (n, xB) => { const k = Math.ceil((xB + 40) / period) + 1; place(rows, run, { left: xB - k * period, top: rbase(n) - base(run) }); };
+  // the highlighted pair: "Bridge over" ranged right on the right margin, "troubled traffic" from the left margin under it
+  const x1 = W - M - wBO, x2 = M - at(10);
+  for (let n = -4; rowY(n) < H; n++) {
+    if (n === 0) placeRow(n, x1); else if (n === 1) placeRow(n, x2);
+    else placeRow(n, x1 + (((n * C.stagger) % 1 + 1) % 1) * period);
   }
   snap('place-pattern', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(rows, C.ghost)); return p; })());
-  // the bridge: a strip on two row lines across the pattern; inside it the type prints in full ink on the field
-  const bandR = { x: 0, y: gy(C.bandRow), w: W, h: ROW }, band = rectMask(bandR);
+  // the bridge: a stepped strip on doubled-grid lines, the upper step under "Bridge over" only (from the half-column line
+  // in the word gap before it), the lower step right across; inside it the type prints in full ink on the field
+  const gapL = x1 - (period - at(18) - setOptical('traffic', o).box.w);   // where the "traffic" before it ends
+  let cx = x1 - 4; for (let c = 0; c <= 16; c++) { const lx = M + c * COL2; if (lx > gapL + 2 && lx < x1 - 2) cx = lx; }
+  const band = union(rectMask({ x: cx, y: rowY(0), w: W - cx, h: pitch }), rectMask({ x: 0, y: rowY(1), w: W, h: pitch }));
+  const bandR = { x: 0, y: rowY(0), w: W, h: 2 * pitch };
   // the deer: the bronze's silhouette as a second mask, standing on the strip, the highlight with the type in ink
-  const dh = C.deerH, dw = dh * C.deerAspect, dx = gx(C.deerCol), dy = bandR.y - dh;
+  const dh = C.deerH, dw = dh * C.deerAspect, dx = gx(C.deerCol), dy = rowY(0) - dh;
   const dsrc = canvas(dw, dh); cover(dsrc.g, deerIm, { x: 0, y: 0, w: dw, h: dh }, { crop: C.deerCrop });
   const dm0 = alphaThr(blurred(alphaThr(blurred(lumMask(levels(dsrc, 0.02, 0.98), C.deerThr, { blur: 0.5, invert: true }), 7), 0.3), 2), 0.5);   // closed: the bronze's highlights don't break the silhouette
   const deerS = canvas(); offset(deerS.g, cut(dm0, rectMask({ x: 0, y: 0, w: dw, h: 8 })), dx, dy);
@@ -62,10 +69,10 @@ window.POSTER = async () => {
     for (let i = 0; i < w * h; i++) if (lab[i] !== best) a[i * 4 + 3] = 0;
     const o = canvas(w / K, h / K); o.g.putImageData(d, 0, 0); return o;
   };
-  const deer = largest(cut(deerS, band));
+  const deer = largest(cut(deerS, rectMask({ x: 0, y: rowY(0), w: W, h: H })));
   const masks = union(band, deer);
   const head = inter(rows, masks), ghost = cut(rows, masks);
-  const R = [{ x: M, y: bandR.y, w: W - 2 * M, h: bandR.h }];
+  const R = [{ x: x1, y: rowY(0), w: wBO, h: pitch }, { x: M, y: rowY(1), w: W - 2 * M, h: pitch }];
   const shown = [tint(ghost, C.ghost), tint(band, C.field), tint(deer, C.hl)];
   const sofar = (...ls) => { const p = canvas(); draw(p.g, out); shown.forEach((q) => draw(p.g, q)); ls.forEach((l) => draw(p.g, tint(l, C.ink))); return p; };
   snap('shape-bridge', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(ghost, C.ghost)); draw(p.g, tint(band, C.field)); return p; })());

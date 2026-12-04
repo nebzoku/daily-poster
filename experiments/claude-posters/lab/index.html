@@ -55,7 +55,8 @@ const FS = { 'Anton': ['anton', [400]], 'Fraunces': ['fraunces', [300,400,500,60
   'Pirata One': ['pirata-one', [400]], 'IM Fell English SC': ['im-fell-english-sc', [400]], 'Spectral': ['spectral', [200,300,400,500,600,700,800]],
   'Texturina': ['texturina', [100,200,300,400,500,600,700,800,900]], 'DM Mono': ['dm-mono', [300,400,500]],
   'Bodoni Moda': ['bodoni-moda', [400,500,600,700,800,900]], 'Jost': ['jost', [100,200,300,400,500,600,700,800,900]],
-  'DM Serif Display': ['dm-serif-display', [400]] };
+  'DM Serif Display': ['dm-serif-display', [400]],
+  'Bricolage Grotesque': ['bricolage-grotesque', [200,300,400,500,600,700,800]], 'Geist': ['geist', [100,200,300,400,500,600,700,800,900]] };
 let css = '';
 for (const [fam, [slug, ws]] of Object.entries(FS)) for (const w of ws)
   css += `@font-face{font-family:"${fam}";src:url("node_modules/@fontsource/${slug}/files/${slug}-latin-${w}-normal.woff2");font-weight:${w}}\n`;

@@ -1,0 +1,328 @@
+{
+ "c1": {
+  "a": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "crop": [
+    0.25,
+    0.24,
+    0.482,
+    0.76
+   ],
+   "thr": 0.72,
+   "bandRow": 5,
+   "deerCol": 4.6,
+   "deerH": 168,
+   "deerAspect": 0.95,
+   "deerCrop": [
+    0.24,
+    0.13,
+    0.6,
+    0.6
+   ],
+   "deerThr": 0.5,
+   "tapeCol": 1,
+   "handSrc": "media/2026-12-04/hand-03.jpg",
+   "hl": "#F33496",
+   "paper": "#E8FAF1",
+   "ink": "#002619",
+   "field": "#4CF1B7",
+   "tape": "#A9AEAC",
+   "hand": "#000000",
+   "handCrop": [
+    0.25,
+    0.35,
+    0.44,
+    0.1
+   ]
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "crop": [
+    0.25,
+    0.24,
+    0.482,
+    0.76
+   ],
+   "thr": 0.72,
+   "bandRow": 5,
+   "deerCol": 4.6,
+   "deerH": 168,
+   "deerAspect": 0.95,
+   "deerCrop": [
+    0.24,
+    0.13,
+    0.6,
+    0.6
+   ],
+   "deerThr": 0.5,
+   "tapeCol": 1,
+   "handSrc": "media/2026-12-04/hand-03.jpg",
+   "hl": "#F33496",
+   "paper": "#FFFFFF",
+   "ink": "#002619",
+   "field": "#67756F",
+   "tape": "#C0F2DB",
+   "hand": "#000000",
+   "handCrop": [
+    0.25,
+    0.35,
+    0.44,
+    0.1
+   ]
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "crop": [
+    0.25,
+    0.24,
+    0.482,
+    0.76
+   ],
+   "thr": 0.72,
+   "bandRow": 5,
+   "deerCol": 4.6,
+   "deerH": 168,
+   "deerAspect": 0.95,
+   "deerCrop": [
+    0.24,
+    0.13,
+    0.6,
+    0.6
+   ],
+   "deerThr": 0.5,
+   "tapeCol": 1,
+   "handSrc": "media/2026-12-04/hand-03.jpg",
+   "hl": "#F33496",
+   "paper": "#002619",
+   "ink": "#C0F2DB",
+   "field": "#4CF1B7",
+   "tape": "#67756F",
+   "hand": "#FFFFFF",
+   "handOp": "screen",
+   "handCrop": [
+    0.25,
+    0.35,
+    0.44,
+    0.1
+   ]
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "photocopy",
+   "top": 170,
+   "crop": [
+    0.22,
+    0.0,
+    0.47,
+    0.89
+   ],
+   "thr": 0.56,
+   "nose": [
+    0.409,
+    0.417,
+    0.466,
+    0.417,
+    0.437,
+    0.447
+   ],
+   "subCol": 3.2,
+   "tapeCol": 7,
+   "handSrc": "media/2026-12-04/hand-02.jpg",
+   "handCrop": [
+    0.13,
+    0.36,
+    0.5,
+    0.1
+   ],
+   "handAt": {
+    "x": 16,
+    "y": 566,
+    "w": 300,
+    "h": 72
+   },
+   "hl": "#F33496",
+   "paper": "#C0F2DB",
+   "ink": "#67756F",
+   "tape": "#4CF1B7",
+   "hand": "#FFFFFF",
+   "handOp": "screen"
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "photocopy",
+   "top": 170,
+   "crop": [
+    0.22,
+    0.0,
+    0.47,
+    0.89
+   ],
+   "thr": 0.56,
+   "nose": [
+    0.409,
+    0.417,
+    0.466,
+    0.417,
+    0.437,
+    0.447
+   ],
+   "subCol": 3.2,
+   "tapeCol": 7,
+   "handSrc": "media/2026-12-04/hand-02.jpg",
+   "handCrop": [
+    0.13,
+    0.36,
+    0.5,
+    0.1
+   ],
+   "handAt": {
+    "x": 16,
+    "y": 566,
+    "w": 300,
+    "h": 72
+   },
+   "hl": "#F33496",
+   "paper": "#4CF1B7",
+   "ink": "#002619",
+   "tape": "#C0F2DB",
+   "hand": "#C0F2DB",
+   "handOp": "screen"
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "photocopy",
+   "top": 170,
+   "crop": [
+    0.22,
+    0.0,
+    0.47,
+    0.89
+   ],
+   "thr": 0.56,
+   "nose": [
+    0.409,
+    0.417,
+    0.466,
+    0.417,
+    0.437,
+    0.447
+   ],
+   "subCol": 3.2,
+   "tapeCol": 7,
+   "handSrc": "media/2026-12-04/hand-02.jpg",
+   "handCrop": [
+    0.13,
+    0.36,
+    0.5,
+    0.1
+   ],
+   "handAt": {
+    "x": 16,
+    "y": 566,
+    "w": 300,
+    "h": 72
+   },
+   "hl": "#F33496",
+   "paper": "#FFFFFF",
+   "ink": "#002619",
+   "tape": "#4CF1B7",
+   "hand": "#FFFFFF",
+   "handOp": "screen"
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "rough",
+   "signW": 544,
+   "deerFill": 0.84,
+   "deerAspect": 0.45,
+   "deerDx": 0.0,
+   "deerDy": 0.03,
+   "deerCrop": [
+    0.28,
+    0.26,
+    0.5,
+    0.6
+   ],
+   "deerThr": 0.42,
+   "lead": 0.1,
+   "handSrc": "media/2026-12-04/hand-04.jpg",
+   "handCrop": [
+    0.14,
+    0.6,
+    0.5,
+    0.1
+   ],
+   "hl": "#F33496",
+   "paper": "#002619",
+   "ink": "#4CF1B7",
+   "deer": "#002619",
+   "hand": "#C0F2DB",
+   "handOp": "screen"
+  },
+  "b": {
+   "finish": "foil-colour",
+   "stock": "rough",
+   "signW": 544,
+   "deerFill": 0.84,
+   "deerAspect": 0.45,
+   "deerDx": 0.0,
+   "deerDy": 0.03,
+   "deerCrop": [
+    0.28,
+    0.26,
+    0.5,
+    0.6
+   ],
+   "deerThr": 0.42,
+   "lead": 0.1,
+   "handSrc": "media/2026-12-04/hand-04.jpg",
+   "handCrop": [
+    0.14,
+    0.6,
+    0.5,
+    0.1
+   ],
+   "hl": "#F33496",
+   "paper": "#C0F2DB",
+   "ink": "#002619",
+   "deer": "#002619",
+   "hand": "#000000"
+  },
+  "c": {
+   "finish": "foil-colour",
+   "stock": "rough",
+   "signW": 544,
+   "deerFill": 0.84,
+   "deerAspect": 0.45,
+   "deerDx": 0.0,
+   "deerDy": 0.03,
+   "deerCrop": [
+    0.28,
+    0.26,
+    0.5,
+    0.6
+   ],
+   "deerThr": 0.42,
+   "lead": 0.1,
+   "handSrc": "media/2026-12-04/hand-04.jpg",
+   "handCrop": [
+    0.14,
+    0.6,
+    0.5,
+    0.1
+   ],
+   "hl": "#F33496",
+   "paper": "#4CF1B7",
+   "ink": "#002619",
+   "deer": "#002619",
+   "hand": "#000000"
+  }
+ }
+}

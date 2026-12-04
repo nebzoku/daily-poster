@@ -42,6 +42,7 @@ window.POSTER = async () => {
   if (CAPTURE) { const p = sofar(); draw(p.g, inter(dsrc, dia)); snap('place-deer', p); }
   const deer = inter(inter(lumMask(levels(dsrc, 0.02, 0.98), C.deerThr, { blur: 0.5, invert: true }), rectMask(r)), dia);
   snap('step-thr-1', (() => { const p = sofar(); draw(p.g, tint(deer, C.deer)); return p; })());
+  shown.push(tint(deer, C.deer));   // the deer stays in every later snap (Round 39: never taken away once it's there)
 
   // the headline, centred top and bottom as an hourglass
   const HS = inkSafe(['THE WILD', 'GETS', 'RIGHT', 'OF WAY'], { font: D, weight: 800, size: 200, gap: 22, minGap: 9, word: 0.24 }, W - 2 * M, { finish: C.finish });

@@ -45,6 +45,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 060 Cracks in the Perfect Lock, making-of reel | 1 Dec | 3 Dec | Thu 3 Dec, 17:00 | |
 | 061 Beneath the Chalk a Current, making-of reel (finished-first) | 2 Dec | 4 Dec | Fri 4 Dec, 17:00 | |
 | 062 A Trillion Glimpses of Home, making-of reel (artboard-first) | 3 Dec | 5 Dec | Sat 5 Dec, 17:00 | |
+| 063 The Wild Gets Right of Way, making-of reel (finished-first; Ben, 4 Dec: the reel stays with concept 3 though 1B leads the carousel) | 4 Dec | 6 Dec | Sun 6 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

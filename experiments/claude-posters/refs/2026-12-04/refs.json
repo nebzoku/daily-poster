@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-04",
+  "queries": [
+    "aerial view highway overpass",
+    "wildlife crossing bridge vegetation",
+    "mountain lion walking low angle",
+    "traffic cone roadside close up",
+    "street lamp low angle",
+    "concrete barrier worm's eye",
+    "construction worker hands holding hardhat",
+    "freeway traffic top down"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "Cars driving on a highway with green mountains",
+      "credit": "Christine Zhang",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/cars-driving-on-a-highway-with-green-mountains-pONdVrm8LOk?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "A cougar sits alertly in a natural setting",
+      "credit": "Sam",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-cougar-sits-alertly-in-a-natural-setting-wbUe6DvxxOw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "close-up photography of green-leafed plant",
+      "credit": "Pavel Nekoranec",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/close-up-photography-of-green-leafed-plant-LPiHATY-5hI?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "A mountain lion perched on a thick pine tree branch",
+      "credit": "Nathaniel Dunn",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/mountain-lion-in-pine-tree-xf0b0d8zayA?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "A cougar with golden fur sits in the shadows",
+      "credit": "Sam",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-cougar-with-golden-fur-sits-in-the-shadows-_ljwCa_U-pg?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "Snowy highway interchange with cars and trucks",
+      "credit": "LEDC",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/snowy-highway-interchange-with-cars-and-trucks-Hqjqz2uFS2U?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view highway overpass"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "an aerial view of a city intersection at night",
+      "credit": "J F",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/an-aerial-view-of-a-city-intersection-at-night-A1QE-1VGKPM?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view highway overpass"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "An aerial view of a freeway at night",
+      "credit": "CR",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/an-aerial-view-of-a-freeway-at-night-_Sc_AEXxCdo?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view highway overpass"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "A person stands in tall green reeds under a bridge",
+      "credit": "euny zhou",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-stands-in-tall-green-reeds-under-a-bridge-WC0wIm_XKOM?utm_source=daily_poster&utm_medium=referral",
+      "query": "wildlife crossing bridge vegetation"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "A wooden bridge over lush green trees",
+      "credit": "Zulfugar Karimov",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-wooden-bridge-over-lush-green-trees-O03jvF9wVXE?utm_source=daily_poster&utm_medium=referral",
+      "query": "wildlife crossing bridge vegetation"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "a bridge in the middle of a wooded area",
+      "credit": "Debra Manny Mosley",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-bridge-in-the-middle-of-a-wooded-area-lSmCxmrpHaM?utm_source=daily_poster&utm_medium=referral",
+      "query": "wildlife crossing bridge vegetation"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "Leopard walking towards the camera in black and white",
+      "credit": "Edmund Loh",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/leopard-walking-towards-the-camera-in-black-and-white-ieJXXCcNBic?utm_source=daily_poster&utm_medium=referral",
+      "query": "mountain lion walking low angle"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "A small cave entrance on a dry brown hill under a clear blue sky",
+      "credit": "Amelia Hollis",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/cave-entrance-on-dry-brown-hill-4-bIcKCiZ2s?utm_source=daily_poster&utm_medium=referral",
+      "query": "mountain lion walking low angle"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "a traffic cone sitting on the side of a road",
+      "credit": "Josh Turner",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-traffic-cone-sitting-on-the-side-of-a-road-aSYh2LOU4Bs?utm_source=daily_poster&utm_medium=referral",
+      "query": "traffic cone roadside close up"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "Orange traffic cone on a paved sidewalk",
+      "credit": "MAK",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/orange-traffic-cone-on-a-paved-sidewalk-zzAQGpw1UsI?utm_source=daily_poster&utm_medium=referral",
+      "query": "traffic cone roadside close up"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "A fallen orange traffic cone lies on the sidewalk",
+      "credit": "Mark Thomas",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-fallen-orange-traffic-cone-lies-on-the-sidewalk-yG0QMjTmqMw?utm_source=daily_poster&utm_medium=referral",
+      "query": "traffic cone roadside close up"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "A street lamp silhouetted against a clear blue sky",
+      "credit": "Oleksii Tsaryuk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-street-lamp-silhouetted-against-a-clear-blue-sky-YlEhcg3puz4?utm_source=daily_poster&utm_medium=referral",
+      "query": "street lamp low angle"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "An ornate metal street lamp with three glass globes against a pale sky",
+      "credit": "Jonah Townsley",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ornate-metal-street-lamp-with-globes-kjHuE0wtaOE?utm_source=daily_poster&utm_medium=referral",
+      "query": "street lamp low angle"
+    }
+  ]
+}

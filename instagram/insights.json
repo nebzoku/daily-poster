@@ -644,14 +644,14 @@
           "comments": 0
         },
         "2026-12-04": {
-          "likes": 20,
+          "likes": 22,
           "comments": 2
         }
       },
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-04T10:11:48.970Z",
+  "updated": "2026-12-04T11:12:15.333Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -2636,6 +2636,19 @@
         },
         "2026-12-04": {
           "likes": 2,
+          "comments": 0
+        }
+      }
+    },
+    "18113717033239887": {
+      "id": "18113717033239887",
+      "permalink": "https://www.instagram.com/p/DghkLVPGr-Q/",
+      "posted": "2026-12-04T11:10:26+0000",
+      "title": "Super Passive Black Hole",
+      "issue": "062",
+      "history": {
+        "2026-12-04": {
+          "likes": 0,
           "comments": 0
         }
       }

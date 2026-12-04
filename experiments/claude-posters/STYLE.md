@@ -29,6 +29,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 58 (4 Dec 2026): name the typefaces in reel captions
+- **Every reel and moving-poster caption has a Type line** (Ben, 4 Dec, after a comment on the 060 reel asking for the
+  typeface): "Type: <faces>" just above "Made by Daily Poster, curated by @benjamin_harwood", the faces actually used on
+  that poster (libre faces with their designer and foundry, as the grid-post captions do). `makingOfCaption()` in
+  `scripts/instagram/post.mjs` does the same; set `typeUsed` on a showcase entry when a poster departs from the brief's
+  pairing (060's Major Mono Display, 062's EB Garamond on its own).
+
 ### Round 57 (4 Dec 2026): no cut-outs plonked on a picture; everything in one visual language
 Ben on 063 concept 1 (Bridge over / troubled traffic; picked 3C and 2B): the headline was strong but "the composition
 feels a bit forced and artificial with the cut out deer plonked on top of the road", the road "having no real connection

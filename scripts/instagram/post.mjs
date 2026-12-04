@@ -57,6 +57,8 @@ export function makingOfCaption(p, brief) {
     "",
     `How Daily Poster No. ${pad(brief.issue)} came together, from an empty artboard to the print.`,
     "",
+    // Ben, 4 Dec 2026: people ask which typeface it is, so the reel names it like the poster captions do
+    `Type: ${p.typeUsed || typeLine(brief.type)}`,
     creditLine(p),
     "",
     "Today's brief is live at dailyposter.design",

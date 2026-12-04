@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-04",
+  "style": "a",
+  "palette": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Bridge Over Troubled Traffic",
+      "angle": "very high looking straight down, bird's-eye",
+      "headlineZone": "top",
+      "highlightElement": "a small collar on the mountain lion crossing the bridge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, risograph print feel, paper grain. Very high bird's-eye view looking straight down on a wide, planted wildlife bridge arching over a ten-lane freeway, running as a broad vertical band down the picture. The bridge is covered in flat mint (#4CF1B7) and pale mint (#C0F2DB) patches of chaparral and oak with short hatched grass blades, hard-edged shadow shapes in deep green (#002619). Below and beyond it the freeway lanes in grey-green (#67756F) with thin dashed white (#FFFFFF) lines and tiny boxy cars in white and deep green streaming underneath, hatched asphalt texture. On the bridge a lone mountain lion walks across, small and precisely drawn, a deer and a coyote following far behind. The top 30% of the picture is plain flat deep green (#002619) ground with no detail, no line work, for the headline. The subject fills the lower 70% and bleeds off the bottom. The collar on the mountain lion is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. Calm, warm, quietly observant mood. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A Bridge for the Wild",
+      "angle": "worm's-eye, very low looking up from beneath the span",
+      "headlineZone": "column-left",
+      "highlightElement": "a small ear tag on the mule deer at the bridge edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, risograph print feel, paper grain. Dramatic worm's-eye view from the freeway asphalt looking up at the underside of a huge concrete bridge arching overhead, strong one-point perspective with ribbed concrete segments in grey-green (#67756F) and pale mint (#C0F2DB), hard deep green (#002619) shadow shapes beneath the span, tall concrete piers with fine formwork lines and a few freeway lamp posts. Along the top edge of the bridge, silhouetted against stepped bands of mint (#4CF1B7) to white (#FFFFFF) sky, stand oaks, hatched chaparral, and one mule deer looking out over the edge, with a mountain lion and two quail further along. The left 45% of the picture, top to bottom, is plain flat pale mint (#C0F2DB) ground with no detail or line work, kept for the headline. The subject fills the right 55% and bleeds off the right edge. The ear tag on the mule deer is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. Calm, warm, observant mood. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Wild Gets Right of Way",
+      "angle": "cutaway cross-section, side-on and tall",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a single taillight on one car in the traffic below the bridge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small breaks, one cel-shadow tone per surface, risograph print feel, paper grain. A tall architectural cutaway of the wildlife crossing, shown in a central column 40% of the width, top to bottom. At the top a soil-and-plant layer in deep green (#002619) with a cutaway slice showing roots, stones and hatched earth; on its surface a mountain lion, a deer, a bobcat and a small lizard cross in a line among young oaks and sage in mint (#4CF1B7) and pale mint (#C0F2DB). Beneath, a concrete deck slab in grey-green (#67756F) with visible beams and rebar lines, and below it a slice of the freeway tunnel with boxy cars in white (#FFFFFF), pale mint and black queueing in a row, hard graphic shadows, thin-line hatching on asphalt. The left 30% and right 30% strips are plain flat pale mint (#C0F2DB) ground, the whole height, with no detail or line work, kept for the headline. The taillight on one car is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. Calm, quietly humorous mood. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Bridge Over Troubled Traffic",
+      "angle": "low three-quarter view with slight fish-eye at the edges",
+      "headlineZone": "middle",
+      "highlightElement": "the small indicator light on a trail camera strapped to the oak branch",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, thin-line hatched grass, risograph print feel, paper grain. A plain flat white (#FFFFFF) band across the middle third of the picture, edge to edge, with no detail at all, kept for the headline; nothing crosses it. Above the band, an oak branch with leaves in deep green (#002619) and mint (#4CF1B7) hangs down from the top edge, holding a small trail camera strapped to it. Below the band, two wildlife biologists seen small, in profile from a distance, stand on a grassy hillside in hatched pale mint and grey-green, looking toward the bridge. Left: an older woman, skin #67756F, heavy brow, silver bun, in a long boxy small-check wool coat in grey-green, open over a long dark drapey skirt showing as a deep hem, slouchy grey ribbed socks, chunky olive trail sneakers, holding binoculars. Right: a young man, skin #C0F2DB, round wire glasses, in an unstructured dark chore jacket open over a dark work shirt with a pale cuff, faded khaki work pants with deep rolled cuffs, chunky dark hiking boots, holding a clipboard. Faces drawn with dot eyes, one nose line, short mouth line, no smiles. Correct anatomy: five fingers, natural knuckles, full-length thumbs. The indicator light on the trail camera is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Older woman with binoculars (left), hand 2: The main hand is a smooth bulb or club shape under the binocular barrel. It has no readable fingers and no thumb.; A left hand supporting binoculars should show fingers or a thumb wrapping round the barrel. None do, so the fingers look fused into a stump or mitten.; The only mark on the hand is a small crease line, and it does not make a convincing thumb.; The hand tapers abruptly into the wrist and the white cuff. The wrist is thick and bent awkwardly, so it looks slightly broken.",
+          "Older woman with binoculars (left), feet: The two shoes are not mirror images. Both toes point right, and both show the same side of the same shoe, so they look like two right shoes.; The shoe on her left leg (picture right) is the wrong shoe, because its inside faces away from the other leg. Swap: draw the left shoe on the left leg.",
+          "Man with clipboard (right), feet: Both boots point the same way, to the picture-right, and are not mirror images. They are the same boot drawn twice instead of a left and right pair.; The picture-left boot is on his right leg, but its toe points toward the other foot and its inside is turned away from the other leg. It is the wrong shoe for that leg: swap: draw the right shoe on the right leg."
+        ],
+        "people": [
+          {
+            "who": "Older woman with binoculars (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.4,
+                0.52,
+                0.5,
+                0.6
+              ],
+              [
+                0.43,
+                0.53,
+                0.5,
+                0.6
+              ]
+            ],
+            "feetBox": [
+              0.3,
+              0.83,
+              0.48,
+              0.92
+            ]
+          },
+          {
+            "who": "Man with clipboard (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.6,
+                0.6,
+                0.66,
+                0.65
+              ],
+              [
+                0.67,
+                0.63,
+                0.72,
+                0.67
+              ]
+            ],
+            "feetBox": [
+              0.53,
+              0.69,
+              0.71,
+              0.91
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman with binoculars (left)",
+            "part": "hand 1",
+            "arm": "The older woman's LEFT arm, on the viewer's right side. She faces us, and the arm goes up from her shoulder to the binoculars. In the close-up we see the back of the hand, turned sideways and holding the right barrel from below. The thumb would be on the viewer's right side, but it is tucked behind or under the binocular barrel.",
+            "fingers": [
+              "thumb (hidden under or behind the binocular barrel)",
+              "index (fingertip visible curling over the top of the barrel)",
+              "middle (fingertip visible curling over the top of the barrel)",
+              "ring (fingertip visible curling over the top of the barrel)",
+              "little (hidden behind the barrel)"
+            ],
+            "pass": true,
+            "problems": [
+              "The hand is simplified and mitten-like, and the lower part shows only one crease line.",
+              "The fingertips over the top of the barrel overlap the fingers of her other hand, which makes them a little hard to read. The count still stays at five or fewer, with no extra thumb.",
+              "The wrist and cuff look continuous, with no break."
+            ]
+          },
+          {
+            "who": "Older woman with binoculars (left)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the older woman with the binoculars. She faces us, and the forearm on the viewer's right runs from the boxed hand down to the elbow and up to her shoulder on that side. That makes it her LEFT arm. We see the back or underside of the hand, turned towards us and held under the binoculars. The thumb should be on the viewer's left, towards the binoculars, but no thumb is visible.",
+            "fingers": [
+              "No fingers are visible on the main hand.",
+              "The four fingers with knuckle lines at the top left of the close-up belong to her other hand (the right), so I did not count them.",
+              "No thumb, index, middle, ring or little finger can be picked out on the main hand."
+            ],
+            "pass": false,
+            "problems": [
+              "The main hand is a smooth bulb or club shape under the binocular barrel. It has no readable fingers and no thumb.",
+              "A left hand supporting binoculars should show fingers or a thumb wrapping round the barrel. None do, so the fingers look fused into a stump or mitten.",
+              "The only mark on the hand is a small crease line, and it does not make a convincing thumb.",
+              "The hand tapers abruptly into the wrist and the white cuff. The wrist is thick and bent awkwardly, so it looks slightly broken."
+            ]
+          },
+          {
+            "who": "Older woman with binoculars (left)",
+            "part": "feet",
+            "legs": "The woman faces the viewer. Her RIGHT leg is on the picture's left, and its inner side faces right. Her LEFT leg is on the picture's right, and its inner side faces left.",
+            "feet": [
+              {
+                "leg": "her right leg (picture left)",
+                "insideSide": "right (toward the other leg), with the toe pointing down and to the right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "her left leg (picture right)",
+                "insideSide": "The toe points right and the fuller sole curve is on the near, bottom side, the same as the other shoe. That puts the inside on the far, upper side and the outside toward the viewer. The inside does not face the other leg.",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two shoes are not mirror images. Both toes point right, and both show the same side of the same shoe, so they look like two right shoes.",
+              "The shoe on her left leg (picture right) is the wrong shoe, because its inside faces away from the other leg. Swap: draw the left shoe on the left leg."
+            ]
+          },
+          {
+            "who": "Man with clipboard (right)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man with the clipboard (right of the picture). He faces us, and the arm runs from his shoulder on the viewer's left, down the dark jacket sleeve to a cuff at the wrist. That makes it his RIGHT arm and RIGHT hand. We see the back of the hand, so the thumb should be on the viewer's right, the side towards the clipboard. The thumb is not visible.",
+            "fingers": [
+              "Thumb: hidden behind the hand, presumably gripping the pen",
+              "Index finger: curled over the top edge of the clipboard, the top finger on the right",
+              "Middle finger: curled below the index, separated by a line",
+              "Ring finger: curled below the middle, separated by a line",
+              "Little finger: small, at the bottom edge, partly hidden by the clipboard"
+            ],
+            "pass": true,
+            "problems": [
+              "The pen is not clearly gripped by visible fingers, and the thumb is hidden. This is acceptable because it can be hidden behind the hand.",
+              "The pen points up and away from the clipboard. This is a minor oddity in the pose, not a flaw in the hand.",
+              "The finger count never goes above five, and there are no extra thumbs, fused fingers or forks. The wrist and cuff look intact."
+            ]
+          },
+          {
+            "who": "Man with clipboard (right)",
+            "part": "hand 2",
+            "arm": "In the whole picture the boxed hand belongs to the man holding the clipboard, who faces us. His arm comes down from the shoulder on the viewer's right, so it is his LEFT arm. His right arm is on the viewer's left and holds the pen. In the close-up we see the back of his left hand, with the fingers wrapped over the front of the clipboard and pointing to the viewer's left. With the back of a left hand towards us and the fingers pointing left, the thumb should be on top or hidden behind the board. Here it is hidden behind the clipboard.",
+            "fingers": [
+              "index finger (top, merges into the knuckle area)",
+              "middle finger",
+              "ring finger",
+              "little finger (small, at the bottom)",
+              "thumb (hidden behind the clipboard, not visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man with clipboard (right)",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the picture-left, and its inner side faces picture-right. His LEFT leg is on the picture-right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "picture-left (the toe cap points down and to the right, and the heel bulge is on the left, so the shoe reads as a left shoe)",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "picture-left (toe points right, heel on the left, and the inside faces the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both boots point the same way, to the picture-right, and are not mirror images. They are the same boot drawn twice instead of a left and right pair.",
+              "The picture-left boot is on his right leg, but its toe points toward the other foot and its inside is turned away from the other leg. It is the wrong shoe for that leg: swap: draw the right shoe on the right leg."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

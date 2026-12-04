@@ -3,111 +3,96 @@
   "a": {
    "finish": "riso",
    "stock": "uncoated",
-   "crop": [
-    0.25,
-    0.24,
-    0.482,
-    0.76
-   ],
-   "thr": 0.72,
-   "bandRow": 5,
-   "deerCol": 4.6,
-   "deerH": 168,
-   "deerAspect": 0.95,
+   "bandRow": 4,
+   "gap2": 20,
+   "deerCol": 5,
+   "deerH": 240,
+   "deerAspect": 0.77,
    "deerCrop": [
     0.24,
-    0.13,
+    0.142,
     0.6,
-    0.6
+    0.588
    ],
-   "deerThr": 0.5,
+   "deerThr": 0.45,
    "tapeCol": 1,
    "handSrc": "media/2026-12-04/hand-03.jpg",
-   "hl": "#F33496",
-   "paper": "#E8FAF1",
-   "ink": "#002619",
-   "field": "#4CF1B7",
-   "tape": "#A9AEAC",
-   "hand": "#000000",
    "handCrop": [
     0.25,
     0.35,
     0.44,
     0.1
-   ]
+   ],
+   "hl": "#F33496",
+   "paper": "#E8FAF1",
+   "ink": "#002619",
+   "ghost": "#A9D5C1",
+   "field": "#4CF1B7",
+   "tape": "#A9AEAC",
+   "hand": "#000000"
   },
   "b": {
    "finish": "riso",
    "stock": "uncoated",
-   "crop": [
-    0.25,
-    0.24,
-    0.482,
-    0.76
-   ],
-   "thr": 0.72,
-   "bandRow": 5,
-   "deerCol": 4.6,
-   "deerH": 168,
-   "deerAspect": 0.95,
+   "bandRow": 4,
+   "gap2": 20,
+   "deerCol": 5,
+   "deerH": 240,
+   "deerAspect": 0.77,
    "deerCrop": [
     0.24,
-    0.13,
+    0.142,
     0.6,
-    0.6
+    0.588
    ],
-   "deerThr": 0.5,
+   "deerThr": 0.45,
    "tapeCol": 1,
    "handSrc": "media/2026-12-04/hand-03.jpg",
-   "hl": "#F33496",
-   "paper": "#FFFFFF",
-   "ink": "#002619",
-   "field": "#67756F",
-   "tape": "#C0F2DB",
-   "hand": "#000000",
    "handCrop": [
     0.25,
     0.35,
     0.44,
     0.1
-   ]
+   ],
+   "hl": "#F33496",
+   "paper": "#FFFFFF",
+   "ink": "#002619",
+   "ghost": "#D3D6D5",
+   "field": "#C0F2DB",
+   "tape": "#4CF1B7",
+   "hand": "#000000"
   },
   "c": {
    "finish": "riso",
    "stock": "uncoated",
-   "crop": [
-    0.25,
-    0.24,
-    0.482,
-    0.76
-   ],
-   "thr": 0.72,
-   "bandRow": 5,
-   "deerCol": 4.6,
-   "deerH": 168,
-   "deerAspect": 0.95,
+   "bandRow": 4,
+   "gap2": 20,
+   "deerCol": 5,
+   "deerH": 240,
+   "deerAspect": 0.77,
    "deerCrop": [
     0.24,
-    0.13,
+    0.142,
     0.6,
-    0.6
+    0.588
    ],
-   "deerThr": 0.5,
+   "deerThr": 0.45,
    "tapeCol": 1,
    "handSrc": "media/2026-12-04/hand-03.jpg",
-   "hl": "#F33496",
-   "paper": "#002619",
-   "ink": "#C0F2DB",
-   "field": "#4CF1B7",
-   "tape": "#67756F",
-   "hand": "#FFFFFF",
-   "handOp": "screen",
    "handCrop": [
     0.25,
     0.35,
     0.44,
     0.1
-   ]
+   ],
+   "hl": "#F33496",
+   "paper": "#002619",
+   "ink": "#C0F2DB",
+   "ghost": "#4A5450",
+   "field": "#67756F",
+   "tape": "#67756F",
+   "hand": "#FFFFFF",
+   "handOp": "screen"
   }
  },
  "c2": {

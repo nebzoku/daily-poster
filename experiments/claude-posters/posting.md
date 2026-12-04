@@ -59,4 +59,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Tue 1 Dec: 059 posts nothing automatically. Ben posts 5A Worms Moved the Earth by hand as a Reel; 4A Patience Beneath Our Feet stays in the archive and is seen through its making-of reel on Wed.
 - Thu 3 Dec, 13:00: 061's picks as one carousel: 3C Beneath the Chalk a Current as the cover, then 2A Clear Water Remembers Its Way and 1A Rare Rivers Run Clear Again, each with its top pair of close-ups.
 - Fri 4 Dec, 13:00: 062's picks as one carousel: 1A Super Passive Black Hole as the cover (Ben, 3 Dec: leads now the headline is stronger), then 2A A Trillion Glimpses of Home, each with all four close-ups (Ben, 3 Dec: ten slides at most, so two posters; 3C The Dark Between the Stars is archive only).
-- Sat 5 Dec, 13:00: 063's picks as one carousel: 3C The Wild Gets Right of Way as the cover, then 2B A Bridge for the Wild, each with all four close-ups.
+- Sat 5 Dec, 13:00: 063's picks as one carousel (Ben, 4 Dec: all three): 1B Bridge Over Troubled Traffic as the cover, then 3C The Wild Gets Right of Way and 2B A Bridge for the Wild, each with its top pair of close-ups.

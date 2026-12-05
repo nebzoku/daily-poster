@@ -13,12 +13,12 @@
 //   first cap on the top margin, STAR's ink on the bottom margin. Furniture and subline in the gap beside MADE.
 // Type: The Neue Black, all caps (the brief's display face), tight; Crimson Text small type.
 // Finish and paper: stamp on rough: a heavy, pressed impression on a toothy sheet; the whole sheet stamped.
-// Motion (.motion.tpl.js; reworked Ben 5 Dec, Round 59: more dynamic, eased, overlapping): rest; the squeeze comes
-//   from the outside in, PRESSURE and STAR first, MADE and THIS a beat later, the shorter lines also pushed in sideways
-//   from their margin (staggered, accelerating and settling), while the crystal under them turns a little, swells and packs
-//   denser, its two green plates slipping out of register with the speed; at the tightest moment the blue glint
-//   flares (the star made) and dies back; then the release springs out from the inside first, a touch past the
-//   stretch and settling (the small type riding with MADE, flipping colour over the crystal).
+// Motion (.motion.tpl.js; second rework, Ben 5 Dec, Round 60: the move tells the headline, no faked movement of a
+//   still photo): the pressure is added in three presses. Each press closes the leading another notch (outer lines
+//   first, the short lines also pushed in from their margins), hard and settling; by the third the lines are tighter
+//   than solid and press into each other, the overlaps flipping colour. It holds there under strain (a slight tremble,
+//   the blue glint sparking) for over a second, then springs open, inner lines first, a touch past the stretch and
+//   settling. The crystal photo holds still: only the type and the spark move.
 // Mood check: dense, forceful, then a breath out; bright green on deep green reads precious, not menacing.
 const SETUP = async (C) => {
   const D = 'The Neue Black', T = 'Crimson Text', N = 6401;
@@ -67,37 +67,44 @@ const SETUP = async (C) => {
     for (let y = Math.round(H * 0.42 * K); y < Math.round(H * 0.58 * K); y += 2) for (let x = Math.round(W * 0.42 * K); x < Math.round(W * 0.8 * K); x += 2) { const i = (y * w + x) * 4, l = d[i] + d[i + 1] + d[i + 2]; if (l > best) { best = l; bx = x; by = y; } }
     return [bx / K, by / K]; })();
 
-  // the timeline (a 4 s loop). k: 0 for the outer lines (PRESSURE, STAR), 1 for the inner ones (MADE, THIS)
-  const K_ = [0, 1, 1, 0];
-  const inV = (t, i) => seg(t, 0.28 + K_[i] * 0.06, 0.5 + K_[i] * 0.06, ease.inOutExpo);          // vertical squeeze
-  const inH = (t, i) => seg(t, 0.31 + K_[i] * 0.06, 0.53 + K_[i] * 0.06, ease.inOutExpo);         // the sideways push, a beat behind
-  const outV = (t, i) => seg(t, 0.68 + (1 - K_[i]) * 0.05, 0.86 + (1 - K_[i]) * 0.05, (x) => ease.outBack(x, 0.9));   // release, inner first, a touch past
-  const lineU = (t, i) => inV(t, i) * (1 - outV(t, i)), lineH = (t, i) => inH(t, i) * (1 - outV(t, i));
-  const rockU = (t) => seg(t, 0.3, 0.58, ease.inOutCubic) * (1 - seg(t, 0.7, 0.92, ease.inOutCubic));
-  const flare = (t) => seg(t, 0.56, 0.64, ease.outBack) * (1 - seg(t, 0.66, 0.76, ease.inOutCubic));
+  // the timeline (a 4 s loop): three presses, a long hold, the release. P is the baseline pitch: the stretch at rest,
+  // then three notches tighter, the last tighter than the cap height so the lines press into each other
+  const P0 = (bN - b0) / (n - 1), mid = (b0 + bN) / 2, notch = [P0, capH * 1.32, capH * 1.06, capH * 0.86];
+  const K_ = [0, 1, 1, 0], press = (t, k, d) => seg(t, [0.14, 0.27, 0.4][k] + d, [0.22, 0.35, 0.48][k] + d, (x) => ease.outBack(x, 1.2));
+  const pitchOf = (t, i) => {
+    const d = K_[i] * 0.025; let P = notch[0];
+    for (let k = 0; k < 3; k++) P += (notch[k + 1] - notch[k]) * press(t, k, d);
+    const r = seg(t, 0.8 + (1 - K_[i]) * 0.03, 0.95 + (1 - K_[i]) * 0.03, (x) => ease.outBack(x, 0.9));   // the release, inner lines first
+    return P + (P0 - P) * r;
+  };
+  const sq = (P) => clamp((P0 - P) / (P0 - notch[3]));   // 0 at rest, 1 fully pressed
+  const hold = (t) => seg(t, 0.46, 0.52, ease.outExpo) * (1 - seg(t, 0.78, 0.82, ease.inOutCubic));
+  const spark = (t) => seg(t, 0.5, 0.56, ease.outBack) * (1 - seg(t, 0.72, 0.8, ease.inOutCubic));
 
   return async (t) => {
     seed(N);
-    const p = rockU(t), p2 = rockU(Math.max(0, t - 1 / 48)), z = 1 + 0.12 * p, rot = -0.05 * p;
-    const A = p > 0.001 ? thr(z, 0.05 * p, rot) : A0;
-    const slip = (p - p2) * 260;   // the mid plate slips out of register with the crystal's speed
-    const gx = cx + (gp[0] - cx) * z, gy = cy + (gp[1] - cy) * z, gr = 22 * z + 52 * flare(t);
-    const glint = inter(lumMask(A.Lv, 0.9 - 0.25 * flare(t), { blur: 0.6 }), circleMask(gx, gy, gr));
+    const A = A0;   // the photo holds still (Round 60)
+    const gr = 22 + 34 * spark(t);
+    const glint = inter(lumMask(A.Lv, 0.9 - 0.2 * spark(t), { blur: 0.6 }), circleMask(gp[0], gp[1], gr));
     const art = union(A.mid, A.hi), mass = alphaThr(blurred(art, 14), 0.45);   // the letters flip over the crystal's mass, not every facet
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
     if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, photo(1)); snap('place-crystal', p); const q = canvas(); draw(q.g, out); const gr = canvas(); draw(gr.g, A.Lv); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, W, H); draw(q.g, gr); snap('step-thr-1', q); }
-    g.save(); g.translate(slip, -slip * 0.4); draw(g, tint(A.mid, C.artMid)); g.restore(); draw(g, tint(cut(A.hi, glint), C.artHi));
+    draw(g, tint(A.mid, C.artMid)); draw(g, tint(cut(A.hi, glint), C.artHi));
     snap('step-thr-2', out);
     draw(g, tint(inter(glint, art), C.hl));
     snap('place-glint', out);
-    const B = rest.map((r, i) => r + (tight[i] - r) * lineU(t, i));
-    const head = canvas(), R = L.map((q, i) => put(head, q, i, B[i], [0, 1, 1, 1][i] * COL * 0.7 * lineH(t, i)));   // PRESSURE runs edge to edge: it only squeezes down
-    const sm = small(B[1] - rest[1]);   // it travels with MADE; wherever it passes over the crystal it flips colour
-    draw(g, tint(cut(sm, mass), C.text)); draw(g, tint(inter(sm, mass), C.cross));
+    const tremble = (i) => Math.sin(t * 48 * 2.3 + i * 1.7) * 2 * hold(t);   // strain: a 2 px shiver while held
+    const B = L.map((_, i) => mid + (i - (n - 1) / 2) * pitchOf(t, i) + tremble(i));
+    const lines = L.map((q, i) => { const c = canvas(); return { c, r: put(c, q, i, B[i], [0, 1, 1, 1][i] * COL * 0.7 * sq(pitchOf(t, i))) }; });   // PRESSURE runs edge to edge: it only moves down
+    const head = union(...lines.map((l) => l.c)), R = lines.map((l) => l.r);
+    const crush = union(...lines.slice(1).map((l, i) => inter(l.c, lines[i].c)));   // where pressed lines overlap
+    const sm = small(B[1] - rest[1]);   // it rides with MADE; over the crystal or the type it flips colour
+    const flip = union(mass, head);
+    draw(g, tint(cut(sm, flip), C.text)); draw(g, tint(inter(sm, flip), C.cross));
     snap('text-small', out);
-    const onArt = inter(head, mass), off = cut(head, mass);
+    const onArt = union(inter(cut(head, crush), mass), cut(crush, mass)), off = union(cut(cut(head, crush), mass), inter(crush, mass));   // the overlaps print the other way round
     snapLines(union(tint(off, C.type), tint(onArt, C.cross)), R);
     const pr = (gg, kk) => {
       printAll(gg, C, { seed: 641, wear: 0.3 * kk, spread: Math.min(0.85, 0.45 * kk) });

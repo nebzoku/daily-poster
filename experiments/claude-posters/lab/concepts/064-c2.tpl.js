@@ -11,14 +11,15 @@
 //   (default): the stone box centred on the grid (columns 1 to 7) and the headline centred with it, an interlocked
 //   block on the bottom margin; furniture and the three sublines spread across the full grid as four two-column
 //   blocks on the top margin. C.align 'L': the box ranged left on the left margin (columns 0 to 6) and everything
-//   else ranged left on that same edge.
+//   else ranged left on that same edge, the last baseline on a doubled-grid line (C.baseGrid). Ben chose 'L' (5 Dec):
+//   the subline blocks' uneven lengths look purposeful ranged left and unbalanced centred.
 // Type: Crimson Text Bold, sentence case (the pairing swapped: the text face as the headline), tight leading and
-//   tracking; Crimson Text small type.
+//   tracking (tightened further on Ben's pick, 5 Dec: C.gap / C.minGap); Crimson Text small type.
 // Finish and paper: foil-colour on smooth: a hot-foiled catalogue cover in one of the stone's greens, the stone flat
 //   printed beside it.
 // Motion (.motion.tpl.js; reworked Ben 5 Dec, Round 59: more dynamic, eased, overlapping): rest; the six lots break
-//   away one after another (staggered, fast out and settling), lifting towards us as they part, the stone inside each
-//   drifting the other way (parallax), their two green plates slipping out of register with the speed; lot 02 lifts
+//   away one after another (staggered, fast out and settling), lifting towards us as they part (rigid pieces: nothing
+//   inside the still photo is faked into moving, Round 60); lot 02 lifts
 //   furthest and its blue sold dot pops up to twice its size; at the same time the headline's first line lifts off the
 //   second, a cut opening in the type. A beat; then the lots snap back in the reverse order, overshooting into each other by a
 //   hair and settling, the dot shrinking, the lines closing.
@@ -29,9 +30,18 @@ const SETUP = async (C) => {
   const rock = await media('media/2026-12-05/design-01-2160.jpg');
   seed(N);
   // the headline: an interlocked block on the bottom margin, ranged left
-  const HS = inkSafe(['A diamond', 'in the rough'], { font: D, weight: 700, size: 240, gap: 10, minGap: 6, word: 0.22 }, W - 2 * M, { finish: C.finish });
+  const HS = inkSafe(['A diamond', 'in the rough'], { font: D, weight: 700, size: 240, gap: C.gap ?? 10, minGap: C.minGap ?? 6, word: 0.22 }, W - 2 * M, { finish: C.finish });
   const AL = C.align || 'C', side = AL === 'C' ? 'C' : 'L';
-  const R0 = pinInterlock(canvas(), HS.lines, [side, side], 0, 8), headTop = Math.min(...R0.map((r) => r.y));
+  const R0 = pinInterlock(canvas(), HS.lines, [side, side], 0, 8);
+  // C.baseGrid (Ben, 5 Dec, Round 60, the ranged-left version): the last BASELINE on a line of the doubled grid (the
+  // lowest one that keeps the descenders inside the bottom margin), not the descender on the margin, so the headline
+  // lines up with the box and the small type on the grid; the descenders hang into the space below
+  if (C.baseGrid) {
+    const last = HS.lines[HS.lines.length - 1], base = (q) => q.base - q.box.y, desc = last.box.h - base(last);
+    const bl = R0[R0.length - 1].y + base(last), k = Math.floor((H - M - desc - M) / ROW2), dy = M + k * ROW2 - bl;
+    R0.forEach((r) => { r.y += dy; });
+  }
+  const headTop = Math.min(...R0.map((r) => r.y));
   const lineAt = (dst, i, dy) => { const r = R0[i], t = HS.lines[i]; return place(dst, t, { left: r.x, top: r.y + dy }); };
 
   // furniture and the three sublines on the top margin: four columns sharing one top line
@@ -73,7 +83,8 @@ const SETUP = async (C) => {
   const lotU = (t, i) => outOf(t, i) * (1 - backOf(t, i)) - 0.04 * Math.sin(Math.PI * clamp((t - (0.78 + (5 - i) * 0.02)) / 0.06));
   const pose = (t, q, i) => {
     const u = lotU(t, i), sold = i === SOLD;
-    return { ox: (q.c - 1) * COL * 0.62 * u, oy: (sold ? -ROW * 0.55 : (q.r - 0.5) * ROW * 0.7) * u, s: 1 + (sold ? 0.1 : 0.06) * u, u };
+    return { ox: (AL === 'C' ? (q.c - 1) * COL * 0.62 : q.c * COL * 0.4) * u,   // ranged left: the left column holds the margin, the others part to the right
+       oy: (sold ? -ROW * 0.55 : (q.r - 0.5) * ROW * 0.7) * u, s: 1 + (sold ? 0.1 : 0.06) * u, u };
   };
   const splitU = (t) => seg(t, 0.33, 0.52, ease.inOutExpo) * (1 - seg(t, 0.66, 0.84, ease.inOutExpo));
   const dotS = (t) => 1 + seg(t, 0.42, 0.54, ease.outBack) * (1 - seg(t, 0.6, 0.68, ease.inOutCubic));
@@ -88,7 +99,7 @@ const SETUP = async (C) => {
     lots.forEach((q, i) => {
       const p = pose(t, q, i), p2 = pose(Math.max(0, t - 1 / 48), q, i);        // velocity from the frame before
       const vx = p.ox - p2.ox, vy = p.oy - p2.oy;
-      piece(g, q, p.ox, p.oy, p.s, -0.35 * p.ox, -0.35 * p.oy, 0.5 * vx, 0.5 * vy);   // parallax, and the plates slip with speed
+      piece(g, q, p.ox, p.oy, p.s, 0, 0, 0, 0);   // rigid pieces: no faked movement inside the still (Round 60)
     });
     snap('step-thr-2', out);
     // the cuts: hairlines in the ground colour along the grid lines inside the stone (they open into gaps in motion)

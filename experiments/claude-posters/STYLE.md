@@ -29,6 +29,24 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 60 (5 Dec 2026): motion tells the headline; real moving image; baselines on the grid
+Ben on 064's reworked loops ("looking better") and 2A:
+- **The movement acts out the headline.** Find the verb in the headline and make the move do it: PRESSURE made this
+  star = the leading closes in presses, notch by notch, until the lines are tighter than solid and press into each
+  other (overlaps flipping colour), and it lingers there under strain for over a second before opening. Give the
+  story's peak the longest hold after the rest; a squeeze that opens straight away tells nothing.
+- **Use moving image, never fake movement in a still photo.** Zooming, rotating, re-thresholding or slipping the plates
+  of a still photo "just looks weird" (064 1B's crystal). The moving image is real: the brief's 3D turntables
+  (`spinFrames`), or stock footage (Pexels videos; not reachable from the poster sandbox, so it has to be fetched by the
+  brief's media pipeline like the Unsplash design copies). A still photo in a moving poster holds still or moves only
+  as a rigid piece (a lot sliding, a card lifting); type, drawn marks, rules and the 3D objects do the moving.
+- **Ranged-left layouts may hang the headline from a grid line** (Ben chose this for 064 2A): the last baseline on a
+  line of the doubled grid instead of the descenders on the bottom margin, so the headline, box and small type all
+  sit on the same grid, with the descenders hanging into the space below (`C.baseGrid` in `064-c2.tpl.js`). Tighter
+  tracking than the setter's default where the face allows (064 2A, Crimson Text Bold: gap 5, minGap 3), checked at 1:1.
+- **Ranged left suits uneven small-type blocks** (Ben): the subline columns are different lengths, which looks
+  unbalanced centred and purposeful ranged left. Prefer ranged left when the small-type blocks differ in length.
+
 ### Round 59 (5 Dec 2026): motion with more going on; type aligned with the focal point
 Ben on 064's three moving versions ("feels a bit basic"): each moved one thing, linearly-ish, while everything else
 held. And on 064 2A (A diamond in the rough): a centred image box over a left-ranged headline didn't sit together.

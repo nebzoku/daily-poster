@@ -58,7 +58,11 @@
    "type": "#032707",
    "text": "#032707",
    "thr2": 0.55,
-   "rockMid": "#35B645"
+   "rockMid": "#35B645",
+   "align": "L",
+   "baseGrid": true,
+   "gap": 5,
+   "minGap": 3
   },
   "b": {
    "finish": "foil-colour",
@@ -77,7 +81,11 @@
    "type": "#4BF761",
    "text": "#CDF0CD",
    "thr2": 0.55,
-   "rockMid": "#35B645"
+   "rockMid": "#35B645",
+   "align": "L",
+   "baseGrid": true,
+   "gap": 5,
+   "minGap": 3
   },
   "c": {
    "finish": "foil-colour",
@@ -96,7 +104,11 @@
    "type": "#032707",
    "text": "#032707",
    "thr2": 0.55,
-   "rockMid": "#35B645"
+   "rockMid": "#35B645",
+   "align": "L",
+   "baseGrid": true,
+   "gap": 5,
+   "minGap": 3
   }
  },
  "c3": {

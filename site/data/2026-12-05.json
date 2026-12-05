@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-05",
+  "issue": 64,
+  "generatedAt": "2026-12-05T05:11:04.453Z",
+  "colour": {
+    "name": "Green",
+    "yesterday": "Jade",
+    "tomorrow": "Lime"
+  },
+  "story": {
+    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+    "summary": "A 1,098-carat diamond called the Botswana Star, one of the largest ever found, is going on a world tour. Afterwards it will be cut into smaller stones and sold at auction.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-04T14:55:25.000Z",
+    "theme": "gemstones and geology"
+  },
+  "headlines": [
+    "A Diamond in the Rough",
+    "Born One Hundred Miles Down",
+    "Pressure Made This Star"
+  ],
+  "sublines": [
+    "The 1,098-carat Botswana Star formed over 100 miles beneath the surface and is among the largest diamonds known.",
+    "The uncut stone will travel the world on tour before it is cut up and auctioned.",
+    "Formed deep in the mantle, a gem of rare size will soon be cut into smaller stones."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#4BF761",
+      "#CDF0CD",
+      "#6B756A",
+      "#032707"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#4BF761",
+      "steps": [
+        "#35B645",
+        "#41DA54",
+        "#A0F9A6",
+        "#D0FCD2"
+      ]
+    },
+    {
+      "colour": "#CDF0CD",
+      "steps": [
+        "#96B096",
+        "#B4D3B4",
+        "#DEF5DE",
+        "#EDF9ED"
+      ]
+    },
+    {
+      "colour": "#6B756A",
+      "steps": [
+        "#4D544C",
+        "#5D665C",
+        "#AAAEAA",
+        "#D4D6D4"
+      ]
+    },
+    {
+      "colour": "#032707",
+      "steps": [
+        "#021A04",
+        "#022105",
+        "#959895",
+        "#CBCDCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "the-neue-black",
+    "display": "The Neue Black",
+    "text": "Crimson Text",
+    "libre": {
+      "foundry": "The League of Moveable Type",
+      "designer": "Tre Seals and Micah Rich",
+      "url": "https://www.theleagueofmoveabletype.com/the-neue-black"
+    },
+    "reason": "A heavy, confident black face gives the weight of a stone formed under immense pressure, while the classic serif body suits the gem-and-auction world.",
+    "css": "/fonts/libre/the-neue-black.css",
+    "displayUrl": "https://www.theleagueofmoveabletype.com/the-neue-black",
+    "textUrl": "https://fonts.google.com/specimen/Crimson+Text",
+    "download": "/fonts/libre/the-neue-black.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:cOiEJ9aupbU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A pile of jagged translucent emerald green glass rocks with sharp edges",
+      "credit": "Aleksandr Buynitskiy",
+      "creditUrl": "https://unsplash.com/@culturalcalligraphy?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/jagged-emerald-green-glass-rocks-cOiEJ9aupbU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A pile of jagged translucent emerald green glass rocks with sharp edges",
+      "thumb": "https://images.unsplash.com/photo-1625479610681-f789345a8157?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1625479610681-f789345a8157?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-01-2160.jpg"
+    },
+    {
+      "id": "met:199769",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Jewel casket, mid-18th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/199769",
+      "page": "https://www.metmuseum.org/art/collection/search/199769",
+      "alt": "Jewel casket",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP232237.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP232237.jpg",
+      "local": "media/2026-12-05/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:ASgjGlruKCo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green plant in close up photography",
+      "credit": "Julia Kadel",
+      "creditUrl": "https://unsplash.com/@juliakadel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-plant-in-close-up-photography-ASgjGlruKCo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green plant in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1602678035336-9e652e5f5d27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1602678035336-9e652e5f5d27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-03-2160.jpg"
+    },
+    {
+      "id": "met:889442",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Jewel casket, mid-17th century",
+      "credit": "Sri Lanka, Kandy",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/889442",
+      "page": "https://www.metmuseum.org/art/collection/search/889442",
+      "alt": "Jewel casket",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-29788-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-29788-001.jpg",
+      "local": "media/2026-12-05/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:X9fUNniobXQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green and white crystal fragment",
+      "credit": "USGS",
+      "creditUrl": "https://unsplash.com/@usgs?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-and-white-crystal-fragment-X9fUNniobXQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green and white crystal fragment",
+      "thumb": "https://images.unsplash.com/photo-1584714553526-15c9ea4ce83b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1584714553526-15c9ea4ce83b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-05-2160.jpg"
+    },
+    {
+      "id": "met:465228",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Jewel, 3rd century (?)",
+      "credit": "Ostrogothic",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/465228",
+      "page": "https://www.metmuseum.org/art/collection/search/465228",
+      "alt": "Jewel",
+      "thumb": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-192-168s1.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/md/original/sf17-192-168s1.jpg",
+      "local": "media/2026-12-05/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:IKJ8k8cfHnY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green and blue glass ball",
+      "credit": "Girl with red hat",
+      "creditUrl": "https://unsplash.com/@girlwithredhat?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-and-blue-glass-ball-IKJ8k8cfHnY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green and blue glass ball",
+      "thumb": "https://images.unsplash.com/photo-1600119612651-0db31b3a7baa?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600119612651-0db31b3a7baa?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-07-2160.jpg"
+    },
+    {
+      "id": "met:197217",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Dish with battle scene, ca. 1540–45",
+      "credit": "Painter of the Coal Mine Service",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/197217",
+      "page": "https://www.metmuseum.org/art/collection/search/197217",
+      "alt": "Dish with battle scene",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-14081-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-14081-001.jpg",
+      "local": "media/2026-12-05/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:ACUNH8954Pc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a person holding a glass",
+      "credit": "Zahra",
+      "creditUrl": "https://unsplash.com/@zafuh44?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-person-holding-a-glass-ACUNH8954Pc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a person holding a glass",
+      "thumb": "https://images.unsplash.com/photo-1669867660200-810bd0921333?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZW1lcmFsZCUyMGxpZ2h0fGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1669867660200-810bd0921333?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZW1lcmFsZCUyMGxpZ2h0fGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-09-2160.jpg"
+    },
+    {
+      "id": "met:267931",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "[The \"Mine,\" Petersburg, Virginia], 1864",
+      "credit": "Timothy H. O'Sullivan",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/267931",
+      "page": "https://www.metmuseum.org/art/collection/search/267931",
+      "alt": "[The \"Mine,\" Petersburg, Virginia]",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP70521.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP70521.jpg",
+      "local": "media/2026-12-05/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:oQbLeq4nOek",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A dark black stone texture with a rough and uneven surface",
+      "credit": "David Jorre",
+      "creditUrl": "https://unsplash.com/@davidjorre?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/rough-black-stone-texture-oQbLeq4nOek?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A dark black stone texture with a rough and uneven surface",
+      "thumb": "https://images.unsplash.com/photo-1529753253655-470be9a42781?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm91Z2glMjBzdG9uZSUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NDQ3NDY1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1529753253655-470be9a42781?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm91Z2glMjBzdG9uZSUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NDQ3NDY1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:UuBR5kbvt4Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a concrete wall",
+      "credit": "Yan Ots",
+      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a concrete wall",
+      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:NqXqLPhdbvU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "frosted textured glass with colorful light refraction",
+      "credit": "A. C.",
+      "creditUrl": "https://unsplash.com/@3tnik?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/frosted-textured-glass-with-colorful-light-refraction-NqXqLPhdbvU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "frosted textured glass with colorful light refraction",
+      "thumb": "https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:A4rqd2g-eLo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "blue textile in close up photography",
+      "credit": "Kseniya Lapteva",
+      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-textile-in-close-up-photography-A4rqd2g-eLo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "blue textile in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY0NDc0NjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY0NDc0NjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "diamond",
+      "material": "rough translucent quartz crystal",
+      "image": "media/2026-12-05/object-1.png",
+      "thumb": "media/2026-12-05/object-1-thumb.png",
+      "model": {
+        "title": "Diamond",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-1ab1e8de5a604b4081c15326eaa5682b",
+        "licence": "CC Attribution",
+        "creator": "Karolina Renkiewicz",
+        "creatorUrl": "https://sketchfab.com/KarolinaRenkiewicz"
+      },
+      "texture": null
+    },
+    {
+      "name": "pickaxe",
+      "material": "worn forged iron",
+      "image": "media/2026-12-05/object-2.png",
+      "thumb": "media/2026-12-05/object-2-thumb.png",
+      "model": {
+        "title": "Old pickaxe",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-1583447683c94ed482a71e92bac4056a",
+        "licence": "CC Attribution",
+        "creator": "farsmok",
+        "creatorUrl": "https://sketchfab.com/farsmok"
+      },
+      "texture": {
+        "title": "Metal Plate 02",
+        "url": "https://polyhaven.com/a/metal_plate_02"
+      }
+    },
+    {
+      "name": "display case",
+      "material": "brushed steel",
+      "image": "media/2026-12-05/object-3.png",
+      "thumb": "media/2026-12-05/object-3-thumb.png",
+      "model": {
+        "title": "museum_showcase_-_die_vitrine",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-873b5996b67f43fcb7eb66114d0ddd80",
+        "licence": "CC Attribution",
+        "creator": "Ha Van",
+        "creatorUrl": "https://sketchfab.com/nganha2169"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    }
+  ]
+}

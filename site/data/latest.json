@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-04",
-  "issue": 63,
-  "generatedAt": "2026-12-04T05:11:19.357Z",
+  "date": "2026-12-05",
+  "issue": 64,
+  "generatedAt": "2026-12-05T05:11:04.453Z",
   "colour": {
-    "name": "Jade",
-    "yesterday": "Teal",
-    "tomorrow": "Green"
+    "name": "Green",
+    "yesterday": "Jade",
+    "tomorrow": "Lime"
   },
   "story": {
-    "title": "Watch: World's largest wildlife crossing opens in California",
-    "summary": "The Wallis Annenberg Wildlife Crossing, near Los Angeles, has opened as the largest wildlife crossing in the world. It cost $114 million and took more than four years to build, giving animals a safe route over a busy road.",
+    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+    "summary": "A 1,098-carat diamond called the Botswana Star, one of the largest ever found, is going on a world tour. Afterwards it will be cut into smaller stones and sold at auction.",
     "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-12-03T20:03:29.000Z",
-    "theme": "wildlife crossing infrastructure"
+    "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-04T14:55:25.000Z",
+    "theme": "gemstones and geology"
   },
   "headlines": [
-    "Bridge Over Troubled Traffic",
-    "The Wild Gets Right of Way",
-    "A Bridge for the Wild"
+    "A Diamond in the Rough",
+    "Born One Hundred Miles Down",
+    "Pressure Made This Star"
   ],
   "sublines": [
-    "The Wallis Annenberg Wildlife Crossing near Los Angeles is now open, the largest of its kind anywhere.",
-    "It took more than four years and $114 million to build a safe passage for animals above the traffic.",
-    "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two."
+    "The 1,098-carat Botswana Star formed over 100 miles beneath the surface and is among the largest diamonds known.",
+    "The uncut stone will travel the world on tour before it is cut up and auctioned.",
+    "Formed deep in the mantle, a gem of rare size will soon be cut into smaller stones."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#4CF1B7",
-      "#C0F2DB",
-      "#67756F",
-      "#002619"
+      "#4BF761",
+      "#CDF0CD",
+      "#6B756A",
+      "#032707"
     ]
   },
   "always": [
@@ -39,56 +39,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Rose",
-    "hex": "#F33496",
+    "name": "Blue",
+    "hex": "#2987F1",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#4CF1B7",
+      "colour": "#4BF761",
       "steps": [
-        "#35B186",
-        "#42D4A1",
-        "#A0F5D0",
-        "#D0FAE6"
+        "#35B645",
+        "#41DA54",
+        "#A0F9A6",
+        "#D0FCD2"
       ]
     },
     {
-      "colour": "#C0F2DB",
+      "colour": "#CDF0CD",
       "steps": [
-        "#8CB2A1",
-        "#A9D5C1",
-        "#D6F6E7",
-        "#E8FAF1"
+        "#96B096",
+        "#B4D3B4",
+        "#DEF5DE",
+        "#EDF9ED"
       ]
     },
     {
-      "colour": "#67756F",
+      "colour": "#6B756A",
       "steps": [
-        "#4A5450",
-        "#5A6661",
-        "#A9AEAC",
-        "#D3D6D5"
+        "#4D544C",
+        "#5D665C",
+        "#AAAEAA",
+        "#D4D6D4"
       ]
     },
     {
-      "colour": "#002619",
+      "colour": "#032707",
       "steps": [
-        "#00190F",
-        "#002015",
-        "#959896",
+        "#021A04",
+        "#022105",
+        "#959895",
         "#CBCDCC"
       ]
     }
   ],
   "type": {
-    "id": "bricolage",
-    "display": "Bricolage Grotesque",
-    "text": "Geist",
-    "reason": "Bricolage Grotesque has a sturdy, slightly quirky character that suits a big piece of infrastructure built for living things.",
-    "css": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque&family=Geist&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Bricolage+Grotesque",
-    "textUrl": "https://fonts.google.com/specimen/Geist"
+    "id": "the-neue-black",
+    "display": "The Neue Black",
+    "text": "Crimson Text",
+    "libre": {
+      "foundry": "The League of Moveable Type",
+      "designer": "Tre Seals and Micah Rich",
+      "url": "https://www.theleagueofmoveabletype.com/the-neue-black"
+    },
+    "reason": "A heavy, confident black face gives the weight of a stone formed under immense pressure, while the classic serif body suits the gem-and-auction world.",
+    "css": "/fonts/libre/the-neue-black.css",
+    "displayUrl": "https://www.theleagueofmoveabletype.com/the-neue-black",
+    "textUrl": "https://fonts.google.com/specimen/Crimson+Text",
+    "download": "/fonts/libre/the-neue-black.zip"
   },
   "grid": {
     "format": "A-size",
@@ -106,148 +112,148 @@
   },
   "images": [
     {
-      "id": "unsplash:pONdVrm8LOk",
+      "id": "unsplash:cOiEJ9aupbU",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Cars driving on a highway with green mountains",
-      "credit": "Christine Zhang",
-      "creditUrl": "https://unsplash.com/@christineezhaang?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/cars-driving-on-a-highway-with-green-mountains-pONdVrm8LOk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Cars driving on a highway with green mountains",
-      "thumb": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1761777920549-2d113dc9301a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBoaWxscyUyMGZyZWV3YXl8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-04/design-01-2160.jpg"
+      "title": "A pile of jagged translucent emerald green glass rocks with sharp edges",
+      "credit": "Aleksandr Buynitskiy",
+      "creditUrl": "https://unsplash.com/@culturalcalligraphy?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/jagged-emerald-green-glass-rocks-cOiEJ9aupbU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A pile of jagged translucent emerald green glass rocks with sharp edges",
+      "thumb": "https://images.unsplash.com/photo-1625479610681-f789345a8157?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1625479610681-f789345a8157?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-01-2160.jpg"
     },
     {
-      "id": "unsplash:wbUe6DvxxOw",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A cougar sits alertly in a natural setting",
-      "credit": "Sam",
-      "creditUrl": "https://unsplash.com/@samtakespictures?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-cougar-sits-alertly-in-a-natural-setting-wbUe6DvxxOw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A cougar sits alertly in a natural setting",
-      "thumb": "https://images.unsplash.com/photo-1777573284790-a6f7d32f49c5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1777573284790-a6f7d32f49c5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-04/design-02-2160.jpg"
-    },
-    {
-      "id": "met:195178",
+      "id": "met:199769",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Deer, late 15th century",
+      "title": "Jewel casket, mid-18th century",
       "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/195178",
-      "page": "https://www.metmuseum.org/art/collection/search/195178",
-      "alt": "Deer",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-22270-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-22270-001.jpg",
-      "local": "media/2026-12-04/image-03-2160.jpg"
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/199769",
+      "page": "https://www.metmuseum.org/art/collection/search/199769",
+      "alt": "Jewel casket",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP232237.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP232237.jpg",
+      "local": "media/2026-12-05/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:LPiHATY-5hI",
+      "id": "unsplash:ASgjGlruKCo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "close-up photography of green-leafed plant",
-      "credit": "Pavel Nekoranec",
-      "creditUrl": "https://unsplash.com/@sur_le_misanthrope?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/close-up-photography-of-green-leafed-plant-LPiHATY-5hI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "close-up photography of green-leafed plant",
-      "thumb": "https://images.unsplash.com/photo-1549878744-9e5a99fc0298?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8amFkZSUyMGZvbGlhZ2UlMjBtaXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1549878744-9e5a99fc0298?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8amFkZSUyMGZvbGlhZ2UlMjBtaXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-04/design-04-2160.jpg"
+      "title": "green plant in close up photography",
+      "credit": "Julia Kadel",
+      "creditUrl": "https://unsplash.com/@juliakadel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-plant-in-close-up-photography-ASgjGlruKCo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green plant in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1602678035336-9e652e5f5d27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1602678035336-9e652e5f5d27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-03-2160.jpg"
     },
     {
-      "id": "met:359362",
+      "id": "met:889442",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Landscape, 1892",
-      "credit": "Edgar Degas",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/359362",
-      "page": "https://www.metmuseum.org/art/collection/search/359362",
-      "alt": "Landscape",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP815958.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP815958.jpg",
-      "local": "media/2026-12-04/image-05-2160.jpg"
+      "title": "Jewel casket, mid-17th century",
+      "credit": "Sri Lanka, Kandy",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/889442",
+      "page": "https://www.metmuseum.org/art/collection/search/889442",
+      "alt": "Jewel casket",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-29788-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-29788-001.jpg",
+      "local": "media/2026-12-05/image-04-2160.jpg"
     },
     {
-      "id": "unsplash:xf0b0d8zayA",
+      "id": "unsplash:X9fUNniobXQ",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A mountain lion perched on a thick pine tree branch",
-      "credit": "Nathaniel Dunn",
-      "creditUrl": "https://unsplash.com/@nathaniel2010?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/mountain-lion-in-pine-tree-xf0b0d8zayA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A mountain lion perched on a thick pine tree branch",
-      "thumb": "https://images.unsplash.com/photo-1789356515807-c6348a25792d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1789356515807-c6348a25792d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-04/design-06-2160.jpg"
+      "title": "green and white crystal fragment",
+      "credit": "USGS",
+      "creditUrl": "https://unsplash.com/@usgs?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-and-white-crystal-fragment-X9fUNniobXQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green and white crystal fragment",
+      "thumb": "https://images.unsplash.com/photo-1584714553526-15c9ea4ce83b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1584714553526-15c9ea4ce83b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-05-2160.jpg"
     },
     {
-      "id": "met:436011",
+      "id": "met:465228",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The Deer, ca. 1865",
-      "credit": "Gustave Courbet",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/436011",
-      "page": "https://www.metmuseum.org/art/collection/search/436011",
-      "alt": "The Deer",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-46543-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-46543-001.jpg",
-      "local": "media/2026-12-04/image-07-2160.jpg"
+      "title": "Jewel, 3rd century (?)",
+      "credit": "Ostrogothic",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/465228",
+      "page": "https://www.metmuseum.org/art/collection/search/465228",
+      "alt": "Jewel",
+      "thumb": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-192-168s1.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/md/original/sf17-192-168s1.jpg",
+      "local": "media/2026-12-05/image-06-2160.jpg"
     },
     {
-      "id": "met:48983",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Deer, 19th century",
-      "credit": "Suzuki Kiitsu",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/48983",
-      "page": "https://www.metmuseum.org/art/collection/search/48983",
-      "alt": "Deer",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP260463.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP260463.jpg",
-      "local": "media/2026-12-04/image-08-2160.jpg"
-    },
-    {
-      "id": "unsplash:_ljwCa_U-pg",
+      "id": "unsplash:IKJ8k8cfHnY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A cougar with golden fur sits in the shadows",
-      "credit": "Sam",
-      "creditUrl": "https://unsplash.com/@samtakespictures?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-cougar-with-golden-fur-sits-in-the-shadows-_ljwCa_U-pg?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A cougar with golden fur sits in the shadows",
-      "thumb": "https://images.unsplash.com/photo-1777573287893-eea56d46c6db?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1777573287893-eea56d46c6db?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBsaW9uJTIwZm9yZXN0fGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-04/design-09-2160.jpg"
+      "title": "green and blue glass ball",
+      "credit": "Girl with red hat",
+      "creditUrl": "https://unsplash.com/@girlwithredhat?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-and-blue-glass-ball-IKJ8k8cfHnY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green and blue glass ball",
+      "thumb": "https://images.unsplash.com/photo-1600119612651-0db31b3a7baa?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600119612651-0db31b3a7baa?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-07-2160.jpg"
     },
     {
-      "id": "met:10181",
+      "id": "met:197217",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Landscape, 1885–95",
-      "credit": "Ralph Albert Blakelock",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/10181",
-      "page": "https://www.metmuseum.org/art/collection/search/10181",
-      "alt": "Landscape",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/ap29.35.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/ap29.35.jpg",
-      "local": "media/2026-12-04/image-10-2160.jpg"
+      "title": "Dish with battle scene, ca. 1540–45",
+      "credit": "Painter of the Coal Mine Service",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/197217",
+      "page": "https://www.metmuseum.org/art/collection/search/197217",
+      "alt": "Dish with battle scene",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-14081-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-14081-001.jpg",
+      "local": "media/2026-12-05/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:ACUNH8954Pc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a person holding a glass",
+      "credit": "Zahra",
+      "creditUrl": "https://unsplash.com/@zafuh44?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-person-holding-a-glass-ACUNH8954Pc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a person holding a glass",
+      "thumb": "https://images.unsplash.com/photo-1669867660200-810bd0921333?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZW1lcmFsZCUyMGxpZ2h0fGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1669867660200-810bd0921333?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZW1lcmFsZCUyMGxpZ2h0fGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-05/design-09-2160.jpg"
+    },
+    {
+      "id": "met:267931",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "[The \"Mine,\" Petersburg, Virginia], 1864",
+      "credit": "Timothy H. O'Sullivan",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/267931",
+      "page": "https://www.metmuseum.org/art/collection/search/267931",
+      "alt": "[The \"Mine,\" Petersburg, Virginia]",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP70521.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP70521.jpg",
+      "local": "media/2026-12-05/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:qiWaWWhehTo",
+      "id": "unsplash:oQbLeq4nOek",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Vibrant green moss growing in thick textured clumps on a dark surface",
-      "credit": "Nicholas Bullett",
-      "creditUrl": "https://unsplash.com/@munkstt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/vibrant-green-moss-texture-qiWaWWhehTo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Vibrant green moss growing in thick textured clumps on a dark surface",
-      "thumb": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk2MzYxMDc5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A dark black stone texture with a rough and uneven surface",
+      "credit": "David Jorre",
+      "creditUrl": "https://unsplash.com/@davidjorre?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/rough-black-stone-texture-oQbLeq4nOek?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A dark black stone texture with a rough and uneven surface",
+      "thumb": "https://images.unsplash.com/photo-1529753253655-470be9a42781?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm91Z2glMjBzdG9uZSUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NDQ3NDY1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1529753253655-470be9a42781?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm91Z2glMjBzdG9uZSUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NDQ3NDY1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
       "id": "unsplash:UuBR5kbvt4Y",
@@ -258,103 +264,84 @@
       "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
       "alt": "a black and white photo of a concrete wall",
-      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:k4Lt0CjUnb0",
+      "id": "unsplash:NqXqLPhdbvU",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "white textured paper or plaster surface",
-      "credit": "João Vítor Duarte",
-      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjM2MTA3OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "frosted textured glass with colorful light refraction",
+      "credit": "A. C.",
+      "creditUrl": "https://unsplash.com/@3tnik?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/frosted-textured-glass-with-colorful-light-refraction-NqXqLPhdbvU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "frosted textured glass with colorful light refraction",
+      "thumb": "https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "polyhaven:aerial_rocks_02",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Aerial Rocks 02",
-      "credit": "Rob Tuytel",
-      "creditUrl": "https://polyhaven.com/a/aerial_rocks_02",
-      "page": "https://polyhaven.com/a/aerial_rocks_02",
-      "alt": "Aerial Rocks 02 texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_rocks_02.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
-      "local": "media/2026-12-04/texture-04-2160.jpg"
+      "id": "unsplash:A4rqd2g-eLo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "blue textile in close up photography",
+      "credit": "Kseniya Lapteva",
+      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-textile-in-close-up-photography-A4rqd2g-eLo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "blue textile in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY0NDc0NjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY0NDc0NjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "traffic cone",
-      "material": "weathered painted metal",
-      "image": "media/2026-12-04/object-1.png",
-      "thumb": "media/2026-12-04/object-1-thumb.png",
+      "name": "diamond",
+      "material": "rough translucent quartz crystal",
+      "image": "media/2026-12-05/object-1.png",
+      "thumb": "media/2026-12-05/object-1-thumb.png",
       "model": {
-        "title": "Traffic Cone",
+        "title": "Diamond",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-573feef839d7450cb3e12da9986e7a98",
+        "url": "https://sketchfab.com/3d-models/none-1ab1e8de5a604b4081c15326eaa5682b",
         "licence": "CC Attribution",
-        "creator": "hinndia",
-        "creatorUrl": "https://sketchfab.com/hinndia"
+        "creator": "Karolina Renkiewicz",
+        "creatorUrl": "https://sketchfab.com/KarolinaRenkiewicz"
+      },
+      "texture": null
+    },
+    {
+      "name": "pickaxe",
+      "material": "worn forged iron",
+      "image": "media/2026-12-05/object-2.png",
+      "thumb": "media/2026-12-05/object-2-thumb.png",
+      "model": {
+        "title": "Old pickaxe",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-1583447683c94ed482a71e92bac4056a",
+        "licence": "CC Attribution",
+        "creator": "farsmok",
+        "creatorUrl": "https://sketchfab.com/farsmok"
       },
       "texture": {
-        "title": "Painted Concrete 02",
-        "url": "https://polyhaven.com/a/painted_concrete_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-04/object-1-spin/",
-        "ext": "webp"
+        "title": "Metal Plate 02",
+        "url": "https://polyhaven.com/a/metal_plate_02"
       }
     },
     {
-      "name": "street lamp",
-      "material": "weathered cast iron",
-      "image": "media/2026-12-04/object-2.png",
-      "thumb": "media/2026-12-04/object-2-thumb.png",
+      "name": "display case",
+      "material": "brushed steel",
+      "image": "media/2026-12-05/object-3.png",
+      "thumb": "media/2026-12-05/object-3-thumb.png",
       "model": {
-        "title": "Low-Poly Lamp Post",
+        "title": "museum_showcase_-_die_vitrine",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-c466684e819a4428b6d8ed50537615e4",
+        "url": "https://sketchfab.com/3d-models/none-873b5996b67f43fcb7eb66114d0ddd80",
         "licence": "CC Attribution",
-        "creator": "Memorie",
-        "creatorUrl": "https://sketchfab.com/Memorie"
+        "creator": "Ha Van",
+        "creatorUrl": "https://sketchfab.com/nganha2169"
       },
       "texture": {
-        "title": "Corrugated Iron 02",
-        "url": "https://polyhaven.com/a/corrugated_iron_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-04/object-2-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "concrete barrier",
-      "material": "weathered concrete",
-      "image": "media/2026-12-04/object-3.png",
-      "thumb": "media/2026-12-04/object-3-thumb.png",
-      "model": {
-        "title": "Simple Jersey Barrier",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-3064d9fb498c459e8f94e621dc7e9936",
-        "licence": "CC Attribution",
-        "creator": "Blender3D",
-        "creatorUrl": "https://sketchfab.com/Blender3D"
-      },
-      "texture": {
-        "title": "Concrete Layers 02",
-        "url": "https://polyhaven.com/a/concrete_layers_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-04/object-3-spin/",
-        "ext": "webp"
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
       }
     }
   ]

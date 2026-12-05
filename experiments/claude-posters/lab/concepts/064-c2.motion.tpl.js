@@ -78,7 +78,7 @@ const SETUP = async (C) => {
   // the timeline (a 4 s loop; Ben, 5 Dec: open much further, bleeding off the edges, with z movement and a difference
   // overlay with the type): rest; the lots burst out one after another to far-flung places, some off the sheet's
   // edges, some coming towards us (scaling up), some going away (scaling down), still drifting in depth while out;
-  // they fly back in reverse order and click home. Where a lot crosses the headline or the small type, the type flips
+  // they fly back in reverse order and land exactly home, no overshoot. Where a lot crosses the headline or the small type, the type flips
   // to the paper colour; where two lots overlap, they cancel to the paper (a difference look kept in the palette).
   // target per lot: [dx, dy, scale]
   const FAR = AL === 'C'
@@ -88,7 +88,7 @@ const SETUP = async (C) => {
   const backOf = (t, i) => stagger(t, [5, 2, 4, 1, 3, 0][i], 0.64, 0.8, 0.02, ease.inOutExpo);
   const lotU = (t, i) => outOf(t, i) * (1 - backOf(t, i));
   const drift = (t) => seg(t, 0.4, 0.66, ease.inOutCubic) * (1 - seg(t, 0.64, 0.8, ease.inOutCubic));   // depth keeps going while they're out
-  const click = (t, i) => -0.03 * Math.sin(Math.PI * clamp((t - (0.8 + [5, 2, 4, 1, 3, 0][i] * 0.02)) / 0.05));   // a hair past home, then settled
+  const click = () => 0;   // no overshoot on the way home: the lots land exactly in place (Ben, 5 Dec: the wobble looked untidy)
   const pose = (t, q, i) => {
     const u = lotU(t, i), [dx, dy, sc] = FAR[i], z = sc + (sc - 1) * 0.25 * drift(t);   // drifting further along its own depth
     return { ox: dx * u + click(t, i) * (q.c - 1) * COL, oy: dy * u + click(t, i) * (q.r - 0.5) * ROW, s: 1 + (z - 1) * u, u };

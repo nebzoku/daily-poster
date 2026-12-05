@@ -40,16 +40,16 @@ Ben on 064's reworked loops ("looking better") and 2A:
   (`spinFrames`), or stock footage (Pexels videos; not reachable from the poster sandbox, so it has to be fetched by the
   brief's media pipeline like the Unsplash design copies). A still photo in a moving poster holds still or moves only
   as a rigid piece (a lot sliding, a card lifting); type, drawn marks, rules and the 3D objects do the moving.
-- **Ranged-left layouts can set the last BASELINE on the bottom margin** (Ben chose this for 064 2A, corrected the same
-  day: on the margin, not a grid line above it): the baseline sits on the same line as everything else and the
-  descenders run on past the margin and off the sheet (`C.baseMargin` in `064-c2.tpl.js`). An exception to Round 8 for
-  this kind of layout, not the default. Tighter tracking than the setter's default where the face allows (064 2A,
-  Crimson Text Bold: gap 5, minGap 3), checked at 1:1.
+- **Descenders stay on the bottom margin** (Ben, 5 Dec, 064 2A, after trying the last baseline on a grid line and then
+  on the margin with the g cut off: "the headline looked better as you originally had it"). Round 8 holds: the last
+  line's ink, descenders included, sits on the bottom margin. Tighter tracking than the setter's default where the face
+  allows (064 2A, Crimson Text Bold: gap 5, minGap 3), checked at 1:1.
 - **Pieces can fly far, in depth, and difference with the type** (Ben, 5 Dec, on 064 2A): the cut lots burst out to
   far-flung places, bleeding off the sheet's edges, some scaling up towards us and some down away (z movement, nearest
   drawn on top), still drifting in depth while out. Where a moving piece crosses the still headline or small type, the
   type flips to the paper colour, and where two pieces overlap they cancel to the paper: a difference look kept inside
-  the palette.
+  the palette. On the way back they land exactly home with no overshoot or wobble (Ben: it looked untidy); save
+  overshoot for things that spring, not for pieces fitting back together.
 - **The type doesn't have to move.** If the image carries the motion (064 2A's lots parting), the headline holds
   still (Ben, 5 Dec: "it doesn't need it"). Move the type only when the move is the story (1B's pressure).
 - **Ranged left suits uneven small-type blocks** (Ben): the subline columns are different lengths, which looks

@@ -61,8 +61,7 @@
    "rockMid": "#35B645",
    "align": "L",
    "gap": 5,
-   "minGap": 3,
-   "baseMargin": true
+   "minGap": 3
   },
   "b": {
    "finish": "foil-colour",
@@ -84,8 +83,7 @@
    "rockMid": "#35B645",
    "align": "L",
    "gap": 5,
-   "minGap": 3,
-   "baseMargin": true
+   "minGap": 3
   },
   "c": {
    "finish": "foil-colour",
@@ -107,8 +105,7 @@
    "rockMid": "#35B645",
    "align": "L",
    "gap": 5,
-   "minGap": 3,
-   "baseMargin": true
+   "minGap": 3
   }
  },
  "c3": {

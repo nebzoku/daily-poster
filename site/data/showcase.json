@@ -4,7 +4,8 @@
     "date": "2026-12-05",
     "title": "Pressure Made This Star",
     "designer": "Daily Poster",
-    "image": "showcase/064-pressure-made-this-star.jpg"
+    "image": "showcase/064-pressure-made-this-star.jpg",
+    "archiveOnly": true
   },
   {
     "issue": 64,
@@ -22,7 +23,8 @@
     "date": "2026-12-05",
     "title": "Born One Hundred Miles Down",
     "designer": "Daily Poster",
-    "image": "showcase/064-born-one-hundred-miles-down.jpg"
+    "image": "showcase/064-born-one-hundred-miles-down.jpg",
+    "archiveOnly": true
   },
   {
     "issue": 63,

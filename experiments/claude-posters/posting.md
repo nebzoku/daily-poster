@@ -46,7 +46,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 061 Beneath the Chalk a Current, making-of reel (finished-first) | 2 Dec | 4 Dec | Fri 4 Dec, 17:00 | |
 | 062 A Trillion Glimpses of Home, making-of reel (artboard-first) | 3 Dec | 5 Dec | Sat 5 Dec, 17:00 | |
 | 063 The Wild Gets Right of Way, making-of reel (finished-first; Ben, 4 Dec: the reel stays with concept 3 though 1B leads the carousel) | 4 Dec | 6 Dec | Sun 6 Dec, 17:00 | |
-| 064 A Diamond in the Rough, moving poster as a Reel (9:16, deliver/motion/064-c2-a-motion-reel.mp4; Ben, 5 Dec: 2A moves, 1B gets the making-of, so the two reels differ) | 5 Dec | 6 Dec | Sun 6 Dec, 19:00 (13:00 is the carousel, 17:00 the 063 reel) | |
+| 064 A Diamond in the Rough, moving poster as a Reel (9:16, deliver/motion/064-c2-a-motion-reel.mp4; Ben, 5 Dec: 2A moves, 1B gets the making-of, so the two reels differ) | 5 Dec | 6 Dec | Sun 6 Dec, 13:00 (the day's grid post; no carousel on a moving day) | |
 | 064 Pressure Made This Star, making-of reel (artboard-first) | 5 Dec | 7 Dec | Mon 7 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
@@ -63,4 +63,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Thu 3 Dec, 13:00: 061's picks as one carousel: 3C Beneath the Chalk a Current as the cover, then 2A Clear Water Remembers Its Way and 1A Rare Rivers Run Clear Again, each with its top pair of close-ups.
 - Fri 4 Dec, 13:00: 062's picks as one carousel: 1A Super Passive Black Hole as the cover (Ben, 3 Dec: leads now the headline is stronger), then 2A A Trillion Glimpses of Home, each with all four close-ups (Ben, 3 Dec: ten slides at most, so two posters; 3C The Dark Between the Stars is archive only).
 - Sat 5 Dec, 13:00: 063's picks as one carousel (Ben, 4 Dec: all three): 1B Bridge Over Troubled Traffic as the cover, then 3C The Wild Gets Right of Way and 2B A Bridge for the Wild, each with its top pair of close-ups.
-- Sun 6 Dec, 13:00: 064's picks as one carousel: 1B Pressure Made This Star as the cover, then 3A Born One Hundred Miles Down, each with all four close-ups. 2A A Diamond in the Rough is the moving poster, posted by hand (postManually), so it's not in the carousel.
+- Sun 6 Dec: 064 posts nothing automatically (a moving day, like 059: Ben, 5 Dec). Ben posts 2A A Diamond in the Rough by hand as a Reel at 13:00; 1B Pressure Made This Star and 3A Born One Hundred Miles Down stay in the archive (archiveOnly), 1B seen through its making-of reel on Mon 7 Dec.

@@ -49,7 +49,9 @@ Ben on 064's reworked loops ("looking better") and 2A:
   drawn on top), still drifting in depth while out. Where a moving piece crosses the still headline or small type, the
   type flips to the paper colour, and where two pieces overlap they cancel to the paper: a difference look kept inside
   the palette. On the way back they land exactly home with no overshoot or wobble (Ben: it looked untidy); save
-  overshoot for things that spring, not for pieces fitting back together.
+  overshoot for things that spring, not for pieces fitting back together. Any line or mark that belongs to the pieces
+  (the hairline cuts between lots) travels with them and is there on every frame, never drawn only at rest: one that
+  blinks in a frame late reads as a glitch (Ben, 5 Dec).
 - **The type doesn't have to move.** If the image carries the motion (064 2A's lots parting), the headline holds
   still (Ben, 5 Dec: "it doesn't need it"). Move the type only when the move is the story (1B's pressure).
 - **Ranged left suits uneven small-type blocks** (Ben): the subline columns are different lengths, which looks

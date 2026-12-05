@@ -71,6 +71,13 @@ const SETUP = async (C) => {
     g.beginPath(); g.rect(r.x, r.y, r.w, r.h); g.clip();
     g.fillStyle = C.field; g.fillRect(r.x, r.y, r.w, r.h);
     g.drawImage(HALF, px + rx, py + ry, W, H); g.drawImage(INK, px, py, W, H);
+    // the cut: each lot carries its own half of the hairline on its inner edges, so the lines are there at rest, in
+    // flight and on landing (Ben, 5 Dec: drawn only at rest, they blinked in a frame late, like a glitch)
+    g.fillStyle = C.bg;
+    if (q.c > 0) g.fillRect(r.x, r.y, 0.75, r.h);
+    if (q.c < 2) g.fillRect(r.x + r.w - 0.75, r.y, 0.75, r.h);
+    if (q.r === 0) g.fillRect(r.x, r.y + r.h - 0.75, r.w, 0.75);
+    if (q.r === 1) g.fillRect(r.x, r.y, r.w, 0.75);
     g.restore();
   };
   const SOLD = 1;   // lot 02: the sold dot, on its top-right corner, a square of the grid's own step
@@ -115,9 +122,7 @@ const SETUP = async (C) => {
       draw(g, tint(overlap, C.bg));
     }
     snap('step-thr-2', out);
-    // the cuts: hairlines in the ground colour along the grid lines inside the stone (they open into gaps in motion)
-    g.fillStyle = C.bg;
-    if (u < 0.002) { [1, 2].forEach((k) => g.fillRect(box.x + k * box.w / 3 - 0.75, box.y, 1.5, box.h)); g.fillRect(box.x, box.y + box.h / 2 - 0.75, box.w, 1.5); }
+    // the cuts: hairlines in the ground colour along the grid lines inside the stone, drawn with each lot (piece())
     snap('shape-cuts', out);
     { const q = lots[SOLD], p = poses[SOLD], r = q.rect, sz = 16 * dotS(t), cx = r.x + r.w / 2 + p.ox, cy = r.y + r.h / 2 + p.oy;
       const dx = (r.x + r.w - 24 - (r.x + r.w / 2)) * p.s, dy = (r.y + 24 - (r.y + r.h / 2)) * p.s;   // the dot's centre on the lot's top-right, 24 in

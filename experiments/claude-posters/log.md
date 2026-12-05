@@ -68,3 +68,4 @@ Concept 1, third version (Ben, 4 Dec): back to the large size (136), the headlin
 064 2A, third set (Ben, 5 Dec): the last baseline on the bottom margin (not a grid line), the g's descender running off the sheet; the box now runs to the row-6 line; the headline holds still in the loop (the lots alone move).
 064 2A loop, fourth version (Ben, 5 Dec): the lots burst much further, bleeding off the edges at different depths (scaling 0.74 to 1.45, drifting while out, nearest on top), the still headline and small type flipping to the paper where a lot crosses them, overlapping lots cancelling to the paper.
 064 2A, final (Ben, 5 Dec): headline back to the descenders on the bottom margin (keeping the tighter tracking); the lots land exactly home in the loop, no overshoot.
+064 2A loop: the hairline cuts now travel with each lot (each lot carries its half of the line), so they don't blink in a frame after landing.

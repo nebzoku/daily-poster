@@ -738,7 +738,7 @@
           "comments": 0
         },
         "2026-12-05": {
-          "likes": 16,
+          "likes": 17,
           "comments": 0
         }
       },
@@ -752,14 +752,14 @@
       "makingOf": true,
       "history": {
         "2026-12-05": {
-          "likes": 0,
+          "likes": 6,
           "comments": 0
         }
       },
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-05T17:12:24.181Z",
+  "updated": "2026-12-05T18:10:37.337Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -2993,7 +2993,7 @@
       "issue": "063",
       "history": {
         "2026-12-05": {
-          "likes": 0,
+          "likes": 1,
           "comments": 0
         }
       }

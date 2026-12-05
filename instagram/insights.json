@@ -738,14 +738,14 @@
           "comments": 0
         },
         "2026-12-05": {
-          "likes": 12,
+          "likes": 13,
           "comments": 0
         }
       },
       "trial": "finished-first"
     }
   },
-  "updated": "2026-12-05T10:09:55.502Z",
+  "updated": "2026-12-05T11:11:49.706Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -2967,6 +2967,19 @@
         },
         "2026-12-05": {
           "likes": 1,
+          "comments": 0
+        }
+      }
+    },
+    "17918420625490378": {
+      "id": "17918420625490378",
+      "permalink": "https://www.instagram.com/p/DgkI8wQDcky/",
+      "posted": "2026-12-05T11:10:17+0000",
+      "title": "Bridge Over Troubled Traffic",
+      "issue": "063",
+      "history": {
+        "2026-12-05": {
+          "likes": 0,
           "comments": 0
         }
       }

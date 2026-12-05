@@ -558,6 +558,23 @@
       "slot": "2026-12-05 08:00",
       "at": "2026-12-05T08:10:15.344Z",
       "id": "18132778538490620,18225378379347133,18152706580575329,18110203385564986,17991124418882505,17916276318562953,18111054568965599,18033434483926260,17978663697174338"
+    },
+    "poster:showcase/063-bridge-over-troubled-traffic.jpg": {
+      "slot": "2026-12-05 10:30",
+      "at": "2026-12-05T11:10:21.783Z",
+      "id": "17918420625490378"
+    },
+    "poster:showcase/063-the-wild-gets-right-of-way.jpg": {
+      "slot": "2026-12-05 10:30",
+      "at": "2026-12-05T11:10:21.783Z",
+      "id": "17918420625490378",
+      "in": "poster:showcase/063-bridge-over-troubled-traffic.jpg"
+    },
+    "poster:showcase/063-a-bridge-for-the-wild.jpg": {
+      "slot": "2026-12-05 10:30",
+      "at": "2026-12-05T11:10:21.783Z",
+      "id": "17918420625490378",
+      "in": "poster:showcase/063-bridge-over-troubled-traffic.jpg"
     }
   },
   "slots": {
@@ -595,7 +612,8 @@
     "2026-12-03 10:30": "poster:showcase/061-beneath-the-chalk-a-current.jpg",
     "2026-12-04 08:00": "stories:2026-12-04",
     "2026-12-04 10:30": "poster:showcase/062-super-passive-black-hole.jpg",
-    "2026-12-05 08:00": "stories:2026-12-05"
+    "2026-12-05 08:00": "stories:2026-12-05",
+    "2026-12-05 10:30": "poster:showcase/063-bridge-over-troubled-traffic.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

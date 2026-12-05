@@ -94,7 +94,7 @@ A template can define `window.MOTION = async () => { ...setup...; return async (
 the start of every frame so the paper and ink stay still and only what moves changes. Example:
 `concepts/053-c3.motion.tpl.js`.
 
-On moving days (day 3 of the style rotation) the favourite pick also moves: write
+On moving days there is no carousel (STYLE.md Round 61): the moving poster is the day's only grid post, posted by hand at 13:00, and the other picks get `"archiveOnly": true`. On moving days (day 3 of the style rotation) the favourite pick also moves: write
 `concepts/<issue>-cN.motion.tpl.js` for each concept alongside the still one, and `extras.py` renders the favourite's,
 puts it in the archive as a video poster and leaves the 9:16 Instagram version in `deliver/motion/` to send Ben.
 On those days the motion frames are rendered first, so the making-of reel ends with the motion being made (a timeline,

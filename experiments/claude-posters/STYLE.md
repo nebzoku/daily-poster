@@ -29,6 +29,14 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 61 (5 Dec 2026): no carousel on a moving day
+- **On moving days (style day 3) the moving poster is the day's only grid post** (Ben, 5 Dec: "we don't usually do a
+  carousel with moving posters"). Ben posts it by hand as a Reel in the 13:00 slot; every other pick goes into the
+  archive with `"archiveOnly": true` in showcase.json, so the auto-poster sends nothing that day. This overrides the
+  daily task's "one grid post (favourite as cover, other picks as slides)" on day 3.
+- The moving poster and the making-of reel can be different picks, so the two reels aren't repetitive (064: 2A moved,
+  1B got the making-of).
+
 ### Round 60 (5 Dec 2026): motion tells the headline; real moving image; baselines on the grid
 Ben on 064's reworked loops ("looking better") and 2A:
 - **The movement acts out the headline.** Find the verb in the headline and make the move do it: PRESSURE made this

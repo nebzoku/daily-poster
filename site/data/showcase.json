@@ -11,7 +11,11 @@
     "date": "2026-12-05",
     "title": "A Diamond in the Rough",
     "designer": "Daily Poster",
-    "image": "showcase/064-a-diamond-in-the-rough.jpg"
+    "image": "showcase/064-a-diamond-in-the-rough.jpg",
+    "video": "showcase/064-a-diamond-in-the-rough.mp4",
+    "postManually": true,
+    "loops": 3,
+    "typeUsed": "Crimson Text by Sebastian Kosch"
   },
   {
     "issue": 64,

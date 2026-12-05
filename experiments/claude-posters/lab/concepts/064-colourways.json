@@ -1,0 +1,149 @@
+{
+ "c1": {
+  "a": {
+   "finish": "stamp",
+   "stock": "rough",
+   "hl": "#2987F1",
+   "bg": "#032707",
+   "artMid": "#35B645",
+   "artHi": "#4BF761",
+   "type": "#CDF0CD",
+   "cross": "#032707",
+   "text": "#CDF0CD",
+   "t1": 0.13,
+   "t2": 0.5
+  },
+  "b": {
+   "finish": "stamp",
+   "stock": "rough",
+   "hl": "#2987F1",
+   "bg": "#4BF761",
+   "artMid": "#35B645",
+   "artHi": "#032707",
+   "type": "#032707",
+   "cross": "#CDF0CD",
+   "text": "#032707",
+   "t1": 0.13,
+   "t2": 0.5
+  },
+  "c": {
+   "finish": "stamp",
+   "stock": "rough",
+   "hl": "#2987F1",
+   "bg": "#EDF9ED",
+   "artMid": "#A0F9A6",
+   "artHi": "#4BF761",
+   "type": "#032707",
+   "cross": "#032707",
+   "text": "#032707",
+   "t1": 0.13,
+   "t2": 0.5
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.1,
+    0.42,
+    0.8,
+    0.43
+   ],
+   "thr": 0.25,
+   "bg": "#EDF9ED",
+   "field": "#4BF761",
+   "rock": "#032707",
+   "type": "#032707",
+   "text": "#032707",
+   "thr2": 0.55,
+   "rockMid": "#35B645"
+  },
+  "b": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.1,
+    0.42,
+    0.8,
+    0.43
+   ],
+   "thr": 0.25,
+   "bg": "#032707",
+   "field": "#4BF761",
+   "rock": "#032707",
+   "type": "#4BF761",
+   "text": "#CDF0CD",
+   "thr2": 0.55,
+   "rockMid": "#35B645"
+  },
+  "c": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.1,
+    0.42,
+    0.8,
+    0.43
+   ],
+   "thr": 0.25,
+   "bg": "#CDF0CD",
+   "field": "#032707",
+   "rock": "#4BF761",
+   "type": "#032707",
+   "text": "#032707",
+   "thr2": 0.55,
+   "rockMid": "#35B645"
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "copy",
+   "stock": "newsprint",
+   "hl": "#2987F1",
+   "bg": "#032707",
+   "lines": "#35B645",
+   "tones": [
+    "#032707",
+    "#35B645",
+    "#A0F9A6",
+    "#FFFFFF"
+   ],
+   "type": "#4BF761",
+   "text": "#CDF0CD"
+  },
+  "b": {
+   "finish": "copy",
+   "stock": "newsprint",
+   "hl": "#2987F1",
+   "bg": "#CDF0CD",
+   "lines": "#6B756A",
+   "tones": [
+    "#032707",
+    "#5D665C",
+    "#B4D3B4",
+    "#FFFFFF"
+   ],
+   "type": "#032707",
+   "text": "#032707"
+  },
+  "c": {
+   "finish": "copy",
+   "stock": "newsprint",
+   "hl": "#2987F1",
+   "bg": "#4BF761",
+   "lines": "#032707",
+   "tones": [
+    "#032707",
+    "#35B645",
+    "#D0FCD2",
+    "#FFFFFF"
+   ],
+   "type": "#032707",
+   "text": "#032707"
+  }
+ }
+}

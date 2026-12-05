@@ -29,6 +29,32 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 59 (5 Dec 2026): motion with more going on; type aligned with the focal point
+Ben on 064's three moving versions ("feels a bit basic"): each moved one thing, linearly-ish, while everything else
+held. And on 064 2A (A diamond in the rough): a centred image box over a left-ranged headline didn't sit together.
+- **Motion: more dynamic, more eased, more movement, things overlapping.** Never one element moving on its own.
+  Every loop has a main move plus at least two things that answer it, overlapping in time:
+  - **Stagger:** elements join one after another (`stagger()` in `lib.js`), never all on the same frames; the way back
+    runs in the reverse order or from the other end.
+  - **Accelerate and settle:** `ease.inOutExpo`, `ease.outExpo`, `ease.outBack` (overshoot, then settle), an
+    anticipation (`inBack`: a small pull the other way before it goes). Never linear, and smoothstep only for slow
+    drifts. A spring past the rest and back reads as a thing clicking into place.
+  - **Things react to each other** (Bolder's Huma film, Brands in Motion): what is pushed through bends (lines bowing
+    round a moving object and rippling in its wake), what is hit takes the knock (the headline nudged by an arrival),
+    what is cut lifts apart.
+  - **Depth and layers:** pieces scale up a touch as they lift (towards us), the image inside drifts the other way
+    (parallax), the image's plates slip out of register with the speed (chromatic separation in palette colours
+    only), overlaps allowed while moving.
+  - **Rhythm:** a clear rest on the finished poster (Round 17), one or two fast beats, a held beat between them
+    ("breathing room"), never a constant pace. Still under the Round 41 rules (the ground moves too; foil light only).
+  - Sources to keep reading: the weekly moodboard's Motion section (Brands in Motion, @brands.in.motion), which runs on
+    Mondays; until it has run, read brandsinmotion.xyz entries directly.
+- **Type follows the alignment of the focal point** (Ben, a standing rule). If the focal image or box is centred on
+  the grid, centre the headline and centre the small-type blocks too (each block centred on its own columns, spread
+  symmetrically across the full grid). If everything is ranged left, range the image box left as well, its edge on the
+  same margin or column line as the type. Never a centred box over left-ranged type, or the reverse. Check it on every
+  concept, every style.
+
 ### Round 58 (4 Dec 2026): name the typefaces in reel captions
 - **Every reel and moving-poster caption has a Type line** (Ben, 4 Dec, after a comment on the 060 reel asking for the
   typeface): "Type: <faces>" just above "Made by Daily Poster, curated by @benjamin_harwood", the faces actually used on

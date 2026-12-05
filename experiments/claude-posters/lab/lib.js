@@ -9,6 +9,19 @@ const rand = () => { _seed |= 0; _seed = (_seed + 0x6D2B79F5) | 0; let t = Math.
 const seed = (s) => { _seed = s; };
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+// Motion easing (Ben, 5 Dec 2026, STYLE Round 59: moves accelerate and settle, never linear or plain smoothstep).
+// seg(t, a, b, fn): eased progress of t between a and b (0 before a, 1 after b). stagger(t, i, a, b, step, fn): the
+// same for element i, starting `step` later than element i - 1, so elements join one after another and overlap.
+const ease = {
+  inOutExpo: (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x < 0.5 ? Math.pow(2, 20 * x - 10) / 2 : (2 - Math.pow(2, -20 * x + 10)) / 2),
+  outExpo: (x) => (x >= 1 ? 1 : 1 - Math.pow(2, -10 * x)),
+  inExpo: (x) => (x <= 0 ? 0 : Math.pow(2, 10 * x - 10)),
+  inOutCubic: (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+  outBack: (x, s = 1.70158) => 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2),   // overshoots, then settles
+  inBack: (x, s = 1.70158) => (s + 1) * x * x * x - s * x * x,                               // pulls back, then goes
+};
+const seg = (t, a, b, fn = ease.inOutExpo) => fn(clamp((t - a) / (b - a)));
+const stagger = (t, i, a, b, step, fn) => seg(t, a + i * step, b + i * step, fn);
 
 function canvas(w = W, h = H) {
   const c = document.createElement('canvas');

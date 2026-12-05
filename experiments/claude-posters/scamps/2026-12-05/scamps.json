@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-05",
+  "style": "a",
+  "palette": [
+    "#4BF761",
+    "#CDF0CD",
+    "#6B756A",
+    "#032707",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Diamond in the Rough",
+      "angle": "very high angle looking straight down into an open-pit mine",
+      "headlineZone": "column-left",
+      "highlightElement": "a small rough octahedral diamond lying on a ledge of the pit",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with tiny pen-lift breaks, flat colour, one cel-shadow tone per surface, thin-line hatching, risograph print feel, paper grain. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF plus tints and shades. The left 45% of the picture, top to bottom, is plain flat #CDF0CD ground with no line detail. On the right side, a very high bird's-eye view down into a vast terraced open-pit diamond mine in Botswana, spiralling benches in stepped greens (#4BF761 tints, #032707 shadows), hatched rock faces, a haul road curling down, tiny dump trucks, the pit bleeding off the right, top and bottom edges. On a lower ledge, a small geologist seen from behind and slightly in profile, skin #6B756A, broad older woman, wearing a boxy cropped twill chore jacket in #6B756A open over a flared dark denim-like midi skirt in #032707, loosely tied dark scarf with long tails, moccasin lace-ups over slouchy ribbed socks, large suede slouchy tote, hard-edged shadow beside her; face tiny, a dot eye and a short line mouth, five-fingered hands correct. She crouches toward a lump of rough stone. The rough diamond is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "crouching woman in grey jacket pointing at the blue gem",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.8,
+                0.785,
+                0.89,
+                0.83
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.8,
+              0.77,
+              0.93
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "crouching woman in grey jacket pointing at the blue gem",
+            "part": "hand 1",
+            "arm": "The crouching woman's RIGHT arm. She is turned away from us, facing right, so her near arm is the right one. The arm runs from her shoulder down through the bent elbow and grey jacket cuff to the wrist. We see the back of the hand, with the fingers pointing right and down toward the blue gem. The thumb is on the near, underneath side (the viewer's lower left), tucked under the curled fingers.",
+            "fingers": [
+              "thumb: short, tucked under the fist at the lower left",
+              "index: extended, pointing at the gem",
+              "middle: curled under",
+              "ring: curled under",
+              "little: curled under, at the end of the knuckle row"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "crouching woman in grey jacket pointing at the blue gem",
+            "part": "feet",
+            "legs": "The woman crouches facing right, turned slightly away from the viewer. Her left leg is the one on the left of the picture (heel raised, sole showing), and its inner side faces right. Her right leg is on the right of the picture (sock and foot flat on the ground), and its inner side faces left. The legs are mostly hidden by the skirt, and the knees bend in a natural crouch.",
+            "feet": [
+              {
+                "leg": "left leg (picture left, heel raised)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right leg (picture right, foot flat)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Born One Hundred Miles Down",
+      "angle": "split cutaway section, surface above and deep earth below",
+      "headlineZone": "middle",
+      "highlightElement": "a tiny diamond crystal in the deep rock",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink contour line slightly worn, flat colour, one cel-shadow tone per surface, stepped-band skies and glows, thin-line hatching texture, risograph print feel, paper grain. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF plus tints and shades. A plain flat #CDF0CD band across the middle third of the picture, edge to edge, with nothing crossing it and no detail. Above the band, the top third: a calm Botswana savanna surface seen in low one-point perspective, a lone baobab, flat horizon, hatched grass blades, stepped pale-green sky bands, a small drill rig in the distance. Below the band, the bottom third: a cross-section of the deep earth, layered strata in #6B756A and #032707 with hatched grain, glowing stepped bands of #4BF761 heat rising, a narrow carrot-shaped kimberlite pipe curving upward toward the band, small black ink cracks. Deep in the lowest rock, one tiny faceted diamond crystal rests in a pocket. The diamond crystal is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No people, no text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Pressure Made This Star",
+      "angle": "extreme worm's-eye view looking up at a tall museum display",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the diamond inside the glass case at the top of the pedestal",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small breaks, flat colour, one cel-shadow tone per surface, thin-line hatching, hard-edged light shapes, risograph print feel, paper grain. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF plus tints and shades. The left 30% and right 30% strips are plain flat #CDF0CD ground, full height, no detail. Within the central 40% column only: a dramatic worm's-eye view up a tall slim stone pedestal with a glass display case at its top, converging steeply, hatched stone courses, a hard beam of light falling from above in #FFFFFF and #4BF761 tints, #032707 shadow shapes. At the bottom of the column, a small visitor seen from behind in three-quarter profile gazing up: an older man, skin #6B756A, round wire glasses, wearing a long checked wool overcoat in #6B756A closed at the chest, light cropped straight trousers in #CDF0CD, mid-height suede hiking boots, washed dad cap pulled low; hands correct with five fingers, face tiny and simple. In the case, one raw, rough-skinned large diamond. The diamond is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Man in plaid coat looking up at the tower, feet: Both boots point the same way, toes to picture-right, with the same profile and lacing. They are copies of one shoe, not a mirrored pair.; The left boot is fine. Its toe and inside point toward the other leg.; The right boot has its toe and inside facing picture-right, away from the other leg. It is the wrong shoe for that leg.; swap: draw the right shoe on the right leg, mirrored so its inside faces the left leg."
+        ],
+        "people": [
+          {
+            "who": "Man in plaid coat looking up at the tower",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.555,
+                0.785,
+                0.61,
+                0.835
+              ]
+            ],
+            "feetBox": [
+              0.43,
+              0.865,
+              0.6,
+              0.98
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in plaid coat looking up at the tower",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the plaid coat and cap. He stands with his back to us, looking up at the tower. The arm hangs from his shoulder down the viewer's right side of his body, so it is his RIGHT arm. The hand hangs down by his hip, and we see the back of the hand and fingers. His thumb should be on the front side, facing the tower and away from us.",
+            "fingers": [
+              "little finger (leftmost, nearest the coat, shortest tip)",
+              "ring finger",
+              "middle finger (longest)",
+              "index finger (rightmost visible finger)",
+              "thumb: not visible, hidden on the far side of the hand facing the tower"
+            ],
+            "pass": true,
+            "problems": [
+              "No problems that fail the hand. Four separate fingers are visible, each with its own nail, and no finger is fused, forked or extra.",
+              "The thumb is not drawn. That fits a relaxed right hand seen from behind, where the thumb points forward and is hidden.",
+              "The wrist runs smoothly out of the coat cuff and is not broken.",
+              "Minor: the fingers are long and plain, and the knuckle marks are sparse. This is a stylistic simplification."
+            ]
+          },
+          {
+            "who": "Man in plaid coat looking up at the tower",
+            "part": "feet",
+            "legs": "The man is seen from behind. His left leg is on the left of the picture and his right leg is on the right. The inner side of the left leg faces picture-right, and the inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right leg (picture right)",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both boots point the same way, toes to picture-right, with the same profile and lacing. They are copies of one shoe, not a mirrored pair.",
+              "The left boot is fine. Its toe and inside point toward the other leg.",
+              "The right boot has its toe and inside facing picture-right, away from the other leg. It is the wrong shoe for that leg.",
+              "swap: draw the right shoe on the right leg, mirrored so its inside faces the left leg."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Diamond in the Rough",
+      "angle": "interior one-point perspective down a workshop",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "the rough diamond held in tongs",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink contour line, flat colour, one cel-shadow tone per surface, thin-line hatching, hard window-light shadows, risograph print feel, paper grain. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF plus tints and shades. The top 22% and bottom 22% of the picture are plain flat #CDF0CD ground with no detail. The middle band holds a strict one-point-perspective interior of a long diamond-cutting workshop, vanishing point at centre: two rows of benches with polishing wheels, shelves, hanging lamps in #032707, floorboards with hatched lines, tall windows throwing hard pools of #FFFFFF light across #4BF761-tinted walls. In the foreground at a bench, a lapidary seen in profile, a young woman with a high topknot and thick round glasses, skin #6B756A, wearing a bright cropped cable-knit in #4BF761 with balloon sleeves over a long striped oversized shirt with the hem out, high-rise wide pleated trousers in #032707 breaking over chunky lug-sole loafers; absorbed, eye a dot, mouth a short line; hands anatomically correct, five fingers, full thumbs, holding tongs. Two small colleagues in the distance, different builds and head wraps. The rough diamond in the tongs is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The foreground woman's shoes and lower legs extend below the illustrated scene frame into the plain bottom area reserved for type. The front shoe reaches about 90% of the image height, which is well inside the bottom 22%. Fix: move or crop the figure so her feet and shoes end above the frame bottom, around 78% of the height. Alternatively, crop the legs at the frame edge so nothing spills into the plain panel.",
+          "The foreground woman's feet and shoes overlap the frame border and break out of the illustration box. This looks unintentional and would collide with the headline area."
+        ],
+        "people": [
+          {
+            "who": "Foreground woman seated on stool, holding tongs with blue gem",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.11,
+                0.52,
+                0.21,
+                0.58
+              ],
+              [
+                0.1,
+                0.55,
+                0.18,
+                0.61
+              ]
+            ],
+            "feetBox": [
+              0.11,
+              0.65,
+              0.31,
+              0.91
+            ]
+          },
+          {
+            "who": "Background worker at far left bench (small, seated)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.38,
+                0.51,
+                0.43,
+                0.54
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Background worker at right grinding wheel (seated)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.65,
+                0.5,
+                0.7,
+                0.54
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

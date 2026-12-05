@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-05",
+  "queries": [
+    "rough diamond held in hand",
+    "miner swinging pickaxe low angle",
+    "diamond display case museum",
+    "aerial view open pit mine",
+    "gemologist loupe examining diamond",
+    "top down diamond cutter hands",
+    "worm's eye view glass display case",
+    "auction hall raised paddle"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "A pile of jagged translucent emerald green glass rocks with sharp edges",
+      "credit": "Aleksandr Buynitskiy",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/jagged-emerald-green-glass-rocks-cOiEJ9aupbU?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "green plant in close up photography",
+      "credit": "Julia Kadel",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-plant-in-close-up-photography-ASgjGlruKCo?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "green and white crystal fragment",
+      "credit": "USGS",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-and-white-crystal-fragment-X9fUNniobXQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "green and blue glass ball",
+      "credit": "Girl with red hat",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-and-blue-glass-ball-IKJ8k8cfHnY?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "a person holding a glass",
+      "credit": "Zahra",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-holding-a-glass-ACUNH8954Pc?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "person throwing ice away",
+      "credit": "Andrik Langfield",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-throwing-ice-away-HsCvG7kHeX0?utm_source=daily_poster&utm_medium=referral",
+      "query": "rough diamond held in hand"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "clear crystal stone",
+      "credit": "Gigi",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/clear-crystal-stone-98hIkh4Tc30?utm_source=daily_poster&utm_medium=referral",
+      "query": "rough diamond held in hand"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "A person holding a crystal ring in their hand",
+      "credit": "Carolina Heza",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-holding-a-crystal-ring-in-their-hand-SVyptOW53g0?utm_source=daily_poster&utm_medium=referral",
+      "query": "rough diamond held in hand"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "Wooden post with concrete base in sunlight",
+      "credit": "H&CO",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/wooden-post-with-concrete-base-in-sunlight-HKjDMRi7FwE?utm_source=daily_poster&utm_medium=referral",
+      "query": "miner swinging pickaxe low angle"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "a room with a large display of antique furniture",
+      "credit": "Michael Pointner",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-room-with-a-large-display-of-antique-furniture-wfvHKQvCtM8?utm_source=daily_poster&utm_medium=referral",
+      "query": "diamond display case museum"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "Museum exhibit with glass display cases",
+      "credit": "LISK OBE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/museum-exhibit-with-glass-display-cases-9GLrl-LP7RU?utm_source=daily_poster&utm_medium=referral",
+      "query": "diamond display case museum"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "Museum exhibits displayed in glass cases at night",
+      "credit": "LISK OBE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/museum-exhibits-displayed-in-glass-cases-at-night-BKFganpwtlE?utm_source=daily_poster&utm_medium=referral",
+      "query": "diamond display case museum"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "an aerial view of a quarry with a blue pool",
+      "credit": "Dion Beetson",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/an-aerial-view-of-a-quarry-with-a-blue-pool-oF7hh97lVqA?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view open pit mine"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "aerial photo of desert",
+      "credit": "Ivan Bandura",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/aerial-photo-of-desert-D5kMHGxgZMI?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view open pit mine"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "mining road grayscale photography",
+      "credit": "Lachlan",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/mining-road-grayscale-photography-dn8SEqz-7Rc?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view open pit mine"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "a man using a stethoscope to examine a person's ear",
+      "credit": "Dillon Wanner",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-man-using-a-stethoscope-to-examine-a-persons-ear-LxAM5DiHWCo?utm_source=daily_poster&utm_medium=referral",
+      "query": "gemologist loupe examining diamond"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "a person using a touchscreen device",
+      "credit": "Dillon Wanner",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-using-a-touchscreen-device-ayp0K7cAP68?utm_source=daily_poster&utm_medium=referral",
+      "query": "gemologist loupe examining diamond"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "Jeweler using tools and a magnifier to fix a bracelet",
+      "credit": "Caesar Akbar",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/jeweler-using-tools-and-a-magnifier-to-fix-a-bracelet-G9Ajtyk-Sg4?utm_source=daily_poster&utm_medium=referral",
+      "query": "gemologist loupe examining diamond"
+    }
+  ]
+}

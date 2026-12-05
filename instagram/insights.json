@@ -743,9 +743,23 @@
         }
       },
       "trial": "finished-first"
+    },
+    "18126881777514297": {
+      "id": "18126881777514297",
+      "permalink": "https://www.instagram.com/reel/Dgkx4K4tQ9I/",
+      "posted": "2026-12-05T17:08:12+0000",
+      "issue": "062",
+      "makingOf": true,
+      "history": {
+        "2026-12-05": {
+          "likes": 0,
+          "comments": 0
+        }
+      },
+      "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-05T16:11:02.031Z",
+  "updated": "2026-12-05T17:12:24.181Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -947,7 +961,7 @@
           "comments": 0
         },
         "2026-12-05": {
-          "likes": 2,
+          "likes": 3,
           "comments": 0
         }
       }

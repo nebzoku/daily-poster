@@ -11,7 +11,7 @@
 //   (default): the stone box centred on the grid (columns 1 to 7) and the headline centred with it, an interlocked
 //   block on the bottom margin; furniture and the three sublines spread across the full grid as four two-column
 //   blocks on the top margin. C.align 'L': the box ranged left on the left margin (columns 0 to 6) and everything
-//   else ranged left on that same edge, the last baseline on a doubled-grid line (C.baseGrid). Ben chose 'L' (5 Dec):
+//   else ranged left on that same edge, the last baseline on the bottom margin (C.baseMargin). Ben chose 'L' (5 Dec):
 //   the subline blocks' uneven lengths look purposeful ranged left and unbalanced centred.
 // Type: Crimson Text Bold, sentence case (the pairing swapped: the text face as the headline), tight leading and
 //   tracking (tightened further on Ben's pick, 5 Dec: C.gap / C.minGap); Crimson Text small type.
@@ -20,8 +20,8 @@
 // Motion (.motion.tpl.js; reworked Ben 5 Dec, Round 59: more dynamic, eased, overlapping): rest; the six lots break
 //   away one after another (staggered, fast out and settling), lifting towards us as they part (rigid pieces: nothing
 //   inside the still photo is faked into moving, Round 60); lot 02 lifts
-//   furthest and its blue sold dot pops up to twice its size; at the same time the headline's first line lifts off the
-//   second, a cut opening in the type. A beat; then the lots snap back in the reverse order, overshooting into each other by a
+//   (now, Ben 5 Dec: they burst much further, bleeding off the edges, at different depths, difference with the type:
+//   see the timeline below); the headline holds still (Ben: it doesn't need to move). A beat; then the lots snap back in the reverse order, overshooting into each other by a
 //   hair and settling, the dot shrinking, the lines closing.
 // Mood check: cool, precise, a little bittersweet: a whole thing about to become parts.
 const SETUP = async (C) => {
@@ -33,12 +33,11 @@ const SETUP = async (C) => {
   const HS = inkSafe(['A diamond', 'in the rough'], { font: D, weight: 700, size: 240, gap: C.gap ?? 10, minGap: C.minGap ?? 6, word: 0.22 }, W - 2 * M, { finish: C.finish });
   const AL = C.align || 'C', side = AL === 'C' ? 'C' : 'L';
   const R0 = pinInterlock(canvas(), HS.lines, [side, side], 0, 8);
-  // C.baseGrid (Ben, 5 Dec, Round 60, the ranged-left version): the last BASELINE on a line of the doubled grid (the
-  // lowest one that keeps the descenders inside the bottom margin), not the descender on the margin, so the headline
-  // lines up with the box and the small type on the grid; the descenders hang into the space below
-  if (C.baseGrid) {
-    const last = HS.lines[HS.lines.length - 1], base = (q) => q.base - q.box.y, desc = last.box.h - base(last);
-    const bl = R0[R0.length - 1].y + base(last), k = Math.floor((H - M - desc - M) / ROW2), dy = M + k * ROW2 - bl;
+  // C.baseMargin (Ben, 5 Dec, Round 60): the last BASELINE on the bottom margin, not the descender, so the headline
+  // sits on the same line as everything else; the descender of the g runs on past the margin and off the sheet
+  if (C.baseMargin) {
+    const last = HS.lines[HS.lines.length - 1], base = (q) => q.base - q.box.y;
+    const dy = H - M - (R0[R0.length - 1].y + base(last));
     R0.forEach((r) => { r.y += dy; });
   }
   const headTop = Math.min(...R0.map((r) => r.y));
@@ -76,18 +75,26 @@ const SETUP = async (C) => {
   };
   const SOLD = 1;   // lot 02: the sold dot, on its top-right corner, a square of the grid's own step
 
-  // the timeline (a 4 s loop): rest, break away (staggered), hold, snap back (reverse stagger, overshoot), rest
-  const outOf = (t, i) => stagger(t, i, 0.3, 0.5, 0.024, ease.outExpo);
-  const backOf = (t, i) => stagger(t, 5 - i, 0.64, 0.78, 0.02, ease.inOutCubic);
-  // home a hair early: the lot runs 4% past home into its neighbours, then settles back (a click into place)
-  const lotU = (t, i) => outOf(t, i) * (1 - backOf(t, i)) - 0.04 * Math.sin(Math.PI * clamp((t - (0.78 + (5 - i) * 0.02)) / 0.06));
+  // the timeline (a 4 s loop; Ben, 5 Dec: open much further, bleeding off the edges, with z movement and a difference
+  // overlay with the type): rest; the lots burst out one after another to far-flung places, some off the sheet's
+  // edges, some coming towards us (scaling up), some going away (scaling down), still drifting in depth while out;
+  // they fly back in reverse order and click home. Where a lot crosses the headline or the small type, the type flips
+  // to the paper colour; where two lots overlap, they cancel to the paper (a difference look kept in the palette).
+  // target per lot: [dx, dy, scale]
+  const FAR = AL === 'C'
+    ? [[-300, -260, 1.35], [0, -150, 0.78], [300, -230, 1.3], [-280, 380, 1.3], [60, 300, 0.74], [320, 420, 1.45]]
+    : [[-170, -260, 1.35], [40, -130, 0.78], [420, -160, 1.25], [-120, 430, 1.3], [170, 270, 0.74], [400, 390, 1.45]];
+  const outOf = (t, i) => stagger(t, [0, 3, 1, 4, 2, 5][i], 0.24, 0.44, 0.022, ease.outExpo);
+  const backOf = (t, i) => stagger(t, [5, 2, 4, 1, 3, 0][i], 0.64, 0.8, 0.02, ease.inOutExpo);
+  const lotU = (t, i) => outOf(t, i) * (1 - backOf(t, i));
+  const drift = (t) => seg(t, 0.4, 0.66, ease.inOutCubic) * (1 - seg(t, 0.64, 0.8, ease.inOutCubic));   // depth keeps going while they're out
+  const click = (t, i) => -0.03 * Math.sin(Math.PI * clamp((t - (0.8 + [5, 2, 4, 1, 3, 0][i] * 0.02)) / 0.05));   // a hair past home, then settled
   const pose = (t, q, i) => {
-    const u = lotU(t, i), sold = i === SOLD;
-    return { ox: (AL === 'C' ? (q.c - 1) * COL * 0.62 : q.c * COL * 0.4) * u,   // ranged left: the left column holds the margin, the others part to the right
-       oy: (sold ? -ROW * 0.55 : (q.r - 0.5) * ROW * 0.7) * u, s: 1 + (sold ? 0.1 : 0.06) * u, u };
+    const u = lotU(t, i), [dx, dy, sc] = FAR[i], z = sc + (sc - 1) * 0.25 * drift(t);   // drifting further along its own depth
+    return { ox: dx * u + click(t, i) * (q.c - 1) * COL, oy: dy * u + click(t, i) * (q.r - 0.5) * ROW, s: 1 + (z - 1) * u, u };
   };
-  const splitU = (t) => seg(t, 0.33, 0.52, ease.inOutExpo) * (1 - seg(t, 0.66, 0.84, ease.inOutExpo));
-  const dotS = (t) => 1 + seg(t, 0.42, 0.54, ease.outBack) * (1 - seg(t, 0.6, 0.68, ease.inOutCubic));
+  const lotMask = (q, p) => { const m = canvas(), r = q.rect; m.g.translate(r.x + r.w / 2 + p.ox, r.y + r.h / 2 + p.oy); m.g.scale(p.s, p.s); m.g.fillStyle = '#fff'; m.g.fillRect(-r.w / 2, -r.h / 2, r.w, r.h); return m; };
+  const dotS = (t) => 1 + seg(t, 0.36, 0.48, ease.outBack) * (1 - seg(t, 0.6, 0.68, ease.inOutCubic));
 
   return async (t) => {
     seed(N);
@@ -96,27 +103,35 @@ const SETUP = async (C) => {
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
     if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, src); snap('place-stone', p); const q = canvas(); draw(q.g, out); const gr = canvas(); draw(gr.g, Lv); gr.g.globalCompositeOperation = 'saturation'; gr.g.fillStyle = '#000'; gr.g.fillRect(0, 0, W, H); draw(q.g, inter(gr, rectMask(box))); snap('step-thr-1', q); }
-    lots.forEach((q, i) => {
-      const p = pose(t, q, i), p2 = pose(Math.max(0, t - 1 / 48), q, i);        // velocity from the frame before
-      const vx = p.ox - p2.ox, vy = p.oy - p2.oy;
-      piece(g, q, p.ox, p.oy, p.s, 0, 0, 0, 0);   // rigid pieces: no faked movement inside the still (Round 60)
-    });
+    const poses = lots.map((q, i) => pose(t, q, i));
+    const order = lots.map((_, i) => i).sort((i, j) => poses[i].s - poses[j].s);   // far ones first, near ones on top
+    order.forEach((i) => piece(g, lots[i], poses[i].ox, poses[i].oy, poses[i].s, 0, 0, 0, 0));   // rigid pieces (Round 60)
+    // the difference: where two lots overlap they cancel to the paper
+    let lotsM = null, overlap = null;
+    if (u > 0.002) {
+      const ms = lots.map((q, i) => lotMask(q, poses[i]));
+      overlap = union(...ms.flatMap((m, i) => ms.slice(i + 1).map((n) => inter(m, n))));
+      lotsM = cut(union(...ms), overlap);
+      draw(g, tint(overlap, C.bg));
+    }
     snap('step-thr-2', out);
     // the cuts: hairlines in the ground colour along the grid lines inside the stone (they open into gaps in motion)
     g.fillStyle = C.bg;
     if (u < 0.002) { [1, 2].forEach((k) => g.fillRect(box.x + k * box.w / 3 - 0.75, box.y, 1.5, box.h)); g.fillRect(box.x, box.y + box.h / 2 - 0.75, box.w, 1.5); }
     snap('shape-cuts', out);
-    { const q = lots[SOLD], p = pose(t, q, SOLD), r = q.rect, sz = 16 * dotS(t), cx = r.x + r.w / 2 + p.ox, cy = r.y + r.h / 2 + p.oy;
+    { const q = lots[SOLD], p = poses[SOLD], r = q.rect, sz = 16 * dotS(t), cx = r.x + r.w / 2 + p.ox, cy = r.y + r.h / 2 + p.oy;
       const dx = (r.x + r.w - 24 - (r.x + r.w / 2)) * p.s, dy = (r.y + 24 - (r.y + r.h / 2)) * p.s;   // the dot's centre on the lot's top-right, 24 in
       g.fillStyle = C.hl; g.fillRect(cx + dx - sz / 2, cy + dy - sz / 2, sz, sz); }
     snap('place-dot', out);
-    draw(g, tint(small, C.text));
+    if (lotsM) { draw(g, tint(cut(small, lotsM), C.text)); draw(g, tint(inter(small, lotsM), C.bg)); } else draw(g, tint(small, C.text));
     snap('text-small', out);
-    const su = splitU(t), head = canvas(), R = [lineAt(head, 0, -ROW * 0.3 * su), lineAt(head, 1, 0)];   // the first line lifts off the second, a cut opening
+    const head = canvas(), R = [lineAt(head, 0, 0), lineAt(head, 1, 0)];   // the headline holds still (Ben, 5 Dec: the type doesn't need to move)
+    const headOn = lotsM ? inter(head, lotsM) : null, headOff = lotsM ? cut(head, lotsM) : head;   // over a lot it flips to the paper
     snapLines(tint(head, C.type), R);
     const pr = (gg, kk) => {
       printAll(gg, C, { seed: 642, wear: 0.3 * kk, spread: 0.4 * kk });
-      printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 66 });
+      printHead(gg, headOff, C.type, C.finish, { bg: C.bg, seed: 66 });
+      if (headOn) printHead(gg, headOn, C.bg, C.finish, { bg: C.field, seed: 67 });
     };
     inkTrials(out, pr);
     pr(g, 1);

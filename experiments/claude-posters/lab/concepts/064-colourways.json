@@ -60,9 +60,9 @@
    "thr2": 0.55,
    "rockMid": "#35B645",
    "align": "L",
-   "baseGrid": true,
    "gap": 5,
-   "minGap": 3
+   "minGap": 3,
+   "baseMargin": true
   },
   "b": {
    "finish": "foil-colour",
@@ -83,9 +83,9 @@
    "thr2": 0.55,
    "rockMid": "#35B645",
    "align": "L",
-   "baseGrid": true,
    "gap": 5,
-   "minGap": 3
+   "minGap": 3,
+   "baseMargin": true
   },
   "c": {
    "finish": "foil-colour",
@@ -106,9 +106,9 @@
    "thr2": 0.55,
    "rockMid": "#35B645",
    "align": "L",
-   "baseGrid": true,
    "gap": 5,
-   "minGap": 3
+   "minGap": 3,
+   "baseMargin": true
   }
  },
  "c3": {

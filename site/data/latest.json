@@ -306,7 +306,12 @@
         "creator": "Karolina Renkiewicz",
         "creatorUrl": "https://sketchfab.com/KarolinaRenkiewicz"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-05/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "pickaxe",
@@ -324,6 +329,11 @@
       "texture": {
         "title": "Metal Plate 02",
         "url": "https://polyhaven.com/a/metal_plate_02"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-05/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -342,6 +352,11 @@
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-05/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

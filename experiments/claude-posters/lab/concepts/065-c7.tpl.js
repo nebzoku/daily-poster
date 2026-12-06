@@ -43,6 +43,12 @@ window.POSTER = async () => {
     C._place = { x: (W - W * f) / 2, y: y0, w: W * f, h: dh * f };
     g.fillStyle = `rgb(${gk.join(',')})`; g.fillRect(0, 0, W, H);
     g.drawImage(sc, C._place.x, C._place.y, C._place.w, C._place.h);
+  } else if (C.bottomScale) {
+    // 065 7A (Ben, 6 Dec): the drawing scaled up a touch and anchored to the bottom edge, so the goat stands higher and
+    // its head and horns rise into the last line of the headline
+    const sw = sc.naturalWidth || sc.width, sh = sc.naturalHeight || sc.height, s3 = Math.max(W / sw, H / sh) * C.bottomScale;
+    C._place = { x: (W - sw * s3) / 2, y: H - sh * s3, w: sw * s3, h: sh * s3 };
+    g.drawImage(sc, C._place.x, C._place.y, C._place.w, C._place.h);
   } else cover(g, sc, { x: 0, y: 0, w: W, h: H });
   // colourways: snap every pixel to the day's colours, then swap palette roles (C.remap: {from: to}, with each colour's
   // tints and shades following it), so B and C are the same drawing in a different arrangement of the palette
@@ -148,6 +154,15 @@ window.POSTER = async () => {
     const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)) + smallH, dy = Math.round((band[0] + band[1]) / 2 - (y0 + y1) / 2);
     const moved = canvas(); offset(moved.g, head, 0, dy); head = moved; R = R.map((r) => ({ ...r, y: r.y + dy }));
   }
+  if (C.goatMask) {
+    // 065 7A (Ben, 6 Dec): the goat cut out and set in front of CASHMERE?, its head and horns over the word for depth. The
+    // mask was traced from the scamp (everything inside the goat's ink outline, the sky flooded to the outline with the
+    // pen-lift gaps closed: concepts/065-c7-goat-mask.png); the letters are simply not printed where the goat stands, and
+    // this happens before the calming and legibility steps, so nothing round the hidden letters touches the goat
+    const gmI = await img(C.goatMask), gmC = canvas(); gmC.g.drawImage(gmI, C._place.x, C._place.y, C._place.w, C._place.h);
+    const gm = alphaThr(blurred(lumMask(gmC, 0.5), 1.5), 0.3);
+    head = cut(head, gm); C._gm = gm;
+  }
   // each headline block's band: the scamp's most common colour there, made flat
   const d = g.getImageData(0, 0, W * K, H * K).data, hexes = C.cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
   const nearest = (r, gg, b) => { let bi = 0, bd = 1e9; hexes.forEach((c, i) => { const dd = (r - c[0]) ** 2 + (gg - c[1]) ** 2 + (b - c[2]) ** 2; if (dd < bd) { bd = dd; bi = i; } }); return bi; };
@@ -228,6 +243,12 @@ window.POSTER = async () => {
     const sub2 = balance(C.subline, { ...t, minW: COL * 1.4, maxW: Math.max(COL * 1.6, colW - COL * 2 - 8), lines: [C.furniture.length, C.furniture.length], strict: true });
     block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
     block(sm.g, sub2.lines, x0 + COL * 2, fb, { ...t, align: al, anchor: 'top' });
+  } else if (C.smallBeside) {
+    // 065 7A: beside the short first line (HAVE), first caps on the top margin, in the clear sky to its right: furniture
+    // from column C.smallBeside[0], the subline from column C.smallBeside[1], ranged left
+    const sb = balance(C.subline, { ...t, minW: COL * 1.4, maxW: COL * 2 - 16, lines: [C.furniture.length, C.furniture.length], strict: true });
+    block(sm.g, C.furniture, M + COL * C.smallBeside[0], M, { ...t, anchor: 'top' });
+    block(sm.g, sb.lines, M + COL * C.smallBeside[1], M, { ...t, anchor: 'top' });
   } else {
     block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
     block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });
@@ -288,7 +309,9 @@ window.POSTER = async () => {
   const foil = /^(foil|varnish)/.test(C.finish);
   inkTrials(out, (gg, k) => { printAll(gg, { ...C, bg: bands[0].col }, { seed: 7001, wear: 0.14 * k, spread: Math.min(0.85, 0.45 * k), bg: bands[0].col }); printHead(gg, head, typeCol, C.finish, foil ? { bg: band0, seed: 7002, light: 0.3 + 0.25 * k } : { bg: band0, seed: 7002, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) }); });
   printAll(g, { ...C, bg: bands[0].col }, { seed: 7001, wear: 0.14, spread: 0.45, bg: bands[0].col });
+  const beforeHead = C._gm ? (() => { const c = canvas(); draw(c.g, out); return c; })() : null;
   printHead(g, head, typeCol, C.finish, { bg: band0, seed: 7002, wear: HS.ink.wear, spread: HS.ink.spread });
+  if (C._gm) draw(g, inter(beforeHead, C._gm));   // the goat back on top, so no ink speck from the cut letters lands on it
   snap('printed', out);
   stock(g, C.stock, 7003);
   snap('final', out);

@@ -717,14 +717,16 @@
    "text_font": "Epilogue",
    "caps": true,
    "lines": [
-    "HAVE YOU",
-    "ANY CASHMERE?"
+    "HAVE",
+    "YOU ANY",
+    "CASHMERE?"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 3,
    "layout": "block",
    "cols": [
     "#B5E643",
@@ -766,7 +768,13 @@
    "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
    "finish": "machine-riso",
    "stock": "smooth",
-   "remap": {}
+   "remap": {},
+   "bottomScale": 1.12,
+   "goatMask": "concepts/065-c7-goat-mask.png",
+   "smallBeside": [
+    4,
+    6
+   ]
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-01.png",
@@ -775,14 +783,16 @@
    "text_font": "Epilogue",
    "caps": true,
    "lines": [
-    "HAVE YOU",
-    "ANY CASHMERE?"
+    "HAVE",
+    "YOU ANY",
+    "CASHMERE?"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 3,
    "layout": "block",
    "cols": [
     "#B5E643",
@@ -835,7 +845,13 @@
     "#61655A": "#9FCA3A",
     "#ACAEA9": "#CFEE9D",
     "#D5D6D3": "#E5F5CF"
-   }
+   },
+   "bottomScale": 1.12,
+   "goatMask": "concepts/065-c7-goat-mask.png",
+   "smallBeside": [
+    4,
+    6
+   ]
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-01.png",
@@ -844,14 +860,16 @@
    "text_font": "Epilogue",
    "caps": true,
    "lines": [
-    "HAVE YOU",
-    "ANY CASHMERE?"
+    "HAVE",
+    "YOU ANY",
+    "CASHMERE?"
    ],
    "sides": [
-    "C",
-    "C"
+    "L",
+    "L",
+    "L"
    ],
-   "split": 2,
+   "split": 3,
    "layout": "block",
    "cols": [
     "#B5E643",
@@ -904,7 +922,13 @@
     "#C1D0AA": "#9FCA3A",
     "#E7F2D6": "#CFEE9D",
     "#F1F8E9": "#E5F5CF"
-   }
+   },
+   "bottomScale": 1.12,
+   "goatMask": "concepts/065-c7-goat-mask.png",
+   "smallBeside": [
+    4,
+    6
+   ]
   }
  }
 }

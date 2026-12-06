@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 63 (6 Dec 2026): the subject in front of the headline, for depth
+- **Let the subject stand in front of the type** (Ben on 065 7A: "the goat needs to be cut out and isolated over the
+  word, so its horns and head are poking over the top of the word; this should add some depth"). Set the headline
+  larger, move the drawing so the subject's head rises into the last line, cut the subject out and leave the letters
+  unprinted where it stands. The word must still read (the hidden letters are the ones the eye fills in: the middle of a
+  long word, never its first or last letters). Do the cut before any calming or legibility pass round the letters, so no
+  ghost of the hidden letters is left on the subject. Trace the cut-out from the drawing's own ink outline (flood the
+  sky up to the outline with the pen-lift gaps closed), never a soft or colour-based guess. Check it at full size (the
+  K=1 preview shows a false ring round the cut).
+
 ### Round 62 (6 Dec 2026): judge spacing from a distance; one leading for a stack
 - **A word that reads looser gets tightened on its own; the rest stay as they were** (Ben on 065 5A: Angus looked less
   tight than Soft / gold / from). Sprat's A, n and g end in hairline serifs: they meet at the pixel level while the stems

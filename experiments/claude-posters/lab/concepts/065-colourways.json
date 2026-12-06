@@ -310,7 +310,12 @@
      }
     }
    },
-   "evenLead": true
+   "pairs": true,
+   "size": 176,
+   "step": 0.5,
+   "pairRow": 3.5,
+   "smallBL": true,
+   "subCol": 1.5
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
@@ -397,7 +402,12 @@
      }
     }
    },
-   "evenLead": true
+   "pairs": true,
+   "size": 176,
+   "step": 0.5,
+   "pairRow": 3.5,
+   "smallBL": true,
+   "subCol": 1.5
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
@@ -484,7 +494,12 @@
      }
     }
    },
-   "evenLead": true
+   "pairs": true,
+   "size": 176,
+   "step": 0.5,
+   "pairRow": 3.5,
+   "smallBL": true,
+   "subCol": 1.5
   }
  },
  "c6": {

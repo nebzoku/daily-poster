@@ -41,6 +41,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **One leading for a stacked headline** (Ben, same poster: the gap between gold and from looked bigger than the rest).
   Interlocking each pair separately (`pinInterlock`) gives every gap its own pitch. Set every baseline the same pitch
   apart, the largest any pair needs not to touch (`C.evenLead` in the illustrated template). Check it on every stack.
+- **Or split the stack into phrases** (Ben's fix for 065 5A, chosen over the even stack): two stepped pairs read as the
+  phrases people should hear (Soft gold / from Angus), the second pair placed where the plain field is widest, the
+  second word of each pair stepped in (half a column fitted there), larger type, tight leading inside each pair and the
+  big break between the phrases; the small type in a clean corner (`C.pairs`, `C.step`, `C.pairRow`, `C.smallBL`). Measure
+  the plain field's width row by row before choosing the size and step.
 
 ### Round 61 (5 Dec 2026): no carousel on a moving day
 - **On moving days (style day 3) the moving poster is the day's only grid post** (Ben, 5 Dec: "we don't usually do a

@@ -302,6 +302,11 @@
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-06/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -320,6 +325,11 @@
       "texture": {
         "title": "Crepe Satin",
         "url": "https://polyhaven.com/a/crepe_satin"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-06/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -338,6 +348,11 @@
       "texture": {
         "title": "Worn Corrugated Iron",
         "url": "https://polyhaven.com/a/worn_corrugated_iron"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-06/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

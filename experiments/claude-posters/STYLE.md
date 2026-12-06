@@ -34,10 +34,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   word, so its horns and head are poking over the top of the word; this should add some depth"). Set the headline
   larger, move the drawing so the subject's head rises into the last line, cut the subject out and leave the letters
   unprinted where it stands. The word must still read (the hidden letters are the ones the eye fills in: the middle of a
-  long word, never its first or last letters). Do the cut before any calming or legibility pass round the letters, so no
+  long word, never its first or last letters), and keep at least the top half of every covered letter showing (Ben, 065
+  7A: the first cut hid most of the E). Do the cut before any calming or legibility pass round the letters, so no
   ghost of the hidden letters is left on the subject. Trace the cut-out from the drawing's own ink outline (flood the
   sky up to the outline with the pen-lift gaps closed), never a soft or colour-based guess. Check it at full size (the
   K=1 preview shows a false ring round the cut).
+- **Straight stems facing each other need more room than the setter gives** (065 7A: H–M and M–E in Epilogue Black at
+  2.6 px ran together in machine-riso). Open stem-to-stem pairs and tighten the rest so the line keeps its measure.
 
 ### Round 62 (6 Dec 2026): judge spacing from a distance; one leading for a stack
 - **A word that reads looser gets tightened on its own; the rest stay as they were** (Ben on 065 5A: Angus looked less

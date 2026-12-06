@@ -47,7 +47,7 @@ window.POSTER = async () => {
     // 065 7A (Ben, 6 Dec): the drawing scaled up a touch and anchored to the bottom edge, so the goat stands higher and
     // its head and horns rise into the last line of the headline
     const sw = sc.naturalWidth || sc.width, sh = sc.naturalHeight || sc.height, s3 = Math.max(W / sw, H / sh) * C.bottomScale;
-    C._place = { x: (W - sw * s3) / 2, y: H - sh * s3, w: sw * s3, h: sh * s3 };
+    C._place = { x: (W - sw * s3) / 2, y: H - sh * s3 + (C.placeDy || 0), w: sw * s3, h: sh * s3 };
     g.drawImage(sc, C._place.x, C._place.y, C._place.w, C._place.h);
   } else cover(g, sc, { x: 0, y: 0, w: W, h: H });
   // colourways: snap every pixel to the day's colours, then swap palette roles (C.remap: {from: to}, with each colour's
@@ -141,6 +141,13 @@ window.POSTER = async () => {
   if (band) {   // shrink the headline until it and its small type fit the band with 32 px clear above and below
     const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
     let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - 112; i++) { mw *= 0.88; HS = hsFor(mw); }
+  }
+  if (C.perWord) {
+    // Ben, 6 Dec (7A): CASHMERE?'s straight stems ran together in the print (H–M, M–E, R–E): its own spacing, the stem
+    // pairs opened a touch and the rest tightened to keep the line edge to edge; checked at 1:1
+    const o2 = { ...HS.o, size: HS.size };
+    HS = { ...HS, lines: HS.lines.map((t, i) => { const w = C.perWord[C.lines[i]]; return w ? setOptical(C.lines[i], { ...o2, gap: w.gap, minGap: w.minGap, kern: w.kern || {} }) : t; }) };
+    HS.lines.forEach((t) => console.log(t.text, Math.round(t.box.w), '|', pairGaps(t)));
   }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);

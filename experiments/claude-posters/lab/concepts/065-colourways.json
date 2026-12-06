@@ -1,0 +1,191 @@
+{
+ "c1": {
+  "a": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#473CED",
+   "t1": 0.56,
+   "t2": 0.68,
+   "crop": [
+    0.22,
+    0.16,
+    0.594,
+    0.84
+   ],
+   "fade": [
+    1150,
+    1340
+   ],
+   "bg": "#192400",
+   "shade": "#84A92F",
+   "goat": "#B5E643",
+   "type": "#DBECC1",
+   "cross": "#192400",
+   "text": "#DBECC1"
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#473CED",
+   "t1": 0.56,
+   "t2": 0.68,
+   "crop": [
+    0.22,
+    0.16,
+    0.594,
+    0.84
+   ],
+   "fade": [
+    1150,
+    1340
+   ],
+   "bg": "#B5E643",
+   "shade": "#50534A",
+   "goat": "#192400",
+   "type": "#192400",
+   "cross": "#B5E643",
+   "text": "#192400"
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#473CED",
+   "t1": 0.56,
+   "t2": 0.68,
+   "crop": [
+    0.22,
+    0.16,
+    0.594,
+    0.84
+   ],
+   "fade": [
+    1150,
+    1340
+   ],
+   "bg": "#6F7467",
+   "shade": "#ACAEA9",
+   "goat": "#F1F8E9",
+   "type": "#DBECC1",
+   "cross": "#192400",
+   "text": "#FFFFFF"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#473CED",
+   "tMid": 0.36,
+   "tInk": 0.58,
+   "flankX": 820,
+   "fleece": [
+    1050,
+    1640
+   ],
+   "weight": 700,
+   "bg": "#F1F8E9",
+   "field": "#B5E643",
+   "mid": "#84A92F",
+   "ink": "#192400",
+   "type": "#192400",
+   "text": "#192400"
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#473CED",
+   "tMid": 0.36,
+   "tInk": 0.58,
+   "flankX": 820,
+   "fleece": [
+    1050,
+    1640
+   ],
+   "weight": 700,
+   "bg": "#DBECC1",
+   "field": "#192400",
+   "mid": "#6F7467",
+   "ink": "#B5E643",
+   "type": "#192400",
+   "text": "#192400"
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#473CED",
+   "tMid": 0.36,
+   "tInk": 0.58,
+   "flankX": 820,
+   "fleece": [
+    1050,
+    1640
+   ],
+   "weight": 700,
+   "bg": "#6F7467",
+   "field": "#B5E643",
+   "mid": "#84A92F",
+   "ink": "#192400",
+   "type": "#DBECC1",
+   "text": "#FFFFFF"
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "bleed",
+   "stock": "newsprint",
+   "hl": "#473CED",
+   "horn": [
+    0.9,
+    1.0,
+    0.13
+   ],
+   "bg": "#192400",
+   "type": "#DBECC1",
+   "text": "#DBECC1",
+   "tones": [
+    "#50534A",
+    "#84A92F",
+    "#B5E643",
+    "#DBECC1"
+   ]
+  },
+  "b": {
+   "finish": "bleed",
+   "stock": "newsprint",
+   "hl": "#473CED",
+   "horn": [
+    0.9,
+    1.0,
+    0.13
+   ],
+   "bg": "#DBECC1",
+   "type": "#192400",
+   "text": "#192400",
+   "tones": [
+    "#192400",
+    "#6F7467",
+    "#84A92F",
+    "#B5E643"
+   ]
+  },
+  "c": {
+   "finish": "bleed",
+   "stock": "newsprint",
+   "hl": "#473CED",
+   "horn": [
+    0.9,
+    1.0,
+    0.13
+   ],
+   "bg": "#B5E643",
+   "type": "#192400",
+   "text": "#192400",
+   "tones": [
+    "#192400",
+    "#50534A",
+    "#6F7467",
+    "#F1F8E9"
+   ]
+  }
+ }
+}

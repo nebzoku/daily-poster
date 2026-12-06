@@ -302,7 +302,9 @@ def place_step(n, state):
     hold(0.15, cam, rgb(n), lambda t: [('box', *pb, True)])
     return rgb(n)
 def step_group(names, state):
-    pbx = diffbox(state, rgb(names[-1])); bw, bh = pbx[2] - pbx[0], pbx[3] - pbx[1]
+    pbx = diffbox(state, rgb(names[-1]))
+    if pbx is None: return rgb(names[-1])   # a step that changed nothing (e.g. no shadow needed behind small type on a clean ground): skip it
+    bw, bh = pbx[2] - pbx[0], pbx[3] - pbx[1]
     z = max(1.0, min(1.7, SW * 0.9 / bw, SH * 0.7 / bh))
     zc = ((pbx[0] + pbx[2]) / 2 + rng.uniform(-0.15, 0.15) * bw, (pbx[1] + pbx[3]) / 2 + rng.uniform(-0.15, 0.15) * bh)
     ZOOM = (zc[0], zc[1], z)

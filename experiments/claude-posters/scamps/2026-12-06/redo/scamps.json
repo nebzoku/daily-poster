@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-06",
+  "style": "a",
+  "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Indigo",
+    "hex": "#473CED",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Have You Any Cashmere?",
+      "angle": "very low worm's-eye looking up at a goat on a stone wall",
+      "headlineZone": "top",
+      "highlightElement": "a small ear tag on the goat's ear",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with tiny pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Very low worm's-eye camera looking up at a long-haired cashmere goat standing proudly on a drystone wall on an Angus hillside, its shaggy pale coat (#DBECC1 with shadow shapes in #6F7467) hanging in drawn locks, curved horns in #6F7467, dark hooves. Thin hatched blades of grass sprout along the wall top, stone courses drawn as thin lines. Behind it rolling hills in #B5E643 and #192400 with stepped bands of sky in tints of #DBECC1 and white. Two more goats peek over the wall at the right, smaller. The top 30% of the picture is plain flat #DBECC1 ground with no detail, no clouds, no lines, kept clear for the headline. The subject fills the lower 70% and bleeds off the bottom. No people, no text, no letters, no logos. The ear tag is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Adult goat on the wall (animal, no people in image): 0 arms, 4 legs, 0 hands, 4 feet"
+        ],
+        "people": [
+          {
+            "who": "Adult goat on the wall (animal, no people in image)",
+            "arms": 0,
+            "legs": 4,
+            "hands": 0,
+            "feet": 4,
+            "handBoxes": [],
+            "feetBox": [
+              0.23,
+              0.6,
+              0.65,
+              0.71
+            ]
+          },
+          {
+            "who": "Kid goat peeking over the wall (head only)",
+            "arms": 0,
+            "legs": 0,
+            "hands": 0,
+            "feet": 0,
+            "handBoxes": [],
+            "feetBox": []
+          },
+          {
+            "who": "Second kid goat peeking over the wall (head only)",
+            "arms": 0,
+            "legs": 0,
+            "hands": 0,
+            "feet": 0,
+            "handBoxes": [],
+            "feetBox": []
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Soft Gold From Angus",
+      "angle": "very high looking down on a farm paddock",
+      "headlineZone": "column-left",
+      "highlightElement": "a small knitted hat on the farmer's head",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, hard-edged shadows, thin-line hatching, risograph print feel with paper grain. Very high bird's-eye view looking down on a stone-walled paddock in Angus, Scotland, drawn with strong perspective. The left 45% of the picture, top to bottom, is plain flat #B5E643 ground with no detail, kept for the headline. The subject fills the right side and bleeds off the right edge: a herd of about eight shaggy cashmere goats in #DBECC1 and #6F7467 clustered on short hatched grass in #B5E643 and #192400 tints, long shadows cast to one side. In the middle a middle-aged Scottish farmer, skin #DBECC1 pale tint, seen from above in three-quarter profile, heavy brow, grey moustache, absorbed in combing a goat with a wooden comb, five-fingered hands correctly drawn with full thumbs. Dressed in a long funnel-collar checked wool overcoat in #6F7467 tones closed at the chest, light cropped straight jeans, suede hiking boots, washed dad cap pulled low. Her hat is not used; the farmer's cap is the accent. Stone wall and a wooden gate in the lower right. No text, no logos. The cap is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "older man in blue cap and plaid coat, combing a goat, hand 1: The thumb looks to be on the wrong side. For a right hand seen from the back with the fingers pointing down, it should be on the viewer's left, but the thumb-like digit is on the right.; The fingers on the left are crowded and fused. I can't count four distinct fingers one by one, and the ink lines don't separate them clearly.; The digit on the right is thin and stubby, and it joins the hand at an odd angle. It could be read as a forked or extra finger instead of a believable thumb.; The grip on the comb doesn't make anatomical sense, because it isn't clear which digits wrap around the handle and which sit behind it.; The wrist and the cuff are fine.",
+          "older man in blue cap and plaid coat, combing a goat, feet: The two boots point the same way and look like the same foot, not a mirrored pair. The rear boot on the man's right leg has its laces and inside toward picture-left, away from the other leg. Its fuller outer curve faces the other foot. Swap: draw the right shoe on the right leg."
+        ],
+        "people": [
+          {
+            "who": "older man in blue cap and plaid coat, combing a goat",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.54,
+                0.51,
+                0.64,
+                0.59
+              ],
+              [
+                0.62,
+                0.54,
+                0.73,
+                0.61
+              ]
+            ],
+            "feetBox": [
+              0.68,
+              0.63,
+              0.84,
+              0.75
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older man in blue cap and plaid coat, combing a goat",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older man in the blue cap and plaid coat. He faces us and bends over the goat. Tracing the sleeve up and back to his shoulder on the viewer's left puts it at his right shoulder, so this is his RIGHT arm. In the close-up we see the back of the hand, with the knuckles at the top and the fingers curled down around the comb handle. For a right hand seen from the back with the fingers pointing down, the thumb should be on the viewer's LEFT.",
+            "fingers": [
+              "Finger with a visible nail at the bottom centre-left, probably the index finger, curled around the comb handle",
+              "One or two more fingers bunched to its left, separated only by a few ink lines, so the middle and ring fingers are hard to tell apart",
+              "Little finger: not clearly visible. The round brown end at the far left looks like the comb handle tip, not a finger.",
+              "A narrow digit on the right going down behind the comb handle. It looks like the thumb, but it is on the viewer's right, the wrong side."
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb looks to be on the wrong side. For a right hand seen from the back with the fingers pointing down, it should be on the viewer's left, but the thumb-like digit is on the right.",
+              "The fingers on the left are crowded and fused. I can't count four distinct fingers one by one, and the ink lines don't separate them clearly.",
+              "The digit on the right is thin and stubby, and it joins the hand at an odd angle. It could be read as a forked or extra finger instead of a believable thumb.",
+              "The grip on the comb doesn't make anatomical sense, because it isn't clear which digits wrap around the handle and which sit behind it.",
+              "The wrist and the cuff are fine."
+            ]
+          },
+          {
+            "who": "older man in blue cap and plaid coat, combing a goat",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the older man in the blue cap. His arm runs from the shoulder on the viewer's right, through the plaid sleeve, to the wrist at the goat's back. His body is turned towards the viewer's left, so this is his LEFT arm. The other hand, holding the comb on the viewer's left, is his right. The back of the left hand faces us, with the fingers pointing down and to the left. The thumb is on the upper-left (viewer's left) side, which is correct for a left hand seen from the back with the fingers pointing down.",
+            "fingers": [
+              "thumb (upper left, lying flat on the goat's fur, with a visible tip)",
+              "index finger (long, tip at lower left)",
+              "middle finger",
+              "ring finger",
+              "little finger (short, partly tucked at the lower edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older man in blue cap and plaid coat, combing a goat",
+            "part": "feet",
+            "legs": "The man faces the viewer. The leg on the picture-left is his RIGHT leg, and its inner side faces picture-right. The leg on the picture-right is his LEFT leg, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right leg (picture-left, rear)",
+                "insideSide": "left",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "left leg (picture-right, front)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two boots point the same way and look like the same foot, not a mirrored pair. The rear boot on the man's right leg has its laces and inside toward picture-left, away from the other leg. Its fuller outer curve faces the other foot. Swap: draw the right shoe on the right leg."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Softest Comeback",
+      "angle": "one-point interior of a wool mill",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a single spool of yarn on the spinning frame",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, hard-edged pools of window light, floorboard and brick-course line texture, risograph print feel with paper grain. One-point perspective interior of a small Scottish textile mill, long central aisle receding to a tall window flooded with stepped bands of #FFFFFF and #DBECC1 light. Spinning frames and wooden carding machines line both sides in #6F7467 and #192400, floor of planks in #B5E643 tints with long light shapes. Hanks of pale cashmere fibre hang from rails. A young woman worker, skin #6F7467 mid shade, seen small from behind and in profile far down the aisle, hair in a high topknot, round glasses, absorbed in feeding fibre; she wears a bright cropped cable-knit in #B5E643 with balloon sleeves over a long striped oversized shirt with hem out, high-rise wide pleated dark trousers over chunky lug-sole loafers. Hands correct with five fingers. The top 22% and bottom 22% of the picture are plain flat #192400 ground with no detail, for headlines; the scene occupies the middle band only. No text, no logos. The spool of yarn is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman worker in lime cable-knit sweater and striped apron at the machine, hand 1: The hand is a smooth blob with no separate fingers drawn. Only one finger-like tip shows at the top.; The thumb can't be told apart from the fingers. The place where the fibre is gripped is unclear, so the thumb side can't be confirmed.; The fingers look fused into one mass, and the count can't be checked as five.; The grip on the fibre strands doesn't match any clear finger or thumb position."
+        ],
+        "people": [
+          {
+            "who": "Woman worker in lime cable-knit sweater and striped apron at the machine",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.2,
+                0.46,
+                0.29,
+                0.52
+              ],
+              [
+                0.2,
+                0.51,
+                0.28,
+                0.56
+              ]
+            ],
+            "feetBox": [
+              0.28,
+              0.58,
+              0.44,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman worker in lime cable-knit sweater and striped apron at the machine",
+            "part": "hand 1",
+            "arm": "The boxed hand is the woman worker's RIGHT arm. She faces left, so we see her left side. The boxed upper arm is the far one, with its sleeve behind the near left sleeve. The back of the hand is towards us, with the fingers pointing left. The thumb should be on the lower edge, towards her body.",
+            "fingers": [
+              "One pointed oval fingertip at the top left, probably the index finger",
+              "A pinch point at the lower left where the fibre is held, which could be the thumb or a finger",
+              "No distinct middle, ring or little finger",
+              "The rest of the hand is a single mitten-like blob"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a smooth blob with no separate fingers drawn. Only one finger-like tip shows at the top.",
+              "The thumb can't be told apart from the fingers. The place where the fibre is gripped is unclear, so the thumb side can't be confirmed.",
+              "The fingers look fused into one mass, and the count can't be checked as five.",
+              "The grip on the fibre strands doesn't match any clear finger or thumb position."
+            ]
+          },
+          {
+            "who": "Woman worker in lime cable-knit sweater and striped apron at the machine",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the woman worker in the lime cable-knit sweater. She faces left in profile, so we see her left side, and this is her LEFT arm. It runs from her near shoulder, through the lime sleeve and ribbed cuff, to the hand. We see the back of the hand, held roughly edge-on with the fingers pointing left. The thumb is on top, the upper side of the hand.",
+            "fingers": [
+              "thumb: on top, the upper edge, pointing left toward the strand",
+              "index: curled below the thumb, the first rounded bump",
+              "middle: curled, the second bump",
+              "ring: curled, the third bump",
+              "little: curled at the bottom, the smallest bump"
+            ],
+            "pass": true,
+            "problems": [
+              "The hand is simplified and slightly mitten-like, with the fingers only suggested by a few curved lines. I count five digits at most, with no extra or forked fingers.",
+              "The thumb sits on the upper side. That is plausible for a left hand seen from the back, held edge-on.",
+              "The wrist joins the ribbed cuff cleanly and doesn't look broken."
+            ]
+          },
+          {
+            "who": "Woman worker in lime cable-knit sweater and striped apron at the machine",
+            "part": "feet",
+            "legs": "The person faces left, so the near leg (large, left of picture) is their LEFT leg and the far leg (partly hidden, right of picture) is their RIGHT leg. The legs are seen side-on and overlap, so the inner sides face each other along the line of sight, into the picture.",
+            "feet": [
+              {
+                "leg": "left (near leg)",
+                "insideSide": "Seen in profile from the outside. The toe points left and the heel points right. The inside is the side away from the viewer, toward the other leg. The outside of the left foot is the side we see.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far leg)",
+                "insideSide": "Mostly hidden behind the near foot. Only the heel and sole at the right show. It is in the same direction as the near foot, with the toe to the left. Its inside is the side toward the viewer and the other leg.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Have You Any Cashmere?",
+      "angle": "fish-eye at the edges, lone goat in a big open field",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small ribbon scarf tied round the goat kid's neck",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped sky bands, thin hatched grass blades, risograph print feel with paper grain. Slight fish-eye perspective, a central column 40% wide running top to bottom holds the subject: a tall wooden fence post and gate in the foreground curving slightly, a goat kid and its shaggy mother goat (coats #DBECC1 with #6F7467 shadow shapes) standing on a hatched grassy rise in #B5E643 and #192400 tints, a distant Angus farmhouse and hills curving behind, sky in stepped bands of #DBECC1 and white. A young farmhand with skin #192400-tinted deep brown shade, seen small in profile at the gate, wears a fuzzy oversized crewneck with a pale collar, a knit knotted over the shoulders, extra-wide pleated dark trousers, thin belt with gold buckle, rectangular sunglasses, five-fingered hands correctly drawn. The left 30% and right 30% strips of the picture are plain flat #DBECC1 ground the whole height with no detail, no lines. No text, no logos. The scarf on the kid is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Young person in glasses leaning on fence",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.59,
+                0.68,
+                0.67,
+                0.735
+              ],
+              [
+                0.39,
+                0.79,
+                0.46,
+                0.86
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Young person in glasses leaning on fence",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the young person in glasses. Their arm runs from the shoulder on the viewer's right, across the white sleeve, to the fence rail. The person's torso faces us, so this is their LEFT arm. We see the back of the hand, with the fingers hanging down and to the right over the rail. The thumb is on the viewer's left, on the lower side nearest the body.",
+            "fingers": [
+              "thumb (on the viewer's left, pointing down and towards the body, with a nail visible)",
+              "index finger (nail visible, next to the thumb gap)",
+              "middle finger (longest, nail visible)",
+              "ring finger (nail visible)",
+              "little finger (thin, on the far right, tip against the fence post)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Young person in glasses leaning on fence",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the young person in glasses leaning on the fence. Its arm runs up from the cuff to the shoulder on the viewer's left. That is the person's RIGHT arm, because the torso faces us. The arm hangs straight down at their side. We see the BACK of the hand, and the thumb is on the viewer's right, towards the body's front and midline.",
+            "fingers": [
+              "thumb (viewer's right side, short with a nail, angled out from the palm)",
+              "index finger (next to the thumb, shorter, with a nail at the bottom right)",
+              "middle finger (longest, in the centre of the bottom edge)",
+              "ring finger (left of the middle finger, with a nail)",
+              "little finger (smallest, far left, partly tucked, with a nail)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

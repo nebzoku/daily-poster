@@ -149,7 +149,23 @@ window.POSTER = async () => {
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
   else if (LAY.startsWith('column')) {
     // one word per line, ranged LEFT in the panel (a right-hand panel: flush with its left edge), from the top margin
-    if (C.evenLead) {
+    if (C.pairs) {
+      // Ben, 6 Dec (5A, try different type options): the headline as two stepped pairs at a larger size, read as two
+      // phrases, "Soft / gold" on the top margin and "from / Angus" halfway down where the plain field is wider; the
+      // second word of each pair steps C.step columns in. One size, one leading inside both pairs (the largest pitch
+      // any of the pairs needs), a wider gap between the phrases.
+      const o3 = { ...HS.o, size: C.size, gap: C.gap ?? 10, minGap: C.minGap ?? 8 };
+      const L = C.lines.map((wd) => { const w = (C.perWord || {})[wd]; return w ? setOptical(wd, { ...o3, gap: w.gap, minGap: w.minGap, kern: w.kern || {} }) : setOptical(wd, o3); });
+      HS = { ...HS, lines: L, size: C.size };
+      const gp = 6, base = (t) => t.base - t.box.y;
+      const P = Math.max(interlockPitch(L[0], 'L', L[1], 'L', gp), interlockPitch(L[2], 'L', L[3], 'L', gp)) + (C.pairExtra || 0);
+      const xs = [M, M + COL * C.step, M, M + COL * C.step];
+      const b0 = M + base(L[0]), b2 = M + ROW * C.pairRow + base(L[2]);
+      const bs = [b0, b0 + P, b2, b2 + P];
+      R = L.map((t, i) => place(head, t, { left: xs[i], top: bs[i] - base(t) }));
+      L.forEach((t) => console.log(t.text, Math.round(t.box.w), '|', pairGaps(t)));
+      console.log('pitch', Math.round(P), 'R', JSON.stringify(R.map((r) => [Math.round(r.x), Math.round(r.y), Math.round(r.x + r.w), Math.round(r.y + r.h)])));
+    } else if (C.evenLead) {
       // Ben, 6 Dec (5A): one leading for the whole stack. Interlocking pair by pair made each gap different (gold / from
       // opened wider than the rest); now every baseline is the same pitch apart, the largest any pair needs not to touch
       const gp = C.caps ? 12 : 6, P = Math.max(...HS.lines.slice(1).map((t, i) => interlockPitch(HS.lines[i], 'L', t, 'L', gp)));
@@ -239,11 +255,18 @@ window.POSTER = async () => {
   } else if (LAY.startsWith('column')) {
     // under the column's block, ranged with it: furniture then the subline, one block, a gap of a half row between
     const x0 = LAY === 'column-left' ? M : W - M - colW, al = 'left';
+    if (C.smallBL) {
+      // Ben, 6 Dec: furniture and subline in the bottom-left corner, last baselines on the bottom margin
+      const sb = balance(C.subline, { ...t, minW: COL * 1.4, maxW: COL * 2 - 16, lines: [C.furniture.length, C.furniture.length], strict: true });
+      block(sm.g, C.furniture, M, H - M, { ...t, anchor: 'bottom' });
+      block(sm.g, sb.lines, M + COL * (C.subCol ?? 2), H - M, { ...t, anchor: "bottom" });
+    } else {
     // Round 31: the subline beside the furniture, the same number of lines, first caps on one line (stacked under it,
     // a wide column gave a two-line subline under four lines of furniture)
     const sub2 = balance(C.subline, { ...t, minW: COL * 1.4, maxW: Math.max(COL * 1.6, colW - COL * 2 - 8), lines: [C.furniture.length, C.furniture.length], strict: true });
     block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
     block(sm.g, sub2.lines, x0 + COL * 2, fb, { ...t, align: al, anchor: 'top' });
+    }
   } else {
     block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
     block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });

@@ -15,7 +15,7 @@ window.POSTER = async () => {
     // not over the figure. The drawing keeps its own flat ground: the sheet is filled with that ground colour, and the
     // drawing is anchored to the far edge (bleeding off it) and scaled down only as far as needed for its content to
     // clear the headline block and small type. No box and no band: it is all the scamp's ground.
-    const HS0 = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
+    const HS0 = inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.gap ?? (C.caps ? 14 : 20), minGap: 8, word: C.caps ? 0.26 : 0.22 }, W - 2 * M, { preset: 'riso', wear: 0.12, spread: 0.18 });
     const R0 = pinInterlock(canvas(), HS0.lines, C.sides, C.split, C.caps ? 12 : 6), top = C.split > 0;
     const edge = top ? Math.max(...R0.map((r) => r.y + r.h)) + 72 + 40 : Math.min(...R0.map((r) => r.y)) - 72 - 40;
     const sw = sc.naturalWidth || sc.width, sh = sc.naturalHeight || sc.height, t = document.createElement('canvas'); t.width = sw; t.height = sh;
@@ -121,7 +121,7 @@ window.POSTER = async () => {
     let best = [H * 0.36, H * 0.64], st = null; for (const [y, f] of [...flat, [H, false]]) { if (f && st == null) st = y; if (!f && st != null) { if (y - st > best[1] - best[0]) best = [st, y]; st = null; } }
     return best;
   })();
-  const hsFor = (mw) => inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.caps ? 14 : 20, minGap: 8, word: C.caps ? 0.26 : 0.22 }, mw, { preset: 'riso', wear: 0.12, spread: 0.18 });
+  const hsFor = (mw) => inkSafe(C.lines, { font: C.font, weight: C.weight, size: 200, gap: C.gap ?? (C.caps ? 14 : 20), minGap: 8, word: C.caps ? 0.26 : 0.22 }, mw, { preset: 'riso', wear: 0.12, spread: 0.18 });
   let HS = hsFor(LAY.startsWith('column') ? colW : LAY === 'stretch' ? Math.min(W - 2 * M, C.maxW || W - 2 * M) : W - 2 * M);
   const smallH = 28 + 16 * 0.9 * 3 + 12;   // the gap and the small type under the headline
   if (LAY.startsWith('column')) {   // the one-word stack fits in about 70% of the sheet's height, with its small type
@@ -199,7 +199,7 @@ window.POSTER = async () => {
     let y = H - 4; while (y > H / 2 && flatRow(y)) y -= 4;
     return H - y > ROW * 1.2 && Math.max(...R.map((r) => r.y + r.h)) < y - 24;
   })();
-  const subLines = balance(C.subline, { ...t, minW: COL * 1.8, maxW: COL * 4, lines: [C.furniture.length, C.furniture.length], strict: true }).lines;
+  const subLines = balance(C.subline, { ...t, minW: COL * 1.2, maxW: COL * 4, lines: [C.furniture.length, C.furniture.length], strict: true }).lines;
   if (LAY === 'stretch') {
     // in the gaps beside the short words (as on 060 4B): furniture beside a line on the left, the subline beside one on
     // the right, first cap on a row line, clear of every word by 24 px
@@ -219,9 +219,11 @@ window.POSTER = async () => {
   } else if (LAY.startsWith('column')) {
     // under the column's block, ranged with it: furniture then the subline, one block, a gap of a half row between
     const x0 = LAY === 'column-left' ? M : W - M - colW, al = 'left';
-    const sub2 = balance(C.subline, { ...t, minW: COL * 2, maxW: colW, lines: [3, 4] });
-    const r1 = block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
-    block(sm.g, sub2.lines, x0, r1.y + r1.h + 24, { ...t, align: al, anchor: 'top' });
+    // Round 31: the subline beside the furniture, the same number of lines, first caps on one line (stacked under it,
+    // a wide column gave a two-line subline under four lines of furniture)
+    const sub2 = balance(C.subline, { ...t, minW: COL * 1.4, maxW: Math.max(COL * 1.6, colW - COL * 2 - 8), lines: [C.furniture.length, C.furniture.length], strict: true });
+    block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
+    block(sm.g, sub2.lines, x0 + COL * 2, fb, { ...t, align: al, anchor: 'top' });
   } else {
     block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
     block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });

@@ -187,5 +187,670 @@
     "#F1F8E9"
    ]
   }
+ },
+ "c4": {
+  "a": {
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#473CED",
+   "cleanRow": 9,
+   "stagger": 0.37,
+   "feetRow": 7,
+   "bg": "#192400",
+   "ghost": "#50534A",
+   "field": "#B5E643",
+   "ink": "#192400",
+   "cleanCol": "#DBECC1",
+   "cleanIn": "#192400",
+   "text": "#DBECC1"
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#473CED",
+   "cleanRow": 9,
+   "stagger": 0.37,
+   "feetRow": 7,
+   "bg": "#DBECC1",
+   "ghost": "#C1D0AA",
+   "field": "#192400",
+   "ink": "#B5E643",
+   "cleanCol": "#192400",
+   "cleanIn": "#B5E643",
+   "text": "#192400"
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#473CED",
+   "cleanRow": 9,
+   "stagger": 0.37,
+   "feetRow": 7,
+   "bg": "#F1F8E9",
+   "ghost": "#DBECC1",
+   "field": "#B5E643",
+   "ink": "#192400",
+   "cleanCol": "#192400",
+   "cleanIn": "#192400",
+   "text": "#192400"
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
+   "font": "Sprat",
+   "weight": 400,
+   "text_font": "Epilogue",
+   "caps": false,
+   "lines": [
+    "Soft",
+    "gold",
+    "from",
+    "Angus"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {},
+   "gap": 10
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
+   "font": "Sprat",
+   "weight": 400,
+   "text_font": "Epilogue",
+   "caps": false,
+   "lines": [
+    "Soft",
+    "gold",
+    "from",
+    "Angus"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#B5E643": "#6F7467",
+    "#84A92F": "#50534A",
+    "#9FCA3A": "#61655A",
+    "#CFEE9D": "#ACAEA9",
+    "#E5F5CF": "#D5D6D3",
+    "#6F7467": "#B5E643",
+    "#50534A": "#84A92F",
+    "#61655A": "#9FCA3A",
+    "#ACAEA9": "#CFEE9D",
+    "#D5D6D3": "#E5F5CF"
+   },
+   "gap": 10
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
+   "font": "Sprat",
+   "weight": 400,
+   "text_font": "Epilogue",
+   "caps": false,
+   "lines": [
+    "Soft",
+    "gold",
+    "from",
+    "Angus"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "remap": {
+    "#B5E643": "#DBECC1",
+    "#84A92F": "#A1AD8D",
+    "#9FCA3A": "#C1D0AA",
+    "#CFEE9D": "#E7F2D6",
+    "#E5F5CF": "#F1F8E9",
+    "#DBECC1": "#B5E643",
+    "#A1AD8D": "#84A92F",
+    "#C1D0AA": "#9FCA3A",
+    "#E7F2D6": "#CFEE9D",
+    "#F1F8E9": "#E5F5CF"
+   },
+   "gap": 10
+  }
+ },
+ "c6": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-03.png",
+   "font": "Sprat",
+   "weight": 400,
+   "text_font": "Epilogue",
+   "caps": false,
+   "lines": [
+    "The softest",
+    "comeback"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "remap": {},
+   "gap": 10,
+   "panel": true,
+   "panelDy": 28
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-03.png",
+   "font": "Sprat",
+   "weight": 400,
+   "text_font": "Epilogue",
+   "caps": false,
+   "lines": [
+    "The softest",
+    "comeback"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "remap": {
+    "#B5E643": "#6F7467",
+    "#84A92F": "#50534A",
+    "#9FCA3A": "#61655A",
+    "#CFEE9D": "#ACAEA9",
+    "#E5F5CF": "#D5D6D3",
+    "#6F7467": "#B5E643",
+    "#50534A": "#84A92F",
+    "#61655A": "#9FCA3A",
+    "#ACAEA9": "#CFEE9D",
+    "#D5D6D3": "#E5F5CF"
+   },
+   "gap": 10,
+   "panel": true,
+   "panelDy": 28
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-03.png",
+   "font": "Sprat",
+   "weight": 400,
+   "text_font": "Epilogue",
+   "caps": false,
+   "lines": [
+    "The softest",
+    "comeback"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "remap": {
+    "#B5E643": "#DBECC1",
+    "#84A92F": "#A1AD8D",
+    "#9FCA3A": "#C1D0AA",
+    "#CFEE9D": "#E7F2D6",
+    "#E5F5CF": "#F1F8E9",
+    "#DBECC1": "#B5E643",
+    "#A1AD8D": "#84A92F",
+    "#C1D0AA": "#9FCA3A",
+    "#E7F2D6": "#CFEE9D",
+    "#F1F8E9": "#E5F5CF"
+   },
+   "gap": 10,
+   "panel": true,
+   "panelDy": 28
+  }
+ },
+ "c7": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-01.png",
+   "font": "Epilogue",
+   "weight": 900,
+   "text_font": "Epilogue",
+   "caps": true,
+   "lines": [
+    "HAVE YOU",
+    "ANY CASHMERE?"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "machine-riso",
+   "stock": "smooth",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-01.png",
+   "font": "Epilogue",
+   "weight": 900,
+   "text_font": "Epilogue",
+   "caps": true,
+   "lines": [
+    "HAVE YOU",
+    "ANY CASHMERE?"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "machine-riso",
+   "stock": "smooth",
+   "remap": {
+    "#B5E643": "#6F7467",
+    "#84A92F": "#50534A",
+    "#9FCA3A": "#61655A",
+    "#CFEE9D": "#ACAEA9",
+    "#E5F5CF": "#D5D6D3",
+    "#6F7467": "#B5E643",
+    "#50534A": "#84A92F",
+    "#61655A": "#9FCA3A",
+    "#ACAEA9": "#CFEE9D",
+    "#D5D6D3": "#E5F5CF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-01.png",
+   "font": "Epilogue",
+   "weight": 900,
+   "text_font": "Epilogue",
+   "caps": true,
+   "lines": [
+    "HAVE YOU",
+    "ANY CASHMERE?"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#B5E643",
+    "#84A92F",
+    "#9FCA3A",
+    "#CFEE9D",
+    "#E5F5CF",
+    "#DBECC1",
+    "#A1AD8D",
+    "#C1D0AA",
+    "#E7F2D6",
+    "#F1F8E9",
+    "#6F7467",
+    "#50534A",
+    "#61655A",
+    "#ACAEA9",
+    "#D5D6D3",
+    "#192400",
+    "#0F1700",
+    "#151E00",
+    "#969895",
+    "#CCCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#473CED"
+   ],
+   "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 065)",
+    "(Sunday 6 December)",
+    "(BBC News)"
+   ],
+   "subline": "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+   "finish": "machine-riso",
+   "stock": "smooth",
+   "remap": {
+    "#B5E643": "#DBECC1",
+    "#84A92F": "#A1AD8D",
+    "#9FCA3A": "#C1D0AA",
+    "#CFEE9D": "#E7F2D6",
+    "#E5F5CF": "#F1F8E9",
+    "#DBECC1": "#B5E643",
+    "#A1AD8D": "#84A92F",
+    "#C1D0AA": "#9FCA3A",
+    "#E7F2D6": "#CFEE9D",
+    "#F1F8E9": "#E5F5CF"
+   }
+  }
  }
 }

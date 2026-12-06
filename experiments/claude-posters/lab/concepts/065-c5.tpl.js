@@ -136,6 +136,14 @@ window.POSTER = async () => {
     const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
     let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - 112; i++) { mw *= 0.88; HS = hsFor(mw); }
   }
+  if (C.track != null) {
+    // Ben, 6 Dec (5A: "Angus looks less tight than the rest"): the setter had opened the tracking to make Angus fill the
+    // column. Now ONE tighter tracking on every word at the size found, then the corner pairs kerned in by eye (Round 50);
+    // pairGaps logs each pair to check at 1:1
+    const o2 = { ...HS.o, size: HS.size, gap: C.track, minGap: C.minGap ?? 4 };
+    HS = { ...HS, lines: C.lines.map((wd) => setOptical(wd, { ...o2, kern: (C.kerns || {})[wd] || {} })) };
+    HS.lines.forEach((t) => console.log(t.text, Math.round(t.box.w), '|', pairGaps(t)));
+  }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
   else if (LAY.startsWith('column')) {

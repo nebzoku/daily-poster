@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 62 (6 Dec 2026): a word that reads looser than the rest of the headline
+- **Every word in a headline reads equally tight** (Ben on 065 5A: "Angus looks less tight than the rest of the
+  headline"). In a one-word-per-line column the setter opens the tracking to make the widest word fill the panel, and a
+  word with a diagonal capital or wide open lowercase (Angus in Sprat Regular, whose A–n and g–u serifs already touched)
+  then shows more air than the others. Fix it the Round 50 way: ONE tighter tracking on every line at the size found
+  (`C.track`, `C.minGap` in the illustrated template), kern the pairs that still have room (n–g, u–s) by eye, and if the
+  serifs already kiss, go up a weight (Regular to Medium) so the stems carry the space. Never open the other words to
+  match. Check every line pair by pair at 1:1 before sending, and compare the words with each other, not only pair gaps.
+
 ### Round 61 (5 Dec 2026): no carousel on a moving day
 - **On moving days (style day 3) the moving poster is the day's only grid post** (Ben, 5 Dec: "we don't usually do a
   carousel with moving posters"). Ben posts it by hand as a Reel in the 13:00 slot; every other pick goes into the

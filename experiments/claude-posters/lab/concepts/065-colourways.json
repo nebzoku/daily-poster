@@ -239,7 +239,7 @@
   "a": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
    "font": "Sprat",
-   "weight": 400,
+   "weight": 500,
    "text_font": "Epilogue",
    "caps": false,
    "lines": [
@@ -297,12 +297,23 @@
    "finish": "inked-deboss",
    "stock": "uncoated",
    "remap": {},
-   "gap": 10
+   "gap": 10,
+   "track": 4,
+   "minGap": 3,
+   "kerns": {
+    "Angus": {
+     "2": -20,
+     "4": -26
+    },
+    "from": {
+     "3": -14
+    }
+   }
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
    "font": "Sprat",
-   "weight": 400,
+   "weight": 500,
    "text_font": "Epilogue",
    "caps": false,
    "lines": [
@@ -371,12 +382,23 @@
     "#ACAEA9": "#CFEE9D",
     "#D5D6D3": "#E5F5CF"
    },
-   "gap": 10
+   "gap": 10,
+   "track": 4,
+   "minGap": 3,
+   "kerns": {
+    "Angus": {
+     "2": -20,
+     "4": -26
+    },
+    "from": {
+     "3": -14
+    }
+   }
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
    "font": "Sprat",
-   "weight": 400,
+   "weight": 500,
    "text_font": "Epilogue",
    "caps": false,
    "lines": [
@@ -445,7 +467,18 @@
     "#E7F2D6": "#CFEE9D",
     "#F1F8E9": "#E5F5CF"
    },
-   "gap": 10
+   "gap": 10,
+   "track": 4,
+   "minGap": 3,
+   "kerns": {
+    "Angus": {
+     "2": -20,
+     "4": -26
+    },
+    "from": {
+     "3": -14
+    }
+   }
   }
  },
  "c6": {

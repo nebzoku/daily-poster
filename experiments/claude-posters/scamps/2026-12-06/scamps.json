@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "style": "a",
+  "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Indigo",
+    "hex": "#473CED",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": null,
+      "headline": "Have You Any Cashmere?",
+      "angle": "very low worm's-eye looking up at a goat on a rock",
+      "headlineZone": "top",
+      "highlightElement": "a small ear tag on the goat's ear",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine, slightly worn black contour lines with tiny pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Very low worm's-eye view looking up at a cashmere goat standing proudly on a mossy boulder on an Angus hillside, its long shaggy coat drawn in layered tufts with thin hatched strands, curved horns, a calm side-profile face with a dot eye and a single short mouth line. Behind it, a few more goats on the slope, heather tufts and short hatched grass blades in the foreground, a drystone wall running away in strong perspective. Palette only: pale green #DBECC1 coat and tints, lime #B5E643 grass, grey-green #6F7467 rock and shadows, dark green #192400 and black line, white highlights. The top 30% of the image is plain flat pale lime-tinted sky ground with no detail, no clouds, no line work; the subject fills the rest and bleeds off the bottom. The ear tag is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\"code\":\"payment_required\"}}"
+    },
+    {
+      "file": null,
+      "headline": "Soft Gold From Angus",
+      "angle": "very high looking down onto a farm and hillside field",
+      "headlineZone": "column-left",
+      "highlightElement": "a small knitted scarf on the farmer's neck",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: even fine black contour, slightly worn with small breaks, one cel-shadow tone per surface, thin-line hatching on grass, risograph print feel, paper grain. Very high bird's-eye view looking down on a green Angus field with a herd of cashmere goats drifting in a loose curve, drystone walls dividing fields in strong perspective, a small stone farmhouse and a gate. In the foreground a farmer seen from above and behind, an older woman with skin #6F7467 (mid grey-green), grey hair in a low bun, wearing a long boxy small-check wool coat in tonal grey-green over a longer dark drapey skirt showing a deep hem, slouchy grey ribbed socks and chunky olive trail sneakers, holding a wooden brush and fleece comb with five fingers drawn correctly. Hard-edged long shadows from low sun. Palette only: #B5E643, #DBECC1, #6F7467, #192400, black, white. The left 45% of the picture, top to bottom, is plain flat pale green #DBECC1 ground with no detail; the subject fills the right side and bleeds off the right edge. The scarf is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\"code\":\"payment_required\"}}"
+    },
+    {
+      "file": null,
+      "headline": "The Softest Comeback",
+      "angle": "one-point interior of a stone barn, looking down the central aisle",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a spool of yarn on the spinning wheel",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour lines, flat colour with one cel-shadow tone per surface, stepped light bands, thin hatching on floorboards and stone courses, risograph print feel, paper grain. One-point perspective interior of an old Angus stone barn turned fibre workshop, looking down a central aisle of floorboards towards a bright doorway with sun pouring in as a hard-edged pool of light. On both sides, wooden pens with cashmere goats peering over, hanks of pale combed fibre hanging from rafters, baskets of soft fleece. Midway, a young man seen in profile at a spinning wheel, skin #DBECC1 (pale tint), a heavy brow, small dot eye, wearing a cropped boxy chore jacket and snug beret over a pale oxford shirt with the tail out, very wide pleated sand trousers stacking over derby shoes, thin wire glasses; his hands drawn with five fingers and natural thumbs. Palette only: #B5E643, #DBECC1, #6F7467, #192400, black, white. The top 22% and bottom 22% of the image are plain flat dark green #192400 ground with no detail; the subject owns the middle band. The spool of yarn is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\"code\":\"payment_required\"}}"
+    },
+    {
+      "file": null,
+      "headline": "Soft Gold From Angus",
+      "angle": "fish-eye street-level view across a hill pasture",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a bobble hat on the child",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour with small breaks, flat colour with one cel-shadow tone, stepped sky bands, short hatched grass blades, risograph print feel, paper grain. Slight fish-eye, ground-level view up a narrow farm track in a central column, bending at the edges. A child of about eight with skin #B5E643-tinted pale lime shade (#DBECC1 deeper tint), seen from behind and in profile, in a boxy cropped fuzzy half-zip fleece in grey-green with wide balloon-leg trousers pooling over chunky trail sneakers, feeds a curious cashmere goat leaning over a wooden gate; the goat's shaggy coat in layered hatched tufts. Beyond, goats on a rolling hill, a drystone wall, a lone tree, a stepped pale sky. Palette only: #B5E643, #DBECC1, #6F7467, #192400, black, white. The subject stands in a central column 40% wide, top to bottom; the left 30% and right 30% strips are plain flat lime #B5E643 ground the whole height, with no detail. The bobble hat is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. Child's face drawn with a dot eye and one short line, no smile. Five fingers on each hand. No text, letters, logos or signatures.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. \",\"code\":\"payment_required\"}}"
+    }
+  ]
+}

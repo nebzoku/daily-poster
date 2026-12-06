@@ -173,8 +173,15 @@ def node_chapter():
         x, y = (im.width - w) // 2, (im.height - h) // 2; return im.crop((x, y, x + w, y + h))
     # our own kept illustrations without close-up faces (Round 32: the food hall's faces read as generic)
     ours = [p for p in ['illo-guide/ours-050-lone-bottle.jpg', 'illo-guide/ours-051-canopy-low-angle.jpg', 'illo-guide/ours-054-giant-trunk.jpg'] if os.path.exists(p)] or sorted(glob.glob('illo-guide/ours-*.jpg'))[:3]
-    med = os.path.join(root, 'site', 'media', os.path.basename(scdir))
-    refs = [p for p in [f'{med}/image-03-2160.jpg', f'{med}/image-06-2160.jpg', f'{med}/object-1.png', f'{med}/object-2.png'] if os.path.exists(p)][:3] or sorted(glob.glob(f'{med}/*.png'))[:3]
+    # the brief's own photos, from the brief's date folder (Ben, 6 Dec: the panel was empty on 065, whose scamps came from
+    # a redo run in scamps/<date>/redo, so the folder was looked up as site/media/redo); the brief's images in its own order
+    # (design copies and the Met's images), then the 3D renders, skipping any render that is almost all black (065's spindle)
+    dm = re.search(r'\d{4}-\d{2}-\d{2}', scdir); med = os.path.join(root, 'site', 'media', dm.group(0) if dm else os.path.basename(scdir))
+    def _blank(pth):
+        try: return np.asarray(Image.open(pth).convert('L').resize((32, 32))).mean() < 12
+        except Exception: return True
+    photos = sorted(glob.glob(f'{med}/design-*.jpg') + glob.glob(f'{med}/image-*.jpg'), key=lambda q: int(re.search(r'-(\d+)-', os.path.basename(q)).group(1)))
+    refs = [q for q in photos + sorted(glob.glob(f'{med}/object-[0-9].png')) if not _blank(q)][:3]
     cols = (cw.get('palette') or [])[:4] + ([brief.get('highlight', {}).get('hex')] if brief.get('highlight') else [])
     X0, X1 = 56, 476
     nodes = [('Brief', 250, 420), ('Prompt', 450, 780), ('Style', 810, 1010), ('References', 1040, 1240), ('Palette', 1270, 1370)]

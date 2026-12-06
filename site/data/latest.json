@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-05",
-  "issue": 64,
-  "generatedAt": "2026-12-05T05:11:04.453Z",
+  "date": "2026-12-06",
+  "issue": 65,
+  "generatedAt": "2026-12-06T05:11:14.953Z",
   "colour": {
-    "name": "Green",
-    "yesterday": "Jade",
-    "tomorrow": "Lime"
+    "name": "Lime",
+    "yesterday": "Green",
+    "tomorrow": "Yellow"
   },
   "story": {
-    "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-    "summary": "A 1,098-carat diamond called the Botswana Star, one of the largest ever found, is going on a world tour. Afterwards it will be cut into smaller stones and sold at auction.",
+    "title": "Meet the goats soft-launching Scottish-grown cashmere",
+    "summary": "A herd of goats on a farm in Angus, Scotland, is being raised for cashmere, helping bring Scottish-grown fibre back into production. The story is a small, hopeful one about farming, textiles and the soft-launch of a local luxury material.",
     "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-12-04T14:55:25.000Z",
-    "theme": "gemstones and geology"
+    "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-05T22:37:56.000Z",
+    "theme": "farming and textiles"
   },
   "headlines": [
-    "A Diamond in the Rough",
-    "Born One Hundred Miles Down",
-    "Pressure Made This Star"
+    "Have You Any Cashmere?",
+    "Soft Gold From Angus",
+    "The Softest Comeback"
   ],
   "sublines": [
-    "The 1,098-carat Botswana Star formed over 100 miles beneath the surface and is among the largest diamonds known.",
-    "The uncut stone will travel the world on tour before it is cut up and auctioned.",
-    "Formed deep in the mantle, a gem of rare size will soon be cut into smaller stones."
+    "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+    "Fine undercoat fibre from the herd is being brought back to Scottish farming and textiles.",
+    "From Highland weather to a finished fibre, the goats are testing whether Scotland can grow its own luxury wool."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#4BF761",
-      "#CDF0CD",
-      "#6B756A",
-      "#032707"
+      "#B5E643",
+      "#DBECC1",
+      "#6F7467",
+      "#192400"
     ]
   },
   "always": [
@@ -39,62 +39,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Blue",
-    "hex": "#2987F1",
+    "name": "Indigo",
+    "hex": "#473CED",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#4BF761",
+      "colour": "#B5E643",
       "steps": [
-        "#35B645",
-        "#41DA54",
-        "#A0F9A6",
-        "#D0FCD2"
+        "#84A92F",
+        "#9FCA3A",
+        "#CFEE9D",
+        "#E5F5CF"
       ]
     },
     {
-      "colour": "#CDF0CD",
+      "colour": "#DBECC1",
       "steps": [
-        "#96B096",
-        "#B4D3B4",
-        "#DEF5DE",
-        "#EDF9ED"
+        "#A1AD8D",
+        "#C1D0AA",
+        "#E7F2D6",
+        "#F1F8E9"
       ]
     },
     {
-      "colour": "#6B756A",
+      "colour": "#6F7467",
       "steps": [
-        "#4D544C",
-        "#5D665C",
-        "#AAAEAA",
-        "#D4D6D4"
+        "#50534A",
+        "#61655A",
+        "#ACAEA9",
+        "#D5D6D3"
       ]
     },
     {
-      "colour": "#032707",
+      "colour": "#192400",
       "steps": [
-        "#021A04",
-        "#022105",
-        "#959895",
-        "#CBCDCC"
+        "#0F1700",
+        "#151E00",
+        "#969895",
+        "#CCCCCB"
       ]
     }
   ],
   "type": {
-    "id": "the-neue-black",
-    "display": "The Neue Black",
-    "text": "Crimson Text",
+    "id": "sprat",
+    "display": "Sprat",
+    "text": "Epilogue",
     "libre": {
-      "foundry": "The League of Moveable Type",
-      "designer": "Tre Seals and Micah Rich",
-      "url": "https://www.theleagueofmoveabletype.com/the-neue-black"
+      "foundry": "Collletttivo",
+      "designer": "Ethan Nakache",
+      "url": "https://www.collletttivo.it/typefaces/sprat"
     },
-    "reason": "A heavy, confident black face gives the weight of a stone formed under immense pressure, while the classic serif body suits the gem-and-auction world.",
-    "css": "/fonts/libre/the-neue-black.css",
-    "displayUrl": "https://www.theleagueofmoveabletype.com/the-neue-black",
-    "textUrl": "https://fonts.google.com/specimen/Crimson+Text",
-    "download": "/fonts/libre/the-neue-black.zip"
+    "reason": "Sprat's soft, characterful curves echo the warmth and handmade feel of fibre, farming and a small-scale revival.",
+    "css": "/fonts/libre/sprat.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/sprat",
+    "textUrl": "https://fonts.google.com/specimen/Epilogue",
+    "download": "/fonts/libre/sprat.zip"
   },
   "grid": {
     "format": "A-size",
@@ -112,251 +112,232 @@
   },
   "images": [
     {
-      "id": "unsplash:cOiEJ9aupbU",
+      "id": "unsplash:vysW9fIycSc",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A pile of jagged translucent emerald green glass rocks with sharp edges",
-      "credit": "Aleksandr Buynitskiy",
-      "creditUrl": "https://unsplash.com/@culturalcalligraphy?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/jagged-emerald-green-glass-rocks-cOiEJ9aupbU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A pile of jagged translucent emerald green glass rocks with sharp edges",
-      "thumb": "https://images.unsplash.com/photo-1625479610681-f789345a8157?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1625479610681-f789345a8157?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-05/design-01-2160.jpg"
+      "title": "Misty green hills surround a tranquil lake",
+      "credit": "Manoa Angelo",
+      "creditUrl": "https://unsplash.com/@manrason?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/misty-green-hills-surround-a-tranquil-lake-vysW9fIycSc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Misty green hills surround a tranquil lake",
+      "thumb": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-01-2160.jpg"
     },
     {
-      "id": "met:199769",
+      "id": "unsplash:CpBUZ4r7T-4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "three white goats on rocky cliff",
+      "credit": "Chirag Saini",
+      "creditUrl": "https://unsplash.com/@chirag14?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/three-white-goats-on-rocky-cliff-CpBUZ4r7T-4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "three white goats on rocky cliff",
+      "thumb": "https://images.unsplash.com/photo-1562499247-7b4b540eadcd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1562499247-7b4b540eadcd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-02-2160.jpg"
+    },
+    {
+      "id": "met:199059",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Jewel casket, mid-18th century",
+      "title": "Goat, ca. 1770–80",
+      "credit": "Ralph Wood the Younger",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/199059",
+      "page": "https://www.metmuseum.org/art/collection/search/199059",
+      "alt": "Goat",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15624-071.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-15624-071.jpg",
+      "local": "media/2026-12-06/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:UVn6DOXA4c0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A woman and goats gaze at a misty landscape",
+      "credit": "Ola Zarko",
+      "creditUrl": "https://unsplash.com/@olazarko?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-woman-and-goats-gaze-at-a-misty-landscape-UVn6DOXA4c0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A woman and goats gaze at a misty landscape",
+      "thumb": "https://images.unsplash.com/photo-1746365237838-410c3c2bd439?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1746365237838-410c3c2bd439?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-04-2160.jpg"
+    },
+    {
+      "id": "met:7748",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Spinning Wheel, 1700–1800",
       "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/199769",
-      "page": "https://www.metmuseum.org/art/collection/search/199769",
-      "alt": "Jewel casket",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP232237.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/DP232237.jpg",
-      "local": "media/2026-12-05/image-02-2160.jpg"
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/7748",
+      "page": "https://www.metmuseum.org/art/collection/search/7748",
+      "alt": "Spinning Wheel",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/83500.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/83500.jpg",
+      "local": "media/2026-12-06/image-05-2160.jpg"
     },
     {
-      "id": "unsplash:ASgjGlruKCo",
+      "id": "unsplash:nvdGm7Vto2E",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "green plant in close up photography",
-      "credit": "Julia Kadel",
-      "creditUrl": "https://unsplash.com/@juliakadel?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-plant-in-close-up-photography-ASgjGlruKCo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green plant in close up photography",
-      "thumb": "https://images.unsplash.com/photo-1602678035336-9e652e5f5d27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1602678035336-9e652e5f5d27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-05/design-03-2160.jpg"
+      "title": "a bird sitting on top of a hill next to the ocean",
+      "credit": "Mathieu Dupuis",
+      "creditUrl": "https://unsplash.com/@mattydps?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-bird-sitting-on-top-of-a-hill-next-to-the-ocean-nvdGm7Vto2E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a bird sitting on top of a hill next to the ocean",
+      "thumb": "https://images.unsplash.com/photo-1689254486263-70ec7c99f561?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1689254486263-70ec7c99f561?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-06-2160.jpg"
     },
     {
-      "id": "met:889442",
+      "id": "met:551828",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Jewel casket, mid-17th century",
-      "credit": "Sri Lanka, Kandy",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/889442",
-      "page": "https://www.metmuseum.org/art/collection/search/889442",
-      "alt": "Jewel casket",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-29788-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-29788-001.jpg",
-      "local": "media/2026-12-05/image-04-2160.jpg"
+      "title": "Goat amulet, 200 BCE–200 CE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/551828",
+      "page": "https://www.metmuseum.org/art/collection/search/551828",
+      "alt": "Goat amulet",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-30_8_354_EGDP023565.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-30_8_354_EGDP023565.jpg",
+      "local": "media/2026-12-06/image-07-2160.jpg"
     },
     {
-      "id": "unsplash:X9fUNniobXQ",
+      "id": "unsplash:hcG8Fg8Eurk",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "green and white crystal fragment",
-      "credit": "USGS",
-      "creditUrl": "https://unsplash.com/@usgs?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-and-white-crystal-fragment-X9fUNniobXQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green and white crystal fragment",
-      "thumb": "https://images.unsplash.com/photo-1584714553526-15c9ea4ce83b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1584714553526-15c9ea4ce83b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-05/design-05-2160.jpg"
+      "title": "A house with a red roof is in a green valley",
+      "credit": "Joseph Corl",
+      "creditUrl": "https://unsplash.com/@jcorl?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-house-with-a-red-roof-is-in-a-green-valley-hcG8Fg8Eurk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A house with a red roof is in a green valley",
+      "thumb": "https://images.unsplash.com/photo-1751974713009-72b5fdf75056?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1751974713009-72b5fdf75056?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-08-2160.jpg"
     },
     {
-      "id": "met:465228",
+      "id": "met:43286",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Jewel, 3rd century (?)",
-      "credit": "Ostrogothic",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/465228",
-      "page": "https://www.metmuseum.org/art/collection/search/465228",
-      "alt": "Jewel",
-      "thumb": "https://images.metmuseum.org/CRDImages/md/web-large/sf17-192-168s1.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/md/original/sf17-192-168s1.jpg",
-      "local": "media/2026-12-05/image-06-2160.jpg"
+      "title": "Goat, 18th century",
+      "credit": "China",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/43286",
+      "page": "https://www.metmuseum.org/art/collection/search/43286",
+      "alt": "Goat",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/204731.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/204731.jpg",
+      "local": "media/2026-12-06/image-09-2160.jpg"
     },
     {
-      "id": "unsplash:IKJ8k8cfHnY",
+      "id": "unsplash:eEDJbwyJ7t8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "green and blue glass ball",
-      "credit": "Girl with red hat",
-      "creditUrl": "https://unsplash.com/@girlwithredhat?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-and-blue-glass-ball-IKJ8k8cfHnY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green and blue glass ball",
-      "thumb": "https://images.unsplash.com/photo-1600119612651-0db31b3a7baa?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1600119612651-0db31b3a7baa?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBjcnlzdGFsfGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-05/design-07-2160.jpg"
-    },
-    {
-      "id": "met:197217",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Dish with battle scene, ca. 1540–45",
-      "credit": "Painter of the Coal Mine Service",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/197217",
-      "page": "https://www.metmuseum.org/art/collection/search/197217",
-      "alt": "Dish with battle scene",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-14081-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-14081-001.jpg",
-      "local": "media/2026-12-05/image-08-2160.jpg"
-    },
-    {
-      "id": "unsplash:ACUNH8954Pc",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a person holding a glass",
-      "credit": "Zahra",
-      "creditUrl": "https://unsplash.com/@zafuh44?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-person-holding-a-glass-ACUNH8954Pc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a person holding a glass",
-      "thumb": "https://images.unsplash.com/photo-1669867660200-810bd0921333?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZW1lcmFsZCUyMGxpZ2h0fGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1669867660200-810bd0921333?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZW1lcmFsZCUyMGxpZ2h0fGVufDF8fHx8MTc5NjQ0NzQ2NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-05/design-09-2160.jpg"
-    },
-    {
-      "id": "met:267931",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "[The \"Mine,\" Petersburg, Virginia], 1864",
-      "credit": "Timothy H. O'Sullivan",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/267931",
-      "page": "https://www.metmuseum.org/art/collection/search/267931",
-      "alt": "[The \"Mine,\" Petersburg, Virginia]",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP70521.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP70521.jpg",
-      "local": "media/2026-12-05/image-10-2160.jpg"
+      "title": "Sheep grazing in a foggy field with bare trees",
+      "credit": "T",
+      "creditUrl": "https://unsplash.com/@tanyabarrow?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/sheep-grazing-in-a-foggy-field-with-bare-trees-eEDJbwyJ7t8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Sheep grazing in a foggy field with bare trees",
+      "thumb": "https://images.unsplash.com/photo-1772372043619-c58978e0a2a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1772372043619-c58978e0a2a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:oQbLeq4nOek",
+      "id": "unsplash:R53t-Tg6J4c",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A dark black stone texture with a rough and uneven surface",
-      "credit": "David Jorre",
-      "creditUrl": "https://unsplash.com/@davidjorre?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/rough-black-stone-texture-oQbLeq4nOek?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A dark black stone texture with a rough and uneven surface",
-      "thumb": "https://images.unsplash.com/photo-1529753253655-470be9a42781?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm91Z2glMjBzdG9uZSUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NDQ3NDY1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1529753253655-470be9a42781?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm91Z2glMjBzdG9uZSUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NDQ3NDY1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "plain white textured plaster surface",
+      "credit": "NordWood Themes",
+      "creditUrl": "https://unsplash.com/@nordwood?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-textured-plaster-surface-R53t-Tg6J4c?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white textured plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:UuBR5kbvt4Y",
+      "id": "unsplash:xTaOPMa6wAE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a black and white photo of a concrete wall",
-      "credit": "Yan Ots",
-      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a black and white photo of a concrete wall",
-      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "beige linen fabric texture background",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "beige linen fabric texture background",
+      "thumb": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:NqXqLPhdbvU",
+      "id": "unsplash:yI3weKNBRTc",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "frosted textured glass with colorful light refraction",
-      "credit": "A. C.",
-      "creditUrl": "https://unsplash.com/@3tnik?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/frosted-textured-glass-with-colorful-light-refraction-NqXqLPhdbvU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "frosted textured glass with colorful light refraction",
-      "thumb": "https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1584384689201-e0bcbe2c7f1d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z2xhc3MlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjQ0NzQ2NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "gray concrete painted wall",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/gray-concrete-painted-wall-yI3weKNBRTc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "gray concrete painted wall",
+      "thumb": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:A4rqd2g-eLo",
+      "id": "unsplash:SWy0WAO12P8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "blue textile in close up photography",
-      "credit": "Kseniya Lapteva",
-      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/blue-textile-in-close-up-photography-A4rqd2g-eLo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "blue textile in close up photography",
-      "thumb": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY0NDc0NjV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY0NDc0NjV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a close up of a gray fabric texture",
+      "credit": "engin akyurt",
+      "creditUrl": "https://unsplash.com/@enginakyurt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-gray-fabric-texture-SWy0WAO12P8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a gray fabric texture",
+      "thumb": "https://images.unsplash.com/photo-1643313262988-cdc5f50c6019?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1643313262988-cdc5f50c6019?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "diamond",
-      "material": "rough translucent quartz crystal",
-      "image": "media/2026-12-05/object-1.png",
-      "thumb": "media/2026-12-05/object-1-thumb.png",
-      "model": {
-        "title": "Diamond",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-1ab1e8de5a604b4081c15326eaa5682b",
-        "licence": "CC Attribution",
-        "creator": "Karolina Renkiewicz",
-        "creatorUrl": "https://sketchfab.com/KarolinaRenkiewicz"
-      },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-05/object-1-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "pickaxe",
-      "material": "worn forged iron",
-      "image": "media/2026-12-05/object-2.png",
-      "thumb": "media/2026-12-05/object-2-thumb.png",
-      "model": {
-        "title": "Old pickaxe",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-1583447683c94ed482a71e92bac4056a",
-        "licence": "CC Attribution",
-        "creator": "farsmok",
-        "creatorUrl": "https://sketchfab.com/farsmok"
-      },
-      "texture": {
-        "title": "Metal Plate 02",
-        "url": "https://polyhaven.com/a/metal_plate_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-05/object-2-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "display case",
-      "material": "brushed steel",
-      "image": "media/2026-12-05/object-3.png",
-      "thumb": "media/2026-12-05/object-3-thumb.png",
-      "model": {
-        "title": "museum_showcase_-_die_vitrine",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-873b5996b67f43fcb7eb66114d0ddd80",
-        "licence": "CC Attribution",
-        "creator": "Ha Van",
-        "creatorUrl": "https://sketchfab.com/nganha2169"
-      },
+      "name": "sewing needle",
+      "material": "polished steel",
+      "image": "media/2026-12-06/object-1.png",
+      "thumb": "media/2026-12-06/object-1-thumb.png",
+      "model": null,
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "spindle",
+      "material": "polished brass",
+      "image": "media/2026-12-06/object-2.png",
+      "thumb": "media/2026-12-06/object-2-thumb.png",
+      "model": {
+        "title": "Spindle",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-05bedd0ca3d44ccb840599bc9563f056",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-05/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
+      }
+    },
+    {
+      "name": "farm gate",
+      "material": "weathered galvanised steel",
+      "image": "media/2026-12-06/object-3.png",
+      "thumb": "media/2026-12-06/object-3-thumb.png",
+      "model": {
+        "title": "Farm Gate",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-664d076855174a4aa57c5706f2a09b94",
+        "licence": "CC0 Public Domain",
+        "creator": "Stuffin3D.com",
+        "creatorUrl": "https://sketchfab.com/noobozkurt"
+      },
+      "texture": {
+        "title": "Worn Corrugated Iron",
+        "url": "https://polyhaven.com/a/worn_corrugated_iron"
       }
     }
   ]

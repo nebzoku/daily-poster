@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-06",
+    "issue": 65,
+    "colour": "Lime",
+    "headline": "Have You Any Cashmere?",
+    "bg": "#B5E643",
+    "thumb": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Sprat",
+    "text": "Epilogue",
+    "css": "/fonts/libre/sprat.css"
+  },
+  {
     "date": "2026-12-05",
     "issue": 64,
     "colour": "Green",

@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-06",
+  "issue": 65,
+  "generatedAt": "2026-12-06T05:11:14.953Z",
+  "colour": {
+    "name": "Lime",
+    "yesterday": "Green",
+    "tomorrow": "Yellow"
+  },
+  "story": {
+    "title": "Meet the goats soft-launching Scottish-grown cashmere",
+    "summary": "A herd of goats on a farm in Angus, Scotland, is being raised for cashmere, helping bring Scottish-grown fibre back into production. The story is a small, hopeful one about farming, textiles and the soft-launch of a local luxury material.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-05T22:37:56.000Z",
+    "theme": "farming and textiles"
+  },
+  "headlines": [
+    "Have You Any Cashmere?",
+    "Soft Gold From Angus",
+    "The Softest Comeback"
+  ],
+  "sublines": [
+    "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+    "Fine undercoat fibre from the herd is being brought back to Scottish farming and textiles.",
+    "From Highland weather to a finished fibre, the goats are testing whether Scotland can grow its own luxury wool."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#B5E643",
+      "#DBECC1",
+      "#6F7467",
+      "#192400"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Indigo",
+    "hex": "#473CED",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#B5E643",
+      "steps": [
+        "#84A92F",
+        "#9FCA3A",
+        "#CFEE9D",
+        "#E5F5CF"
+      ]
+    },
+    {
+      "colour": "#DBECC1",
+      "steps": [
+        "#A1AD8D",
+        "#C1D0AA",
+        "#E7F2D6",
+        "#F1F8E9"
+      ]
+    },
+    {
+      "colour": "#6F7467",
+      "steps": [
+        "#50534A",
+        "#61655A",
+        "#ACAEA9",
+        "#D5D6D3"
+      ]
+    },
+    {
+      "colour": "#192400",
+      "steps": [
+        "#0F1700",
+        "#151E00",
+        "#969895",
+        "#CCCCCB"
+      ]
+    }
+  ],
+  "type": {
+    "id": "sprat",
+    "display": "Sprat",
+    "text": "Epilogue",
+    "libre": {
+      "foundry": "Collletttivo",
+      "designer": "Ethan Nakache",
+      "url": "https://www.collletttivo.it/typefaces/sprat"
+    },
+    "reason": "Sprat's soft, characterful curves echo the warmth and handmade feel of fibre, farming and a small-scale revival.",
+    "css": "/fonts/libre/sprat.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/sprat",
+    "textUrl": "https://fonts.google.com/specimen/Epilogue",
+    "download": "/fonts/libre/sprat.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:vysW9fIycSc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Misty green hills surround a tranquil lake",
+      "credit": "Manoa Angelo",
+      "creditUrl": "https://unsplash.com/@manrason?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/misty-green-hills-surround-a-tranquil-lake-vysW9fIycSc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Misty green hills surround a tranquil lake",
+      "thumb": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:CpBUZ4r7T-4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "three white goats on rocky cliff",
+      "credit": "Chirag Saini",
+      "creditUrl": "https://unsplash.com/@chirag14?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/three-white-goats-on-rocky-cliff-CpBUZ4r7T-4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "three white goats on rocky cliff",
+      "thumb": "https://images.unsplash.com/photo-1562499247-7b4b540eadcd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1562499247-7b4b540eadcd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-02-2160.jpg"
+    },
+    {
+      "id": "met:199059",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Goat, ca. 1770–80",
+      "credit": "Ralph Wood the Younger",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/199059",
+      "page": "https://www.metmuseum.org/art/collection/search/199059",
+      "alt": "Goat",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15624-071.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-15624-071.jpg",
+      "local": "media/2026-12-06/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:UVn6DOXA4c0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A woman and goats gaze at a misty landscape",
+      "credit": "Ola Zarko",
+      "creditUrl": "https://unsplash.com/@olazarko?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-woman-and-goats-gaze-at-a-misty-landscape-UVn6DOXA4c0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A woman and goats gaze at a misty landscape",
+      "thumb": "https://images.unsplash.com/photo-1746365237838-410c3c2bd439?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1746365237838-410c3c2bd439?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-04-2160.jpg"
+    },
+    {
+      "id": "met:7748",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Spinning Wheel, 1700–1800",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/7748",
+      "page": "https://www.metmuseum.org/art/collection/search/7748",
+      "alt": "Spinning Wheel",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/83500.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/83500.jpg",
+      "local": "media/2026-12-06/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:nvdGm7Vto2E",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a bird sitting on top of a hill next to the ocean",
+      "credit": "Mathieu Dupuis",
+      "creditUrl": "https://unsplash.com/@mattydps?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-bird-sitting-on-top-of-a-hill-next-to-the-ocean-nvdGm7Vto2E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a bird sitting on top of a hill next to the ocean",
+      "thumb": "https://images.unsplash.com/photo-1689254486263-70ec7c99f561?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1689254486263-70ec7c99f561?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-06-2160.jpg"
+    },
+    {
+      "id": "met:551828",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Goat amulet, 200 BCE–200 CE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/551828",
+      "page": "https://www.metmuseum.org/art/collection/search/551828",
+      "alt": "Goat amulet",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-30_8_354_EGDP023565.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-30_8_354_EGDP023565.jpg",
+      "local": "media/2026-12-06/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:hcG8Fg8Eurk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A house with a red roof is in a green valley",
+      "credit": "Joseph Corl",
+      "creditUrl": "https://unsplash.com/@jcorl?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-house-with-a-red-roof-is-in-a-green-valley-hcG8Fg8Eurk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A house with a red roof is in a green valley",
+      "thumb": "https://images.unsplash.com/photo-1751974713009-72b5fdf75056?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1751974713009-72b5fdf75056?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-08-2160.jpg"
+    },
+    {
+      "id": "met:43286",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Goat, 18th century",
+      "credit": "China",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/43286",
+      "page": "https://www.metmuseum.org/art/collection/search/43286",
+      "alt": "Goat",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/204731.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/204731.jpg",
+      "local": "media/2026-12-06/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:eEDJbwyJ7t8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Sheep grazing in a foggy field with bare trees",
+      "credit": "T",
+      "creditUrl": "https://unsplash.com/@tanyabarrow?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/sheep-grazing-in-a-foggy-field-with-bare-trees-eEDJbwyJ7t8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Sheep grazing in a foggy field with bare trees",
+      "thumb": "https://images.unsplash.com/photo-1772372043619-c58978e0a2a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1772372043619-c58978e0a2a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-06/design-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:R53t-Tg6J4c",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "plain white textured plaster surface",
+      "credit": "NordWood Themes",
+      "creditUrl": "https://unsplash.com/@nordwood?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-textured-plaster-surface-R53t-Tg6J4c?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white textured plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:xTaOPMa6wAE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "beige linen fabric texture background",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "beige linen fabric texture background",
+      "thumb": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:yI3weKNBRTc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "gray concrete painted wall",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/gray-concrete-painted-wall-yI3weKNBRTc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "gray concrete painted wall",
+      "thumb": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:SWy0WAO12P8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a gray fabric texture",
+      "credit": "engin akyurt",
+      "creditUrl": "https://unsplash.com/@enginakyurt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-gray-fabric-texture-SWy0WAO12P8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a gray fabric texture",
+      "thumb": "https://images.unsplash.com/photo-1643313262988-cdc5f50c6019?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1643313262988-cdc5f50c6019?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "sewing needle",
+      "material": "polished steel",
+      "image": "media/2026-12-06/object-1.png",
+      "thumb": "media/2026-12-06/object-1-thumb.png",
+      "model": null,
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "spindle",
+      "material": "polished brass",
+      "image": "media/2026-12-06/object-2.png",
+      "thumb": "media/2026-12-06/object-2-thumb.png",
+      "model": {
+        "title": "Spindle",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-05bedd0ca3d44ccb840599bc9563f056",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+      },
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
+      }
+    },
+    {
+      "name": "farm gate",
+      "material": "weathered galvanised steel",
+      "image": "media/2026-12-06/object-3.png",
+      "thumb": "media/2026-12-06/object-3-thumb.png",
+      "model": {
+        "title": "Farm Gate",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-664d076855174a4aa57c5706f2a09b94",
+        "licence": "CC0 Public Domain",
+        "creator": "Stuffin3D.com",
+        "creatorUrl": "https://sketchfab.com/noobozkurt"
+      },
+      "texture": {
+        "title": "Worn Corrugated Iron",
+        "url": "https://polyhaven.com/a/worn_corrugated_iron"
+      }
+    }
+  ]
+}

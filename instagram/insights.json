@@ -836,7 +836,7 @@
           "comments": 0
         },
         "2026-12-06": {
-          "likes": 53,
+          "likes": 54,
           "comments": 0
         }
       },
@@ -855,9 +855,23 @@
         }
       },
       "trial": null
+    },
+    "17905340427673912": {
+      "id": "17905340427673912",
+      "permalink": "https://www.instagram.com/reel/DgnWeDbN19U/",
+      "posted": "2026-12-06T17:06:30+0000",
+      "issue": "063",
+      "makingOf": true,
+      "history": {
+        "2026-12-06": {
+          "likes": 0,
+          "comments": 1
+        }
+      },
+      "trial": "finished-first"
     }
   },
-  "updated": "2026-12-06T16:10:28.832Z",
+  "updated": "2026-12-06T17:10:28.249Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",

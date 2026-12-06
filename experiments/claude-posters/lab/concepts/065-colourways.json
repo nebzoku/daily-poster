@@ -239,7 +239,7 @@
   "a": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
    "font": "Sprat",
-   "weight": 500,
+   "weight": 400,
    "text_font": "Epilogue",
    "caps": false,
    "lines": [
@@ -298,22 +298,24 @@
    "stock": "uncoated",
    "remap": {},
    "gap": 10,
-   "track": 4,
-   "minGap": 3,
-   "kerns": {
+   "perWord": {
     "Angus": {
-     "2": -20,
-     "4": -26
-    },
-    "from": {
-     "3": -14
+     "gap": -14,
+     "minGap": -40,
+     "kern": {
+      "1": -55,
+      "2": -40,
+      "3": -25,
+      "4": -18
+     }
     }
-   }
+   },
+   "evenLead": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
    "font": "Sprat",
-   "weight": 500,
+   "weight": 400,
    "text_font": "Epilogue",
    "caps": false,
    "lines": [
@@ -383,22 +385,24 @@
     "#D5D6D3": "#E5F5CF"
    },
    "gap": 10,
-   "track": 4,
-   "minGap": 3,
-   "kerns": {
+   "perWord": {
     "Angus": {
-     "2": -20,
-     "4": -26
-    },
-    "from": {
-     "3": -14
+     "gap": -14,
+     "minGap": -40,
+     "kern": {
+      "1": -55,
+      "2": -40,
+      "3": -25,
+      "4": -18
+     }
     }
-   }
+   },
+   "evenLead": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-06/redo/scamp-02.png",
    "font": "Sprat",
-   "weight": 500,
+   "weight": 400,
    "text_font": "Epilogue",
    "caps": false,
    "lines": [
@@ -468,17 +472,19 @@
     "#F1F8E9": "#E5F5CF"
    },
    "gap": 10,
-   "track": 4,
-   "minGap": 3,
-   "kerns": {
+   "perWord": {
     "Angus": {
-     "2": -20,
-     "4": -26
-    },
-    "from": {
-     "3": -14
+     "gap": -14,
+     "minGap": -40,
+     "kern": {
+      "1": -55,
+      "2": -40,
+      "3": -25,
+      "4": -18
+     }
     }
-   }
+   },
+   "evenLead": true
   }
  },
  "c6": {

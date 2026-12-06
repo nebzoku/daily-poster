@@ -136,19 +136,27 @@ window.POSTER = async () => {
     const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
     let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - 112; i++) { mw *= 0.88; HS = hsFor(mw); }
   }
-  if (C.track != null) {
-    // Ben, 6 Dec (5A: "Angus looks less tight than the rest"): the setter had opened the tracking to make Angus fill the
-    // column. Now ONE tighter tracking on every word at the size found, then the corner pairs kerned in by eye (Round 50);
-    // pairGaps logs each pair to check at 1:1
-    const o2 = { ...HS.o, size: HS.size, gap: C.track, minGap: C.minGap ?? 4 };
-    HS = { ...HS, lines: C.lines.map((wd) => setOptical(wd, { ...o2, kern: (C.kerns || {})[wd] || {} })) };
+  if (C.perWord) {
+    // Ben, 6 Dec (5A): Soft / gold / from keep the first setting; Angus alone is tightened further than the rest. Its A,
+    // n and g end in hairline serifs: they meet at the pixel level while the stems stay far apart, so from a distance
+    // the word reads looser than its neighbours. The fix is optical, not measured: Angus gets its own tighter tracking
+    // and pair kerns, letting the hairline serif tips meet (minGap below zero) so its stems sit as close as the others'
+    const o2 = { ...HS.o, size: HS.size };
+    HS = { ...HS, lines: HS.lines.map((t, i) => { const w = C.perWord[C.lines[i]]; return w ? setOptical(C.lines[i], { ...o2, gap: w.gap, minGap: w.minGap, kern: w.kern || {} }) : t; }) };
     HS.lines.forEach((t) => console.log(t.text, Math.round(t.box.w), '|', pairGaps(t)));
   }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
   else if (LAY.startsWith('column')) {
     // one word per line, ranged LEFT in the panel (a right-hand panel: flush with its left edge), from the top margin
-    R = pinInterlock(head, HS.lines, HS.lines.map(() => 'L'), HS.lines.length, C.caps ? 12 : 6);
+    if (C.evenLead) {
+      // Ben, 6 Dec (5A): one leading for the whole stack. Interlocking pair by pair made each gap different (gold / from
+      // opened wider than the rest); now every baseline is the same pitch apart, the largest any pair needs not to touch
+      const gp = C.caps ? 12 : 6, P = Math.max(...HS.lines.slice(1).map((t, i) => interlockPitch(HS.lines[i], 'L', t, 'L', gp)));
+      const base = (t) => t.base - t.box.y, b0 = M + base(HS.lines[0]);
+      R = HS.lines.map((t, i) => place(head, t, { left: M, top: b0 + i * P - base(t) }));
+      console.log('pitch', Math.round(P), HS.lines.slice(1).map((t, i) => Math.round(interlockPitch(HS.lines[i], 'L', t, 'L', gp))).join(' '));
+    } else R = pinInterlock(head, HS.lines, HS.lines.map(() => 'L'), HS.lines.length, C.caps ? 12 : 6);
     if (LAY === 'column-right') { const dx = Math.round(W - M - colW - M); const moved = canvas(); offset(moved.g, head, dx, 0); head = moved; R = R.map((r) => ({ ...r, x: r.x + dx })); }
   }
   else R = pinInterlock(head, HS.lines, C.sides, LAY === 'middle' ? HS.lines.length : C.split, C.caps ? 12 : 6);

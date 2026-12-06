@@ -850,7 +850,7 @@
       "makingOf": false,
       "history": {
         "2026-12-06": {
-          "likes": 1,
+          "likes": 2,
           "comments": 0
         }
       },
@@ -864,14 +864,14 @@
       "makingOf": true,
       "history": {
         "2026-12-06": {
-          "likes": 0,
+          "likes": 5,
           "comments": 1
         }
       },
       "trial": "finished-first"
     }
   },
-  "updated": "2026-12-06T17:10:28.249Z",
+  "updated": "2026-12-06T18:12:38.638Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",

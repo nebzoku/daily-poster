@@ -306,7 +306,12 @@
         "creator": "LIGHTSTAR GROUP",
         "creatorUrl": "https://sketchfab.com/LIGHT_STAR_GROUP"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-07/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "baroque chair",
@@ -321,7 +326,12 @@
         "creator": "Sebastian.Dohnal",
         "creatorUrl": "https://sketchfab.com/Sebastian.Dohnal"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-07/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "classical urn",
@@ -336,7 +346,12 @@
         "creator": "3dhdscan",
         "creatorUrl": "https://sketchfab.com/3dhdscan"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-07/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

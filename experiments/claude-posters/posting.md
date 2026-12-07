@@ -49,6 +49,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 064 A Diamond in the Rough, moving poster as a Reel (9:16, deliver/motion/064-c2-a-motion-reel.mp4; Ben, 5 Dec: 2A moves, 1B gets the making-of, so the two reels differ) | 5 Dec | 6 Dec | Sun 6 Dec, 13:00 (the day's grid post; no carousel on a moving day) | |
 | 064 Pressure Made This Star, making-of reel (artboard-first) | 5 Dec | 7 Dec | Mon 7 Dec, 17:00 | |
 | 065 Soft Gold From Angus, making-of reel (finished-first; site/media/ig/065-soft-gold-from-angus-making-of.mp4) | 6 Dec | 8 Dec | Tue 8 Dec, 17:00 | |
+| 066 A Forgotten Palace Wakes, making-of reel (artboard-first; site/media/ig/066-a-forgotten-palace-wakes-making-of.mp4) | 7 Dec | 9 Dec | Wed 9 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

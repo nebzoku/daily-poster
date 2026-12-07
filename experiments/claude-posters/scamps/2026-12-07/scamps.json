@@ -1,0 +1,641 @@
+{
+  "date": "2026-12-07",
+  "style": "a",
+  "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Teal",
+    "hex": "#4CEBEB",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Forgotten Palace Wakes",
+      "angle": "very low worm's-eye looking up the facade",
+      "headlineZone": "top",
+      "highlightElement": "the tall front door standing open at the foot of the steps",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with tiny breaks, flat colour with one cel-shadow tone per surface, stepped-band sky, thin hatching, risograph print feel, paper grain. Very low worm's-eye view looking up at the front of a small 18th-century neoclassical palace in Madrid: pale cream (#F1E5B8) walls with brick-course and stone-joint hatching, a curved central bay with tall shuttered windows, pilasters, a balustrade, ivy creeping up one side in grey-olive (#757265), hard dark-brown (#261F01) shadow shapes. The top 30% of the picture is plain flat cream ground, no line detail, no cloud. At the foot of the steps, small and seen from behind, two visitors climb toward the open door. One is an older woman, skin #757265, in a long small-check wool coat worn over a deep dark drapey skirt, slouchy grey ribbed socks, chunky olive trail sneakers, grey bun. The other is a tall man, skin #F1E5B8, in a long light slubby duster coat open over an untucked tee, straight jeans, penny loafers, round wire glasses. Faces tiny, a few dashes only, no smiles. Five fingers on every hand, natural anatomy. Yellow (#F1CF43) used for sunlit stone edges. Palette only #F1CF43, #F1E5B8, #757265, #261F01, #000000, #FFFFFF plus tints and shades. The open door is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Elderly woman with gray bun, checked coat, seen from behind climbing steps",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.43,
+                0.77,
+                0.49,
+                0.82
+              ]
+            ],
+            "feetBox": [
+              0.3,
+              0.88,
+              0.47,
+              0.98
+            ]
+          },
+          {
+            "who": "Man in cream long coat, seen from behind, climbing steps toward door",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.54,
+                0.76,
+                0.58,
+                0.8
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.8,
+              0.72,
+              0.98
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly woman with gray bun, checked coat, seen from behind climbing steps",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the elderly woman with the gray bun and checked coat. She is seen from behind, facing away from us. Her arm comes down from her shoulder on the viewer's right, so it is her RIGHT arm. We see the back or outer side of the hand, which hangs relaxed at her side. Her thumb is on the side towards her body (the viewer's left), partly tucked against the palm.",
+            "fingers": [
+              "thumb (thin sliver along the inner/left edge, tucked against the palm)",
+              "index finger (curled, pointing down-left)",
+              "middle finger",
+              "ring finger",
+              "little finger (outermost, at the lower right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Elderly woman with gray bun, checked coat, seen from behind climbing steps",
+            "part": "feet",
+            "legs": "Seen from behind: the person's left leg is on the left of the picture and the right leg is on the right. The inner side of the left leg faces right and the inner side of the right leg faces left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in cream long coat, seen from behind, climbing steps toward door",
+            "part": "hand 1",
+            "arm": "The man's LEFT arm. He is seen from behind, so his left arm is on the viewer's left. The arm hangs down at his side, and we see the outer side and back of the hand. His thumb is on the viewer's right, on the body side, and is partly hidden.",
+            "fingers": [
+              "thumb (narrow digit on the right, partly hidden behind the hand, on the body side)",
+              "index finger (curled, lower right)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, lowest, on the outer side)"
+            ],
+            "pass": true,
+            "problems": [
+              "The curled fingers are drawn simply, and the thumb is only a sliver, but it sits on the correct side for a left hand hanging relaxed, seen from behind.",
+              "There are no more than five digits, no fused or forked fingers, and no extra thumb.",
+              "The wrist is slim, joins the cuff cleanly and looks natural."
+            ]
+          },
+          {
+            "who": "Man in cream long coat, seen from behind, climbing steps toward door",
+            "part": "feet",
+            "legs": "Seen from behind: the person's left leg is on the picture left, and its inner side faces right. The person's right leg is on the picture right, and its inner side faces left. The left leg is higher, on the upper step. The right leg is lower and closer to the viewer.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Once Upon a Whim",
+      "angle": "very high angle looking down on the garden",
+      "headlineZone": "column-left",
+      "highlightElement": "a small folded parasol carried by one visitor",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn, flat colour, one cel-shadow tone per surface, thin hatched texture, risograph feel, paper grain. Very high bird's-eye view looking down on the formal gardens of a Madrid palace: a small cream (#F1E5B8) neoclassical palace with a grey-olive (#757265) roof at the upper right, clipped hedge parterres in swirling patterns, gravel paths with hatched raking lines, a round pond with ripple lines, a small stone folly, long hard dark-brown (#261F01) shadows cast across yellow (#F1CF43) gravel. The left 45% of the picture, top to bottom, is plain flat cream ground with no detail; the garden fills the right side and bleeds off the right edge. Small figures strolling the paths, seen from above and behind: a young woman, skin #B8A55A, in a cropped twill chore jacket over a flared dark denim midi skirt, dark scarf, moccasins, large suede tote; an elderly man, skin #F1E5B8, in a long camel overcoat open over a pink-free pale knit, rust corduroy trousers, ribbed beanie; a child with skin #4A4535 in a boxy sweater and wide trousers. Faces tiny, a few dots, no smiles. Five fingers, natural anatomy. Only palette colours and their tints and shades. The folded parasol is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman with bun, dark jacket, blue skirt, carrying bag and closed teal umbrella, hand 1: The fingers cannot be counted one by one. The hand is a mitten-like blob with a few tick marks and one stub, so the digits are not properly formed.; The umbrella handle is the same brown as the skin and looks like an extra, very long, hooked finger, which could be read as a sixth digit. It is not clearly an object held in the hand.; The grip is unclear. No fingers visibly wrap around the handle, and the handle seems to grow out of the hand.; The thumb position is ambiguous. The stub at the lower right does not read clearly as a thumb for a right hand seen from the back.; The wrist and hand shape is awkward, with a sharp bend at the wrist and a blunt, fused-looking hand.",
+          "Woman with bun, dark jacket, blue skirt, carrying bag and closed teal umbrella, feet: Both shoes are drawn in the same side profile, pointing right, with the strap bow on the same visible side. They are the same shoe repeated, not a mirrored pair.; The picture-left foot's inside does not face the other leg, so it is the wrong shoe for that leg. Swap: draw the left shoe on the left leg, replacing the right shoe now on it.",
+          "Man in tan coat and beanie, hand 1: The man's hand has no readable fingers. It is a smeared pale wedge with no separation, so the finger count and thumb side can't be checked.; His hand is fused with the child's grey hand and cuff, and the grip has no clear structure.; There is no clear thumb on the expected side for a right hand seen from the back.; The wrist and hand join the sleeve awkwardly and look unnatural, with the pale hand shape tapering to a point.",
+          "Man in tan coat and beanie, feet: The two shoes are the same shape in the same orientation, shifted sideways. They are not mirror images, so they are not a proper left/right pair.; The left leg's shoe has its fuller outer curve toward the other leg and its inside facing away. Swap: draw the left shoe on the left leg, as a mirror of the right shoe.",
+          "Small child in grey sweater holding the man's hand, hand 1: The child's hand is a mitten-like blob with no separate fingers, so none can be counted or named.; There is no readable thumb. It is unclear which side it should be on or whether it is hidden behind the grip.; The grip is muddled. The child's hand and the man's hand merge into tangled shapes and small marks at the top, so it is unclear which fingers belong to whom.; The child's sleeve and hand run together with no clear wrist, so the hand looks like a stump.",
+          "Small child in grey sweater holding the man's hand, hand 2: The hand has no clearly defined fingers. It is a single brown blob with a swirl at the tip.; No thumb can be identified, so its position cannot be checked against the hand's orientation.; The curl at the bottom looks like a decorative flourish, not a finger or a knuckle.; The cuff dots and the hand outline are ambiguous, and the wrist looks bent or broken where it meets the sleeve.; It does not read as a hand holding the man's hand."
+        ],
+        "people": [
+          {
+            "who": "Woman with bun, dark jacket, blue skirt, carrying bag and closed teal umbrella",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.655,
+                0.655,
+                0.695,
+                0.695
+              ]
+            ],
+            "feetBox": [
+              0.565,
+              0.72,
+              0.675,
+              0.78
+            ]
+          },
+          {
+            "who": "Man in tan coat and beanie",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.835,
+                0.655,
+                0.875,
+                0.7
+              ]
+            ],
+            "feetBox": [
+              0.76,
+              0.685,
+              0.86,
+              0.75
+            ]
+          },
+          {
+            "who": "Small child in grey sweater holding the man's hand",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.84,
+                0.67,
+                0.87,
+                0.7
+              ],
+              [
+                0.905,
+                0.7,
+                0.935,
+                0.725
+              ]
+            ],
+            "feetBox": [
+              0.85,
+              0.715,
+              0.92,
+              0.76
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman with bun, dark jacket, blue skirt, carrying bag and closed teal umbrella",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the woman with the bun. She is seen mostly from behind, walking away from us, so the arm on the viewer's right is her RIGHT arm. It comes down from her dark jacket sleeve. This is her right hand, hanging at her side and seen from the back or outer side. With the back of the hand towards us, the thumb should be on the viewer's right, the side away from her body.",
+            "fingers": [
+              "Rounded stub at the lower right, pointing down. It could be the thumb, but it is unclear.",
+              "Three short ink lines on the knuckle edge, which may be meant to separate the index, middle and ring fingers.",
+              "No clear little finger.",
+              "A long, curved, skin-coloured shaft hangs from the hand down to the umbrella. It could be read as a long extra finger or as the umbrella handle."
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers cannot be counted one by one. The hand is a mitten-like blob with a few tick marks and one stub, so the digits are not properly formed.",
+              "The umbrella handle is the same brown as the skin and looks like an extra, very long, hooked finger, which could be read as a sixth digit. It is not clearly an object held in the hand.",
+              "The grip is unclear. No fingers visibly wrap around the handle, and the handle seems to grow out of the hand.",
+              "The thumb position is ambiguous. The stub at the lower right does not read clearly as a thumb for a right hand seen from the back.",
+              "The wrist and hand shape is awkward, with a sharp bend at the wrist and a blunt, fused-looking hand."
+            ]
+          },
+          {
+            "who": "Woman with bun, dark jacket, blue skirt, carrying bag and closed teal umbrella",
+            "part": "feet",
+            "legs": "The woman is seen from behind. Her LEFT leg is on the picture's left and her RIGHT leg is on the picture's right. The inner side of the left leg faces picture-right, and the inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "left (fuller outer curve and strap bow on the picture-right side)",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left (arch dips toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both shoes are drawn in the same side profile, pointing right, with the strap bow on the same visible side. They are the same shoe repeated, not a mirrored pair.",
+              "The picture-left foot's inside does not face the other leg, so it is the wrong shoe for that leg. Swap: draw the left shoe on the left leg, replacing the right shoe now on it."
+            ]
+          },
+          {
+            "who": "Man in tan coat and beanie",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the tan coat and beanie. He is seen from behind, walking away from us, so his right arm is on the viewer's right. His right arm hangs down and reaches toward the child. The hand is his right hand, seen from the back of the hand. The thumb should be on the viewer's left, toward his body, but I can't make it out.",
+            "fingers": [
+              "No finger can be told apart. There is only a pale wedge-shaped blob below the coat cuff.",
+              "No thumb, index, middle, ring or little finger can be picked out.",
+              "A grey shape under the blob belongs to the child's hand and cuff, and it merges with the man's hand."
+            ],
+            "pass": false,
+            "problems": [
+              "The man's hand has no readable fingers. It is a smeared pale wedge with no separation, so the finger count and thumb side can't be checked.",
+              "His hand is fused with the child's grey hand and cuff, and the grip has no clear structure.",
+              "There is no clear thumb on the expected side for a right hand seen from the back.",
+              "The wrist and hand join the sleeve awkwardly and look unnatural, with the pale hand shape tapering to a point."
+            ]
+          },
+          {
+            "who": "Man in tan coat and beanie",
+            "part": "feet",
+            "legs": "Seen from behind. The picture-left leg is the person's LEFT leg and the picture-right leg is the RIGHT leg. The left leg's inner side faces picture-right, and the right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture-left)",
+                "insideSide": "left (the fuller outer curve is on the right, toward the other leg)",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "right (picture-right)",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two shoes are the same shape in the same orientation, shifted sideways. They are not mirror images, so they are not a proper left/right pair.",
+              "The left leg's shoe has its fuller outer curve toward the other leg and its inside facing away. Swap: draw the left shoe on the left leg, as a mirror of the right shoe."
+            ]
+          },
+          {
+            "who": "Small child in grey sweater holding the man's hand",
+            "part": "hand 1",
+            "arm": "The small child's LEFT arm. The child walks away from us, so the left arm is on the viewer's left, reaching toward the man. We see the back of the hand, and the thumb would be on the viewer's right, the side nearer the child's body.",
+            "fingers": [
+              "No fingers can be told apart. The child's hand is a single rounded grey lump.",
+              "No thumb is visible on either side of the lump.",
+              "There are some tangled outlines at the top, where it meets the man's hand."
+            ],
+            "pass": false,
+            "problems": [
+              "The child's hand is a mitten-like blob with no separate fingers, so none can be counted or named.",
+              "There is no readable thumb. It is unclear which side it should be on or whether it is hidden behind the grip.",
+              "The grip is muddled. The child's hand and the man's hand merge into tangled shapes and small marks at the top, so it is unclear which fingers belong to whom.",
+              "The child's sleeve and hand run together with no clear wrist, so the hand looks like a stump."
+            ]
+          },
+          {
+            "who": "Small child in grey sweater holding the man's hand",
+            "part": "hand 2",
+            "arm": "The small child in the grey sweater, seen from behind and to the side, walking away from us. The boxed hand hangs at the end of the child's arm on the viewer's right side of the child's body. That is the child's left arm if the child faces away, or the right arm if the child faces us. The child appears to face away, so it is most likely the left arm. The hand is seen from the back or side, with a curled shape and no clear thumb side.",
+            "fingers": [
+              "no separate fingers visible",
+              "one brown rounded mitten-like lump with a small spiral curl at the bottom"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand has no clearly defined fingers. It is a single brown blob with a swirl at the tip.",
+              "No thumb can be identified, so its position cannot be checked against the hand's orientation.",
+              "The curl at the bottom looks like a decorative flourish, not a finger or a knuckle.",
+              "The cuff dots and the hand outline are ambiguous, and the wrist looks bent or broken where it meets the sleeve.",
+              "It does not read as a hand holding the man's hand."
+            ]
+          },
+          {
+            "who": "Small child in grey sweater holding the man's hand",
+            "part": "feet",
+            "legs": "The child is facing the viewer, so the child's right leg is on the left of the picture and the left leg is on the right. The inner sides face each other across the gap in the middle: the picture-left leg's right side faces the other leg, and the picture-right leg's left side faces the other leg.",
+            "feet": [
+              {
+                "leg": "right leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Salons Rise From Ruin",
+      "angle": "one-point interior perspective down an enfilade of salons",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small canvas on an easel in the far salon",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn, flat colour with a single cel-shadow tone, thin-line floorboard hatching, risograph print feel, paper grain. Strong one-point interior perspective down a row of connected palace salons in the middle band, symmetrical arches framing each doorway, tall windows throwing hard-edged pools of yellow (#F1CF43) sunlight across herringbone floorboards, cream (#F1E5B8) walls with half-restored plaster, a scaffold tower and dust sheets in grey-olive (#757265), a chandelier wrapped in cloth, dark-brown (#261F01) shadows. The top 22% and bottom 22% of the picture are plain flat cream ground, no detail. In the middle band, two restorers in profile, small and absorbed: a stocky woman, skin #4A4535, in a bright-free oatmeal cardigan under a dark wool coat draped over the shoulders, flowing grey midi skirt, chunky white running sneakers, round glasses, grey hair in a topknot; and a lean man, skin #F1E5B8, in a cropped chore jacket and beret over a pale oxford shirt with the tail out, very wide sand trousers, thin wire glasses. Faces a few lines, no smiles. Five fingers, natural hands. Palette only #F1CF43, #F1E5B8, #757265, #261F01, #000000, #FFFFFF and their tints and shades. The small canvas on an easel in the far salon is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Elderly woman with paintbrush (left foreground), feet: The two sneakers are not mirror images. Both are drawn in the same side view, with laces, side panel and heel in the same layout. That makes them two shoes of the same side, so one is on the wrong foot.; The sole outlines do not show an inside and outside that mirror each other. Two same-side shoes cannot both have their inside facing the other leg.; Likely fix: swap: draw the left shoe on the left leg and the right shoe on the right leg. In practice, redraw the trailing (right-of-picture) shoe as the mirror image of the leading shoe.",
+          "Man in beret touching wall (right), hand 2: I can only count three clear fingers plus a thin thumb-like shape, and the fingers are short and blocky.; The finger outlines are fused together, and the extra vertical lines under the fingertips make it hard to tell where each finger ends.; The thumb is a thin sliver that merges into the trouser outline, so it does not read as a thumb attached properly at the base of the palm.; The hand is oddly proportioned and narrow where it joins the cuff, so the wrist and hand structure looks unnatural."
+        ],
+        "people": [
+          {
+            "who": "Elderly woman with paintbrush (left foreground)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.02,
+                0.5,
+                0.14,
+                0.58
+              ]
+            ],
+            "feetBox": [
+              0.11,
+              0.72,
+              0.4,
+              0.81
+            ]
+          },
+          {
+            "who": "Man in beret touching wall (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.92,
+                0.38,
+                0.98,
+                0.45
+              ],
+              [
+                0.7,
+                0.57,
+                0.76,
+                0.62
+              ]
+            ],
+            "feetBox": [
+              0.72,
+              0.55,
+              0.93,
+              0.77
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly woman with paintbrush (left foreground)",
+            "part": "hand 1",
+            "arm": "The elderly woman's RIGHT arm. She faces us in a cardigan and coat, so her right arm is on the viewer's left. The sleeve runs from her shoulder out to the left, and the cuff and wrist lead to the boxed hand. We see the back of the hand. It points left, with the thumb side up and the little-finger side down.",
+            "fingers": [
+              "thumb: wraps over the top of the brush handle, on the upper side of the hand",
+              "index finger: curled around the handle below the ferrule",
+              "middle finger: curled, partly overlapping the index",
+              "ring finger: curled and tucked behind the middle finger",
+              "little finger: mostly hidden behind the curled fingers and the brush handle"
+            ],
+            "pass": true,
+            "problems": [
+              "Minor: the curled fingers are stylised and overlap, so the individual fingers are hard to tell apart. Never more than five can be counted, and there is no double thumb.",
+              "The thumb is on the top side, which is right for a right hand seen from the back with the fingers pointing left.",
+              "The wrist and cuff join the forearm smoothly. The wrist is not broken and no fingers are fused or forked."
+            ]
+          },
+          {
+            "who": "Elderly woman with paintbrush (left foreground)",
+            "part": "feet",
+            "legs": "The woman walks to the left in near-profile. Her body is turned so that her left side is toward the viewer. The leg at the left of the picture is the forward leg and the leg at the right is the trailing leg. The legs overlap in side view, so the sides facing each other are only partly visible.",
+            "feet": [
+              {
+                "leg": "leg on the left of the picture (leading leg)",
+                "insideSide": "unclear, probably the side facing the viewer",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "leg on the right of the picture (trailing leg)",
+                "insideSide": "unclear, probably the side facing the viewer",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two sneakers are not mirror images. Both are drawn in the same side view, with laces, side panel and heel in the same layout. That makes them two shoes of the same side, so one is on the wrong foot.",
+              "The sole outlines do not show an inside and outside that mirror each other. Two same-side shoes cannot both have their inside facing the other leg.",
+              "Likely fix: swap: draw the left shoe on the left leg and the right shoe on the right leg. In practice, redraw the trailing (right-of-picture) shoe as the mirror image of the leading shoe."
+            ]
+          },
+          {
+            "who": "Man in beret touching wall (right)",
+            "part": "hand 1",
+            "arm": "Man in beret, his arm reaching out to the wall on the right. He faces right, and the arm comes from the shoulder farther from us. I read it as his LEFT arm, with the back of the hand towards us and the thumb on the viewer's left, which is the side nearest his body.",
+            "fingers": [
+              "thumb (short, on the viewer's left, pointing up beside the palm)",
+              "index",
+              "middle",
+              "ring",
+              "little (rightmost, shortest, lowest)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in beret touching wall (right)",
+            "part": "hand 2",
+            "arm": "The boxed hand hangs down from the man in the beret (right side of the picture). His body is turned about three-quarters towards us and his face looks right. The arm comes from his shoulder on the viewer's left, so it is his RIGHT arm. His left arm is the one raised to the wall. We see the back of the hand, with the fingers pointing down. The thumb should be on the viewer's right, the front side of his body, next to his thigh.",
+            "fingers": [
+              "thumb (thin, on the right, beside the trouser leg)",
+              "index finger (short and stubby)",
+              "middle finger",
+              "ring finger",
+              "little finger (hidden or merged with the others)"
+            ],
+            "pass": false,
+            "problems": [
+              "I can only count three clear fingers plus a thin thumb-like shape, and the fingers are short and blocky.",
+              "The finger outlines are fused together, and the extra vertical lines under the fingertips make it hard to tell where each finger ends.",
+              "The thumb is a thin sliver that merges into the trouser outline, so it does not read as a thumb attached properly at the base of the palm.",
+              "The hand is oddly proportioned and narrow where it joins the cuff, so the wrist and hand structure looks unnatural."
+            ]
+          },
+          {
+            "who": "Man in beret touching wall (right)",
+            "part": "feet",
+            "legs": "The man is in profile facing right, so the viewer sees his right side. The raised leg on the step (right of picture) overlaps the planted leg, so it is the nearer leg, his RIGHT. The planted leg on the floor (left of picture) is his LEFT. The legs overlap in side view, so the inner sides face each other across the picture. The raised right leg's inner side is toward the left, facing the planted leg. The planted left leg's inner side is toward the right.",
+            "feet": [
+              {
+                "leg": "left (planted on floor, left of picture)",
+                "insideSide": "right (toward the other leg, as seen from the profile view)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (raised on step, right of picture)",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Forgotten Palace Wakes",
+      "angle": "vertical cutaway section through the palace",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small folding fan held by a woman in the salon",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn, flat colour, one cel-shadow tone, thin hatching on brick and stone, risograph print feel, paper grain. A tall cutaway section of a small neoclassical Madrid palace, drawn straight-on like a dollhouse, standing in a central column 40% wide, top to bottom. The left 30% and right 30% strips of the picture are plain flat cream (#F1E5B8) ground for the whole height, no detail. Inside the column, stacked floors: a cellar with grey-olive (#757265) stone vaults, a ground-floor salon with yellow (#F1CF43) walls, a tall window and framed paintings (abstract shapes, no text), and an attic roof with ivy and a missing tile patch, hard dark-brown (#261F01) shadows. Left half of the palace still ruined with cracks and ivy, right half freshly restored. In the salon, small figures in profile, absorbed in conversation: an older woman, skin #757265, in a long boxy small-check wool coat over a drapey dark skirt, olive trail sneakers; a young man, skin #B8A55A, in a plum-free dark overshirt, wide pleated olive trousers, loafers, tiny glasses; a seated man, skin #F1E5B8, in a cropped mohair cardigan, bandana at the throat, stacking olive trousers. Faces a few dashes, no smiles. Five fingers, natural hands. Only palette colours with tints and shades. The folding fan in the older woman's hand is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "No plain area for type: the cutaway house, with its ivy and damaged wall, fills almost the whole width. Only about 11% of the picture is left clear on each side, and the ivy and cracked wall reach x≈0.11. The left and right strips are not clean and are far smaller than the quarter of the picture needed for a headline. Shrink the building, or move it so that one side has a clean, plain panel of about 25–30% width.",
+          "The people are anatomically fine: each has two arms, two legs, two hands and two feet, with no extra limbs. The only fault is the lack of clear space for type."
+        ],
+        "people": [
+          {
+            "who": "Old woman standing at left with fan",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.38,
+                0.56,
+                0.45,
+                0.6
+              ],
+              [
+                0.39,
+                0.62,
+                0.43,
+                0.66
+              ]
+            ],
+            "feetBox": [
+              0.3,
+              0.68,
+              0.44,
+              0.75
+            ]
+          },
+          {
+            "who": "Standing man in the middle with glasses",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.5,
+                0.61,
+                0.54,
+                0.65
+              ]
+            ],
+            "feetBox": [
+              0.5,
+              0.6,
+              0.6,
+              0.75
+            ]
+          },
+          {
+            "who": "Seated man at right on stool",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.65,
+                0.62,
+                0.7,
+                0.66
+              ],
+              [
+                0.68,
+                0.63,
+                0.73,
+                0.67
+              ]
+            ],
+            "feetBox": [
+              0.62,
+              0.65,
+              0.77,
+              0.75
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

@@ -66,3 +66,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Sat 5 Dec, 13:00: 063's picks as one carousel (Ben, 4 Dec: all three): 1B Bridge Over Troubled Traffic as the cover, then 3C The Wild Gets Right of Way and 2B A Bridge for the Wild, each with its top pair of close-ups.
 - Sun 6 Dec: 064 posts nothing automatically (a moving day, like 059: Ben, 5 Dec). Ben posts 2A A Diamond in the Rough by hand as a Reel at 13:00; 1B Pressure Made This Star and 3A Born One Hundred Miles Down stay in the archive (archiveOnly), 1B seen through its making-of reel on Mon 7 Dec.
 - Mon 7 Dec, 13:00: 065's picks as one carousel: 5A Soft Gold From Angus as the cover, then 6A The Softest Comeback and 7A Have You Any Cashmere?, each with its top pair of close-ups.
+- Tue 8 Dec, 13:00: 066's picks as one carousel: 2B A Forgotten Palace Wakes as the cover, then 1C Salons Rise From Ruin and 3C Once Upon a Whim, each with its top pair of close-ups.

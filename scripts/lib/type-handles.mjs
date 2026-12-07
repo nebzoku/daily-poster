@@ -10,6 +10,7 @@ export const TYPE_HANDLES = {
   // "The League of Moveable Type": "",
   // "Etcetera Type Co": "",
   // designers
+  "Maksym Kobuzan": "mkobuzan",   // Ben, 7 Dec 2026
   // "Luigi Gorlero": "",
   // "Nunzio Mazzaferro": "",
 };

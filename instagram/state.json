@@ -585,6 +585,23 @@
       "slot": "2026-12-07 08:00",
       "at": "2026-12-07T08:11:35.996Z",
       "id": "17913332643656924,18169667131493961,18122163329020158,17920497846523372,18097989674693816,18130493914910465,18428035132152056,18105005498431721,18126792626283963"
+    },
+    "poster:showcase/065-soft-gold-from-angus.jpg": {
+      "slot": "2026-12-07 10:30",
+      "at": "2026-12-07T11:10:43.274Z",
+      "id": "18350924623287725"
+    },
+    "poster:showcase/065-the-softest-comeback.jpg": {
+      "slot": "2026-12-07 10:30",
+      "at": "2026-12-07T11:10:43.274Z",
+      "id": "18350924623287725",
+      "in": "poster:showcase/065-soft-gold-from-angus.jpg"
+    },
+    "poster:showcase/065-have-you-any-cashmere.jpg": {
+      "slot": "2026-12-07 10:30",
+      "at": "2026-12-07T11:10:43.274Z",
+      "id": "18350924623287725",
+      "in": "poster:showcase/065-soft-gold-from-angus.jpg"
     }
   },
   "slots": {
@@ -623,7 +640,8 @@
     "2026-12-05 08:00": "stories:2026-12-05",
     "2026-12-05 10:30": "poster:showcase/063-bridge-over-troubled-traffic.jpg",
     "2026-12-06 08:00": "stories:2026-12-06",
-    "2026-12-07 08:00": "stories:2026-12-07"
+    "2026-12-07 08:00": "stories:2026-12-07",
+    "2026-12-07 10:30": "poster:showcase/065-soft-gold-from-angus.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

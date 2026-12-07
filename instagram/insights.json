@@ -44,7 +44,7 @@
           "comments": 0
         },
         "2026-12-07": {
-          "likes": 51,
+          "likes": 52,
           "comments": 0
         }
       },
@@ -956,14 +956,14 @@
           "comments": 1
         },
         "2026-12-07": {
-          "likes": 21,
+          "likes": 22,
           "comments": 1
         }
       },
       "trial": "finished-first"
     }
   },
-  "updated": "2026-12-07T10:13:18.787Z",
+  "updated": "2026-12-07T11:12:50.264Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -3504,7 +3504,7 @@
           "comments": 0
         },
         "2026-12-07": {
-          "likes": 5,
+          "likes": 6,
           "comments": 0
         }
       }
@@ -3653,7 +3653,20 @@
           "comments": 0
         },
         "2026-12-07": {
-          "likes": 2,
+          "likes": 3,
+          "comments": 0
+        }
+      }
+    },
+    "18350924623287725": {
+      "id": "18350924623287725",
+      "permalink": "https://www.instagram.com/p/DgpSllxGuzM/",
+      "posted": "2026-12-07T11:10:39+0000",
+      "title": "Soft Gold From Angus",
+      "issue": "065",
+      "history": {
+        "2026-12-07": {
+          "likes": 0,
           "comments": 0
         }
       }

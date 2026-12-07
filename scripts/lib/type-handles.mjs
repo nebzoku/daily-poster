@@ -6,7 +6,7 @@ export const TYPE_HANDLES = {
   // foundries
   "Collletttivo": "collletttivo",   // Ben, 7 Dec 2026
   // "Velvetyne": "",
-  // "Tunera Type Foundry": "",
+  "Tunera Type Foundry": "tunera.xyz",   // Ben, 7 Dec 2026
   // "The League of Moveable Type": "",
   // "Etcetera Type Co": "",
   // designers

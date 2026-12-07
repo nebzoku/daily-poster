@@ -12,7 +12,7 @@
 set -u
 [ "$(TZ=Europe/London date +%u)" = "1" ] || { echo "Moodboard notes: not Monday."; exit 0; }
 hour=$(TZ=Europe/London date +%-H)
-[ "$hour" -ge 2 ] || { echo "Moodboard notes: before 2am, GitHub's schedule still has time."; exit 0; }
+[ "$hour" -ge 4 ] || { echo "Moodboard notes: before 4am, GitHub's own slots (03:41, 03:53) still have time."; exit 0; }
 [ "$hour" -lt 12 ] || { echo "Moodboard notes: past noon, leaving them."; exit 0; }
 week=$(TZ=Europe/London date +%G-w%V)
 since=$(TZ=Europe/London date -d 'today 00:00' -u +%FT%TZ)

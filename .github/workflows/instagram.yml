@@ -56,6 +56,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/followups.sh || echo "::warning::Couldn't check the follow-ups."
 
+      # Back-up for the two Monday notes workflows the Weekly moodboard (05:47 London) reads: GitHub's own schedule
+      # missed both on 7 Dec 2026. Starts each once on a Monday morning if this week's notes aren't there.
+      - name: Make sure the moodboard's notes are on their way
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/inspiration-catchup.sh || echo "::warning::Couldn't check the moodboard notes."
+
       - name: Post what's due
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}

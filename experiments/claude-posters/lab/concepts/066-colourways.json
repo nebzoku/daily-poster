@@ -1,0 +1,667 @@
+{
+ "c1": {
+  "a": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Salons rise",
+    "from ruin"
+   ],
+   "subline": "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "crop": [
+    0.04,
+    0.0,
+    0.92,
+    1.0
+   ],
+   "fy": 0.97,
+   "boxRows": [
+    1.5,
+    6.75
+   ],
+   "split": 5,
+   "cells": 16,
+   "bg": "#FAF5E6",
+   "type": "#261F01",
+   "text": "#261F01",
+   "remap": {}
+  },
+  "b": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Salons rise",
+    "from ruin"
+   ],
+   "subline": "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "crop": [
+    0.04,
+    0.0,
+    0.92,
+    1.0
+   ],
+   "fy": 0.97,
+   "boxRows": [
+    1.5,
+    6.75
+   ],
+   "split": 5,
+   "cells": 16,
+   "bg": "#F1CF43",
+   "type": "#261F01",
+   "text": "#261F01",
+   "remap": {}
+  },
+  "c": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Salons rise",
+    "from ruin"
+   ],
+   "subline": "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream.",
+   "finish": "inked-deboss",
+   "stock": "uncoated",
+   "crop": [
+    0.04,
+    0.0,
+    0.92,
+    1.0
+   ],
+   "fy": 0.97,
+   "boxRows": [
+    1.5,
+    6.75
+   ],
+   "split": 5,
+   "cells": 16,
+   "bg": "#261F01",
+   "type": "#F1E5B8",
+   "text": "#F1E5B8",
+   "remap": {}
+  }
+ },
+ "c2": {
+  "a": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "A FORGOTTEN",
+    "PALACE WAKES"
+   ],
+   "subline": "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+   "finish": "screen",
+   "stock": "rough",
+   "tones": [
+    "#261F01",
+    "#757265",
+    "#AEADA8",
+    "#FAF5E6"
+   ],
+   "gamma": 1.0,
+   "type": "#261F01",
+   "text": "#261F01",
+   "tape": "#FFFFFF",
+   "remap": {},
+   "top": 60,
+   "sky": "#F4DFB0",
+   "wakeRow": 4.5
+  },
+  "b": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "A FORGOTTEN",
+    "PALACE WAKES"
+   ],
+   "subline": "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+   "finish": "screen",
+   "stock": "rough",
+   "tones": [
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F1CF43"
+   ],
+   "gamma": 1.0,
+   "type": "#261F01",
+   "text": "#261F01",
+   "tape": "#FFFFFF",
+   "remap": {},
+   "top": 60,
+   "sky": "#F4DFB0",
+   "wakeRow": 4.5
+  },
+  "c": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "A FORGOTTEN",
+    "PALACE WAKES"
+   ],
+   "subline": "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+   "finish": "screen",
+   "stock": "rough",
+   "tones": [
+    "#F1E5B8",
+    "#AEADA8",
+    "#545248",
+    "#261F01"
+   ],
+   "gamma": 1.0,
+   "type": "#F1E5B8",
+   "text": "#F1E5B8",
+   "tape": "#757265",
+   "remap": {},
+   "top": 60,
+   "sky": "#F4DFB0",
+   "wakeRow": 4.5
+  }
+ },
+ "c3": {
+  "a": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONCE",
+    "UPON",
+    "A",
+    "WHIM"
+   ],
+   "subline": "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+   "finish": "riso",
+   "stock": "smooth",
+   "crop": [
+    0.49,
+    0.0,
+    0.51,
+    0.53
+   ],
+   "fy": 0.3,
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "maskAmount": 0.2,
+   "masks": [
+    {
+     "kind": "stretch",
+     "box": [
+      4,
+      2,
+      4,
+      1
+     ],
+     "dir": "y",
+     "at": 420
+    },
+    {
+     "kind": "pixel",
+     "box": [
+      0,
+      4,
+      3,
+      2
+     ],
+     "n": 6,
+     "hl": [
+      3,
+      2
+     ]
+    },
+    {
+     "kind": "zoom",
+     "box": [
+      5,
+      6,
+      3,
+      2
+     ],
+     "zoom": 2.2,
+     "at": [
+      870,
+      1290
+     ]
+    }
+   ],
+   "veil": "#261F01",
+   "amount": 0.62,
+   "type": "#F1E5B8",
+   "text": "#F1E5B8",
+   "remap": {}
+  },
+  "b": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONCE",
+    "UPON",
+    "A",
+    "WHIM"
+   ],
+   "subline": "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+   "finish": "riso",
+   "stock": "smooth",
+   "crop": [
+    0.49,
+    0.0,
+    0.51,
+    0.53
+   ],
+   "fy": 0.3,
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "maskAmount": 0.2,
+   "masks": [
+    {
+     "kind": "stretch",
+     "box": [
+      4,
+      2,
+      4,
+      1
+     ],
+     "dir": "y",
+     "at": 420
+    },
+    {
+     "kind": "pixel",
+     "box": [
+      0,
+      4,
+      3,
+      2
+     ],
+     "n": 6,
+     "hl": [
+      3,
+      2
+     ]
+    },
+    {
+     "kind": "zoom",
+     "box": [
+      5,
+      6,
+      3,
+      2
+     ],
+     "zoom": 2.2,
+     "at": [
+      870,
+      1290
+     ]
+    }
+   ],
+   "veil": "#261F01",
+   "amount": 0.62,
+   "type": "#F1E5B8",
+   "text": "#F1E5B8",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#F1E5B8": "#F1CF43",
+    "#B1982F": "#B1A886",
+    "#B1A886": "#B1982F",
+    "#D4B63A": "#D4CAA2",
+    "#D4CAA2": "#D4B63A",
+    "#F5DF9D": "#F5EDD1",
+    "#F5EDD1": "#F5DF9D",
+    "#FAEDCF": "#FAF5E6",
+    "#FAF5E6": "#FAEDCF"
+   }
+  },
+  "c": {
+   "cols": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "hl": "#4CEBEB",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONCE",
+    "UPON",
+    "A",
+    "WHIM"
+   ],
+   "subline": "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+   "finish": "riso",
+   "stock": "smooth",
+   "crop": [
+    0.49,
+    0.0,
+    0.51,
+    0.53
+   ],
+   "fy": 0.3,
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "maskAmount": 0.2,
+   "masks": [
+    {
+     "kind": "stretch",
+     "box": [
+      4,
+      2,
+      4,
+      1
+     ],
+     "dir": "y",
+     "at": 420
+    },
+    {
+     "kind": "pixel",
+     "box": [
+      0,
+      4,
+      3,
+      2
+     ],
+     "n": 6,
+     "hl": [
+      3,
+      2
+     ]
+    },
+    {
+     "kind": "zoom",
+     "box": [
+      5,
+      6,
+      3,
+      2
+     ],
+     "zoom": 2.2,
+     "at": [
+      870,
+      1290
+     ]
+    }
+   ],
+   "veil": "#F1E5B8",
+   "amount": 0.55,
+   "type": "#261F01",
+   "text": "#261F01",
+   "remap": {}
+  }
+ }
+}

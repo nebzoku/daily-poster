@@ -7,6 +7,7 @@
 // otherwise it warns when the token is close to expiring.
 import { writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { tagHandles } from "../lib/type-handles.mjs";
 import { join } from "node:path";
 import { SITE, DATA, STATE, BACKFILL, SLOTS, WINDOW_MS, readJSON, writeJSON, loadState, londonDate, londonToUtc, addDays,
   pendingPosters, posterImage, posterReel, posterMedia, posterZooms, posterMakingOf, briefImages, briefStories, url, posterPictureStatus } from "./common.mjs";
@@ -28,7 +29,8 @@ const TAGS = (issue, type, extra) => `#dailyposter #dailyposter${pad(issue)} #po
 // Posters the machine makes are credited to Daily Poster, curated by Ben (Ben, 26 Nov 2026: so it's clear the machine
 // writes the brief and makes the posters, with a human in the loop setting the direction).
 const creditLine = (p) => (p.designer === "Daily Poster" ? "Made by Daily Poster, curated by @benjamin_harwood" : `Poster by ${p.instagram ? "@" + p.instagram.replace(/^@/, "") : p.designer}`);
-const typeLine = (t) => `${t.display}${t.libre ? ` by ${t.libre.designer} (${t.libre.foundry})` : ""} and ${t.text}`;
+// Ben, 7 Dec 2026: designers and foundries are @-tagged where their handle is known (scripts/lib/type-handles.mjs).
+const typeLine = (t) => tagHandles(`${t.display}${t.libre ? ` by ${t.libre.designer} (${t.libre.foundry})` : ""} and ${t.text}`);
 export function posterCaption(p, brief, others = []) {
   return [
     p.title,
@@ -40,7 +42,7 @@ export function posterCaption(p, brief, others = []) {
     brief.story.summary,
     "",
     `Source: ${brief.story.source}`,
-    `Type: ${p.typeUsed || typeLine(brief.type)}`,   // typeUsed: when a poster sets its own
+    `Type: ${p.typeUsed ? tagHandles(p.typeUsed) : typeLine(brief.type)}`,   // typeUsed: when a poster sets its own
     creditLine(p),
     "",
     // A line on how it was made, when the archive entry has one (handy for moving posters).
@@ -58,7 +60,7 @@ export function makingOfCaption(p, brief) {
     `How Daily Poster No. ${pad(brief.issue)} came together, from an empty artboard to the print.`,
     "",
     // Ben, 4 Dec 2026: people ask which typeface it is, so the reel names it like the poster captions do
-    `Type: ${p.typeUsed || typeLine(brief.type)}`,
+    `Type: ${p.typeUsed ? tagHandles(p.typeUsed) : typeLine(brief.type)}`,
     creditLine(p),
     "",
     "Today's brief is live at dailyposter.design",
@@ -77,7 +79,7 @@ export function briefCaption(brief, past = false) {
       : `Three headlines to choose from, today's palette, a typeface pairing, images and 3D renders, all at dailyposter.design. Make a poster, tag @dailyposter.design and add #dailyposter${pad(brief.issue)}.`,
     "",
     // A libre face gets its own line: who made it, and that it's free to download from the brief.
-    ...(brief.type?.libre ? [`Today's headline face is ${brief.type.display} by ${brief.type.libre.designer}, from ${brief.type.libre.foundry}: free and open source, and you can download it from the brief.`, ""] : []),
+    ...(brief.type?.libre ? [tagHandles(`Today's headline face is ${brief.type.display} by ${brief.type.libre.designer}, from ${brief.type.libre.foundry}: free and open source, and you can download it from the brief.`), ""] : []),
     TAGS(brief.issue, brief.type),
   ].join("\n");
 }

@@ -29,6 +29,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 64 (7 Dec 2026): tag the type designers and foundries
+- **@ the designers and foundries in every caption's Type line** (Ben, 7 Dec: so they might reshare): the grid posts,
+  the brief post and the making-of and moving-poster reels, by-hand captions included. Handles live in
+  `scripts/lib/type-handles.mjs` (`TYPE_HANDLES`, keyed by the name as credited); `post.mjs` swaps each known name for
+  its @handle. Only add a handle that has been checked on the account itself; a name without one stays plain text.
+
 ### Round 63 (6 Dec 2026): the subject in front of the headline, for depth
 - **Let the subject stand in front of the type** (Ben on 065 7A: "the goat needs to be cut out and isolated over the
   word, so its horns and head are poking over the top of the word; this should add some depth"). Set the headline

@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-07",
+    "issue": 66,
+    "colour": "Yellow",
+    "headline": "Once Upon a Whim",
+    "bg": "#F1CF43",
+    "thumb": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Nyght Serif",
+    "text": "Archivo Narrow",
+    "css": "/fonts/libre/nyght-serif.css"
+  },
+  {
     "date": "2026-12-06",
     "issue": 65,
     "colour": "Lime",

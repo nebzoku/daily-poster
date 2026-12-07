@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-06",
-  "issue": 65,
-  "generatedAt": "2026-12-06T05:11:14.953Z",
+  "date": "2026-12-07",
+  "issue": 66,
+  "generatedAt": "2026-12-07T05:09:53.781Z",
   "colour": {
-    "name": "Lime",
-    "yesterday": "Green",
-    "tomorrow": "Yellow"
+    "name": "Yellow",
+    "yesterday": "Lime",
+    "tomorrow": "Orange"
   },
   "story": {
-    "title": "Meet the goats soft-launching Scottish-grown cashmere",
-    "summary": "A herd of goats on a farm in Angus, Scotland, is being raised for cashmere, helping bring Scottish-grown fibre back into production. The story is a small, hopeful one about farming, textiles and the soft-launch of a local luxury material.",
-    "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-12-05T22:37:56.000Z",
-    "theme": "farming and textiles"
+    "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+    "summary": "Madrid's Palacio del Capricho, an 18th-century palace built for the Duchess of Osuna, has been rescued from ruin and opened to the public for the first time. Its salons once hosted works by Goya and the debates of the duchess's circle.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+    "published": "2026-12-06T09:00:50.000Z",
+    "theme": "architecture and restoration"
   },
   "headlines": [
-    "Have You Any Cashmere?",
-    "Soft Gold From Angus",
-    "The Softest Comeback"
+    "Once Upon a Whim",
+    "A Forgotten Palace Wakes",
+    "Salons Rise From Ruin"
   ],
   "sublines": [
-    "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
-    "Fine undercoat fibre from the herd is being brought back to Scottish farming and textiles.",
-    "From Highland weather to a finished fibre, the goats are testing whether Scotland can grow its own luxury wool."
+    "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+    "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+    "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#B5E643",
-      "#DBECC1",
-      "#6F7467",
-      "#192400"
+      "#F1CF43",
+      "#F1E5B8",
+      "#757265",
+      "#261F01"
     ]
   },
   "always": [
@@ -39,62 +39,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Indigo",
-    "hex": "#473CED",
+    "name": "Teal",
+    "hex": "#4CEBEB",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#B5E643",
+      "colour": "#F1CF43",
       "steps": [
-        "#84A92F",
-        "#9FCA3A",
-        "#CFEE9D",
-        "#E5F5CF"
+        "#B1982F",
+        "#D4B63A",
+        "#F5DF9D",
+        "#FAEDCF"
       ]
     },
     {
-      "colour": "#DBECC1",
+      "colour": "#F1E5B8",
       "steps": [
-        "#A1AD8D",
-        "#C1D0AA",
-        "#E7F2D6",
-        "#F1F8E9"
+        "#B1A886",
+        "#D4CAA2",
+        "#F5EDD1",
+        "#FAF5E6"
       ]
     },
     {
-      "colour": "#6F7467",
+      "colour": "#757265",
       "steps": [
-        "#50534A",
-        "#61655A",
-        "#ACAEA9",
-        "#D5D6D3"
+        "#545248",
+        "#666458",
+        "#AEADA8",
+        "#D6D5D3"
       ]
     },
     {
-      "colour": "#192400",
+      "colour": "#261F01",
       "steps": [
-        "#0F1700",
-        "#151E00",
-        "#969895",
-        "#CCCCCB"
+        "#191401",
+        "#201A01",
+        "#989795",
+        "#CDCCCB"
       ]
     }
   ],
   "type": {
-    "id": "sprat",
-    "display": "Sprat",
-    "text": "Epilogue",
+    "id": "nyght-serif",
+    "display": "Nyght Serif",
+    "text": "Archivo Narrow",
     "libre": {
-      "foundry": "Collletttivo",
-      "designer": "Ethan Nakache",
-      "url": "https://www.collletttivo.it/typefaces/sprat"
+      "foundry": "Tunera Type Foundry",
+      "designer": "Maksym Kobuzan",
+      "url": "https://www.tunera.xyz/"
     },
-    "reason": "Sprat's soft, characterful curves echo the warmth and handmade feel of fibre, farming and a small-scale revival.",
-    "css": "/fonts/libre/sprat.css",
-    "displayUrl": "https://www.collletttivo.it/typefaces/sprat",
-    "textUrl": "https://fonts.google.com/specimen/Epilogue",
-    "download": "/fonts/libre/sprat.zip"
+    "reason": "An elegant, high-contrast serif carries the gilded salons and Enlightenment-era grace of a palace brought back from ruin.",
+    "css": "/fonts/libre/nyght-serif.css",
+    "displayUrl": "https://www.tunera.xyz/",
+    "textUrl": "https://fonts.google.com/specimen/Archivo+Narrow",
+    "download": "/fonts/libre/nyght-serif.zip"
   },
   "grid": {
     "format": "A-size",
@@ -112,248 +112,231 @@
   },
   "images": [
     {
-      "id": "unsplash:vysW9fIycSc",
+      "id": "unsplash:7eCcYQ-zOpc",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Misty green hills surround a tranquil lake",
-      "credit": "Manoa Angelo",
-      "creditUrl": "https://unsplash.com/@manrason?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/misty-green-hills-surround-a-tranquil-lake-vysW9fIycSc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Misty green hills surround a tranquil lake",
-      "thumb": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1784021637550-a748a60df85b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-06/design-01-2160.jpg"
+      "title": "lighted chandelier inside white and brown building",
+      "credit": "Diogo Nunes",
+      "creditUrl": "https://unsplash.com/@dialex?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/lighted-chandelier-inside-white-and-brown-building-7eCcYQ-zOpc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "lighted chandelier inside white and brown building",
+      "thumb": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-01-2160.jpg"
     },
     {
-      "id": "unsplash:CpBUZ4r7T-4",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "three white goats on rocky cliff",
-      "credit": "Chirag Saini",
-      "creditUrl": "https://unsplash.com/@chirag14?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/three-white-goats-on-rocky-cliff-CpBUZ4r7T-4?utm_source=daily_poster&utm_medium=referral",
-      "alt": "three white goats on rocky cliff",
-      "thumb": "https://images.unsplash.com/photo-1562499247-7b4b540eadcd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1562499247-7b4b540eadcd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-06/design-02-2160.jpg"
-    },
-    {
-      "id": "met:199059",
+      "id": "met:382296",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Goat, ca. 1770–80",
-      "credit": "Ralph Wood the Younger",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/199059",
-      "page": "https://www.metmuseum.org/art/collection/search/199059",
-      "alt": "Goat",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-15624-071.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-15624-071.jpg",
-      "local": "media/2026-12-06/image-03-2160.jpg"
+      "title": "L'Assemblee au Salon, 1783",
+      "credit": "François Nicolas Barthélemy Dequevauviller",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/382296",
+      "page": "https://www.metmuseum.org/art/collection/search/382296",
+      "alt": "L'Assemblee au Salon",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-38255-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-38255-001.jpg",
+      "local": "media/2026-12-07/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:UVn6DOXA4c0",
+      "id": "unsplash:96rbOzqaQNw",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A woman and goats gaze at a misty landscape",
-      "credit": "Ola Zarko",
-      "creditUrl": "https://unsplash.com/@olazarko?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-woman-and-goats-gaze-at-a-misty-landscape-UVn6DOXA4c0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A woman and goats gaze at a misty landscape",
-      "thumb": "https://images.unsplash.com/photo-1746365237838-410c3c2bd439?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1746365237838-410c3c2bd439?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-06/design-04-2160.jpg"
+      "title": "An ornate golden chandelier hangs below a richly painted ceiling",
+      "credit": "William Dmytrow",
+      "creditUrl": "https://unsplash.com/@williamdmytrow?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/an-ornate-golden-chandelier-hangs-below-a-richly-painted-ceiling-96rbOzqaQNw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "An ornate golden chandelier hangs below a richly painted ceiling",
+      "thumb": "https://images.unsplash.com/photo-1778975144946-787c8a51ace4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JuYXRlJTIwZ2lsZGVkJTIwY2VpbGluZ3xlbnwxfHx8fDE3OTY2MjAxOTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1778975144946-787c8a51ace4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JuYXRlJTIwZ2lsZGVkJTIwY2VpbGluZ3xlbnwxfHx8fDE3OTY2MjAxOTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-03-2160.jpg"
     },
     {
-      "id": "met:7748",
+      "id": "met:389915",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Spinning Wheel, 1700–1800",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/7748",
-      "page": "https://www.metmuseum.org/art/collection/search/7748",
-      "alt": "Spinning Wheel",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/83500.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/83500.jpg",
-      "local": "media/2026-12-06/image-05-2160.jpg"
+      "title": "Wall Elevation for a Salon, ca. 1780",
+      "credit": "Jean Démosthène Dugourc",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/389915",
+      "page": "https://www.metmuseum.org/art/collection/search/389915",
+      "alt": "Wall Elevation for a Salon",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP223344.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP223344.jpg",
+      "local": "media/2026-12-07/image-04-2160.jpg"
     },
     {
-      "id": "unsplash:nvdGm7Vto2E",
+      "id": "unsplash:7UXsy-gEfss",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a bird sitting on top of a hill next to the ocean",
-      "credit": "Mathieu Dupuis",
-      "creditUrl": "https://unsplash.com/@mattydps?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-bird-sitting-on-top-of-a-hill-next-to-the-ocean-nvdGm7Vto2E?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a bird sitting on top of a hill next to the ocean",
-      "thumb": "https://images.unsplash.com/photo-1689254486263-70ec7c99f561?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1689254486263-70ec7c99f561?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z29hdCUyMGhpbGxzaWRlfGVufDF8fHx8MTc5NjUzMzg3NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-06/design-06-2160.jpg"
+      "title": "a blue couch sitting on top of a tiled floor",
+      "credit": "Kate Che",
+      "creditUrl": "https://unsplash.com/@k_che?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-blue-couch-sitting-on-top-of-a-tiled-floor-7UXsy-gEfss?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a blue couch sitting on top of a tiled floor",
+      "thumb": "https://images.unsplash.com/photo-1653553380708-856a1dc6f1c2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1653553380708-856a1dc6f1c2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-05-2160.jpg"
     },
     {
-      "id": "met:551828",
+      "id": "met:649896",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Goat amulet, 200 BCE–200 CE",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/551828",
-      "page": "https://www.metmuseum.org/art/collection/search/551828",
-      "alt": "Goat amulet",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-30_8_354_EGDP023565.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-30_8_354_EGDP023565.jpg",
-      "local": "media/2026-12-06/image-07-2160.jpg"
+      "title": "Salon Orchestra Meier, 1911",
+      "credit": "Moriz Jung",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/649896",
+      "page": "https://www.metmuseum.org/art/collection/search/649896",
+      "alt": "Salon Orchestra Meier",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP850437.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP850437.jpg",
+      "local": "media/2026-12-07/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:hcG8Fg8Eurk",
+      "id": "unsplash:sYUxpXuHcEA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A house with a red roof is in a green valley",
-      "credit": "Joseph Corl",
-      "creditUrl": "https://unsplash.com/@jcorl?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-house-with-a-red-roof-is-in-a-green-valley-hcG8Fg8Eurk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A house with a red roof is in a green valley",
-      "thumb": "https://images.unsplash.com/photo-1751974713009-72b5fdf75056?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1751974713009-72b5fdf75056?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-06/design-08-2160.jpg"
+      "title": "Ornate interior with golden statues, chandeliers, and large windows",
+      "credit": "Ana Soares",
+      "creditUrl": "https://unsplash.com/@analuisasoares?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/ornate-interior-with-golden-statues-chandeliers-and-large-windows-sYUxpXuHcEA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Ornate interior with golden statues, chandeliers, and large windows",
+      "thumb": "https://images.unsplash.com/photo-1781545442377-9f59c2b253bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1781545442377-9f59c2b253bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-07-2160.jpg"
     },
     {
-      "id": "met:43286",
+      "id": "met:285471",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Goat, 18th century",
-      "credit": "China",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/43286",
-      "page": "https://www.metmuseum.org/art/collection/search/43286",
-      "alt": "Goat",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/204731.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/204731.jpg",
-      "local": "media/2026-12-06/image-09-2160.jpg"
+      "title": "The Salon of 1852, 1852",
+      "credit": "Gustave Le Gray",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/285471",
+      "page": "https://www.metmuseum.org/art/collection/search/285471",
+      "alt": "The Salon of 1852",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP110078.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP110078.jpg",
+      "local": "media/2026-12-07/image-08-2160.jpg"
     },
     {
-      "id": "unsplash:eEDJbwyJ7t8",
+      "id": "unsplash:cAZpfis0aCo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Sheep grazing in a foggy field with bare trees",
-      "credit": "T",
-      "creditUrl": "https://unsplash.com/@tanyabarrow?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/sheep-grazing-in-a-foggy-field-with-bare-trees-eEDJbwyJ7t8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Sheep grazing in a foggy field with bare trees",
-      "thumb": "https://images.unsplash.com/photo-1772372043619-c58978e0a2a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1772372043619-c58978e0a2a9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8Z3JlZW4lMjBwYXN0dXJlJTIwbWlzdHxlbnwxfHx8fDE3OTY1MzM4NzV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-06/design-10-2160.jpg"
+      "title": "Ornate golden mirror reflecting a grand hall with paintings",
+      "credit": "mana5280",
+      "creditUrl": "https://unsplash.com/@mana5280?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/ornate-golden-mirror-reflecting-a-grand-hall-with-paintings-cAZpfis0aCo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Ornate golden mirror reflecting a grand hall with paintings",
+      "thumb": "https://images.unsplash.com/photo-1775688739921-da1de9019196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1775688739921-da1de9019196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-09-2160.jpg"
+    },
+    {
+      "id": "met:633313",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Sookh-Vilas Palace Garden, 1880–90",
+      "credit": "Lala Deen Dayal",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/633313",
+      "page": "https://www.metmuseum.org/art/collection/search/633313",
+      "alt": "Sookh-Vilas Palace Garden",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP273661.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP273661.jpg",
+      "local": "media/2026-12-07/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:R53t-Tg6J4c",
+      "id": "unsplash:Ng5onpi5iRQ",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "plain white textured plaster surface",
-      "credit": "NordWood Themes",
-      "creditUrl": "https://unsplash.com/@nordwood?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/plain-white-textured-plaster-surface-R53t-Tg6J4c?utm_source=daily_poster&utm_medium=referral",
-      "alt": "plain white textured plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a piece of paper with a brown background",
+      "credit": "Pixelbuddha Studio",
+      "creditUrl": "https://unsplash.com/@pixelbuddhastudio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-piece-of-paper-with-a-brown-background-Ng5onpi5iRQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a piece of paper with a brown background",
+      "thumb": "https://images.unsplash.com/photo-1706790608211-4c03fd4f4d33?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1706790608211-4c03fd4f4d33?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:xTaOPMa6wAE",
+      "id": "unsplash:shLU6SZfIQY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "beige linen fabric texture background",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "beige linen fabric texture background",
-      "thumb": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A textured surface of thin gold leaf with deep creases and metallic highlights",
+      "credit": "Kier in Sight Archives",
+      "creditUrl": "https://unsplash.com/@kierinsightarchives?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/textured-gold-leaf-surface-shLU6SZfIQY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A textured surface of thin gold leaf with deep creases and metallic highlights",
+      "thumb": "https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2lsZGVkJTIwbGVhZiUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2lsZGVkJTIwbGVhZiUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:yI3weKNBRTc",
+      "id": "unsplash:_9OR8-bLHbE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "gray concrete painted wall",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/gray-concrete-painted-wall-yI3weKNBRTc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "gray concrete painted wall",
-      "thumb": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmVsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "red textile with black shadow",
+      "credit": "Matthew Ball",
+      "creditUrl": "https://unsplash.com/@tex450?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-textile-with-black-shadow-_9OR8-bLHbE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red textile with black shadow",
+      "thumb": "https://images.unsplash.com/photo-1620672071216-3a509d222bfe?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c2lsayUyMGRhbWFzayUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1620672071216-3a509d222bfe?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c2lsayUyMGRhbWFzayUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:SWy0WAO12P8",
+      "id": "unsplash:FpwR-wfUhDA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up of a gray fabric texture",
-      "credit": "engin akyurt",
-      "creditUrl": "https://unsplash.com/@enginakyurt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-gray-fabric-texture-SWy0WAO12P8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a gray fabric texture",
-      "thumb": "https://images.unsplash.com/photo-1643313262988-cdc5f50c6019?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1643313262988-cdc5f50c6019?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NTMzODc1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A light grey concrete wall with a subtle mottled texture",
+      "credit": "Artur Solarz",
+      "creditUrl": "https://unsplash.com/@cptlajmenko?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/light-grey-concrete-wall-texture-FpwR-wfUhDA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A light grey concrete wall with a subtle mottled texture",
+      "thumb": "https://images.unsplash.com/photo-1617713965103-9fda56c89fad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1617713965103-9fda56c89fad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "sewing needle",
-      "material": "polished steel",
-      "image": "media/2026-12-06/object-1.png",
-      "thumb": "media/2026-12-06/object-1-thumb.png",
-      "model": null,
-      "texture": {
-        "title": "Blue Metal Plate",
-        "url": "https://polyhaven.com/a/blue_metal_plate"
+      "name": "chandelier",
+      "material": "tarnished brass",
+      "image": "media/2026-12-07/object-1.png",
+      "thumb": "media/2026-12-07/object-1-thumb.png",
+      "model": {
+        "title": "787102 Montare Osgona chandelier",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-9cb5d13365904384a835e438e6cfebfc",
+        "licence": "CC Attribution",
+        "creator": "LIGHTSTAR GROUP",
+        "creatorUrl": "https://sketchfab.com/LIGHT_STAR_GROUP"
       },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-06/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "spindle",
-      "material": "polished brass",
-      "image": "media/2026-12-06/object-2.png",
-      "thumb": "media/2026-12-06/object-2-thumb.png",
+      "name": "baroque chair",
+      "material": "gilded aged bronze",
+      "image": "media/2026-12-07/object-2.png",
+      "thumb": "media/2026-12-07/object-2-thumb.png",
       "model": {
-        "title": "Spindle",
+        "title": "Baroque Chair",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-05bedd0ca3d44ccb840599bc9563f056",
-        "licence": "CC0 Public Domain",
-        "creator": "Virtual Museums of Małopolska",
-        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+        "url": "https://sketchfab.com/3d-models/none-abcd019dee44409ba99e6c738419e165",
+        "licence": "CC Attribution",
+        "creator": "Sebastian.Dohnal",
+        "creatorUrl": "https://sketchfab.com/Sebastian.Dohnal"
       },
-      "texture": {
-        "title": "Crepe Satin",
-        "url": "https://polyhaven.com/a/crepe_satin"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-06/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "farm gate",
-      "material": "weathered galvanised steel",
-      "image": "media/2026-12-06/object-3.png",
-      "thumb": "media/2026-12-06/object-3-thumb.png",
+      "name": "classical urn",
+      "material": "worn marble",
+      "image": "media/2026-12-07/object-3.png",
+      "thumb": "media/2026-12-07/object-3-thumb.png",
       "model": {
-        "title": "Farm Gate",
+        "title": "Stone vase 1",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-664d076855174a4aa57c5706f2a09b94",
-        "licence": "CC0 Public Domain",
-        "creator": "Stuffin3D.com",
-        "creatorUrl": "https://sketchfab.com/noobozkurt"
+        "url": "https://sketchfab.com/3d-models/none-90d1bb1a3b524c269b920b5da61a8f68",
+        "licence": "CC Attribution",
+        "creator": "3dhdscan",
+        "creatorUrl": "https://sketchfab.com/3dhdscan"
       },
-      "texture": {
-        "title": "Worn Corrugated Iron",
-        "url": "https://polyhaven.com/a/worn_corrugated_iron"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-06/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

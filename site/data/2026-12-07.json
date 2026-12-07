@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-07",
+  "issue": 66,
+  "generatedAt": "2026-12-07T05:09:53.781Z",
+  "colour": {
+    "name": "Yellow",
+    "yesterday": "Lime",
+    "tomorrow": "Orange"
+  },
+  "story": {
+    "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+    "summary": "Madrid's Palacio del Capricho, an 18th-century palace built for the Duchess of Osuna, has been rescued from ruin and opened to the public for the first time. Its salons once hosted works by Goya and the debates of the duchess's circle.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
+    "published": "2026-12-06T09:00:50.000Z",
+    "theme": "architecture and restoration"
+  },
+  "headlines": [
+    "Once Upon a Whim",
+    "A Forgotten Palace Wakes",
+    "Salons Rise From Ruin"
+  ],
+  "sublines": [
+    "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+    "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+    "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F1CF43",
+      "#F1E5B8",
+      "#757265",
+      "#261F01"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Teal",
+    "hex": "#4CEBEB",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F1CF43",
+      "steps": [
+        "#B1982F",
+        "#D4B63A",
+        "#F5DF9D",
+        "#FAEDCF"
+      ]
+    },
+    {
+      "colour": "#F1E5B8",
+      "steps": [
+        "#B1A886",
+        "#D4CAA2",
+        "#F5EDD1",
+        "#FAF5E6"
+      ]
+    },
+    {
+      "colour": "#757265",
+      "steps": [
+        "#545248",
+        "#666458",
+        "#AEADA8",
+        "#D6D5D3"
+      ]
+    },
+    {
+      "colour": "#261F01",
+      "steps": [
+        "#191401",
+        "#201A01",
+        "#989795",
+        "#CDCCCB"
+      ]
+    }
+  ],
+  "type": {
+    "id": "nyght-serif",
+    "display": "Nyght Serif",
+    "text": "Archivo Narrow",
+    "libre": {
+      "foundry": "Tunera Type Foundry",
+      "designer": "Maksym Kobuzan",
+      "url": "https://www.tunera.xyz/"
+    },
+    "reason": "An elegant, high-contrast serif carries the gilded salons and Enlightenment-era grace of a palace brought back from ruin.",
+    "css": "/fonts/libre/nyght-serif.css",
+    "displayUrl": "https://www.tunera.xyz/",
+    "textUrl": "https://fonts.google.com/specimen/Archivo+Narrow",
+    "download": "/fonts/libre/nyght-serif.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:7eCcYQ-zOpc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "lighted chandelier inside white and brown building",
+      "credit": "Diogo Nunes",
+      "creditUrl": "https://unsplash.com/@dialex?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/lighted-chandelier-inside-white-and-brown-building-7eCcYQ-zOpc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "lighted chandelier inside white and brown building",
+      "thumb": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-01-2160.jpg"
+    },
+    {
+      "id": "met:382296",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "L'Assemblee au Salon, 1783",
+      "credit": "François Nicolas Barthélemy Dequevauviller",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/382296",
+      "page": "https://www.metmuseum.org/art/collection/search/382296",
+      "alt": "L'Assemblee au Salon",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-38255-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-38255-001.jpg",
+      "local": "media/2026-12-07/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:96rbOzqaQNw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "An ornate golden chandelier hangs below a richly painted ceiling",
+      "credit": "William Dmytrow",
+      "creditUrl": "https://unsplash.com/@williamdmytrow?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/an-ornate-golden-chandelier-hangs-below-a-richly-painted-ceiling-96rbOzqaQNw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "An ornate golden chandelier hangs below a richly painted ceiling",
+      "thumb": "https://images.unsplash.com/photo-1778975144946-787c8a51ace4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JuYXRlJTIwZ2lsZGVkJTIwY2VpbGluZ3xlbnwxfHx8fDE3OTY2MjAxOTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1778975144946-787c8a51ace4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JuYXRlJTIwZ2lsZGVkJTIwY2VpbGluZ3xlbnwxfHx8fDE3OTY2MjAxOTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-03-2160.jpg"
+    },
+    {
+      "id": "met:389915",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Wall Elevation for a Salon, ca. 1780",
+      "credit": "Jean Démosthène Dugourc",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/389915",
+      "page": "https://www.metmuseum.org/art/collection/search/389915",
+      "alt": "Wall Elevation for a Salon",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP223344.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP223344.jpg",
+      "local": "media/2026-12-07/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:7UXsy-gEfss",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a blue couch sitting on top of a tiled floor",
+      "credit": "Kate Che",
+      "creditUrl": "https://unsplash.com/@k_che?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-blue-couch-sitting-on-top-of-a-tiled-floor-7UXsy-gEfss?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a blue couch sitting on top of a tiled floor",
+      "thumb": "https://images.unsplash.com/photo-1653553380708-856a1dc6f1c2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1653553380708-856a1dc6f1c2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-05-2160.jpg"
+    },
+    {
+      "id": "met:649896",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Salon Orchestra Meier, 1911",
+      "credit": "Moriz Jung",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/649896",
+      "page": "https://www.metmuseum.org/art/collection/search/649896",
+      "alt": "Salon Orchestra Meier",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP850437.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP850437.jpg",
+      "local": "media/2026-12-07/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:sYUxpXuHcEA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Ornate interior with golden statues, chandeliers, and large windows",
+      "credit": "Ana Soares",
+      "creditUrl": "https://unsplash.com/@analuisasoares?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/ornate-interior-with-golden-statues-chandeliers-and-large-windows-sYUxpXuHcEA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Ornate interior with golden statues, chandeliers, and large windows",
+      "thumb": "https://images.unsplash.com/photo-1781545442377-9f59c2b253bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1781545442377-9f59c2b253bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-07-2160.jpg"
+    },
+    {
+      "id": "met:285471",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "The Salon of 1852, 1852",
+      "credit": "Gustave Le Gray",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/285471",
+      "page": "https://www.metmuseum.org/art/collection/search/285471",
+      "alt": "The Salon of 1852",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP110078.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP110078.jpg",
+      "local": "media/2026-12-07/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:cAZpfis0aCo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Ornate golden mirror reflecting a grand hall with paintings",
+      "credit": "mana5280",
+      "creditUrl": "https://unsplash.com/@mana5280?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/ornate-golden-mirror-reflecting-a-grand-hall-with-paintings-cAZpfis0aCo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Ornate golden mirror reflecting a grand hall with paintings",
+      "thumb": "https://images.unsplash.com/photo-1775688739921-da1de9019196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1775688739921-da1de9019196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-07/design-09-2160.jpg"
+    },
+    {
+      "id": "met:633313",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Sookh-Vilas Palace Garden, 1880–90",
+      "credit": "Lala Deen Dayal",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/633313",
+      "page": "https://www.metmuseum.org/art/collection/search/633313",
+      "alt": "Sookh-Vilas Palace Garden",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP273661.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP273661.jpg",
+      "local": "media/2026-12-07/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:Ng5onpi5iRQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a piece of paper with a brown background",
+      "credit": "Pixelbuddha Studio",
+      "creditUrl": "https://unsplash.com/@pixelbuddhastudio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-piece-of-paper-with-a-brown-background-Ng5onpi5iRQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a piece of paper with a brown background",
+      "thumb": "https://images.unsplash.com/photo-1706790608211-4c03fd4f4d33?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1706790608211-4c03fd4f4d33?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:shLU6SZfIQY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A textured surface of thin gold leaf with deep creases and metallic highlights",
+      "credit": "Kier in Sight Archives",
+      "creditUrl": "https://unsplash.com/@kierinsightarchives?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/textured-gold-leaf-surface-shLU6SZfIQY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A textured surface of thin gold leaf with deep creases and metallic highlights",
+      "thumb": "https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2lsZGVkJTIwbGVhZiUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2lsZGVkJTIwbGVhZiUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:_9OR8-bLHbE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red textile with black shadow",
+      "credit": "Matthew Ball",
+      "creditUrl": "https://unsplash.com/@tex450?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-textile-with-black-shadow-_9OR8-bLHbE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red textile with black shadow",
+      "thumb": "https://images.unsplash.com/photo-1620672071216-3a509d222bfe?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c2lsayUyMGRhbWFzayUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1620672071216-3a509d222bfe?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c2lsayUyMGRhbWFzayUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:FpwR-wfUhDA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A light grey concrete wall with a subtle mottled texture",
+      "credit": "Artur Solarz",
+      "creditUrl": "https://unsplash.com/@cptlajmenko?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/light-grey-concrete-wall-texture-FpwR-wfUhDA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A light grey concrete wall with a subtle mottled texture",
+      "thumb": "https://images.unsplash.com/photo-1617713965103-9fda56c89fad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1617713965103-9fda56c89fad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "chandelier",
+      "material": "tarnished brass",
+      "image": "media/2026-12-07/object-1.png",
+      "thumb": "media/2026-12-07/object-1-thumb.png",
+      "model": {
+        "title": "787102 Montare Osgona chandelier",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-9cb5d13365904384a835e438e6cfebfc",
+        "licence": "CC Attribution",
+        "creator": "LIGHTSTAR GROUP",
+        "creatorUrl": "https://sketchfab.com/LIGHT_STAR_GROUP"
+      },
+      "texture": null
+    },
+    {
+      "name": "baroque chair",
+      "material": "gilded aged bronze",
+      "image": "media/2026-12-07/object-2.png",
+      "thumb": "media/2026-12-07/object-2-thumb.png",
+      "model": {
+        "title": "Baroque Chair",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-abcd019dee44409ba99e6c738419e165",
+        "licence": "CC Attribution",
+        "creator": "Sebastian.Dohnal",
+        "creatorUrl": "https://sketchfab.com/Sebastian.Dohnal"
+      },
+      "texture": null
+    },
+    {
+      "name": "classical urn",
+      "material": "worn marble",
+      "image": "media/2026-12-07/object-3.png",
+      "thumb": "media/2026-12-07/object-3-thumb.png",
+      "model": {
+        "title": "Stone vase 1",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-90d1bb1a3b524c269b920b5da61a8f68",
+        "licence": "CC Attribution",
+        "creator": "3dhdscan",
+        "creatorUrl": "https://sketchfab.com/3dhdscan"
+      },
+      "texture": null
+    }
+  ]
+}

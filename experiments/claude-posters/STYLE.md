@@ -103,6 +103,20 @@ grotesque lines in grey boxes over a busy grid) and his notes on the first take.
   the same size and weight as the subline, and its labels (weekday letters) on the same pitch and columns as the data
   they head, so they line up.
 
+### Round 65 (8 Dec 2026): write the composition first, as one paragraph
+- **Before designing each concept, write its composition as one plain descriptive paragraph** (Ben, 8 Dec, on the
+  three test posters built from @grapharchive's written descriptions: "super nice, weirdly better than the others").
+  Write it the way a sharp caption describes a finished poster: where the type sits and how big, what the one large
+  element is, how much stays open, the colours, the small-type zones, and the rhythm (e.g. "Large thin serif words
+  occupy the narrow spaces along alternating sides ... a continuous fine outline bends around them ... the centre
+  left open"). Five to seven sentences, concrete, no rules language. Then build to that paragraph, and let the day's
+  story supply the content (the queue line, the 복, the greeting), not more layers.
+- **One idea, few parts.** If the paragraph needs more than one big element plus the type and the small type, cut
+  until it doesn't. No collage of treatments unless the paragraph is about the collage. The rules still apply to the
+  execution; they are checks, not the starting point.
+- The paragraph goes into the concept note (a "Composition:" line) and, in a sentence, into the message to Ben.
+  Worked examples: `concepts/t067g-c1..c3.tpl.js` (the three reinterpreted descriptions).
+
 ### Round 64 (7 Dec 2026): tag the type designers and foundries
 - **@ the designers and foundries in every caption's Type line** (Ben, 7 Dec: so they might reshare): the grid posts,
   the brief post and the making-of and moving-poster reels, by-hand captions included. Handles live in

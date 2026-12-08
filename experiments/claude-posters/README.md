@@ -34,7 +34,8 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
 2. `cd lab && npm install` (fontsource text faces). If the brief's fonts aren't covered, add them: Google faces via
    `npm i @fontsource/<slug>` and an entry in the `FS` map in `index.html`; the libre faces are already linked.
    Load every face you use with `fonts([...])` before drawing.
-3. Concept step for each of the three (write it at the top of each template): the story in one line, the everyday
+3. Concept step for each of the three (write it at the top of each template): first the composition as one plain
+   descriptive paragraph, like a caption describing the finished poster (STYLE.md Round 65), then build to it; then the story in one line, the everyday
    thing people recognise, the visual idea, the image and why, a mood check. Use different headlines from the brief
    and different layout systems and treatments across the three, and different from yesterday (see `log.md`).
    Mix the type too: across the three, include a serif headline in sentence case and a sans in all caps. On serif

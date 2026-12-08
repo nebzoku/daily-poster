@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-08",
+  "style": "a",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Fortune on the Wall",
+      "angle": "one-point interior, bank branch seen straight on from the customer side of the counter",
+      "headlineZone": "top",
+      "highlightElement": "a single calendar hanging on the wall behind the counter, its picture panel solid blue",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped bands for glows, thin-line hatching texture, risograph print feel with paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF plus tints and shades. The top 30% of the picture is plain flat #FFDCD1 ground with no detail and no line work. Below it, a strong one-point perspective view of a South Korean bank branch interior: a long teller counter receding to a back wall, empty hooks and pale rectangular marks on the wall where calendars used to hang, a taped paper apology note on the glass door at one side (no readable writing, just scribbled grey lines), ticket-queue chairs, floorboard lines on the floor. Small in the middle distance, a bank teller seen from behind in outfit: oversized brushed-wool blazer in #7D6E69 past the hip, pinstripe straight trousers, leopard-free plain kitten heels, hair pulled back, skin #FFDCD1; beside her an older Korean man in profile in a long checked wool overcoat #3A1004 and dad cap, skin #7D6E69, small dash eyes, heavy brow, hands with five fingers clasped behind his back. Hard-edged window-light shadows across the floor. The calendar is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman in gray blazer and striped trousers (center), hand 1: The hand is not properly drawn. It is only a small triangular wedge poking out from the sleeve edge, with no clear palm, wrist or fingers.; The fingers can't be counted one by one, and no thumb can be identified or checked for the correct side.; The shape looks like a detached flap or a stray fragment, not a hand connected to the wrist. It reads as a broken or missing hand.; The left arm hangs down in the gray sleeve, but the hand doesn't continue it naturally.",
+          "Older man in plaid coat and flat cap (right of center), hand 1: The hand is a mitten-like lump with a few stray scribbled lines on the knuckle area. The individual fingers cannot be counted reliably.; No clear thumb. Nothing is visible on the correct side for a left hand seen from the back, and the thumb is not tucked in a readable way.; The curled fingers at the bottom are stacked as fused, tube-like rounded bands. They have no clear knuckles or fingertips.; The wrist and cuff junction is muddled. A grey patch of skin or sleeve sits behind the hand and looks like a second wrist or an extra piece. The hand is hard to read as attached to the sleeve.; The scribbled lines near the knuckles look like a forked or extra finger shape."
+        ],
+        "people": [
+          {
+            "who": "Woman in gray blazer and striped trousers (center)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.49,
+                0.6,
+                0.53,
+                0.63
+              ]
+            ],
+            "feetBox": [
+              0.5,
+              0.71,
+              0.64,
+              0.9
+            ]
+          },
+          {
+            "who": "Older man in plaid coat and flat cap (right of center)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.77,
+                0.68,
+                0.83,
+                0.72
+              ]
+            ],
+            "feetBox": [
+              0.67,
+              0.79,
+              0.79,
+              0.89
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in gray blazer and striped trousers (center)",
+            "part": "hand 1",
+            "arm": "The woman in the gray blazer is seen from behind, facing away from us toward the wall. The boxed hand belongs to her arm on the viewer's left, which is her LEFT arm. The arm hangs down from her shoulder, and the hand is at the bottom of the sleeve. In the close-up we see only a small sliver of the hand, and it is too small to tell whether it shows the palm or the back. The thumb side can't be determined.",
+            "fingers": [
+              "Only a small triangular sliver is visible at the cuff edge.",
+              "It has an internal line that could mark one finger tip or a fold.",
+              "No finger can be named reliably as a thumb, index, middle, ring or little finger."
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is not properly drawn. It is only a small triangular wedge poking out from the sleeve edge, with no clear palm, wrist or fingers.",
+              "The fingers can't be counted one by one, and no thumb can be identified or checked for the correct side.",
+              "The shape looks like a detached flap or a stray fragment, not a hand connected to the wrist. It reads as a broken or missing hand.",
+              "The left arm hangs down in the gray sleeve, but the hand doesn't continue it naturally."
+            ]
+          },
+          {
+            "who": "Woman in gray blazer and striped trousers (center)",
+            "part": "feet",
+            "legs": "Woman seen largely from behind. Her left leg is on the picture-left and her right leg on the picture-right. The inner side of the left leg is the picture-right side, and the inner side of the right leg is the picture-left side.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right side of picture (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left side of picture (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in plaid coat and flat cap (right of center)",
+            "part": "hand 1",
+            "arm": "The older man's LEFT arm. He is in 3/4 profile facing the viewer's left, so we see his left side. The arm hangs down the right edge of his plaid coat and the hand is tucked behind or beside his back. The back of the hand is towards us. For a left hand seen from the back with the fist curled, the thumb should be on the viewer's right, towards the outside. Here no thumb can be seen on either side.",
+            "fingers": [
+              "Possible index finger (curled, only a few stray lines, not clearly separate)",
+              "Possible middle finger (curled, merges with the index)",
+              "Possible ring finger (stacked rounded shape at the bottom, fused with its neighbours)",
+              "Possible little finger (stacked rounded shape at the bottom, fused with its neighbours)",
+              "Thumb: not identifiable"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a mitten-like lump with a few stray scribbled lines on the knuckle area. The individual fingers cannot be counted reliably.",
+              "No clear thumb. Nothing is visible on the correct side for a left hand seen from the back, and the thumb is not tucked in a readable way.",
+              "The curled fingers at the bottom are stacked as fused, tube-like rounded bands. They have no clear knuckles or fingertips.",
+              "The wrist and cuff junction is muddled. A grey patch of skin or sleeve sits behind the hand and looks like a second wrist or an extra piece. The hand is hard to read as attached to the sleeve.",
+              "The scribbled lines near the knuckles look like a forked or extra finger shape."
+            ]
+          },
+          {
+            "who": "Older man in plaid coat and flat cap (right of center)",
+            "part": "feet",
+            "legs": "The man is in profile facing left in the picture. His LEFT leg is the near one (the large leg in front), and his RIGHT leg is behind it, with only a sliver showing on the picture's right. The legs overlap, so the inner side of each leg faces the other leg, along the line of sight, and is hidden.",
+            "feet": [
+              {
+                "leg": "left (near leg)",
+                "insideSide": "Hidden. The shoe is a side profile with the toe to the left, so its outer side faces the viewer and its inside faces the right leg behind it.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far leg)",
+                "insideSide": "Only the heel and back of the shoe show on the right. The foot is mostly hidden behind the near shoe, and its inside faces the near leg.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Twelve Months of Luck",
+      "angle": "very high looking down, bird's-eye on a table with a giant hand entering from the edge",
+      "headlineZone": "column-left",
+      "highlightElement": "a small calendar page held in the hand, its red-circled date marker solid blue",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small breaks, flat colour, one cel-shadow tone per surface, thin-line hatching, risograph print feel, paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF plus tints and shades. The left 45% of the picture, top to bottom, is plain flat #FFDCD1 ground, no detail and nothing crossing it. The subject fills the right 55%, bleeding off the right edge: a very high top-down view of a wooden desk of floorboard-like grain in #7D6E69 shades, on which twelve small monthly calendar sheets are fanned out in a grid, plus a small ceramic bowl, a pen, a pair of round glasses and a few coins. A giant hand enters from the right edge, only the hand, wrist and a short sleeve cuff of a chunky #F1592A cable-knit with the sleeve cut off by the frame, never an elbow, skin #3A1004 mid-deep tone, anatomically right with five fingers and full-length thumb, pinching one calendar sheet. Hard-edged shadow shapes cast by the hand and sheets. Everything stays in the right part, nothing touches the left plain area. The calendar page marker is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters, numbers or logos; sheets show only abstract grey grid lines.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person at right edge in orange sweater (only the arm/hand and part of the torso are visible)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.46,
+                0.22,
+                0.89,
+                0.47
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person at right edge in orange sweater (only the arm/hand and part of the torso are visible)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the person in the orange sweater at the right edge. The cuffed sleeve runs back to the upper right. It joins a shoulder above the torso that shows at the right edge. This person faces left toward the table, so their right side is at the top of the picture. That makes it their RIGHT arm. We see the back of the hand, with the fingers pointing left. The thumb is on the lower side, toward the person's own body and the viewer's bottom. For a right hand held palm-down, that is the correct side.",
+            "fingers": [
+              "little finger (top left, extended)",
+              "ring finger (extended, below the little finger)",
+              "middle finger (extended, longest)",
+              "index finger (curled down into the shadow toward the paper)",
+              "thumb (lower right, pinching the paper corner with the index finger)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Year Everyone Wanted",
+      "angle": "low angle worm's-eye looking up at a crowd queued at a bank door",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small calendar rolled in the hand of the person at the front of the queue, solid blue",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone, stepped sky bands, thin-line hatching, risograph print feel, paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF plus tints and shades. The top 22% and bottom 22% of the picture are plain flat #FFDCD1 ground, no detail. The middle band holds a dramatic very-low worm's-eye view looking up at a bank entrance on a winter morning: glass door with a taped blank apology note, tall facade in #7D6E69 with brick courses, and a long queue of Korean people seen from behind and in profile, small faces drawn with few lines: an elderly woman in a long small-check wool coat and grey ribbed socks with chunky olive trail sneakers, skin #FFDCD1 tinted; a young man in cropped mohair cardigan with bandana and wide olive trousers, skin #7D6E69; a middle-aged woman in a funnel-neck track pullover over tartan skirt with round glasses, skin #3A1004 lighter shade; a man in a long muted overcoat and black beanie holding a phone. Each has a different build and hairstyle. Hands show five fingers. Breath puffs, hard shadows. The calendar is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Fortune on the Wall",
+      "angle": "lone object in a big space, slightly fish-eye view of a living room wall",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the calendar on the wall, its picture area solid blue",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small breaks, flat colour, one cel-shadow tone per surface, thin-line hatching and floorboard texture, risograph print feel, paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF plus tints and shades. The subject stands in a central column 40% wide, top to bottom; the left 30% and right 30% strips are plain flat #FFDCD1 ground for the whole height, no detail. In the central column, a tall slightly fish-eye home interior in a Korean apartment: a tall wall in #7D6E69 with a single calendar hanging on a nail at upper centre, a stack of folded sheets below, a low wooden shelf with a small plant and a tea cup, a rolled floor mat, hard sunlight from a window casting a bright pool of #FFFFFF-tinted light and shadow on floorboards. At the bottom, a small figure seen from behind in profile: an older woman with a short permed hair, skin #FFDCD1 slightly deeper, in an oversized dark utility jacket over a pale gathered shirt-dress, bare legs, flat shoes, hand with five fingers raised to straighten the calendar. The calendar is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Woman in brown jacket seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.49,
+                0.6,
+                0.56,
+                0.65
+              ],
+              [
+                0.52,
+                0.79,
+                0.57,
+                0.83
+              ]
+            ],
+            "feetBox": [
+              0.39,
+              0.85,
+              0.55,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in brown jacket seen from behind",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the woman in the brown jacket, who is seen from behind and facing away from us. Her arm comes up from the shoulder on the viewer's right, which is her RIGHT arm. It is bent up beside her head with the back of the hand towards us. The thumb is on the viewer's right, away from her head.",
+            "fingers": [
+              "thumb (viewer's right, splayed out with a clear web gap)",
+              "index finger (tip at upper right of the finger group)",
+              "middle finger (tallest tip, centre)",
+              "ring finger (tip at upper left, slightly shorter)",
+              "little finger (hidden or tucked behind the ring finger)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in brown jacket seen from behind",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the woman in the brown jacket, who is seen from behind. It is her RIGHT arm, hanging down on the viewer's right. The back of the hand faces us, the fingers curl downward, and the thumb is on the viewer's left.",
+            "fingers": [
+              "thumb (short curled nub at the lower left)",
+              "index (curled)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, at the far right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in brown jacket seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind: the person's left leg is on the left of the picture and the right leg is on the right. The left leg's inner side faces right. The right leg's inner side faces left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

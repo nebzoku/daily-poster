@@ -29,6 +29,19 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 69 (8 Dec 2026): an eight-style cycle, the illustrated days spread out, and a mix day
+- **Eight styles, in this order, from No. 068** (Ben, 8 Dec: the illustrated and combined days sat back to back, two
+  illustration days running; "I don't mind a slower pace, it keeps the page more interesting"):
+  style = ORDER[(issue - 68) % 8], ORDER = [type and scanned paper, grid 32, illustrated, moving, described, combined,
+  classic, mix]. So 068 type, 069 grid 32, 070 illustrated, 071 moving, 072 described, 073 combined, 074 classic,
+  075 mix, 076 type again. The days that can carry an illustration (illustrated, combined, mix) are never next to each
+  other. This replaces the day numbers in Rounds 36, 66 and 67: name the style, not a number, in messages and log.md.
+- **The mix day** is a wildcard, not the combined style: each concept takes moves from two or three of the other seven
+  styles (grid 32 tiles on a scanned sheet; a described layout with an illustration; a classic threshold that also
+  moves, and so on), a different pairing on each concept and never a pairing already used on an earlier mix day
+  (log.md records the pairings). A concept that borrows from the moving style gets its .motion.tpl.js too. What works
+  can feed back into the styles it came from. The combined style stays its own slow, steered direction (Round 31).
+
 ### Round 68 (8 Dec 2026): when to put a fill behind type, how tight; repeating the headline block
 From Ben's three references (an outlined serif over a busy yellow collage, "schau" boxed over a busy duotone, stacked
 grotesque lines in grey boxes over a busy grid) and his notes on the first take.

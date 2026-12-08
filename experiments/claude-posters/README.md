@@ -22,9 +22,10 @@ Ben picks the ones to post; they go into the archive credited **Daily Poster** (
 ## The daily run
 **Style rotation (Ben, 27 Nov 2026, STYLE.md Round 36):** each morning's three concepts are all in one style, rotating
 day by day: day = `(issue - 57) % 5 + 1`: 1 classic, 2 type with scanned paper and handwriting, 3 moving, 4 illustrated,
-5 combined. From No. 068 it is seven days on trial (STYLE.md Rounds 66, 67): day = `(issue - 67) % 7 + 1`, with 6 described
+5 combined. From No. 068 it is eight styles in a new order (STYLE.md Round 69): style = ORDER[(issue - 68) % 8], ORDER = [type,
+grid 32, illustrated, moving, described, combined, classic, mix], with described
 (concepts from written poster descriptions in `inspiration/described/descriptions.json`, reinterpreted) and 7 grid 32
-(tiled and mosaic layouts on a 32 x 32 grid, `style7-refs.md`). Steps 3b and 3c below and the moving-poster section apply on their own days; on the other days skip them.
+(tiled and mosaic layouts on a 32 x 32 grid, `style7-refs.md`) and mix (each concept borrows from two or three styles). Steps 3b and 3c below and the moving-poster section apply on their own days; on the other days skip them.
 Picks go out on Instagram as one grid post a day (favourite as cover, other picks as slides).
 
 1. `git pull`. The brief's Unsplash photos can't be fetched from the sandbox, so `scripts/media.mjs` saves a design

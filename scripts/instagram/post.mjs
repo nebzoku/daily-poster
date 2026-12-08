@@ -8,6 +8,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { tagHandles } from "../lib/type-handles.mjs";
+import { tagSource } from "../lib/source-handles.mjs";   // Ben, 8 Dec 2026: @ the news source too
 import { join } from "node:path";
 import { SITE, DATA, STATE, BACKFILL, SLOTS, WINDOW_MS, readJSON, writeJSON, loadState, londonDate, londonToUtc, addDays,
   pendingPosters, posterImage, posterReel, posterMedia, posterZooms, posterMakingOf, briefImages, briefStories, url, posterPictureStatus } from "./common.mjs";
@@ -41,7 +42,7 @@ export function posterCaption(p, brief, others = []) {
     "",
     brief.story.summary,
     "",
-    `Source: ${brief.story.source}`,
+    `Source: ${tagSource(brief.story.source)}`,
     `Type: ${p.typeUsed ? tagHandles(p.typeUsed) : typeLine(brief.type)}`,   // typeUsed: when a poster sets its own
     creditLine(p),
     "",
@@ -60,6 +61,7 @@ export function makingOfCaption(p, brief) {
     `How Daily Poster No. ${pad(brief.issue)} came together, from an empty artboard to the print.`,
     "",
     // Ben, 4 Dec 2026: people ask which typeface it is, so the reel names it like the poster captions do
+    `Source: ${tagSource(brief.story.source)}`,
     `Type: ${p.typeUsed ? tagHandles(p.typeUsed) : typeLine(brief.type)}`,
     creditLine(p),
     "",
@@ -74,6 +76,7 @@ export function briefCaption(brief, past = false) {
       : `Today's brief, No. ${pad(brief.issue)}. Swipe for all three headlines.`,
     "",
     brief.story.summary,
+    `Source: ${tagSource(brief.story.source)}`,
     "",
     past ? `A new brief goes up every morning at dailyposter.design: three headlines to choose from, the day's palette, a typeface pairing, images and 3D renders. Make a poster, tag @dailyposter.design and add the day's number, like #dailyposter${pad(brief.issue)}.`
       : `Three headlines to choose from, today's palette, a typeface pairing, images and 3D renders, all at dailyposter.design. Make a poster, tag @dailyposter.design and add #dailyposter${pad(brief.issue)}.`,

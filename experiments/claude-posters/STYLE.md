@@ -118,6 +118,10 @@ grotesque lines in grey boxes over a busy grid) and his notes on the first take.
   Worked examples: `concepts/t067g-c1..c3.tpl.js` (the three reinterpreted descriptions).
 
 ### Round 64 (7 Dec 2026): tag the type designers and foundries
+- **And the news source** (Ben, 8 Dec): every caption with a source line (grid posts, brief posts, making-of and moving
+  reels) has "Source: @handle" (`scripts/lib/source-handles.mjs`, `tagSource()`), the name as plain text until Ben has
+  checked the handle. Each morning message lists the names in the next captions that still have no handle, so Ben can
+  find them.
 - **@ the designers and foundries in every caption's Type line** (Ben, 7 Dec: so they might reshare): the grid posts,
   the brief post and the making-of and moving-poster reels, by-hand captions included. Handles live in
   `scripts/lib/type-handles.mjs` (`TYPE_HANDLES`, keyed by the name as credited); `post.mjs` swaps each known name for

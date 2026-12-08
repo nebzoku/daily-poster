@@ -50,6 +50,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 064 Pressure Made This Star, making-of reel (artboard-first) | 5 Dec | 7 Dec | Mon 7 Dec, 17:00 | |
 | 065 Soft Gold From Angus, making-of reel (finished-first; site/media/ig/065-soft-gold-from-angus-making-of.mp4) | 6 Dec | 8 Dec | Tue 8 Dec, 17:00 | |
 | 066 A Forgotten Palace Wakes, making-of reel (artboard-first; site/media/ig/066-a-forgotten-palace-wakes-making-of.mp4) | 7 Dec | 9 Dec | Wed 9 Dec, 17:00 | |
+| 067 Twelve Months of Luck, making-of reel (finished-first; Ben, 8 Dec: 3C leads the carousel, the reel is concept 1's; site/media/ig/067-twelve-months-of-luck-making-of.mp4) | 8 Dec | 10 Dec | Thu 10 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -68,3 +69,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Sun 6 Dec: 064 posts nothing automatically (a moving day, like 059: Ben, 5 Dec). Ben posts 2A A Diamond in the Rough by hand as a Reel at 13:00; 1B Pressure Made This Star and 3A Born One Hundred Miles Down stay in the archive (archiveOnly), 1B seen through its making-of reel on Mon 7 Dec.
 - Mon 7 Dec, 13:00: 065's picks as one carousel: 5A Soft Gold From Angus as the cover, then 6A The Softest Comeback and 7A Have You Any Cashmere?, each with its top pair of close-ups.
 - Tue 8 Dec, 13:00: 066's picks as one carousel: 2B A Forgotten Palace Wakes as the cover, then 1C Salons Rise From Ruin and 3C Once Upon a Whim, each with its top pair of close-ups.
+- Wed 9 Dec, 13:00: 067's picks as one carousel: 3C Fortune on the Wall as the cover, then 2A The Year Everyone Wanted and 1A Twelve Months of Luck, each with its top pair of close-ups.

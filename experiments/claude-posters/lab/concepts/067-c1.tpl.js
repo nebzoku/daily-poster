@@ -57,7 +57,7 @@ window.POSTER = async () => {
     for (let d = 1; d <= days; d++) {
       const k = first + d - 1, col = k % 7, row = Math.floor(k / 7);
       const cx = x0 + cw * (col + 0.5), by = y0 + 44 + rowH * (row + 1);
-      const tgt = (m === 1 && d === 6) ? hlM : nums;   // 6 February 2027: Seollal
+      const tgt = (m === 1 && d === 6 && !C.hlEye) ? hlM : nums;   // 6 February 2027: Seollal (unless the highlight goes on the coin)
       tgt.g.font = `500 16px "${T}"`;   // the same size, weight and alignment as the subline and the weekday letters (Ben, 8 Dec)
        tgt.g.textAlign = 'center'; tgt.g.fillText(String(d), cx, by);
     }
@@ -104,8 +104,13 @@ window.POSTER = async () => {
     draw(g, tint(inter(days, bright), C.onCoin)); draw(g, tint(inter(days, relief), C.onRelief));
   }
   snap('step-coin-3', out);
-  draw(g, tint(hlM, C.hl));
-  snap('place-seollal', out);
+  if (C.hlEye && C.lumCoin) {
+    // Ben, 8 Dec: the blue goes on the coin itself, the bull's eye (measured on the photo as a fraction of the crop)
+    const k = C.circle ? (C.circleZoom ?? 1.07) : 1, ex = cx + (C.hlEye[0] - 0.5) * dia * k, ey = cy + (C.hlEye[1] - 0.5) * dia * k;
+    draw(g, tint(circleMask(ex, ey, C.hlR ?? 8), C.hl));
+    window.__eye = [ex, ey];
+    snap('place-eye', out);
+  } else { draw(g, tint(hlM, C.hl)); snap('place-seollal', out); }
 
   // small type in the bottom-left corner beside "of luck": furniture on column 0, the subline on column 2, both four
   // lines, last baselines on the bottom margin

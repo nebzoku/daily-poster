@@ -29,7 +29,12 @@
    "circleZoom": 1.16,
    "lumFloor": 0.3,
    "diffDays": true,
-   "onDark": "#FFDCD1"
+   "onDark": "#FFDCD1",
+   "hlEye": [
+    0.211,
+    0.327
+   ],
+   "hlR": 8
   },
   "b": {
    "finish": "foil-colour",
@@ -217,7 +222,8 @@
     0.84
    ],
    "tPage": 0.55,
-   "tuckB": -24
+   "tuckB": -24,
+   "lumFrame": true
   }
  },
  "c4": {

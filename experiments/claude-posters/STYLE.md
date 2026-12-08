@@ -127,6 +127,19 @@ grotesque lines in grey boxes over a busy grid) and his notes on the first take.
   `scripts/lib/type-handles.mjs` (`TYPE_HANDLES`, keyed by the name as credited); `post.mjs` swaps each known name for
   its @handle. Only add a handle that has been checked on the account itself; a name without one stays plain text.
 
+### Round 64 (8 Dec 2026): Nano Banana 3 against 2.1, side by side on 070
+- **Test the new image model on the next illustrated day** (Ben, 8 Dec: "Nano Banana 3 is out, maybe we should test on
+  our next illustration run and see if outputs improve"; he chose a side-by-side test). On No. 070 (11 Dec) the machine
+  draws the day's four scamps with Nano Banana 2.1 as usual (`scamps/2026-12-11/`), then the SAME four scene prompts,
+  with the same date-seeded style references, with Nano Banana 3 (`gemini-nano-banana-3`) into `scamps/2026-12-11/nb3/`
+  (`requests/illo-compare.txt`, `ILLO_SCENES_FROM` in `scripts/illo-gen.mjs`).
+- **The 070 morning run:** pull until both sets are in (up to 40 minutes, as for the scamps), look at all eight, and
+  send Ben a side-by-side sheet (scamp N from 2.1 beside scamp N from 3), judged on the things he has asked for: line,
+  flat colour and hatching true to style A, bold perspective, hands and limbs (the limb checker's result for each),
+  faces with character, the plain zone left clean for the type, the highlight on one element. Build the three concepts
+  from whichever scamp is strongest per scene (`SCAMPS_SUB=nb3` for a Nano Banana 3 one) and say which model each came
+  from. Ben decides whether 3 becomes the default (`GEMINI_IMAGE_MODEL`); until he does, 2.1 stays.
+
 ### Round 63 (6 Dec 2026): the subject in front of the headline, for depth
 - **Let the subject stand in front of the type** (Ben on 065 7A: "the goat needs to be cut out and isolated over the
   word, so its horns and head are poking over the top of the word; this should add some depth"). Set the headline

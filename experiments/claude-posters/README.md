@@ -62,6 +62,8 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    that concept's three colourways (A as drawn; B vivid and mid swapped; C vivid and pale swapped) and reports whether
    the highlight is in the scamp. Then `make.py` renders it with the other two. No posed, smiling close-up faces
    (STYLE.md Round 30). Log it as "illustrated (scamp NN, the move)".
+   On 070 (11 Dec) a Nano Banana 3 set of the same scene prompts also arrives in `scamps/2026-12-11/nb3/` (STYLE.md
+   Round 64): compare the two sets side by side for Ben and use `SCAMPS_SUB=nb3` for a concept built from a Nano Banana 3 scamp.
 4. Write the three templates and the colourways (only swap which palette colours play background / middle / type).
 4a. Mark the build steps in each template for the making-of reel (no effect on the poster): `snap('bg', out)` after the
    background, then after each move `snap('place-<x>', out)` (image or object placed), `snap('step-<group>-<n>', out)`

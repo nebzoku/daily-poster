@@ -111,6 +111,16 @@ jobs:
             if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ -f "experiments/claude-posters/scamps/$x/scamps.json" ]; then continue; fi
             node scripts/illo-gen.mjs "$x" "${{ github.event.inputs.count || 4 }}" || echo "::warning::No scamps for $x"
           done
+          # model comparisons (Ben, 8 Dec 2026): each line of requests/illo-compare.txt is "<date> <image model> <folder>".
+          # Once that date's own scamps are drawn, the same scene prompts are drawn again with the other model into
+          # scamps/<date>/<folder>/, so the two sets can be compared like for like.
+          [ -f requests/illo-compare.txt ] && grep -v '^#' requests/illo-compare.txt | while read -r x m f; do
+            [ -n "$x" ] && [ -n "$m" ] || continue
+            sj="experiments/claude-posters/scamps/$x/scamps.json"
+            [ -f "$sj" ] && grep -q '"file": "scamp-' "$sj" || continue                      # the day's own scamps first
+            [ -f "experiments/claude-posters/scamps/$x/${f:-$m}/scamps.json" ] && continue   # already drawn
+            GEMINI_IMAGE_MODEL="$m" ILLO_OUT="${f:-$m}" ILLO_SCENES_FROM="$sj" node scripts/illo-gen.mjs "$x" || echo "::warning::No $m comparison scamps for $x"
+          done
       - name: Save them
         run: |
           git config user.name "daily-poster-bot"

@@ -48,7 +48,11 @@ async function claudeTool(content, tool, max = 2000, tries = 2) {   // one retry
   try { return await claudeTool1(content, tool, max); } catch (e) { if (tries > 1) return claudeTool(content, tool, max, tries - 1); throw e; }
 }
 async function claudeTool1(content, tool, max) {
-  const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+  // ILLO_SCENES_FROM=<scamps.json> (Ben, 8 Dec 2026: test Nano Banana 3 side by side with 2.1): draw the scenes another
+// run already wrote, word for word, so two image models get identical prompts (and, seeded by the date, the same style
+// references) and only the drawing differs. No new prompts are written.
+const reuse = process.env.ILLO_SCENES_FROM ? JSON.parse(await readFile(process.env.ILLO_SCENES_FROM, "utf8")).scenes.map(({ file, check, model, error, style, illoStyle, ...sc }) => sc) : null;
+const res = reuse ? null : await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
     headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
     body: JSON.stringify({ model: CHECK_MODEL, max_tokens: max, tools: [tool], tool_choice: { type: "auto" },
       messages: [{ role: "user", content: [...content.slice(0, -1), { type: "text", text: `${content.at(-1).text}\n\nReply only by calling the ${tool.name} tool.` }] }] }) });
@@ -207,9 +211,10 @@ const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST
   headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
   body: JSON.stringify({ model: process.env.CLAUDE_MODEL || "claude-sonnet-5-5", max_tokens: 16000, tools: [tool], tool_choice: { type: "auto" },
     messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: guide.toString("base64") } }, { type: "text", text: `${ask}\n\nReply only by calling the scenes tool.` }] }] }) });
-if (!res.ok) throw new Error(`Claude API ${res.status}: ${await res.text()}`);
-const sbody = await res.json(), scenes = sbody.content.find((c) => c.type === "tool_use")?.input?.scenes;
-if (!scenes?.length) throw new Error(`No scenes came back (stop: ${sbody.stop_reason}).`);
+if (res && !res.ok) throw new Error(`Claude API ${res.status}: ${await res.text()}`);
+const sbody = res ? await res.json() : null, scenes = reuse || sbody.content.find((c) => c.type === "tool_use")?.input?.scenes;
+if (!scenes?.length) throw new Error(`No scenes came back (stop: ${sbody?.stop_reason}).`);
+if (reuse) console.log(`Reusing ${scenes.length} scenes from ${process.env.ILLO_SCENES_FROM}`);
 
 // 4. the images
 async function openai(prompt) {

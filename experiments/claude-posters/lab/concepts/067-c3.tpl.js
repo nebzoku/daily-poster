@@ -61,7 +61,17 @@ window.POSTER = async () => {
   // prints plain above the January heading
   const calm = rectMask({ x: fx + pr0[0] * fw, y: fTop + pr0[1] * fh, w: (pr0[2] - pr0[0]) * fw, h: ((C.calmTo ?? 0.385) - pr0[1]) * fh });
   const dark = cut(cut(inter(metal0, sil), bright), calm);
-  draw(g, tint(dark, C.dark)); draw(g, tint(bright, C.bright));
+  let keepFrame = null;
+  if (C.lumFrame) {
+    // Ben, 8 Dec (3C alt): no threshold. The photo's own tones as a luminance layer: around the frame the flat-fielded
+    // photo maps metal shadow -> dark, cloth -> the ground (so the cloth vanishes into it), highlight -> pale; inside
+    // the page the plain tones map ink -> dark, paper -> pale. Faded softly into the ground at the silhouette's edge.
+    const outer = tone(inter(Lv, cut(rectMask({ x: fx, y: fTop, w: fw, h: fh }), pageRect)), [C.dark, C.bg, C.bright]);
+    const inner = tone(inter(levels(src, 0.02, 0.98), pageRect), [C.dark, C.bright]);
+    const region = blurred(alphaThr(blurred(union(sil, pageRect), 16), 0.3), 4);   // broad enough to hold the ornaments, isolated specks of cloth drop out
+    draw(g, inter(outer, region)); draw(g, inner);
+    keepFrame = alphaThr(blurred(region, 2), 0.02);
+  } else { draw(g, tint(dark, C.dark)); draw(g, tint(bright, C.bright)); }
   snap('step-thr-2', out);
   // New Year's Day: one small blue square beside the first line of January
   const hx = fx + C.jan1[0] * fw, hy = fTop + C.jan1[1] * fh, hs = 14;
@@ -71,7 +81,9 @@ window.POSTER = async () => {
   // where a letter crosses the page it takes the dark as one zone (the letters cover the print beneath them); over the
   // metal it follows the frame's own edge, slightly closed; over the ground it stays pale (Round 50: the tone that
   // reads against what's under each part)
-  const frameM = union(pageRect, alphaThr(blurred(union(dark, inter(bright, sil)), 2.5), 0.4));   // a solid silhouette, so each letter flips cleanly
+  // tonal frame (C.lumFrame): the metal is close in tone to the ground, so the letters stay dark over it and flip only
+  // over the page, along its straight edge
+  const frameM = C.lumFrame ? pageRect : union(pageRect, alphaThr(blurred(union(dark, inter(bright, sil)), 2.5), 0.4));   // a solid silhouette, so each letter flips cleanly
 
   // small type either side of the frame by ON, first caps on the row-3 line: furniture ranged left on the left margin,
   // the subline ranged right on the right margin
@@ -91,7 +103,7 @@ window.POSTER = async () => {
   const cross = inter(head, frameM), rest = cut(head, frameM);
   snapLines(union(tint(rest, C.type), tint(cross, C.cross)), R);
   const pr = (gg, k) => {
-    printAll(gg, C, { seed: 6732, wear: 0.2 * k, spread: Math.min(0.85, 0.3 * k) });
+    printAll(gg, C, { seed: 6732, wear: 0.2 * k, spread: Math.min(0.85, 0.3 * k), ...(keepFrame ? { shapes: [keepFrame] } : {}) });   // a tonal frame keeps its tones, its edge printed
     printHead(gg, rest, C.type, C.finish, { bg: C.bg, seed: 6733, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
     printHead(gg, cross, C.cross, C.finish, { bg: C.dark, seed: 6734, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
   };

@@ -276,5 +276,39 @@
    "diffDays": true,
    "onDark": "#FFDCD1"
   }
+ },
+ "c6": {
+  "c": {
+   "finish": "stamp",
+   "stock": "uncoated",
+   "hl": "#2987F1",
+   "crop": [
+    0.136,
+    0.0666,
+    0.362,
+    0.872
+   ],
+   "jan1": [
+    0.27,
+    0.465
+   ],
+   "tBright": 0.6,
+   "tDark": 0.6,
+   "bg": "#F1592A",
+   "bright": "#FFF2EE",
+   "dark": "#3A1004",
+   "type": "#3A1004",
+   "cross": "#F1592A",
+   "text": "#3A1004",
+   "pageR": [
+    0.26,
+    0.24,
+    0.76,
+    0.84
+   ],
+   "tPage": 0.55,
+   "tuckB": -24,
+   "lumFrame": true
+  }
  }
 }

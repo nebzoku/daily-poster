@@ -29,12 +29,33 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 67 (8 Dec 2026): style 7, the 32 x 32 grid; highlight fills behind type; small repeated headlines
+- **A seventh style in the rotation** (Ben, 8 Dec, after the first tests: "love all of these"): **grid 32**, tiled and
+  mosaic layouts on a 32 x 32 grid (every brief-grid cell split 4 x 4: `g32(c, r, w, h)`, `GX32`, `GY32` in `lib.js`).
+  Moves from Ben's references (`style7-refs.md`; the screenshots kept encrypted): sliding-puzzle tiles cutting the type,
+  a contact sheet of many image cells with one bright traced line over it, a stepped pixel mosaic growing through the
+  headline, repeated type bands on a technical grid, outlined type with tiny numbered tags. Worked examples:
+  `lab/concepts/t7g-c1..c5.tpl.js`. The rotation is now seven days from No. 068: day = `(issue - 67) % 7 + 1`
+  (1 classic, 2 type and scanned paper, 3 moving, 4 illustrated, 5 combined, 6 described, 7 grid 32), so 072 is the
+  first day 6 and 073 the first day 7.
+- **Highlight fills behind type, on any style** (Ben: it feels more digital and helps legibility over busier grounds):
+  a flat box behind each headline line, snapped outward to the 32 grid, or a keyline that follows the letters
+  (`typeFill(head, R, { mode: 'box' | 'outline', pad })`, tinted in a paper colour, a tint or the vivid, drawn under the
+  type). Use it where the ground behind the headline is busy, instead of calming the image away. One fill colour per
+  poster; it is not the highlight colour (the highlight stays one small focal element). Small type may sit in small
+  black or dark boxes too, as in the references.
+- **Repeat the headline over and over at small sizes, in a geometric sans** (Ben: "we aren't doing that as much"): the
+  headline (or all three brief headlines) set small, row after row on the grid, as a field or a band, tone on tone or
+  in one ink (`repeatField(text, { font, size, rows })`). Geometric sans: the brief's sans when it is geometric (Onest,
+  Sora, Outfit, Work Sans and the like), otherwise Jost; note the face in `typeUsed` when it isn't the brief's. Bring it
+  in often, on any style day, as one of the morning's moves.
+
 ### Round 66 (8 Dec 2026): style 6, described posters (on trial)
 - **A sixth style in the rotation, on trial** (Ben, 8 Dec): **described**. Each concept starts from a written description
   of someone else's poster (@grapharchive's captions describe posters in words) and reinterprets it for the day's brief:
   the description gives the layout moves, the brief gives everything else (headlines, palette, faces, images, story).
-  From No. 068 the rotation is six days: day = `(issue - 67) % 6 + 1` (1 classic, 2 type and scanned paper, 3 moving,
-  4 illustrated, 5 combined, 6 described), so 068 is day 2 and 072 the first day 6.
+  From No. 068 the rotation is seven days (Round 67): day = `(issue - 67) % 7 + 1`, so 068 is day 2 and 072 the
+  first day 6.
 - **The descriptions come in by themselves**: `scripts/described.mjs` (the Described posters workflow, started each
   morning after the brief) reads @grapharchive's new captions through business discovery and saves OUR paraphrase of
   each layout (never the caption itself, never the poster) to `inspiration/described/descriptions.json`. On day 6 take

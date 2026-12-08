@@ -553,5 +553,89 @@
    "ink": "#E9DFFE",
    "field": "#8D2EEE"
   }
+ },
+ "c4": {
+  "a": {
+   "lines": [
+    "WORMS",
+    "MOVED",
+    "THE",
+    "EARTH"
+   ],
+   "img": "media/2026-11-30/design-06-2160.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.7,
+    0.8
+   ],
+   "blur": 1.4,
+   "cover": 0.3,
+   "dark": 0.05,
+   "small": [
+    0,
+    7
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "ink": "#25163B",
+   "field": "#8D2EEE",
+   "repeat": "WORMS MOVED THE EARTH",
+   "ghost": "#D8C9F7",
+   "fill": "#FFFFFF",
+   "fillMode": "box",
+   "fillPad": 10
+  }
+ },
+ "c5": {
+  "a": {
+   "lines": [
+    "WORMS",
+    "MOVED",
+    "THE",
+    "EARTH"
+   ],
+   "img": "media/2026-11-30/design-06-2160.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.7,
+    0.8
+   ],
+   "blur": 1.4,
+   "cover": 0.3,
+   "dark": 0.05,
+   "small": [
+    0,
+    7
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#FFFFFF",
+   "ink": "#25163B",
+   "field": "#8D2EEE",
+   "repeat": "WORMS MOVED THE EARTH",
+   "ghost": "#E9DFFE",
+   "fill": "#FFFFFF",
+   "fillMode": "outline",
+   "fillPad": 14
+  }
  }
 }

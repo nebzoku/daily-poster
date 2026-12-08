@@ -1458,3 +1458,35 @@ function fairyLights(photo, cols, o = {}) {
   draw(res.g, out);
   return res;
 }
+
+// ---------- round 67: the 32 x 32 grid, highlight fills behind type, repeated small headlines ----------
+// Ben, 8 Dec 2026 (style 7): every brief-grid cell split 4 x 4. g32(c, r, w, h) is a rect on it.
+const GX32 = (W - 2 * M) / 32, GY32 = (H - 2 * M) / 32;
+const g32 = (c, r, w = 1, h = 1) => ({ x: M + c * GX32, y: M + r * GY32, w: w * GX32, h: h * GY32 });
+// A highlight fill behind type (Ben, 8 Dec: it feels more digital and keeps type legible on a busy ground).
+// mode 'box': one flat box per placed line rect R, padded and snapped OUTWARD to the 32 grid (so its edges sit on
+//   grid lines); mode 'outline': a keyline that follows the letters' own shapes, `pad` px out from the ink.
+// Returns a mask: tint it in the fill colour and draw it under the type.
+function typeFill(head, R, { mode = 'box', pad = 10, grid = true } = {}) {
+  if (mode === 'outline') return alphaThr(blurred(head, pad), 0.02);
+  const m = canvas(); m.g.fillStyle = '#fff';
+  for (const r of R) {
+    let x0 = r.x - pad, y0 = r.y - pad, x1 = r.x + r.w + pad, y1 = r.y + r.h + pad;
+    if (grid) { x0 = M + Math.floor((x0 - M) / GX32) * GX32; y0 = M + Math.floor((y0 - M) / GY32) * GY32; x1 = M + Math.ceil((x1 - M) / GX32) * GX32; y1 = M + Math.ceil((y1 - M) / GY32) * GY32; }
+    m.g.fillRect(Math.max(0, x0), Math.max(0, y0), Math.min(W, x1) - Math.max(0, x0), Math.min(H, y1) - Math.max(0, y0));
+  }
+  return m;
+}
+// The headline repeated over and over at a small size (Ben, 8 Dec: a geometric sans, row after row), as a field.
+// Rows on the 32 grid's row lines (one row each by default), each row offset along so they don't stack; the text runs
+// on from row to row (Round 57: one pattern, one leading). Returns a mask.
+function repeatField(text, { font = 'Jost', weight = 500, size = 24, track = -10, rows = null, stagger = 0.37, area = { x: 0, y: 0, w: W, h: H } } = {}) {
+  const c = canvas(), g = c.g; g.font = `${weight} ${size}px "${font}"`; g.fillStyle = '#fff'; g.letterSpacing = `${track * size / 1000}px`;
+  const unit = text + '   ', uw = g.measureText(unit).width, pitch = GY32 * (rows || 1);
+  let n = 0;
+  for (let y = area.y + size * 0.8; y < area.y + area.h; y += pitch, n++) {
+    let x = area.x - ((n * stagger * uw) % uw);
+    while (x < area.x + area.w) { g.fillText(unit, x, y); x += uw; }
+  }
+  return inter(c, rectMask(area));
+}

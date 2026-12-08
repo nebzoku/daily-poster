@@ -1463,30 +1463,46 @@ function fairyLights(photo, cols, o = {}) {
 // Ben, 8 Dec 2026 (style 7): every brief-grid cell split 4 x 4. g32(c, r, w, h) is a rect on it.
 const GX32 = (W - 2 * M) / 32, GY32 = (H - 2 * M) / 32;
 const g32 = (c, r, w = 1, h = 1) => ({ x: M + c * GX32, y: M + r * GY32, w: w * GX32, h: h * GY32 });
-// A highlight fill behind type (Ben, 8 Dec: it feels more digital and keeps type legible on a busy ground).
-// mode 'box': one flat box per placed line rect R, padded and snapped OUTWARD to the 32 grid (so its edges sit on
-//   grid lines); mode 'outline': a keyline that follows the letters' own shapes, `pad` px out from the ink.
-// Returns a mask: tint it in the fill colour and draw it under the type.
-function typeFill(head, R, { mode = 'box', pad = 10, grid = true } = {}) {
-  if (mode === 'outline') return alphaThr(blurred(head, pad), 0.02);
+// A highlight fill behind type (Ben, 8 Dec 2026, STYLE Round 68), from his references (an outlined serif over a busy
+// collage, a boxed word over a busy duotone, stacked grotesque lines in grey boxes over a busy grid): it hugs the type.
+// mode 'box': one box per line, TIGHT: from just above the line's ink top to just under its baseline (descenders may
+//   poke out), padX / padY in ems of the line's size (defaults 0.1 / 0.06); boxes step with each line's own width.
+// mode 'outline': a rounded keyline round the letters, `pad` em out from the ink (default 0.06), merged into one shape.
+// lines: the set lines (setOptical / inkSafe objects) in the same order as R, for the baselines and sizes.
+// Returns a mask: tint it in a quiet fill (a pale grey or tint near the paper, never the highlight) and draw it under
+// the type. Use busyBehind() to decide whether a line needs it at all.
+function typeFill(head, R, { mode = 'box', lines = null, padX = 0.1, padY = 0.06, pad = 0.06 } = {}) {
+  const size = (i) => (lines && lines[i] ? lines[i].o.size : R[i].h);
+  if (mode === 'outline') { const sz = Math.max(...R.map((_, i) => size(i))); return alphaThr(blurred(head, pad * sz * 1.6), 0.02); }
   const m = canvas(); m.g.fillStyle = '#fff';
-  for (const r of R) {
-    let x0 = r.x - pad, y0 = r.y - pad, x1 = r.x + r.w + pad, y1 = r.y + r.h + pad;
-    if (grid) { x0 = M + Math.floor((x0 - M) / GX32) * GX32; y0 = M + Math.floor((y0 - M) / GY32) * GY32; x1 = M + Math.ceil((x1 - M) / GX32) * GX32; y1 = M + Math.ceil((y1 - M) / GY32) * GY32; }
-    m.g.fillRect(Math.max(0, x0), Math.max(0, y0), Math.min(W, x1) - Math.max(0, x0), Math.min(H, y1) - Math.max(0, y0));
-  }
+  R.forEach((r, i) => {
+    const s = size(i), base = lines && lines[i] ? r.y + (lines[i].base - lines[i].box.y) : r.y + r.h;
+    m.g.fillRect(r.x - padX * s, r.y - padY * s, r.w + 2 * padX * s, base - r.y + 2 * padY * s);
+  });
   return m;
 }
-// The headline repeated over and over at a small size (Ben, 8 Dec: a geometric sans, row after row), as a field.
-// Rows on the 32 grid's row lines (one row each by default), each row offset along so they don't stack; the text runs
-// on from row to row (Round 57: one pattern, one leading). Returns a mask.
-function repeatField(text, { font = 'Jost', weight = 500, size = 24, track = -10, rows = null, stagger = 0.37, area = { x: 0, y: 0, w: W, h: H } } = {}) {
-  const c = canvas(), g = c.g; g.font = `${weight} ${size}px "${font}"`; g.fillStyle = '#fff'; g.letterSpacing = `${track * size / 1000}px`;
-  const unit = text + '   ', uw = g.measureText(unit).width, pitch = GY32 * (rows || 1);
-  let n = 0;
-  for (let y = area.y + size * 0.8; y < area.y + area.h; y += pitch, n++) {
-    let x = area.x - ((n * stagger * uw) % uw);
-    while (x < area.x + area.w) { g.fillText(unit, x, y); x += uw; }
+// How busy the ground is behind a rect: the spread (standard deviation) of its luminance, sampled every few pixels
+// (0 a flat field, ~0.1 a soft texture, 0.25+ a high-contrast image or mosaic). With the type's size it decides
+// whether a fill is needed (STYLE Round 68).
+function busyBehind(src, r) {
+  const x = Math.max(0, Math.round(r.x * K)), y = Math.max(0, Math.round(r.y * K)), w = Math.max(1, Math.min(src.width - x, Math.round(r.w * K))), h = Math.max(1, Math.min(src.height - y, Math.round(r.h * K)));
+  const d = src.getContext('2d').getImageData(x, y, w, h).data; let s1 = 0, s2 = 0, n = 0;
+  for (let j = 0; j < h; j += 5) for (let i = 0; i < w; i += 5) { const q = (j * w + i) * 4, l = (0.2126 * d[q] + 0.7152 * d[q + 1] + 0.0722 * d[q + 2]) / 255; s1 += l; s2 += l * l; n++; }
+  return n ? Math.sqrt(Math.max(0, s2 / n - (s1 / n) ** 2)) : 0;
+}
+// The headline repeated (Ben, 8 Dec 2026, STYLE Round 68, from the Radioactive Man reference): the WHOLE headline
+// block set two or three times down the layout, identical, at one size, evenly spaced, each with a thin info row (the
+// furniture on one line) just above it, not a small texture of many rows. Places `lines` (set lines, ranged per sides)
+// n times into dst: the first block's cap height on the top margin, the last block's ink on the bottom margin, the
+// others evenly between; lead is the pitch inside a block (one leading). Returns { R: [[rects per line] per block],
+// tops: [first-cap y per block] }.
+function repeatBlock(dst, lines, sides, { n = 3, lead = null } = {}) {
+  const base = (t) => t.base - t.box.y, pitch = lead ?? Math.max(...lines.slice(1).map((t, i) => interlockPitch(lines[i], sides[i], t, sides[i + 1], 6)), 0);
+  const blockH = base(lines[0]) + pitch * (lines.length - 1) + (lines[lines.length - 1].box.h - base(lines[lines.length - 1]));
+  const R = [], tops = [];
+  for (let k = 0; k < n; k++) {
+    const top = n > 1 ? M + (H - 2 * M - blockH) * k / (n - 1) : M; tops.push(top);
+    R.push(lines.map((t, i) => { const s = sides[i], b = top + base(lines[0]) + i * pitch; return place(dst, t, { ...(s === 'R' ? { right: W - M } : s === 'C' ? { cx: W / 2 } : { left: M }), top: b - base(t) }); }));
   }
-  return inter(c, rectMask(area));
+  return { R, tops, blockH, pitch };
 }

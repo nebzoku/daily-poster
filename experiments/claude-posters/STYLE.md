@@ -29,6 +29,26 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 68 (8 Dec 2026): when to put a fill behind type, how tight; repeating the headline block
+From Ben's three references (an outlined serif over a busy yellow collage, "schau" boxed over a busy duotone, stacked
+grotesque lines in grey boxes over a busy grid) and his notes on the first take.
+- **A fill only where the type needs it.** Big type carries itself by scale: no fill behind a headline that fills the
+  sheet's width at display size over a moderately busy ground (Ben: "I don't think you need to do it when the type is
+  that big"). Use a fill when the ground behind the line is busy (`busyBehind(canvas, rect)` above about 0.2) AND the
+  type is medium or small (a line under about an eighth of the sheet's height), or, at any size, when the ground is a
+  dense collage of high-contrast pieces. Small type on a busy ground always gets one (a tight strip per line).
+- **Tight to the type.** Box: from just above the line's ink top to just under its baseline, sides about 0.1 em out,
+  descenders allowed to poke below; one box per line, each as wide as its own line (stacked boxes step). Keyline: a
+  rounded outline about 0.06 em off the letters, merged into one shape per word. Never a loose panel or a box snapped
+  out to the grid (the first take's boxes were too loose). `typeFill(head, R, { mode, lines })`.
+- **The fill is quiet**: a pale grey or a tint close to the paper (the palette's grey taken well towards white), not
+  the vivid or the highlight; the type sits on it in the ink.
+- **Repeating the headline means the whole block, two or three times** (Ben: the Radioactive Man reference), not a
+  texture of many small rows: the same block at one size, evenly spaced from the top margin to the bottom margin, each
+  with a thin info row (the furniture on one line) just above it, often with the tight boxes. `repeatBlock(dst, lines,
+  sides, { n: 3 })`. The small repeated-row texture is retired (too much leading, and Jost's caps looked dated:
+  no Futura-like geometric caps).
+
 ### Round 67 (8 Dec 2026): style 7, the 32 x 32 grid; highlight fills behind type; small repeated headlines
 - **A seventh style in the rotation** (Ben, 8 Dec, after the first tests: "love all of these"): **grid 32**, tiled and
   mosaic layouts on a 32 x 32 grid (every brief-grid cell split 4 x 4: `g32(c, r, w, h)`, `GX32`, `GY32` in `lib.js`).
@@ -38,17 +58,7 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   `lab/concepts/t7g-c1..c5.tpl.js`. The rotation is now seven days from No. 068: day = `(issue - 67) % 7 + 1`
   (1 classic, 2 type and scanned paper, 3 moving, 4 illustrated, 5 combined, 6 described, 7 grid 32), so 072 is the
   first day 6 and 073 the first day 7.
-- **Highlight fills behind type, on any style** (Ben: it feels more digital and helps legibility over busier grounds):
-  a flat box behind each headline line, snapped outward to the 32 grid, or a keyline that follows the letters
-  (`typeFill(head, R, { mode: 'box' | 'outline', pad })`, tinted in a paper colour, a tint or the vivid, drawn under the
-  type). Use it where the ground behind the headline is busy, instead of calming the image away. One fill colour per
-  poster; it is not the highlight colour (the highlight stays one small focal element). Small type may sit in small
-  black or dark boxes too, as in the references.
-- **Repeat the headline over and over at small sizes, in a geometric sans** (Ben: "we aren't doing that as much"): the
-  headline (or all three brief headlines) set small, row after row on the grid, as a field or a band, tone on tone or
-  in one ink (`repeatField(text, { font, size, rows })`). Geometric sans: the brief's sans when it is geometric (Onest,
-  Sora, Outfit, Work Sans and the like), otherwise Jost; note the face in `typeUsed` when it isn't the brief's. Bring it
-  in often, on any style day, as one of the morning's moves.
+- Highlight fills and repeated headlines: see Round 68 (Ben corrected the first take the same day).
 
 ### Round 66 (8 Dec 2026): style 6, described posters (on trial)
 - **A sixth style in the rotation, on trial** (Ben, 8 Dec): **described**. Each concept starts from a written description

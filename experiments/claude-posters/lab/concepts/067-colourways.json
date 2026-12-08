@@ -209,5 +209,60 @@
    "tPage": 0.55,
    "tuckB": -24
   }
+ },
+ "c4": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.243,
+    0.257,
+    0.472,
+    0.472
+   ],
+   "tDisc": 0.22,
+   "tBright": 0.55,
+   "bg": "#3A1004",
+   "ghost": "#5A4F4B",
+   "coin": "#F1592A",
+   "relief": "#B13F1C",
+   "type": "#F1592A",
+   "text": "#FFDCD1",
+   "onCoin": "#3A1004",
+   "onRelief": "#3A1004",
+   "lumCoin": true
+  }
+ },
+ "c5": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.243,
+    0.257,
+    0.472,
+    0.472
+   ],
+   "tDisc": 0.22,
+   "tBright": 0.55,
+   "bg": "#3A1004",
+   "ghost": "#5A4F4B",
+   "coin": "#F1592A",
+   "relief": "#B13F1C",
+   "type": "#F1592A",
+   "text": "#FFDCD1",
+   "onCoin": "#3A1004",
+   "onRelief": "#3A1004",
+   "lumCoin": true,
+   "circle": [
+    1,
+    7,
+    2
+   ],
+   "circleZoom": 1.16,
+   "lumFloor": 0.3
+  }
  }
 }

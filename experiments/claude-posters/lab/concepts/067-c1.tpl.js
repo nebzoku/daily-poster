@@ -64,12 +64,17 @@ window.POSTER = async () => {
   }
 
   // the coin, a disc centred in the field
-  const dia = C.dia ?? 940, cx = W / 2, cy = (y0f + y1f) / 2 + 12;
+  // C.circle (Ben, 8 Dec, 1A alt): the coin trimmed to a perfect circle whose edges sit on grid lines (left and right
+  // on column lines c0 and c1, top on row line r)
+  let dia = C.dia ?? 940, cx = W / 2, cy = (y0f + y1f) / 2 + 12;
+  if (C.circle) { const [c0, c1, r] = C.circle; dia = (c1 - c0) * COL; cx = M + (c0 + c1) / 2 * COL; cy = M + r * ROW + dia / 2; }
   const cr = { x: cx - dia / 2, y: cy - dia / 2, w: dia, h: dia };
-  const src = canvas(); cover(src.g, coin, cr, { crop: C.crop });
+  const src = canvas();
+  if (C.circle) { const k = C.circleZoom ?? 1.07, zr = { x: cx - dia * k / 2, y: cy - dia * k / 2, w: dia * k, h: dia * k }; clip(src.g, { ...cr, round: true }, () => cover(src.g, coin, zr, { crop: C.crop })); }
+  else cover(src.g, coin, cr, { crop: C.crop });
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, src); snap('place-coin', p); }
   const Lv = levels(src, 0.03, 0.97);
-  const disc = alphaThr(blurred(lumMask(Lv, C.tDisc, { blur: 2 }), 4), 0.5);
+  const disc = C.circle ? circleMask(cx, cy, dia / 2) : alphaThr(blurred(lumMask(Lv, C.tDisc, { blur: 2 }), 4), 0.5);
   const bright = inter(alphaThr(blurred(lumMask(Lv, C.tBright, { blur: 3 }), 2.5), 0.5), disc);   // calmed (Round 57): the relief as bold shapes, not specks
   const relief = cut(disc, bright);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(disc, C.relief)); draw(p.g, tint(bright, C.coin)); snap('step-coin-1', p); }
@@ -78,8 +83,20 @@ window.POSTER = async () => {
   const days = union(nums, labs);
   draw(g, tint(days, C.ghost)); draw(g, tint(hlM, C.ghost));
   snap('step-coin-2', out);
-  draw(g, tint(relief, C.relief)); draw(g, tint(bright, C.coin));
-  draw(g, tint(inter(days, bright), C.onCoin)); draw(g, tint(inter(days, relief), C.onRelief));
+  let keepCoin = null;
+  if (C.lumCoin) {
+    // Ben, 8 Dec (1A alt): no threshold, the coin as a luminance mask: its brightness becomes the orange's opacity over
+    // the ground, so the relief keeps every soft tone; the days darken in step with it
+    const la = (() => { const c = canvas(), id = Lv.g.getImageData(0, 0, Lv.width, Lv.height), d = id.data;
+      for (let i = 0; i < d.length; i += 4) { const l = (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255; d[i] = d[i + 1] = d[i + 2] = 255; d[i + 3] = Math.max(C.lumFloor ?? 0, Math.pow(Math.max(0, (l - (C.lumLo ?? 0.08)) / (1 - (C.lumLo ?? 0.08))), C.lumGamma ?? 0.8)) * d[i + 3]; }   // lumFloor: a floor inside a trimmed circle so its perfect edge reads
+      c.g.putImageData(id, 0, 0); return inter(c, disc); })();
+    draw(g, tint(la, C.coin));
+    draw(g, tint(inter(days, la), C.onCoin));
+    keepCoin = disc;
+  } else {
+    draw(g, tint(relief, C.relief)); draw(g, tint(bright, C.coin));
+    draw(g, tint(inter(days, bright), C.onCoin)); draw(g, tint(inter(days, relief), C.onRelief));
+  }
   snap('step-coin-3', out);
   draw(g, tint(hlM, C.hl));
   snap('place-seollal', out);
@@ -99,7 +116,7 @@ window.POSTER = async () => {
 
   snapLines(tint(head, C.type), R);
   const pr = (gg, k) => {
-    printAll(gg, C, { seed: 6711, wear: 0.15 * k, spread: Math.min(0.85, 0.25 * k) });
+    printAll(gg, C, { seed: 6711, wear: 0.15 * k, spread: Math.min(0.85, 0.25 * k), ...(keepCoin ? { shapes: [keepCoin] } : {}) });   // a smooth coin keeps its tones, its edge printed
     printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 6712, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
   };
   inkTrials(out, pr);

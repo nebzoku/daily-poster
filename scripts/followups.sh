@@ -22,3 +22,5 @@ start() {   # start <workflow file> <file that means today's is done>
 start handwriting.yml "site/media/$d/hand.json"
 start illo-refs.yml "experiments/claude-posters/refs/$d/refs.json"
 start illo-gen.yml "experiments/claude-posters/scamps/$d/scamps.json"
+# style 6 (described posters): today's read of @grapharchive's captions
+if [ "$(cat experiments/claude-posters/inspiration/described/last-run.txt 2>/dev/null)" = "$today" ]; then echo "Follow-ups: described.yml done."; else start described.yml "/nonexistent"; fi

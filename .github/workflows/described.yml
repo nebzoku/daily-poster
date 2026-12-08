@@ -1,0 +1,48 @@
+name: Described posters
+
+# Style 6 (Ben, 8 Dec 2026, on trial): reads new captions from @grapharchive (descriptions of posters in words) through
+# business discovery and saves our own paraphrase of each layout to
+# experiments/claude-posters/inspiration/described/descriptions.json for the morning run on style day 6.
+# No captions or images are committed. Started each morning by scripts/followups.sh after the brief, or by hand.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to look"
+        required: false
+        default: "30"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: described
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read and describe new captions
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DESCRIBED_ACCOUNTS: grapharchive
+          DAYS: ${{ github.event.inputs.days || '30' }}
+        run: node scripts/described.mjs
+      - name: Save
+        run: |
+          TZ=Europe/London date +%F > experiments/claude-posters/inspiration/described/last-run.txt
+          git config user.name "daily-poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add experiments/claude-posters/inspiration/described
+          git diff --cached --quiet && exit 0
+          git commit -m "Described posters"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

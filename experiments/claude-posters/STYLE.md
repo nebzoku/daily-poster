@@ -29,6 +29,27 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 66 (8 Dec 2026): style 6, described posters (on trial)
+- **A sixth style in the rotation, on trial** (Ben, 8 Dec): **described**. Each concept starts from a written description
+  of someone else's poster (@grapharchive's captions describe posters in words) and reinterprets it for the day's brief:
+  the description gives the layout moves, the brief gives everything else (headlines, palette, faces, images, story).
+  From No. 068 the rotation is six days: day = `(issue - 67) % 6 + 1` (1 classic, 2 type and scanned paper, 3 moving,
+  4 illustrated, 5 combined, 6 described), so 068 is day 2 and 072 the first day 6.
+- **The descriptions come in by themselves**: `scripts/described.mjs` (the Described posters workflow, started each
+  morning after the brief) reads @grapharchive's new captions through business discovery and saves OUR paraphrase of
+  each layout (never the caption itself, never the poster) to `inspiration/described/descriptions.json`. On day 6 take
+  the three newest unused, one per concept, and mark them `"used": "<issue>-cN"`. If none are left (or the account
+  can't be read, see `status.md`), say so and ask Ben for some.
+- **Reinterpret, don't recreate** (Ben on the 062 test, the giant O with italic text down the side: "too much like a copy
+  of the original"). Borrow one or two moves from a description, never its whole composition: change the scale, the
+  position, the image or the type's role so it doesn't read as a remake of a poster people may know. Write in the
+  concept note which moves were taken and what was changed.
+- **Look for the clear space for the small type** (Ben on the 066 test, Salons / rise / from / ruin): the furniture and
+  subline stacked (furniture over subline) in the plainest open area the layout leaves, beside a word rather than in a
+  leftover middle: there, to the left of "rise", centred on its band.
+- **Lines that run round type keep one gap** (same test): an outline that bends round words leaves the same space
+  between each of its runs, every band one height round its baseline, never growing and shrinking with the letters.
+
 ### Round 65 (8 Dec 2026): small type centred with a centred image; tight leading in the editorial stack; data type at text size
 - **Centred focal image, centred small type vertically too** (Ben on 067 3C): the furniture and subline beside a centred
   object sit with their middle on the sheet's centre line, not on an arbitrary row line.

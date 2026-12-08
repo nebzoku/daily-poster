@@ -1,0 +1,26 @@
+[
+ {
+  "id": "manual-1",
+  "account": "grapharchive",
+  "date": "2026-12-07",
+  "permalink": null,
+  "description": "A poster where large serif words sit one per row in the narrow spaces along alternating sides of the page, breaking at the outer edges. One continuous fine outline bends round them, forming broad rounded rectangles that reach in from both margins, and the interlocking pale shapes leave the centre open. Monochrome, a feeling of compression and release.",
+  "used": "t067g-c1, t6s-c1"
+ },
+ {
+  "id": "manual-2",
+  "account": "grapharchive",
+  "date": "2026-12-07",
+  "permalink": null,
+  "description": "A poster where large dark sans lines sit in three broad text groups across a deep-coloured page, filling its width, with fainter rows of characters beneath and between them as a second, low-contrast layer. Small pale slashes, dots and brackets are scattered in the gaps in loose sequences, and a compact date and address group sits at the foot.",
+  "used": "t067g-c2, t6s-c2"
+ },
+ {
+  "id": "manual-3",
+  "account": "grapharchive",
+  "date": "2026-12-07",
+  "permalink": null,
+  "description": "A poster where one enormous capital fills nearly the whole page, its heavy tapered strokes leaving narrow openings. Italic serif text is rotated down the upper right in several close lines across the letterform; a compact emblem and a heavy small heading sit in the upper left, and tiny rotated text groups sit beside a dark vertical bar at the lower left.",
+  "used": "t067g-c3, t6s-c3"
+ }
+]

@@ -23,9 +23,14 @@ window.POSTER = async () => {
   // the queue line: the outline of rounded tabs that reach in from the walls round each word
   const pad = 28, rad = 56, tabs = canvas();
   tabs.g.fillStyle = '#fff';
+  // every band the same height round its baseline (the tallest ascent and deepest descent of all the words), so with the
+  // baselines evenly spaced the gaps between the line's runs are all the same (Ben, 8 Dec: they grew and shrank)
+  const L = HS.lines, asc = Math.max(...L.map((t) => t.base - t.box.y)), dsc = Math.max(...L.map((t) => t.box.y + t.box.h - t.base));
+  const bl = R.map((r, i) => r.y + (L[i].base - L[i].box.y)), pitch = (bl[bl.length - 1] - bl[0]) / (bl.length - 1), gapV = C.gapV ?? 56;
+  const bands = bl.map((b) => { const top = b - asc - pad; return { top, bot: Math.max(top + pitch - gapV, b + dsc + 12) }; });   // one height for every band, one gap between them
   R.forEach((r, i) => {
     const left = C.sides[i] === 'L', x0 = left ? -rad : r.x - pad, x1 = left ? r.x + r.w + pad : W + rad;
-    tabs.g.beginPath(); tabs.g.roundRect(x0, r.y - pad, x1 - x0, r.h + 2 * pad, rad); tabs.g.fill();
+    tabs.g.beginPath(); tabs.g.roundRect(x0, bands[i].top, x1 - x0, bands[i].bot - bands[i].top, rad); tabs.g.fill();
   });
   // closed round the sheet's margins too, so the line is one continuous loop round the open middle
   tabs.g.beginPath(); tabs.g.rect(-50, -50, W + 100, H + 100); tabs.g.roundRect(M, M, W - 2 * M, H - 2 * M, rad); tabs.g.fill('evenodd');
@@ -34,18 +39,16 @@ window.POSTER = async () => {
   const queue = tint(line, C.ink);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, queue); snap('shape-queue', p); }
 
-  // the note in the open middle: furniture and subline side by side, centred on the sheet, first caps on a row line
+  // the note in the clear space beside the second word (Ben, 8 Dec: stacked to the left of "rise"): furniture over the
+  // subline, ranged left on the column-1 line, the stack centred on that word's band
   const t = { font: T, size: 16, weight: 500, lead: 0.9, color: C.ink };
-  const sub = balance(C.subline, { ...t, minW: 160, maxW: 260, lines: [4, 4], strict: true });
-  const mc = canvas(10, 10).g; mc.font = `500 16px "${T}"`; mc.letterSpacing = '-0.32px';
-  const fw = Math.ceil(Math.max(...C.furniture.map((l) => mc.measureText(l).width)));
-  const gap = 32, total = fw + gap + sub.w, x0 = Math.round(W / 2 - total / 2);
-  // the open middle: the row line nearest the sheet's centre that both blocks clear
-  const clear = (y) => R.every((r, i) => { const inner = C.sides[i] === 'L' ? r.x + r.w + pad : r.x - pad; const hit = y + 60 > r.y - pad && y < r.y + r.h + pad; return !hit || (C.sides[i] === 'L' ? x0 > inner + 24 : x0 + total < inner - 24); });
-  let y = null; for (const rr of [4, 3.5, 4.5, 3, 5, 2.5, 5.5, 2, 6]) if (clear(M + rr * ROW)) { y = M + rr * ROW; break; }
-  if (y == null) y = M + 4 * ROW;
-  block(g, C.furniture, x0, y, t);
-  block(g, sub.lines, x0 + fw + gap, y, t);
+  const k = C.noteRow ?? 1, r2 = R[k], room = r2.x - pad - 32 - (M + COL);
+  const sub = balance(C.subline, { ...t, minW: 160, maxW: Math.min(room, 300), lines: [4, 4], strict: true });
+  const lh = 16 * 0.9, blockH = (n) => 11.5 + (n - 1) * lh, gapN = 16;
+  const stackH = blockH(4) + gapN + blockH(sub.lines.length);
+  const x0 = M + COL, y = Math.round((bands[k].top + bands[k].bot) / 2 - stackH / 2);
+  const fb = block(g, C.furniture, x0, y, t);
+  block(g, sub.lines, x0, fb.y + fb.h + gapN, t);
   snap('text-small', out);
   g.fillStyle = C.hl; g.fillRect(x0 - 24, y, 12, 12);
   snap('place-mark', out);

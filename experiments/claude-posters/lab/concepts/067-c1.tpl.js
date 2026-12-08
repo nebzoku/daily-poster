@@ -91,7 +91,13 @@ window.POSTER = async () => {
       for (let i = 0; i < d.length; i += 4) { const l = (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255; d[i] = d[i + 1] = d[i + 2] = 255; d[i + 3] = Math.max(C.lumFloor ?? 0, Math.pow(Math.max(0, (l - (C.lumLo ?? 0.08)) / (1 - (C.lumLo ?? 0.08))), C.lumGamma ?? 0.8)) * d[i + 3]; }   // lumFloor: a floor inside a trimmed circle so its perfect edge reads
       c.g.putImageData(id, 0, 0); return inter(c, disc); })();
     draw(g, tint(la, C.coin));
-    draw(g, tint(inter(days, la), C.onCoin));
+    if (C.diffDays) {
+      // Ben, 8 Dec (circle alt): the days read like a difference blend, kept inside the palette (Round 60): over the
+      // coin's bright tones they print dark, over its dark tones pale, the switch following the coin's softened tone
+      const lit = alphaThr(blurred(la, C.diffBlur ?? 5), C.diffT ?? 0.5);
+      draw(g, tint(inter(days, lit), C.onCoin));
+      draw(g, tint(cut(inter(days, disc), lit), C.onDark));
+    } else draw(g, tint(inter(days, la), C.onCoin));
     keepCoin = disc;
   } else {
     draw(g, tint(relief, C.relief)); draw(g, tint(bright, C.coin));

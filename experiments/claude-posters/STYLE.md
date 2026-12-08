@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 65 (8 Dec 2026): small type centred with a centred image; tight leading in the editorial stack; data type at text size
+- **Centred focal image, centred small type vertically too** (Ben on 067 3C): the furniture and subline beside a centred
+  object sit with their middle on the sheet's centre line, not on an arbitrary row line.
+- **Editorial headline stacks are tight** (Ben on 067 2A): all three headlines at one size still interlock closely
+  (one leading, about 0.84 of the size for a sans in sentence case, checked so no ascender meets a descender).
+- **Type that is part of a graphic (a calendar, a table, a data field) is set at the small-type size** (Ben on 067 1A):
+  the same size and weight as the subline, and its labels (weekday letters) on the same pitch and columns as the data
+  they head, so they line up.
+
 ### Round 64 (7 Dec 2026): tag the type designers and foundries
 - **@ the designers and foundries in every caption's Type line** (Ben, 7 Dec: so they might reshare): the grid posts,
   the brief post and the making-of and moving-poster reels, by-hand captions included. Handles live in

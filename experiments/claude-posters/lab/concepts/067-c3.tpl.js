@@ -78,7 +78,8 @@ window.POSTER = async () => {
   const t = { font: T, size: 16, weight: 500, lead: 0.9, color: C.text };
   const furn = ['(Daily Poster)', '(No. 067)', '(Tuesday 8 December)', '(The Guardian)'];
   const sub = balance('Prized as a good-luck charm for the year ahead, the giveaway is now being resold online.', { ...t, minW: 150, maxW: fx - M - 56, lines: [4, 4], strict: true });
-  const y0 = M + (C.smallRow ?? 3) * ROW;
+  // vertically centred on the sheet (Ben, 8 Dec, on 3C): the blocks' middle on the sheet's centre line
+  const probe = block(canvas().g, furn, M, 0, t), y0 = H / 2 - probe.h / 2;
   const sm = canvas();
   const fb = block(sm.g, furn, M, y0, t);
   const sb = block(sm.g, sub.lines, W - M, y0, { ...t, align: 'right' });

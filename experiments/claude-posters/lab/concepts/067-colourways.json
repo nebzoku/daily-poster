@@ -78,7 +78,8 @@
    "type": "#3A1004",
    "ghost": "#E1C2B8",
    "text": "#3A1004",
-   "calW": 120
+   "calW": 120,
+   "lead": 0.84
   },
   "b": {
    "finish": "copy",
@@ -93,7 +94,8 @@
    "type": "#3A1004",
    "ghost": "#F5A498",
    "text": "#3A1004",
-   "calW": 120
+   "calW": 120,
+   "lead": 0.84
   },
   "c": {
    "finish": "copy",
@@ -109,7 +111,8 @@
    "type": "#3A1004",
    "ghost": "#E1C2B8",
    "text": "#3A1004",
-   "calW": 120
+   "calW": 120,
+   "lead": 0.84
   }
  },
  "c3": {

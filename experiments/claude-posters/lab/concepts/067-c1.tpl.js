@@ -22,7 +22,7 @@ window.POSTER = async () => {
   const C = __CW__;
   seed(6701);
   const D = 'Young Serif', T = 'Instrument Sans';
-  await fonts([`400 100px "${D}"`, `500 16px "${T}"`, `600 24px "${T}"`]);
+  await fonts([`400 100px "${D}"`, `500 16px "${T}"`]);
   const coin = await media('media/2026-12-08/image-09-2160.jpg');
   const out = canvas(), g = out.g;
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
@@ -45,20 +45,21 @@ window.POSTER = async () => {
   // the row-1 line to the row-7 line
   const y0f = M + ROW, y1f = M + 7 * ROW;
   const nums = canvas(), labs = canvas(), hlM = canvas();
-  const pad = 10, cw = (2 * COL - 2 * pad) / 7, rowH = (2 * ROW - 88) / 6;
+  const pad = 10, cw = (2 * COL - 2 * pad) / 7, rowH = (2 * ROW - 84) / 6;   // one pitch for the weekday row and the six weeks (Ben, 8 Dec: days matched with the numbers)
   for (const c of [nums, labs, hlM]) { c.g.fillStyle = '#fff'; c.g.textBaseline = 'alphabetic'; }
   const tf = { font: T, size: 16, weight: 500, color: '#fff' };
   for (let m = 0; m < 12; m++) {
     const xb = M + (m % 4) * 2 * COL, x0 = xb + pad, y0 = y0f + Math.floor(m / 4) * 2 * ROW;
     block(labs.g, [`(${String(m + 1).padStart(2, '0')})`], xb, y0, tf);   // the label on the column line
     labs.g.font = `500 16px "${T}"`; labs.g.textAlign = 'center';
-    'SMTWTFS'.split('').forEach((d, k) => labs.g.fillText(d, x0 + cw * (k + 0.5), y0 + 32 + 12));
+    'SMTWTFS'.split('').forEach((d, k) => labs.g.fillText(d, x0 + cw * (k + 0.5), y0 + 44));
     const first = new Date(2027, m, 1).getDay(), days = new Date(2027, m + 1, 0).getDate();
     for (let d = 1; d <= days; d++) {
       const k = first + d - 1, col = k % 7, row = Math.floor(k / 7);
-      const cx = x0 + cw * (col + 0.5), by = y0 + 88 + rowH * row + 17;
+      const cx = x0 + cw * (col + 0.5), by = y0 + 44 + rowH * (row + 1);
       const tgt = (m === 1 && d === 6) ? hlM : nums;   // 6 February 2027: Seollal
-      tgt.g.font = `600 24px "${T}"`; tgt.g.textAlign = 'center'; tgt.g.fillText(String(d), cx, by);
+      tgt.g.font = `500 16px "${T}"`;   // the same size, weight and alignment as the subline and the weekday letters (Ben, 8 Dec)
+       tgt.g.textAlign = 'center'; tgt.g.fillText(String(d), cx, by);
     }
   }
 

@@ -445,12 +445,16 @@
   // The grid shows small copies (showcase/thumbs/, made by scripts/thumbs.mjs); the lightbox opens the full-size file.
   const full = (x) => x.image + (x.v ? `?v=${x.v}` : "");
   const thumb = (x) => x.image.replace(/^showcase\//, "showcase/thumbs/") + (x.v ? `?v=${x.v}` : "");
-  function renderArchive() {
+  // Ben, 8 Dec 2026: show the newest 30, then "Load more posters" adds 30 at a time (filters reset the count)
+  const PAGE = 30; let limit = PAGE;
+  function renderArchive(more = false) {
+    if (!more) limit = PAGE;
     $("archive").hidden = !posters.length;
     const list = shown();
     $("archive-count").textContent = `${list.length} poster${list.length === 1 ? "" : "s"}`;
     $("archive-empty").hidden = !!list.length;
-    $("archive-list").replaceChildren(...list.map((x, i) =>
+    $("archive-more").hidden = list.length <= limit;
+    $("archive-list").replaceChildren(...list.slice(0, limit).map((x, i) =>
       el("li", { style: `--i:${i % 4}` }, el("button", { type: "button", "aria-current": String(x.date === brief.date),
         "aria-label": `View ${posterTitle(x)} by ${x.designer}`, onclick: (e) => openLightbox(list, i, e.currentTarget) },
         // a moving poster sits on its own still, so if the browser blanks a frame as the snippet loops, the poster shows, not a white flash
@@ -866,13 +870,16 @@ ${frames.join("\n")}
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
     }, { rootMargin: "0px 0px -12% 0px", threshold: 0.05 });
-    document.querySelectorAll(".sec, .archive").forEach((n) => io.observe(n));
+    document.querySelectorAll(".sec").forEach((n) => io.observe(n));
     // The footer is the last thing on the page and short, so on a tall screen it never gets above
     // the bottom 12% that the observer above ignores. It shows as soon as any of it is on screen.
     const foot = new IntersectionObserver((entries) => {
       for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); foot.unobserve(e.target); }
     }, { threshold: 0 });
-    document.querySelectorAll(".foot").forEach((n) => foot.observe(n));
+    // The archive is very tall (one column of posters on a phone): 5% of it can be more than a whole screen, so with the
+    // threshold above it never revealed and the page looked blank (Ben, 8 Dec 2026). It shows as soon as any of it is on screen.
+    document.querySelectorAll(".foot, .archive").forEach((n) => foot.observe(n));
+    $("archive-more").addEventListener("click", () => { limit += PAGE; renderArchive(true); });
     requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));
 
     $("copy-figma").addEventListener("click", copyFigma);

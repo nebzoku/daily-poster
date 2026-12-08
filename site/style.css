@@ -396,6 +396,8 @@ label.cta { cursor: pointer; }
 .filters label::after { content: "▾"; position: absolute; right: 0; pointer-events: none; color: var(--faint); font-size: 9px; }
 .filters select:hover, .filters select.on { color: var(--fg); }
 .filters .count { color: var(--faint); }
+.archive .more { display: block; margin: 40px auto 0; padding: 12px 18px; border: 1px solid var(--line); font-family: var(--mono); font-size: var(--t-xs); font-weight: 500; letter-spacing: .02em; text-transform: uppercase; color: var(--muted); }
+.archive .more:hover { color: var(--fg); }
 .filters .clear { color: var(--fg); border-bottom: 1px solid var(--line); }
 .filters .clear[hidden] { display: none; }
 

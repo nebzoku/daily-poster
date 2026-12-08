@@ -1,0 +1,354 @@
+{
+ "c1": {
+  "a": {
+   "D": "Nyght Serif",
+   "T": "Archivo Narrow",
+   "w": 400,
+   "lines": [
+    "Salons",
+    "rise",
+    "from",
+    "ruin"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream.",
+   "hl": "#4CEBEB",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#F1E5B8",
+   "ink": "#261F01"
+  },
+  "b": {
+   "D": "Nyght Serif",
+   "T": "Archivo Narrow",
+   "w": 400,
+   "lines": [
+    "Salons",
+    "rise",
+    "from",
+    "ruin"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream.",
+   "hl": "#4CEBEB",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#F1CF43",
+   "ink": "#261F01"
+  },
+  "c": {
+   "D": "Nyght Serif",
+   "T": "Archivo Narrow",
+   "w": 400,
+   "lines": [
+    "Salons",
+    "rise",
+    "from",
+    "ruin"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 066)",
+    "(Monday 7 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream.",
+   "hl": "#4CEBEB",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#261F01",
+   "ink": "#F1E5B8"
+  }
+ },
+ "c2": {
+  "a": {
+   "D": "The Neue Black",
+   "T": "Crimson Text",
+   "w": 400,
+   "faintFont": "Crimson Text",
+   "faintW": 400,
+   "faintStyle": "",
+   "faintSize": 56,
+   "faintText": "carbon carbon carbon",
+   "hlChar": "6",
+   "groups": [
+    [
+     "A DIAMOND",
+     "IN THE ROUGH"
+    ],
+    [
+     "PRESSURE MADE",
+     "THIS STAR"
+    ],
+    [
+     "BORN ONE HUNDRED",
+     "MILES DOWN"
+    ]
+   ],
+   "groupRows": [
+    0,
+    2.5,
+    5
+   ],
+   "sublines": [
+    "The 1,098-carat Botswana Star formed over 100 miles beneath the surface and is among the largest diamonds known.",
+    "The uncut stone will travel the world on tour before it is cut up and auctioned.",
+    "Formed deep in the mantle, a gem of rare size will soon be cut into smaller stones."
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 064)",
+    "(Saturday 5 December)",
+    "(BBC News)"
+   ],
+   "hl": "#2987F1",
+   "finish": "screen",
+   "stock": "rough",
+   "bg": "#4BF761",
+   "ink": "#032707",
+   "faint": "#46E95B",
+   "mark": "#CDF0CD",
+   "text": "#032707"
+  },
+  "b": {
+   "D": "The Neue Black",
+   "T": "Crimson Text",
+   "w": 400,
+   "faintFont": "Crimson Text",
+   "faintW": 400,
+   "faintStyle": "",
+   "faintSize": 56,
+   "faintText": "carbon carbon carbon",
+   "hlChar": "6",
+   "groups": [
+    [
+     "A DIAMOND",
+     "IN THE ROUGH"
+    ],
+    [
+     "PRESSURE MADE",
+     "THIS STAR"
+    ],
+    [
+     "BORN ONE HUNDRED",
+     "MILES DOWN"
+    ]
+   ],
+   "groupRows": [
+    0,
+    2.5,
+    5
+   ],
+   "sublines": [
+    "The 1,098-carat Botswana Star formed over 100 miles beneath the surface and is among the largest diamonds known.",
+    "The uncut stone will travel the world on tour before it is cut up and auctioned.",
+    "Formed deep in the mantle, a gem of rare size will soon be cut into smaller stones."
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 064)",
+    "(Saturday 5 December)",
+    "(BBC News)"
+   ],
+   "hl": "#2987F1",
+   "finish": "screen",
+   "stock": "rough",
+   "bg": "#032707",
+   "ink": "#4BF761",
+   "faint": "#59615A",
+   "mark": "#CDF0CD",
+   "text": "#CDF0CD"
+  },
+  "c": {
+   "D": "The Neue Black",
+   "T": "Crimson Text",
+   "w": 400,
+   "faintFont": "Crimson Text",
+   "faintW": 400,
+   "faintStyle": "",
+   "faintSize": 56,
+   "faintText": "carbon carbon carbon",
+   "hlChar": "6",
+   "groups": [
+    [
+     "A DIAMOND",
+     "IN THE ROUGH"
+    ],
+    [
+     "PRESSURE MADE",
+     "THIS STAR"
+    ],
+    [
+     "BORN ONE HUNDRED",
+     "MILES DOWN"
+    ]
+   ],
+   "groupRows": [
+    0,
+    2.5,
+    5
+   ],
+   "sublines": [
+    "The 1,098-carat Botswana Star formed over 100 miles beneath the surface and is among the largest diamonds known.",
+    "The uncut stone will travel the world on tour before it is cut up and auctioned.",
+    "Formed deep in the mantle, a gem of rare size will soon be cut into smaller stones."
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 064)",
+    "(Saturday 5 December)",
+    "(BBC News)"
+   ],
+   "hl": "#2987F1",
+   "finish": "screen",
+   "stock": "rough",
+   "bg": "#CDF0CD",
+   "ink": "#032707",
+   "faint": "#C4E5C4",
+   "mark": "#FFFFFF",
+   "text": "#032707"
+  }
+ },
+ "c3": {
+  "a": {
+   "T": "EB Garamond",
+   "glyphFont": "Apfel Grotezk",
+   "glyphW": 900,
+   "italic": "EBG Italic",
+   "italicUrl": "node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-italic.woff2",
+   "glyph": "O",
+   "lines": [
+    "The dark",
+    "between the stars"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "heading": "No. 062",
+   "emblemImg": "media/2026-12-03/image-05-2160.jpg",
+   "coinCrop": [
+    0.2,
+    0.2,
+    0.6,
+    0.6
+   ],
+   "fill": 1.0,
+   "dy": 0,
+   "headSize": 128,
+   "headLead": 0.9,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "hl": "#F43BEC",
+   "finish": "riso",
+   "stock": "smooth",
+   "bg": "#B6F2F1",
+   "glyphCol": "#4CEBEB",
+   "ink": "#012525"
+  },
+  "b": {
+   "T": "EB Garamond",
+   "glyphFont": "Apfel Grotezk",
+   "glyphW": 900,
+   "italic": "EBG Italic",
+   "italicUrl": "node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-italic.woff2",
+   "glyph": "O",
+   "lines": [
+    "The dark",
+    "between the stars"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "heading": "No. 062",
+   "emblemImg": "media/2026-12-03/image-05-2160.jpg",
+   "coinCrop": [
+    0.2,
+    0.2,
+    0.6,
+    0.6
+   ],
+   "fill": 1.0,
+   "dy": 0,
+   "headSize": 128,
+   "headLead": 0.9,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "hl": "#F43BEC",
+   "finish": "riso",
+   "stock": "smooth",
+   "bg": "#FFFFFF",
+   "glyphCol": "#012525",
+   "ink": "#012525",
+   "cross": "#FFFFFF"
+  },
+  "c": {
+   "T": "EB Garamond",
+   "glyphFont": "Apfel Grotezk",
+   "glyphW": 900,
+   "italic": "EBG Italic",
+   "italicUrl": "node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-italic.woff2",
+   "glyph": "O",
+   "lines": [
+    "The dark",
+    "between the stars"
+   ],
+   "subline": "Gaia's trillion observations of the Milky Way reveal dozens of dormant black holes and thousands of potential planets.",
+   "heading": "No. 062",
+   "emblemImg": "media/2026-12-03/image-05-2160.jpg",
+   "coinCrop": [
+    0.2,
+    0.2,
+    0.6,
+    0.6
+   ],
+   "fill": 1.0,
+   "dy": 0,
+   "headSize": 128,
+   "headLead": 0.9,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 062)",
+    "(Thursday 3 December)",
+    "(The Guardian)"
+   ],
+   "hl": "#F43BEC",
+   "finish": "riso",
+   "stock": "smooth",
+   "bg": "#012525",
+   "glyphCol": "#657575",
+   "ink": "#B6F2F1"
+  }
+ }
+}

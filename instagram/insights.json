@@ -210,7 +210,7 @@
           "comments": 0
         },
         "2026-12-08": {
-          "likes": 34,
+          "likes": 35,
           "comments": 0
         }
       },
@@ -1071,9 +1071,23 @@
         }
       },
       "trial": "artboard-first"
+    },
+    "18225183808358639": {
+      "id": "18225183808358639",
+      "permalink": "https://www.instagram.com/reel/DgsgLyeNaos/",
+      "posted": "2026-12-08T17:07:31+0000",
+      "issue": "065",
+      "makingOf": true,
+      "history": {
+        "2026-12-08": {
+          "likes": 0,
+          "comments": 0
+        }
+      },
+      "trial": "finished-first"
     }
   },
-  "updated": "2026-12-08T16:12:41.886Z",
+  "updated": "2026-12-08T17:10:38.335Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",

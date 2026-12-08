@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-07",
-  "issue": 66,
-  "generatedAt": "2026-12-07T05:09:53.781Z",
+  "date": "2026-12-08",
+  "issue": 67,
+  "generatedAt": "2026-12-08T05:13:07.343Z",
   "colour": {
-    "name": "Yellow",
-    "yesterday": "Lime",
-    "tomorrow": "Orange"
+    "name": "Orange",
+    "yesterday": "Yellow",
+    "tomorrow": "Red"
   },
   "story": {
-    "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-    "summary": "Madrid's Palacio del Capricho, an 18th-century palace built for the Duchess of Osuna, has been rescued from ruin and opened to the public for the first time. Its salons once hosted works by Goya and the debates of the duchess's circle.",
+    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+    "summary": "South Korean bank branches have run out of the free new-year calendars that customers treasure as charms for wealth. Some branches have taped apology notes to their doors, and some calendars are even being resold online.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-    "published": "2026-12-06T09:00:50.000Z",
-    "theme": "architecture and restoration"
+    "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+    "published": "2026-12-08T04:47:01.000Z",
+    "theme": "calendars and new-year customs"
   },
   "headlines": [
-    "Once Upon a Whim",
-    "A Forgotten Palace Wakes",
-    "Salons Rise From Ruin"
+    "Fortune on the Wall",
+    "Twelve Months of Luck",
+    "The Year Everyone Wanted"
   ],
   "sublines": [
-    "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
-    "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
-    "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream."
+    "South Korean banks are running out of free new-year calendars that customers believe will bring them wealth.",
+    "Branches have taped apologies to their doors as customers queue for a calendar that costs nothing.",
+    "Prized as a good-luck charm for the year ahead, the giveaway is now being resold online."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F1CF43",
-      "#F1E5B8",
-      "#757265",
-      "#261F01"
+      "#F1592A",
+      "#FFDCD1",
+      "#7D6E69",
+      "#3A1004"
     ]
   },
   "always": [
@@ -39,62 +39,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Teal",
-    "hex": "#4CEBEB",
+    "name": "Blue",
+    "hex": "#2987F1",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F1CF43",
+      "colour": "#F1592A",
       "steps": [
-        "#B1982F",
-        "#D4B63A",
-        "#F5DF9D",
-        "#FAEDCF"
+        "#B13F1C",
+        "#D44D24",
+        "#F5A498",
+        "#FAD1CD"
       ]
     },
     {
-      "colour": "#F1E5B8",
+      "colour": "#FFDCD1",
       "steps": [
-        "#B1A886",
-        "#D4CAA2",
-        "#F5EDD1",
-        "#FAF5E6"
+        "#BCA199",
+        "#E1C2B8",
+        "#FFE7E0",
+        "#FFF2EE"
       ]
     },
     {
-      "colour": "#757265",
+      "colour": "#7D6E69",
       "steps": [
-        "#545248",
-        "#666458",
-        "#AEADA8",
-        "#D6D5D3"
+        "#5A4F4B",
+        "#6D605C",
+        "#B2ABA9",
+        "#D7D5D4"
       ]
     },
     {
-      "colour": "#261F01",
+      "colour": "#3A1004",
       "steps": [
-        "#191401",
-        "#201A01",
-        "#989795",
-        "#CDCCCB"
+        "#280902",
+        "#320D03",
+        "#9B9695",
+        "#CECCCB"
       ]
     }
   ],
   "type": {
-    "id": "nyght-serif",
-    "display": "Nyght Serif",
-    "text": "Archivo Narrow",
-    "libre": {
-      "foundry": "Tunera Type Foundry",
-      "designer": "Maksym Kobuzan",
-      "url": "https://www.tunera.xyz/"
-    },
-    "reason": "An elegant, high-contrast serif carries the gilded salons and Enlightenment-era grace of a palace brought back from ruin.",
-    "css": "/fonts/libre/nyght-serif.css",
-    "displayUrl": "https://www.tunera.xyz/",
-    "textUrl": "https://fonts.google.com/specimen/Archivo+Narrow",
-    "download": "/fonts/libre/nyght-serif.zip"
+    "id": "young-serif",
+    "display": "Young Serif",
+    "text": "Instrument Sans",
+    "reason": "Young Serif's warm, chunky friendliness suits a humble paper giveaway treated as a treasured charm.",
+    "css": "https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Young+Serif",
+    "textUrl": "https://fonts.google.com/specimen/Instrument+Sans"
   },
   "grid": {
     "format": "A-size",
@@ -112,245 +106,239 @@
   },
   "images": [
     {
-      "id": "unsplash:7eCcYQ-zOpc",
+      "id": "unsplash:tT2DSShVDTI",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "lighted chandelier inside white and brown building",
-      "credit": "Diogo Nunes",
-      "creditUrl": "https://unsplash.com/@dialex?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/lighted-chandelier-inside-white-and-brown-building-7eCcYQ-zOpc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "lighted chandelier inside white and brown building",
-      "thumb": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1549895058-36748fa6c6a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-07/design-01-2160.jpg"
+      "title": "marker on calendar",
+      "credit": "Eliza Diamond",
+      "creditUrl": "https://unsplash.com/@eliza28diamonds?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/marker-on-calendar-tT2DSShVDTI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "marker on calendar",
+      "thumb": "https://images.unsplash.com/photo-1577394732330-38cef75bc388?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1577394732330-38cef75bc388?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-01-2160.jpg"
     },
     {
-      "id": "met:382296",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "L'Assemblee au Salon, 1783",
-      "credit": "François Nicolas Barthélemy Dequevauviller",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/382296",
-      "page": "https://www.metmuseum.org/art/collection/search/382296",
-      "alt": "L'Assemblee au Salon",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-38255-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-38255-001.jpg",
-      "local": "media/2026-12-07/image-02-2160.jpg"
-    },
-    {
-      "id": "unsplash:96rbOzqaQNw",
+      "id": "unsplash:NbjjcaoymIo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "An ornate golden chandelier hangs below a richly painted ceiling",
-      "credit": "William Dmytrow",
-      "creditUrl": "https://unsplash.com/@williamdmytrow?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/an-ornate-golden-chandelier-hangs-below-a-richly-painted-ceiling-96rbOzqaQNw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "An ornate golden chandelier hangs below a richly painted ceiling",
-      "thumb": "https://images.unsplash.com/photo-1778975144946-787c8a51ace4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JuYXRlJTIwZ2lsZGVkJTIwY2VpbGluZ3xlbnwxfHx8fDE3OTY2MjAxOTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1778975144946-787c8a51ace4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JuYXRlJTIwZ2lsZGVkJTIwY2VpbGluZ3xlbnwxfHx8fDE3OTY2MjAxOTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-07/design-03-2160.jpg"
+      "title": "white company calendar on wall",
+      "credit": "charlesdeluvio",
+      "creditUrl": "https://unsplash.com/@charlesdeluvio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-company-calendar-on-wall-NbjjcaoymIo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white company calendar on wall",
+      "thumb": "https://images.unsplash.com/photo-1541696395-2abb1755c89a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1541696395-2abb1755c89a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-02-2160.jpg"
     },
     {
-      "id": "met:389915",
+      "id": "met:191169",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Wall Elevation for a Salon, ca. 1780",
-      "credit": "Jean Démosthène Dugourc",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/389915",
-      "page": "https://www.metmuseum.org/art/collection/search/389915",
-      "alt": "Wall Elevation for a Salon",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP223344.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP223344.jpg",
-      "local": "media/2026-12-07/image-04-2160.jpg"
+      "title": "Calendar, 19th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/191169",
+      "page": "https://www.metmuseum.org/art/collection/search/191169",
+      "alt": "Calendar",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/6652.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/6652.jpg",
+      "local": "media/2026-12-08/image-03-2160.jpg"
     },
     {
-      "id": "unsplash:7UXsy-gEfss",
+      "id": "unsplash:yPAstGRqBWA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a blue couch sitting on top of a tiled floor",
-      "credit": "Kate Che",
-      "creditUrl": "https://unsplash.com/@k_che?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-blue-couch-sitting-on-top-of-a-tiled-floor-7UXsy-gEfss?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a blue couch sitting on top of a tiled floor",
-      "thumb": "https://images.unsplash.com/photo-1653553380708-856a1dc6f1c2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1653553380708-856a1dc6f1c2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-07/design-05-2160.jpg"
+      "title": "Close-up of a glowing red japanese umbrella",
+      "credit": "Jason Leung",
+      "creditUrl": "https://unsplash.com/@ninjason?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-of-a-glowing-red-japanese-umbrella-yPAstGRqBWA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Close-up of a glowing red japanese umbrella",
+      "thumb": "https://images.unsplash.com/photo-1771308355213-81f7dd51d9dc?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1771308355213-81f7dd51d9dc?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-04-2160.jpg"
     },
     {
-      "id": "met:649896",
+      "id": "met:194062",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Salon Orchestra Meier, 1911",
-      "credit": "Moriz Jung",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/649896",
-      "page": "https://www.metmuseum.org/art/collection/search/649896",
-      "alt": "Salon Orchestra Meier",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP850437.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP850437.jpg",
-      "local": "media/2026-12-07/image-06-2160.jpg"
+      "title": "Calendar watch, ca. 1650",
+      "credit": "Thomas Alcock",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/194062",
+      "page": "https://www.metmuseum.org/art/collection/search/194062",
+      "alt": "Calendar watch",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-12603-009.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-12603-009.jpg",
+      "local": "media/2026-12-08/image-05-2160.jpg"
     },
     {
-      "id": "unsplash:sYUxpXuHcEA",
+      "id": "unsplash:U6akKYIzjD8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Ornate interior with golden statues, chandeliers, and large windows",
-      "credit": "Ana Soares",
-      "creditUrl": "https://unsplash.com/@analuisasoares?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/ornate-interior-with-golden-statues-chandeliers-and-large-windows-sYUxpXuHcEA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Ornate interior with golden statues, chandeliers, and large windows",
-      "thumb": "https://images.unsplash.com/photo-1781545442377-9f59c2b253bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1781545442377-9f59c2b253bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-07/design-07-2160.jpg"
+      "title": "A hand reaches for a glowing paper lantern at night",
+      "credit": "Aditya Sethia",
+      "creditUrl": "https://unsplash.com/@aditya_sethia_97?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-hand-reaches-for-a-glowing-paper-lantern-at-night-U6akKYIzjD8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A hand reaches for a glowing paper lantern at night",
+      "thumb": "https://images.unsplash.com/photo-1761295907424-976d7adb19a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761295907424-976d7adb19a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-06-2160.jpg"
     },
     {
-      "id": "met:285471",
+      "id": "met:453320",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The Salon of 1852, 1852",
-      "credit": "Gustave Le Gray",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/285471",
-      "page": "https://www.metmuseum.org/art/collection/search/285471",
-      "alt": "The Salon of 1852",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP110078.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP110078.jpg",
-      "local": "media/2026-12-07/image-08-2160.jpg"
+      "title": "Calendar-Almanac in Scroll Form, dated 1224 AH/1810 CE",
+      "credit": "Katib Muhammad Ma'ruf Na'ili",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/453320",
+      "page": "https://www.metmuseum.org/art/collection/search/453320",
+      "alt": "Calendar-Almanac in Scroll Form",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DT6500.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/DT6500.jpg",
+      "local": "media/2026-12-08/image-07-2160.jpg"
     },
     {
-      "id": "unsplash:cAZpfis0aCo",
+      "id": "unsplash:DwCRRz3R3bU",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Ornate golden mirror reflecting a grand hall with paintings",
-      "credit": "mana5280",
-      "creditUrl": "https://unsplash.com/@mana5280?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/ornate-golden-mirror-reflecting-a-grand-hall-with-paintings-cAZpfis0aCo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Ornate golden mirror reflecting a grand hall with paintings",
-      "thumb": "https://images.unsplash.com/photo-1775688739921-da1de9019196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1775688739921-da1de9019196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwcGFsYWNlJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-07/design-09-2160.jpg"
+      "title": "Glowing paper lanterns floating on dark water",
+      "credit": "Maximilian Brol",
+      "creditUrl": "https://unsplash.com/@maximilianbrol?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glowing-paper-lanterns-floating-on-dark-water-DwCRRz3R3bU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Glowing paper lanterns floating on dark water",
+      "thumb": "https://images.unsplash.com/photo-1761139844212-8a8e93a9a97f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761139844212-8a8e93a9a97f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-08-2160.jpg"
     },
     {
-      "id": "met:633313",
+      "id": "met:444866",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Sookh-Vilas Palace Garden, 1880–90",
-      "credit": "Lala Deen Dayal",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/633313",
-      "page": "https://www.metmuseum.org/art/collection/search/633313",
-      "alt": "Sookh-Vilas Palace Garden",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP273661.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP273661.jpg",
-      "local": "media/2026-12-07/image-10-2160.jpg"
+      "title": "Coin, dated 1028 AH/1619 CE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/444866",
+      "page": "https://www.metmuseum.org/art/collection/search/444866",
+      "alt": "Coin",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DP31.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/DP31.jpg",
+      "local": "media/2026-12-08/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:GX--S5DZFjk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Rows of glowing paper lanterns with Japanese calligraphy hanging in a dark temple entrance",
+      "credit": "Sirius Harrison",
+      "creditUrl": "https://unsplash.com/@siriusharrison?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glowing-paper-lanterns-in-temple-entrance-GX--S5DZFjk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Rows of glowing paper lanterns with Japanese calligraphy hanging in a dark temple entrance",
+      "thumb": "https://images.unsplash.com/photo-1793167395414-e25d3c416ecd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1793167395414-e25d3c416ecd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:Ng5onpi5iRQ",
+      "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a piece of paper with a brown background",
-      "credit": "Pixelbuddha Studio",
-      "creditUrl": "https://unsplash.com/@pixelbuddhastudio?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-piece-of-paper-with-a-brown-background-Ng5onpi5iRQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a piece of paper with a brown background",
-      "thumb": "https://images.unsplash.com/photo-1706790608211-4c03fd4f4d33?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1706790608211-4c03fd4f4d33?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:shLU6SZfIQY",
+      "id": "unsplash:MS9Tnh3if1o",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A textured surface of thin gold leaf with deep creases and metallic highlights",
-      "credit": "Kier in Sight Archives",
-      "creditUrl": "https://unsplash.com/@kierinsightarchives?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/textured-gold-leaf-surface-shLU6SZfIQY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A textured surface of thin gold leaf with deep creases and metallic highlights",
-      "thumb": "https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2lsZGVkJTIwbGVhZiUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1618352357270-ef40d25bcef8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z2lsZGVkJTIwbGVhZiUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "plain white woven textile texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white woven textile texture",
+      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:_9OR8-bLHbE",
+      "id": "unsplash:k4Lt0CjUnb0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "red textile with black shadow",
-      "credit": "Matthew Ball",
-      "creditUrl": "https://unsplash.com/@tex450?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-textile-with-black-shadow-_9OR8-bLHbE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red textile with black shadow",
-      "thumb": "https://images.unsplash.com/photo-1620672071216-3a509d222bfe?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c2lsayUyMGRhbWFzayUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1620672071216-3a509d222bfe?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c2lsayUyMGRhbWFzayUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NjIwMTk0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:FpwR-wfUhDA",
+      "id": "unsplash:NxbuURLQqp8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A light grey concrete wall with a subtle mottled texture",
-      "credit": "Artur Solarz",
-      "creditUrl": "https://unsplash.com/@cptlajmenko?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/light-grey-concrete-wall-texture-FpwR-wfUhDA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A light grey concrete wall with a subtle mottled texture",
-      "thumb": "https://images.unsplash.com/photo-1617713965103-9fda56c89fad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1617713965103-9fda56c89fad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YWdlZCUyMHBsYXN0ZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjYyMDE5NHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a close up of a piece of white paper",
+      "credit": "Plufow Le Studio",
+      "creditUrl": "https://unsplash.com/@plufow?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-piece-of-white-paper-NxbuURLQqp8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a piece of white paper",
+      "thumb": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmV3c3ByaW50JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY3MDY3ODh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmV3c3ByaW50JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY3MDY3ODh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "chandelier",
-      "material": "tarnished brass",
-      "image": "media/2026-12-07/object-1.png",
-      "thumb": "media/2026-12-07/object-1-thumb.png",
+      "name": "wall calendar",
+      "material": "brushed steel",
+      "image": "media/2026-12-08/object-1.png",
+      "thumb": "media/2026-12-08/object-1-thumb.png",
       "model": {
-        "title": "787102 Montare Osgona chandelier",
+        "title": "Calendar Wall - 3MB",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-9cb5d13365904384a835e438e6cfebfc",
+        "url": "https://sketchfab.com/3d-models/none-03df12d6917a406da7a2b3ee333faba6",
         "licence": "CC Attribution",
-        "creator": "LIGHTSTAR GROUP",
-        "creatorUrl": "https://sketchfab.com/LIGHT_STAR_GROUP"
+        "creator": "Mehdi Shahsavan",
+        "creatorUrl": "https://sketchfab.com/ahmagh2e"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-07/object-1-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
       }
     },
     {
-      "name": "baroque chair",
-      "material": "gilded aged bronze",
-      "image": "media/2026-12-07/object-2.png",
-      "thumb": "media/2026-12-07/object-2-thumb.png",
+      "name": "gold coin",
+      "material": "polished brass",
+      "image": "media/2026-12-08/object-2.png",
+      "thumb": "media/2026-12-08/object-2-thumb.png",
       "model": {
-        "title": "Baroque Chair",
+        "title": "Stylized Coin",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-abcd019dee44409ba99e6c738419e165",
+        "url": "https://sketchfab.com/3d-models/none-8cd6f95c44994ed5944a42892d0ffc10",
         "licence": "CC Attribution",
-        "creator": "Sebastian.Dohnal",
-        "creatorUrl": "https://sketchfab.com/Sebastian.Dohnal"
+        "creator": "BarracudaByte",
+        "creatorUrl": "https://sketchfab.com/barracudabyte"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-07/object-2-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
       }
     },
     {
-      "name": "classical urn",
-      "material": "worn marble",
-      "image": "media/2026-12-07/object-3.png",
-      "thumb": "media/2026-12-07/object-3-thumb.png",
+      "name": "door padlock",
+      "material": "rusted iron",
+      "image": "media/2026-12-08/object-3.png",
+      "thumb": "media/2026-12-08/object-3-thumb.png",
       "model": {
-        "title": "Stone vase 1",
+        "title": "Closed shackle padlock",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-90d1bb1a3b524c269b920b5da61a8f68",
+        "url": "https://sketchfab.com/3d-models/none-bdbad12e9bab41c6ae4507456fbab40d",
         "licence": "CC Attribution",
-        "creator": "3dhdscan",
-        "creatorUrl": "https://sketchfab.com/3dhdscan"
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-07/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
       }
     }
   ]

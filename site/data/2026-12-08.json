@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-08",
+  "issue": 67,
+  "generatedAt": "2026-12-08T05:13:07.343Z",
+  "colour": {
+    "name": "Orange",
+    "yesterday": "Yellow",
+    "tomorrow": "Red"
+  },
+  "story": {
+    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+    "summary": "South Korean bank branches have run out of the free new-year calendars that customers treasure as charms for wealth. Some branches have taped apology notes to their doors, and some calendars are even being resold online.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+    "published": "2026-12-08T04:47:01.000Z",
+    "theme": "calendars and new-year customs"
+  },
+  "headlines": [
+    "Fortune on the Wall",
+    "Twelve Months of Luck",
+    "The Year Everyone Wanted"
+  ],
+  "sublines": [
+    "South Korean banks are running out of free new-year calendars that customers believe will bring them wealth.",
+    "Branches have taped apologies to their doors as customers queue for a calendar that costs nothing.",
+    "Prized as a good-luck charm for the year ahead, the giveaway is now being resold online."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F1592A",
+      "#FFDCD1",
+      "#7D6E69",
+      "#3A1004"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F1592A",
+      "steps": [
+        "#B13F1C",
+        "#D44D24",
+        "#F5A498",
+        "#FAD1CD"
+      ]
+    },
+    {
+      "colour": "#FFDCD1",
+      "steps": [
+        "#BCA199",
+        "#E1C2B8",
+        "#FFE7E0",
+        "#FFF2EE"
+      ]
+    },
+    {
+      "colour": "#7D6E69",
+      "steps": [
+        "#5A4F4B",
+        "#6D605C",
+        "#B2ABA9",
+        "#D7D5D4"
+      ]
+    },
+    {
+      "colour": "#3A1004",
+      "steps": [
+        "#280902",
+        "#320D03",
+        "#9B9695",
+        "#CECCCB"
+      ]
+    }
+  ],
+  "type": {
+    "id": "young-serif",
+    "display": "Young Serif",
+    "text": "Instrument Sans",
+    "reason": "Young Serif's warm, chunky friendliness suits a humble paper giveaway treated as a treasured charm.",
+    "css": "https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Young+Serif",
+    "textUrl": "https://fonts.google.com/specimen/Instrument+Sans"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:tT2DSShVDTI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "marker on calendar",
+      "credit": "Eliza Diamond",
+      "creditUrl": "https://unsplash.com/@eliza28diamonds?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/marker-on-calendar-tT2DSShVDTI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "marker on calendar",
+      "thumb": "https://images.unsplash.com/photo-1577394732330-38cef75bc388?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1577394732330-38cef75bc388?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:NbjjcaoymIo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white company calendar on wall",
+      "credit": "charlesdeluvio",
+      "creditUrl": "https://unsplash.com/@charlesdeluvio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-company-calendar-on-wall-NbjjcaoymIo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white company calendar on wall",
+      "thumb": "https://images.unsplash.com/photo-1541696395-2abb1755c89a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1541696395-2abb1755c89a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-02-2160.jpg"
+    },
+    {
+      "id": "met:191169",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Calendar, 19th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/191169",
+      "page": "https://www.metmuseum.org/art/collection/search/191169",
+      "alt": "Calendar",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/6652.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/6652.jpg",
+      "local": "media/2026-12-08/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:yPAstGRqBWA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Close-up of a glowing red japanese umbrella",
+      "credit": "Jason Leung",
+      "creditUrl": "https://unsplash.com/@ninjason?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-of-a-glowing-red-japanese-umbrella-yPAstGRqBWA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Close-up of a glowing red japanese umbrella",
+      "thumb": "https://images.unsplash.com/photo-1771308355213-81f7dd51d9dc?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1771308355213-81f7dd51d9dc?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-04-2160.jpg"
+    },
+    {
+      "id": "met:194062",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Calendar watch, ca. 1650",
+      "credit": "Thomas Alcock",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/194062",
+      "page": "https://www.metmuseum.org/art/collection/search/194062",
+      "alt": "Calendar watch",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-12603-009.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-12603-009.jpg",
+      "local": "media/2026-12-08/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:U6akKYIzjD8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A hand reaches for a glowing paper lantern at night",
+      "credit": "Aditya Sethia",
+      "creditUrl": "https://unsplash.com/@aditya_sethia_97?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-hand-reaches-for-a-glowing-paper-lantern-at-night-U6akKYIzjD8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A hand reaches for a glowing paper lantern at night",
+      "thumb": "https://images.unsplash.com/photo-1761295907424-976d7adb19a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761295907424-976d7adb19a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-06-2160.jpg"
+    },
+    {
+      "id": "met:453320",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Calendar-Almanac in Scroll Form, dated 1224 AH/1810 CE",
+      "credit": "Katib Muhammad Ma'ruf Na'ili",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/453320",
+      "page": "https://www.metmuseum.org/art/collection/search/453320",
+      "alt": "Calendar-Almanac in Scroll Form",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DT6500.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/DT6500.jpg",
+      "local": "media/2026-12-08/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:DwCRRz3R3bU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Glowing paper lanterns floating on dark water",
+      "credit": "Maximilian Brol",
+      "creditUrl": "https://unsplash.com/@maximilianbrol?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glowing-paper-lanterns-floating-on-dark-water-DwCRRz3R3bU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Glowing paper lanterns floating on dark water",
+      "thumb": "https://images.unsplash.com/photo-1761139844212-8a8e93a9a97f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761139844212-8a8e93a9a97f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-08-2160.jpg"
+    },
+    {
+      "id": "met:444866",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Coin, dated 1028 AH/1619 CE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/444866",
+      "page": "https://www.metmuseum.org/art/collection/search/444866",
+      "alt": "Coin",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DP31.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/DP31.jpg",
+      "local": "media/2026-12-08/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:GX--S5DZFjk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Rows of glowing paper lanterns with Japanese calligraphy hanging in a dark temple entrance",
+      "credit": "Sirius Harrison",
+      "creditUrl": "https://unsplash.com/@siriusharrison?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glowing-paper-lanterns-in-temple-entrance-GX--S5DZFjk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Rows of glowing paper lanterns with Japanese calligraphy hanging in a dark temple entrance",
+      "thumb": "https://images.unsplash.com/photo-1793167395414-e25d3c416ecd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1793167395414-e25d3c416ecd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-08/design-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:MS9Tnh3if1o",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "plain white woven textile texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white woven textile texture",
+      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:k4Lt0CjUnb0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:NxbuURLQqp8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a piece of white paper",
+      "credit": "Plufow Le Studio",
+      "creditUrl": "https://unsplash.com/@plufow?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-piece-of-white-paper-NxbuURLQqp8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a piece of white paper",
+      "thumb": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmV3c3ByaW50JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY3MDY3ODh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmV3c3ByaW50JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY3MDY3ODh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "wall calendar",
+      "material": "brushed steel",
+      "image": "media/2026-12-08/object-1.png",
+      "thumb": "media/2026-12-08/object-1-thumb.png",
+      "model": {
+        "title": "Calendar Wall - 3MB",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-03df12d6917a406da7a2b3ee333faba6",
+        "licence": "CC Attribution",
+        "creator": "Mehdi Shahsavan",
+        "creatorUrl": "https://sketchfab.com/ahmagh2e"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "gold coin",
+      "material": "polished brass",
+      "image": "media/2026-12-08/object-2.png",
+      "thumb": "media/2026-12-08/object-2-thumb.png",
+      "model": {
+        "title": "Stylized Coin",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-8cd6f95c44994ed5944a42892d0ffc10",
+        "licence": "CC Attribution",
+        "creator": "BarracudaByte",
+        "creatorUrl": "https://sketchfab.com/barracudabyte"
+      },
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
+      }
+    },
+    {
+      "name": "door padlock",
+      "material": "rusted iron",
+      "image": "media/2026-12-08/object-3.png",
+      "thumb": "media/2026-12-08/object-3-thumb.png",
+      "model": {
+        "title": "Closed shackle padlock",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-bdbad12e9bab41c6ae4507456fbab40d",
+        "licence": "CC Attribution",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+      },
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
+      }
+    }
+  ]
+}

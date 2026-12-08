@@ -1066,14 +1066,14 @@
           "comments": 0
         },
         "2026-12-08": {
-          "likes": 53,
+          "likes": 54,
           "comments": 0
         }
       },
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-08T10:14:01.833Z",
+  "updated": "2026-12-08T11:12:21.153Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -4009,6 +4009,19 @@
         },
         "2026-12-08": {
           "likes": 5,
+          "comments": 0
+        }
+      }
+    },
+    "17930016825204782": {
+      "id": "17930016825204782",
+      "permalink": "https://www.instagram.com/p/Dgr3aZ6je4L/",
+      "posted": "2026-12-08T11:10:55+0000",
+      "title": "A Forgotten Palace Wakes",
+      "issue": "066",
+      "history": {
+        "2026-12-08": {
+          "likes": 0,
           "comments": 0
         }
       }

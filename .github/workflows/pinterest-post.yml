@@ -1,0 +1,63 @@
+name: Pinterest posters
+
+# Every poster in the archive on Pinterest (Ben, 8 Dec 2026; scripts/pinterest-post.mjs): up to 10 a day from the back
+# catalogue, oldest first, then each new archive entry. Same Pinterest app and refresh token as the moodboard, so it
+# shares that workflow's concurrency group (the token is renewed on every use) and saves the renewed token the same way.
+# Needs the connection to include the write scopes (boards:write, pins:write).
+on:
+  schedule:
+    - cron: "23 15 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "How many to pin this run"
+        required: false
+        default: "10"
+      dry:
+        description: "1 = only list what it would pin"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: inspiration-pinterest
+  cancel-in-progress: false
+
+jobs:
+  pin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pin
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          TOKEN_OUT: ${{ runner.temp }}/pinterest-token
+          MAX: ${{ github.event.inputs.max || '10' }}
+          DRY: ${{ github.event.inputs.dry }}
+        run: node scripts/pinterest-post.mjs
+      - name: Save the renewed token
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          f="${{ runner.temp }}/pinterest-token"
+          if [ -s "$f" ]; then
+            echo "::add-mask::$(cat "$f")"
+            gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$f" && echo "Saved the Pinterest token." || { echo "::error::Couldn't save the Pinterest token."; rm -f "$f"; exit 1; }
+          fi
+          rm -f "$f"
+      - name: Save what was pinned
+        run: |
+          git config user.name "daily-poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pinterest 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Pinterest: pinned posters"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done

@@ -1,0 +1,210 @@
+{
+ "c1": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.243,
+    0.257,
+    0.472,
+    0.472
+   ],
+   "tDisc": 0.22,
+   "tBright": 0.55,
+   "bg": "#3A1004",
+   "ghost": "#5A4F4B",
+   "coin": "#F1592A",
+   "relief": "#B13F1C",
+   "type": "#F1592A",
+   "text": "#FFDCD1",
+   "onCoin": "#3A1004",
+   "onRelief": "#3A1004"
+  },
+  "b": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.243,
+    0.257,
+    0.472,
+    0.472
+   ],
+   "tDisc": 0.22,
+   "tBright": 0.55,
+   "bg": "#FFF2EE",
+   "ghost": "#E1C2B8",
+   "coin": "#F1592A",
+   "relief": "#3A1004",
+   "type": "#F1592A",
+   "text": "#3A1004",
+   "onCoin": "#FFF2EE",
+   "onRelief": "#FFF2EE"
+  },
+  "c": {
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#2987F1",
+   "crop": [
+    0.243,
+    0.257,
+    0.472,
+    0.472
+   ],
+   "tDisc": 0.22,
+   "tBright": 0.55,
+   "bg": "#7D6E69",
+   "ghost": "#6D605C",
+   "coin": "#FFDCD1",
+   "relief": "#3A1004",
+   "type": "#F1592A",
+   "text": "#FFDCD1",
+   "onCoin": "#7D6E69",
+   "onRelief": "#7D6E69"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#2987F1",
+   "tInk": 0.74,
+   "bg": "#FFF2EE",
+   "field": "#F1592A",
+   "page": "#FFF2EE",
+   "ink": "#3A1004",
+   "red": "#F1592A",
+   "type": "#3A1004",
+   "ghost": "#E1C2B8",
+   "text": "#3A1004",
+   "calW": 120
+  },
+  "b": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#2987F1",
+   "tInk": 0.74,
+   "bg": "#FFDCD1",
+   "field": "#7D6E69",
+   "page": "#FFDCD1",
+   "ink": "#3A1004",
+   "red": "#F1592A",
+   "type": "#3A1004",
+   "ghost": "#F5A498",
+   "text": "#3A1004",
+   "calW": 120
+  },
+  "c": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#2987F1",
+   "tInk": 0.74,
+   "bg": "#FFF2EE",
+   "field": "#3A1004",
+   "page": "#FFDCD1",
+   "ink": "#3A1004",
+   "string": "#F1592A",
+   "red": "#F1592A",
+   "type": "#3A1004",
+   "ghost": "#E1C2B8",
+   "text": "#3A1004",
+   "calW": 120
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "stamp",
+   "stock": "uncoated",
+   "hl": "#2987F1",
+   "crop": [
+    0.136,
+    0.0666,
+    0.362,
+    0.872
+   ],
+   "jan1": [
+    0.27,
+    0.465
+   ],
+   "tBright": 0.6,
+   "tDark": 0.6,
+   "bg": "#3A1004",
+   "bright": "#FFDCD1",
+   "dark": "#F1592A",
+   "type": "#FFDCD1",
+   "cross": "#3A1004",
+   "text": "#FFDCD1",
+   "pageR": [
+    0.26,
+    0.24,
+    0.76,
+    0.84
+   ],
+   "tPage": 0.55,
+   "tuckB": -24
+  },
+  "b": {
+   "finish": "stamp",
+   "stock": "uncoated",
+   "hl": "#2987F1",
+   "crop": [
+    0.136,
+    0.0666,
+    0.362,
+    0.872
+   ],
+   "jan1": [
+    0.27,
+    0.465
+   ],
+   "tBright": 0.6,
+   "tDark": 0.6,
+   "bg": "#7D6E69",
+   "bright": "#FFDCD1",
+   "dark": "#3A1004",
+   "type": "#FFDCD1",
+   "cross": "#F1592A",
+   "text": "#FFDCD1",
+   "pageR": [
+    0.26,
+    0.24,
+    0.76,
+    0.84
+   ],
+   "tPage": 0.55,
+   "tuckB": -24
+  },
+  "c": {
+   "finish": "stamp",
+   "stock": "uncoated",
+   "hl": "#2987F1",
+   "crop": [
+    0.136,
+    0.0666,
+    0.362,
+    0.872
+   ],
+   "jan1": [
+    0.27,
+    0.465
+   ],
+   "tBright": 0.6,
+   "tDark": 0.6,
+   "bg": "#F1592A",
+   "bright": "#FFF2EE",
+   "dark": "#3A1004",
+   "type": "#3A1004",
+   "cross": "#F1592A",
+   "text": "#3A1004",
+   "pageR": [
+    0.26,
+    0.24,
+    0.76,
+    0.84
+   ],
+   "tPage": 0.55,
+   "tuckB": -24
+  }
+ }
+}

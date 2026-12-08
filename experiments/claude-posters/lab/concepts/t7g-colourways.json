@@ -1,0 +1,557 @@
+{
+ "c1": {
+  "a": {
+   "lines": [
+    "A",
+    "bridge",
+    "for the",
+    "wild"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": [
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      8,
+      4
+     ],
+     [
+      20,
+      20,
+      4
+     ]
+    ],
+    [
+     [
+      22,
+      10,
+      2
+     ],
+     [
+      10,
+      22,
+      2
+     ]
+    ]
+   ],
+   "blank": [
+    [
+     28,
+     0,
+     4
+    ],
+    [
+     0,
+     24,
+     4
+    ],
+    [
+     4,
+     24,
+     4
+    ],
+    [
+     12,
+     12,
+     4
+    ]
+   ],
+   "gap": [
+    24,
+    8,
+    4
+   ],
+   "note": [
+    0,
+    24
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 063)",
+    "(Friday 4 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "hl": "#F33496",
+   "bg": "#C0F2DB",
+   "ink": "#002619",
+   "line": "#67756F"
+  },
+  "b": {
+   "lines": [
+    "A",
+    "bridge",
+    "for the",
+    "wild"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": [
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      8,
+      4
+     ],
+     [
+      20,
+      20,
+      4
+     ]
+    ],
+    [
+     [
+      22,
+      10,
+      2
+     ],
+     [
+      10,
+      22,
+      2
+     ]
+    ]
+   ],
+   "blank": [
+    [
+     28,
+     0,
+     4
+    ],
+    [
+     0,
+     24,
+     4
+    ],
+    [
+     4,
+     24,
+     4
+    ],
+    [
+     12,
+     12,
+     4
+    ]
+   ],
+   "gap": [
+    24,
+    8,
+    4
+   ],
+   "note": [
+    0,
+    24
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 063)",
+    "(Friday 4 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "hl": "#F33496",
+   "bg": "#FFFFFF",
+   "ink": "#002619",
+   "line": "#C0F2DB"
+  },
+  "c": {
+   "lines": [
+    "A",
+    "bridge",
+    "for the",
+    "wild"
+   ],
+   "sides": [
+    "L",
+    "R",
+    "L",
+    "R"
+   ],
+   "split": [
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      8,
+      4
+     ],
+     [
+      20,
+      20,
+      4
+     ]
+    ],
+    [
+     [
+      22,
+      10,
+      2
+     ],
+     [
+      10,
+      22,
+      2
+     ]
+    ]
+   ],
+   "blank": [
+    [
+     28,
+     0,
+     4
+    ],
+    [
+     0,
+     24,
+     4
+    ],
+    [
+     4,
+     24,
+     4
+    ],
+    [
+     12,
+     12,
+     4
+    ]
+   ],
+   "gap": [
+    24,
+    8,
+    4
+   ],
+   "note": [
+    0,
+    24
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 063)",
+    "(Friday 4 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "hl": "#F33496",
+   "bg": "#002619",
+   "ink": "#4CF1B7",
+   "line": "#67756F"
+  }
+ },
+ "c2": {
+  "a": {
+   "lines": [
+    "Rare rivers",
+    "run clear",
+    "again"
+   ],
+   "images": [
+    "media/2026-12-02/design-03-2160.jpg",
+    "media/2026-12-02/design-01-2160.jpg",
+    "media/2026-12-02/image-04-2160.jpg",
+    "media/2026-12-02/design-08-2160.jpg",
+    "media/2026-12-02/design-05-2160.jpg",
+    "media/2026-12-02/image-06-2160.jpg",
+    "media/2026-12-02/design-07-2160.jpg"
+   ],
+   "bands": [
+    7,
+    7,
+    6
+   ],
+   "t": 0.55,
+   "lineImg": "media/2026-12-02/design-07-2160.jpg",
+   "lineZoom": 1.2,
+   "lineT": 0.5,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "subline": "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#F33446",
+   "bg": "#FFFFFF",
+   "ink": "#041F3F",
+   "line": "#2987F1"
+  },
+  "b": {
+   "lines": [
+    "Rare rivers",
+    "run clear",
+    "again"
+   ],
+   "images": [
+    "media/2026-12-02/design-03-2160.jpg",
+    "media/2026-12-02/design-01-2160.jpg",
+    "media/2026-12-02/image-04-2160.jpg",
+    "media/2026-12-02/design-08-2160.jpg",
+    "media/2026-12-02/design-05-2160.jpg",
+    "media/2026-12-02/image-06-2160.jpg",
+    "media/2026-12-02/design-07-2160.jpg"
+   ],
+   "bands": [
+    7,
+    7,
+    6
+   ],
+   "t": 0.55,
+   "lineImg": "media/2026-12-02/design-07-2160.jpg",
+   "lineZoom": 1.2,
+   "lineT": 0.5,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "subline": "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#F33446",
+   "bg": "#D4E6FE",
+   "ink": "#041F3F",
+   "line": "#2987F1"
+  },
+  "c": {
+   "lines": [
+    "Rare rivers",
+    "run clear",
+    "again"
+   ],
+   "images": [
+    "media/2026-12-02/design-03-2160.jpg",
+    "media/2026-12-02/design-01-2160.jpg",
+    "media/2026-12-02/image-04-2160.jpg",
+    "media/2026-12-02/design-08-2160.jpg",
+    "media/2026-12-02/design-05-2160.jpg",
+    "media/2026-12-02/image-06-2160.jpg",
+    "media/2026-12-02/design-07-2160.jpg"
+   ],
+   "bands": [
+    7,
+    7,
+    6
+   ],
+   "t": 0.55,
+   "lineImg": "media/2026-12-02/design-07-2160.jpg",
+   "lineZoom": 1.2,
+   "lineT": 0.5,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 061)",
+    "(Wednesday 2 December)",
+    "(BBC News)"
+   ],
+   "subline": "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "hl": "#F33446",
+   "bg": "#041F3F",
+   "ink": "#D4E6FE",
+   "line": "#2987F1"
+  }
+ },
+ "c3": {
+  "a": {
+   "lines": [
+    "WORMS",
+    "MOVED",
+    "THE",
+    "EARTH"
+   ],
+   "img": "media/2026-11-30/design-06-2160.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.7,
+    0.8
+   ],
+   "blur": 1.4,
+   "cover": 0.3,
+   "dark": 0.05,
+   "small": [
+    0,
+    7
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#E9DFFE",
+   "ink": "#25163B",
+   "field": "#8D2EEE"
+  },
+  "b": {
+   "lines": [
+    "WORMS",
+    "MOVED",
+    "THE",
+    "EARTH"
+   ],
+   "img": "media/2026-11-30/design-06-2160.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.7,
+    0.8
+   ],
+   "blur": 1.4,
+   "cover": 0.3,
+   "dark": 0.05,
+   "small": [
+    0,
+    7
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#FFFFFF",
+   "ink": "#25163B",
+   "field": "#8D2EEE"
+  },
+  "c": {
+   "lines": [
+    "WORMS",
+    "MOVED",
+    "THE",
+    "EARTH"
+   ],
+   "img": "media/2026-11-30/design-06-2160.jpg",
+   "crop": [
+    0.15,
+    0.1,
+    0.7,
+    0.8
+   ],
+   "blur": 1.4,
+   "cover": 0.3,
+   "dark": 0.05,
+   "small": [
+    0,
+    7
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 059)",
+    "(Monday 30 November)",
+    "(BBC News)"
+   ],
+   "subline": "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+   "finish": "screen",
+   "stock": "rough",
+   "hl": "#B5E643",
+   "bg": "#25163B",
+   "ink": "#E9DFFE",
+   "field": "#8D2EEE"
+  }
+ }
+}

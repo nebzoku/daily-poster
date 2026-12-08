@@ -12,7 +12,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const DIR = join(new URL("../", import.meta.url).pathname, "experiments", "claude-posters", "illo-refs");
-const [mode, pack, file] = process.argv.slice(2);
+const [mode, pack, file, alt] = process.argv.slice(2);   // alt: another file name in illo-refs/ for the .tar.enc (a second pack under the same key)
+const encName = `${alt || pack}.tar.enc`;
 if (!mode || !pack || !/^[a-z0-9-]+$/.test(pack)) { console.error("usage: illo-pack.mjs pubkey|encrypt|decrypt <pack> [file]"); process.exit(1); }
 const MAGIC = Buffer.from("DPPACK1");
 const SPKI = Buffer.from("302a300506032b656e032100", "hex"), PKCS8 = Buffer.from("302e020100300506032b656e04220420", "hex");
@@ -34,10 +35,10 @@ if (mode === "pubkey") {
   const eph = generateKeyPairSync("x25519"), iv = randomBytes(12);
   const c = createCipheriv("aes-256-gcm", aesKey(eph.privateKey, recip), iv);
   const body = Buffer.concat([c.update(readFileSync(file)), c.final()]);
-  writeFileSync(join(DIR, `${pack}.tar.enc`), Buffer.concat([MAGIC, rawPub(eph.publicKey), iv, c.getAuthTag(), body]));
-  console.log(`wrote illo-refs/${pack}.tar.enc (${body.length} bytes)`);
+  writeFileSync(join(DIR, encName), Buffer.concat([MAGIC, rawPub(eph.publicKey), iv, c.getAuthTag(), body]));
+  console.log(`wrote illo-refs/${encName} (${body.length} bytes)`);
 } else if (mode === "decrypt") {
-  const b = readFileSync(join(DIR, `${pack}.tar.enc`));
+  const b = readFileSync(join(DIR, encName));
   if (!b.subarray(0, 7).equals(MAGIC)) throw new Error("not a pack");
   const eph = pubFrom(b.subarray(7, 39)), iv = b.subarray(39, 51), tag = b.subarray(51, 67);
   const d = createDecipheriv("aes-256-gcm", aesKey(packPrivate(), eph), iv); d.setAuthTag(tag);

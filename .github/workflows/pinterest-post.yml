@@ -17,6 +17,10 @@ on:
         description: "1 = only list what it would pin"
         required: false
         default: ""
+      sandbox:
+        description: "1 = pin into Pinterest's API sandbox (for the Standard access demo)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -41,6 +45,8 @@ jobs:
           TOKEN_OUT: ${{ runner.temp }}/pinterest-token
           MAX: ${{ github.event.inputs.max || '10' }}
           DRY: ${{ github.event.inputs.dry }}
+          SANDBOX: ${{ github.event.inputs.sandbox }}
+          PINTEREST_SANDBOX_TOKEN: ${{ secrets.PINTEREST_SANDBOX_TOKEN }}
         run: node scripts/pinterest-post.mjs
       - name: Save the renewed token
         if: always()

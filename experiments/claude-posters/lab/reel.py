@@ -399,11 +399,63 @@ while k < len(build):
 # 6. the headline: the first line typed loose, its tracking tightened, dragged onto its place (a magenta guide when it
 #    snaps); the other lines are duplicates of it, dragged into place and retyped
 lines = [n for n, _ in snaps if n.startswith('line-')]
+def flat_of(L):
+    a = L[..., 3] > 200; cols, cnt = np.unique(L[..., :3][a].reshape(-1, 3), axis=0, return_counts=True); tc = cols[np.argmax(cnt)]
+    f = L.copy(); f[..., :3] = tc; return f, tc
+# A headline block repeated down the sheet (STYLE Round 70, Ben 9 Dec 2026, on 068 3B): found from the lines themselves
+# (lines i and i-B the same letters, every line of a block moved by the same amount). The first block is set as usual;
+# each later block is ONE alt-drag of the whole block above it (both lines at once), the way a designer would, never
+# rebuilt line by line.
+def _ink(L):
+    b = bb_of(L); x0, y0, x1, y1 = [int(round(v * K)) for v in b]; return b, (L[y0:y1, x0:x1, 3] > 128)
+def _blk():
+    if len(lines) < 4: return 0
+    ink = [_ink(S[n]) for n in lines]
+    for B in range(2, len(lines) // 2 + 1):
+        if len(lines) % B: continue
+        ok = True
+        for k in range(1, len(lines) // B):
+            dys = []
+            for j in range(B):
+                (ba, ma), (bb, mb) = ink[k * B + j], ink[(k - 1) * B + j]
+                if abs(ma.shape[0] - mb.shape[0]) > 12 or abs(ma.shape[1] - mb.shape[1]) > 12 or abs(ba[0] - bb[0]) > 2: ok = False; break
+                h_, w_ = min(ma.shape[0], mb.shape[0]), min(ma.shape[1], mb.shape[1])   # placed on sub-pixels, so a pixel or two of slack
+                if (ma[:h_, :w_] != mb[:h_, :w_]).mean() > 0.08: ok = False; break
+                dys.append(ba[1] - bb[1])
+            if not ok or max(dys) - min(dys) > 4: ok = False; break
+        if ok: return B
+    return 0
+BLK = _blk()
+if BLK: print(f'headline block of {BLK} lines repeated {len(lines) // BLK} times: duplicated block by block')
 for i, n in enumerate(lines):
     L = S[n]; lb = bb_of(L)
+    if BLK and i >= BLK:
+        if i % BLK: continue
+        prev, nxt = lines[i - BLK:i], lines[i:i + BLK]
+        Fp = np.zeros_like(L)
+        for m in prev: f, _ = flat_of(S[m]); Fp = np.where(f[..., 3:4] > 0, f, Fp)
+        bp = [min(v) if q < 2 else max(v) for q, v in enumerate(zip(*[bb_of(S[m]) for m in prev]))]
+        bc = [min(v) if q < 2 else max(v) for q, v in enumerate(zip(*[bb_of(S[m]) for m in nxt]))]
+        dx, dy = bc[0] - bp[0], bc[1] - bp[1]; grab0 = ((bp[0] + bp[2]) / 2, (bp[1] + bp[3]) / 2)
+        span = abs(dy) + (bp[3] - bp[1]) + 140
+        camd = (DW / 2, grab0[1] + dy / 2, max(0.5, min(1.1, SH * 0.7 / span, SW * 0.92 / (bp[2] - bp[0] + 60))))
+        # select the block above (click, its box comes up round both lines), then alt-drag the copy down
+        move(grab0, camd, state)
+        hold(0.14, camd, state, lambda t, bp=bp: [('box', *bp, True)], press=True)
+        last = i + BLK >= len(lines)
+        def bdup(t, state=state, dx=dx, dy=dy, grab0=grab0, bp=bp, bc=bc, Fp=Fp, last=last):
+            u = path((0, 0), (1, 1), t, 0.06)[0]; yy = dy * u; xx = dx * u
+            g = [('vline', DW / 2)] if t > 0.8 else []
+            if t > 0.8 and last: g.append(('hline', bc[3]))
+            return dict(poster=over(state, shift(Fp, xx, yy)), cursor=(grab0[0] + xx, grab0[1] + yy), shape='arrow', press=True,
+                        over=[('box', bp[0], bp[1], bp[2], bp[3], False), ('box', bp[0] + xx, bp[1] + yy, bp[2] + xx, bp[3] + yy, True)] + g)
+        seg(0.6, bdup, camd)
+        cur[:] = [grab0[0] + dx, grab0[1] + dy]
+        for m in nxt: state = over(state, S[m])
+        hold(0.2, camd, state, lambda t, bc=bc: [('box', *bc, True)])
+        continue
     # flat in the type's colour while it's being set; the crossings only flip once it lands on the image
-    a = L[..., 3] > 200; cols, cnt = np.unique(L[..., :3][a].reshape(-1, 3), axis=0, return_counts=True); tc = cols[np.argmax(cnt)]
-    flat = L.copy(); flat[..., :3] = tc
+    flat, tc = flat_of(L)
     if i > 0:
         # once the first line's style is found, the rest are duplicates of it: alt-drag a copy into place, then
         # retype the words (already tracked, so no tightening again)

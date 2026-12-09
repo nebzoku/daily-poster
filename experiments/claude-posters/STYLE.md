@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 70 (9 Dec 2026): a repeated headline block is duplicated as a block in the making-of reel
+- **Duplicate the whole block, then the copy** (Ben, 9 Dec, on the 068 3B reel, The Chemistry of Stamina set three
+  times): "any sane designer would just duplicate both of the top lines of copy at once and drag them down to make
+  headline 2, then duplicate headline 2 and move down again to make headline 3." So in the reel the first block is set
+  as usual (first line typed, tightened and placed, the other lines alt-dragged copies retyped), then every later block
+  is ONE alt-drag of the whole block above it, both lines selected together, with no retyping. `reel.py` finds the
+  repeat from the line snaps themselves (lines i and i-B the same letters, each block moved by one amount), so any
+  template that repeats its headline block (`repeatBlock` or its own loop) gets this with no extra markers.
+
 ### Round 69 (8 Dec 2026): an eight-style cycle, the illustrated days spread out, and a mix day
 - **Eight styles, in this order, from No. 068** (Ben, 8 Dec: the illustrated and combined days sat back to back, two
   illustration days running; "I don't mind a slower pace, it keeps the page more interesting"):

@@ -70,3 +70,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Mon 7 Dec, 13:00: 065's picks as one carousel: 5A Soft Gold From Angus as the cover, then 6A The Softest Comeback and 7A Have You Any Cashmere?, each with its top pair of close-ups.
 - Tue 8 Dec, 13:00: 066's picks as one carousel: 2B A Forgotten Palace Wakes as the cover, then 1C Salons Rise From Ruin and 3C Once Upon a Whim, each with its top pair of close-ups.
 - Wed 9 Dec, 13:00: 067's picks as one carousel: 3C Fortune on the Wall as the cover, then 2A The Year Everyone Wanted and 1A Twelve Months of Luck, each with its top pair of close-ups.
+- Thu 10 Dec, 13:00: 068's picks as one carousel: 3B The Chemistry of Stamina as the cover, then 1C A Horse of Another Fuel and 2A Born to Run on Sulfur, each with its top pair of close-ups.

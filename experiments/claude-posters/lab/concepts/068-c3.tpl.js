@@ -43,7 +43,17 @@ window.POSTER = async () => {
   // the cap in the highlight: the dark mass of the jockey's cap
   const cx = (C.cap[0] - C.crop[0]) / C.crop[2] * W, cy = C.offY + (C.cap[1] - C.crop[1]) / C.crop[3] * H;
   const capArea = alphaThr(blurred((() => { const m = canvas(); m.g.fillStyle = '#fff'; m.g.beginPath(); m.g.ellipse(cx, cy, C.cap[2], C.cap[3], C.cap[4], 0, Math.PI * 2); m.g.fill(); return m; })(), 1), 0.5);
-  const cap = inter(alphaThr(blurred(draw0, 0.8), 0.4), capArea);   // the cap's own crayon mass, cut by an ellipse round it
+  // the head's own crayon mass (cap and hair, as Lautrec drew it): the connected ink round the cap's centre, inside a
+  // wide ellipse that only crosses thin lines, so the lime keeps the drawing's edge rather than a drawn oval (Ben, 9 Dec)
+  const near = inter(alphaThr(draw0, 0.5), capArea);
+  const cap = (() => {
+    const w = near.width, h = near.height, d = near.getContext('2d').getImageData(0, 0, w, h), a = d.data, seen = new Uint8Array(w * h);
+    let sx = Math.round((cx + C.capSeed[0]) * K), sy = Math.round((cy + C.capSeed[1]) * K), best = -1, bd = 1e9;
+    for (let j = -40; j <= 40; j++) for (let i = -40; i <= 40; i++) { const q = (sy + j) * w + sx + i; if (a[q * 4 + 3] > 128 && i * i + j * j < bd) { bd = i * i + j * j; best = q; } }
+    if (best >= 0) { const st = [best]; seen[best] = 1; while (st.length) { const q = st.pop(); const x = q % w; for (const r of [q - 1, q + 1, q - w, q + w]) { if (r < 0 || r >= w * h || seen[r] || a[r * 4 + 3] < 128) continue; if ((r === q - 1 && x === 0) || (r === q + 1 && x === w - 1)) continue; seen[r] = 1; st.push(r); } } }
+    for (let i = 0; i < w * h; i++) if (!seen[i]) a[i * 4 + 3] = 0;
+    const o = canvas(w / K, h / K); o.g.putImageData(d, 0, 0); return o;
+  })();
 
   // the headline block, three times: info row (16 px) above each, the first row on the top margin, the last block's
   // ink on the bottom margin

@@ -1,0 +1,387 @@
+{
+ "c1": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 8,
+   "thr": 0.12,
+   "crop": [
+    0.19,
+    0.13,
+    0.67,
+    0.79
+   ],
+   "horseW": 786,
+   "horseGap": 56,
+   "crystalH": 1.0,
+   "crystalAspect": 0.644,
+   "crystalGap": 20,
+   "crystalCrop": [
+    0.0,
+    0.11,
+    0.38,
+    0.59
+   ],
+   "facetThr": 0.62,
+   "tapeCol": 6.5,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.28,
+    0.395,
+    0.47,
+    0.08
+   ],
+   "handAt": {
+    "x": 711,
+    "y": 104,
+    "w": 370,
+    "h": 77
+   },
+   "hl": "#B5E643",
+   "paper": "#FFDBD9",
+   "ink": "#F33446",
+   "tape": "#7D6D6C",
+   "hand": "#000000"
+  },
+  "b": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 8,
+   "thr": 0.12,
+   "crop": [
+    0.19,
+    0.13,
+    0.67,
+    0.79
+   ],
+   "horseW": 786,
+   "horseGap": 56,
+   "crystalH": 1.0,
+   "crystalAspect": 0.644,
+   "crystalGap": 20,
+   "crystalCrop": [
+    0.0,
+    0.11,
+    0.38,
+    0.59
+   ],
+   "facetThr": 0.62,
+   "tapeCol": 6.5,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.28,
+    0.395,
+    0.47,
+    0.08
+   ],
+   "handAt": {
+    "x": 711,
+    "y": 104,
+    "w": 370,
+    "h": 77
+   },
+   "hl": "#B5E643",
+   "paper": "#FFF6F5",
+   "ink": "#7D6D6C",
+   "tape": "#F33446",
+   "hand": "#000000"
+  },
+  "c": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 8,
+   "thr": 0.12,
+   "crop": [
+    0.19,
+    0.13,
+    0.67,
+    0.79
+   ],
+   "horseW": 786,
+   "horseGap": 56,
+   "crystalH": 1.0,
+   "crystalAspect": 0.644,
+   "crystalGap": 20,
+   "crystalCrop": [
+    0.0,
+    0.11,
+    0.38,
+    0.59
+   ],
+   "facetThr": 0.62,
+   "tapeCol": 6.5,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.28,
+    0.395,
+    0.47,
+    0.08
+   ],
+   "handAt": {
+    "x": 711,
+    "y": 104,
+    "w": 370,
+    "h": 77
+   },
+   "hl": "#B5E643",
+   "paper": "#3A0E0F",
+   "ink": "#FFDBD9",
+   "tape": "#7D6D6C",
+   "hand": "#FFFFFF",
+   "handOp": "screen"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 0.1,
+   "hx": -290,
+   "hy": 300,
+   "hw": 1800,
+   "grassFrom": 0.78,
+   "grassTo": 0.92,
+   "thr": 0.36,
+   "eye": [
+    0.645,
+    0.31,
+    8
+   ],
+   "subNudge": 0,
+   "tapeCol": 7,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.26,
+    0.525,
+    0.53,
+    0.065
+   ],
+   "handAt": {
+    "x": 540,
+    "y": 350,
+    "w": 520,
+    "h": 79
+   },
+   "hl": "#B5E643",
+   "paper": "#F33446",
+   "ink": "#3A0E0F",
+   "tape": "#FFDBD9",
+   "hand": "#000000",
+   "warm": 25,
+   "sat": 0.18,
+   "close": 2.5,
+   "ground": 0.775
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 0.1,
+   "hx": -290,
+   "hy": 300,
+   "hw": 1800,
+   "grassFrom": 0.78,
+   "grassTo": 0.92,
+   "thr": 0.36,
+   "eye": [
+    0.645,
+    0.31,
+    8
+   ],
+   "subNudge": 0,
+   "tapeCol": 7,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.26,
+    0.525,
+    0.53,
+    0.065
+   ],
+   "handAt": {
+    "x": 540,
+    "y": 350,
+    "w": 520,
+    "h": 79
+   },
+   "hl": "#B5E643",
+   "paper": "#FFFFFF",
+   "ink": "#F33446",
+   "tape": "#7D6D6C",
+   "hand": "#000000",
+   "warm": 25,
+   "sat": 0.18,
+   "close": 2.5,
+   "ground": 0.775
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 0.1,
+   "hx": -290,
+   "hy": 300,
+   "hw": 1800,
+   "grassFrom": 0.78,
+   "grassTo": 0.92,
+   "thr": 0.36,
+   "eye": [
+    0.645,
+    0.31,
+    8
+   ],
+   "subNudge": 0,
+   "tapeCol": 7,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.26,
+    0.525,
+    0.53,
+    0.065
+   ],
+   "handAt": {
+    "x": 540,
+    "y": 350,
+    "w": 520,
+    "h": 79
+   },
+   "hl": "#B5E643",
+   "paper": "#FFDBD9",
+   "ink": "#3A0E0F",
+   "tape": "#F33446",
+   "hand": "#000000",
+   "warm": 25,
+   "sat": 0.18,
+   "close": 2.5,
+   "ground": 0.775
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "crop": [
+    0.03,
+    0.02,
+    0.94,
+    0.934
+   ],
+   "thr": 0.31,
+   "cap": [
+    0.532,
+    0.183,
+    46,
+    26,
+    -0.2
+   ],
+   "pitchMin": 0.9,
+   "rowGap": 16,
+   "busy": 0.18,
+   "tapeCol": 6.5,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.29,
+    0.775,
+    0.41,
+    0.105
+   ],
+   "handAt": {
+    "x": 671,
+    "y": 300,
+    "w": 320,
+    "h": 100
+   },
+   "hl": "#B5E643",
+   "paper": "#FFF6F5",
+   "ink": "#3A0E0F",
+   "tape": "#F33446",
+   "hand": "#000000",
+   "offY": 230,
+   "tapeEnd": "bottom",
+   "ghost": "#9B9696"
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "crop": [
+    0.03,
+    0.02,
+    0.94,
+    0.934
+   ],
+   "thr": 0.31,
+   "cap": [
+    0.532,
+    0.183,
+    46,
+    26,
+    -0.2
+   ],
+   "pitchMin": 0.9,
+   "rowGap": 16,
+   "busy": 0.18,
+   "tapeCol": 6.5,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.29,
+    0.775,
+    0.41,
+    0.105
+   ],
+   "handAt": {
+    "x": 671,
+    "y": 300,
+    "w": 320,
+    "h": 100
+   },
+   "hl": "#B5E643",
+   "paper": "#FFDBD9",
+   "ink": "#F33446",
+   "tape": "#7D6D6C",
+   "hand": "#000000",
+   "offY": 230,
+   "tapeEnd": "bottom",
+   "ghost": "#F79A9E"
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "crop": [
+    0.03,
+    0.02,
+    0.94,
+    0.934
+   ],
+   "thr": 0.31,
+   "cap": [
+    0.532,
+    0.183,
+    46,
+    26,
+    -0.2
+   ],
+   "pitchMin": 0.9,
+   "rowGap": 16,
+   "busy": 0.18,
+   "tapeCol": 6.5,
+   "handSrc": "media/2026-12-09/hand-04.jpg",
+   "handCrop": [
+    0.29,
+    0.775,
+    0.41,
+    0.105
+   ],
+   "handAt": {
+    "x": 671,
+    "y": 300,
+    "w": 320,
+    "h": 100
+   },
+   "hl": "#B5E643",
+   "paper": "#F33446",
+   "ink": "#3A0E0F",
+   "tape": "#FFDBD9",
+   "hand": "#000000",
+   "offY": 230,
+   "tapeEnd": "bottom",
+   "ghost": "#B32331"
+  }
+ }
+}

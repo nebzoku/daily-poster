@@ -87,8 +87,9 @@ window.POSTER = async () => {
   const paperM = union(fills, rowFill);
   const ink = cut(draw0, union(paperM, cap));
   shown.push(tint(cap, C.hl));
-  snap('step-fill', sofar(ink));
-  snap('text-rows', sofar(ink, txt));
+  // the small type goes in over the untouched drawing first, then the tight strips arrive as the fix (Round 47)
+  snap('text-rows', sofar(draw0, txt));
+  snap('step-strip-1', sofar(ink, txt));
 
   const [preset, w0, sp0] = sheetProcess(C.finish) || ['crisp'];
   const fade = { from: [0.9, 0.0], to: [0.1, 1.0], min: 0.72 };

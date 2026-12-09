@@ -51,6 +51,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 065 Soft Gold From Angus, making-of reel (finished-first; site/media/ig/065-soft-gold-from-angus-making-of.mp4) | 6 Dec | 8 Dec | Tue 8 Dec, 17:00 | |
 | 066 A Forgotten Palace Wakes, making-of reel (artboard-first; site/media/ig/066-a-forgotten-palace-wakes-making-of.mp4) | 7 Dec | 9 Dec | Wed 9 Dec, 17:00 | |
 | 067 Twelve Months of Luck, making-of reel (finished-first; Ben, 8 Dec: 3C leads the carousel, the reel is concept 1's; site/media/ig/067-twelve-months-of-luck-making-of.mp4) | 8 Dec | 10 Dec | Thu 10 Dec, 17:00 | |
+| 068 The Chemistry of Stamina, making-of reel (artboard-first; site/media/ig/068-the-chemistry-of-stamina-making-of.mp4) | 9 Dec | 11 Dec | Fri 11 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

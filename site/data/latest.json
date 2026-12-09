@@ -301,7 +301,12 @@
         "creator": "3000volt",
         "creatorUrl": "https://sketchfab.com/3000volt"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-09/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "stopwatch",
@@ -316,7 +321,12 @@
         "creator": "Dolores",
         "creatorUrl": "https://sketchfab.com/upto21"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-09/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "sulfur crystal",
@@ -334,6 +344,11 @@
       "texture": {
         "title": "Rock 06",
         "url": "https://polyhaven.com/a/rock_06"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-09/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

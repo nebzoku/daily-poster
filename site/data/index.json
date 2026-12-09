@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-09",
+    "issue": 68,
+    "colour": "Red",
+    "headline": "A Horse of Another Fuel",
+    "bg": "#F33446",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835936.jpg",
+    "display": "Fraunces",
+    "text": "Manrope",
+    "css": "https://fonts.googleapis.com/css2?family=Fraunces&family=Manrope&display=swap"
+  },
+  {
     "date": "2026-12-08",
     "issue": 67,
     "colour": "Orange",

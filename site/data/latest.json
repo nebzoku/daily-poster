@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-08",
-  "issue": 67,
-  "generatedAt": "2026-12-08T05:13:07.343Z",
+  "date": "2026-12-09",
+  "issue": 68,
+  "generatedAt": "2026-12-09T05:14:19.391Z",
   "colour": {
-    "name": "Orange",
-    "yesterday": "Yellow",
-    "tomorrow": "Red"
+    "name": "Red",
+    "yesterday": "Orange",
+    "tomorrow": "Rose"
   },
   "story": {
-    "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-    "summary": "South Korean bank branches have run out of the free new-year calendars that customers treasure as charms for wealth. Some branches have taped apology notes to their doors, and some calendars are even being resold online.",
+    "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
+    "summary": "Scientists report that horses carry a genetic quirk that lets their cells use hydrogen sulfide, a chemical better known for its smell in flatulence, to help make energy. The finding suggests part of the horse's famed speed and endurance rests on this unusual piece of biochemistry.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-    "published": "2026-12-08T04:47:01.000Z",
-    "theme": "calendars and new-year customs"
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
+    "published": "2026-12-08T16:00:43.000Z",
+    "theme": "animal biology and genetics"
   },
   "headlines": [
-    "Fortune on the Wall",
-    "Twelve Months of Luck",
-    "The Year Everyone Wanted"
+    "A Horse of Another Fuel",
+    "The Chemistry of Stamina",
+    "Born to Run on Sulfur"
   ],
   "sublines": [
-    "South Korean banks are running out of free new-year calendars that customers believe will bring them wealth.",
-    "Branches have taped apologies to their doors as customers queue for a calendar that costs nothing.",
-    "Prized as a good-luck charm for the year ahead, the giveaway is now being resold online."
+    "A new study finds horses can use hydrogen sulfide to make energy, thanks to a genetic quirk.",
+    "The chemical is better known for its smell, yet it may help power equine endurance.",
+    "Scientists say the discovery adds a hidden biochemical layer to the legendary strength and speed of horses."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F1592A",
-      "#FFDCD1",
-      "#7D6E69",
-      "#3A1004"
+      "#F33446",
+      "#FFDBD9",
+      "#7D6D6C",
+      "#3A0E0F"
     ]
   },
   "always": [
@@ -39,56 +39,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Blue",
-    "hex": "#2987F1",
+    "name": "Lime",
+    "hex": "#B5E643",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F1592A",
+      "colour": "#F33446",
       "steps": [
-        "#B13F1C",
-        "#D44D24",
-        "#F5A498",
-        "#FAD1CD"
+        "#B32331",
+        "#D62D3D",
+        "#F79A9E",
+        "#FACDCF"
       ]
     },
     {
-      "colour": "#FFDCD1",
+      "colour": "#FFDBD9",
       "steps": [
-        "#BCA199",
-        "#E1C2B8",
-        "#FFE7E0",
-        "#FFF2EE"
+        "#BCA19F",
+        "#E1C1BF",
+        "#FFE7E5",
+        "#FFF1F1"
       ]
     },
     {
-      "colour": "#7D6E69",
+      "colour": "#7D6D6C",
       "steps": [
-        "#5A4F4B",
-        "#6D605C",
-        "#B2ABA9",
-        "#D7D5D4"
+        "#5A4E4D",
+        "#6D5F5E",
+        "#B2ABAB",
+        "#D7D4D4"
       ]
     },
     {
-      "colour": "#3A1004",
+      "colour": "#3A0E0F",
       "steps": [
-        "#280902",
-        "#320D03",
-        "#9B9695",
-        "#CECCCB"
+        "#280708",
+        "#320B0C",
+        "#9B9696",
+        "#CECCCC"
       ]
     }
   ],
   "type": {
-    "id": "young-serif",
-    "display": "Young Serif",
-    "text": "Instrument Sans",
-    "reason": "Young Serif's warm, chunky friendliness suits a humble paper giveaway treated as a treasured charm.",
-    "css": "https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Young+Serif",
-    "textUrl": "https://fonts.google.com/specimen/Instrument+Sans"
+    "id": "fraunces",
+    "display": "Fraunces",
+    "text": "Manrope",
+    "reason": "Fraunces has a warm, muscular, slightly quirky character that suits a science story about an unexpected piece of animal strength.",
+    "css": "https://fonts.googleapis.com/css2?family=Fraunces&family=Manrope&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Fraunces",
+    "textUrl": "https://fonts.google.com/specimen/Manrope"
   },
   "grid": {
     "format": "A-size",
@@ -106,160 +106,148 @@
   },
   "images": [
     {
-      "id": "unsplash:tT2DSShVDTI",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "marker on calendar",
-      "credit": "Eliza Diamond",
-      "creditUrl": "https://unsplash.com/@eliza28diamonds?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/marker-on-calendar-tT2DSShVDTI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "marker on calendar",
-      "thumb": "https://images.unsplash.com/photo-1577394732330-38cef75bc388?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1577394732330-38cef75bc388?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-08/design-01-2160.jpg"
-    },
-    {
-      "id": "unsplash:NbjjcaoymIo",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "white company calendar on wall",
-      "credit": "charlesdeluvio",
-      "creditUrl": "https://unsplash.com/@charlesdeluvio?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-company-calendar-on-wall-NbjjcaoymIo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white company calendar on wall",
-      "thumb": "https://images.unsplash.com/photo-1541696395-2abb1755c89a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1541696395-2abb1755c89a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8b3JhbmdlJTIwd2FsbCUyMGNhbGVuZGFyfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-08/design-02-2160.jpg"
-    },
-    {
-      "id": "met:191169",
+      "id": "met:333898",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Calendar, 19th century",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/191169",
-      "page": "https://www.metmuseum.org/art/collection/search/191169",
-      "alt": "Calendar",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/6652.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/6652.jpg",
-      "local": "media/2026-12-08/image-03-2160.jpg"
+      "title": "The Jockey, 1899",
+      "credit": "Henri de Toulouse-Lautrec",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/333898",
+      "page": "https://www.metmuseum.org/art/collection/search/333898",
+      "alt": "The Jockey",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835936.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP835936.jpg",
+      "local": "media/2026-12-09/image-01-2160.jpg"
     },
     {
-      "id": "unsplash:yPAstGRqBWA",
+      "id": "unsplash:7FC4WpyYcfQ",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Close-up of a glowing red japanese umbrella",
-      "credit": "Jason Leung",
-      "creditUrl": "https://unsplash.com/@ninjason?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/close-up-of-a-glowing-red-japanese-umbrella-yPAstGRqBWA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Close-up of a glowing red japanese umbrella",
-      "thumb": "https://images.unsplash.com/photo-1771308355213-81f7dd51d9dc?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1771308355213-81f7dd51d9dc?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-08/design-04-2160.jpg"
+      "title": "white horse running on grass field",
+      "credit": "Helena Lopes",
+      "creditUrl": "https://unsplash.com/@helenalopesph?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-horse-running-on-grass-field-7FC4WpyYcfQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white horse running on grass field",
+      "thumb": "https://images.unsplash.com/photo-1553284965-5dd8352ff1bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1553284965-5dd8352ff1bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-09/design-02-2160.jpg"
     },
     {
-      "id": "met:194062",
+      "id": "unsplash:x_RB1PF7ePA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "running horse",
+      "credit": "Sarah Olive",
+      "creditUrl": "https://unsplash.com/@taffy_apple?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/running-horse-x_RB1PF7ePA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "running horse",
+      "thumb": "https://images.unsplash.com/flagged/photo-1557296126-953ce119454c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/flagged/photo-1557296126-953ce119454c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-09/design-03-2160.jpg"
+    },
+    {
+      "id": "met:810969",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Calendar watch, ca. 1650",
-      "credit": "Thomas Alcock",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/194062",
-      "page": "https://www.metmuseum.org/art/collection/search/194062",
-      "alt": "Calendar watch",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-12603-009.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-12603-009.jpg",
-      "local": "media/2026-12-08/image-05-2160.jpg"
+      "title": "The Race Horse (from The Life of a Racehorse, or The High-Mettled Racer), July 20, 1789",
+      "credit": "Thomas Rowlandson",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/810969",
+      "page": "https://www.metmuseum.org/art/collection/search/810969",
+      "alt": "The Race Horse (from The Life of a Racehorse, or The High-Mettled Racer)",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884383.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP884383.jpg",
+      "local": "media/2026-12-09/image-04-2160.jpg"
     },
     {
-      "id": "unsplash:U6akKYIzjD8",
+      "id": "unsplash:dLSLUgbz9W0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A hand reaches for a glowing paper lantern at night",
-      "credit": "Aditya Sethia",
-      "creditUrl": "https://unsplash.com/@aditya_sethia_97?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-hand-reaches-for-a-glowing-paper-lantern-at-night-U6akKYIzjD8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A hand reaches for a glowing paper lantern at night",
-      "thumb": "https://images.unsplash.com/photo-1761295907424-976d7adb19a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1761295907424-976d7adb19a7?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-08/design-06-2160.jpg"
+      "title": "a horse standing on its hind legs in a field",
+      "credit": "Timo Trilk",
+      "creditUrl": "https://unsplash.com/@tyybone?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-horse-standing-on-its-hind-legs-in-a-field-dLSLUgbz9W0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a horse standing on its hind legs in a field",
+      "thumb": "https://images.unsplash.com/photo-1649966836663-572ec8b093e8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1649966836663-572ec8b093e8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-09/design-05-2160.jpg"
     },
     {
-      "id": "met:453320",
+      "id": "met:195196",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Calendar-Almanac in Scroll Form, dated 1224 AH/1810 CE",
-      "credit": "Katib Muhammad Ma'ruf Na'ili",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/453320",
-      "page": "https://www.metmuseum.org/art/collection/search/453320",
-      "alt": "Calendar-Almanac in Scroll Form",
-      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DT6500.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/is/original/DT6500.jpg",
-      "local": "media/2026-12-08/image-07-2160.jpg"
+      "title": "Trotting horse, probably 1587–91",
+      "credit": "Giambologna",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/195196",
+      "page": "https://www.metmuseum.org/art/collection/search/195196",
+      "alt": "Trotting horse",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-606-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-606-001.jpg",
+      "local": "media/2026-12-09/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:DwCRRz3R3bU",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "Glowing paper lanterns floating on dark water",
-      "credit": "Maximilian Brol",
-      "creditUrl": "https://unsplash.com/@maximilianbrol?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/glowing-paper-lanterns-floating-on-dark-water-DwCRRz3R3bU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Glowing paper lanterns floating on dark water",
-      "thumb": "https://images.unsplash.com/photo-1761139844212-8a8e93a9a97f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1761139844212-8a8e93a9a97f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-08/design-08-2160.jpg"
-    },
-    {
-      "id": "met:444866",
+      "id": "met:437447",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Coin, dated 1028 AH/1619 CE",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/444866",
-      "page": "https://www.metmuseum.org/art/collection/search/444866",
-      "alt": "Coin",
-      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DP31.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/is/original/DP31.jpg",
-      "local": "media/2026-12-08/image-09-2160.jpg"
+      "title": "Captain George K. H. Coussmaker (1759–1801), 1782",
+      "credit": "Sir Joshua Reynolds",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/437447",
+      "page": "https://www.metmuseum.org/art/collection/search/437447",
+      "alt": "Captain George K. H. Coussmaker (1759–1801)",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169215.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP169215.jpg",
+      "local": "media/2026-12-09/image-07-2160.jpg"
     },
     {
-      "id": "unsplash:GX--S5DZFjk",
+      "id": "unsplash:aR3u_uvg0BQ",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Rows of glowing paper lanterns with Japanese calligraphy hanging in a dark temple entrance",
-      "credit": "Sirius Harrison",
-      "creditUrl": "https://unsplash.com/@siriusharrison?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/glowing-paper-lanterns-in-temple-entrance-GX--S5DZFjk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Rows of glowing paper lanterns with Japanese calligraphy hanging in a dark temple entrance",
-      "thumb": "https://images.unsplash.com/photo-1793167395414-e25d3c416ecd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1793167395414-e25d3c416ecd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGFwZXIlMjBsYW50ZXJucyUyMGdsb3d8ZW58MXx8fHwxNzk2NzA2Nzg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-08/design-10-2160.jpg"
+      "title": "Jockey riding horse",
+      "credit": "Keith Luke",
+      "creditUrl": "https://unsplash.com/@lukephotography?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/jockey-riding-horse-aR3u_uvg0BQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Jockey riding horse",
+      "thumb": "https://images.unsplash.com/photo-1516673699707-4f2a243fafaf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1516673699707-4f2a243fafaf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-09/design-08-2160.jpg"
+    },
+    {
+      "id": "met:39651",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Equestrian Portrait of a Noble, ca. 1775",
+      "credit": "Bakhta",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/39651",
+      "page": "https://www.metmuseum.org/art/collection/search/39651",
+      "alt": "Equestrian Portrait of a Noble",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP156154.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP156154.jpg",
+      "local": "media/2026-12-09/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:J1z2zcvupHk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown and white horse eye",
+      "credit": "Aurélien Faux",
+      "creditUrl": "https://unsplash.com/@auroulien?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-and-white-horse-eye-J1z2zcvupHk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown and white horse eye",
+      "thumb": "https://images.unsplash.com/photo-1610315311683-ef1706f00523?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1610315311683-ef1706f00523?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-09/design-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:vS3idIiYxX0",
+      "id": "unsplash:xJkTCbtuqAY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "white textured paper or plaster surface",
-      "credit": "Olga Thelavart",
-      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:MS9Tnh3if1o",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "plain white woven textile texture",
-      "credit": "Kiwihug",
-      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
-      "alt": "plain white woven textile texture",
-      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4OHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4OHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "brown leather",
+      "credit": "Felipe Santana",
+      "creditUrl": "https://unsplash.com/@felipesantana?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-leather-xJkTCbtuqAY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown leather",
+      "thumb": "https://images.unsplash.com/photo-1571829604981-ea159f94e5ad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGVhdGhlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NzkzMjYwfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1571829604981-ea159f94e5ad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGVhdGhlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NzkzMjYwfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
       "id": "unsplash:k4Lt0CjUnb0",
@@ -274,86 +262,78 @@
       "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:NxbuURLQqp8",
+      "id": "polyhaven:leather_red_03",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Leather Red 03",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/leather_red_03",
+      "page": "https://polyhaven.com/a/leather_red_03",
+      "alt": "Leather Red 03 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/leather_red_03.png?width=480&height=480",
+      "src": "https://cdn.polyhaven.com/asset_img/thumbs/leather_red_03.png?width=480&height=480",
+      "local": "media/2026-12-09/texture-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:1Bcqd7LgLKk",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up of a piece of white paper",
-      "credit": "Plufow Le Studio",
-      "creditUrl": "https://unsplash.com/@plufow?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-piece-of-white-paper-NxbuURLQqp8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a piece of white paper",
-      "thumb": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmV3c3ByaW50JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY3MDY3ODh8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmV3c3ByaW50JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY3MDY3ODh8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "brown wheat field during daytime",
+      "credit": "James Wainscoat",
+      "creditUrl": "https://unsplash.com/@tumbao1949?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-wheat-field-during-daytime-1Bcqd7LgLKk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown wheat field during daytime",
+      "thumb": "https://images.unsplash.com/photo-1587546075485-f730c2a9ae04?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c3RyYXclMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njc5MzI2MHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1587546075485-f730c2a9ae04?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c3RyYXclMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njc5MzI2MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "wall calendar",
-      "material": "brushed steel",
-      "image": "media/2026-12-08/object-1.png",
-      "thumb": "media/2026-12-08/object-1-thumb.png",
+      "name": "horseshoe",
+      "material": "worn polished steel",
+      "image": "media/2026-12-09/object-1.png",
+      "thumb": "media/2026-12-09/object-1-thumb.png",
       "model": {
-        "title": "Calendar Wall - 3MB",
+        "title": "Horseshoe",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-03df12d6917a406da7a2b3ee333faba6",
+        "url": "https://sketchfab.com/3d-models/none-63d273f656f048039b7481c6cf5818a4",
         "licence": "CC Attribution",
-        "creator": "Mehdi Shahsavan",
-        "creatorUrl": "https://sketchfab.com/ahmagh2e"
+        "creator": "3000volt",
+        "creatorUrl": "https://sketchfab.com/3000volt"
       },
-      "texture": {
-        "title": "Blue Metal Plate",
-        "url": "https://polyhaven.com/a/blue_metal_plate"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-08/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "gold coin",
-      "material": "polished brass",
-      "image": "media/2026-12-08/object-2.png",
-      "thumb": "media/2026-12-08/object-2-thumb.png",
+      "name": "stopwatch",
+      "material": "brushed brass",
+      "image": "media/2026-12-09/object-2.png",
+      "thumb": "media/2026-12-09/object-2-thumb.png",
       "model": {
-        "title": "Stylized Coin",
+        "title": "Stopwatch",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-8cd6f95c44994ed5944a42892d0ffc10",
+        "url": "https://sketchfab.com/3d-models/none-9bed8516b3264d0fa505609c1d19ccf0",
         "licence": "CC Attribution",
-        "creator": "BarracudaByte",
-        "creatorUrl": "https://sketchfab.com/barracudabyte"
+        "creator": "Dolores",
+        "creatorUrl": "https://sketchfab.com/upto21"
       },
-      "texture": {
-        "title": "Crepe Satin",
-        "url": "https://polyhaven.com/a/crepe_satin"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-08/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "door padlock",
-      "material": "rusted iron",
-      "image": "media/2026-12-08/object-3.png",
-      "thumb": "media/2026-12-08/object-3-thumb.png",
+      "name": "sulfur crystal",
+      "material": "rough yellow sulfur stone",
+      "image": "media/2026-12-09/object-3.png",
+      "thumb": "media/2026-12-09/object-3-thumb.png",
       "model": {
-        "title": "Closed shackle padlock",
+        "title": "Mineral",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-bdbad12e9bab41c6ae4507456fbab40d",
+        "url": "https://sketchfab.com/3d-models/none-11bf93d078d14521891b05c249ace7c4",
         "licence": "CC Attribution",
-        "creator": "Virtual Museums of Małopolska",
-        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+        "creator": "Xillute | Dev",
+        "creatorUrl": "https://sketchfab.com/janchristian"
       },
       "texture": {
-        "title": "Rusty Metal 04",
-        "url": "https://polyhaven.com/a/rusty_metal_04"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-08/object-3-spin/",
-        "ext": "webp"
+        "title": "Rock 06",
+        "url": "https://polyhaven.com/a/rock_06"
       }
     }
   ]

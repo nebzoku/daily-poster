@@ -629,6 +629,23 @@
       "slot": "2026-12-09 08:00",
       "at": "2026-12-09T08:09:27.756Z",
       "id": "17962993782275527,18001730715029669,18105471809179889,18123066049948079,17938760928142680,18104159459424758,18490219132117059,18083361143752101,17920470600501089"
+    },
+    "poster:showcase/067-fortune-on-the-wall.jpg": {
+      "slot": "2026-12-09 10:30",
+      "at": "2026-12-09T11:10:45.022Z",
+      "id": "17915170728574504"
+    },
+    "poster:showcase/067-the-year-everyone-wanted.jpg": {
+      "slot": "2026-12-09 10:30",
+      "at": "2026-12-09T11:10:45.022Z",
+      "id": "17915170728574504",
+      "in": "poster:showcase/067-fortune-on-the-wall.jpg"
+    },
+    "poster:showcase/067-twelve-months-of-luck.jpg": {
+      "slot": "2026-12-09 10:30",
+      "at": "2026-12-09T11:10:45.022Z",
+      "id": "17915170728574504",
+      "in": "poster:showcase/067-fortune-on-the-wall.jpg"
     }
   },
   "slots": {
@@ -662,7 +679,8 @@
     "2026-12-07 10:30": "poster:showcase/065-soft-gold-from-angus.jpg",
     "2026-12-08 08:00": "stories:2026-12-08",
     "2026-12-08 10:30": "poster:showcase/066-a-forgotten-palace-wakes.jpg",
-    "2026-12-09 08:00": "stories:2026-12-09"
+    "2026-12-09 08:00": "stories:2026-12-09",
+    "2026-12-09 10:30": "poster:showcase/067-fortune-on-the-wall.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

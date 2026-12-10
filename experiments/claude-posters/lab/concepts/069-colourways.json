@@ -1,0 +1,1149 @@
+{
+ "c1": {
+  "a": {
+   "images": [
+    "media/2026-12-10/image-01-2160.jpg",
+    "media/2026-12-10/image-02-2160.jpg",
+    "media/2026-12-10/image-06-2160.jpg",
+    "media/2026-12-10/design-03-2160.jpg",
+    "media/2026-12-10/design-04-2160.jpg",
+    "media/2026-12-10/design-05-2160.jpg",
+    "media/2026-12-10/design-07-2160.jpg",
+    "media/2026-12-10/design-08-2160.jpg",
+    "media/2026-12-10/design-09-2160.jpg",
+    "media/2026-12-10/design-10-2160.jpg"
+   ],
+   "bands": [
+    [
+     5,
+     4,
+     6,
+     5,
+     7,
+     5
+    ],
+    [
+     6,
+     5,
+     4,
+     7,
+     4,
+     6
+    ],
+    [
+     4,
+     7,
+     5,
+     4,
+     6,
+     6
+    ],
+    [
+     6,
+     4,
+     5,
+     6,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     5,
+     16
+    ]
+   ],
+   "bandH": 5,
+   "cells": [
+    [
+     4,
+     0.59,
+     0.34,
+     1.03
+    ],
+    [
+     0,
+     0.55,
+     0.43,
+     1.18
+    ],
+    [
+     7,
+     0.64,
+     0.65,
+     1.08
+    ],
+    [
+     5,
+     0.66,
+     0.53,
+     1.17
+    ],
+    [
+     6,
+     0.41,
+     0.52,
+     1.09
+    ],
+    [
+     2,
+     0.46,
+     0.46,
+     1.08
+    ],
+    [
+     3,
+     0.32,
+     0.36,
+     1.06
+    ],
+    [
+     1,
+     0.6,
+     0.56,
+     1.15
+    ],
+    [
+     8,
+     0.61,
+     0.63,
+     1.02
+    ],
+    [
+     4,
+     0.44,
+     0.55,
+     1.01
+    ],
+    [
+     0,
+     0.69,
+     0.59,
+     1.07
+    ],
+    [
+     7,
+     0.27,
+     0.34,
+     1.01
+    ],
+    [
+     5,
+     0.37,
+     0.4,
+     1.03
+    ],
+    [
+     6,
+     0.49,
+     0.62,
+     1.14
+    ],
+    [
+     2,
+     0.57,
+     0.67,
+     1.1
+    ],
+    [
+     3,
+     0.27,
+     0.33,
+     1.02
+    ],
+    [
+     1,
+     0.45,
+     0.56,
+     1.19
+    ],
+    [
+     8,
+     0.33,
+     0.5,
+     1.13
+    ],
+    [
+     4,
+     0.48,
+     0.41,
+     1.04
+    ],
+    [
+     0,
+     0.66,
+     0.65,
+     1.04
+    ],
+    [
+     7,
+     0.39,
+     0.49,
+     1.08
+    ],
+    [
+     5,
+     0.58,
+     0.33,
+     1.07
+    ],
+    [
+     6,
+     0.65,
+     0.53,
+     1.01
+    ],
+    [
+     2,
+     0.65,
+     0.59,
+     1.03
+    ],
+    [
+     3,
+     0.59,
+     0.5,
+     1.04
+    ],
+    [
+     1,
+     0.69,
+     0.63,
+     1.19
+    ],
+    [
+     8,
+     0.44,
+     0.67,
+     1.12
+    ],
+    [
+     4,
+     0.47,
+     0.32,
+     1.02
+    ]
+   ],
+   "bedroom": 0,
+   "q": 0.45,
+   "ropeRow": 2,
+   "ropeSag": 3.2,
+   "ropeW": 12,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "From a poet's bedroom window to a stranger's kitchen table, museums rebuild homes so visitors can stand inside them.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#4BF761",
+   "bg": "#FFF1F5",
+   "ink": "#370E21",
+   "type": "#370E21",
+   "rope": "#F33496"
+  },
+  "b": {
+   "images": [
+    "media/2026-12-10/image-01-2160.jpg",
+    "media/2026-12-10/image-02-2160.jpg",
+    "media/2026-12-10/image-06-2160.jpg",
+    "media/2026-12-10/design-03-2160.jpg",
+    "media/2026-12-10/design-04-2160.jpg",
+    "media/2026-12-10/design-05-2160.jpg",
+    "media/2026-12-10/design-07-2160.jpg",
+    "media/2026-12-10/design-08-2160.jpg",
+    "media/2026-12-10/design-09-2160.jpg",
+    "media/2026-12-10/design-10-2160.jpg"
+   ],
+   "bands": [
+    [
+     5,
+     4,
+     6,
+     5,
+     7,
+     5
+    ],
+    [
+     6,
+     5,
+     4,
+     7,
+     4,
+     6
+    ],
+    [
+     4,
+     7,
+     5,
+     4,
+     6,
+     6
+    ],
+    [
+     6,
+     4,
+     5,
+     6,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     5,
+     16
+    ]
+   ],
+   "bandH": 5,
+   "cells": [
+    [
+     4,
+     0.59,
+     0.34,
+     1.03
+    ],
+    [
+     0,
+     0.55,
+     0.43,
+     1.18
+    ],
+    [
+     7,
+     0.64,
+     0.65,
+     1.08
+    ],
+    [
+     5,
+     0.66,
+     0.53,
+     1.17
+    ],
+    [
+     6,
+     0.41,
+     0.52,
+     1.09
+    ],
+    [
+     2,
+     0.46,
+     0.46,
+     1.08
+    ],
+    [
+     3,
+     0.32,
+     0.36,
+     1.06
+    ],
+    [
+     1,
+     0.6,
+     0.56,
+     1.15
+    ],
+    [
+     8,
+     0.61,
+     0.63,
+     1.02
+    ],
+    [
+     4,
+     0.44,
+     0.55,
+     1.01
+    ],
+    [
+     0,
+     0.69,
+     0.59,
+     1.07
+    ],
+    [
+     7,
+     0.27,
+     0.34,
+     1.01
+    ],
+    [
+     5,
+     0.37,
+     0.4,
+     1.03
+    ],
+    [
+     6,
+     0.49,
+     0.62,
+     1.14
+    ],
+    [
+     2,
+     0.57,
+     0.67,
+     1.1
+    ],
+    [
+     3,
+     0.27,
+     0.33,
+     1.02
+    ],
+    [
+     1,
+     0.45,
+     0.56,
+     1.19
+    ],
+    [
+     8,
+     0.33,
+     0.5,
+     1.13
+    ],
+    [
+     4,
+     0.48,
+     0.41,
+     1.04
+    ],
+    [
+     0,
+     0.66,
+     0.65,
+     1.04
+    ],
+    [
+     7,
+     0.39,
+     0.49,
+     1.08
+    ],
+    [
+     5,
+     0.58,
+     0.33,
+     1.07
+    ],
+    [
+     6,
+     0.65,
+     0.53,
+     1.01
+    ],
+    [
+     2,
+     0.65,
+     0.59,
+     1.03
+    ],
+    [
+     3,
+     0.59,
+     0.5,
+     1.04
+    ],
+    [
+     1,
+     0.69,
+     0.63,
+     1.19
+    ],
+    [
+     8,
+     0.44,
+     0.67,
+     1.12
+    ],
+    [
+     4,
+     0.47,
+     0.32,
+     1.02
+    ]
+   ],
+   "bedroom": 0,
+   "q": 0.45,
+   "ropeRow": 2,
+   "ropeSag": 3.2,
+   "ropeW": 12,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "From a poet's bedroom window to a stranger's kitchen table, museums rebuild homes so visitors can stand inside them.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#4BF761",
+   "bg": "#370E21",
+   "ink": "#FFD9E6",
+   "type": "#FFD9E6",
+   "rope": "#F33496",
+   "lightInk": true
+  },
+  "c": {
+   "images": [
+    "media/2026-12-10/image-01-2160.jpg",
+    "media/2026-12-10/image-02-2160.jpg",
+    "media/2026-12-10/image-06-2160.jpg",
+    "media/2026-12-10/design-03-2160.jpg",
+    "media/2026-12-10/design-04-2160.jpg",
+    "media/2026-12-10/design-05-2160.jpg",
+    "media/2026-12-10/design-07-2160.jpg",
+    "media/2026-12-10/design-08-2160.jpg",
+    "media/2026-12-10/design-09-2160.jpg",
+    "media/2026-12-10/design-10-2160.jpg"
+   ],
+   "bands": [
+    [
+     5,
+     4,
+     6,
+     5,
+     7,
+     5
+    ],
+    [
+     6,
+     5,
+     4,
+     7,
+     4,
+     6
+    ],
+    [
+     4,
+     7,
+     5,
+     4,
+     6,
+     6
+    ],
+    [
+     6,
+     4,
+     5,
+     6,
+     5,
+     6
+    ],
+    [
+     5,
+     6,
+     5,
+     16
+    ]
+   ],
+   "bandH": 5,
+   "cells": [
+    [
+     4,
+     0.59,
+     0.34,
+     1.03
+    ],
+    [
+     0,
+     0.55,
+     0.43,
+     1.18
+    ],
+    [
+     7,
+     0.64,
+     0.65,
+     1.08
+    ],
+    [
+     5,
+     0.66,
+     0.53,
+     1.17
+    ],
+    [
+     6,
+     0.41,
+     0.52,
+     1.09
+    ],
+    [
+     2,
+     0.46,
+     0.46,
+     1.08
+    ],
+    [
+     3,
+     0.32,
+     0.36,
+     1.06
+    ],
+    [
+     1,
+     0.6,
+     0.56,
+     1.15
+    ],
+    [
+     8,
+     0.61,
+     0.63,
+     1.02
+    ],
+    [
+     4,
+     0.44,
+     0.55,
+     1.01
+    ],
+    [
+     0,
+     0.69,
+     0.59,
+     1.07
+    ],
+    [
+     7,
+     0.27,
+     0.34,
+     1.01
+    ],
+    [
+     5,
+     0.37,
+     0.4,
+     1.03
+    ],
+    [
+     6,
+     0.49,
+     0.62,
+     1.14
+    ],
+    [
+     2,
+     0.57,
+     0.67,
+     1.1
+    ],
+    [
+     3,
+     0.27,
+     0.33,
+     1.02
+    ],
+    [
+     1,
+     0.45,
+     0.56,
+     1.19
+    ],
+    [
+     8,
+     0.33,
+     0.5,
+     1.13
+    ],
+    [
+     4,
+     0.48,
+     0.41,
+     1.04
+    ],
+    [
+     0,
+     0.66,
+     0.65,
+     1.04
+    ],
+    [
+     7,
+     0.39,
+     0.49,
+     1.08
+    ],
+    [
+     5,
+     0.58,
+     0.33,
+     1.07
+    ],
+    [
+     6,
+     0.65,
+     0.53,
+     1.01
+    ],
+    [
+     2,
+     0.65,
+     0.59,
+     1.03
+    ],
+    [
+     3,
+     0.59,
+     0.5,
+     1.04
+    ],
+    [
+     1,
+     0.69,
+     0.63,
+     1.19
+    ],
+    [
+     8,
+     0.44,
+     0.67,
+     1.12
+    ],
+    [
+     4,
+     0.47,
+     0.32,
+     1.02
+    ]
+   ],
+   "bedroom": 0,
+   "q": 0.45,
+   "ropeRow": 2,
+   "ropeSag": 3.2,
+   "ropeW": 12,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "From a poet's bedroom window to a stranger's kitchen table, museums rebuild homes so visitors can stand inside them.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "hl": "#4BF761",
+   "bg": "#FFD9E6",
+   "ink": "#7C6D72",
+   "type": "#370E21",
+   "rope": "#F33496"
+  }
+ },
+ "c2": {
+  "a": {
+   "crop": [
+    0.3,
+    0.0,
+    0.62,
+    1.0
+   ],
+   "fx": 0.5,
+   "q": 0.2,
+   "split": [
+    [
+     3,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "slide": [
+    5,
+    0,
+    3
+   ],
+   "gap": [
+    30,
+    12,
+    2
+   ],
+   "blank": [
+    [
+     12,
+     0,
+     4
+    ],
+    [
+     16,
+     0,
+     4
+    ],
+    [
+     20,
+     0,
+     4
+    ],
+    [
+     24,
+     0,
+     4
+    ],
+    [
+     28,
+     0,
+     2
+    ],
+    [
+     30,
+     0,
+     2
+    ],
+    [
+     28,
+     2,
+     2
+    ],
+    [
+     30,
+     2,
+     2
+    ]
+   ],
+   "note": [
+    12,
+    1
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Museum of the Home director Sonia Solicari explores why recreated rooms move visitors in her new book, Real Rooms.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#4BF761",
+   "bg": "#FFF1F5",
+   "mid": "#F79ABE",
+   "type": "#F33496",
+   "slot": "#370E21",
+   "edge": "#B1ABAD",
+   "dot": "#370E21",
+   "text": "#370E21"
+  },
+  "b": {
+   "crop": [
+    0.3,
+    0.0,
+    0.62,
+    1.0
+   ],
+   "fx": 0.5,
+   "q": 0.2,
+   "split": [
+    [
+     3,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "slide": [
+    5,
+    0,
+    3
+   ],
+   "gap": [
+    30,
+    12,
+    2
+   ],
+   "blank": [
+    [
+     12,
+     0,
+     4
+    ],
+    [
+     16,
+     0,
+     4
+    ],
+    [
+     20,
+     0,
+     4
+    ],
+    [
+     24,
+     0,
+     4
+    ],
+    [
+     28,
+     0,
+     2
+    ],
+    [
+     30,
+     0,
+     2
+    ],
+    [
+     28,
+     2,
+     2
+    ],
+    [
+     30,
+     2,
+     2
+    ]
+   ],
+   "note": [
+    12,
+    1
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Museum of the Home director Sonia Solicari explores why recreated rooms move visitors in her new book, Real Rooms.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#4BF761",
+   "bg": "#370E21",
+   "mid": "#594E52",
+   "type": "#F33496",
+   "slot": "#000000",
+   "edge": "#594E52",
+   "dot": "#FFD9E6",
+   "text": "#FFD9E6"
+  },
+  "c": {
+   "crop": [
+    0.3,
+    0.0,
+    0.62,
+    1.0
+   ],
+   "fx": 0.5,
+   "q": 0.2,
+   "split": [
+    [
+     3,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "slide": [
+    5,
+    0,
+    3
+   ],
+   "gap": [
+    30,
+    12,
+    2
+   ],
+   "blank": [
+    [
+     12,
+     0,
+     4
+    ],
+    [
+     16,
+     0,
+     4
+    ],
+    [
+     20,
+     0,
+     4
+    ],
+    [
+     24,
+     0,
+     4
+    ],
+    [
+     28,
+     0,
+     2
+    ],
+    [
+     30,
+     0,
+     2
+    ],
+    [
+     28,
+     2,
+     2
+    ],
+    [
+     30,
+     2,
+     2
+    ]
+   ],
+   "note": [
+    12,
+    1
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Museum of the Home director Sonia Solicari explores why recreated rooms move visitors in her new book, Real Rooms.",
+   "finish": "foil-colour",
+   "stock": "smooth",
+   "hl": "#4BF761",
+   "bg": "#FFD9E6",
+   "mid": "#BC9FA9",
+   "type": "#370E21",
+   "slot": "#F33496",
+   "edge": "#BC9FA9",
+   "dot": "#370E21",
+   "text": "#370E21"
+  }
+ },
+ "c3": {
+  "a": {
+   "crop": [
+    0.05,
+    0.05,
+    0.9,
+    0.87
+   ],
+   "fy": 0.5,
+   "lo": 0.02,
+   "hi": 0.98,
+   "greenTag": 0,
+   "furCol": 1.25,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Are we simply nosy, or do rebuilt rooms let us feel a life once lived there?",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "hl": "#4BF761",
+   "bg": "#370E21",
+   "tones": [
+    "#370E21",
+    "#F33496",
+    "#FFD9E6"
+   ],
+   "type": "#FFFFFF",
+   "strip": "#FFD9E6",
+   "text": "#370E21",
+   "tagBg": "#000000",
+   "tagInk": "#FFFFFF",
+   "tagX": "#FFFFFF"
+  },
+  "b": {
+   "crop": [
+    0.05,
+    0.05,
+    0.9,
+    0.87
+   ],
+   "fy": 0.5,
+   "lo": 0.02,
+   "hi": 0.98,
+   "greenTag": 0,
+   "furCol": 1.25,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Are we simply nosy, or do rebuilt rooms let us feel a life once lived there?",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "hl": "#4BF761",
+   "bg": "#000000",
+   "tones": [
+    "#000000",
+    "#7C6D72",
+    "#FFD9E6"
+   ],
+   "type": "#F33496",
+   "strip": "#FFD9E6",
+   "text": "#370E21",
+   "tagBg": "#FFD9E6",
+   "tagInk": "#370E21",
+   "tagX": "#FFD9E6"
+  },
+  "c": {
+   "crop": [
+    0.05,
+    0.05,
+    0.9,
+    0.87
+   ],
+   "fy": 0.5,
+   "lo": 0.02,
+   "hi": 0.98,
+   "greenTag": 0,
+   "furCol": 1.25,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Are we simply nosy, or do rebuilt rooms let us feel a life once lived there?",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "hl": "#4BF761",
+   "bg": "#370E21",
+   "tones": [
+    "#370E21",
+    "#7C6D72",
+    "#F33496"
+   ],
+   "type": "#FFD9E6",
+   "strip": "#FFD9E6",
+   "text": "#370E21",
+   "tagBg": "#FFD9E6",
+   "tagInk": "#370E21",
+   "tagX": "#FFD9E6"
+  }
+ }
+}

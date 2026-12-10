@@ -300,7 +300,12 @@
         "creator": "Kuutti Siitonen",
         "creatorUrl": "https://sketchfab.com/kuuttisiitonen"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-10/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "window frame",
@@ -315,7 +320,12 @@
         "creator": "Yury Misiyuk",
         "creatorUrl": "https://sketchfab.com/Tim0"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-10/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "velvet rope stanchion",
@@ -330,7 +340,12 @@
         "creator": "dayoung.ko",
         "creatorUrl": "https://sketchfab.com/dayoung.ko"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-10/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

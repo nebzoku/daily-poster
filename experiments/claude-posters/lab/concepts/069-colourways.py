@@ -30,6 +30,7 @@ c1 = dict(images=IM, bands=BANDS, bandH=5, cells=cells,
 c2 = dict(crop=[0.3, 0.0, 0.62, 1.0], fx=0.5, q=0.2,
           split=[[3, 7], [6, 3], [7, 6], [0, 7]], slide=[5, 0, 3], gap=[30, 12, 2],
           swaps=[[[4, 16, 4], [20, 16, 4]], [[16, 28, 4], [24, 28, 4]]],
+          extra=[[[8, 20, 4], [12, 8, 4], 'rot180'], [[16, 20, 4], [24, 8, 4], 'flipX']],
           ops=[[24, 4, 4, 'flipX'], [8, 8, 4, 'rot180'], [12, 12, 4, 'flipY'], [14, 26, 2, 'flipX']],
           blank=[[12, 0, 4], [16, 0, 4], [20, 0, 4], [24, 0, 4], [28, 0, 2], [30, 0, 2], [28, 2, 2], [30, 2, 2]], note=[12, 1],
           furniture=FURN, subline=S1, finish='foil-colour', stock='smooth', hl=HL)

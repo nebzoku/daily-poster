@@ -36,6 +36,10 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   so the words read as a half-solved puzzle. Every word must still read: check none of the moves turns a letter into
   another one (069: P's turned top made PAST read FAST, so that tile was left alone). `C.swaps` and `C.ops`
   ([col, row, w, 'rot180' | 'flipX' | 'flipY'] on the 32 grid) in `concepts/069-c2.tpl.js`.
+- **Stray fragments balance an empty middle** (Ben, same poster: "some type fragments in some of the rectangles, just
+  one or two to fill the space"). Where the tiles leave a big open patch away from the words, one or two of its tiles
+  carry a bold piece of a letter from elsewhere in the headline (a curve of an O, a diagonal of an M), turned or
+  flipped so it reads as a stray piece, not a letter (`C.extra`: [dst tile, source tile, op]). One or two, no more.
 
 ### Round 70 (9 Dec 2026): a repeated headline block is duplicated as a block in the making-of reel
 - **Duplicate the whole block, then the copy** (Ben, 9 Dec, on the 068 3B reel, The Chemistry of Stamina set three

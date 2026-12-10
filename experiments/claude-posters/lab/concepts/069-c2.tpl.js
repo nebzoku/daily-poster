@@ -81,6 +81,14 @@ window.POSTER = async () => {
     return o;
   };
   const roomT = cutTiles(room), headT = cutTiles(head);
+  // Ben, 10 Dec (on 2A): one or two of the empty tiles in the middle carry a stray fragment of the type, turned, as if
+  // a piece of a letter had been put back in the wrong box: it balances the open middle
+  for (const [dst, srcT, op] of C.extra || []) {
+    const R0 = rect(find(dst)), s0 = rect(find(srcT)), hg = headT.g;
+    hg.save(); hg.translate(R0.x + R0.w / 2, R0.y + R0.h / 2);
+    if (op === 'rot180') hg.rotate(Math.PI); else if (op === 'flipX') hg.scale(-1, 1); else if (op === 'flipY') hg.scale(1, -1);
+    hg.drawImage(head, s0.x * K, s0.y * K, s0.w * K, s0.h * K, -R0.w / 2, -R0.h / 2, R0.w, R0.h); hg.restore();
+  }
   // the paper again, then the tiled room, the empty slot in the dark, the missing quarter in the green
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H); draw(g, roomT);
   const slot = rect(find([sc0 * 4, sr * 4, 4]));

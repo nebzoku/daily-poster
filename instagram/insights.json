@@ -1312,14 +1312,14 @@
       "makingOf": true,
       "history": {
         "2026-12-10": {
-          "likes": 11,
+          "likes": 14,
           "comments": 0
         }
       },
       "trial": "finished-first"
     }
   },
-  "updated": "2026-12-10T19:12:42.374Z",
+  "updated": "2026-12-10T20:10:03.162Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -4769,7 +4769,7 @@
       "issue": "068",
       "history": {
         "2026-12-10": {
-          "likes": 4,
+          "likes": 5,
           "comments": 0
         }
       }

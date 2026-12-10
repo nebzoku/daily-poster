@@ -68,12 +68,23 @@ window.POSTER = async () => {
     draw(ink.g, inter(rectMask(box), alphaThr(m, 0.5)));
     const lb = block(labels.g, [`(${String(n).padStart(2, '0')})`], box.x, box.y + box.h + 10, tt);
     if (pick[0] === C.bedroom && !bedroomLabel) bedroomLabel = { x: lb.x + lb.w + 6, base: lb.y + lb.h };
+    // the reel (Ben, 10 Dec): each photo dropped in on its own and sized into its cell on the grid, then its own number
+    // set in its own text box under it, before the next photo
+    if (CAPTURE) {
+      const p = canvas(); draw(p.g, out); draw(p.g, greys); draw(p.g, tint(labels, C.ink), 'source-over');
+      const q = canvas(); draw(q.g, out); draw(q.g, greys);
+      const prev = canvas(); draw(prev.g, labels); prev.g.clearRect(lb.x - 4, lb.y - 4, lb.w + 8, lb.h + 10);
+      draw(q.g, tint(prev, C.ink));
+      snap(`place-cell-${String(n).padStart(2, '0')}`, q);
+      snap(`text-label-${String(n).padStart(2, '0')}`, p);
+    }
   });
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, greys); snap('place-cells', p); snap('step-thr-1', p); }
-  draw(g, tint(ink, C.ink));
+  const lab = tint(labels, C.ink);
+  if (CAPTURE) {   // then the photos all go to greys, and are cut into the one ink (Round 38: show the conversion)
+    const p = canvas(); draw(p.g, out); p.g.filter = 'grayscale(1)'; draw(p.g, greys); p.g.filter = 'none'; draw(p.g, lab); snap('step-thr-1', p);
+  }
+  draw(g, tint(ink, C.ink)); draw(g, lab);
   snap('step-thr-2', out);
-  draw(g, tint(labels, C.ink));
-  snap('text-labels', out);
   // the green square beside the bedroom's number, sat on its baseline
   if (bedroomLabel) { marks.g.fillStyle = '#fff'; marks.g.fillRect(bedroomLabel.x, bedroomLabel.base - 11, 11, 11); }
   draw(g, tint(marks, C.hl));

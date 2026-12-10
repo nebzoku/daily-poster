@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 72 (10 Dec 2026): in the reel, many images go in one at a time, each with its own label
+- **Place repeated images one by one, the way a designer would** (Ben on the 069 1B reel, the contact sheet: "you
+  wouldn't just already have the images perfectly sized and drag them in ... you would drag them in one at a time,
+  align them to the grid, then you would individually put the numbers underneath each of them"). Each photo is
+  dropped in too big, sized down into its cell by a corner handle and dragged onto the grid (magenta guides as it
+  lands), then its number is set in its OWN text box under it, before the next photo. Never a whole set of images
+  arriving together, and never a column of labels in one text box: every separate piece of text is its own box
+  (the furniture and the subline beside it too).
+- **It can move fast**: the first one at working speed, then each repeat quicker, like a sped-up recording, so the
+  reel still stays under 30 seconds (`PACE` in `reel.py`; REEL_SPEED 0.66 for 069).
+- In the template: snap `place-cell-NN` (the sheet with photos 1..N and labels 1..N-1) then `text-label-NN` per cell
+  (`concepts/069-c1.tpl.js`); `reel.py` runs `fit_step` for `place-cell-*`. On grid 32 days the reel shows the 32 x 32
+  grid as fainter guides and snaps text boxes to it (automatic from the issue number, or GRID32=1).
+
 ### Round 71 (10 Dec 2026): sliding-puzzle tiles move pieces of the type too
 - **In a tiled (grid 32) layout, let a few tiles over the headline sit the wrong way** (Ben on 069 2A, A Room With a
   Past: "some of the parts of type are moved and rotated ... in a few of the boxes, that looked cool"). Three to five

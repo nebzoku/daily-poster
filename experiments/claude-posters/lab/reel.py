@@ -26,7 +26,17 @@ rng = np.random.default_rng(int(issue) * 7 + 3)
 
 snapdir = f'out/{issue}-{concept}-{pick}-snaps'
 snaps = [(re.sub(r'^\d+-', '', os.path.basename(p)[:-4]), p) for p in sorted(glob.glob(f'{snapdir}/*.png'))]
-S = {n: np.asarray(Image.open(p).convert('RGBA')) for n, p in snaps}
+class _Snaps(dict):
+    # snaps load from disk when asked for, the last few kept (a grid 32 contact sheet has 60+ snaps: holding them all at
+    # full size ran out of memory)
+    def __init__(self, paths): super().__init__(); self.p = dict(paths); self.order = []
+    def __contains__(self, n): return n in self.p
+    def __getitem__(self, n):
+        if not dict.__contains__(self, n):
+            dict.__setitem__(self, n, np.asarray(Image.open(self.p[n]).convert('RGBA'))); self.order.append(n)
+            while len(self.order) > 12: dict.__delitem__(self, self.order.pop(0))
+        return dict.__getitem__(self, n)
+S = _Snaps(snaps)
 PH, PW = S['bg'].shape[:2]; K = PW / 1080; DW, DH = 1080, PH / K          # design units
 rgb = lambda n: S[n][..., :3]
 BLANK = np.full((PH, PW, 3), 246, np.uint8)
@@ -74,7 +84,9 @@ segs = []   # (duration, fn(t) -> dict(poster, cursor, shape, over, cam, cut))
 cur = [DW + 260, DH * 0.75]           # cursor starts off the artboard, bottom right
 MF = sorted(glob.glob(f'out/{issue}-{concept}-{pick}-motion-frames/*.png'))   # moving day: the motion chapter at the end
 SPEED = float(os.environ['REEL_SPEED']) if os.environ.get('REEL_SPEED') else (0.8 if not MF else 0.74)        # everything a touch quicker than real time (quicker still on moving days, to stay under 30 s); REEL_SPEED overrides for a long build
-def seg(d, fn, cam, cut=False): segs.append((d * SPEED, fn, cam, cut))
+CAM_OVR = [None]   # a fixed camera for a fast run of small text boxes (the numbers under the photos)
+PACE = [1.0]   # a run of the same move (27 photos placed one by one) speeds up after the first couple, like a sped-up recording
+def seg(d, fn, cam, cut=False): segs.append((d * SPEED * PACE[0], fn, cam, cut))
 FIT = (DW / 2, DH / 2, 0.78)
 def move(to, cam, poster, ov=lambda t: [], shape='arrow', extra=0.0, bow=None):
     p0 = tuple(cur); d = tdur(p0, to) + extra
@@ -84,11 +96,16 @@ def hold(d, cam, poster, ov=lambda t: [], shape='arrow', cut=False, press=False)
     p = tuple(cur); seg(d, lambda t: dict(poster=poster(t) if callable(poster) else poster, cursor=p, shape=shape, over=ov(t), press=press), cam, cut)
 
 guides = [('v', 16 + i * 131) for i in range(9)] + [('h', 16 + i * 187) for i in range(9)]
+# grid 32 days (STYLE Round 67; Ben, 10 Dec: the cells and their numbers are aligned to the fine grid): GRID32=1 shows
+# the 32 x 32 grid as fainter guides between the brief grid's lines, and text boxes snap to its lines
+G32 = bool(os.environ.get('GRID32')) or (int(issue) >= 68 and (int(issue) - 68) % 8 == 1)   # the grid 32 day of the eight-style cycle (STYLE Round 69)
+G32X = [16 + i * (DW - 32) / 32 for i in range(33)]; G32Y = [16 + i * (DH - 32) / 32 for i in range(33)]
+fine = ([('v', x) for i, x in enumerate(G32X) if i % 4] + [('h', y) for i, y in enumerate(G32Y) if i % 4]) if G32 else []
 show_guides = {'on': False}
 # Boxes drawn in the reel (text boxes, shapes dragged out) always run exactly from grid line to grid line (Ben, 28 Nov:
 # no rogue boxes of our own size): each edge goes out to the nearest column / row line (or the sheet's edge), and an
 # edge within 6 px of a line takes that line.
-GX = sorted({0.0, DW, *[16 + i * 131 for i in range(9)]}); GY = sorted({0.0, DH, *[16 + i * 187 for i in range(9)]})
+GX = sorted({0.0, DW, *[16 + i * 131 for i in range(9)], *(G32X if G32 else [])}); GY = sorted({0.0, DH, *[16 + i * 187 for i in range(9)], *(G32Y if G32 else [])})
 def gridbox(x0, y0, x1, y1, tol=6):
     lo = lambda v, G: max([g for g in G if g <= v + tol] or [G[0]])
     hi = lambda v, G: min([g for g in G if g >= v - tol] or [G[-1]])
@@ -294,6 +311,41 @@ if 'place-illustration' in S:
 #   step-<group>-*  a treatment applied click by click (pixelate, threshold...), watched up close
 #   shape-*  a shape drawn: dragged out from its corner
 #   text-*   small type set in text boxes (one per separate block)
+def scaled(L, pb, sc, dx, dy):     # the layer's box scaled about its centre and moved (design units)
+    x0, y0, x1, y1 = [int(round(v * K)) for v in pb]; crop = Image.fromarray(L[y0:y1, x0:x1], 'RGBA')
+    w, h = max(1, round((x1 - x0) * sc)), max(1, round((y1 - y0) * sc)); im = crop.resize((w, h), Image.BILINEAR)
+    out = Image.new('RGBA', (PW, PH)); cx, cy = (x0 + x1) / 2 + dx * K, (y0 + y1) / 2 + dy * K
+    out.paste(im, (round(cx - w / 2), round(cy - h / 2))); return np.asarray(out)
+def fit_step(n, state, cam):
+    # Ben, 10 Dec 2026 (069 1B): a photo is never already the right size; it's dropped in big, sized down into its cell
+    # by a corner handle, and dragged onto the grid (magenta guides when it lands), one photo at a time. Only the cell's
+    # own crop is kept (memory); the frames are composed when drawn.
+    full = rgb(n); L = layer_of(state, full); pb = bb_of(L); w, h = pb[2] - pb[0], pb[3] - pb[1]; S0 = 1.55
+    x0, y0, x1, y1 = [int(round(v * K)) for v in pb]; crop = Image.fromarray(L[y0:y1, x0:x1].copy(), 'RGBA'); del L
+    base = state
+    def comp(sc, dx, dy):
+        im = Image.fromarray(base); ww, hh = max(1, round((x1 - x0) * sc)), max(1, round((y1 - y0) * sc)); c = crop.resize((ww, hh), Image.BILINEAR)
+        cx, cy = (x0 + x1) / 2 + dx * K, (y0 + y1) / 2 + dy * K; im.paste(c, (round(cx - ww / 2), round(cy - hh / 2)), c); return np.asarray(im)
+    off = (rng.uniform(40, 90) * rng.choice([-1, 1]), rng.uniform(30, 70))
+    drop = ((pb[0] + pb[2]) / 2 + off[0], (pb[1] + pb[3]) / 2 + off[1])
+    move(drop, cam, base, extra=0.02)
+    bx = lambda sc, o: (drop[0] - off[0] + o[0] - w * sc / 2, drop[1] - off[1] + o[1] - h * sc / 2, drop[0] - off[0] + o[0] + w * sc / 2, drop[1] - off[1] + o[1] + h * sc / 2)
+    hold(0.08, cam, lambda t: comp(S0, *off), lambda t: [('box', *bx(S0, off), True)], cut=True)
+    c0 = bx(S0, off)
+    move((c0[2], c0[3]), cam, lambda t: comp(S0, *off), lambda t: [('box', *c0, True)])
+    def size(t):
+        sc = S0 + (1 - S0) * ease(t); b = bx(sc, off)
+        return dict(poster=comp(sc, *off), cursor=(b[2], b[3]), shape='arrow', press=True, over=[('box', *b, True)])
+    seg(0.32, size, cam)
+    c1 = bx(1, off); move(((c1[0] + c1[2]) / 2, (c1[1] + c1[3]) / 2), cam, lambda t: comp(1, *off), lambda t: [('box', *c1, True)])
+    def drag(t):
+        u = path((0, 0), (1, 1), t, 0.1)[0]; o = (off[0] * (1 - u), off[1] * (1 - u)); b = bx(1, o)
+        return dict(poster=comp(1, *o), cursor=((b[0] + b[2]) / 2, (b[1] + b[3]) / 2), shape='arrow', press=True,
+                    over=[('box', *b, True)] + ([('vline', pb[0]), ('hline', pb[1])] if t > 0.8 else []))
+    seg(0.4, drag, cam)
+    cur[:] = [(pb[0] + pb[2]) / 2, (pb[1] + pb[3]) / 2]
+    hold(0.08, cam, lambda t: rgb(n), lambda t: [('box', *pb, True)])
+    return full
 def place_step(n, state):
     L = layer_of(state, rgb(n)); pb = bb_of(L); off = (rng.uniform(120, 200) * rng.choice([-1, 1]), rng.uniform(80, 140))
     grab = ((pb[0] + pb[2]) / 2 + off[0], (pb[1] + pb[3]) / 2 + off[1])
@@ -368,12 +420,12 @@ def textbox(name, state):
     d = np.abs(state.astype(np.int16) - rgb(name).astype(np.int16)).sum(2) > 24
     cols = np.nonzero(d.any(0))[0]; groups = [[cols[0], cols[0]]]
     for x in cols[1:]:
-        if x - groups[-1][1] > 60 * K: groups.append([x, x])
+        if x - groups[-1][1] > (20 if G32 else 60) * K: groups.append([x, x])
         else: groups[-1][1] = x
     for gx0, gx1 in groups:
         part = np.zeros_like(d); part[:, gx0:gx1 + 1] = d[:, gx0:gx1 + 1]; ys = np.nonzero(part.any(1))[0]
         x0, y0, x1, y1 = gridbox(gx0 / K, ys[0] / K, (gx1 + 1) / K, (ys[-1] + 1) / K)
-        cam = ((x0 + x1) / 2, (y0 + y1) / 2, max(0.9, min(1.9, SW * 0.6 / (x1 - x0))))
+        cam = CAM_OVR[0] or ((x0 + x1) / 2, (y0 + y1) / 2, max(0.9, min(1.9, SW * 0.6 / (x1 - x0))))
         move((x0, y0), cam, state, shape='ibeam')
         seg(0.3, lambda t, state=state, x0=x0, y0=y0, x1=x1, y1=y1: dict(poster=state, cursor=path((x0, y0), (x1, y1), t, 0.02), shape='cross', over=[('box', x0, y0, *path((x0, y0), (x1, y1), t, 0.02), False)]), cam)
         cur[:] = [x1, y1]
@@ -395,7 +447,15 @@ while k < len(build):
         while k < len(build) and build[k].startswith(f'step-{grp}-'): names.append(build[k]); k += 1
         state = step_group(names, state); continue
     if kind == 'shape' and diffbox(state, rgb(n)) is None: k += 1; continue   # nothing new (e.g. an old shape-grid snap after pencil-*)
+    ser = re.sub(r'-\d+$', '', n); idx = sum(1 for m in build[:k] if re.sub(r'-\d+$', '', m) == ser) if ser != n else 0
+    PACE[0] = 1.0 if idx < 1 else max(0.12, 0.5 * 0.72 ** (idx - 1))   # the first at working speed, then faster and faster
+    if ser == 'place-cell':
+        b = diffbox(state, rgb(n)); zx = 1.45 if idx >= 1 else 2.1; hw = SW / 2 / zx
+        cam = (min(DW - hw + 60, max(hw - 60, (b[0] + b[2]) / 2)), (b[1] + b[3]) / 2 + 30, zx)   # close in on each cell, the camera panning along the rows
+        state = fit_step(n, state, cam); k += 1; PACE[0] = 1.0; continue
+    if ser == 'text-label' and idx >= 1: b = diffbox(state, rgb(n)); hw = SW / 2 / 1.45; CAM_OVR[0] = (min(DW - hw + 60, max(hw - 60, (b[0] + b[2]) / 2)), (b[1] + b[3]) / 2 - 130, 1.45)
     state = {'place': place_step, 'shape': shape_step, 'text': textbox, 'pencil': pencil_step}[kind](n, state); k += 1
+    PACE[0] = 1.0; CAM_OVR[0] = None
 # 6. the headline: the first line typed loose, its tracking tightened, dragged onto its place (a magenta guide when it
 #    snaps); the other lines are duplicates of it, dragged into place and retyped
 lines = [n for n, _ in snaps if n.startswith('line-')]
@@ -742,6 +802,9 @@ def frame(fi):
         fim = Image.fromarray(F, 'RGBA'); fw, fh = round(F.shape[1] / K * s), round(F.shape[0] / K * s)
         if fw > 0 and fh > 0: img.paste(fim.resize((fw, fh), Image.LANCZOS if s < K else Image.BICUBIC), (round(X(ox_)), round(Y(oy_))), fim.resize((fw, fh), Image.LANCZOS if s < K else Image.BICUBIC))
     if grid_on(T):
+        for k, p in fine:
+            if k == 'v': dr.line([(X(p), Y(0)), (X(p), Y(DH))], fill=(46, 96, 122), width=1)
+            else: dr.line([(X(0), Y(p)), (X(DW), Y(p))], fill=(46, 96, 122), width=1)
         for k, p in guides:
             if k == 'v': dr.line([(X(p), Y(0)), (X(p), Y(DH))], fill=GUIDE, width=1)
             else: dr.line([(X(0), Y(p)), (X(DW), Y(p))], fill=GUIDE, width=1)

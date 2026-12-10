@@ -5,7 +5,8 @@
 //   bottom margin, alternating left and right, ROOM, WITH and PAST margin to margin. Then the whole sheet is cut into
 //   the brief grid's tiles (a few split into quarters on the 32 grid), hairline edges with tiny dots where the corners
 //   meet, like a period room taken down and numbered to be rebuilt: one row of tiles has slid one place along, so the
-//   room and a letter break at the tile edges, and one quarter tile is missing, its hole the green. The furniture and
+//   room breaks at the tile edges, a few tiles over the letters are swapped, turned round or flipped (Ben, 10 Dec),
+//   and one quarter tile is missing, its hole the green. The furniture and
 //   subline sit in blank tiles beside the first A.
 // Story in one line: museums take real rooms apart and rebuild them so visitors can stand inside a past life.
 // Everyday thing: a sliding tile puzzle; a period room in a museum, put back together piece by piece.
@@ -59,6 +60,10 @@ window.POSTER = async () => {
   const from = new Map(tiles.map((t) => [key(t), t]));
   const [sr, sc0, sc1] = C.slide, slideGap = `${sc0 * 4},${sr * 4},4`;
   for (let c = sc0 + 1; c <= sc1; c++) from.set(`${c * 4},${sr * 4},4`, find([(c - 1) * 4, sr * 4, 4]));
+  // Ben, 10 Dec (on 2A): a few tiles over the type swapped, turned round or flipped, so parts of letters sit the wrong
+  // way in their boxes, as in a half-solved puzzle
+  for (const [a, b] of C.swaps || []) { const ta = find(a), tb = find(b); if (ta && tb) { from.set(key(ta), tb); from.set(key(tb), ta); } }
+  const ops = new Map((C.ops || []).map(([c, r, w, op]) => [`${c},${r},${w}`, op]));
   const blank = new Set(C.blank.map((b) => b.join(','))), gapK = C.gap.join(',');
   const cutTiles = (layer) => {
     const o = canvas();
@@ -66,7 +71,12 @@ window.POSTER = async () => {
       const k3 = key(t), R0 = rect(t);
       if (k3 === gapK || k3 === slideGap || blank.has(k3)) continue;
       const s = rect(from.get(k3));
-      o.g.drawImage(layer, s.x * K, s.y * K, s.w * K, s.h * K, R0.x, R0.y, R0.w, R0.h);
+      const op = ops.get(k3);
+      if (!op) { o.g.drawImage(layer, s.x * K, s.y * K, s.w * K, s.h * K, R0.x, R0.y, R0.w, R0.h); continue; }
+      // a piece put back the wrong way: turned round or flipped inside its own tile (never scaled)
+      o.g.save(); o.g.translate(R0.x + R0.w / 2, R0.y + R0.h / 2);
+      if (op === 'rot180') o.g.rotate(Math.PI); else if (op === 'flipX') o.g.scale(-1, 1); else if (op === 'flipY') o.g.scale(1, -1);
+      o.g.drawImage(layer, s.x * K, s.y * K, s.w * K, s.h * K, -R0.w / 2, -R0.h / 2, R0.w, R0.h); o.g.restore();
     }
     return o;
   };

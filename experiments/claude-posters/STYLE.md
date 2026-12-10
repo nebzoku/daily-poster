@@ -29,6 +29,14 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 71 (10 Dec 2026): sliding-puzzle tiles move pieces of the type too
+- **In a tiled (grid 32) layout, let a few tiles over the headline sit the wrong way** (Ben on 069 2A, A Room With a
+  Past: "some of the parts of type are moved and rotated ... in a few of the boxes, that looked cool"). Three to five
+  tiles over letters are swapped with a neighbour, turned round (180) or flipped inside their own box, never scaled,
+  so the words read as a half-solved puzzle. Every word must still read: check none of the moves turns a letter into
+  another one (069: P's turned top made PAST read FAST, so that tile was left alone). `C.swaps` and `C.ops`
+  ([col, row, w, 'rot180' | 'flipX' | 'flipY'] on the 32 grid) in `concepts/069-c2.tpl.js`.
+
 ### Round 70 (9 Dec 2026): a repeated headline block is duplicated as a block in the making-of reel
 - **Duplicate the whole block, then the copy** (Ben, 9 Dec, on the 068 3B reel, The Chemistry of Stamina set three
   times): "any sane designer would just duplicate both of the top lines of copy at once and drag them down to make

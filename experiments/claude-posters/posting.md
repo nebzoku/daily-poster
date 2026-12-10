@@ -52,6 +52,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 066 A Forgotten Palace Wakes, making-of reel (artboard-first; site/media/ig/066-a-forgotten-palace-wakes-making-of.mp4) | 7 Dec | 9 Dec | Wed 9 Dec, 17:00 | |
 | 067 Twelve Months of Luck, making-of reel (finished-first; Ben, 8 Dec: 3C leads the carousel, the reel is concept 1's; site/media/ig/067-twelve-months-of-luck-making-of.mp4) | 8 Dec | 10 Dec | Thu 10 Dec, 17:00 | |
 | 068 The Chemistry of Stamina, making-of reel (artboard-first; site/media/ig/068-the-chemistry-of-stamina-making-of.mp4) | 9 Dec | 11 Dec | Fri 11 Dec, 17:00 | |
+| 069 The Bedroom Behind the Rope, making-of reel (artboard-first; Ben, 10 Dec: the reel is 1B's though 2A leads the carousel; site/media/ig/069-the-bedroom-behind-the-rope-making-of.mp4) | 10 Dec | 12 Dec | Sat 12 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -72,3 +73,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Tue 8 Dec, 13:00: 066's picks as one carousel: 2B A Forgotten Palace Wakes as the cover, then 1C Salons Rise From Ruin and 3C Once Upon a Whim, each with its top pair of close-ups.
 - Wed 9 Dec, 13:00: 067's picks as one carousel: 3C Fortune on the Wall as the cover, then 2A The Year Everyone Wanted and 1A Twelve Months of Luck, each with its top pair of close-ups.
 - Thu 10 Dec, 13:00: 068's picks as one carousel: 3B The Chemistry of Stamina as the cover, then 1C A Horse of Another Fuel and 2A Born to Run on Sulfur, each with its top pair of close-ups.
+- Fri 11 Dec, 13:00: 069's picks as one carousel: 2A A Room With a Past as the cover (re-set with tiles of the type swapped and turned, Ben, 10 Dec), then 1B The Bedroom Behind the Rope and 3A Lie Down in History, each with its top pair of close-ups.

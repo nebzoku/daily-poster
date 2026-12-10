@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-10",
+  "queries": [
+    "woman peering over velvet rope",
+    "museum period bedroom top down",
+    "hands gripping brass stanchion rope",
+    "low angle window frame sunlight",
+    "visitor leaning toward bedroom display",
+    "worm's eye view four-poster bed",
+    "fisheye view museum room interior",
+    "woman author holding book portrait"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "a room with broken windows",
+      "credit": "Theo Bickel",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-room-with-broken-windows-XNiNhOjgezE?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "An upholstered armchair with a patterned fabric in a sunlit room with brick flooring",
+      "credit": "Bennie Bates",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/upholstered-armchair-in-sunlit-room-A_CicXNjlv4?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "Leather armchairs in a sunlit room with a portable heater and a vintage fan",
+      "credit": "Carrick Liu",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/leather-armchairs-in-sunlit-room-Qd6q9BLbp_E?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "A window sill with two pillows on top of it",
+      "credit": "Linh Pham",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-window-sill-with-two-pillows-on-top-of-it-Fr9IC5Svy6s?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "Sunlight streams into a room, casting shadows on the wall",
+      "credit": "Jutta Elisabeth",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/sunlight-streams-into-a-room-casting-shadows-on-the-wall-bPDHVpWTIOo?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "brown wooden armchair beside white wall",
+      "credit": "Guglielmo Basile",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-wooden-armchair-beside-white-wall-fupKD-E4GZ0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "Orange light on a chair and brick wall in darkness",
+      "credit": "Mạnh Ngô",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/orange-light-on-a-chair-and-brick-wall-in-darkness-LEJjgHVyf4c?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "Curiosity, ca. 1660–62",
+      "credit": "Gerard ter Borch the Younger",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/435714",
+      "query": "woman peering over velvet rope"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "The Stubborn Donkey, 1770",
+      "credit": "Jean Claude Richard, Abbé de Saint-Non",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/369402",
+      "query": "woman peering over velvet rope"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "Ornate canopy bed with patterned linens and decorative pillows",
+      "credit": "Jacques Dillies",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ornate-canopy-bed-with-patterned-linens-and-decorative-pillows-MdBlCXIUfyg?utm_source=daily_poster&utm_medium=referral",
+      "query": "museum period bedroom top down"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "Elegant bedroom with a four-poster bed, armchair, and framed portrait",
+      "credit": "Magic Fan",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/elegant-bedroom-with-a-four-poster-bed-armchair-and-framed-portrait-iMLcsX0zCPk?utm_source=daily_poster&utm_medium=referral",
+      "query": "museum period bedroom top down"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "Open vintage picnic basket on a bed with ornate headboard",
+      "credit": "Stuart Jenkins",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/open-vintage-picnic-basket-on-a-bed-with-ornate-headboard-iAjctsN-Ly4?utm_source=daily_poster&utm_medium=referral",
+      "query": "museum period bedroom top down"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "brown rope on black metal fence",
+      "credit": "İpek Dükel",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-rope-on-black-metal-fence-uPqLyVPdQXU?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands gripping brass stanchion rope"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "person holding brown rope",
+      "credit": "Kirill Pershin",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-brown-rope-GXmHedG4XDU?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands gripping brass stanchion rope"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "grayscale photo of person holding rope",
+      "credit": "Warm Orange",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/grayscale-photo-of-person-holding-rope-ViPtoNt4kz0?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands gripping brass stanchion rope"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "A houseplant in a sunlit window with a warm lens flare",
+      "credit": "Zach Reiner",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/houseplant-in-sunlit-window-2vKgG0pSKkM?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle window frame sunlight"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "open blinds of window against sun rays",
+      "credit": "Safa",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/open-blinds-of-window-against-sun-rays-qhwrPYmQ8YY?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle window frame sunlight"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "A monstera plant casting shadows from a window onto a white wall",
+      "credit": "Amel Majanovic",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/monstera-plant-shadows-on-white-wall-r8r2I7FsaIE?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle window frame sunlight"
+    }
+  ]
+}

@@ -8,6 +8,7 @@
 import { writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { tagHandles } from "../lib/type-handles.mjs";
+import { designerOf } from "../lib/type-designers.mjs";
 import { tagSource } from "../lib/source-handles.mjs";   // Ben, 8 Dec 2026: @ the news source too
 import { join } from "node:path";
 import { SITE, DATA, STATE, BACKFILL, SLOTS, WINDOW_MS, readJSON, writeJSON, loadState, londonDate, londonToUtc, addDays,
@@ -31,7 +32,11 @@ const TAGS = (issue, type, extra) => `#dailyposter #dailyposter${pad(issue)} #po
 // writes the brief and makes the posters, with a human in the loop setting the direction).
 const creditLine = (p) => (p.designer === "Daily Poster" ? "Made by Daily Poster, curated by @benjamin_harwood" : `Poster by ${p.instagram ? "@" + p.instagram.replace(/^@/, "") : p.designer}`);
 // Ben, 7 Dec 2026: designers and foundries are @-tagged where their handle is known (scripts/lib/type-handles.mjs).
-const typeLine = (t) => tagHandles(`${t.display}${t.libre ? ` by ${t.libre.designer} (${t.libre.foundry})` : ""} and ${t.text}`);
+// Ben, 10 Dec 2026: Google faces credited to their designers too (and Google Fonts), so they can be tagged
+const gface = (f, via = "") => { const d = designerOf(f); return d ? `${f} (${d}${via})` : `${f}${via ? ` (${via.slice(2)})` : ""}`; };
+const typeLine = (t) => tagHandles(t.libre
+  ? `${t.display} (${t.libre.designer}, ${t.libre.foundry}) and ${gface(t.text, ", Google Fonts")}`
+  : `${gface(t.display)} and ${gface(t.text)}, from Google Fonts`);
 export function posterCaption(p, brief, others = []) {
   return [
     p.title,

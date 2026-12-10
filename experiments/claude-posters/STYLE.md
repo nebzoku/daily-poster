@@ -29,6 +29,18 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 73 (10 Dec 2026): credit and tag the designers of Google faces too, and Google Fonts
+- **Every Type line names who drew each face, Google faces included** (Ben, 10 Dec: a designer we tagged reshared a
+  poster, so tagging helps engagement). The credits come from Google Fonts' own metadata
+  (`scripts/lib/type-designers.mjs`, `designerOf()`; at most three names, then "and others"), and the line ends
+  "from @googlefonts" (Ben sent the account, 10 Dec): "Type: Fraunces (Undercase Type, Phaedra Charles, Flavia
+  Zimbardi) and Manrope (Mikhail Sharanda), from @googlefonts". A libre headline face keeps its designer and foundry,
+  and its Google text face reads "(designer, @googlefonts)". `post.mjs` builds it (`typeLine`); by-hand reel captions
+  use the same wording.
+- **Handles get added as Ben checks them** (`type-handles.mjs`): a name with a checked handle becomes an @ in every
+  caption automatically; one without stays plain text. Each morning's "Handles to find" lists the designers in the
+  next day's captions who still have none.
+
 ### Round 72 (10 Dec 2026): in the reel, many images go in one at a time, each with its own label
 - **Place repeated images one by one, the way a designer would** (Ben on the 069 1B reel, the contact sheet: "you
   wouldn't just already have the images perfectly sized and drag them in ... you would drag them in one at a time,

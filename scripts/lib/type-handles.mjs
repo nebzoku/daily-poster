@@ -4,6 +4,8 @@
 // plain text in the caption. Instagram allows at most 20 @mentions a caption; a Type line uses three or four.
 export const TYPE_HANDLES = {
   // foundries
+  "Undercase Type": "undercasetype",   // Ben, 10 Dec 2026
+  "Impallari Type": "impallaritype",   // Ben, 10 Dec 2026
   "Google Fonts": "googlefonts",   // Ben, 10 Dec 2026 (he sent the account)
   "Collletttivo": "collletttivo",   // Ben, 7 Dec 2026
   // "Velvetyne": "",
@@ -11,6 +13,10 @@ export const TYPE_HANDLES = {
   // "The League of Moveable Type": "",
   // "Etcetera Type Co": "",
   // designers
+  "Phaedra Charles": "phaedra.xyz",   // Ben, 10 Dec 2026
+  "Flavia Zimbardi": "flaviazim",   // Ben, 10 Dec 2026
+  "Rodrigo Fuenzalida": "erre.efe",   // Ben, 10 Dec 2026
+  "Jordan Egstad": "jordanegstad",   // Ben, 10 Dec 2026
   "Maksym Kobuzan": "mkobuzan",   // Ben, 7 Dec 2026
   // "Luigi Gorlero": "",
   // "Nunzio Mazzaferro": "",

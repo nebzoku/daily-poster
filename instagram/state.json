@@ -651,6 +651,23 @@
       "slot": "2026-12-10 08:00",
       "at": "2026-12-10T09:08:43.458Z",
       "id": "18128712839295132,18099064793176067,18358904851271644,17997756549070480,18207484870381458,18156138838505091,18081489587756713,18175950502466857,18156132235543758"
+    },
+    "poster:showcase/068-the-chemistry-of-stamina.jpg": {
+      "slot": "2026-12-10 10:30",
+      "at": "2026-12-10T11:09:23.745Z",
+      "id": "18224615158349282"
+    },
+    "poster:showcase/068-a-horse-of-another-fuel.jpg": {
+      "slot": "2026-12-10 10:30",
+      "at": "2026-12-10T11:09:23.745Z",
+      "id": "18224615158349282",
+      "in": "poster:showcase/068-the-chemistry-of-stamina.jpg"
+    },
+    "poster:showcase/068-born-to-run-on-sulfur.jpg": {
+      "slot": "2026-12-10 10:30",
+      "at": "2026-12-10T11:09:23.745Z",
+      "id": "18224615158349282",
+      "in": "poster:showcase/068-the-chemistry-of-stamina.jpg"
     }
   },
   "slots": {
@@ -681,7 +698,8 @@
     "2026-12-08 10:30": "poster:showcase/066-a-forgotten-palace-wakes.jpg",
     "2026-12-09 08:00": "stories:2026-12-09",
     "2026-12-09 10:30": "poster:showcase/067-fortune-on-the-wall.jpg",
-    "2026-12-10 08:00": "stories:2026-12-10"
+    "2026-12-10 08:00": "stories:2026-12-10",
+    "2026-12-10 10:30": "poster:showcase/068-the-chemistry-of-stamina.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

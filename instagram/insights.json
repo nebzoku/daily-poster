@@ -1305,7 +1305,7 @@
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-10T10:10:01.980Z",
+  "updated": "2026-12-10T11:11:29.278Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -4743,6 +4743,19 @@
         },
         "2026-12-10": {
           "likes": 4,
+          "comments": 0
+        }
+      }
+    },
+    "18224615158349282": {
+      "id": "18224615158349282",
+      "permalink": "https://www.instagram.com/p/DgxAzBAICM_/",
+      "posted": "2026-12-10T11:09:08+0000",
+      "title": "The Chemistry of Stamina",
+      "issue": "068",
+      "history": {
+        "2026-12-10": {
+          "likes": 0,
           "comments": 0
         }
       }

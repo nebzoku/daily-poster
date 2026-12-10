@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-10",
+    "issue": 69,
+    "colour": "Rose",
+    "headline": "A Room With a Past",
+    "bg": "#F33496",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP809406.jpg",
+    "display": "Libre Caslon Display",
+    "text": "Libre Franklin",
+    "css": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin&display=swap"
+  },
+  {
     "date": "2026-12-09",
     "issue": 68,
     "colour": "Red",

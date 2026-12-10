@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-10",
+  "issue": 69,
+  "generatedAt": "2026-12-10T05:10:13.543Z",
+  "colour": {
+    "name": "Rose",
+    "yesterday": "Red",
+    "tomorrow": "Magenta"
+  },
+  "story": {
+    "title": "‘I could lie down in Dylan Thomas’s bedroom and look out his window’: why museums love recreating rooms",
+    "summary": "Sonia Solicari, director of London's Museum of the Home, has written a book called Real Rooms about why museums rebuild domestic spaces such as writers' bedrooms. She asks why visitors respond so strongly to these staged rooms, and whether it is simple nosiness or something deeper.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/books/2026/dec/09/human-impulse-being-nosey-sonia-solicari-real-rooms-london-musuem-of-the-home",
+    "published": "2026-12-09T12:48:03.000Z",
+    "theme": "museums and domestic interiors"
+  },
+  "headlines": [
+    "A Room With a Past",
+    "Lie Down in History",
+    "The Bedroom Behind the Rope"
+  ],
+  "sublines": [
+    "Museum of the Home director Sonia Solicari explores why recreated rooms move visitors in her new book, Real Rooms.",
+    "From a poet's bedroom window to a stranger's kitchen table, museums rebuild homes so visitors can stand inside them.",
+    "Are we simply nosy, or do rebuilt rooms let us feel a life once lived there?"
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F33496",
+      "#FFD9E6",
+      "#7C6D72",
+      "#370E21"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Green",
+    "hex": "#4BF761",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F33496",
+      "steps": [
+        "#B3236D",
+        "#D62D83",
+        "#F79ABE",
+        "#FACDDD"
+      ]
+    },
+    {
+      "colour": "#FFD9E6",
+      "steps": [
+        "#BC9FA9",
+        "#E1BFCA",
+        "#FFE5EE",
+        "#FFF1F5"
+      ]
+    },
+    {
+      "colour": "#7C6D72",
+      "steps": [
+        "#594E52",
+        "#6C5F64",
+        "#B1ABAD",
+        "#D7D4D5"
+      ]
+    },
+    {
+      "colour": "#370E21",
+      "steps": [
+        "#260715",
+        "#2F0B1C",
+        "#9B9697",
+        "#CECCCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "caslon",
+    "display": "Libre Caslon Display",
+    "text": "Libre Franklin",
+    "reason": "A refined display serif with a literary, bookish feel suits a story about writers' rooms and the domestic past.",
+    "css": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Libre+Caslon+Display",
+    "textUrl": "https://fonts.google.com/specimen/Libre+Franklin"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "met:362102",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Drawing of an Interior: Bedroom, 1857",
+      "credit": "Anonymous, French, 19th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/362102",
+      "page": "https://www.metmuseum.org/art/collection/search/362102",
+      "alt": "Drawing of an Interior: Bedroom",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP809406.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP809406.jpg",
+      "local": "media/2026-12-10/image-01-2160.jpg"
+    },
+    {
+      "id": "met:782305",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "A Bedroom in Bernstorff Palace near Copenhagen, ca. 1845",
+      "credit": "Johan Vilhelm Gertner",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/782305",
+      "page": "https://www.metmuseum.org/art/collection/search/782305",
+      "alt": "A Bedroom in Bernstorff Palace near Copenhagen",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-15574-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-15574-001.jpg",
+      "local": "media/2026-12-10/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:XNiNhOjgezE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a room with broken windows",
+      "credit": "Theo Bickel",
+      "creditUrl": "https://unsplash.com/@walloftheo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-room-with-broken-windows-XNiNhOjgezE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a room with broken windows",
+      "thumb": "https://images.unsplash.com/photo-1662260982645-1399415a70c3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1662260982645-1399415a70c3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:A_CicXNjlv4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "An upholstered armchair with a patterned fabric in a sunlit room with brick flooring",
+      "credit": "Bennie Bates",
+      "creditUrl": "https://unsplash.com/@bennieray?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/upholstered-armchair-in-sunlit-room-A_CicXNjlv4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "An upholstered armchair with a patterned fabric in a sunlit room with brick flooring",
+      "thumb": "https://images.unsplash.com/photo-1796183047178-217200e69645?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1796183047178-217200e69645?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:Qd6q9BLbp_E",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Leather armchairs in a sunlit room with a portable heater and a vintage fan",
+      "credit": "Carrick Liu",
+      "creditUrl": "https://unsplash.com/@carricksaladays?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/leather-armchairs-in-sunlit-room-Qd6q9BLbp_E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Leather armchairs in a sunlit room with a portable heater and a vintage fan",
+      "thumb": "https://images.unsplash.com/photo-1793700951906-0df1e6273493?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1793700951906-0df1e6273493?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-05-2160.jpg"
+    },
+    {
+      "id": "met:389927",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Elevation of a Royal Bedroom, 1656–57 or after",
+      "credit": "Anonymous, French, 17th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/389927",
+      "page": "https://www.metmuseum.org/art/collection/search/389927",
+      "alt": "Elevation of a Royal Bedroom",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP223365.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP223365.jpg",
+      "local": "media/2026-12-10/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:Fr9IC5Svy6s",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A window sill with two pillows on top of it",
+      "credit": "Linh Pham",
+      "creditUrl": "https://unsplash.com/@linlin411?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-window-sill-with-two-pillows-on-top-of-it-Fr9IC5Svy6s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A window sill with two pillows on top of it",
+      "thumb": "https://images.unsplash.com/photo-1731712822894-1b3d7ec8b69b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1731712822894-1b3d7ec8b69b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:bPDHVpWTIOo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Sunlight streams into a room, casting shadows on the wall",
+      "credit": "Jutta Elisabeth",
+      "creditUrl": "https://unsplash.com/@juttaelisabeth?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/sunlight-streams-into-a-room-casting-shadows-on-the-wall-bPDHVpWTIOo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Sunlight streams into a room, casting shadows on the wall",
+      "thumb": "https://images.unsplash.com/photo-1766366621174-0b5c16d1646c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1766366621174-0b5c16d1646c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:fupKD-E4GZ0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown wooden armchair beside white wall",
+      "credit": "Guglielmo Basile",
+      "creditUrl": "https://unsplash.com/@guglielmobasile?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-wooden-armchair-beside-white-wall-fupKD-E4GZ0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown wooden armchair beside white wall",
+      "thumb": "https://images.unsplash.com/photo-1605702098590-d552a98dc93d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1605702098590-d552a98dc93d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:LEJjgHVyf4c",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Orange light on a chair and brick wall in darkness",
+      "credit": "Mạnh Ngô",
+      "creditUrl": "https://unsplash.com/@manhngo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/orange-light-on-a-chair-and-brick-wall-in-darkness-LEJjgHVyf4c?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Orange light on a chair and brick wall in darkness",
+      "thumb": "https://images.unsplash.com/photo-1784126689135-0c1299e752a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1784126689135-0c1299e752a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:MS9Tnh3if1o",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "plain white woven textile texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white woven textile texture",
+      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njg3OTQxM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njg3OTQxM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:UjupleczBOY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a marble surface",
+      "credit": "Scott Webb",
+      "creditUrl": "https://unsplash.com/@scottwebb?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-marble-surface-UjupleczBOY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a marble surface",
+      "thumb": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGxhc3RlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2ODc5NDE0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGxhc3RlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2ODc5NDE0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:WzFBUXQChFU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A grey wall with a repeating vintage damask pattern and textured surface",
+      "credit": "KHALIL MUSA",
+      "creditUrl": "https://unsplash.com/@mkphotography4?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/grey-wall-with-vintage-damask-pattern-WzFBUXQChFU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A grey wall with a repeating vintage damask pattern and textured surface",
+      "thumb": "https://images.unsplash.com/photo-1599503815079-dfb7085fc667?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1599503815079-dfb7085fc667?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:kG-ZwDuQ8ME",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "weathered teal concrete wall texture",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/weathered-teal-concrete-wall-texture-kG-ZwDuQ8ME?utm_source=daily_poster&utm_medium=referral",
+      "alt": "weathered teal concrete wall texture",
+      "thumb": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "bed",
+      "material": "wrought black iron",
+      "image": "media/2026-12-10/object-1.png",
+      "thumb": "media/2026-12-10/object-1-thumb.png",
+      "model": {
+        "title": "Metal Bed Frame",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-5e22458c087f499fad020ffdb47454f3",
+        "licence": "CC Attribution",
+        "creator": "Kuutti Siitonen",
+        "creatorUrl": "https://sketchfab.com/kuuttisiitonen"
+      },
+      "texture": null
+    },
+    {
+      "name": "window frame",
+      "material": "weathered painted steel",
+      "image": "media/2026-12-10/object-2.png",
+      "thumb": "media/2026-12-10/object-2-thumb.png",
+      "model": {
+        "title": "Window",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-4e596e7530d749068fa0aba2902b63df",
+        "licence": "CC Attribution",
+        "creator": "Yury Misiyuk",
+        "creatorUrl": "https://sketchfab.com/Tim0"
+      },
+      "texture": null
+    },
+    {
+      "name": "velvet rope stanchion",
+      "material": "polished brass",
+      "image": "media/2026-12-10/object-3.png",
+      "thumb": "media/2026-12-10/object-3-thumb.png",
+      "model": {
+        "title": "Velvet Rope",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-973169fc96f24a23ad56ec91a2dae4bf",
+        "licence": "CC Attribution",
+        "creator": "dayoung.ko",
+        "creatorUrl": "https://sketchfab.com/dayoung.ko"
+      },
+      "texture": null
+    }
+  ]
+}

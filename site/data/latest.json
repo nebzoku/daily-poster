@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-09",
-  "issue": 68,
-  "generatedAt": "2026-12-09T05:14:19.391Z",
+  "date": "2026-12-10",
+  "issue": 69,
+  "generatedAt": "2026-12-10T05:10:13.543Z",
   "colour": {
-    "name": "Red",
-    "yesterday": "Orange",
-    "tomorrow": "Rose"
+    "name": "Rose",
+    "yesterday": "Red",
+    "tomorrow": "Magenta"
   },
   "story": {
-    "title": "Genetic quirk allows horses to harness fart chemical for stamina, study finds",
-    "summary": "Scientists report that horses carry a genetic quirk that lets their cells use hydrogen sulfide, a chemical better known for its smell in flatulence, to help make energy. The finding suggests part of the horse's famed speed and endurance rests on this unusual piece of biochemistry.",
+    "title": "‘I could lie down in Dylan Thomas’s bedroom and look out his window’: why museums love recreating rooms",
+    "summary": "Sonia Solicari, director of London's Museum of the Home, has written a book called Real Rooms about why museums rebuild domestic spaces such as writers' bedrooms. She asks why visitors respond so strongly to these staged rooms, and whether it is simple nosiness or something deeper.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/08/horses-energy-from-sulphur-study",
-    "published": "2026-12-08T16:00:43.000Z",
-    "theme": "animal biology and genetics"
+    "url": "https://www.theguardian.com/books/2026/dec/09/human-impulse-being-nosey-sonia-solicari-real-rooms-london-musuem-of-the-home",
+    "published": "2026-12-09T12:48:03.000Z",
+    "theme": "museums and domestic interiors"
   },
   "headlines": [
-    "A Horse of Another Fuel",
-    "The Chemistry of Stamina",
-    "Born to Run on Sulfur"
+    "A Room With a Past",
+    "Lie Down in History",
+    "The Bedroom Behind the Rope"
   ],
   "sublines": [
-    "A new study finds horses can use hydrogen sulfide to make energy, thanks to a genetic quirk.",
-    "The chemical is better known for its smell, yet it may help power equine endurance.",
-    "Scientists say the discovery adds a hidden biochemical layer to the legendary strength and speed of horses."
+    "Museum of the Home director Sonia Solicari explores why recreated rooms move visitors in her new book, Real Rooms.",
+    "From a poet's bedroom window to a stranger's kitchen table, museums rebuild homes so visitors can stand inside them.",
+    "Are we simply nosy, or do rebuilt rooms let us feel a life once lived there?"
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F33446",
-      "#FFDBD9",
-      "#7D6D6C",
-      "#3A0E0F"
+      "#F33496",
+      "#FFD9E6",
+      "#7C6D72",
+      "#370E21"
     ]
   },
   "always": [
@@ -39,56 +39,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Lime",
-    "hex": "#B5E643",
+    "name": "Green",
+    "hex": "#4BF761",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F33446",
+      "colour": "#F33496",
       "steps": [
-        "#B32331",
-        "#D62D3D",
-        "#F79A9E",
-        "#FACDCF"
+        "#B3236D",
+        "#D62D83",
+        "#F79ABE",
+        "#FACDDD"
       ]
     },
     {
-      "colour": "#FFDBD9",
+      "colour": "#FFD9E6",
       "steps": [
-        "#BCA19F",
-        "#E1C1BF",
-        "#FFE7E5",
-        "#FFF1F1"
+        "#BC9FA9",
+        "#E1BFCA",
+        "#FFE5EE",
+        "#FFF1F5"
       ]
     },
     {
-      "colour": "#7D6D6C",
+      "colour": "#7C6D72",
       "steps": [
-        "#5A4E4D",
-        "#6D5F5E",
-        "#B2ABAB",
-        "#D7D4D4"
+        "#594E52",
+        "#6C5F64",
+        "#B1ABAD",
+        "#D7D4D5"
       ]
     },
     {
-      "colour": "#3A0E0F",
+      "colour": "#370E21",
       "steps": [
-        "#280708",
-        "#320B0C",
-        "#9B9696",
+        "#260715",
+        "#2F0B1C",
+        "#9B9697",
         "#CECCCC"
       ]
     }
   ],
   "type": {
-    "id": "fraunces",
-    "display": "Fraunces",
-    "text": "Manrope",
-    "reason": "Fraunces has a warm, muscular, slightly quirky character that suits a science story about an unexpected piece of animal strength.",
-    "css": "https://fonts.googleapis.com/css2?family=Fraunces&family=Manrope&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Fraunces",
-    "textUrl": "https://fonts.google.com/specimen/Manrope"
+    "id": "caslon",
+    "display": "Libre Caslon Display",
+    "text": "Libre Franklin",
+    "reason": "A refined display serif with a literary, bookish feel suits a story about writers' rooms and the domestic past.",
+    "css": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Franklin&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Libre+Caslon+Display",
+    "textUrl": "https://fonts.google.com/specimen/Libre+Franklin"
   },
   "grid": {
     "format": "A-size",
@@ -106,250 +106,231 @@
   },
   "images": [
     {
-      "id": "met:333898",
+      "id": "met:362102",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The Jockey, 1899",
-      "credit": "Henri de Toulouse-Lautrec",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/333898",
-      "page": "https://www.metmuseum.org/art/collection/search/333898",
-      "alt": "The Jockey",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835936.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP835936.jpg",
-      "local": "media/2026-12-09/image-01-2160.jpg"
+      "title": "Drawing of an Interior: Bedroom, 1857",
+      "credit": "Anonymous, French, 19th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/362102",
+      "page": "https://www.metmuseum.org/art/collection/search/362102",
+      "alt": "Drawing of an Interior: Bedroom",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP809406.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP809406.jpg",
+      "local": "media/2026-12-10/image-01-2160.jpg"
     },
     {
-      "id": "unsplash:7FC4WpyYcfQ",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "white horse running on grass field",
-      "credit": "Helena Lopes",
-      "creditUrl": "https://unsplash.com/@helenalopesph?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-horse-running-on-grass-field-7FC4WpyYcfQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white horse running on grass field",
-      "thumb": "https://images.unsplash.com/photo-1553284965-5dd8352ff1bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1553284965-5dd8352ff1bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-09/design-02-2160.jpg"
-    },
-    {
-      "id": "unsplash:x_RB1PF7ePA",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "running horse",
-      "credit": "Sarah Olive",
-      "creditUrl": "https://unsplash.com/@taffy_apple?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/running-horse-x_RB1PF7ePA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "running horse",
-      "thumb": "https://images.unsplash.com/flagged/photo-1557296126-953ce119454c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/flagged/photo-1557296126-953ce119454c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-09/design-03-2160.jpg"
-    },
-    {
-      "id": "met:810969",
+      "id": "met:782305",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The Race Horse (from The Life of a Racehorse, or The High-Mettled Racer), July 20, 1789",
-      "credit": "Thomas Rowlandson",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/810969",
-      "page": "https://www.metmuseum.org/art/collection/search/810969",
-      "alt": "The Race Horse (from The Life of a Racehorse, or The High-Mettled Racer)",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884383.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP884383.jpg",
-      "local": "media/2026-12-09/image-04-2160.jpg"
+      "title": "A Bedroom in Bernstorff Palace near Copenhagen, ca. 1845",
+      "credit": "Johan Vilhelm Gertner",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/782305",
+      "page": "https://www.metmuseum.org/art/collection/search/782305",
+      "alt": "A Bedroom in Bernstorff Palace near Copenhagen",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-15574-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-15574-001.jpg",
+      "local": "media/2026-12-10/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:dLSLUgbz9W0",
+      "id": "unsplash:XNiNhOjgezE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a horse standing on its hind legs in a field",
-      "credit": "Timo Trilk",
-      "creditUrl": "https://unsplash.com/@tyybone?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-horse-standing-on-its-hind-legs-in-a-field-dLSLUgbz9W0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a horse standing on its hind legs in a field",
-      "thumb": "https://images.unsplash.com/photo-1649966836663-572ec8b093e8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1649966836663-572ec8b093e8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-09/design-05-2160.jpg"
+      "title": "a room with broken windows",
+      "credit": "Theo Bickel",
+      "creditUrl": "https://unsplash.com/@walloftheo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-room-with-broken-windows-XNiNhOjgezE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a room with broken windows",
+      "thumb": "https://images.unsplash.com/photo-1662260982645-1399415a70c3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1662260982645-1399415a70c3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-03-2160.jpg"
     },
     {
-      "id": "met:195196",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Trotting horse, probably 1587–91",
-      "credit": "Giambologna",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/195196",
-      "page": "https://www.metmuseum.org/art/collection/search/195196",
-      "alt": "Trotting horse",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP-606-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/DP-606-001.jpg",
-      "local": "media/2026-12-09/image-06-2160.jpg"
-    },
-    {
-      "id": "met:437447",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Captain George K. H. Coussmaker (1759–1801), 1782",
-      "credit": "Sir Joshua Reynolds",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/437447",
-      "page": "https://www.metmuseum.org/art/collection/search/437447",
-      "alt": "Captain George K. H. Coussmaker (1759–1801)",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP169215.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP169215.jpg",
-      "local": "media/2026-12-09/image-07-2160.jpg"
-    },
-    {
-      "id": "unsplash:aR3u_uvg0BQ",
+      "id": "unsplash:A_CicXNjlv4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Jockey riding horse",
-      "credit": "Keith Luke",
-      "creditUrl": "https://unsplash.com/@lukephotography?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/jockey-riding-horse-aR3u_uvg0BQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Jockey riding horse",
-      "thumb": "https://images.unsplash.com/photo-1516673699707-4f2a243fafaf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1516673699707-4f2a243fafaf?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z2FsbG9waW5nJTIwaG9yc2V8ZW58MXx8fHwxNzk2NzkzMjU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-09/design-08-2160.jpg"
+      "title": "An upholstered armchair with a patterned fabric in a sunlit room with brick flooring",
+      "credit": "Bennie Bates",
+      "creditUrl": "https://unsplash.com/@bennieray?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/upholstered-armchair-in-sunlit-room-A_CicXNjlv4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "An upholstered armchair with a patterned fabric in a sunlit room with brick flooring",
+      "thumb": "https://images.unsplash.com/photo-1796183047178-217200e69645?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1796183047178-217200e69645?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-04-2160.jpg"
     },
     {
-      "id": "met:39651",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Equestrian Portrait of a Noble, ca. 1775",
-      "credit": "Bakhta",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/39651",
-      "page": "https://www.metmuseum.org/art/collection/search/39651",
-      "alt": "Equestrian Portrait of a Noble",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP156154.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP156154.jpg",
-      "local": "media/2026-12-09/image-09-2160.jpg"
-    },
-    {
-      "id": "unsplash:J1z2zcvupHk",
+      "id": "unsplash:Qd6q9BLbp_E",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "brown and white horse eye",
-      "credit": "Aurélien Faux",
-      "creditUrl": "https://unsplash.com/@auroulien?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brown-and-white-horse-eye-J1z2zcvupHk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "brown and white horse eye",
-      "thumb": "https://images.unsplash.com/photo-1610315311683-ef1706f00523?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1610315311683-ef1706f00523?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Y2hlc3RudXQlMjBob3JzZXxlbnwxfHx8fDE3OTY3OTMyNTl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-09/design-10-2160.jpg"
+      "title": "Leather armchairs in a sunlit room with a portable heater and a vintage fan",
+      "credit": "Carrick Liu",
+      "creditUrl": "https://unsplash.com/@carricksaladays?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/leather-armchairs-in-sunlit-room-Qd6q9BLbp_E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Leather armchairs in a sunlit room with a portable heater and a vintage fan",
+      "thumb": "https://images.unsplash.com/photo-1793700951906-0df1e6273493?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1793700951906-0df1e6273493?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-05-2160.jpg"
+    },
+    {
+      "id": "met:389927",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Elevation of a Royal Bedroom, 1656–57 or after",
+      "credit": "Anonymous, French, 17th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/389927",
+      "page": "https://www.metmuseum.org/art/collection/search/389927",
+      "alt": "Elevation of a Royal Bedroom",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP223365.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP223365.jpg",
+      "local": "media/2026-12-10/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:Fr9IC5Svy6s",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A window sill with two pillows on top of it",
+      "credit": "Linh Pham",
+      "creditUrl": "https://unsplash.com/@linlin411?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-window-sill-with-two-pillows-on-top-of-it-Fr9IC5Svy6s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A window sill with two pillows on top of it",
+      "thumb": "https://images.unsplash.com/photo-1731712822894-1b3d7ec8b69b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1731712822894-1b3d7ec8b69b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluayUyMGJlZHJvb20lMjB3aW5kb3d8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:bPDHVpWTIOo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Sunlight streams into a room, casting shadows on the wall",
+      "credit": "Jutta Elisabeth",
+      "creditUrl": "https://unsplash.com/@juttaelisabeth?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/sunlight-streams-into-a-room-casting-shadows-on-the-wall-bPDHVpWTIOo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Sunlight streams into a room, casting shadows on the wall",
+      "thumb": "https://images.unsplash.com/photo-1766366621174-0b5c16d1646c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1766366621174-0b5c16d1646c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:fupKD-E4GZ0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown wooden armchair beside white wall",
+      "credit": "Guglielmo Basile",
+      "creditUrl": "https://unsplash.com/@guglielmobasile?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-wooden-armchair-beside-white-wall-fupKD-E4GZ0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown wooden armchair beside white wall",
+      "thumb": "https://images.unsplash.com/photo-1605702098590-d552a98dc93d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1605702098590-d552a98dc93d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:LEJjgHVyf4c",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Orange light on a chair and brick wall in darkness",
+      "credit": "Mạnh Ngô",
+      "creditUrl": "https://unsplash.com/@manhngo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/orange-light-on-a-chair-and-brick-wall-in-darkness-LEJjgHVyf4c?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Orange light on a chair and brick wall in darkness",
+      "thumb": "https://images.unsplash.com/photo-1784126689135-0c1299e752a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1784126689135-0c1299e752a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dmludGFnZSUyMGFybWNoYWlyJTIwbGlnaHR8ZW58MXx8fHwxNzk2ODc5NDEzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-10/design-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:xJkTCbtuqAY",
+      "id": "unsplash:MS9Tnh3if1o",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "brown leather",
-      "credit": "Felipe Santana",
-      "creditUrl": "https://unsplash.com/@felipesantana?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brown-leather-xJkTCbtuqAY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "brown leather",
-      "thumb": "https://images.unsplash.com/photo-1571829604981-ea159f94e5ad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGVhdGhlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NzkzMjYwfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1571829604981-ea159f94e5ad?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGVhdGhlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2NzkzMjYwfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "plain white woven textile texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white woven textile texture",
+      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njg3OTQxM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njg3OTQxM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:k4Lt0CjUnb0",
+      "id": "unsplash:UjupleczBOY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "white textured paper or plaster surface",
-      "credit": "João Vítor Duarte",
-      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NjcwNjc4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a black and white photo of a marble surface",
+      "credit": "Scott Webb",
+      "creditUrl": "https://unsplash.com/@scottwebb?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-marble-surface-UjupleczBOY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a marble surface",
+      "thumb": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGxhc3RlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2ODc5NDE0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGxhc3RlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk2ODc5NDE0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "polyhaven:leather_red_03",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Leather Red 03",
-      "credit": "Rob Tuytel",
-      "creditUrl": "https://polyhaven.com/a/leather_red_03",
-      "page": "https://polyhaven.com/a/leather_red_03",
-      "alt": "Leather Red 03 texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/leather_red_03.png?width=480&height=480",
-      "src": "https://cdn.polyhaven.com/asset_img/thumbs/leather_red_03.png?width=480&height=480",
-      "local": "media/2026-12-09/texture-03-2160.jpg"
-    },
-    {
-      "id": "unsplash:1Bcqd7LgLKk",
+      "id": "unsplash:WzFBUXQChFU",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "brown wheat field during daytime",
-      "credit": "James Wainscoat",
-      "creditUrl": "https://unsplash.com/@tumbao1949?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brown-wheat-field-during-daytime-1Bcqd7LgLKk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "brown wheat field during daytime",
-      "thumb": "https://images.unsplash.com/photo-1587546075485-f730c2a9ae04?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c3RyYXclMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njc5MzI2MHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1587546075485-f730c2a9ae04?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c3RyYXclMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njc5MzI2MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "A grey wall with a repeating vintage damask pattern and textured surface",
+      "credit": "KHALIL MUSA",
+      "creditUrl": "https://unsplash.com/@mkphotography4?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/grey-wall-with-vintage-damask-pattern-WzFBUXQChFU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A grey wall with a repeating vintage damask pattern and textured surface",
+      "thumb": "https://images.unsplash.com/photo-1599503815079-dfb7085fc667?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1599503815079-dfb7085fc667?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:kG-ZwDuQ8ME",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "weathered teal concrete wall texture",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/weathered-teal-concrete-wall-texture-kG-ZwDuQ8ME?utm_source=daily_poster&utm_medium=referral",
+      "alt": "weathered teal concrete wall texture",
+      "thumb": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1578922427288-a47338083a57?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2FsbHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTY4Nzk0MTR8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "horseshoe",
-      "material": "worn polished steel",
-      "image": "media/2026-12-09/object-1.png",
-      "thumb": "media/2026-12-09/object-1-thumb.png",
+      "name": "bed",
+      "material": "wrought black iron",
+      "image": "media/2026-12-10/object-1.png",
+      "thumb": "media/2026-12-10/object-1-thumb.png",
       "model": {
-        "title": "Horseshoe",
+        "title": "Metal Bed Frame",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-63d273f656f048039b7481c6cf5818a4",
+        "url": "https://sketchfab.com/3d-models/none-5e22458c087f499fad020ffdb47454f3",
         "licence": "CC Attribution",
-        "creator": "3000volt",
-        "creatorUrl": "https://sketchfab.com/3000volt"
+        "creator": "Kuutti Siitonen",
+        "creatorUrl": "https://sketchfab.com/kuuttisiitonen"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-09/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "stopwatch",
-      "material": "brushed brass",
-      "image": "media/2026-12-09/object-2.png",
-      "thumb": "media/2026-12-09/object-2-thumb.png",
+      "name": "window frame",
+      "material": "weathered painted steel",
+      "image": "media/2026-12-10/object-2.png",
+      "thumb": "media/2026-12-10/object-2-thumb.png",
       "model": {
-        "title": "Stopwatch",
+        "title": "Window",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-9bed8516b3264d0fa505609c1d19ccf0",
+        "url": "https://sketchfab.com/3d-models/none-4e596e7530d749068fa0aba2902b63df",
         "licence": "CC Attribution",
-        "creator": "Dolores",
-        "creatorUrl": "https://sketchfab.com/upto21"
+        "creator": "Yury Misiyuk",
+        "creatorUrl": "https://sketchfab.com/Tim0"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-09/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "sulfur crystal",
-      "material": "rough yellow sulfur stone",
-      "image": "media/2026-12-09/object-3.png",
-      "thumb": "media/2026-12-09/object-3-thumb.png",
+      "name": "velvet rope stanchion",
+      "material": "polished brass",
+      "image": "media/2026-12-10/object-3.png",
+      "thumb": "media/2026-12-10/object-3-thumb.png",
       "model": {
-        "title": "Mineral",
+        "title": "Velvet Rope",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-11bf93d078d14521891b05c249ace7c4",
+        "url": "https://sketchfab.com/3d-models/none-973169fc96f24a23ad56ec91a2dae4bf",
         "licence": "CC Attribution",
-        "creator": "Xillute | Dev",
-        "creatorUrl": "https://sketchfab.com/janchristian"
+        "creator": "dayoung.ko",
+        "creatorUrl": "https://sketchfab.com/dayoung.ko"
       },
-      "texture": {
-        "title": "Rock 06",
-        "url": "https://polyhaven.com/a/rock_06"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-09/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

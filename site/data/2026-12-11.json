@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-11",
+  "issue": 70,
+  "generatedAt": "2026-12-11T01:39:13.064Z",
+  "colour": {
+    "name": "Magenta",
+    "yesterday": "Rose",
+    "tomorrow": "Violet"
+  },
+  "story": {
+    "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+    "summary": "Simeon Barclay has won the Turner Prize with The Ruin, an hour-long spoken-word work built around a night drive from his home town of Huddersfield along the M62. It is the first performance-based artwork to take the prize, which carries £25,000.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-10T19:57:46.000Z",
+    "theme": "performance art and landscape"
+  },
+  "headlines": [
+    "The Road Well Taken",
+    "An Hour of Headlights",
+    "Ode to the M62"
+  ],
+  "sublines": [
+    "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
+    "It is the first performance artwork to win the Turner Prize, worth £25,000.",
+    "Memory, landscape and the post-industrial north unfold in verse and video, mile after mile of motorway."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F43BEC",
+      "#FCD7F8",
+      "#796E77",
+      "#31102F"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F43BEC",
+      "steps": [
+        "#B329AD",
+        "#D733D0",
+        "#F79CF2",
+        "#FBCEF8"
+      ]
+    },
+    {
+      "colour": "#FCD7F8",
+      "steps": [
+        "#B99EB6",
+        "#DEBDDA",
+        "#FDE4FA",
+        "#FEF0FC"
+      ]
+    },
+    {
+      "colour": "#796E77",
+      "steps": [
+        "#574F56",
+        "#6A6068",
+        "#B0ABAF",
+        "#D7D5D6"
+      ]
+    },
+    {
+      "colour": "#31102F",
+      "steps": [
+        "#210920",
+        "#2A0D28",
+        "#9A9699",
+        "#CDCCCD"
+      ]
+    }
+  ],
+  "type": {
+    "id": "terminal-grotesque",
+    "display": "Terminal Grotesque",
+    "text": "Martian Mono",
+    "libre": {
+      "foundry": "Velvetyne",
+      "designer": "Raphaël Bastide",
+      "url": "https://velvetyne.fr/fonts/terminal-grotesque/"
+    },
+    "reason": "Its raw, slightly industrial grotesque letterforms echo motorway signage and the post-industrial north, while the mono text suits a spoken-word script.",
+    "css": "/fonts/libre/terminal-grotesque.css",
+    "displayUrl": "https://velvetyne.fr/fonts/terminal-grotesque/",
+    "textUrl": "https://fonts.google.com/specimen/Martian+Mono",
+    "download": "/fonts/libre/terminal-grotesque.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:bLREPvW6WO0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a long exposure shot of a highway at night",
+      "credit": "David Smart",
+      "creditUrl": "https://unsplash.com/@dsmart26?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-long-exposure-shot-of-a-highway-at-night-bLREPvW6WO0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a long exposure shot of a highway at night",
+      "thumb": "https://images.unsplash.com/photo-1689247040313-d8780d488a84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1689247040313-d8780d488a84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-11/design-01-2160.jpg"
+    },
+    {
+      "id": "met:359417",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "The Long Road – Argilla Road, Ipswich, ca. 1898–1912",
+      "credit": "Arthur Wesley Dow",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/359417",
+      "page": "https://www.metmuseum.org/art/collection/search/359417",
+      "alt": "The Long Road – Argilla Road, Ipswich",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP838314.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP838314.jpg",
+      "local": "media/2026-12-11/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:mbrF_62mp-Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "time lapse photography of cars on road during night time",
+      "credit": "Markus Spiske",
+      "creditUrl": "https://unsplash.com/@markusspiske?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/time-lapse-photography-of-cars-on-road-during-night-time-mbrF_62mp-Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "time lapse photography of cars on road during night time",
+      "thumb": "https://images.unsplash.com/photo-1581010105267-67447703cfe9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1581010105267-67447703cfe9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-11/design-03-2160.jpg"
+    },
+    {
+      "id": "met:354629",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "The Flight into Egypt: a Night Piece, 1651",
+      "credit": "Rembrandt (Rembrandt van Rijn)",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/354629",
+      "page": "https://www.metmuseum.org/art/collection/search/354629",
+      "alt": "The Flight into Egypt: a Night Piece",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814765.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP814765.jpg",
+      "local": "media/2026-12-11/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:d3gkQfgC_bA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a long exposure photo of a highway at night",
+      "credit": "James Buxton",
+      "creditUrl": "https://unsplash.com/@james_buxton?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-long-exposure-photo-of-a-highway-at-night-d3gkQfgC_bA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a long exposure photo of a highway at night",
+      "thumb": "https://images.unsplash.com/photo-1694449773052-b5fb441f6f6d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1694449773052-b5fb441f6f6d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-11/design-05-2160.jpg"
+    },
+    {
+      "id": "met:821034",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Newcastle at Night from the Rabbit Banks, Gateshead, 1864",
+      "credit": "George Price Boyce",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/821034",
+      "page": "https://www.metmuseum.org/art/collection/search/821034",
+      "alt": "Newcastle at Night from the Rabbit Banks, Gateshead",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-25602-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-25602-001.jpg",
+      "local": "media/2026-12-11/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:GNml08TffNA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "water droplets on car windshield",
+      "credit": "BezeVision",
+      "creditUrl": "https://unsplash.com/@bezevision?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/water-droplets-on-car-windshield-GNml08TffNA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "water droplets on car windshield",
+      "thumb": "https://images.unsplash.com/photo-1596032855412-169ab090dd8d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8aGVhZGxpZ2h0cyUyMHJhaW58ZW58MXx8fHwxNzk2OTUzMTUzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1596032855412-169ab090dd8d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8aGVhZGxpZ2h0cyUyMHJhaW58ZW58MXx8fHwxNzk2OTUzMTUzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-11/design-07-2160.jpg"
+    },
+    {
+      "id": "met:436653",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Woodland Road, ca. 1670",
+      "credit": "Meyndert Hobbema",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/436653",
+      "page": "https://www.metmuseum.org/art/collection/search/436653",
+      "alt": "Woodland Road",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP252576.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP252576.jpg",
+      "local": "media/2026-12-11/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:LetXpVOXits",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Cars driving on a wet city street at night",
+      "credit": "Sebastian Schuster",
+      "creditUrl": "https://unsplash.com/@sschusterphotoart?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/cars-driving-on-a-wet-city-street-at-night-LetXpVOXits?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Cars driving on a wet city street at night",
+      "thumb": "https://images.unsplash.com/photo-1757372430145-7e56b7da4a47?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1757372430145-7e56b7da4a47?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bW90b3J3YXklMjBuaWdodHxlbnwxfHx8fDE3OTY5NTMxNTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-11/design-09-2160.jpg"
+    },
+    {
+      "id": "met:264967",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Geyser Road, 1868–70, printed ca. 1876",
+      "credit": "Carleton E. Watkins",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/264967",
+      "page": "https://www.metmuseum.org/art/collection/search/264967",
+      "alt": "Geyser Road",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP152247.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP152247.jpg",
+      "local": "media/2026-12-11/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:E9fN7ozC0Ds",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a black textured surface",
+      "credit": "Lakshya soni",
+      "creditUrl": "https://unsplash.com/@sonilakshya0177?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-black-textured-surface-E9fN7ozC0Ds?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a black textured surface",
+      "thumb": "https://images.unsplash.com/photo-1635789146064-ffa7966c32e3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwYXNwaGFsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2OTUzMTUzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1635789146064-ffa7966c32e3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwYXNwaGFsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2OTUzMTUzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njk1MzE1M3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njk1MzE1M3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:UuBR5kbvt4Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a concrete wall",
+      "credit": "Yan Ots",
+      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a concrete wall",
+      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njk1MzE1M3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Njk1MzE1M3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:gGUiw8GNIFE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black background with small bubbles of water",
+      "credit": "Kevin Mueller",
+      "creditUrl": "https://unsplash.com/@kevinmueller?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-background-with-small-bubbles-of-water-gGUiw8GNIFE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black background with small bubbles of water",
+      "thumb": "https://images.unsplash.com/photo-1566198602184-30a482db864a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwYXNwaGFsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2OTUzMTUzfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1566198602184-30a482db864a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwYXNwaGFsdCUyMHRleHR1cmV8ZW58MXx8fHwxNzk2OTUzMTUzfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "traffic cone",
+      "material": "scuffed painted steel",
+      "image": "media/2026-12-11/object-1.png",
+      "thumb": "media/2026-12-11/object-1-thumb.png",
+      "model": {
+        "title": "Worn Traffic Cone",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-1cbffb4169684e5a84ba186882bd55d7",
+        "licence": "CC Attribution",
+        "creator": "Kuutti Siitonen",
+        "creatorUrl": "https://sketchfab.com/kuuttisiitonen"
+      },
+      "texture": {
+        "title": "Green Metal Rust",
+        "url": "https://polyhaven.com/a/green_metal_rust"
+      }
+    },
+    {
+      "name": "street lamp",
+      "material": "galvanized steel",
+      "image": "media/2026-12-11/object-2.png",
+      "thumb": "media/2026-12-11/object-2-thumb.png",
+      "model": {
+        "title": "Low-Poly Lamp Post",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-c466684e819a4428b6d8ed50537615e4",
+        "licence": "CC Attribution",
+        "creator": "Memorie",
+        "creatorUrl": "https://sketchfab.com/Memorie"
+      },
+      "texture": {
+        "title": "Corrugated Iron 02",
+        "url": "https://polyhaven.com/a/corrugated_iron_02"
+      }
+    },
+    {
+      "name": "microphone",
+      "material": "brushed steel",
+      "image": "media/2026-12-11/object-3.png",
+      "thumb": "media/2026-12-11/object-3-thumb.png",
+      "model": {
+        "title": "Vintage Microphone",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-a5986b39102f47c5b32b212365dd7276",
+        "licence": "CC Attribution",
+        "creator": "Klasy",
+        "creatorUrl": "https://sketchfab.com/Klasy"
+      },
+      "texture": null
+    }
+  ]
+}

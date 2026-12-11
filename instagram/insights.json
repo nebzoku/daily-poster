@@ -1420,7 +1420,7 @@
           "comments": 0
         },
         "2026-12-11": {
-          "likes": 42,
+          "likes": 43,
           "comments": 0
         }
       },
@@ -1434,14 +1434,14 @@
       "makingOf": true,
       "history": {
         "2026-12-11": {
-          "likes": 2,
+          "likes": 10,
           "comments": 0
         }
       },
       "trial": "artboard-first"
     }
   },
-  "updated": "2026-12-11T19:12:46.704Z",
+  "updated": "2026-12-11T20:11:26.338Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -5043,7 +5043,7 @@
           "comments": 0
         },
         "2026-12-11": {
-          "likes": 4,
+          "likes": 5,
           "comments": 0
         }
       }

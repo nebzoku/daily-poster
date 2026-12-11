@@ -309,6 +309,11 @@
       "texture": {
         "title": "Green Metal Rust",
         "url": "https://polyhaven.com/a/green_metal_rust"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-11/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -327,6 +332,11 @@
       "texture": {
         "title": "Corrugated Iron 02",
         "url": "https://polyhaven.com/a/corrugated_iron_02"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-11/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -342,7 +352,12 @@
         "creator": "Klasy",
         "creatorUrl": "https://sketchfab.com/Klasy"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-11/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

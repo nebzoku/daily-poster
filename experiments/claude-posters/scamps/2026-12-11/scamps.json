@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-11",
+  "style": "a",
+  "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Road Well Taken",
+      "angle": "very high looking down, one-point perspective on a motorway at night",
+      "headlineZone": "top",
+      "highlightElement": "a single car's rear tail-light pair glowing as one small lamp on the carriageway",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking straight down a long motorway cutting through the Pennine hills near Huddersfield at night, strong one-point perspective, the M62 sweeping from the bottom of the frame to a distant vanishing point. The top 30% of the picture is plain flat ground colour in deep plum #31102F with no detail at all. Below it the road is dark #000000 and #31102F with thin hatched lane markings in #FCD7F8, a gantry sign without any text crossing the road, stone-walled fields on the hillsides in muted mauve #796E77 with short hatched grass blades, small stepped-band glow of magenta #F43BEC along the horizon. A few small cars drawn in outline in #796E77 and #FCD7F8 travel in both directions, no people visible. Palette only #F43BEC, #FCD7F8, #796E77, #31102F, #000000, #FFFFFF plus tints and shades. The tail-light pair of one lone car is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "An Hour of Headlights",
+      "angle": "fish-eye interior one-point view from the back seat of a car looking through the windscreen",
+      "headlineZone": "column-left",
+      "highlightElement": "a small dashboard clock-light glowing on the dash",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band glows, thin-line hatching, risograph feel with paper grain. Slight fish-eye one-point interior from the back seat of a car on a night motorway. The left 45% of the picture, top to bottom, is plain flat ground colour in pale pink #FCD7F8 with no detail whatsoever. The subject fills the right side and bleeds off the right edge: the windscreen showing oncoming headlights as stepped bands of white #FFFFFF and magenta #F43BEC glow on a black #000000 and #31102F road, the dashboard and steering wheel in mauve #796E77 and plum, seen from behind the driver: a middle-aged man with a shaved head and heavy brow, skin colour #796E77, drawn in near profile with dot eye and single-line nose, wearing a long dark oversized overcoat in #31102F worn open over a chunky pale #FCD7F8 roll-neck knit, hands with five correct fingers on the wheel, same skin colour on hands and neck. Rain streaks as thin lines on the glass. The dashboard clock-light is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "bald driver in dark sweater with pink knit collar and cuffs, hand 1: The hand is a smooth mitten-like blob. The fingers are only a few short knuckle lines, so they cannot be counted one by one.; No thumb is clearly drawn. The only line on the wheel side is ambiguous and does not read as a thumb wrapped around the rim.; There is no visible wrist or forearm. The hand seems to emerge from under the chin and the pink collar, and there is no cuff like the one on the other hand.; The hand merges with the face and chin outline. The thick outline of the jaw runs straight into the back of the hand, so it is hard to tell hand from face.; The grip on the wheel is unclear. The fingers do not visibly wrap around the rim, which sits partly in front of and partly behind the hand.",
+          "bald driver in dark sweater with pink knit collar and cuffs, hand 2: The thumb is on the correct side for a left hand seen from the back, and the wrist and cuff look fine.; The four fingers have no clear separation. Together they form one fat rounded lump above the knuckles, like a mitten, with only a couple of crease lines.; The fingers cannot be counted one by one. Only one finger tip shows over the rim, where the index, middle, ring and little fingers should be.; The fingers do not wrap convincingly around the wheel rim, so the grip reads as fused or merged fingers.; The knuckle creases are placed oddly, so the back of the hand looks like a blank slab."
+        ],
+        "people": [
+          {
+            "who": "bald driver in dark sweater with pink knit collar and cuffs",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.7,
+                0.47,
+                0.83,
+                0.545
+              ],
+              [
+                0.55,
+                0.53,
+                0.68,
+                0.62
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "bald driver in dark sweater with pink knit collar and cuffs",
+            "part": "hand 1",
+            "arm": "The boxed hand should be the bald driver's RIGHT arm. He faces the viewer's left, so his right side is the far side and his left arm is the near one with the pink cuff. We see the back of the hand, with the thumb side expected toward the viewer's left, nearer the wheel. The arm cannot be traced back. No forearm, wrist or sleeve cuff connects the hand to his shoulder. The hand appears to sprout from under his chin and the pink collar.",
+            "fingers": [
+              "Index (curled over the wheel rim, only a knuckle bump visible)",
+              "Middle (curled, only a knuckle bump visible)",
+              "Ring (barely suggested by a knuckle line)",
+              "Little (not clearly distinguishable)",
+              "Thumb (not visible at all; it should sit on the viewer's left, wrapped round the rim)"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a smooth mitten-like blob. The fingers are only a few short knuckle lines, so they cannot be counted one by one.",
+              "No thumb is clearly drawn. The only line on the wheel side is ambiguous and does not read as a thumb wrapped around the rim.",
+              "There is no visible wrist or forearm. The hand seems to emerge from under the chin and the pink collar, and there is no cuff like the one on the other hand.",
+              "The hand merges with the face and chin outline. The thick outline of the jaw runs straight into the back of the hand, so it is hard to tell hand from face.",
+              "The grip on the wheel is unclear. The fingers do not visibly wrap around the rim, which sits partly in front of and partly behind the hand."
+            ]
+          },
+          {
+            "who": "bald driver in dark sweater with pink knit collar and cuffs",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the bald driver. His near arm runs from the big dark-sweater shoulder in the foreground, through the elbow, to the pink knit cuff and the hand on the wheel. He faces the viewer's left in profile, so we see his left side. This is his LEFT arm and LEFT hand, with the back of the hand towards us. The thumb should be on the viewer's right, and it is.",
+            "fingers": [
+              "thumb (right side of the hand, on the inner side of the wheel rim, with a visible thumbnail)",
+              "index finger (not clearly separate; merged into the lump at the top)",
+              "middle finger (not clearly separate; merged into the lump at the top)",
+              "ring finger (not visible as a separate finger)",
+              "little finger (not visible as a separate finger)"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is on the correct side for a left hand seen from the back, and the wrist and cuff look fine.",
+              "The four fingers have no clear separation. Together they form one fat rounded lump above the knuckles, like a mitten, with only a couple of crease lines.",
+              "The fingers cannot be counted one by one. Only one finger tip shows over the rim, where the index, middle, ring and little fingers should be.",
+              "The fingers do not wrap convincingly around the wheel rim, so the grip reads as fused or merged fingers.",
+              "The knuckle creases are placed oddly, so the back of the hand looks like a blank slab."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Ode to the M62",
+      "angle": "very low worm's-eye looking up at a motorway footbridge and a performer standing on it",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small hand-held microphone held by the performer",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly broken black contour lines, one cel-shadow tone per surface, brick and concrete hatching, risograph print feel with paper grain. Very low worm's-eye angle looking up from the tarmac at a concrete motorway overbridge over the M62, dramatic perspective. The top 22% and bottom 22% of the picture are plain flat ground colour in deep plum #31102F with no detail at all; the subject owns the middle band. On the bridge stands a lone spoken-word performer seen small from below in profile: a tall woman of about 40 with skin colour #FCD7F8, high topknot, round glasses, dot eye and single-line nose, wearing a boxy cropped twill chore jacket in #796E77 worn open over a flared dark denim midi skirt in #31102F, a loosely tied dark scarf with long tails, moccasin lace-ups over slouchy ribbed socks, a slouchy suede tote, hands with five correct fingers. Concrete bridge in mauve #796E77 with hard shadow shapes and thin horizontal shuttering lines, bands of magenta #F43BEC dusk sky between the bridge and edges, white #FFFFFF lamp posts. The microphone in her hand is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "woman with bun holding yellow microphone, standing on the bridge deck",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.425,
+                0.305,
+                0.485,
+                0.35
+              ],
+              [
+                0.52,
+                0.382,
+                0.556,
+                0.416
+              ]
+            ],
+            "feetBox": [
+              0.46,
+              0.45,
+              0.56,
+              0.52
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "woman with bun holding yellow microphone, standing on the bridge deck",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the woman with the bun. Tracing back from the hand, the forearm comes out of her jacket sleeve and bends up from the elbow. The upper arm goes to her shoulder on the viewer's left side of her body. She faces us, so this is her RIGHT arm. We see the back of the hand and the knuckle side of the fingers. The hand is wrapped around the microphone, which points up and to the right towards her mouth. The thumb is on the viewer's right, towards her body, tucked behind the handle.",
+            "fingers": [
+              "index finger (curled round the mic handle, top knuckle)",
+              "middle finger (curled round the handle)",
+              "ring finger (curled round the handle)",
+              "little finger (curled round the handle, lowest and nearest the mic's tail end)",
+              "thumb (hidden behind the handle and palm, only a small pink mass visible on the right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with bun holding yellow microphone, standing on the bridge deck",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the woman with the bun. Tracing back from the cuff, the arm runs up the viewer's right side of her jacket to her shoulder on that side. She is turned three-quarters toward the viewer's left, so this is her LEFT arm. It hangs down at her side, and we see the back of the hand. The thumb is on the viewer's left, toward the front of her body and away from her torso.",
+            "fingers": [
+              "thumb (short, on the viewer's left, pointing down and forward)",
+              "index",
+              "middle",
+              "ring",
+              "little (smallest, on the viewer's right)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman with bun holding yellow microphone, standing on the bridge deck",
+            "part": "feet",
+            "legs": "The woman faces the viewer. Her RIGHT leg is on the picture-left and her LEFT leg is on the picture-right. The inner side of the picture-left leg faces picture-right, and the inner side of the picture-right leg faces picture-left. Both legs are straight with no odd bends.",
+            "feet": [
+              {
+                "leg": "her right leg (picture-left)",
+                "insideSide": "picture-right (upper side of the sole line, toward the other foot)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "her left leg (picture-right)",
+                "insideSide": "picture-left (toward the other foot; mostly hidden behind the front shoe)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "The Road Well Taken",
+      "angle": "lone object in a big sky: a hilltop view across a moorland valley with the motorway cutting through",
+      "headlineZone": "bottom",
+      "highlightElement": "a small road-sign-shaped lamp on the lone service station at the roadside",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band sky gradient, thin-line hatched grass and dry-stone walls, risograph print feel with paper grain. A wide high-viewpoint view across a Pennine moor at dusk, the M62 a ribbon of dark #31102F and #000000 curving across rolling hills in mauve #796E77 with short hatched grass blades, dry-stone walls, a lone pylon in outline, a few tiny cars with white #FFFFFF headlights. The sky is stepped bands of magenta #F43BEC fading to pale pink #FCD7F8 with small outlined clouds. The bottom 30% of the picture is plain flat ground colour in deep plum #31102F with no detail whatsoever; the subject fills the top and may bleed off it. On a rise beside the road, a tiny lone figure seen from behind, a stocky older man with skin colour #796E77 and a flat cap, long checked wool overcoat closed at the chest, light cropped straight jeans, suede hiking boots, looks down on the road. A small roadside lamp sign is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in flat cap and plaid coat standing on the right, seen from behind/side",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.76,
+              0.62,
+              0.88,
+              0.73
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in flat cap and plaid coat standing on the right, seen from behind/side",
+            "part": "feet",
+            "legs": "The man stands in profile, facing picture-left, with his left side toward the viewer. His LEFT leg is the nearer leg, on the left of the box. His RIGHT leg is the farther leg, on the right of the box. The two legs sit side by side, so the inner side of the left leg faces picture-right and the inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (near, picture-left)",
+                "insideSide": "Both toes point to picture-left, so this is a side view. The inside of the foot faces away from the viewer, toward the other leg.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far, picture-right)",
+                "insideSide": "Both toes point to picture-left, so this is a side view. The inside of the foot faces the viewer, with the arch on the near side and the other leg beside it.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-11",
+  "style": "a",
+  "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Road Well Taken",
+      "angle": "very high looking down, one-point perspective on a motorway at night",
+      "headlineZone": "top",
+      "highlightElement": "a single car's rear tail-light pair glowing as one small lamp on the carriageway",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking straight down a long motorway cutting through the Pennine hills near Huddersfield at night, strong one-point perspective, the M62 sweeping from the bottom of the frame to a distant vanishing point. The top 30% of the picture is plain flat ground colour in deep plum #31102F with no detail at all. Below it the road is dark #000000 and #31102F with thin hatched lane markings in #FCD7F8, a gantry sign without any text crossing the road, stone-walled fields on the hillsides in muted mauve #796E77 with short hatched grass blades, small stepped-band glow of magenta #F43BEC along the horizon. A few small cars drawn in outline in #796E77 and #FCD7F8 travel in both directions, no people visible. Palette only #F43BEC, #FCD7F8, #796E77, #31102F, #000000, #FFFFFF plus tints and shades. The tail-light pair of one lone car is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-3",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "An Hour of Headlights",
+      "angle": "fish-eye interior one-point view from the back seat of a car looking through the windscreen",
+      "headlineZone": "column-left",
+      "highlightElement": "a small dashboard clock-light glowing on the dash",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band glows, thin-line hatching, risograph feel with paper grain. Slight fish-eye one-point interior from the back seat of a car on a night motorway. The left 45% of the picture, top to bottom, is plain flat ground colour in pale pink #FCD7F8 with no detail whatsoever. The subject fills the right side and bleeds off the right edge: the windscreen showing oncoming headlights as stepped bands of white #FFFFFF and magenta #F43BEC glow on a black #000000 and #31102F road, the dashboard and steering wheel in mauve #796E77 and plum, seen from behind the driver: a middle-aged man with a shaved head and heavy brow, skin colour #796E77, drawn in near profile with dot eye and single-line nose, wearing a long dark oversized overcoat in #31102F worn open over a chunky pale #FCD7F8 roll-neck knit, hands with five correct fingers on the wheel, same skin colour on hands and neck. Rain streaks as thin lines on the glass. The dashboard clock-light is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "bald male driver, hand 1: The fingers are hard to read. Only about four digits can be seen, and they look fused or stubby instead of being clearly separate.; The small tip past the rim is detached. It doesn't connect to any knuckle, so it could be read as an extra or misplaced finger.; The curled fingers below the thumb are short, blobby and unclear. They don't show which fingers they are (middle, ring, little), and the little finger is not clearly separate.; The thumb and index finger are badly confused: the nailed digit pointing at the rim reads as a thumb, but a finger tip appears beyond it where the index finger should be.; The hand is a flat, wide wedge, so the knuckles and the join to the wrist look unconvincing.",
+          "bald male driver, hand 2: The thumb is on the wrong side. A right hand seen from the back with the fingers up and over the wheel should have its thumb on the viewer's right, but here it is on the left.; The thumb sits at the left edge with its nail showing, like a separate small finger. That makes the hand read as a back view with a palm-side thumb, so the hand's orientation is inconsistent.; The fingers are fused into one mitten-like mass. Only a few short hatch lines suggest knuckles, so the middle, ring and little fingers cannot be told apart and the count is unclear.; The finger at the top that wraps over the wheel looks oversized and thumb-like, which could read as a second thumb.; The wrist and back of the hand are a smooth wedge with no clear structure, so the anatomy looks wrong.",
+          "bald male driver, feet: No clear pair of shoes is drawn. The feet are rendered as vague grey shapes with a claw-like or hand-like toe outline.; No sole, heel or arch is visible on either foot, so the inside and outside cannot be told apart and the pair cannot be confirmed as matching mirror images.; The lower legs and ankles merge into one another and look anatomically confusing. The foot at the centre appears to be a distorted shape, not a proper shoe on a correctly bent ankle."
+        ],
+        "people": [
+          {
+            "who": "bald male driver",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.63,
+                0.54,
+                0.71,
+                0.63
+              ],
+              [
+                0.78,
+                0.57,
+                0.89,
+                0.66
+              ]
+            ],
+            "feetBox": [
+              0.72,
+              0.72,
+              0.9,
+              0.88
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "bald male driver",
+            "part": "hand 1",
+            "arm": "The bald male driver's LEFT arm (the arm nearest the driver's window). It runs from his left shoulder, down the dark sleeve with the white cuff, to the hand on the top-left of the steering wheel. We see the BACK of the hand, with the wrist at lower left and the fingers pointing right. The thumb should be on the upper side, next to the rim, and it is on the upper side.",
+            "fingers": [
+              "thumb (broad digit with a nail on top of the wheel rim, pointing right)",
+              "small tip poking out past the wheel rim above/behind the thumb (index?)",
+              "stubby curled finger below the thumb, with knuckle lines (middle?)",
+              "small curled fingertip at the bottom (ring or little)"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are hard to read. Only about four digits can be seen, and they look fused or stubby instead of being clearly separate.",
+              "The small tip past the rim is detached. It doesn't connect to any knuckle, so it could be read as an extra or misplaced finger.",
+              "The curled fingers below the thumb are short, blobby and unclear. They don't show which fingers they are (middle, ring, little), and the little finger is not clearly separate.",
+              "The thumb and index finger are badly confused: the nailed digit pointing at the rim reads as a thumb, but a finger tip appears beyond it where the index finger should be.",
+              "The hand is a flat, wide wedge, so the knuckles and the join to the wrist look unconvincing."
+            ]
+          },
+          {
+            "who": "bald male driver",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the bald male driver. Tracing the sleeve back from the cuff, the arm goes down to the elbow and then up to the shoulder nearest us. He faces right, so we see his right side, and this is his RIGHT arm. The hand grips the right side of the steering wheel. We see the back of the hand, and the thumb is drawn on the viewer's LEFT.",
+            "fingers": [
+              "thumb (small, with a nail, on the left edge)",
+              "index (large bent shape over the wheel rim at the top)",
+              "middle (only a few knuckle lines, no separate finger)",
+              "ring (not distinct)",
+              "little (not distinct)"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is on the wrong side. A right hand seen from the back with the fingers up and over the wheel should have its thumb on the viewer's right, but here it is on the left.",
+              "The thumb sits at the left edge with its nail showing, like a separate small finger. That makes the hand read as a back view with a palm-side thumb, so the hand's orientation is inconsistent.",
+              "The fingers are fused into one mitten-like mass. Only a few short hatch lines suggest knuckles, so the middle, ring and little fingers cannot be told apart and the count is unclear.",
+              "The finger at the top that wraps over the wheel looks oversized and thumb-like, which could read as a second thumb.",
+              "The wrist and back of the hand are a smooth wedge with no clear structure, so the anatomy looks wrong."
+            ]
+          },
+          {
+            "who": "bald male driver",
+            "part": "feet",
+            "legs": "The driver faces right and we see his right side. The near leg (dark trousers, large knee at upper left of the crop) is his RIGHT leg. The farther leg (lighter grey, behind and to the right of it) is his LEFT leg. The inner sides face each other along the diagonal between the two lower legs, towards the console and the upper right of the crop.",
+            "feet": [
+              {
+                "leg": "right (near leg)",
+                "insideSide": "unclear; the foot is hidden behind the knee and shin and is not drawn as a shoe",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "left (far leg)",
+                "insideSide": "unclear; a pointed, claw-like toe shape at about the centre of the crop, with no clear sole or heel",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "No clear pair of shoes is drawn. The feet are rendered as vague grey shapes with a claw-like or hand-like toe outline.",
+              "No sole, heel or arch is visible on either foot, so the inside and outside cannot be told apart and the pair cannot be confirmed as matching mirror images.",
+              "The lower legs and ankles merge into one another and look anatomically confusing. The foot at the centre appears to be a distorted shape, not a proper shoe on a correctly bent ankle."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-3",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Ode to the M62",
+      "angle": "very low worm's-eye looking up at a motorway footbridge and a performer standing on it",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a small hand-held microphone held by the performer",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly broken black contour lines, one cel-shadow tone per surface, brick and concrete hatching, risograph print feel with paper grain. Very low worm's-eye angle looking up from the tarmac at a concrete motorway overbridge over the M62, dramatic perspective. The top 22% and bottom 22% of the picture are plain flat ground colour in deep plum #31102F with no detail at all; the subject owns the middle band. On the bridge stands a lone spoken-word performer seen small from below in profile: a tall woman of about 40 with skin colour #FCD7F8, high topknot, round glasses, dot eye and single-line nose, wearing a boxy cropped twill chore jacket in #796E77 worn open over a flared dark denim midi skirt in #31102F, a loosely tied dark scarf with long tails, moccasin lace-ups over slouchy ribbed socks, a slouchy suede tote, hands with five correct fingers. Concrete bridge in mauve #796E77 with hard shadow shapes and thin horizontal shuttering lines, bands of magenta #F43BEC dusk sky between the bridge and edges, white #FFFFFF lamp posts. The microphone in her hand is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "small figure with microphone standing on the overpass edge",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.505,
+                0.333,
+                0.55,
+                0.357
+              ],
+              [
+                0.555,
+                0.352,
+                0.59,
+                0.382
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "small figure with microphone standing on the overpass edge",
+            "part": "hand 1",
+            "arm": "The small figure's RIGHT arm (viewer's left of the body). The sleeve runs from the shoulder down and the forearm bends up to hold the microphone. We see the back of the hand and the curled fingers, with the thumb on the viewer's right, tucked behind or under the mic.",
+            "fingers": [
+              "index finger (curled round the mic, top lump)",
+              "middle finger (curled round the mic)",
+              "ring finger (curled round the mic, small ring-like mark on it)",
+              "little finger (lower, at the edge of the grip)",
+              "thumb (hidden behind the mic handle and palm)"
+            ],
+            "pass": true,
+            "problems": [
+              "The image is small and soft, so the finger divisions are only roughly drawn.",
+              "The thumb is not clearly visible, but a hidden thumb is allowed.",
+              "No extra fingers, no second thumb, and the wrist and sleeve join looks natural."
+            ]
+          },
+          {
+            "who": "small figure with microphone standing on the overpass edge",
+            "part": "hand 2",
+            "arm": "In the whole picture the boxed hand belongs to the small figure with the microphone. She faces us and holds the mic in her hand on the viewer's left, which is her right. The boxed hand is on the viewer's right, so it is her LEFT arm. The arm runs from the left shoulder down the sleeve to a cuff, and the hand comes out of that cuff. In the close-up we see the back of the left hand, with the fingers curled to the viewer's left around a vertical strap or rail. The thumb is tucked out of sight, so the thumb side can't be read directly. For a left hand seen from the back, the thumb would be on the viewer's right, toward the wrist and cuff.",
+            "fingers": [
+              "index finger (top, curled)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (bottom, curled)",
+              "thumb (hidden behind the fist or the strap)"
+            ],
+            "pass": true,
+            "problems": [
+              "Minor: the fingers are small and stylised, and the thumb is not clearly visible.",
+              "Minor: the wrist and cuff join is slightly ambiguous, but it does not look broken.",
+              "There are four finger shapes at most, no extra digits and no second thumb, so no hard fault."
+            ]
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-3",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "The Road Well Taken",
+      "angle": "lone object in a big sky: a hilltop view across a moorland valley with the motorway cutting through",
+      "headlineZone": "bottom",
+      "highlightElement": "a small road-sign-shaped lamp on the lone service station at the roadside",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band sky gradient, thin-line hatched grass and dry-stone walls, risograph print feel with paper grain. A wide high-viewpoint view across a Pennine moor at dusk, the M62 a ribbon of dark #31102F and #000000 curving across rolling hills in mauve #796E77 with short hatched grass blades, dry-stone walls, a lone pylon in outline, a few tiny cars with white #FFFFFF headlights. The sky is stepped bands of magenta #F43BEC fading to pale pink #FCD7F8 with small outlined clouds. The bottom 30% of the picture is plain flat ground colour in deep plum #31102F with no detail whatsoever; the subject fills the top and may bleed off it. On a rise beside the road, a tiny lone figure seen from behind, a stocky older man with skin colour #796E77 and a flat cap, long checked wool overcoat closed at the chest, light cropped straight jeans, suede hiking boots, looks down on the road. A small roadside lamp sign is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "man in plaid coat and flat cap, seen from behind, standing on hillside, feet: The two boots are not mirror images. Both are drawn the same way, with the toe pointing to the picture-right and the sole curve in the same place.; The boot on the picture-left (the person's left leg) has the shape of a right boot. Its inside is on the picture-left, away from the other leg, and its fuller outer curve points toward the other foot.; swap: draw the left shoe on the left leg"
+        ],
+        "people": [
+          {
+            "who": "man in plaid coat and flat cap, seen from behind, standing on hillside",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.29,
+              0.49,
+              0.4,
+              0.57
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "man in plaid coat and flat cap, seen from behind, standing on hillside",
+            "part": "feet",
+            "legs": "Seen from behind: the person's left leg is on the picture-left and its inner side faces picture-right. The person's right leg is on the picture-right and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "left",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two boots are not mirror images. Both are drawn the same way, with the toe pointing to the picture-right and the sole curve in the same place.",
+              "The boot on the picture-left (the person's left leg) has the shape of a right boot. Its inside is on the picture-left, away from the other leg, and its fuller outer curve points toward the other foot.",
+              "swap: draw the left shoe on the left leg"
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-3",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

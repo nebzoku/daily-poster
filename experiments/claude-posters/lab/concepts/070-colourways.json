@@ -52,7 +52,8 @@
    "headTop": true,
    "fill": "#D7D5D6",
    "onFill": "#31102F",
-   "busyAt": 0.08
+   "busyAt": 0.08,
+   "fillAlways": true
   },
   "c": {
    "finish": "screen",

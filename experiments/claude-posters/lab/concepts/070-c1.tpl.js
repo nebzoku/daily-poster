@@ -80,7 +80,8 @@ window.POSTER = async () => {
   }));
   const busy = Math.max(...lineBoxes.map((b) => busyBehind(out, b)));
   window.__busy = busy;
-  const useFill = busy > (C.busyAt ?? 0.2), fill = canvas(); fill.g.fillStyle = '#fff';
+  const useFill = C.fillAlways || busy > (C.busyAt ?? 0.2),   // C.fillAlways (Ben, 11 Dec, 1B: a box behind it like 1A)
+    fill = canvas(); fill.g.fillStyle = '#fff';
   if (useFill) lineBoxes.forEach((b) => fill.g.fillRect(Math.round(b.x - 2), Math.round(b.y - 2), Math.round(b.w + 4), Math.round(b.h + 3)));
   // laid on after printAll (in pr below), so the screen process can't ghost the small type; the reel sees the type
   // first, then its strips (Round 47: the fix after the problem)

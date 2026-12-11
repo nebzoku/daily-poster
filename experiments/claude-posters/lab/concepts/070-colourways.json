@@ -96,7 +96,7 @@
    "td": 0,
    "tp": 0.96,
    "hl": "#F1CF43",
-   "subline": "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
+   "subline": "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
    "bg": "#FEF0FC",
    "vivid": "#F43BEC",
    "dark": "#31102F",
@@ -107,7 +107,8 @@
    "mix": 0.3,
    "qd": 0.3,
    "qp": 0.85,
-   "micLayout": "full"
+   "micLayout": "full",
+   "smallMid": true
   },
   "b": {
    "finish": "letterpress",
@@ -121,7 +122,7 @@
    "td": 0,
    "tp": 0.96,
    "hl": "#F1CF43",
-   "subline": "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
+   "subline": "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
    "bg": "#31102F",
    "vivid": "#F43BEC",
    "dark": "#31102F",
@@ -132,7 +133,8 @@
    "mix": 0.3,
    "qd": 0.3,
    "qp": 0.85,
-   "micLayout": "full"
+   "micLayout": "full",
+   "smallMid": true
   },
   "c": {
    "finish": "letterpress",

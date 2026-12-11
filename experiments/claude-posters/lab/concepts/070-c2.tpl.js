@@ -88,10 +88,17 @@ window.POSTER = async () => {
   const probe = block(canvas().g, furn, M, 0, t), bh = probe.h, mid = (gapTop + gapBot) / 2;
   const span = (y) => { let a = W, b = 0; for (let yy = y - 8; yy <= y + bh + 8; yy += 4) { const [p, q] = silW(yy); a = Math.min(a, p); b = Math.max(b, q); } return [a, b]; };
   let y0 = Math.round(mid - bh / 2);
-  if (LAYM === 'full') { let best = null; for (let d = 0; d < 500; d += 8) for (const yy of [y0 - d, y0 + d]) { if (best !== null) break; const [a, b] = span(yy); if (a - M - 32 >= 300 && W - M - b - 32 >= 300 && yy > gapTop + 32 && yy + bh < gapBot - 32) best = yy; } if (best !== null) y0 = best; }
+  if (LAYM === 'full' && !C.smallMid) { let best = null; for (let d = 0; d < 500; d += 8) for (const yy of [y0 - d, y0 + d]) { if (best !== null) break; const [a, b] = span(yy); if (a - M - 32 >= 300 && W - M - b - 32 >= 300 && yy > gapTop + 32 && yy + bh < gapBot - 32) best = yy; } if (best !== null) y0 = best; }
   const [ea, eb] = span(y0);
   const room = Math.min(ea - M - 32, W - M - eb - 32);   // 32 px clear of the microphone, so the subline holds four lines like the furniture
-  const sub = balance(C.subline, { ...t, minW: Math.min(160, room), maxW: room, lines: [4, 4], strict: true });
+  let sub = balance(C.subline, { ...t, minW: Math.min(160, room), maxW: room, lines: [4, 4], strict: true });
+  // C.smallMid (Ben, 11 Dec, marked on 2A: the furniture and subline at the middle of the space between the headlines,
+  // beside the capsule): there the room is narrower, so if the subline needs five lines the furniture gets a fifth too
+  // (C.furnExtra), the blocks still matching, and both are centred on that middle line
+  if (C.smallMid) {
+    if (sub.lines.length > 4) { sub = balance(C.subline, { ...t, minW: Math.min(160, room), maxW: room, lines: [5, 5], strict: true }); if (C.furnExtra) furn.push(C.furnExtra); }
+    const h5 = block(canvas().g, furn, M, 0, t).h; y0 = Math.round(mid - h5 / 2);
+  }
   const smc = canvas();
   const fb = block(smc.g, furn, M, y0, t);
   const sbk = block(smc.g, sub.lines, W - M, y0, { ...t, align: 'right' });

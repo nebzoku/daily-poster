@@ -1,19 +1,19 @@
 // No. 070 · Concept 2 · "ODE TO THE / M62" · CLASSIC (illustrated day without scamps).
-// Composition: An off-white sheet like plain stock. A tall old stage microphone stands dead centre, the full height of
-//   the middle of the sheet, a solid silhouette in the vivid with a night drive printed inside its head: only the
-//   light of it, one long tail-light curve in the pale sweeping across the grille. The microphone's round
-//   foot stands on a giant M62 set edge to edge on the bottom margin, like a mic stand on a stage, standing on
-//   the tops of the letters, hiding none of them. ODE TO THE sits small and centred on the top margin. The furniture and the subline sit
-//   either side of the microphone with their middles on the sheet's centre line. One headlight on the curve is the
-//   highlight. Most of the sheet is open paper.
+// Composition (second version, Ben 11 Dec: the road boxed in the capsule looked clumsy and forced; ODE TO THE too weak):
+//   An off-white sheet like plain stock. ODE TO THE runs edge to edge on the top margin; a giant M62 runs edge to edge
+//   on the bottom margin. Between them a tall old stage microphone stands centred on the tops of M62 like a mic on a
+//   stage, printed in three inks: its own grille ribs and shading mixed with a night photo of light trails, so the
+//   white streaks of traffic run through the grille, the stem and the base as part of its metal, and you look twice
+//   to see the road in it. One yellow headlight on a streak. The furniture and the subline sit either side of the
+//   microphone with their middles on the sheet's centre line.
 // Story in one line: a spoken-word ode to a motorway is the first performance to win the Turner Prize.
 // Everyday thing: a microphone on a stand (spoken word, a reading, an open mic) and a road number everyone in the north
 //   knows from the signs.
 // Visual idea (microphone + night drive = a performance made of a motorway): the voice and the road in one object.
-// Image: the brief's 3D vintage microphone (object-3) for the silhouette, filled with design-05 (a single light trail
-//   curving through dark trees at night): the drive inside the voice.
-// Headline arrangement: one word giant, the rest small (M62 edge to edge on the bottom margin, ODE TO THE centred on the
-//   top margin), centred because the microphone is centred (Round 59). The microphone stands on the type, in front of it.
+// Image: the brief's 3D vintage microphone (object-3), its render's luminance mixed with design-03 (horizontal light
+//   trails on a motorway at night, C.photo): the trails line up with the grille's ribs, the drive inside the voice.
+// Headline arrangement: top and bottom, both lines edge to edge at two sizes (ODE TO THE on the top margin, M62 giant
+//   on the bottom margin), centred because the microphone is centred (Round 59). The microphone stands on the type, in front of it.
 // Type: Terminal Grotesque caps; Martian Mono small type.
 // Finish and paper: letterpress on uncoated: a printed programme for a reading, pressed into soft stock.
 // Mood check: quiet, intimate, a little reverent, with the paper keeping it light (Round 42 paper ground).
@@ -23,14 +23,15 @@ window.POSTER = async () => {
   const D = 'Terminal Grotesque', T = 'Martian Mono';
   await fonts([`400 100px "${D}"`, `400 16px "${T}"`]);
   const mic = trim(await media('media/2026-12-11/object-3.png'));
-  const pic = await media('media/2026-12-11/design-05-2160.jpg');
+  const pic = await media(`media/2026-12-11/${C.photo || 'design-05'}-2160.jpg`);
   const out = canvas(), g = out.g;
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
   snap('bg', out);
 
   // the type first, to know where the microphone stands
   const big = inkSafe(['M62'], { font: D, weight: 400, size: 560, gap: C.gapBig ?? 16, minGap: 8, word: 0.25 }, W - 2 * M, { finish: C.finish, preset: 'letterpress', wear: 0.1, spread: 0.18 });
-  const sm1 = inkSafe(['ODE TO THE'], { font: D, weight: 400, size: 136, gap: 12, minGap: 6, word: 0.25 }, C.smallW ?? COL * 4, { finish: C.finish, preset: 'letterpress', wear: 0.1, spread: 0.18 });
+  // ODE TO THE full width on the top margin (Ben, 11 Dec: it felt weak beside the huge M62)
+  const sm1 = inkSafe(['ODE TO THE'], { font: D, weight: 400, size: 240, gap: 12, minGap: 6, word: 0.25 }, W - 2 * M, { finish: C.finish, preset: 'letterpress', wear: 0.1, spread: 0.18 });
   const head = canvas();
   const Rb = pinInterlock(head, big.lines, ['C'], 0, 10);
   const Rs = pinInterlock(head, sm1.lines, ['C'], 1, 10);
@@ -44,28 +45,30 @@ window.POSTER = async () => {
   const micC = canvas(); micC.g.drawImage(mic, mx, top, mw, mh);
   const sil = alphaThr(micC, 0.5);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, micC); snap('place-mic', p); }
-  // the capsule: from the top down to the row where the silhouette narrows to the stem
-  const capBot = (() => {
-    const d = sil.g.getImageData(0, 0, W * K, H * K).data, wAt = (y) => { let n = 0; for (let x = Math.round(mx * K); x < (mx + mw) * K; x++) if (d[(Math.round(y * K) * W * K + x) * 4 + 3] > 128) n++; return n / K; };
-    let y = top + mh * 0.2; while (y < bot && wAt(y) > mw * 0.6) y += 2; return y;
-  })();
-  const capM = inter(sil, rectMask({ x: 0, y: top, w: W, h: capBot - top }));
-  // the night drive inside the capsule: the dark of the night left in the vivid (C.td 0), only the light trail printed,
-  // in the pale, sweeping through the head like a voice
-  const box = { x: mx, y: top, w: mw, h: capBot - top };
+  // Ben, 11 Dec: the road boxed in the capsule looked clumsy and forced. Now the night drive is worked INTO the
+  // microphone's own surface: the 3D render's metal (grille ribs, shading) and the road photo are mixed by luminance
+  // (C.mix of the microphone, the rest the road) over the whole silhouette, then cut into three inks, so the light trail
+  // and the grille read as one textured object and you have to look twice to find the road in it
+  const box = { x: mx, y: top, w: mw, h: mh };
   const src = boxed(pic, box, { crop: C.crop });
-  const dark = inter(lumMask(src, 1 - C.td, { invert: true, blur: 0.8 }), capM);   // invert compares 1 - lum
-  const pale = inter(lumMask(src, C.tp, { blur: 0.6 }), capM);
+  const WK = W * K, HK = H * K;
+  const md = micC.g.getImageData(0, 0, WK, HK).data, pd = levels(src, 0.01, 0.99).g.getImageData(0, 0, WK, HK).data, sd = sil.g.getImageData(0, 0, WK, HK).data;
+  const Lm = new Float32Array(WK * HK).fill(-1), vals = [];
+  const lum = (d, q) => (0.2126 * d[q] + 0.7152 * d[q + 1] + 0.0722 * d[q + 2]) / 255;
+  for (let i = 0; i < WK * HK; i++) { const q = i * 4; if (sd[q + 3] < 128) continue; const v = C.mix * lum(md, q) + (1 - C.mix) * lum(pd, q); Lm[i] = v; if (!(i % 7)) vals.push(v); }
+  vals.sort((x, y) => x - y);
+  const tD = vals[Math.floor(vals.length * C.qd)], tP = vals[Math.floor(vals.length * C.qp)];
+  const mk = (f) => { const c = canvas(), id = c.g.createImageData(WK, HK), d = id.data; for (let i = 0; i < WK * HK; i++) if (Lm[i] >= 0 && f(Lm[i])) { d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = 255; d[i * 4 + 3] = 255; } c.g.putImageData(id, 0, 0); return c; };
+  const dark = mk((v) => v < tD), pale = mk((v) => v > tP);
   draw(g, tint(sil, C.vivid));
   snap('shape-mic', out);
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, inter(src, capM)); snap('place-drive', p); }
-  if (C.td > 0) draw(g, tint(dark, C.dark));
-  draw(g, tint(pale, C.pale));
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, inter(src, sil)); snap('place-drive', p); }
+  draw(g, tint(dark, C.dark)); draw(g, tint(pale, C.pale));
   snap('step-thr-1', out);
-  // the one headlight: the brightest spot of the trail, a small square of the highlight
+  // the one headlight: the brightest spot of the road photo inside the microphone, a small square of the highlight
   {
-    const sb = blurred(inter(src, capM), 6), d = sb.g.getImageData(0, 0, W * K, H * K).data; let best = -1, bx = 0, by = 0;
-    for (let y = Math.round(top * K); y < capBot * K; y += 2) for (let x = Math.round(mx * K); x < (mx + mw) * K; x += 2) { const q = (y * W * K + x) * 4; if (d[q + 3] < 250) continue; const l = d[q] + d[q + 1] + d[q + 2]; if (l > best) { best = l; bx = x / K; by = y / K; } }
+    const sb = blurred(inter(src, sil), 6), d = sb.g.getImageData(0, 0, WK, HK).data; let best = -1, bx = 0, by = 0;
+    for (let y = Math.round(top * K); y < bot * K; y += 2) for (let x = Math.round(mx * K); x < (mx + mw) * K; x += 2) { const q = (y * WK + x) * 4; if (d[q + 3] < 250) continue; const l = d[q] + d[q + 1] + d[q + 2]; if (l > best) { best = l; bx = x / K; by = y / K; } }
     const s = 16; g.fillStyle = C.hl; g.fillRect(Math.round(bx - s / 2), Math.round(by - s / 2), s, s);
     window.__hl = { bx, by };
   }

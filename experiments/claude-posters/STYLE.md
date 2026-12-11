@@ -29,6 +29,26 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 74 (11 Dec 2026): full bleed, the image worked into the object, no weak half-headline, small type that breathes
+Ben on No. 070's first set ("I don't really like any of today's posters"):
+- **Full bleed beats a band** (070 1, An Hour of Headlights: "better with the visuals full bled rather than contained to a
+  rectangle in the middle"). When the photo is the poster's picture, run it edge to edge and put the type where the
+  picture is darkest or calmest (070 1: the motorway cropped so the dark moor holds the headline on the top margin and the
+  small type on the bottom margin), rather than holding it in a strip with flat colour above and below.
+- **Work the image INTO an object, never box it inside part of it** (070 2, Ode to the M62: the road photo held in the
+  microphone's capsule "looks clumsy and forced"). Mask the photo through the whole object and mix it with the object's
+  own surface (the 3D render's luminance and the photo's, `C.mix`, cut into the inks together), so it reads as ONE
+  textured thing and the reader has to work a little to find the second image in it. Pick a photo whose lines echo the
+  object (horizontal light trails along the grille's ribs).
+- **A two-size headline: the smaller part is never weak** (same poster: "ode to the at the top feels kind of weak compared
+  to the huge M62"). In the one-word-giant arrangement, the rest of the headline still runs edge to edge on its own line.
+- **Small type must breathe; no junior strips** (070 3, the list rows: "the leading is too tight and the space above and
+  below them is huge which just makes the whole design look a bit junior"). Never set small type at 0.9 leading inside a
+  band many times its height: either the fill is tight to the type (Round 68), or the small type sits on clear ground.
+  Multi-line small type on strips gets about 1.15 leading so each line has its own strip with a hair between.
+- Toolkit: `printHead` falls back to the finish's own ink when it is given NaN (inkSafe gives no ink for copy, crisp and
+  bleed), which had printed 070 3's headline invisible.
+
 ### Round 73 (10 Dec 2026): credit and tag the designers of Google faces too, and Google Fonts
 - **Every Type line names who drew each face, Google faces included** (Ben, 10 Dec: a designer we tagged reshared a
   poster, so tagging helps engagement). The credits come from Google Fonts' own metadata

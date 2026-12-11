@@ -1,19 +1,21 @@
 // No. 070 · Concept 1 · "AN HOUR OF / HEADLIGHTS" · CLASSIC (the illustration machine failed this morning, so the
 //   illustrated day falls back to classic, as the rotation says).
-// Composition: A band of the M62 at dusk fills the middle of the sheet from the row-1 line to the row-6 line, edge to
-//   edge: the motorway curving up across the dark moor towards Saddleworth, printed in three inks (the moor in the
-//   ground colour, the sky in the mid, the tail lights in the vivid and the pale). From the column-5 line rightwards the
-//   picture is slit-scanned: every row repeats its pixel at that line, so the light trails run on as dead-straight
-//   streaks off the right edge, the drive drawn out mile after mile. One streak, a single headlight, is the highlight.
-//   Above the band a strip of plain dark sky holds the furniture and two sublines on the top margin, ranged left. Below it, AN HOUR
-//   OF / HEADLIGHTS sits as a tight block on the bottom margin in Terminal Grotesque caps, HEADLIGHTS edge to edge.
+// Composition (second version, Ben 11 Dec: "better with the visuals full bled rather than contained to a rectangle"):
+//   The M62 at night fills the whole sheet, edge to edge: the dark moor at the top and foot, the motorway sweeping
+//   up across the middle, printed in three inks (the moor in the ground colour, the verge and glow in the mid, the
+//   tail lights in the vivid and the pale). From the column-5 line rightwards the picture is slit-scanned: every row
+//   repeats its pixel at that line, so the light trails run on as dead-straight streaks off the right edge, the drive
+//   drawn out mile after mile. One streak, a single headlight, is the highlight. AN HOUR OF / HEADLIGHTS sits as a
+//   tight block on the top margin over the dark moor in Terminal Grotesque caps, AN HOUR OF edge to edge; the
+//   furniture and two sublines run along the bottom margin, ranged left on column lines (a tight pale strip per line
+//   if the ground under them is busy, Round 68).
 // Story in one line: a spoken-word piece built on one night drive along the M62 has won the Turner Prize.
 // Everyday thing: tail lights strung along a motorway at night, seen from a bridge or a hillside.
 // Visual idea (motorway photo + slit-scan = an hour compressed into a picture): the long exposure already turns minutes
 //   into lines; the slit-scan takes it further, one moment of the road stretched into an hour of light.
 // Image: design-01 (David Smart, long exposure of a motorway over the moors at night): it is the M62's own landscape,
 //   the Pennine moor and the curve of lights, recognisable at a glance.
-// Headline arrangement: one block on the bottom margin, ranged left, the image band above it (not used yesterday).
+// Headline arrangement: one block on the top margin, ranged left, over the full-bleed picture (C.headTop).
 // Type: Terminal Grotesque, all caps (the day's sans in caps); Martian Mono small type.
 // Finish and paper: screen on rough: a screenprinted gig poster on a rough sheet, ink sitting flat and dense.
 // Inspiration digest 2026-w50: none on this concept (c3 borrows "list rows that slice the image").
@@ -28,8 +30,9 @@ window.POSTER = async () => {
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
   snap('bg', out);
 
-  // the band: full bleed across, from the row-1 line to the row-6 line
-  const band = { x: 0, y: M + ROW, w: W, h: ROW * 5 };
+  // the picture: full bleed (Ben, 11 Dec: better full bled than held in a band); C.band [y0, y1] in rows keeps the old
+  // band for comparison
+  const band = C.band ? { x: 0, y: M + ROW * C.band[0], w: W, h: ROW * (C.band[1] - C.band[0]) } : { x: 0, y: 0, w: W, h: H };
   const src = boxed(pic, band, { crop: C.crop, fy: 0.5 });
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, src); snap('place-motorway', p); }
   // slit-scan from the column-5 line (C.slit) to the right edge: every row repeats the pixel on that line
@@ -58,26 +61,43 @@ window.POSTER = async () => {
   // small type on the top margin, all ranged left, the same four lines (Round 43: the second subline says what the
   // first leaves out, the prize): furniture on the left margin, subline 1 from the column-3 line, subline 2 from the
   // column-6 line
-  const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
+  const t = { font: T, size: 16, weight: 400, lead: 1.2, color: C.text };   // 1.2: each line its own strip, a hair between (Round 74)
   const furn = ['(Daily Poster)', '(No. 070)', '(Friday 11 December)', '(BBC News)'];
   const sub = balance(C.subline, { ...t, minW: COL * 2, maxW: COL * 3 - 32, lines: [4, 4], strict: true });
   const sub2 = balance(C.subline2, { ...t, minW: COL * 1.4, maxW: COL * 2 - 16, lines: [4, 4], strict: true });
   const sm = canvas();
-  const fb = block(sm.g, furn, M, M, t);
-  const sb = block(sm.g, sub.lines, M + COL * 3, M, t);
-  const sb2 = block(sm.g, sub2.lines, M + COL * 6, M, t);
-  draw(g, tint(sm, C.text));
-  snap('text-small', out);
+  // C.headTop: the headline on the top margin over the dark moor, the small type on the bottom margin (its last
+  // baseline group's ink on the margin); otherwise the small type on the top margin
+  const sy = C.headTop ? Math.round(H - M - block(canvas().g, furn, M, 0, t).h) : M;
+  const fb = block(sm.g, furn, M, sy, t);
+  const sb = block(sm.g, sub.lines, M + COL * 3, sy, t);
+  const sb2 = block(sm.g, sub2.lines, M + COL * 6, sy, t);
+  // Round 68: small type over a busy ground gets a TIGHT fill per line (just above the ink top to just under the
+  // baseline, 0.1 em out at the sides) in a quiet pale tint, the type on it in the dark; on a quiet ground, none
+  const lineBoxes = [];
+  [[furn, M], [sub.lines, M + COL * 3], [sub2.lines, M + COL * 6]].forEach(([ls, x]) => ls.forEach((l, i) => {
+    const c = canvas(); block(c.g, [l], x, sy + i * 16 * 1.2, t); const b = inkBox(c); if (b.w) lineBoxes.push(b);
+  }));
+  const busy = Math.max(...lineBoxes.map((b) => busyBehind(out, b)));
+  window.__busy = busy;
+  const useFill = busy > (C.busyAt ?? 0.2), fill = canvas(); fill.g.fillStyle = '#fff';
+  if (useFill) lineBoxes.forEach((b) => fill.g.fillRect(Math.round(b.x - 2), Math.round(b.y - 2), Math.round(b.w + 4), Math.round(b.h + 3)));
+  // laid on after printAll (in pr below), so the screen process can't ghost the small type; the reel sees the type
+  // first, then its strips (Round 47: the fix after the problem)
+  const smallOn = (gg) => { if (useFill) { draw(gg, tint(fill, C.fill)); draw(gg, tint(sm, C.onFill)); } else draw(gg, tint(sm, C.text)); };
+  { const p = canvas(); draw(p.g, out); draw(p.g, tint(sm, C.text)); snap('text-small', p); }
+  if (useFill) { const p = canvas(); draw(p.g, out); smallOn(p.g); snap('step-shadow-1', p); }
 
   // the headline: a tight block on the bottom margin, HEADLIGHTS edge to edge
   const HS = inkSafe(['AN HOUR OF', 'HEADLIGHTS'], { font: D, weight: 400, size: 240, gap: C.gap ?? 12, minGap: 6, word: 0.25 }, W - 2 * M, { finish: C.finish, preset: 'screen', wear: 0.1, spread: 0.18 });
   HS.lines.forEach((l) => console.log(l.text, Math.round(l.box.w), HS.size));
   const head = canvas();
-  const R = pinInterlock(head, HS.lines, ['L', 'L'], 0, 10);
+  const R = pinInterlock(head, HS.lines, ['L', 'L'], C.headTop ? 2 : 0, 10);
   window.__info = { size: HS.size, R, fb, sb, sb2, sub: sub.lines, sub2: sub2.lines, bandBottom: band.y + band.h };
   snapLines(tint(head, C.type), R);
   const pr = (gg, k) => {
     printAll(gg, C, { seed: 7012, wear: 0.16 * k, spread: Math.min(0.85, 0.3 * k) });
+    smallOn(gg);
     printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 7013, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
   };
   inkTrials(out, pr);

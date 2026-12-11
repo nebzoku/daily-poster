@@ -4,10 +4,10 @@
    "finish": "screen",
    "stock": "rough",
    "crop": [
-    0.1,
-    0.3,
-    0.56,
-    0.7
+    0.2,
+    0.34,
+    0.32,
+    0.66
    ],
    "slit": 5,
    "p1": 0.62,
@@ -21,16 +21,20 @@
    "vivid": "#F43BEC",
    "pale": "#FCD7F8",
    "type": "#FCD7F8",
-   "text": "#FCD7F8"
+   "text": "#FCD7F8",
+   "headTop": true,
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
+   "busyAt": 0.08
   },
   "b": {
    "finish": "screen",
    "stock": "rough",
    "crop": [
-    0.1,
-    0.3,
-    0.56,
-    0.7
+    0.2,
+    0.34,
+    0.32,
+    0.66
    ],
    "slit": 5,
    "p1": 0.62,
@@ -44,16 +48,20 @@
    "vivid": "#31102F",
    "pale": "#FCD7F8",
    "type": "#31102F",
-   "text": "#31102F"
+   "text": "#31102F",
+   "headTop": true,
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
+   "busyAt": 0.08
   },
   "c": {
    "finish": "screen",
    "stock": "rough",
    "crop": [
-    0.1,
-    0.3,
-    0.56,
-    0.7
+    0.2,
+    0.34,
+    0.32,
+    0.66
    ],
    "slit": 5,
    "p1": 0.62,
@@ -67,7 +75,11 @@
    "vivid": "#F43BEC",
    "pale": "#31102F",
    "type": "#31102F",
-   "text": "#31102F"
+   "text": "#31102F",
+   "headTop": true,
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
+   "busyAt": 0.08
   }
  },
  "c2": {
@@ -76,9 +88,9 @@
    "stock": "uncoated",
    "crop": [
     0.3,
-    0.5,
-    0.45,
-    0.48
+    0.38,
+    0.4,
+    0.3
    ],
    "td": 0,
    "tp": 0.96,
@@ -89,16 +101,20 @@
    "dark": "#31102F",
    "pale": "#FFFFFF",
    "type": "#31102F",
-   "text": "#31102F"
+   "text": "#31102F",
+   "photo": "design-03",
+   "mix": 0.3,
+   "qd": 0.3,
+   "qp": 0.85
   },
   "b": {
    "finish": "letterpress",
    "stock": "uncoated",
    "crop": [
     0.3,
-    0.5,
-    0.45,
-    0.48
+    0.38,
+    0.4,
+    0.3
    ],
    "td": 0,
    "tp": 0.96,
@@ -109,16 +125,20 @@
    "dark": "#31102F",
    "pale": "#FFFFFF",
    "type": "#FCD7F8",
-   "text": "#FCD7F8"
+   "text": "#FCD7F8",
+   "photo": "design-03",
+   "mix": 0.3,
+   "qd": 0.3,
+   "qp": 0.85
   },
   "c": {
    "finish": "letterpress",
    "stock": "uncoated",
    "crop": [
     0.3,
-    0.5,
-    0.45,
-    0.48
+    0.38,
+    0.4,
+    0.3
    ],
    "td": 0,
    "tp": 0.96,
@@ -126,10 +146,14 @@
    "subline": "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
    "bg": "#F43BEC",
    "vivid": "#31102F",
-   "dark": "#31102F",
+   "dark": "#796E77",
    "pale": "#FCD7F8",
    "type": "#FCD7F8",
-   "text": "#FCD7F8"
+   "text": "#FCD7F8",
+   "photo": "design-03",
+   "mix": 0.3,
+   "qd": 0.3,
+   "qp": 0.85
   }
  },
  "c3": {
@@ -137,15 +161,17 @@
    "finish": "copy",
    "stock": "smooth",
    "crop": [
-    0.25,
+    0.28,
     0.18,
-    0.55,
+    0.31,
     0.61
    ],
-   "p": 0.5,
+   "lo": 0.2,
+   "hi": 0.75,
+   "busyAt": 0.1,
    "hlAt": [
-    0.11,
-    0.44
+    0.545,
+    0.575
    ],
    "hl": "#F1CF43",
    "sublines": [
@@ -153,25 +179,28 @@
     "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
     "Memory, landscape and the post-industrial north unfold in verse and video, mile after mile of motorway."
    ],
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
    "bg": "#31102F",
    "ink": "#F43BEC",
-   "strip": "#FCD7F8",
-   "text": "#31102F",
+   "text": "#FCD7F8",
    "type": "#FCD7F8"
   },
   "b": {
    "finish": "copy",
    "stock": "smooth",
    "crop": [
-    0.25,
+    0.28,
     0.18,
-    0.55,
+    0.31,
     0.61
    ],
-   "p": 0.5,
+   "lo": 0.2,
+   "hi": 0.75,
+   "busyAt": 0.1,
    "hlAt": [
-    0.11,
-    0.44
+    0.545,
+    0.575
    ],
    "hl": "#F1CF43",
    "sublines": [
@@ -179,25 +208,28 @@
     "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
     "Memory, landscape and the post-industrial north unfold in verse and video, mile after mile of motorway."
    ],
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
    "bg": "#F43BEC",
    "ink": "#31102F",
-   "strip": "#FCD7F8",
-   "text": "#31102F",
-   "type": "#31102F"
+   "text": "#FCD7F8",
+   "type": "#FCD7F8"
   },
   "c": {
    "finish": "copy",
    "stock": "smooth",
    "crop": [
-    0.25,
+    0.28,
     0.18,
-    0.55,
+    0.31,
     0.61
    ],
-   "p": 0.5,
+   "lo": 0.2,
+   "hi": 0.75,
+   "busyAt": 0.1,
    "hlAt": [
-    0.11,
-    0.44
+    0.545,
+    0.575
    ],
    "hl": "#F1CF43",
    "sublines": [
@@ -205,9 +237,10 @@
     "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
     "Memory, landscape and the post-industrial north unfold in verse and video, mile after mile of motorway."
    ],
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
    "bg": "#FEF0FC",
-   "ink": "#796E77",
-   "strip": "#F43BEC",
+   "ink": "#F43BEC",
    "text": "#31102F",
    "type": "#31102F"
   }

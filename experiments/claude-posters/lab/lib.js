@@ -782,7 +782,10 @@ function printHead(g, mask, colour, style = 'letterpress', o = {}) {
   }
   const M2 = { bleed: ['riso', 0.6, 0.85], copy: ['copy', 0.45, 0.4], crisp: ['clean', 0.1, 0.15] };
   const [preset, wear, spread] = M2[style] || [style.replace('machine-', ''), 0.45, 0.4];
-  draw(g, tint(IM.print(mask, preset, { wear: o.wear ?? wear, spread: o.spread ?? spread, seed }), colour));
+  // inkSafe returns no usable ink for these finishes (NaN wear/spread), which printed nothing at all (070 c3, 11 Dec):
+  // fall back to the finish's own ink unless a real number is given
+  const ow = Number.isFinite(o.wear) ? o.wear : wear, os = Number.isFinite(o.spread) ? o.spread : spread;
+  draw(g, tint(IM.print(mask, preset, { wear: ow, spread: os, seed }), colour));
 }
 // stock(g, kind): the paper the poster is printed on, drawn last over everything.
 //   'smooth' | 'uncoated' | 'rough' | 'newsprint' (grey fibres and specks) | 'photocopy' (toner grain and streaks) | 'none'

@@ -48,11 +48,7 @@ async function claudeTool(content, tool, max = 2000, tries = 2) {   // one retry
   try { return await claudeTool1(content, tool, max); } catch (e) { if (tries > 1) return claudeTool(content, tool, max, tries - 1); throw e; }
 }
 async function claudeTool1(content, tool, max) {
-  // ILLO_SCENES_FROM=<scamps.json> (Ben, 8 Dec 2026: test Nano Banana 3 side by side with 2.1): draw the scenes another
-// run already wrote, word for word, so two image models get identical prompts (and, seeded by the date, the same style
-// references) and only the drawing differs. No new prompts are written.
-const reuse = process.env.ILLO_SCENES_FROM ? JSON.parse(await readFile(process.env.ILLO_SCENES_FROM, "utf8")).scenes.map(({ file, check, model, error, style, illoStyle, ...sc }) => sc) : null;
-const res = reuse ? null : await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+  const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
     headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
     body: JSON.stringify({ model: CHECK_MODEL, max_tokens: max, tools: [tool], tool_choice: { type: "auto" },
       messages: [{ role: "user", content: [...content.slice(0, -1), { type: "text", text: `${content.at(-1).text}\n\nReply only by calling the ${tool.name} tool.` }] }] }) });
@@ -207,7 +203,11 @@ one-point interior, a cutaway),`} portrait format 1:1.41, the chosen arrangement
 the palette by hex, black ink line, and the highlight stated plainly in the prompt as: "The <element> is solid ${hl ? hl.name.toLowerCase() : ""} (${hl ? hl.hex : ""}), the only ${hl ? hl.name.toLowerCase() : ""} thing in the whole image; it is the focal point." Skin is drawn in the palette, not in natural skin tones (Ben, 3 Dec: it makes the people feel more unique): each person gets ONE skin colour from the palette's tints and shades, a pale tint for lighter skin and mid or deeper shades for darker skin, so the cast still ranges widely; name each person's skin colour by hex in the prompt and keep it identical on their face, neck, hands, arms, legs and feet. If people appear: name a specific, diverse cast true to the story's place (skin tones, ages, builds, genders, dress and head coverings), each face individual and drawn with very few lines as the faces section of the style says (no generic pretty faces, no toothy smiles); and ask for correct
 anatomy: five fingers, natural knuckles, full-length thumb. No text, letters, logos or signatures in the image. Never
 name an artist. Start each prompt by saying it follows the attached style guide image (style only, not its subjects).`;
-const res = await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
+// ILLO_SCENES_FROM=<scamps.json> (Ben, 8 Dec 2026: test Nano Banana 3 side by side with 2.1): draw the scenes another
+// run already wrote, word for word, so two image models get identical prompts (and, seeded by the date, the same style
+// references) and only the drawing differs. No new prompts are written.
+const reuse = process.env.ILLO_SCENES_FROM ? JSON.parse(await readFile(process.env.ILLO_SCENES_FROM, "utf8")).scenes.map(({ file, check, model, error, style, illoStyle, ...sc }) => sc) : null;
+const res = reuse ? null : await fetch("https://api.anthropic.com/v1/messages", { method: "POST",
   headers: { "content-type": "application/json", "x-api-key": process.env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
   body: JSON.stringify({ model: process.env.CLAUDE_MODEL || "claude-sonnet-5-5", max_tokens: 16000, tools: [tool], tool_choice: { type: "auto" },
     messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/png", data: guide.toString("base64") } }, { type: "text", text: `${ask}\n\nReply only by calling the scenes tool.` }] }] }) });

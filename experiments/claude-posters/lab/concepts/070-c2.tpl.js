@@ -40,7 +40,12 @@ window.POSTER = async () => {
 
   // the microphone: from just under ODE TO THE down onto the top of M62, standing on the letters like a mic on a
   // stage (its foot sinks C.sink px into the tops, so it stands in front of them without hiding any letter)
-  const top = Rs[0].y + Rs[0].h + (C.micGap ?? 56), bot = Rb[0].y + (C.sink ?? 12);
+  // Ben, 11 Dec (second note): standing on M62 and just touching it didn't look purposeful. C.micLayout:
+  //   'between': overlap neither: the microphone in the space between the two headlines, the same gap to each;
+  //   'full': margin to margin, centred on the sheet, the headline running through it as a difference (below)
+  const gapTop = Rs[0].y + Rs[0].h, gapBot = Rb[0].y, LAYM = C.micLayout || 'stand';
+  const top = LAYM === 'full' ? M : LAYM === 'between' ? gapTop + (C.micGap ?? 56) : gapTop + (C.micGap ?? 56);
+  const bot = LAYM === 'full' ? H - M : LAYM === 'between' ? gapBot - (C.micGap ?? 56) : Rb[0].y + (C.sink ?? 12);
   const mh = bot - top, mw = mh * mic.width / mic.height, mx = W / 2 - mw / 2;
   const micC = canvas(); micC.g.drawImage(mic, mx, top, mw, mh);
   const sil = alphaThr(micC, 0.5);
@@ -77,22 +82,35 @@ window.POSTER = async () => {
   // small type either side of the microphone, middles on the sheet's centre line
   const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
   const furn = ['(Daily Poster)', '(No. 070)', '(Friday 11 December)', '(BBC News)'];
-  const room = mx - M - 32;   // 32 px clear of the microphone, so the subline holds four lines like the furniture
+  // Ben, 11 Dec: the small type centred in the space BETWEEN the two headlines (the bottom one is much heavier, so
+  // the sheet's centre left a big gap below); on 'full', beside the narrowest part of the microphone nearest there
+  const silW = (() => { const d = sil.g.getImageData(0, 0, WK, HK).data; return (y) => { const r = Math.round(y * K) * WK; let a = WK, b = -1; for (let x = 0; x < WK; x++) if (d[(r + x) * 4 + 3] > 128) { if (x < a) a = x; b = x; } return b < 0 ? [W / 2, W / 2] : [a / K, b / K]; }; })();
+  const probe = block(canvas().g, furn, M, 0, t), bh = probe.h, mid = (gapTop + gapBot) / 2;
+  const span = (y) => { let a = W, b = 0; for (let yy = y - 8; yy <= y + bh + 8; yy += 4) { const [p, q] = silW(yy); a = Math.min(a, p); b = Math.max(b, q); } return [a, b]; };
+  let y0 = Math.round(mid - bh / 2);
+  if (LAYM === 'full') { let best = null; for (let d = 0; d < 500; d += 8) for (const yy of [y0 - d, y0 + d]) { if (best !== null) break; const [a, b] = span(yy); if (a - M - 32 >= 300 && W - M - b - 32 >= 300 && yy > gapTop + 32 && yy + bh < gapBot - 32) best = yy; } if (best !== null) y0 = best; }
+  const [ea, eb] = span(y0);
+  const room = Math.min(ea - M - 32, W - M - eb - 32);   // 32 px clear of the microphone, so the subline holds four lines like the furniture
   const sub = balance(C.subline, { ...t, minW: Math.min(160, room), maxW: room, lines: [4, 4], strict: true });
-  const probe = block(canvas().g, furn, M, 0, t), y0 = H / 2 - probe.h / 2;
   const smc = canvas();
   const fb = block(smc.g, furn, M, y0, t);
   const sbk = block(smc.g, sub.lines, W - M, y0, { ...t, align: 'right' });
   draw(g, tint(smc, C.text));
   snap('text-small', out);
-  window.__info = { R, top, bot, mx, mw, fb, sbk, sub: sub.lines };
+  window.__info = { R, top, bot, mx, mw, fb, sbk, sub: sub.lines, y0, room };
 
-  // where the foot overlaps the tops of the letters, the microphone is in front
-  const headShown = cut(head, sil);
-  snapLines(tint(headShown, C.type), R);
+  // 'stand': where the foot overlaps the tops of the letters, the microphone is in front. 'full' (Ben, 11 Dec: "some
+  // sort of difference ... with the typography, so it all becomes more textured and feels like a composition"): the
+  // letters run through the microphone and flip: to the paper over its inks, to the dark over its white streaks
+  const full = LAYM === 'full';
+  const headShown = cut(head, sil), headIn = full ? inter(head, sil) : null;
+  const inLight = full ? cut(headIn, pale) : null, inDark = full ? inter(headIn, pale) : null;
+  snapLines(full ? union(tint(headShown, C.type), tint(inLight, C.bg), tint(inDark, C.dark)) : tint(headShown, C.type), R);
   const pr = (gg, k) => {
     printAll(gg, C, { seed: 7022, wear: 0.16 * k, spread: Math.min(0.85, 0.3 * k) });
-    printHead(gg, headShown, C.type, C.finish, { bg: C.bg, seed: 7023, wear: big.ink.wear * k, spread: Math.min(0.85, big.ink.spread * k) });
+    const ink = { seed: 7023, wear: big.ink.wear * k, spread: Math.min(0.85, big.ink.spread * k) };
+    printHead(gg, headShown, C.type, C.finish, { bg: C.bg, ...ink });
+    if (full) { printHead(gg, inLight, C.bg, C.finish, { bg: C.vivid, ...ink, seed: 7025 }); printHead(gg, inDark, C.dark, C.finish, { bg: C.pale, ...ink, seed: 7026 }); }
   };
   inkTrials(out, pr);
   pr(g, 1);

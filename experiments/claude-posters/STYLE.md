@@ -46,6 +46,16 @@ Ben on No. 070's first set ("I don't really like any of today's posters"):
   below them is huge which just makes the whole design look a bit junior"). Never set small type at 0.9 leading inside a
   band many times its height: either the fill is tight to the type (Round 68), or the small type sits on clear ground.
   Multi-line small type on strips gets about 1.15 leading so each line has its own strip with a hair between.
+- **A central object is centred on the format and overlaps the type on purpose, or not at all** (Ben on 070 2's second
+  version: the microphone sat high and just touched M62, which "doesn't feel purposeful"). Either it stays clear of
+  both headlines, or it goes big (margin to margin) and the headline runs THROUGH it as a difference: letters flip to
+  the paper over its inks and to the dark over its pale (`C.micLayout: 'full'` in `concepts/070-c2.tpl.js`), so type
+  and object read as one textured composition, not pieces plonked on each other.
+- **Small type between two headlines of different weights sits in the middle of the space between them**, not on the
+  sheet's centre line (Ben, same poster: with a heavy giant word at the foot, the sheet's centre left a big gap below
+  it). This refines Round 65 for unequal top and bottom type.
+- **Small type on a busy ground gets its strips in every colourway** (Ben on 070 1B: "need a box behind it like 1A");
+  the busy test can miss a ground where the colours are close in tone, so set the fill once a concept uses it.
 - Toolkit: `printHead` falls back to the finish's own ink when it is given NaN (inkSafe gives no ink for copy, crisp and
   bleed), which had printed 070 3's headline invisible.
 

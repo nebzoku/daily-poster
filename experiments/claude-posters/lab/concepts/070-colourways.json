@@ -106,7 +106,8 @@
    "photo": "design-03",
    "mix": 0.3,
    "qd": 0.3,
-   "qp": 0.85
+   "qp": 0.85,
+   "micLayout": "full"
   },
   "b": {
    "finish": "letterpress",
@@ -130,7 +131,8 @@
    "photo": "design-03",
    "mix": 0.3,
    "qd": 0.3,
-   "qp": 0.85
+   "qp": 0.85,
+   "micLayout": "full"
   },
   "c": {
    "finish": "letterpress",
@@ -145,16 +147,17 @@
    "tp": 0.96,
    "hl": "#F1CF43",
    "subline": "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
-   "bg": "#F43BEC",
-   "vivid": "#31102F",
-   "dark": "#796E77",
-   "pale": "#FCD7F8",
-   "type": "#FCD7F8",
-   "text": "#FCD7F8",
+   "bg": "#FEF0FC",
+   "vivid": "#F43BEC",
+   "dark": "#31102F",
+   "pale": "#FFFFFF",
+   "type": "#31102F",
+   "text": "#31102F",
    "photo": "design-03",
    "mix": 0.3,
    "qd": 0.3,
-   "qp": 0.85
+   "qp": 0.85,
+   "micLayout": "between"
   }
  },
  "c3": {

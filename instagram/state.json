@@ -673,6 +673,23 @@
       "slot": "2026-12-11 08:00",
       "at": "2026-12-11T08:10:38.158Z",
       "id": "18108760373013377,18175618060460815,17875809303645008,18095359832697940,18112245277958209,18043015073890805,18216679882369189,17914889058667204,17928342609451057"
+    },
+    "poster:showcase/069-a-room-with-a-past.jpg": {
+      "slot": "2026-12-11 10:30",
+      "at": "2026-12-11T11:10:49.291Z",
+      "id": "18105221357411790"
+    },
+    "poster:showcase/069-the-bedroom-behind-the-rope.jpg": {
+      "slot": "2026-12-11 10:30",
+      "at": "2026-12-11T11:10:49.291Z",
+      "id": "18105221357411790",
+      "in": "poster:showcase/069-a-room-with-a-past.jpg"
+    },
+    "poster:showcase/069-lie-down-in-history.jpg": {
+      "slot": "2026-12-11 10:30",
+      "at": "2026-12-11T11:10:49.291Z",
+      "id": "18105221357411790",
+      "in": "poster:showcase/069-a-room-with-a-past.jpg"
     }
   },
   "slots": {
@@ -702,7 +719,8 @@
     "2026-12-09 10:30": "poster:showcase/067-fortune-on-the-wall.jpg",
     "2026-12-10 08:00": "stories:2026-12-10",
     "2026-12-10 10:30": "poster:showcase/068-the-chemistry-of-stamina.jpg",
-    "2026-12-11 08:00": "stories:2026-12-11"
+    "2026-12-11 08:00": "stories:2026-12-11",
+    "2026-12-11 10:30": "poster:showcase/069-a-room-with-a-past.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

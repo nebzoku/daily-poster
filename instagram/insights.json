@@ -1427,7 +1427,7 @@
       "trial": "finished-first"
     }
   },
-  "updated": "2026-12-11T10:11:16.044Z",
+  "updated": "2026-12-11T11:12:08.819Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -5122,6 +5122,19 @@
         },
         "2026-12-11": {
           "likes": 6,
+          "comments": 0
+        }
+      }
+    },
+    "18105221357411790": {
+      "id": "18105221357411790",
+      "permalink": "https://www.instagram.com/p/DgzlxUHFOq3/",
+      "posted": "2026-12-11T11:10:44+0000",
+      "title": "A Room With a Past",
+      "issue": "069",
+      "history": {
+        "2026-12-11": {
+          "likes": 0,
           "comments": 0
         }
       }

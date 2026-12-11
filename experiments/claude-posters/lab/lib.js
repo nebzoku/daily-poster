@@ -788,7 +788,8 @@ function printHead(g, mask, colour, style = 'letterpress', o = {}) {
   draw(g, tint(IM.print(mask, preset, { wear: ow, spread: os, seed }), colour));
 }
 // stock(g, kind): the paper the poster is printed on, drawn last over everything.
-//   'smooth' | 'uncoated' | 'rough' | 'newsprint' (grey fibres and specks) | 'photocopy' (toner grain and streaks) | 'none'
+//   'smooth' | 'uncoated' | 'rough' | 'board' (thick toothy cotton board; always used under a foil or raised varnish) |
+//   'newsprint' (grey fibres and specks) | 'photocopy' (toner grain and streaks) | 'none'
 // Scratches and scuffs (Ben, 24 Nov 2026): the wear a real print picks up in handling. Hairline scratches that catch
 // the light where they cross dark ink (and barely show on pale paper), a few faint rubbed patches. Nothing uniform:
 // they come in small loose families (a few near-parallel hairlines from one drag), lengths from a few px to a
@@ -850,9 +851,14 @@ function foilSheen(g, seedN) {   // the foil's own texture: a soft, broad sheen 
   for (let p = 0; p < a.length; p++) { const v = clamp(0.5 + (a[p] - 0.5) * 0.5 + (b[p] - 0.5) * 0.12) * 255; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
   c.g.putImageData(id, 0, 0); draw(g, c, 'soft-light', 0.35);
 }
+// Ben, 11 Dec 2026: a thick foil or raised-varnish print only ever goes on a super-thick sheet that can carry it, so a
+// sheet with any of those finishes (everything in FOIL_OVERRIDE) is always printed on 'board' (or 'rough'); any other
+// stock asked for is swapped for board, with a note in the log
+const HEAVY_STOCKS = ['board', 'rough'];
 function stock(g, kind = 'uncoated', seedN = 1, o = {}) {
   if (kind === 'none') return;
   const f = _foil.get(g.canvas);
+  if (f && !HEAVY_STOCKS.includes(kind)) { console.log(`stock: '${kind}' swapped for 'board' (a foil or raised varnish needs a thick sheet)`); kind = 'board'; }
   if (f) {
     _foil.delete(g.canvas);
     const before = canvas(); draw(before.g, g.canvas);
@@ -866,9 +872,12 @@ function stock(g, kind = 'uncoated', seedN = 1, o = {}) {
   _stock(g, kind, seedN, o);
 }
 function _stock(g, kind = 'uncoated', seedN = 1, { wear = null } = {}) {
-  scratches(g, wear ?? { smooth: 0.6, uncoated: 1, rough: 1.2, newsprint: 1.3, photocopy: 0.8 }[kind] ?? 1, seedN);
-  const rough = { smooth: 0.15, uncoated: 0.45, rough: 0.9, newsprint: 0.7, photocopy: 0.3 }[kind] ?? 0.45;
-  draw(g, IM.paper(rough, seedN), 'source-over', kind === 'smooth' ? 0.5 : 0.8);
+  scratches(g, wear ?? { smooth: 0.6, uncoated: 1, rough: 1.2, newsprint: 1.3, photocopy: 0.8, board: 1 }[kind] ?? 1, seedN);
+  const rough = { smooth: 0.15, uncoated: 0.45, rough: 0.9, newsprint: 0.7, photocopy: 0.3, board: 1 }[kind] ?? 0.45;
+  draw(g, IM.paper(rough, seedN), 'source-over', kind === 'smooth' ? 0.5 : kind === 'board' ? 0.9 : 0.8);
+  // board (Ben, 11 Dec 2026): a thick, toothy cotton board, the only kind of sheet that takes a heavy foil or raised
+  // varnish: the rough paper's fibres plus a coarse felt tooth, lit softly as a relief so the surface reads as depth
+  if (kind === 'board') { grain(g, 0.07, 3.2, 'soft-light'); grain(g, 0.035, 1.4, 'overlay'); }
   if (kind === 'newsprint') grain(g, 0.16, 0.9, 'multiply');
   if (kind === 'photocopy') { grain(g, 0.12, 0.35, 'overlay'); const s = canvas(); s.g.fillStyle = 'rgba(0,0,0,0.06)'; for (let i = 0; i < 9; i++) s.g.fillRect(0, rand() * H, W, 1 + rand() * 3); draw(g, s, 'multiply'); }
   else grain(g, kind === 'smooth' ? 0.04 : 0.07, 0.5);

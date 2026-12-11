@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 76 (11 Dec 2026): a thick foil goes on a thick sheet
+- **Foils and raised varnishes are always printed on heavy board** (Ben, 11 Dec, on 069 2A A Room With a Past, a domed
+  colour foil on smooth stock: "this thick type of print would only ever be printed on a super thick bit of paper that
+  can support it, so we should always pair these together"). A new stock, `board`: a thick, toothy cotton board (the
+  rough paper's fibres at full roughness plus a coarse felt tooth). Every finish in `FOIL_OVERRIDE` (foil, foil-emboss,
+  foil-debossed, foil-mirror, foil-flat, foil-colour, foil-satin, varnish-raised) goes on `board` (or `rough`); `stock()`
+  swaps any other stock for board on its own and logs it. Pick `board` for those finishes yourself, and log it.
+- The foil still overrides the paper inside its letters (Round 38): smooth sheen on the foil, the board's tooth around it.
+
 ### Round 75 (11 Dec 2026): tag the people and places the story names
 - **Every caption tags who and where the story is about, not only the source** (Ben, 11 Dec: he added Sonia Solicari
   and the Museum of the Home to the 069 carousel by hand, "if the articles ever mention a person or place that's likely

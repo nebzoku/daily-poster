@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 75 (11 Dec 2026): tag the people and places the story names
+- **Every caption tags who and where the story is about, not only the source** (Ben, 11 Dec: he added Sonia Solicari
+  and the Museum of the Home to the 069 carousel by hand, "if the articles ever mention a person or place that's likely
+  to have an Instagram handle"). The brief writer lists them in `story.mentions` (artists, museums, venues, prizes,
+  festivals, companies; never private individuals, politicians or anyone in a sensitive story); the grid, brief and
+  making-of captions add "With @a and @b" under the Source line (`scripts/lib/mention-handles.mjs`, `withLine`).
+- **Only checked handles go in** (as Round 64): a name without one is left out of the caption, and the morning message
+  lists it under "Handles to find" with the source and type names. When Ben sends handles, add them to
+  `MENTION_HANDLES` and commit. By-hand captions (reels, moving posters) carry the same line.
+
 ### Round 74 (11 Dec 2026): full bleed, the image worked into the object, no weak half-headline, small type that breathes
 Ben on No. 070's first set ("I don't really like any of today's posters"):
 - **Full bleed beats a band** (070 1, An Hour of Headlights: "better with the visuals full bled rather than contained to a

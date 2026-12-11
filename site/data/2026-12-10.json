@@ -13,7 +13,11 @@
     "source": "The Guardian",
     "url": "https://www.theguardian.com/books/2026/dec/09/human-impulse-being-nosey-sonia-solicari-real-rooms-london-musuem-of-the-home",
     "published": "2026-12-09T12:48:03.000Z",
-    "theme": "museums and domestic interiors"
+    "theme": "museums and domestic interiors",
+    "mentions": [
+      "Sonia Solicari",
+      "Museum of the Home"
+    ]
   },
   "headlines": [
     "A Room With a Past",

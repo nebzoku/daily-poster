@@ -162,6 +162,12 @@ const BRIEF_TOOL = {
       fontPairId: { type: "string", description: "The id of one pairing from the list you were given." },
       fontReason: { type: "string", description: "One sentence on why this pairing suits the story." },
       sensitive: { type: "boolean", description: "True if the chosen story, or anything you wrote for it, touches war or conflict, politics, elections, crime, violence, sexual violence or abuse, injury or death, legal cases or allegations, religion, or another contested, upsetting or legally risky subject. Be strict." },
+      mentions: {
+        type: "array",
+        items: { type: "string" },
+        maxItems: 4,
+        description: "The people, institutions, venues, prizes or places the chosen story names that are likely to have their own Instagram account (an artist, a museum, a festival, a band, a company), as the article names them, most important first, e.g. [\"Simeon Barclay\", \"Turner Prize\"]. Never a private individual, a politician, a victim or anyone in a sensitive role; never the news source itself. Empty if there is no one suitable.",
+      },
       theme: { type: "string", description: "The chosen story's broad subject and setting in two to four words, e.g. 'the sea and shipping', 'space exploration', 'elections', 'extreme weather', 'art and museums'." },
     },
     required: ["storyIndex", "storySummary", "headlines", "sublines", "imageQueries", "archiveQueries", "textureQueries", "fontPairId", "fontReason", "theme"],
@@ -431,6 +437,7 @@ async function main() {
       url: story.url,
       published: story.published,
       theme: brief.theme,
+      mentions: (brief.mentions || []).map((m) => String(m).trim()).filter(Boolean).slice(0, 4),   // Ben, 11 Dec 2026: tagged in the captions
     },
     headlines: brief.headlines.map((s) => s.trim()),
     sublines: brief.sublines.map((s) => s.trim()),

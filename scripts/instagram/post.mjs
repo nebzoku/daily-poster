@@ -10,6 +10,7 @@ import { existsSync } from "node:fs";
 import { tagHandles } from "../lib/type-handles.mjs";
 import { designerOf } from "../lib/type-designers.mjs";
 import { tagSource } from "../lib/source-handles.mjs";   // Ben, 8 Dec 2026: @ the news source too
+import { withLine } from "../lib/mention-handles.mjs";   // Ben, 11 Dec 2026: and the people and places the story names
 import { join } from "node:path";
 import { SITE, DATA, STATE, BACKFILL, SLOTS, WINDOW_MS, readJSON, writeJSON, loadState, londonDate, londonToUtc, addDays,
   pendingPosters, posterImage, posterReel, posterMedia, posterZooms, posterMakingOf, briefImages, briefStories, url, posterPictureStatus } from "./common.mjs";
@@ -48,6 +49,7 @@ export function posterCaption(p, brief, others = []) {
     brief.story.summary,
     "",
     `Source: ${tagSource(brief.story.source)}`,
+    ...(withLine(brief.story.mentions) ? [withLine(brief.story.mentions)] : []),
     `Type: ${p.typeUsed ? tagHandles(p.typeUsed) : typeLine(brief.type)}`,   // typeUsed: when a poster sets its own
     creditLine(p),
     "",
@@ -67,6 +69,7 @@ export function makingOfCaption(p, brief) {
     "",
     // Ben, 4 Dec 2026: people ask which typeface it is, so the reel names it like the poster captions do
     `Source: ${tagSource(brief.story.source)}`,
+    ...(withLine(brief.story.mentions) ? [withLine(brief.story.mentions)] : []),
     `Type: ${p.typeUsed ? tagHandles(p.typeUsed) : typeLine(brief.type)}`,
     creditLine(p),
     "",
@@ -82,6 +85,7 @@ export function briefCaption(brief, past = false) {
     "",
     brief.story.summary,
     `Source: ${tagSource(brief.story.source)}`,
+    ...(withLine(brief.story.mentions) ? [withLine(brief.story.mentions)] : []),
     "",
     past ? `A new brief goes up every morning at dailyposter.design: three headlines to choose from, the day's palette, a typeface pairing, images and 3D renders. Make a poster, tag @dailyposter.design and add the day's number, like #dailyposter${pad(brief.issue)}.`
       : `Three headlines to choose from, today's palette, a typeface pairing, images and 3D renders, all at dailyposter.design. Make a poster, tag @dailyposter.design and add #dailyposter${pad(brief.issue)}.`,

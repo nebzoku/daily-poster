@@ -172,7 +172,14 @@ function score(asset, terms) {
   return terms.reduce((n, t) => n + (hay.includes(t) ? 1 : 0), 0);
 }
 
-const spinFor = (dir, j) => ({ frames: 24, size: +(process.env.SPIN_SIZE || 540), samples: +(process.env.SPIN_SAMPLES || 12), dir: join(dir, `object-${j + 1}-spin`) });
+// Turntable size (Ben, 12 Dec 2026): 540 px is plenty for the small uses most days, but on moving days the object can
+// fill the sheet (071's armillary went margin to margin and looked blurry), so the turntables are rendered at 1620 px
+// then. Moving days follow the style rotation in experiments/claude-posters/STYLE.md Round 69: ORDER[(issue - 68) % 8]
+// with moving at index 3. SPIN_SIZE overrides either way.
+const MOVING_INDEX = 3;
+const isMovingDay = (issue) => Number.isFinite(+issue) && (((+issue - 68) % 8) + 8) % 8 === MOVING_INDEX;
+const spinSize = (issue) => +(process.env.SPIN_SIZE || (isMovingDay(issue) ? 1620 : 540));
+const spinFor = (dir, j, issue) => ({ frames: 24, size: spinSize(issue), samples: +(process.env.SPIN_SAMPLES || 12), dir: join(dir, `object-${j + 1}-spin`) });
 async function spinToWebp(spinDir, date, j) {
   if (!existsSync(spinDir)) return null;
   const frames = (await readdir(spinDir)).filter((f) => f.endsWith(".png")).sort();
@@ -186,9 +193,10 @@ async function spinOnly() {
   const jobFile = join(WORK, "job.json");
   if (!existsSync(jobFile)) { console.log("No render job from this run (objects were already done); no turntables."); return; }
   const job = JSON.parse(await readFile(jobFile, "utf8")), dir = join(SITE, "media", date);
-  job.objects = job.objects.map((o, j) => ({ ...o, spin_only: true, spin: spinFor(dir, j) }));
+  job.objects = job.objects.map((o, j) => ({ ...o, spin_only: true, spin: spinFor(dir, j, latest.issue) }));
+  console.log(`Turntables at ${spinSize(latest.issue)} px${isMovingDay(latest.issue) ? " (a moving day)" : ""}.`);
   const spinJob = join(WORK, "spin.json"); await writeFile(spinJob, JSON.stringify(job));
-  const r = spawnSync(process.env.BLENDER_PYTHON || "python3", [RENDER, spinJob], { stdio: "inherit", timeout: 55 * 60 * 1000 });
+  const r = spawnSync(process.env.BLENDER_PYTHON || "python3", [RENDER, spinJob], { stdio: "inherit", timeout: 95 * 60 * 1000 });   // 1620 px turntables on moving days take about nine times as long as 540
   if (r.status !== 0) throw new Error(`Blender exited with ${r.status}`);
   const brief = JSON.parse(await readFile(path, "utf8"));
   for (const o of brief.objects || []) { const n = +(o.image.match(/object-(\d+)\.png$/)?.[1] || 0); if (!n) continue; const spin = await spinToWebp(join(dir, `object-${n}-spin`), date, n - 1); if (spin) o.spin = spin; }
@@ -298,7 +306,7 @@ These were used in the last few days, so pick different objects: ${[...new Set(u
     const slug = want.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
     const file = join(dir, want ? `extra-${slug}.png` : `object-${j + 1}.png`);
     // A turntable of each brief object (for moving posters), with OBJECT_SPIN=1, or afterwards with SPIN_ONLY=1.
-    const spin = !want && process.env.OBJECT_SPIN === "1" ? spinFor(dir, j) : null;
+    const spin = !want && process.env.OBJECT_SPIN === "1" ? spinFor(dir, j, brief.issue) : null;
     jobs.push({ keep: keep && !!modelFile, model: modelFile, shape: SHAPES.includes(g.idea.fallback) ? g.idea.fallback : "rock", seed: (brief.issue || 1) + j, texture, out: file, turn: 20 + j * 35, spin });
     out.push({ name: g.idea.name, material: g.idea.material, model: modelFile ? model : null, texture: texture ? tex : null, file });
   }

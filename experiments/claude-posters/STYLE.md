@@ -36,6 +36,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   smaller 24-frame turntable while it turned, so the threshold's grain jumped as it started and stopped. A moving
   poster now draws the object from `spinFrames`-style frames throughout; only the still poster uses the full-size
   render (`window.__STILL` in `concepts/071-c2.tpl.js`).
+- **Sharper turntables on moving days** (Ben, 12 Dec: the luminance version "appeared blurry, maybe we didn't have it
+  high res enough"): the brief's turntables were 540 px, so an object filling the sheet was enlarged about four
+  times. On moving days (Round 69, index 3) `scripts/objects.mjs` now renders them at 1620 px; other days stay at 540
+  ("not needed otherwise"). Templates should place spin frames by their own size (`spinFrames()`), never by 540 px
+  coordinates as `071-c2` did.
 - **A smooth option for 3D renders** (Ben asked to see the render's own luminance without the threshold): `C.smooth`
   maps the render's light and shade through the three inks as a tritone (`tone()`), kept as drawn by `printAll` (`keep`),
   the type still flipping over it. 071 2D is the first.

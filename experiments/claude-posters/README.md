@@ -43,6 +43,7 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    texture, one subtle change in the type carrying the story). That style can carry real handwriting over the top
    from the day's scans (`site/media/<date>/hand-*.jpg`, see STYLE.md Round 24).
    Give each concept a different print process (`printHead`) and paper stock (`stock`), different from yesterday. Foils and raised varnish always go on the heavy `board` stock (STYLE Round 76; `stock()` enforces it).
+   Most mornings, consider one concept with a brief photo printed as shot (STYLE.md Round 77: its own colours, `photoPrint()` in lib.js, matte on rough and riso on uncoated in turn).
    Keep 30 to 40% of every sheet clean (flat colour, low-contrast texture or one huge piece of type; big clean field =
    bigger headline over three lines), and on classic and moving days make one concept the editorial small-type layout:
    all three headlines (one size, hierarchy by colour) OR all three sublines, never both (STYLE.md Round 41).

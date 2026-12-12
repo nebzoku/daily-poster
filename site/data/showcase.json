@@ -20,6 +20,15 @@
     "archiveOnly": true
   },
   {
+    "issue": 71,
+    "date": "2026-12-12",
+    "title": "Make a Wish on Gemini",
+    "designer": "Daily Poster",
+    "image": "showcase/071-make-a-wish-on-gemini-photo.jpg",
+    "archiveOnly": true,
+    "typeUsed": "Inter Tight (Rasmus Andersson), from Google Fonts"
+  },
+  {
     "issue": 70,
     "date": "2026-12-11",
     "title": "The Road Well Taken",

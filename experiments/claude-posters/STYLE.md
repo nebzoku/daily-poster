@@ -29,6 +29,29 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 77 (12 Dec 2026): a photograph as shot, printed subtly; a standing move, two processes in turn
+- **Sometimes use the photograph as it is** (Ben, 12 Dec, asking "why we never use photography as it is?", then on the
+  071 test: "the photography version looks amazing"). One concept, on any style day where a brief photo can carry the
+  story on its own, runs the photo full bleed in its OWN colours, not thresholded, toned or snapped to the palette: the
+  one exception to Round 12's palette rule, and only for the photograph. Everything else on the sheet stays in the day's
+  palette: the headline and small type in palette colours (071 4A: pale lilac on the night sky), placed where the
+  picture is darkest or calmest (Round 74). The photo's own colour is the focal point, so the lime highlight can be
+  left out.
+- **But never flat: print it** (Ben: "you can still print photography, right? So we shouldn't just do it flat"). The
+  photo goes through `photoPrint(src, fx, C)` in `lib.js` (subtly: it must still read as a photograph from across
+  the room), and the sheet gets a real stock. Ben chose two from ten trials (071, `concepts/071-c4-photo-prints.json`;
+  `deliver/071/photo-prints/`), to be used IN TURN, one then the other, logged in `log.md`:
+  - **matte**: `photoFx: 'matte'` (blacks lifted a touch, colour a little flatter, fine grain), headline `stamp`,
+    stock `rough` (071 4A, the first one, 12 Dec);
+  - **riso**: `photoFx: 'riso'`, `mis: 2` (the plates a pixel or two out of register, grainy, blacks lifted), headline
+    `riso`, stock `uncoated` (next time).
+  Trials that failed: colour foil over the photo read as silver; the heavier riso and machine-riso inks greyed the
+  headline over a dark sky; a coarse halftone (`photoFx: 'halftone'`, `cell: 12`) stopped reading as a photograph. A
+  fine halftone (`cell: 7`, screen, smooth) and the colour photocopy (`'copy'` on photocopy) were good and can be
+  tried later.
+- Still a moving poster rule (Round 60): a photo in a moving poster holds still or moves only as a rigid piece.
+- Worked example: `concepts/071-c4.tpl.js` (Make a wish / on Gemini, design-03, the man with a head torch).
+
 ### Round 76 (11 Dec 2026): a thick foil goes on a thick sheet
 - **Foils and raised varnishes are always printed on heavy board** (Ben, 11 Dec, on 069 2A A Room With a Past, a domed
   colour foil on smooth stock: "this thick type of print would only ever be printed on a super thick bit of paper that

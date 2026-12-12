@@ -241,8 +241,8 @@
  },
  "c4": {
   "a": {
-   "finish": "crisp",
-   "stock": "smooth",
+   "finish": "stamp",
+   "stock": "rough",
    "crop": [
     0.1375,
     0.12,
@@ -255,7 +255,8 @@
     "Each streak is a tiny grain of space debris burning up as Earth passes through its trail."
    ],
    "type": "#E9DFFE",
-   "text": "#E9DFFE"
+   "text": "#E9DFFE",
+   "photoFx": "matte"
   },
   "b": {
    "finish": "crisp",

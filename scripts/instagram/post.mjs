@@ -172,11 +172,14 @@ const carouselSlides = (posters, max = 10) => {
   return out.slice(0, max);
 };
 const posterJob = (p, brief, others = []) => {
-  const more = others.filter((o) => !o.video && existsSync(posterImage(o)));
+  // A pick with a moving version in the archive still goes into the carousel as its still (Ben, 12 Dec 2026: 071 1B's
+  // moving version in the archive, the still in the carousel led by 4A); only the cover goes out as a Reel.
+  const more = others.filter((o) => existsSync(posterImage(o)));
+  const asReel = p.video && existsSync(posterReel(p));   // no Instagram video made for it: it goes out as its still
   return {
-    ...(p.video ? { reel: url(posterReel(p)) } : { images: carouselSlides([p, ...more]).map(url) }),
-    caption: posterCaption(p, brief, p.video ? [] : more), alt: `Poster: ${p.title}, by ${p.designer}, for Daily Poster No. ${pad(brief.issue)}.`,
-    also: p.video ? [] : more.map((o) => `poster:${o.image}`),
+    ...(asReel ? { reel: url(posterReel(p)) } : { images: carouselSlides([p, ...more]).map(url) }),
+    caption: posterCaption(p, brief, asReel ? [] : more), alt: `Poster: ${p.title}, by ${p.designer}, for Daily Poster No. ${pad(brief.issue)}.`,
+    also: asReel ? [] : more.map((o) => `poster:${o.image}`),
   };
 };
 const send = (job) => (job.reel ? publishReel(job.reel, job.caption) : job.story ? publishStories(job.images) : publish(job.images, job.caption, job.alt));
@@ -281,7 +284,7 @@ async function main() {
   }
   if (!job) {
     // A poster replaced since its picture was made waits for a fresh picture rather than going out as the old one.
-    const waiting = (await pendingPosters(state, today)).filter((p) => existsSync(posterMedia(p)) && (p.video || posterPictureStatus(p) !== "stale"));
+    const waiting = (await pendingPosters(state, today)).filter((p) => (existsSync(posterMedia(p)) || existsSync(posterImage(p))) && (p.video || posterPictureStatus(p) !== "stale"));
     for (const p of await pendingPosters(state, today)) if (!p.video && posterPictureStatus(p) === "stale") console.log(`::warning::${p.image} was replaced; waiting for its Instagram picture to be remade.`);
     // one grid post a day (Ben, 27 Nov): the oldest brief's picks together, his favourite (first in the archive) as
     // the cover; the later slots are only back-ups if the first is missed

@@ -10,6 +10,58 @@
 // Image: design-03 (Josh Gordon, Unsplash), the same crop as concept 3.
 // Finish and paper: crisp type on smooth stock, light enough that the photograph stays a photograph.
 // Mood check: quiet, cold, a little awed; the real colours make it feel like a night you could stand in.
+// Printing a photograph (Ben, 12 Dec: "you can still print photography, so we shouldn't just do it flat"): the photo keeps
+// its own colours, but goes through a print process, subtly. C.photoFx:
+//   'matte'    an inkjet or litho print on uncoated paper: the blacks lift a little (ink never prints true black on
+//              uncoated), colour a touch less saturated, a fine grain
+//   'riso'     a three-drum risograph: each colour plate a pixel or two out of register, grainy, the blacks lifted and
+//              a touch warm-flat, like the ink sitting on the paper
+//   'halftone' a four-colour halftone: every channel broken into a fine rotated dot screen (C.cell device px), softened
+//              so it reads as a photo from across the room and as dots up close
+//   'copy'     a colour photocopy: contrast pushed, shadows crushed, colours a little washed, toner speckle
+function photoPrint(src, fx, C) {
+  const w = src.width, h = src.height, id = src.getContext('2d').getImageData(0, 0, w, h), d = id.data, o = new Uint8ClampedArray(d.length);
+  seed(7150); const nz = () => rand() * 2 - 1;
+  const lift = (v, b) => b + v * (255 - b) / 255;
+  if (fx === 'halftone') {
+    const cell = (C.cell ?? 7) * K / 2, ang = [15, 75, 0].map((a) => a * Math.PI / 180), cs = ang.map(Math.cos), sn = ang.map(Math.sin);
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const q = (y * w + x) * 4;
+      for (let c = 0; c < 3; c++) {
+        const u = (x * cs[c] + y * sn[c]) * 2 * Math.PI / cell, v = (-x * sn[c] + y * cs[c]) * 2 * Math.PI / cell;
+        const t = (Math.cos(u) + Math.cos(v)) / 4 + 0.5, ink = 1 - d[q + c] / 255;   // ink coverage of the subtractive plate
+        o[q + c] = lift(ink > t ? 0 : 255, C.lift ?? 14);
+      }
+      o[q + 3] = 255;
+    }
+    const tmp = document.createElement('canvas'); tmp.width = w; tmp.height = h; tmp.getContext('2d').putImageData(new ImageData(o, w, h), 0, 0);
+    const out = document.createElement('canvas'); out.width = w; out.height = h; const og = out.getContext('2d');
+    og.filter = `blur(${(C.soft ?? 0.9) * K / 2}px)`; og.drawImage(tmp, 0, 0); og.filter = 'none';
+    // mix back a little of the continuous photo so it stays a photograph from a distance
+    og.globalAlpha = C.keep ?? 0.35; og.drawImage(src, 0, 0); og.globalAlpha = 1;
+    const c = canvas(); c.g.setTransform(1, 0, 0, 1, 0, 0); c.g.drawImage(out, 0, 0); return c;
+  }
+  const sh = Math.round((C.mis ?? 2) * K / 2);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const q = (y * w + x) * 4;
+    let r = d[q], gg = d[q + 1], b = d[q + 2];
+    if (fx === 'riso') {   // plates out of register: red drum nudged right and down, blue left
+      const qr = (Math.min(h - 1, y + sh) * w + Math.min(w - 1, x + sh)) * 4, qb = (y * w + Math.max(0, x - sh)) * 4;
+      r = d[qr]; b = d[qb + 2];
+      const n = nz() * 14; r = lift(r + n, 22); gg = lift(gg + n, 20); b = lift(b + n, 26);
+    } else if (fx === 'matte') {
+      const l = 0.2126 * r + 0.7152 * gg + 0.0722 * b, s = 0.9, n = nz() * 6;
+      r = lift(l + (r - l) * s + n, 16); gg = lift(l + (gg - l) * s + n, 14); b = lift(l + (b - l) * s + n, 20);
+    } else if (fx === 'copy') {
+      const l = 0.2126 * r + 0.7152 * gg + 0.0722 * b, s = 0.75, k = (v) => 255 / (1 + Math.exp(-(v - 120) / 34));
+      r = k(l + (r - l) * s); gg = k(l + (gg - l) * s); b = k(l + (b - l) * s);
+      if (rand() < 0.012) { r *= 0.4; gg *= 0.4; b *= 0.4; }   // toner speckle
+      const n = nz() * 10; r += n; gg += n; b += n;
+    }
+    o[q] = r; o[q + 1] = gg; o[q + 2] = b; o[q + 3] = 255;
+  }
+  const c = canvas(); c.g.setTransform(1, 0, 0, 1, 0, 0); c.g.putImageData(new ImageData(o, w, h), 0, 0); return c;
+}
 window.POSTER = async () => {
   const C = __CW__;
   const D = 'Inter Tight', T = 'Inter Tight';
@@ -19,8 +71,10 @@ window.POSTER = async () => {
   const out = canvas(), g = out.g;
   g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
   snap('bg', out);
-  draw(g, boxed(pic, { x: 0, y: 0, w: W, h: H }, { crop: C.crop }));
-  snap('place-photo', out);
+  const ph = boxed(pic, { x: 0, y: 0, w: W, h: H }, { crop: C.crop });
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, ph); snap('place-photo', p); }
+  draw(g, C.photoFx && C.photoFx !== 'none' ? photoPrint(ph, C.photoFx, C) : ph);
+  snap('step-print-1', out);
 
   const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
   const furn = ['(Daily Poster)', '(No. 071)', '(Saturday 12 December)', '(BBC News)'];

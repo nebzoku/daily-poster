@@ -54,7 +54,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 068 The Chemistry of Stamina, making-of reel (artboard-first; site/media/ig/068-the-chemistry-of-stamina-making-of.mp4) | 9 Dec | 11 Dec | Fri 11 Dec, 17:00 | |
 | 069 The Bedroom Behind the Rope, making-of reel (artboard-first; Ben, 10 Dec: the reel is 1B's though 2A leads the carousel; site/media/ig/069-the-bedroom-behind-the-rope-making-of.mp4) | 10 Dec | 12 Dec | Sat 12 Dec, 17:00 | |
 | 070 The Road Well Taken, making-of reel (artboard-first; the carousel's lead; site/media/ig/070-the-road-well-taken-making-of.mp4) | 11 Dec | 13 Dec | Sun 13 Dec, 17:00 | |
-| 071 A Sky Full of Geminids, moving poster as a Reel (9:16, lab/deliver/motion/071-c2-b-motion-reel.mp4; the day's one grid post, no carousel on a moving day; Ben, 12 Dec: comparing it with a moving 1B December's Slow Rain of Light, lab/deliver/motion/071-c1-b-motion-reel.mp4, before deciding which goes up) | 12 Dec | 13 Dec | Sun 13 Dec, 13:00 | |
+| 071 A Sky Full of Geminids, moving poster as a Reel (9:16, lab/deliver/motion/071-c2-b-motion-reel.mp4, the threshold version; Ben, 12 Dec: chosen over the moving 1B and the luminance 2D; the two stills go out as the 13:00 carousel) | 12 Dec | 13 Dec | Sun 13 Dec, 19:30 (Ben, 12 Dec: the 13:00 slot goes to the carousel of the two stills) | |
 | 071 A Sky Full of Geminids, making-of reel (artboard-first; site/media/ig/071-a-sky-full-of-geminids-making-of.mp4) | 12 Dec | 14 Dec | Mon 14 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
@@ -78,4 +78,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Thu 10 Dec, 13:00: 068's picks as one carousel: 3B The Chemistry of Stamina as the cover, then 1C A Horse of Another Fuel and 2A Born to Run on Sulfur, each with its top pair of close-ups.
 - Fri 11 Dec, 13:00: 069's picks as one carousel: 2A A Room With a Past as the cover (re-set with tiles of the type swapped and turned, Ben, 10 Dec), then 1B The Bedroom Behind the Rope and 3A Lie Down in History, each with its top pair of close-ups.
 - Sat 12 Dec, 13:00: 070's picks as one carousel: 3A The Road Well Taken as the cover, then 1B An Hour of Headlights and 2A Ode to the M62, each with its top pair of close-ups.
-- Sun 13 Dec: 071 posts nothing automatically (a moving day). Ben posts the moving poster by hand at 13:00 (2B A Sky Full of Geminids, or 1B December's Slow Rain of Light if he prefers its loop); 1B is archive only.
+- Sun 13 Dec, 13:00: 071's two stills as one carousel (Ben, 12 Dec, overriding Round 61 for this day): 4A Make a Wish on Gemini (the photograph as shot) as the cover, then 1B December's Slow Rain of Light, each with its close-ups. Ben posts 2B A Sky Full of Geminids (threshold, moving) by hand at 19:30.

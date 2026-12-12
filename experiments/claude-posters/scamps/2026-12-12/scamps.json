@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-12",
+  "style": "a",
+  "palette": [
+    "#8D2EEE",
+    "#E9DFFE",
+    "#736F7C",
+    "#25163B",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Sky Full of Geminids",
+      "angle": "very low worm's-eye looking up from a field of grass",
+      "headlineZone": "top",
+      "highlightElement": "one meteor streak with a small head, the brightest in the sky",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with tiny breaks, one cel-shadow tone per surface, stepped-band sky gradients, risograph print feel with paper grain. Very low worm's-eye view from the ground looking up through short hatched blades of grass at the edges. The top 30% of the picture is plain flat deep ground colour #25163B with no detail at all. Below it, a huge night sky in stepped bands of #25163B, #8D2EEE and darker violet, crossed by many thin white (#FFFFFF) and pale lilac (#E9DFFE) meteor streaks radiating from one point. Two small stargazers seen from behind, lying on a rug in the lower third: an older South Asian woman with a grey-streaked bun, skin #736F7C, wearing a long boxy small-check wool coat in #736F7C tones over a long dark drapey skirt, slouchy grey ribbed socks, chunky trail sneakers; beside her a teenage boy with skin #E9DFFE in an oversized dark utility jacket, pale hooded layer, wide trousers. Faces tiny, a few lines, absorbed, no smiles. Correct anatomy, five fingers on each hand. A hedgerow silhouette and a distant church spire in black and #25163B. One streak is solid lime (#B5E643); the meteor streak is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Older woman in checked coat and long skirt, lying on the left of the blanket",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.43,
+                0.81,
+                0.51,
+                0.88
+              ]
+            ],
+            "feetBox": [
+              0.03,
+              0.8,
+              0.33,
+              0.96
+            ]
+          },
+          {
+            "who": "Young man in jacket and hoodie, lying on the right of the blanket",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.55,
+                0.82,
+                0.64,
+                0.88
+              ]
+            ],
+            "feetBox": [
+              0.63,
+              0.77,
+              1,
+              0.99
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman in checked coat and long skirt, lying on the left of the blanket",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older woman in the checked coat. She lies on her back with her head to the right and her feet to the left. Her arm runs from the shoulder down along her near side, so it is her LEFT arm. We see the BACK of the hand. The fingers point down and to the left, and the thumb is on the viewer's left, on the side nearest her body.",
+            "fingers": [
+              "thumb (leftmost, on the body side, angled slightly outward)",
+              "index finger",
+              "middle finger (longest)",
+              "ring finger",
+              "little finger (rightmost, shortest)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman in checked coat and long skirt, lying on the left of the blanket",
+            "part": "feet",
+            "legs": "She lies on her back with her head at upper right and her knees up and feet toward the viewer at lower left. Her RIGHT leg is the one on the left of the picture and her LEFT leg is on the right. The inner side of the right leg faces right, and the inner side of the left leg faces left. The two legs face each other.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Young man in jacket and hoodie, lying on the right of the blanket",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the young man in the jacket and hoodie. He lies on his back with his head toward the top of the picture and his feet toward us. His sleeve runs up to his shoulder on the viewer's left side of his body, so this is his LEFT arm. We see the back of the hand, with the fingers pointing down toward us. For a left hand seen from the back with the fingers pointing down, the thumb should be on the viewer's LEFT, and it is.",
+            "fingers": [
+              "thumb (leftmost, on the viewer's left, lies close alongside the index finger)",
+              "index finger",
+              "middle finger (longest)",
+              "ring finger",
+              "little finger (short, angled out on the viewer's right)"
+            ],
+            "pass": true,
+            "problems": [
+              "Minor: the thumb lies nearly parallel to the other fingers and looks a little like a fifth finger, but it is on the correct side.",
+              "Minor: the knuckle marks are sketchy, but the hand has no extra, fused or forked fingers, and the wrist comes out of the sleeve cleanly."
+            ]
+          },
+          {
+            "who": "Young man in jacket and hoodie, lying on the right of the blanket",
+            "part": "feet",
+            "legs": "The man lies on his back with his head at the left and his feet at the lower right. The near leg (lower in the picture) is his RIGHT. The far leg (upper, running off to the right) is his LEFT. The inner side of the right leg faces up and toward the left leg. The inner side of the left leg faces down toward the right leg.",
+            "feet": [
+              {
+                "leg": "right (near, lower)",
+                "insideSide": "upper/right side of the picture, toward the other leg",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (far)",
+                "insideSide": "not visible, hidden by grass at the right edge",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Make a Wish on Gemini",
+      "angle": "high-angle looking down from a rooftop, one-point perspective",
+      "headlineZone": "column-left",
+      "highlightElement": "a small paper wish lantern held in the girl's hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): editorial illustration in clean ink line and flat colour, fine worn black contour, one cel-shadow tone per surface, thin-line texture such as slate roof tiles and chimney brick courses, risograph feel with paper grain. The left 45% of the picture, top to bottom, is plain flat ground colour #25163B with no detail. The subject fills the right side and bleeds off the right edge: a very high-angle view down onto a sloping slate roof of a British terrace at night, tiles drawn as rows of thin lines in #736F7C and #25163B, a brick chimney, hard-edged pools of pale #E9DFFE starlight and violet #8D2EEE shadow shapes. Two figures sit on the roof ridge seen from behind and above, small: a Black British grandmother with skin #736F7C wearing a long dark wool coat draped over her shoulders like a cape over an oatmeal cardigan, flowing grey midi skirt, chunky white-and-silver sneakers; and a young Chinese-British girl with skin #E9DFFE, round glasses, in a fuzzy oversized crewneck and extra-wide pleated trousers, pointing upward. Faces minimal, profile, a few lines. Correct anatomy, five fingers, natural thumbs. A small paper lantern in the girl's hand is solid lime (#B5E643), the only lime thing in the whole image; the lantern is the focal point. No text, no logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "older woman in long coat and grey skirt, feet: Both shoes are drawn as the same shoe, not mirrored. Each shows the same side wall, with the fuller sole on the lower-left, and the toes point the same way.; The picture-left shoe is on the right leg. Its fuller outer sole is on the left and its inside faces the other foot, so it is correct.; The picture-right shoe is on the left leg. It has the same fuller outer sole on the lower-left, so its inside is on the right, away from the other leg. It is a right shoe on a left foot, so the shoes are not a mirrored pair. Swap: draw the left shoe on the left leg.",
+          "young girl in fluffy sweater pointing up, hand 2: The fist is a pale pink blob with 3-4 diagonal lines. The individual fingers are hard to count and look fused.; No thumb can be identified. For a right hand gripping the handle, it should wrap around on the viewer's right, but it is missing or hidden in a way that does not read as natural.; The wrist is confusing. The forearm is a flat purple band with a greenish patch beneath it, which doesn't match the pink skin of the hand and doesn't read clearly as skin or sleeve.; The bottle handle straps pass in and out of the fist ambiguously. One strap comes from under the palm and the other from the top right edge, so it is unclear how the grip works.",
+          "young girl in fluffy sweater pointing up, feet: Both sneakers are drawn as the same shoe, not a mirrored pair. Each shows the same side wall at its lower-left, with the laces on the upper-right and the sole curving the same way.; The lower-left shoe is on her right leg, but its inside faces away from the other leg (down-left). Swap: draw the right shoe on the right leg.; The upper-right shoe is on her left leg, and its inside faces the other leg, so it is correct."
+        ],
+        "people": [
+          {
+            "who": "older woman in long coat and grey skirt",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.39,
+                0.6,
+                0.48,
+                0.65
+              ]
+            ],
+            "feetBox": [
+              0.62,
+              0.67,
+              0.82,
+              0.8
+            ]
+          },
+          {
+            "who": "young girl in fluffy sweater pointing up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.79,
+                0.335,
+                0.85,
+                0.375
+              ],
+              [
+                0.7,
+                0.46,
+                0.76,
+                0.5
+              ]
+            ],
+            "feetBox": [
+              0.67,
+              0.52,
+              0.88,
+              0.67
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older woman in long coat and grey skirt",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older woman in the long grey coat. Tracing it up, the sleeve cuff and arm come from her shoulder on the viewer's left. She faces us, with her cardigan front visible, so this is her RIGHT arm. It hangs down beside her, and her hand rests flat on the roof. We see the BACK of the hand, and the thumb is on the viewer's right, on the side towards her torso.",
+            "fingers": [
+              "little finger (far left, small fingertip with nail)",
+              "ring finger",
+              "middle finger",
+              "index finger (longest, pointing down and slightly left, separated by a gap)",
+              "thumb (short digit on the right, towards her body)"
+            ],
+            "pass": true,
+            "problems": [
+              "No clear fault. It is a right hand, back towards us, resting palm-down with the fingers pointing towards the viewer. Five digits are visible: four fingers grouped on the left and one thumb on the right. The thumb sits on the torso side, which is correct for a palm-down right hand. The wrist joins the cuff cleanly and is not broken. The fingers are stylised and a little cramped and the little finger is tiny, but nothing is fused, forked or extra."
+            ]
+          },
+          {
+            "who": "older woman in long coat and grey skirt",
+            "part": "feet",
+            "legs": "She faces the viewer, so her RIGHT leg is on the picture's left and her LEFT leg is on the picture's right. The inner side of the picture-left leg faces right, and the inner side of the picture-right leg faces left. Both knees and ankles look fine.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both shoes are drawn as the same shoe, not mirrored. Each shows the same side wall, with the fuller sole on the lower-left, and the toes point the same way.",
+              "The picture-left shoe is on the right leg. Its fuller outer sole is on the left and its inside faces the other foot, so it is correct.",
+              "The picture-right shoe is on the left leg. It has the same fuller outer sole on the lower-left, so its inside is on the right, away from the other leg. It is a right shoe on a left foot, so the shoes are not a mirrored pair. Swap: draw the left shoe on the left leg."
+            ]
+          },
+          {
+            "who": "young girl in fluffy sweater pointing up",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the young girl in the fluffy sweater. Her raised arm runs from the far shoulder, behind her face, up to the box, so it is her left arm. We see the back of the hand, with the fingers pointing up and the thumb on the viewer's right.",
+            "fingers": [
+              "index finger: extended, pointing up and to the right",
+              "thumb: extended to the lower right, on the viewer's right side, pointing away from her body",
+              "middle finger: curled into the palm, mostly hidden",
+              "ring finger: curled and hidden",
+              "little finger: curled and hidden"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "young girl in fluffy sweater pointing up",
+            "part": "hand 2",
+            "arm": "The girl's RIGHT arm. It runs from her shoulder down the viewer's-left side of her torso to the elbow, then forward to the hand holding the bottle handle. Her other arm is the one pointing up. We see the back or side of the fist, with the knuckles toward the viewer. The thumb should be on the viewer's right, wrapped over the handle, but it is not visible.",
+            "fingers": [
+              "index finger (curled, one of the diagonal finger lines)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, possibly merged with the others)",
+              "thumb: not clearly visible, no distinct thumb shape"
+            ],
+            "pass": false,
+            "problems": [
+              "The fist is a pale pink blob with 3-4 diagonal lines. The individual fingers are hard to count and look fused.",
+              "No thumb can be identified. For a right hand gripping the handle, it should wrap around on the viewer's right, but it is missing or hidden in a way that does not read as natural.",
+              "The wrist is confusing. The forearm is a flat purple band with a greenish patch beneath it, which doesn't match the pink skin of the hand and doesn't read clearly as skin or sleeve.",
+              "The bottle handle straps pass in and out of the fist ambiguously. One strap comes from under the palm and the other from the top right edge, so it is unclear how the grip works."
+            ]
+          },
+          {
+            "who": "young girl in fluffy sweater pointing up",
+            "part": "feet",
+            "legs": "Seated at an angle with the legs pointing down-right. Her right leg is the lower-left one in the crop, and her left leg is the upper-right one. The inner side of the right leg faces up-right toward the left leg. The inner side of the left leg faces down-left toward the right leg.",
+            "feet": [
+              {
+                "leg": "right (lower-left in picture)",
+                "insideSide": "left (lower-left, away from the other leg)",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "left (upper-right in picture)",
+                "insideSide": "left (lower-left, toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both sneakers are drawn as the same shoe, not a mirrored pair. Each shows the same side wall at its lower-left, with the laces on the upper-right and the sole curving the same way.",
+              "The lower-left shoe is on her right leg, but its inside faces away from the other leg (down-left). Swap: draw the right shoe on the right leg.",
+              "The upper-right shoe is on her left leg, and its inside faces the other leg, so it is correct."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "December's Slow Rain of Light",
+      "angle": "one-point interior looking out through a big window",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "a mug of tea on the windowsill",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean ink line, flat colour, one cel-shadow tone per surface, stepped glows, floorboard and window-frame line texture, risograph print feel with paper grain. The top 22% and bottom 22% of the picture are plain flat ground colour #25163B with no detail. The middle band holds a one-point-perspective interior: a dim living room looking toward a large multi-pane window with curtains pulled aside, floorboards converging in thin lines in #736F7C and #25163B. Through the window a violet #8D2EEE stepped-band night sky rains thin white and lilac meteor streaks over rooftops. A man in his sixties seen from behind in the centre, skin #736F7C, bald with a heavy brow just visible in profile, wearing an oversized oxford-style shirt in #E9DFFE worn open and untucked over a dark tee, wide dark trousers stacking over chunky loafers; beside him a small Pakistani-British woman with skin #E9DFFE in a headscarf of #8D2EEE tones, a boxy cropped twill jacket, full dark midi skirt, both leaning on the sill, wrapped in a blanket. Faces tiny, few lines. Correct anatomy, five fingers. Hard-edged pools of starlight on the floor. The mug of tea on the windowsill is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "bald man in white shirt (left, seen from behind), hand 1: The hand is a wedge or mitten shape with a single pointed tip. The fingers are not drawn separately, so they cannot be counted one by one.; The thumb cannot be told apart from the fingers, so its side cannot be checked against a left hand seen from the back.; The wrist and hand blend into one lump. The heel of the palm bulges oddly at the bottom, and the hand looks more like a foot than a hand.; The hand does not read as a believable left hand resting on the sill.",
+          "bald man in white shirt (left, seen from behind), hand 2: The thumb is on the wrong side. It points out to the viewer's right, away from the man's body. A right hand seen from behind with the back up should have its thumb on the viewer's left, towards the body. The hand reads as a left hand stuck onto a right arm.; The curled fingers are drawn as a lumpy mass divided by a few short lines. The count is ambiguous and the fingers look fused, with the little finger barely defined.; The hand shape does not follow the wrist and forearm direction, so the wrist and hand junction looks awkward."
+        ],
+        "people": [
+          {
+            "who": "bald man in white shirt (left, seen from behind)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.14,
+                0.55,
+                0.23,
+                0.6
+              ],
+              [
+                0.42,
+                0.55,
+                0.52,
+                0.62
+              ]
+            ],
+            "feetBox": [
+              0.21,
+              0.58,
+              0.45,
+              0.81
+            ]
+          },
+          {
+            "who": "woman in purple headscarf and skirt (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.55,
+                0.57,
+                0.63,
+                0.62
+              ]
+            ],
+            "feetBox": [
+              0.64,
+              0.71,
+              0.78,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "bald man in white shirt (left, seen from behind)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the bald man in the white shirt, who is seen from behind. His arm runs down from his shoulder on the viewer's left, so it is his LEFT arm. The hand rests flat on the window sill, and we see the back of the hand. The fingers point to the viewer's left, away from his body. The thumb should be on the far side, toward the window.",
+            "fingers": [
+              "One tapering, pointed digit extends to the left. It could be the index finger or the thumb, and it is unclear which.",
+              "No separate middle, ring or little finger can be seen.",
+              "No clear thumb can be seen, and it has no distinct position."
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a wedge or mitten shape with a single pointed tip. The fingers are not drawn separately, so they cannot be counted one by one.",
+              "The thumb cannot be told apart from the fingers, so its side cannot be checked against a left hand seen from the back.",
+              "The wrist and hand blend into one lump. The heel of the palm bulges oddly at the bottom, and the hand looks more like a foot than a hand.",
+              "The hand does not read as a believable left hand resting on the sill."
+            ]
+          },
+          {
+            "who": "bald man in white shirt (left, seen from behind)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the bald man in the white shirt, seen from behind. His forearm comes out of the rolled white sleeve and runs back up to his shoulder on the viewer's right side of his body. Because his back is to us, that makes it his RIGHT arm. We see the back of the hand, with the fingers curling over the sill edge. For a right hand with the back towards us, the thumb should be on the viewer's LEFT, next to his body. Here the thumb is on the viewer's RIGHT, on the outer side.",
+            "fingers": [
+              "thumb (extended to the right, towards the mug)",
+              "index (curled over the sill edge)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, at the far lower edge)"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is on the wrong side. It points out to the viewer's right, away from the man's body. A right hand seen from behind with the back up should have its thumb on the viewer's left, towards the body. The hand reads as a left hand stuck onto a right arm.",
+              "The curled fingers are drawn as a lumpy mass divided by a few short lines. The count is ambiguous and the fingers look fused, with the little finger barely defined.",
+              "The hand shape does not follow the wrist and forearm direction, so the wrist and hand junction looks awkward."
+            ]
+          },
+          {
+            "who": "bald man in white shirt (left, seen from behind)",
+            "part": "feet",
+            "legs": "Seen from behind: the man's LEFT leg is on the left of the picture and his RIGHT leg is on the right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "toward the viewer / picture-right (the toe is turned to the right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "picture-left / away from the viewer (the toe is turned outward to the right)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in purple headscarf and skirt (right)",
+            "part": "hand 1",
+            "arm": "The woman in the purple headscarf and skirt. She is seen from behind and in profile, facing left and away from us, so the boxed arm on the viewer's left side of her body is her LEFT arm. It runs from her shoulder, down the grey jacket sleeve, to the wrist at the window sill. We see the back of the hand, with the palm down on the sill, fingers pointing down and left, and the thumb on the viewer's left (outer side, away from her torso).",
+            "fingers": [
+              "thumb (short, thin, upper left, pointing away from her body)",
+              "index finger (left)",
+              "middle finger",
+              "ring finger",
+              "little finger (right, nearest her body)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "woman in purple headscarf and skirt (right)",
+            "part": "feet",
+            "legs": "The woman is seen from behind, facing the window. Her LEFT leg is on the picture-left, and its inner side faces picture-right. Her RIGHT leg is on the picture-right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right (toward the other leg). The toe angles out to the left, and the visible side is mostly the outer side of the shoe.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left (toward the other leg). The toe angles out to the right, and the rounded toe end is at the lower right.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "A Sky Full of Geminids",
+      "angle": "lone object in a big sky, a telescope tiny on a hilltop, slight fish-eye",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a thermos flask on the tripod table",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): editorial illustration in clean ink line and flat colour, worn fine black contour, one cel-shadow tone per surface, short hatched grass blades, stepped sky bands, risograph print feel with paper grain. Stretch-sides layout: the left 30% and right 30% strips are plain flat ground colour #25163B for the full height with no detail. The subject stands in a central column 40% wide, top to bottom: a tall slight fish-eye view of a grassy hilltop, a dry-stone wall curving in the foreground with hatched stones, a tall night sky rising above in stepped bands from #25163B through #8D2EEE to #E9DFFE glow near the horizon, thin white meteor streaks falling. Small in the lower middle, a stargazer seen from behind, a tall Nigerian-British man with skin #736F7C wearing a long muted wool overcoat open over a bright-free pale hoodie with hood out, slim cropped trousers, white sneakers, black beanie, beside a small telescope on a tripod and a little folding table. Face not visible, absorbed, hands drawn with five fingers and natural thumbs. A thermos flask on the table is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Stargazer in long coat, seen from behind, standing at the telescope, hand 1: The fingers merge into one lumpy mass. I can't count four fingers plus a thumb one by one, and the finger lines look fused.; The thumb can't be identified. The top lump against the tube could be a thumb or a knuckle, so I can't confirm it sits on the correct side for a right hand seen from the back.; A stray white highlight at the lower right looks like a tooth or gap between fingers rather than a fingernail or knuckle.; The wrist is cluttered where it meets the telescope's focuser and eyepiece holder. Strange white sparkles and overlapping shapes make it look like the wrist is broken or fused with the telescope.; The grip is unclear: the hand sits over the mount's top knob, but no fingers visibly wrap around it.",
+          "Stargazer in long coat, seen from behind, standing at the telescope, feet: Both shoes are drawn the same way round, with toes pointing right, laces on the same side and the same sole profile. They are copies, not a mirrored pair.; Because of this, the inside of the right-leg shoe faces right, away from the other leg. Its fuller outer curve faces the left foot.; Swap: draw the right shoe on the right leg, mirrored so its inside faces left toward the left leg. The left-leg shoe can stay."
+        ],
+        "people": [
+          {
+            "who": "Stargazer in long coat, seen from behind, standing at the telescope",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.51,
+                0.485,
+                0.57,
+                0.525
+              ]
+            ],
+            "feetBox": [
+              0.395,
+              0.6,
+              0.5,
+              0.675
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Stargazer in long coat, seen from behind, standing at the telescope",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the stargazer in the long coat, seen from behind. The arm runs from the shoulder on the viewer's right, so it is their RIGHT arm. We see the back of the hand, with the fingers pointing right and forward. A right hand seen like this should have its thumb on the side nearest the body, which is the upper edge against the telescope tube.",
+            "fingers": [
+              "thumb (unclear, possibly the lump at the top against the tube)",
+              "index (curled, hard to separate)",
+              "middle (curled, hard to separate)",
+              "ring (curled, hard to separate)",
+              "little (curled, partly hidden near the mount knob)"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers merge into one lumpy mass. I can't count four fingers plus a thumb one by one, and the finger lines look fused.",
+              "The thumb can't be identified. The top lump against the tube could be a thumb or a knuckle, so I can't confirm it sits on the correct side for a right hand seen from the back.",
+              "A stray white highlight at the lower right looks like a tooth or gap between fingers rather than a fingernail or knuckle.",
+              "The wrist is cluttered where it meets the telescope's focuser and eyepiece holder. Strange white sparkles and overlapping shapes make it look like the wrist is broken or fused with the telescope.",
+              "The grip is unclear: the hand sits over the mount's top knob, but no fingers visibly wrap around it."
+            ]
+          },
+          {
+            "who": "Stargazer in long coat, seen from behind, standing at the telescope",
+            "part": "feet",
+            "legs": "Seen from behind: the picture-left leg is the person's LEFT, and its inner side faces right. The picture-right leg is the person's RIGHT, and its inner side faces left. Both legs are straight and the ankles look fine.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both shoes are drawn the same way round, with toes pointing right, laces on the same side and the same sole profile. They are copies, not a mirrored pair.",
+              "Because of this, the inside of the right-leg shoe faces right, away from the other leg. Its fuller outer curve faces the left foot.",
+              "Swap: draw the right shoe on the right leg, mirrored so its inside faces left toward the left leg. The left-leg shoe can stay."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

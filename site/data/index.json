@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-12",
+    "issue": 71,
+    "colour": "Violet",
+    "headline": "A Sky Full of Geminids",
+    "bg": "#8D2EEE",
+    "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP156450.jpg",
+    "display": "Instrument Serif",
+    "text": "Inter Tight",
+    "css": "https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight&display=swap"
+  },
+  {
     "date": "2026-12-11",
     "issue": 70,
     "colour": "Magenta",

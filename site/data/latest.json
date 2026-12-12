@@ -301,7 +301,12 @@
         "creator": "radioape",
         "creatorUrl": "https://sketchfab.com/radioape"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-12/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "meteorite",
@@ -316,7 +321,12 @@
         "creator": "Virtual Museums of Małopolska",
         "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-12/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "armillary sphere",
@@ -331,7 +341,12 @@
         "creator": "KRei",
         "creatorUrl": "https://sketchfab.com/krei1012"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-12/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

@@ -1,5 +1,22 @@
 [
   {
+    "issue": 71,
+    "date": "2026-12-12",
+    "title": "A Sky Full of Geminids",
+    "designer": "Daily Poster",
+    "image": "showcase/071-a-sky-full-of-geminids.jpg",
+    "postManually": true,
+    "typeUsed": "Inter Tight (Rasmus Andersson), from Google Fonts"
+  },
+  {
+    "issue": 71,
+    "date": "2026-12-12",
+    "title": "December's Slow Rain of Light",
+    "designer": "Daily Poster",
+    "image": "showcase/071-decembers-slow-rain-of-light.jpg",
+    "archiveOnly": true
+  },
+  {
     "issue": 70,
     "date": "2026-12-11",
     "title": "The Road Well Taken",

@@ -112,6 +112,26 @@
    "flipDark": "#8D2EEE",
    "flipPale": "#25163B",
    "text": "#25163B"
+  },
+  "d": {
+   "finish": "inked-deboss",
+   "stock": "board",
+   "hl": "#B5E643",
+   "t1": 0.4,
+   "t2": 0.8,
+   "drag": 26,
+   "subline": "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
+   "fill": "#F0E9FE",
+   "onFill": "#25163B",
+   "bg": "#25163B",
+   "dk": "#180D29",
+   "mid": "#8D2EEE",
+   "hi": "#E9DFFE",
+   "type": "#E9DFFE",
+   "flipDark": "#E9DFFE",
+   "flipPale": "#25163B",
+   "text": "#E9DFFE",
+   "smooth": true
   }
  },
  "c3": {

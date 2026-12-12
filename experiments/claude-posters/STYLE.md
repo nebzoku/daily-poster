@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 78 (12 Dec 2026): a turning object keeps one texture all the way round
+- **Use the turntable's frames on every frame of a loop, the rest included** (Ben on 071 2B: the lime globe switching
+  off and on was fine, "but the texture in the whole of the dial changes too, it would be better if the texture and
+  shading was consistent the whole way through"). The first version showed the full-size still render at rest and the
+  smaller 24-frame turntable while it turned, so the threshold's grain jumped as it started and stopped. A moving
+  poster now draws the object from `spinFrames`-style frames throughout; only the still poster uses the full-size
+  render (`window.__STILL` in `concepts/071-c2.tpl.js`).
+- **A smooth option for 3D renders** (Ben asked to see the render's own luminance without the threshold): `C.smooth`
+  maps the render's light and shade through the three inks as a tritone (`tone()`), kept as drawn by `printAll` (`keep`),
+  the type still flipping over it. 071 2D is the first.
+
 ### Round 77 (12 Dec 2026): a photograph as shot, printed subtly; a standing move, two processes in turn
 - **Sometimes use the photograph as it is** (Ben, 12 Dec, asking "why we never use photography as it is?", then on the
   071 test: "the photography version looks amazing"). One concept, on any style day where a brief photo can carry the

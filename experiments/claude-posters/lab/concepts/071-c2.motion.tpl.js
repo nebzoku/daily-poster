@@ -65,17 +65,28 @@ const SETUP = async (C) => {
   let useFill = null;
   return async (t) => {
     seed(N);
-    const u = turnOf(t), still = u <= 0 || u >= 1, im = still ? hi : raw[Math.round(u * 24) % 24];
+    const u = turnOf(t), still = u <= 0 || u >= 1;
+    // the still poster uses the full-size render; the moving one uses the turntable's own frames the whole way through,
+    // rest included, so the texture and shading never jump when it starts and stops turning (Ben, 12 Dec, on 2B)
+    const im = window.__STILL && still ? hi : raw[Math.round(u * 24) % 24];
     const oc = objAt(im), ik = inksOf(oc);
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
     if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, oc); snap('place-armillary', p); }
     if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(ik.sil, C.dk)); snap('step-tone-1', p); }
-    draw(g, tint(ik.dk, C.dk)); draw(g, tint(ik.mid, C.mid)); draw(g, tint(ik.hi, C.hi));
-    snap('step-tone-2', out);
+    // C.smooth (Ben, 12 Dec: "just luminance of the 3D render without the threshold"): the render's own light and shade
+    // mapped smoothly through the three inks (a tritone), kept as drawn by printAll; otherwise three flat inks
     const globe = inter(circleMask(ball.x, ball.y, ball.r), ik.sil);
-    if (still) draw(g, tint(inter(globe, union(ik.mid, ik.hi)), C.hl));   // the globe's lit side in lime, its shadow stays dark, so it still reads round
+    if (C.smooth) {
+      draw(g, inter(tone(oc, [C.dk, C.mid, C.hi]), ik.sil));
+      snap('step-tone-2', out);
+      if (still) draw(g, inter(tone(oc, [C.dk, C.hl, C.hl]), globe));   // the globe in lime, shaded by its own light
+    } else {
+      draw(g, tint(ik.dk, C.dk)); draw(g, tint(ik.mid, C.mid)); draw(g, tint(ik.hi, C.hi));
+      snap('step-tone-2', out);
+      if (still) draw(g, tint(inter(globe, union(ik.mid, ik.hi)), C.hl));   // the globe's lit side in lime, its shadow stays dark, so it still reads round
+    }
     snap('place-globe', out);
     if (useFill === null) useFill = C.fillAlways || Math.max(...lineBoxes.map((b) => busyBehind(out, b))) > 0.2;
     const smallOn = (gg) => { if (useFill) { draw(gg, tint(fill, C.fill)); draw(gg, tint(sm, C.onFill)); } else draw(gg, tint(sm, C.text)); };
@@ -87,7 +98,7 @@ const SETUP = async (C) => {
     const onDark = inter(head, union(ik.dk, ik.mid)), onPale = inter(head, ik.hi), outside = cut(head, ik.sil);
     snapLines(union(tint(outside, C.type), tint(onDark, C.flipDark), tint(onPale, C.flipPale)), R);
     const pr = (gg, k) => {
-      printAll(gg, C, { seed: 7122, wear: 0.14 * k, spread: Math.min(0.85, 0.24 * k), shapes: [ik.sil] });
+      printAll(gg, C, { seed: 7122, wear: 0.14 * k, spread: Math.min(0.85, 0.24 * k), ...(C.smooth ? { keep: [ik.sil] } : { shapes: [ik.sil] }) });   // a smooth image keeps its tone, its edge printed
       smallOn(gg);
       const ink = { wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) };
       printHead(gg, outside, C.type, C.finish, { bg: C.bg, seed: 7123, ...ink });

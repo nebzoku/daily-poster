@@ -238,5 +238,58 @@
    "type": "#E9DFFE",
    "text": "#E9DFFE"
   }
+ },
+ "c4": {
+  "a": {
+   "finish": "crisp",
+   "stock": "smooth",
+   "crop": [
+    0.1375,
+    0.12,
+    0.4156,
+    0.88
+   ],
+   "sublines": [
+    "The Geminid meteor shower reaches its peak this weekend, lighting up the December night sky.",
+    "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
+    "Each streak is a tiny grain of space debris burning up as Earth passes through its trail."
+   ],
+   "type": "#E9DFFE",
+   "text": "#E9DFFE"
+  },
+  "b": {
+   "finish": "crisp",
+   "stock": "smooth",
+   "crop": [
+    0.1375,
+    0.12,
+    0.4156,
+    0.88
+   ],
+   "sublines": [
+    "The Geminid meteor shower reaches its peak this weekend, lighting up the December night sky.",
+    "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
+    "Each streak is a tiny grain of space debris burning up as Earth passes through its trail."
+   ],
+   "type": "#FFFFFF",
+   "text": "#FFFFFF"
+  },
+  "c": {
+   "finish": "crisp",
+   "stock": "smooth",
+   "crop": [
+    0.1375,
+    0.12,
+    0.4156,
+    0.88
+   ],
+   "sublines": [
+    "The Geminid meteor shower reaches its peak this weekend, lighting up the December night sky.",
+    "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
+    "Each streak is a tiny grain of space debris burning up as Earth passes through its trail."
+   ],
+   "type": "#B999F3",
+   "text": "#E9DFFE"
+  }
  }
 }

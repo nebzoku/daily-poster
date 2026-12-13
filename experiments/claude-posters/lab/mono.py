@@ -43,7 +43,7 @@ def mono(cw, paper=PAPER, hint=True):
     out = {k: conv(k, v) for k, v in cw.items()}
     if gk: out[gk] = paper
     # the headline and small type in strong ink: a type colour that came out a weak mid grey goes near-black
-    for k in ('type', 'text'):
+    for k in ('type', 'text') if gk else ():   # only on a paper ground (a photo poster keeps its pale type)
         if isinstance(out.get(k), str) and HEX.match(out[k]) and lum(paper) - lum(out[k]) < 0.55: out[k] = '#1C1C18'
     if str(out.get('finish', '')).startswith('foil'): out['finish'] = 'screen'
     if out.get('stock') == 'board' and not str(out.get('finish', '')).startswith(('foil', 'varnish-raised')): out['stock'] = 'uncoated'

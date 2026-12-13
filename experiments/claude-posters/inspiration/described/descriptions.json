@@ -139,5 +139,32 @@
   "source": "ben",
   "description": "A white sheet divided into a loose grid by faint lines and a regular pattern of small dots. Huge black letters, drawn as irregular stretched strokes with tapered ends and blobby joins, one letter per cell, alternate with compartments of small monospaced text (title, date, contact). The dots act as anchor points the strokes seem pulled between: precise structure against expressive, wobbly letterforms.",
   "type": "expressive drawn display letters; mono with serifs (typewriter) for the text"
+ },
+ {
+  "id": "ben-14",
+  "account": "grapharchive",
+  "date": "2026-12-13",
+  "permalink": null,
+  "source": "ben",
+  "description": "Four objects as coarse black halftone photographs on one flat, vivid ground colour: one big rounded form on the left with a face inside it, three smaller ones stacked down the right. Between them a compact two-language text block in a plain grotesque, small page numbers placed beside each picture, and a column of vertical serif titles and a barcode running up the left edge. One ink on one colour, like a riso or a single-colour book cover.",
+  "type": "black halftone photos in one ink; small grotesque sans text; small serif set vertically for the titles"
+ },
+ {
+  "id": "ben-15",
+  "account": "grapharchive",
+  "date": "2026-12-13",
+  "permalink": null,
+  "source": "ben",
+  "description": "A pale sheet where bold black grotesque information is stacked tight down the upper left (names, place, date, address), overlapping a loose scatter of small greyscale photographs of printed matter. Big loose handwritten scrawl in black pen runs across everything. A heavy two-line name sits bottom right, a tiny mono index of numbered categories in columns beneath it, and a strong orange panel runs down the right edge with a short heading at its top.",
+  "type": "bold grotesque sans, tightly leaded, sentence case; tiny mono for the index; real handwriting over the top"
+ },
+ {
+  "id": "ben-16",
+  "account": "grapharchive",
+  "date": "2026-12-13",
+  "permalink": null,
+  "source": "ben",
+  "description": "The top half is an official form: a huge pale numeral and letter mark, a dark horizontal title strip, rows of tiny printed labels with handwritten entries on dotted lines, checkbox-like categories circled by hand, and signatures. A wide empty pale band, then the bottom half is one plain photograph of a bare concrete corridor narrowing to a far opening, cropped edge to edge. All in restrained greys, so the picture and the paperwork feel like one document.",
+  "type": "small grotesque sans labels, bold sans for the title strip; real handwriting for the entries"
  }
 ]

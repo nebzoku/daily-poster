@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-13",
+  "style": "a",
+  "palette": [
+    "#473CED",
+    "#DDE3FF",
+    "#6E717E",
+    "#161B40",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A Fir Built Atom by Atom",
+      "angle": "very high angle looking straight down, with a giant instrument tip hanging from the top edge",
+      "headlineZone": "middle",
+      "highlightElement": "the single atom being placed at the very top of the tiny tree",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine, slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, stepped-band glows only, thin hatched line texture, risograph print feel with paper grain, calm and quietly humorous. Portrait 1:1.41. A plain flat band of #161B40 runs edge to edge across the middle third of the picture, with no detail and nothing crossing it. Above the band, a huge steel-grey (#6E717E and #DDE3FF) microscope probe housing with a needle-thin tip descends from the top edge and ends before the band. Below the band, seen from high above, a tiny fir-tree shape built from round atom spheres (#DDE3FF and #473CED, black outlines, ball-and-stick bonds) in stacked triangular tiers stands on a hatched crystal surface of dark #161B40 and #473CED lattice dots, with faint stepped rings of glow around it. A single atom sits at the top of the tree. The single top atom is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No people, no text, no letters, no logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "O Molecular Christmas Tree",
+      "angle": "one-point interior perspective of a laboratory, seen from behind and slightly to the side",
+      "headlineZone": "column-left",
+      "highlightElement": "the star atom at the top of the fir-tree molecule on the big monitor",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour lines with small breaks, one cel-shadow tone per surface, hard-edged shadows and pools of light, thin hatched texture, risograph feel with paper grain, calm, warm and observant. Portrait 1:1.41. The left 45% of the picture, top to bottom, is plain flat #DDE3FF ground with no detail. The subject fills the right side: a one-point-perspective dark microscopy lab in #161B40 and #473CED, with a long bench running toward a vanishing point and a large monitor on the end wall showing a symmetrical fir-tree molecule of small dot atoms joined by lines. A woman in her fifties, skin #6E717E, stands in three-quarter profile from a distance, absorbed, with a tiny dash for eyes, a single-line nose, short mouth, oversized square glasses, grey hair in a low knot, small collar brooch. She wears a cropped rib-knit funnel-neck sweater in #473CED over a gingham shirt in #DDE3FF and #6E717E with the tails hanging out, a full dark drawstring midi skirt in #161B40, hands in its pockets, chunky lace-up work boots with pale laces. Her skin is the same #6E717E on face and neck. The star atom at the top of the tree on the monitor is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "older woman in blue sweater, standing in lab",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.67,
+                0.56,
+                0.75,
+                0.64
+              ],
+              [
+                0.82,
+                0.58,
+                0.9,
+                0.67
+              ]
+            ],
+            "feetBox": [
+              0.64,
+              0.83,
+              0.88,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "older woman in blue sweater, standing in lab",
+            "part": "hand 1",
+            "arm": "The older woman's arm: she is turned in profile, facing viewer's left, so the boxed arm on the viewer's left is her right arm. The sleeve runs from her right shoulder down to a hand pushed into the skirt pocket. No palm or back of the hand is visible. Only the cuff shows, so the thumb side can't be determined.",
+            "fingers": [],
+            "pass": true,
+            "problems": [
+              "No fingers are visible. The hand is tucked inside the skirt pocket, and only the sweater cuff, a white shirt cuff and a small gray sliver of wrist or hand at the pocket opening show.",
+              "There are no extra fingers, no second thumb, and nothing fused or forked.",
+              "The wrist doesn't look broken, because the sleeve cuff disappears naturally into the pocket.",
+              "Minor: the gray sliver at the pocket edge is ambiguous but plausible as the inside of the pocket or the wrist."
+            ]
+          },
+          {
+            "who": "older woman in blue sweater, standing in lab",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the older woman in the blue ribbed sweater. She is seen mostly in profile, facing viewer's left, with her torso turned slightly toward us. The boxed arm is the one on the viewer's right, running down from her shoulder at about x=600, y=470 to a cuff at about y=610. This is her left arm, since she faces left and we see her back-left side. The hand goes into her skirt pocket. The close-up shows only a gray, pocket-lining-like wedge under the gingham cuff, with no palm or back of hand visible.",
+            "fingers": [],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "older woman in blue sweater, standing in lab",
+            "part": "feet",
+            "legs": "The woman faces the viewer in a 3/4 pose. Her RIGHT leg is on the picture-left, and the side of it facing the other leg is the picture-right. Her LEFT leg is on the picture-right, and the side of it facing the other leg is the picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "toward the viewer/picture-right (the boot is in near-profile with its toe pointing left, so the inner side is the visible face and the heel is on the right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "picture-left (the toe points front-left toward the other foot, and the fuller outer curve of the sole is on the picture-right)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Smallest Tree Twinkles",
+      "angle": "extreme worm's-eye view looking straight up the tree",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the twinkling atom at the tip of the tree",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, glows drawn as stepped bands rather than soft gradients, thin hatched texture, risograph print feel with paper grain, calm and quietly humorous. Portrait 1:1.41. The left 30% and right 30% strips are plain flat #161B40 ground the whole height, with no detail. In the central column, 40% wide, top to bottom, we look up from the base of a towering molecular fir: tiers of large round atoms in #DDE3FF, #473CED and #6E717E with black outlines and ball-and-stick bonds narrow dramatically upward in strong perspective, each tier hatched on its shaded side, with a few hard cel shadows. Behind it a dark sky of stepped bands from #161B40 to #473CED, with a few small four-point sparkle shapes in #FFFFFF. At the very top, the last atom shines with a small starburst. The twinkling tip atom is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No people, no text, no letters, no logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "O Molecular Christmas Tree",
+      "angle": "cutaway scale view from slightly above, a giant hair filling the frame like a landscape",
+      "headlineZone": "bottom",
+      "highlightElement": "the tiny fir-tree molecule standing on the hair",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour: fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band glows only, thin hatched texture such as scale ridges, risograph print feel with paper grain, calm and quietly humorous. Portrait 1:1.41. The bottom 30% of the picture is plain flat #DDE3FF ground with no detail. The subject fills the top 70%: a gigantic human hair, drawn as a vast cylindrical tower in #161B40 and #6E717E with overlapping cuticle scales hatched in fine lines, sweeps diagonally from the top-left to the right edge, a tiny cutaway notch showing its pale #473CED inner core. On its curved top surface, very small by comparison and drawn with precise detail, stands a neat fir-tree molecule made of little dot atoms and bond lines in #FFFFFF and #473CED, with a faint stepped glow ring around it. Behind is a flat deep #473CED background with a few small dust specks. The tiny fir-tree molecule is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No people, no text, no letters, no logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

@@ -29,7 +29,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "A tall black-and-white technical sheet: fine rules, tables of numbers and boxed divisions packed edge to edge, with a strip of irregular black-and-white squares down the left side. Over the whole precise grid, one loose hand-drawn contour line in a single bright colour wanders and sometimes breaks into dots, and a small cluster of large solid circles in a second colour sits near the middle as the only big flat shapes. Small serif headings run along the top and bottom edges."
+  "description": "A tall black-and-white technical sheet: fine rules, tables of numbers and boxed divisions packed edge to edge, with a strip of irregular black-and-white squares down the left side. Over the whole precise grid, one loose hand-drawn contour line in a single bright colour wanders and sometimes breaks into dots, and a small cluster of large solid circles in a second colour sits near the middle as the only big flat shapes. Small serif headings run along the top and bottom edges.",
+  "type": "serif (small headings) with mono figures in the tables"
  },
  {
   "id": "ben-02",
@@ -37,7 +38,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "One big flat rectangle of colour fills most of the middle, left empty, and everything happens in the narrow border round it: a wide line of lettering across the top, a heavy title running vertically down the right edge, and a dense stack of condensed numerals and words packed tight along the bottom with tiny supporting text. A soft blurred circle in one corner and a couple of curved bright marks near the foot are the only rounded forms in a hard rectangular frame."
+  "description": "One big flat rectangle of colour fills most of the middle, left empty, and everything happens in the narrow border round it: a wide line of lettering across the top, a heavy title running vertically down the right edge, and a dense stack of condensed numerals and words packed tight along the bottom with tiny supporting text. A soft blurred circle in one corner and a couple of curved bright marks near the foot are the only rounded forms in a hard rectangular frame.",
+  "type": "condensed sans caps, heavy, for the title and the stacked numerals; a small serif for the address"
  },
  {
   "id": "ben-03",
@@ -45,7 +47,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "A single word set very large in a muted colour, its letters scattered one by one round an open ring: stepping down both sides and curving across the bottom, each letter at its own angle and loosely spaced, the ring never closed. Small compact blocks of black text gather at the top, a small centred heading sits in the hollow of the ring, and a few fine monospaced lines sit below it near the foot. Lots of empty space inside the ring."
+  "description": "A single word set very large in a muted colour, its letters scattered one by one round an open ring: stepping down both sides and curving across the bottom, each letter at its own angle and loosely spaced, the ring never closed. Small compact blocks of black text gather at the top, a small centred heading sits in the hollow of the ring, and a few fine monospaced lines sit below it near the foot. Lots of empty space inside the ring.",
+  "type": "mono with serifs (typewriter), large, for the scattered word and the text blocks"
  },
  {
   "id": "ben-04",
@@ -53,7 +56,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "The sheet split vertically: about two thirds a strong flat colour, carrying huge italic serif words in a second colour, set diagonally and cropped by the panel's edges, thick and thin strokes in strong contrast. The remaining third is a pale strip holding four small, orderly groups of information, each a little italic heading with tiny text turned sideways. A hard straight edge where the two panels meet puts the huge cropped type right against the tiny ordered blocks."
+  "description": "The sheet split vertically: about two thirds a strong flat colour, carrying huge italic serif words in a second colour, set diagonally and cropped by the panel's edges, thick and thin strokes in strong contrast. The remaining third is a pale strip holding four small, orderly groups of information, each a little italic heading with tiny text turned sideways. A hard straight edge where the two panels meet puts the huge cropped type right against the tiny ordered blocks.",
+  "type": "italic serif with high contrast, very large; tiny mono for the information groups"
  },
  {
   "id": "ben-05",
@@ -61,7 +65,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "The page filled edge to edge with black sans-serif text: larger, readable lines around the outside and much smaller, dense clusters inside that read as grey texture. Big soft pale shapes appear only through the change in density, the text bending and tapering around them in ragged narrow columns. One small outlined object (a paperclip-like line drawing) near a lower corner is the only accent."
+  "description": "The page filled edge to edge with black sans-serif text: larger, readable lines around the outside and much smaller, dense clusters inside that read as grey texture. Big soft pale shapes appear only through the change in density, the text bending and tapering around them in ragged narrow columns. One small outlined object (a paperclip-like line drawing) near a lower corner is the only accent.",
+  "type": "humanist sans for the readable text, mono for the tiny texture clusters"
  },
  {
   "id": "ben-06",
@@ -69,7 +74,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "A pale, softly lit cropped photograph of part of a body runs down the left and middle of the page, leaving a narrow pale column on the right. A tall column of small dense serif text sits over the photo, following the contour of the body's edge. Near the top right a smaller framed close-up floats, crossed by sideways text, a few scattered oversized characters and thin horizontal rules: abrupt jumps in image size and text direction."
+  "description": "A pale, softly lit cropped photograph of part of a body runs down the left and middle of the page, leaving a narrow pale column on the right. A tall column of small dense serif text sits over the photo, following the contour of the body's edge. Near the top right a smaller framed close-up floats, crossed by sideways text, a few scattered oversized characters and thin horizontal rules: abrupt jumps in image size and text direction.",
+  "type": "small serif text column; condensed sans for the scattered oversized characters"
  },
  {
   "id": "ben-07",
@@ -77,7 +83,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "The lower half is a tight close-up of a photograph turned into a coarse halftone dot screen in warm tones. Along its top edge the dots break away into scattered square fragments rising into the white space above, as if the picture is disintegrating. Above that, the words of a phrase fall down the page in loose staggered trails of single letters at changing sizes and offsets. A tall solid black bar near the top right edge and a couple of tiny labels beside the image are the rigid anchors."
+  "description": "The lower half is a tight close-up of a photograph turned into a coarse halftone dot screen in warm tones. Along its top edge the dots break away into scattered square fragments rising into the white space above, as if the picture is disintegrating. Above that, the words of a phrase fall down the page in loose staggered trails of single letters at changing sizes and offsets. A tall solid black bar near the top right edge and a couple of tiny labels beside the image are the rigid anchors.",
+  "type": "mono sans, lowercase, in mixed sizes"
  },
  {
   "id": "ben-08",
@@ -85,7 +92,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "A dense field of small bold uppercase words in one colour fills the page in rows, the rows repeatedly interrupted by white gaps whose placement reveals large diagonal and rounded empty shapes, with no illustration. Down the left and right edges the words stack tightly into near-solid vertical bands that hold the looser middle. In the lower half, short repeated phrases line up into compact columns that read as solid blocks of texture."
+  "description": "A dense field of small bold uppercase words in one colour fills the page in rows, the rows repeatedly interrupted by white gaps whose placement reveals large diagonal and rounded empty shapes, with no illustration. Down the left and right edges the words stack tightly into near-solid vertical bands that hold the looser middle. In the lower half, short repeated phrases line up into compact columns that read as solid blocks of texture.",
+  "type": "extended bold sans caps (wide grotesque)"
  },
  {
   "id": "ben-09",
@@ -93,7 +101,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "An open two-page spread: a large uppercase heading sits over a narrow text column on the left, balanced by a second column starting near the top right. Small solid black dots punctuate the paragraphs like markers. A large dashed circle spans the lower half across both pages, with tiny rotated labels and small pictograms placed round its circumference like a calendar dial. Corner page numbers and generous empty space at the bottom."
+  "description": "An open two-page spread: a large uppercase heading sits over a narrow text column on the left, balanced by a second column starting near the top right. Small solid black dots punctuate the paragraphs like markers. A large dashed circle spans the lower half across both pages, with tiny rotated labels and small pictograms placed round its circumference like a calendar dial. Corner page numbers and generous empty space at the bottom.",
+  "type": "grotesque sans caps for the heading, sans for the text"
  },
  {
   "id": "ben-10",
@@ -101,7 +110,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "Very thin geometric letters, built from long diagonals, open curves and circle segments, stretch across the top half with big open counters. Small greyscale cut-out images, an outlined oval label and a few hand-drawn marks overlap the fine lettering at irregular points. The lower half gathers a simple drawn face in an oval, a cropped photo, a pale rounded object and a dark branching shape around a compact block of black event details. An asymmetric, airy collage."
+  "description": "Very thin geometric letters, built from long diagonals, open curves and circle segments, stretch across the top half with big open counters. Small greyscale cut-out images, an outlined oval label and a few hand-drawn marks overlap the fine lettering at irregular points. The lower half gathers a simple drawn face in an oval, a cropped photo, a pale rounded object and a dark branching shape around a compact block of black event details. An asymmetric, airy collage.",
+  "type": "hairline geometric display letters; plain sans for the event details"
  },
  {
   "id": "ben-11",
@@ -109,7 +119,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "Tiny black letters and numerals scattered very far apart over a soft, pale, mottled photographic ground. A heading spaced out letter by letter along the top edge; single numbers and marks making a loose vertical path down the upper centre; a few lowercase letters stepping down diagonally beside a small number group on the left; a little cluster of slanted tiny text in the lower right corner. A thin white border round the image. Almost empty."
+  "description": "Tiny black letters and numerals scattered very far apart over a soft, pale, mottled photographic ground. A heading spaced out letter by letter along the top edge; single numbers and marks making a loose vertical path down the upper centre; a few lowercase letters stepping down diagonally beside a small number group on the left; a little cluster of slanted tiny text in the lower right corner. A thin white border round the image. Almost empty.",
+  "type": "small serif, widely letterspaced, with tiny sans in the corner"
  },
  {
   "id": "ben-12",
@@ -117,7 +128,8 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "Tiny monospaced words scattered over a tall white page in uneven rows, alternating dense passages with widely spread single words. A warped mesh of fine curved lines bulges from the top left; short thick rules and thin connector lines cut the text at different heights; near the lower middle a set of flattened concentric ellipses stretches across the words as the focal point. Reading paths break, bend and pick up again across the gaps."
+  "description": "Tiny monospaced words scattered over a tall white page in uneven rows, alternating dense passages with widely spread single words. A warped mesh of fine curved lines bulges from the top left; short thick rules and thin connector lines cut the text at different heights; near the lower middle a set of flattened concentric ellipses stretches across the words as the focal point. Reading paths break, bend and pick up again across the gaps.",
+  "type": "mono (typewriter), small"
  },
  {
   "id": "ben-13",
@@ -125,6 +137,7 @@
   "date": "2026-12-13",
   "permalink": null,
   "source": "ben",
-  "description": "A white sheet divided into a loose grid by faint lines and a regular pattern of small dots. Huge black letters, drawn as irregular stretched strokes with tapered ends and blobby joins, one letter per cell, alternate with compartments of small monospaced text (title, date, contact). The dots act as anchor points the strokes seem pulled between: precise structure against expressive, wobbly letterforms."
+  "description": "A white sheet divided into a loose grid by faint lines and a regular pattern of small dots. Huge black letters, drawn as irregular stretched strokes with tapered ends and blobby joins, one letter per cell, alternate with compartments of small monospaced text (title, date, contact). The dots act as anchor points the strokes seem pulled between: precise structure against expressive, wobbly letterforms.",
+  "type": "expressive drawn display letters; mono with serifs (typewriter) for the text"
  }
 ]

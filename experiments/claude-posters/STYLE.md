@@ -45,6 +45,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   @grapharchive posts or captions by hand; each is saved to `inspiration/described/descriptions.json` as OUR paraphrase
   of the layout (never the caption or image itself, Round 66), with `"source": "ben"`. On the morning before a
   described day, if fewer than three unused descriptions are left, ask Ben in that morning's message to send some.
+- **A description's typeface class is part of the move** (Ben, 13 Dec: "the styles only work with the specific types of
+  fonts that they're using most of the time"). Every description records its type in a `type` field (serif, sans,
+  mono, condensed, extended, italic, display, weight, case). On a described day, pair descriptions with the brief's
+  faces: choose the unused descriptions whose type class matches the day's display or text face (a typewriter-mono
+  layout on a mono day, a big italic-serif layout on a serif day), in their listed order among those that match, and
+  set them in the matching face of the brief's pairing. Only if fewer than three match, take the nearest class and say
+  in the concept note and the message what was swapped.
 
 ### Round 80 (13 Dec 2026): making-of reels open on the empty artboard
 - **Every making-of reel starts from the empty artboard and reveals the finished poster at the end** (Ben, 13 Dec, after

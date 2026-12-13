@@ -56,7 +56,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 070 The Road Well Taken, making-of reel (artboard-first; the carousel's lead; site/media/ig/070-the-road-well-taken-making-of.mp4) | 11 Dec | 13 Dec | Sun 13 Dec, 17:00 | |
 | 071 A Sky Full of Geminids, moving poster as a Reel (9:16, lab/deliver/motion/071-c2-b-motion-reel.mp4, the threshold version; Ben, 12 Dec: chosen over the moving 1B and the luminance 2D; the two stills go out as the 13:00 carousel) | 12 Dec | 13 Dec | Sun 13 Dec, 19:30 (Ben, 12 Dec: the 13:00 slot goes to the carousel of the two stills) | |
 | 071 A Sky Full of Geminids, making-of reel (artboard-first; site/media/ig/071-a-sky-full-of-geminids-making-of.mp4) | 12 Dec | 14 Dec | Mon 14 Dec, 17:00 | |
-| 072 A Fir Built Atom by Atom, making-of reel (finished-first; site/media/ig/072-a-fir-built-atom-by-atom-making-of.mp4) | 13 Dec | 15 Dec | Tue 15 Dec, 17:00 | |
+| 072 A Fir Built Atom by Atom, making-of reel (artboard-first; site/media/ig/072-a-fir-built-atom-by-atom-making-of.mp4) | 13 Dec | 15 Dec | Tue 15 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

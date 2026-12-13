@@ -37,7 +37,24 @@ for n, pk in enumerate(picks):
         trial = json.load(open('../../../instagram/reel-trial.json')) if os.path.exists('../../../instagram/reel-trial.json') else {}
         # the opening trial (055-068) is over: artboard-first won (STYLE Round 80), so only the trial's own reels reveal
         first = trial.get('reels', {}).get(issue, {}).get('opening') == 'finished-first'
-        subprocess.run(['python3', 'reel.py', issue, c, x], check=True, env={**os.environ, **({'REVEAL': '1'} if first else {})})
+        # the node-graph A/B test (Ben, 13 Dec 2026; instagram/graph-trial.json): the next ten reels whose poster comes from
+        # a scamp (a 'scamp' in its colourway and a place-illustration snap, so the graph could be shown) alternate with
+        # and without the graph; a remade reel keeps its arm
+        genv = {}
+        gt_path = '../../../instagram/graph-trial.json'
+        gt = json.load(open(gt_path)) if os.path.exists(gt_path) else None
+        tpl_src = open(f'concepts/{issue}-{c}.tpl.js').read()
+        eligible = bool(ways[c][x].get('scamp')) and 'place-illustration' in tpl_src
+        if gt is not None and eligible:
+            key = f'{issue}-{c}-{x}'
+            arm = gt['reels'].get(key, {}).get('arm')
+            if arm is None and len(gt['reels']) < gt['target']:
+                arm = 'graph' if len(gt['reels']) % 2 == 0 else 'no-graph'
+                gt['reels'][key] = {'issue': issue, 'arm': arm}
+                json.dump(gt, open(gt_path, 'w'), indent=1); open(gt_path, 'a').write('\n')
+            if arm == 'no-graph': genv['GRAPH'] = '0'
+            print(f'graph trial: {key} {arm or "(trial full)"}')
+        subprocess.run(['python3', 'reel.py', issue, c, x], check=True, env={**os.environ, **genv, **({'REVEAL': '1'} if first else {})})
         if first: os.replace(f'deliver/reel/{issue}-{c}-{x}-making-of-reveal.mp4', f'deliver/reel/{issue}-{c}-{x}-making-of.mp4')
         os.replace(f'deliver/reel/{issue}-{c}-{x}-making-of.mp4', f'{stem}-making-of.mp4')
     elif not os.path.exists(f'out/{issue}-{c}-{x}.png'): subprocess.run(['node', 'render.mjs', poster], check=True)

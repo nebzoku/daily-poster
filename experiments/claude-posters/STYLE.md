@@ -35,6 +35,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   `instagram/reel-trial.json`): artboard-first had a median of 1,359 views against 632 for finished-first (means 1,280
   and 617), and won six of the seven day-by-day pairs; likes agreed (median 27 against 18). `reel.py` builds
   artboard-first by default; `REVEAL=1` (finished-first) is now only for a deliberate exception. The trial is closed.
+- **Next test: the node graph, with and without** (Ben, 13 Dec: illustrated reels seem to do worse, perhaps because the
+  workflow graph says the illustrations are machine-made). Over the next ten making-of reels whose poster comes from a
+  scamp, `extras.py` alternates graph / no-graph (`GRAPH=0` in `reel.py`) and records each in
+  `instagram/graph-trial.json`. So that combined and mix posters count, any template built from a scamp puts the scamp's
+  path in its colourway (`scamp`) and snaps `place-illustration` when it lands on the sheet. When the tenth is posted,
+  compare the views and tell Ben.
 
 ### Round 79 (13 Dec 2026): a centred subject is centred on the sheet; an enlarged photo must not read as pixels
 Ben on No. 072 (picked 2C, A Fir Built Atom by Atom):

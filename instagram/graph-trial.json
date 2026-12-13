@@ -1,0 +1,6 @@
+{
+ "about": "Ben, 13 Dec 2026: does showing the illustration machine's node graph in the making-of reel hurt it (people reading the illustration as machine-made rather than designed)? The next ten making-of reels whose poster comes from a scamp alternate: graph (the node-graph chapter shown) and no-graph (GRAPH=0, the scamp just placed on the artboard like any image). extras.py assigns the arm when it makes the reel; a remake keeps it. Compare views at about the same age once all ten are posted (read from the app if the API still gives no views), against each other and against non-illustrated reels from the same weeks. All reels open on the empty artboard (STYLE Round 80). Before the test, illustrated reels 056-066 had a median of 632 views against 1,258 for the rest (3 with the graph: 1,132, 1,359, 184; 2 without: 632, 171).",
+ "start": "2026-12-13",
+ "target": 10,
+ "reels": {}
+}

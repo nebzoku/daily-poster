@@ -302,7 +302,9 @@ def node_chapter():
     end = (SW / 2, SH / 2 - 200)
     sseg(0.45, lambda t: dict(img=canvas_img(wires=5, run=1, reveal=1, drag=(mid[0] + (end[0] - mid[0]) * ease(t), mid[1] + (end[1] - mid[1]) * ease(t), 1 + 0.25 * ease(t))),
                               cursor=(mid[0] + (end[0] - mid[0]) * ease(t), mid[1] + (end[1] - mid[1]) * ease(t)), press=True), (540, 960, 1.0))
-if 'place-illustration' in S:
+# GRAPH=0 leaves the node graph out (Ben, 13 Dec 2026: an A/B test over the next ten reels that include an illustration,
+# instagram/graph-trial.json, in case showing the workflow makes people read the illustration as machine-made)
+if 'place-illustration' in S and os.environ.get('GRAPH', '1') != '0':
     _n0 = len(segs); node_chapter()
     if len(segs) > _n0: hold(0.2, FIT, bg, cut=True)
 

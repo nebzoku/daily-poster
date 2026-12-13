@@ -569,7 +569,10 @@ for i, n in enumerate(lines):
         out = np.zeros((ry1 - ry0, PW + 2 * PADp, 4), np.uint8); band = flat[ry0:ry1]
         for j, (s0, e0) in enumerate(zip(starts_, ends)):
             off = int(round((j - (nL - 1) / 2) * extra * K)) + PADp
-            out[:, s0 + off:e0 + off] = np.maximum(out[:, s0 + off:e0 + off], band[:, s0:e0])
+            # a dotted face (072's Doto) splits into many column runs, so a wide line can push the last ones past
+            # the strip's edge: clip them to it
+            d0, d1 = max(0, s0 + off), min(out.shape[1], e0 + off)
+            if d1 > d0: out[:, d0:d1] = np.maximum(out[:, d0:d1], band[:, d0 - off:d1 - off])
         return out
     org = (-PADD + o[0], ry0 / K + o[1])                            # the strip's top-left, design units
     loose = spaced(LOOSE)

@@ -14,6 +14,36 @@
     "On a Surrey hilltop, one overlooked stone still marks a great naturalist's study of the humblest creatures."
    ],
    "holeBlur": 5
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#EEECE6",
+   "ink": "#2A2A26",
+   "type": "#565652",
+   "hl": "#C4C4C0",
+   "holeAt": 0.62,
+   "sublines": [
+    "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+    "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+    "On a Surrey hilltop, one overlooked stone still marks a great naturalist's study of the humblest creatures."
+   ],
+   "holeBlur": 5
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "bg": "#EEECE6",
+   "ink": "#2A2A26",
+   "type": "#565652",
+   "hl": "#B5E643",
+   "holeAt": 0.62,
+   "sublines": [
+    "A hidden stone on Leith Hill in Surrey helped Charles Darwin prove his theory about earthworms.",
+    "Darwin turned to quiet, patient observation of soil to understand what earthworms do to the ground.",
+    "On a Surrey hilltop, one overlooked stone still marks a great naturalist's study of the humblest creatures."
+   ],
+   "holeBlur": 5
   }
  },
  "c2": {
@@ -23,6 +53,46 @@
    "bg": "#F1E5B8",
    "ink": "#261F01",
    "type": "#261F01",
+   "hl": "#4CEBEB",
+   "crop": [
+    0.55,
+    0.08,
+    0.45,
+    0.85
+   ],
+   "thr": 0.36,
+   "sublines": [
+    "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+    "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+    "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream."
+   ]
+  },
+  "b": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "bg": "#EEECE6",
+   "ink": "#2C2C28",
+   "type": "#2C2C28",
+   "hl": "#BEBEBA",
+   "crop": [
+    0.55,
+    0.08,
+    0.45,
+    0.85
+   ],
+   "thr": 0.36,
+   "sublines": [
+    "Madrid's 18th-century Palacio del Capricho opens to visitors for the first time after being rescued from decay.",
+    "Built for the Duchess of Osuna, patron of Goya, its walls once carried his paintings.",
+    "Restorers have brought back the salons where artists, thinkers and reformers once gathered to argue and dream."
+   ]
+  },
+  "c": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "bg": "#EEECE6",
+   "ink": "#2C2C28",
+   "type": "#2C2C28",
    "hl": "#4CEBEB",
    "crop": [
     0.55,
@@ -63,6 +133,56 @@
    ],
    "gamma": 1.5,
    "dot": 0.58
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "newsprint",
+   "bg": "#EEECE6",
+   "ink": "#282824",
+   "type": "#71716D",
+   "hl": "#C1C1BD",
+   "crop": [
+    0.27,
+    0.1,
+    0.7,
+    0.44
+   ],
+   "eye": [
+    0.5,
+    0.5
+   ],
+   "sublines": [
+    "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+    "The calf's arrival at the Wiltshire park marks the first hippo birth there in more than four decades.",
+    "Zoos across Europe coordinate breeding to protect the species; this newborn is a result of that shared planning."
+   ],
+   "gamma": 1.5,
+   "dot": 0.58
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "newsprint",
+   "bg": "#EEECE6",
+   "ink": "#282824",
+   "type": "#71716D",
+   "hl": "#F1CF43",
+   "crop": [
+    0.27,
+    0.1,
+    0.7,
+    0.44
+   ],
+   "eye": [
+    0.5,
+    0.5
+   ],
+   "sublines": [
+    "Longleat Safari Park welcomes its first hippo calf in over forty years, part of a European breeding programme.",
+    "The calf's arrival at the Wiltshire park marks the first hippo birth there in more than four decades.",
+    "Zoos across Europe coordinate breeding to protect the species; this newborn is a result of that shared planning."
+   ],
+   "gamma": 1.5,
+   "dot": 0.58
   }
  },
  "c4": {
@@ -73,6 +193,66 @@
    "ink": "#F1592A",
    "type": "#3A1004",
    "text": "#3A1004",
+   "hl": "#2987F1",
+   "crop": [
+    0.12,
+    0.14,
+    0.88,
+    0.56
+   ],
+   "headlines": [
+    "One Hand, Two Wheels",
+    "The Ball Never Landed",
+    "Caught Between Road and Rope"
+   ],
+   "sublines": [
+    "A motorbike passenger caught a six one-handed outside the ground at Pakistan's Swat Premier League.",
+    "The clip travelled the world, and the BBC has since tracked down the rider behind the catch.",
+    "Hit out of the ground in a local league match, the ball met a stranger's hand on the road."
+   ],
+   "blur": 3,
+   "ball": [
+    820,
+    170
+   ]
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "smooth",
+   "bg": "#EEECE6",
+   "ink": "#777773",
+   "type": "#272723",
+   "text": "#272723",
+   "hl": "#7B7B77",
+   "crop": [
+    0.12,
+    0.14,
+    0.88,
+    0.56
+   ],
+   "headlines": [
+    "One Hand, Two Wheels",
+    "The Ball Never Landed",
+    "Caught Between Road and Rope"
+   ],
+   "sublines": [
+    "A motorbike passenger caught a six one-handed outside the ground at Pakistan's Swat Premier League.",
+    "The clip travelled the world, and the BBC has since tracked down the rider behind the catch.",
+    "Hit out of the ground in a local league match, the ball met a stranger's hand on the road."
+   ],
+   "blur": 3,
+   "ball": [
+    820,
+    170
+   ]
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "smooth",
+   "bg": "#EEECE6",
+   "ink": "#777773",
+   "type": "#272723",
+   "text": "#272723",
    "hl": "#2987F1",
    "crop": [
     0.12,

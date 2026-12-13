@@ -98,7 +98,11 @@ def hold(d, cam, poster, ov=lambda t: [], shape='arrow', cut=False, press=False)
 guides = [('v', 16 + i * 131) for i in range(9)] + [('h', 16 + i * 187) for i in range(9)]
 # grid 32 days (STYLE Round 67; Ben, 10 Dec: the cells and their numbers are aligned to the fine grid): GRID32=1 shows
 # the 32 x 32 grid as fainter guides between the brief grid's lines, and text boxes snap to its lines
-G32 = bool(os.environ.get('GRID32')) or (int(issue) >= 68 and (int(issue) - 68) % 8 == 1)   # the grid 32 day of the eight-style cycle (STYLE Round 69)
+# Ben, 13 Dec 2026 (STYLE Round 82): described days (index 4) are on the 32 grid too, and so is any concept whose
+# template says `// grid: 32` (one borrowing a move from the weekly moodboard digest)
+_tpl = f'concepts/{issue}-{concept}.tpl.js'
+G32 = (bool(os.environ.get('GRID32')) or (int(issue) >= 68 and (int(issue) - 68) % 8 in (1, 4))
+       or (os.path.exists(_tpl) and '// grid: 32' in open(_tpl).read()))
 G32X = [16 + i * (DW - 32) / 32 for i in range(33)]; G32Y = [16 + i * (DH - 32) / 32 for i in range(33)]
 fine = ([('v', x) for i, x in enumerate(G32X) if i % 4] + [('h', y) for i, y in enumerate(G32Y) if i % 4]) if G32 else []
 show_guides = {'on': False}

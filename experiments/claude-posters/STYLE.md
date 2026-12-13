@@ -29,6 +29,18 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 82 (13 Dec 2026): the 32 x 32 grid for described and moodboard-led concepts
+- **Described days work on the 32 x 32 grid** (Ben, 13 Dec: "more flexibility and more experimental results"). Every
+  concept on a described day places its type, images, rules and small type on the fine grid (`g32()`, `GX32`, `GY32` in
+  `lib.js`: each brief-grid cell split 4 x 4), so a borrowed layout can sit off the eight-column rhythm (a narrow strip,
+  an off-centre ring, a third-and-two-thirds split) while still landing on lines. The brief grid stays the outer frame
+  (margins), and sizes stay multiples of 8.
+- **So does any concept led by the weekly moodboard** (the inspiration digest, from 30 Nov: at least one concept a
+  morning borrows a named move from it). That concept is laid out on the 32 grid too, on any style day, and its
+  template carries the line `// grid: 32` so the making-of reel shows the fine guides and snaps text boxes to them
+  (`reel.py`, automatic on grid 32 and described days).
+- Grid 32 days keep their own moves (Round 67); this is the grid, not the tiled style.
+
 ### Round 81 (13 Dec 2026): the photograph as shot only now and then; learn from what went out; descriptions from Ben
 - **The photograph as shot is an occasional move, not a fixture** (Ben, 13 Dec: "only do that every now and then
   rather than one concept every time"). This replaces Round 77's "on most days". Use it when a brief photo is

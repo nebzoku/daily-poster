@@ -43,9 +43,34 @@ Ben on No. 072 (picked 2C, A Fir Built Atom by Atom):
   photo still has to be enlarged, do it once, properly (a 0.6 px blur to clear the JPEG blocks, Lanczos to the poster's
   pixel size, a light unsharp: `concepts/072-c1-photo.jpg`) and keep the photo print gentle (`photoPrint` C.grain 6,
   C.mis 1). Check every photo poster at 1:1 and at phone size for blockiness before sending.
-- **Concept 3 "isn't working at all"** (the editorial stack of all three headlines, one line each, under the Met's 1854
-  microscope photograph thresholded in two inks inside a seven-column circle, one tiny highlight square on the stage).
-  Don't repeat that build: a small three-line stack under a big boxed or circled picture.
+- **Straighten the subject, not just centre it** (Ben on the re-set 1A: "rotate it so the trunk of the tree is going
+  vertically upwards, directly aligned to the central grid line ... at the moment it's veering off slightly"). A tree,
+  tower, figure or anything with an axis is levelled so the axis is truly vertical (or horizontal) and runs ON the grid
+  line it's centred on, tip to base: measure it at several heights and rotate the photo (072: 0.94 degrees about the
+  trunk), then crop. Centring the middle of a leaning subject still looks off.
+- **Concept 3 "looked like a clunky AI illustration ... trying to do too many things at once"** (the 1854 microscope
+  photograph thresholded inside a circle, a highlight speck on the stage, all three headlines in a centred stack under
+  it). What was wrong, as rules:
+  - **Thresholds are TWO colours: the ground and one ink.** A third tone was used once for type legibility and has crept
+    into everything since; it looks muddier and more "generated". Default to the background colour plus one ink. A
+    third colour only when a specific job needs it (legibility of type over the image, Round 50's masks), and say why in
+    the concept note.
+  - **Crop to a circle only when the subject is round** (the 067 coin: the circle tidied its edge). A circle round a
+    photo of something else reads as a vignette or a halo (072 3 read as "an angelic Christmas wreath").
+  - **Repeated or stacked headlines go staggered across the grid or stretched over the height** (068's horse,
+    stretchStack, repeatBlock, Round 41's column steps), never a small centred stack at the foot.
+  - **Don't open a set of headlines with a borrowed lyric or verse unless the others answer it.** "O molecular Christmas
+    tree" reads like a carol; the two brief headlines after it weren't lines of the same song, so the stack felt
+    strange. A borrowed-and-twisted headline (Round 50) stands on its own; in an editorial set of three, either all
+    three play the same source or none does.
+  - One idea per poster (Round 65): the photo, the circle, the speck and the three-line stack were four ideas.
+  - **A letterform that carries the idea is the clearest thing on the sheet** (Ben, later the same day, on the O that
+    the photo's dark vignette made inside the circle, matching "O molecular"): "quite smart conceptually", but the
+    composition was so busy the O was hard to spot. If the letter matters, make it big, clean and obvious, with its
+    counter unmistakable, and give it at most one other element: the O plus the wreath, OR the wreath as the O and one
+    subject in the counter (the woman at her microscope), never all three. A texture masked into the letter is zoomed in
+    so it reads as the letter's surface (the fronds as texture filling the O), not as a picture laid over it and
+    competing with the shape. Note: on 072 the O was half an accident of the photo's vignette; design it on purpose.
 
 ### Round 78 (12 Dec 2026): a turning object keeps one texture all the way round
 - **Use the turntable's frames on every frame of a loop, the rest included** (Ben on 071 2B: the lime globe switching

@@ -27,7 +27,9 @@ window.POSTER = async () => {
   const D = 'Outfit', T = 'Outfit';
   await fonts([`600 100px "${D}"`, `400 16px "${T}"`]);
   // Ben, 13 Dec ("centre the tree horizontally"; the photo "looks kind of pixelated"): design-05 is only a 1600 px copy,
-  // so the crop centred on the tree (x 0.08-1.0, the trunk and tip at 0.54 of the photo) is enlarged once, properly
+  // so the crop centred on the tree is enlarged once, properly; then (Ben, 13 Dec: "rotate it so the trunk goes
+  // vertically upwards, directly on the central grid line") the photo is turned 0.94 degrees clockwise about the trunk
+  // (it leaned about 26 px over its height) and cropped with the trunk on x = 540 from tip to base,
   // (soft 0.6 px blur to clear the JPEG blocks, Lanczos to 2160 x 3056, light unsharp), saved beside this template
   const pic = C.photo ? await img(C.photo) : await media('media/2026-12-13/design-05-2160.jpg');
   seed(7201);

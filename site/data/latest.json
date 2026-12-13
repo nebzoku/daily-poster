@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-12",
-  "issue": 71,
-  "generatedAt": "2026-12-12T01:36:51.306Z",
+  "date": "2026-12-13",
+  "issue": 72,
+  "generatedAt": "2026-12-13T00:14:00.740Z",
   "colour": {
-    "name": "Violet",
-    "yesterday": "Magenta",
-    "tomorrow": "Indigo"
+    "name": "Indigo",
+    "yesterday": "Violet",
+    "tomorrow": "Blue"
   },
   "story": {
-    "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-    "summary": "The Geminid meteor shower, one of the brightest of the year, is about to peak. Stargazers in the UK are checking forecasts to see whether clear skies will let them watch it.",
-    "source": "BBC News",
-    "url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-12-11T17:06:23.000Z",
-    "theme": "meteor showers and night sky",
+    "title": "World’s tiniest Christmas tree created at 1/50,000th the width of a human hair",
+    "summary": "Scientists built a fir-tree-shaped molecule from 39 carbon and 17 hydrogen atoms, about 1/50,000th the width of a human hair. It can only be seen with specialist microscopes, and the researchers made it twinkle.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/12/worlds-tiniest-christmas-tree-created",
+    "published": "2026-12-12T12:00:37.000Z",
+    "theme": "microscopic science and Christmas",
     "mentions": []
   },
   "headlines": [
-    "A Sky Full of Geminids",
-    "Make a Wish on Gemini",
-    "December's Slow Rain of Light"
+    "O Molecular Christmas Tree",
+    "A Fir Built Atom by Atom",
+    "The Smallest Tree Twinkles"
   ],
   "sublines": [
-    "The Geminid meteor shower reaches its peak this weekend, lighting up the December night sky.",
-    "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
-    "Each streak is a tiny grain of space debris burning up as Earth passes through its trail."
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#8D2EEE",
-      "#E9DFFE",
-      "#736F7C",
-      "#25163B"
+      "#473CED",
+      "#DDE3FF",
+      "#6E717E",
+      "#161B40"
     ]
   },
   "always": [
@@ -40,56 +40,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Lime",
-    "hex": "#B5E643",
+    "name": "Rose",
+    "hex": "#F33496",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#8D2EEE",
+      "colour": "#473CED",
       "steps": [
-        "#661FAF",
-        "#7B27D2",
-        "#B999F3",
-        "#DBCDF8"
+        "#3229AE",
+        "#3D34D1",
+        "#9E9CF3",
+        "#CFCEF8"
       ]
     },
     {
-      "colour": "#E9DFFE",
+      "colour": "#DDE3FF",
       "steps": [
-        "#ABA4BB",
-        "#CDC4E0",
-        "#F0E9FE",
-        "#F7F3FF"
+        "#A2A7BC",
+        "#C2C8E1",
+        "#E8ECFF",
+        "#F2F4FF"
       ]
     },
     {
-      "colour": "#736F7C",
+      "colour": "#6E717E",
       "steps": [
-        "#535059",
-        "#64616C",
-        "#ADACB1",
-        "#D5D5D7"
+        "#4F515B",
+        "#60636E",
+        "#ABADB2",
+        "#D5D5D8"
       ]
     },
     {
-      "colour": "#25163B",
+      "colour": "#161B40",
       "steps": [
-        "#180D29",
-        "#1F1233",
-        "#98969C",
-        "#CDCCCE"
+        "#0D112C",
+        "#121637",
+        "#96979D",
+        "#CCCCCE"
       ]
     }
   ],
   "type": {
-    "id": "instrument",
-    "display": "Instrument Serif",
-    "text": "Inter Tight",
-    "reason": "A delicate, high-contrast serif has the hush of a winter night sky and lets thin streaks of light feel elegant rather than loud.",
-    "css": "https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Instrument+Serif",
-    "textUrl": "https://fonts.google.com/specimen/Inter+Tight"
+    "id": "doto",
+    "display": "Doto",
+    "text": "Outfit",
+    "reason": "Doto's dotted letterforms read as individual atoms, so the headline itself looks built from tiny points of light.",
+    "css": "https://fonts.googleapis.com/css2?family=Doto&family=Outfit&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Doto",
+    "textUrl": "https://fonts.google.com/specimen/Outfit"
   },
   "grid": {
     "format": "A-size",
@@ -107,56 +107,121 @@
   },
   "images": [
     {
-      "id": "met:283255",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "A Section of the Constellation Cygnus (August 13, 1885), 1885",
-      "credit": "Paul Henry",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/283255",
-      "page": "https://www.metmuseum.org/art/collection/search/283255",
-      "alt": "A Section of the Constellation Cygnus (August 13, 1885)",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP156450.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP156450.jpg",
-      "local": "media/2026-12-12/image-01-2160.jpg"
-    },
-    {
-      "id": "unsplash:Jztmx9yqjBw",
+      "id": "unsplash:uj-w-v7OFT4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "worm's eye view of trees during night time",
-      "credit": "Ryan Hutton",
-      "creditUrl": "https://unsplash.com/@ryan_hutton_?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/worms-eye-view-of-trees-during-night-time-Jztmx9yqjBw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "worm's eye view of trees during night time",
-      "thumb": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-12/design-02-2160.jpg"
+      "title": "The Milky Way galaxy above dark mountain silhouettes and a layer of low clouds",
+      "credit": "Chan Hoi",
+      "creditUrl": "https://unsplash.com/@jokerhoi?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/milky-way-over-dark-mountain-silhouettes-uj-w-v7OFT4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "The Milky Way galaxy above dark mountain silhouettes and a layer of low clouds",
+      "thumb": "https://images.unsplash.com/photo-1528353518104-dbd48bee7bc4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1528353518104-dbd48bee7bc4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-13/design-01-2160.jpg"
     },
     {
-      "id": "unsplash:-h8Od9ze-0o",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "man with LED headlight looking upward",
-      "credit": "Josh Gordon",
-      "creditUrl": "https://unsplash.com/@joshgordon?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/man-with-led-headlight-looking-upward--h8Od9ze-0o?utm_source=daily_poster&utm_medium=referral",
-      "alt": "man with LED headlight looking upward",
-      "thumb": "https://images.unsplash.com/photo-1553969962-71a49f3256be?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bWlsa3klMjB3YXklMjBzaWxob3VldHRlfGVufDF8fHx8MTc5NzAzOTQxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1553969962-71a49f3256be?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bWlsa3klMjB3YXklMjBzaWxob3VldHRlfGVufDF8fHx8MTc5NzAzOTQxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-12/design-03-2160.jpg"
-    },
-    {
-      "id": "met:54197",
+      "id": "met:263190",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Main Street of the Yoshiwara on a Starlight Night, 1852–64",
-      "credit": "Utagawa Kunisada II",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/54197",
-      "page": "https://www.metmuseum.org/art/collection/search/54197",
-      "alt": "Main Street of the Yoshiwara on a Starlight Night",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP124457.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP124457.jpg",
-      "local": "media/2026-12-12/image-04-2160.jpg"
+      "title": "[Thereza Dillwyn Llewelyn with Her Microscope], ca. 1854",
+      "credit": "John Dillwyn Llewelyn",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/263190",
+      "page": "https://www.metmuseum.org/art/collection/search/263190",
+      "alt": "[Thereza Dillwyn Llewelyn with Her Microscope]",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP217032.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP217032.jpg",
+      "local": "media/2026-12-13/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:0289jpHHk0o",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "silhouette of trees under blue sky",
+      "credit": "Joshua Woroniecki",
+      "creditUrl": "https://unsplash.com/@joshuaworoniecki?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/silhouette-of-trees-under-blue-sky-0289jpHHk0o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "silhouette of trees under blue sky",
+      "thumb": "https://images.unsplash.com/photo-1595520519880-a86c48ea536c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1595520519880-a86c48ea536c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-13/design-03-2160.jpg"
+    },
+    {
+      "id": "met:351062",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "A Fir Tree in the Forest of the Landes, Aquitane, 1909",
+      "credit": "René-Ernest Huet",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/351062",
+      "page": "https://www.metmuseum.org/art/collection/search/351062",
+      "alt": "A Fir Tree in the Forest of the Landes, Aquitane",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811935.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP811935.jpg",
+      "local": "media/2026-12-13/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:RZP-GQxkb2w",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a lone tree is silhouetted against a colorful sunset",
+      "credit": "Bernd 📷 Dittrich",
+      "creditUrl": "https://unsplash.com/@hdbernd?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-lone-tree-is-silhouetted-against-a-colorful-sunset-RZP-GQxkb2w?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a lone tree is silhouetted against a colorful sunset",
+      "thumb": "https://images.unsplash.com/photo-1676324516035-1c9b5c37d054?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlyJTIwdHJlZSUyMHNpbGhvdWV0dGV8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1676324516035-1c9b5c37d054?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlyJTIwdHJlZSUyMHNpbGhvdWV0dGV8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-13/design-05-2160.jpg"
+    },
+    {
+      "id": "met:207549",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Microscope, ca. 1750",
+      "credit": "Claude-Siméon Passemant",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/207549",
+      "page": "https://www.metmuseum.org/art/collection/search/207549",
+      "alt": "Microscope",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/DP108688.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/DP108688.jpg",
+      "local": "media/2026-12-13/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:Nbv_sarjVes",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "silhouette of trees under blue sky during night time",
+      "credit": "Brad Mann",
+      "creditUrl": "https://unsplash.com/@bradthemann?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/silhouette-of-trees-under-blue-sky-during-night-time-Nbv_sarjVes?utm_source=daily_poster&utm_medium=referral",
+      "alt": "silhouette of trees under blue sky during night time",
+      "thumb": "https://images.unsplash.com/photo-1618890334461-c33a04c4c916?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1618890334461-c33a04c4c916?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-13/design-07-2160.jpg"
+    },
+    {
+      "id": "met:747497",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Fir Tree, 1850s?",
+      "credit": "Eugène Delacroix",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/747497",
+      "page": "https://www.metmuseum.org/art/collection/search/747497",
+      "alt": "Fir Tree",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP873591.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP873591.jpg",
+      "local": "media/2026-12-13/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:Rl9bIWKCVF0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A Meiji Techno microscope with multiple objective lenses above a black stage",
+      "credit": "Logan Gutierrez",
+      "creditUrl": "https://unsplash.com/@photosoflogan?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/meiji-techno-microscope-with-objective-lenses-Rl9bIWKCVF0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A Meiji Techno microscope with multiple objective lenses above a black stage",
+      "thumb": "https://images.unsplash.com/photo-1614308460927-5024ba2e1dcb?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWljcm9zY29wZSUyMGxpZ2h0c3xlbnwxfHx8fDE3OTcxMjA4NDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1614308460927-5024ba2e1dcb?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWljcm9zY29wZSUyMGxpZ2h0c3xlbnwxfHx8fDE3OTcxMjA4NDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-13/design-09-2160.jpg"
     },
     {
       "id": "unsplash:gd3t5Dtbwkw",
@@ -167,185 +232,115 @@
       "creditUrl": "https://unsplash.com/@manufactured?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/snowy-mountain-peak-under-starry-sky-gd3t5Dtbwkw?utm_source=daily_poster&utm_medium=referral",
       "alt": "snowy mountain peak under starry sky",
-      "thumb": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-12/design-05-2160.jpg"
-    },
-    {
-      "id": "met:44993",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Woman and Child Catching Fireflies, ca. 1795",
-      "credit": "Eishōsai Chōki",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/44993",
-      "page": "https://www.metmuseum.org/art/collection/search/44993",
-      "alt": "Woman and Child Catching Fireflies",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP114891.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP114891.jpg",
-      "local": "media/2026-12-12/image-06-2160.jpg"
-    },
-    {
-      "id": "unsplash:vvrxEGvuqwo",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a man standing on top of a hill under a night sky",
-      "credit": "Nathan Jennings",
-      "creditUrl": "https://unsplash.com/@nathjennings_?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-man-standing-on-top-of-a-hill-under-a-night-sky-vvrxEGvuqwo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a man standing on top of a hill under a night sky",
-      "thumb": "https://images.unsplash.com/photo-1633237245801-8bd38f06288b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bWlsa3klMjB3YXklMjBzaWxob3VldHRlfGVufDF8fHx8MTc5NzAzOTQxMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1633237245801-8bd38f06288b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bWlsa3klMjB3YXklMjBzaWxob3VldHRlfGVufDF8fHx8MTc5NzAzOTQxMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-12/design-07-2160.jpg"
-    },
-    {
-      "id": "met:448479",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "\"Fireworks on the Night of Shab-i Barat Feast\", Folio from the Davis Album, mid-18th century",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/448479",
-      "page": "https://www.metmuseum.org/art/collection/search/448479",
-      "alt": "\"Fireworks on the Night of Shab-i Barat Feast\", Folio from the Davis Album",
-      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DP107565.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/is/original/DP107565.jpg",
-      "local": "media/2026-12-12/image-08-2160.jpg"
-    },
-    {
-      "id": "unsplash:mETczGm8RKg",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "tree and pink sky painting",
-      "credit": "Daniel Sturgess",
-      "creditUrl": "https://unsplash.com/@daniel_sturgess?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/tree-and-pink-sky-painting-mETczGm8RKg?utm_source=daily_poster&utm_medium=referral",
-      "alt": "tree and pink sky painting",
-      "thumb": "https://images.unsplash.com/photo-1568861368385-3534aca5cf41?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dmlvbGV0JTIwdHdpbGlnaHR8ZW58MXx8fHwxNzk3MDM5NDExfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1568861368385-3534aca5cf41?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dmlvbGV0JTIwdHdpbGlnaHR8ZW58MXx8fHwxNzk3MDM5NDExfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-12/design-09-2160.jpg"
-    },
-    {
-      "id": "unsplash:nJ1c4PhQN10",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "purple and pink light digital wallpaper",
-      "credit": "Eduardo Drapier",
-      "creditUrl": "https://unsplash.com/@dudrapier?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/purple-and-pink-light-digital-wallpaper-nJ1c4PhQN10?utm_source=daily_poster&utm_medium=referral",
-      "alt": "purple and pink light digital wallpaper",
-      "thumb": "https://images.unsplash.com/photo-1607371059636-720f2c169e82?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dmlvbGV0JTIwdHdpbGlnaHR8ZW58MXx8fHwxNzk3MDM5NDExfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1607371059636-720f2c169e82?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dmlvbGV0JTIwdHdpbGlnaHR8ZW58MXx8fHwxNzk3MDM5NDExfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-12/design-10-2160.jpg"
+      "thumb": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8aW5kaWdvJTIwbmlnaHQlMjBza3l8ZW58MXx8fHwxNzk3MTIwODQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-13/design-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:A4rqd2g-eLo",
+      "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "blue textile in close up photography",
-      "credit": "Kseniya Lapteva",
-      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/blue-textile-in-close-up-photography-A4rqd2g-eLo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "blue textile in close up photography",
-      "thumb": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzEyMDg0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzEyMDg0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:dwy2meBFqW8",
+      "id": "unsplash:MS9Tnh3if1o",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close-up of a black surface",
-      "credit": "Valeria Reverdo",
-      "creditUrl": "https://unsplash.com/@lereverdo?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-black-surface-dwy2meBFqW8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close-up of a black surface",
-      "thumb": "https://images.unsplash.com/photo-1650804068570-7fb2e3dbf888?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZGFyayUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1650804068570-7fb2e3dbf888?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZGFyayUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "plain white woven textile texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white woven textile texture",
+      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzEyMDg0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzEyMDg0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:6a3nqQ1YwBw",
+      "id": "unsplash:tiros7-WV7E",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "dark textured plaster wall",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/dark-textured-plaster-wall-6a3nqQ1YwBw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "dark textured plaster wall",
-      "thumb": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcwMzk0MTF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "blue and white abstract painting",
+      "credit": "Markus Spiske",
+      "creditUrl": "https://unsplash.com/@markusspiske?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-and-white-abstract-painting-tiros7-WV7E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "blue and white abstract painting",
+      "thumb": "https://images.unsplash.com/photo-1631435628939-467169ba6e08?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZnJvc3RlZCUyMGdsYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcxMjA4NDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1631435628939-467169ba6e08?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZnJvc3RlZCUyMGdsYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTcxMjA4NDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:UAbg0py6GYQ",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "black textile on black background",
-      "credit": "Ernest Karchmit",
-      "creditUrl": "https://unsplash.com/@ekarchmit?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/black-textile-on-black-background-UAbg0py6GYQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "black textile on black background",
-      "thumb": "https://images.unsplash.com/photo-1602475063211-3d98d60e3b1f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JhaW55JTIwZmlsbSUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MDM5NDExfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1602475063211-3d98d60e3b1f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JhaW55JTIwZmlsbSUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MDM5NDExfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "id": "polyhaven:rough_linen",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Rough Linen",
+      "credit": "colormass, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/rough_linen",
+      "page": "https://polyhaven.com/a/rough_linen",
+      "alt": "Rough Linen texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/rough_linen.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_diff_2k.jpg",
+      "local": "media/2026-12-13/texture-04-2160.jpg"
     }
   ],
   "objects": [
     {
-      "name": "telescope",
-      "material": "brushed brass and dark steel",
-      "image": "media/2026-12-12/object-1.png",
-      "thumb": "media/2026-12-12/object-1-thumb.png",
+      "name": "fir tree",
+      "material": "polished brass",
+      "image": "media/2026-12-13/object-1.png",
+      "thumb": "media/2026-12-13/object-1-thumb.png",
       "model": {
-        "title": "Antique telescope",
+        "title": "Pine tree",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-391f41447c00421d9cbc5445c0d535b6",
+        "url": "https://sketchfab.com/3d-models/none-e52769d653cd4e52a4acff3041961e65",
         "licence": "CC Attribution",
-        "creator": "radioape",
-        "creatorUrl": "https://sketchfab.com/radioape"
+        "creator": "Andriy Shekh",
+        "creatorUrl": "https://sketchfab.com/sheh5262"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-12/object-1-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
       }
     },
     {
-      "name": "meteorite",
-      "material": "dark pitted iron-nickel",
-      "image": "media/2026-12-12/object-2.png",
-      "thumb": "media/2026-12-12/object-2-thumb.png",
+      "name": "microscope",
+      "material": "brushed steel",
+      "image": "media/2026-12-13/object-2.png",
+      "thumb": "media/2026-12-13/object-2-thumb.png",
       "model": {
-        "title": "“Morasko” iron meteorite",
+        "title": "Microscope",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-37fd0d100a3246f2892ece5f8d178c06",
-        "licence": "CC0 Public Domain",
-        "creator": "Virtual Museums of Małopolska",
-        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+        "url": "https://sketchfab.com/3d-models/none-dd9e73d51edb43198bd40d0bbd2dd54e",
+        "licence": "CC Attribution",
+        "creator": "lionclaw0612",
+        "creatorUrl": "https://sketchfab.com/lionclaw0612"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-12/object-2-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Corrugated Iron 03",
+        "url": "https://polyhaven.com/a/corrugated_iron_03"
       }
     },
     {
-      "name": "armillary sphere",
-      "material": "polished bronze",
-      "image": "media/2026-12-12/object-3.png",
-      "thumb": "media/2026-12-12/object-3-thumb.png",
+      "name": "hair comb",
+      "material": "worn silver",
+      "image": "media/2026-12-13/object-3.png",
+      "thumb": "media/2026-12-13/object-3-thumb.png",
       "model": {
-        "title": "Armillary sphere",
+        "title": "CC0 - Hair Comb 6",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-534e240ac6b0412cb526dd2b14bf8909",
+        "url": "https://sketchfab.com/3d-models/none-0bde272bb07b4e1a99fd2f981926e187",
         "licence": "CC Attribution",
-        "creator": "KRei",
-        "creatorUrl": "https://sketchfab.com/krei1012"
+        "creator": "plaggy",
+        "creatorUrl": "https://sketchfab.com/plaggy"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-12/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
       }
     }
   ]

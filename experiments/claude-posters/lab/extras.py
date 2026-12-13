@@ -35,6 +35,7 @@ for n, pk in enumerate(picks):
         subprocess.run(['node', 'render.mjs', poster], env={**os.environ, 'CAP': '1'}, check=True)
         # the two-week reel trial (Ben, 28 Nov 2026; instagram/reel-trial.json): some days open on the finished poster
         trial = json.load(open('../../../instagram/reel-trial.json')) if os.path.exists('../../../instagram/reel-trial.json') else {}
+        # the opening trial (055-068) is over: artboard-first won (STYLE Round 80), so only the trial's own reels reveal
         first = trial.get('reels', {}).get(issue, {}).get('opening') == 'finished-first'
         subprocess.run(['python3', 'reel.py', issue, c, x], check=True, env={**os.environ, **({'REVEAL': '1'} if first else {})})
         if first: os.replace(f'deliver/reel/{issue}-{c}-{x}-making-of-reveal.mp4', f'deliver/reel/{issue}-{c}-{x}-making-of.mp4')

@@ -29,6 +29,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 80 (13 Dec 2026): making-of reels open on the empty artboard
+- **Every making-of reel starts from the empty artboard and reveals the finished poster at the end** (Ben, 13 Dec, after
+  the two-week trial, reels 055 to 068 alternating day by day; views read from the app the same morning, saved in
+  `instagram/reel-trial.json`): artboard-first had a median of 1,359 views against 632 for finished-first (means 1,280
+  and 617), and won six of the seven day-by-day pairs; likes agreed (median 27 against 18). `reel.py` builds
+  artboard-first by default; `REVEAL=1` (finished-first) is now only for a deliberate exception. The trial is closed.
+
 ### Round 79 (13 Dec 2026): a centred subject is centred on the sheet; an enlarged photo must not read as pixels
 Ben on No. 072 (picked 2C, A Fir Built Atom by Atom):
 - **A subject framed by centred type sits on the sheet's centre line** (072 1, The smallest / tree twinkles: "would work

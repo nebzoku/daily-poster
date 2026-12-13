@@ -29,6 +29,25 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 83 (13 Dec 2026): paper is the default ground; a fourth colourway in black and white; greyscale January
+Ben, 13 Dec, after the off-white tests and a look through @grapharchive's grid (about eight in ten posters there are
+on white, off-white, cream or pale grey paper, colour coming as one ink or one flat block): "I do sometimes wonder if
+always having a coloured background and computer type makes our design feel less cool. But I do like the spectrum."
+- **Paper is the default ground.** White, off-white or a pale grey paper, the type in black or the day's dark, the day's
+  colour as ONE ink or ONE flat field, the highlight as the single hint. At least two of the three concepts every
+  morning are on paper; a full colour ground on at most one. This replaces rule 7's dark ground / bright middle / light
+  type default (keep that for the one colour-ground concept) and strengthens Round 42.
+- **Every concept gets a fourth colourway, D: black and white with a hint of colour.** Off-white paper, black and
+  greys, the day's highlight kept as the one spot of colour; any photo or render in it goes grey. `make.py` adds it to
+  every concept automatically (`mono.py`: each colour to the grey of its lightness, a dark-ground colourway turned over
+  onto paper, weak type pushed to near-black, foils to screen) and writes it back to the colourways file; give A
+  `"noD": true` only if a concept truly can't work without colour, and say why. Look at D like the others: if the grey
+  version loses the idea, set D's colours by hand in the colourways file.
+- **Greyscale January (6 to 31 January 2027):** after the Twelve Posters of Christmas end on 5 January, every colourway
+  of every concept is black and white with the hint of colour, A to D on different papers (off-white, white, pale grey,
+  off-white). `make.py` does it from the brief's date; design for it from the start (two-tone thresholds in black, grey
+  as the mid tone, the highlight on one element). The brief's colour still decides the hint and the colourways' order.
+
 ### Round 82 (13 Dec 2026): the 32 x 32 grid for described and moodboard-led concepts
 - **Described days work on the 32 x 32 grid** (Ben, 13 Dec: "more flexibility and more experimental results"). Every
   concept on a described day places its type, images, rules and small type on the fine grid (`g32()`, `GX32`, `GY32` in
@@ -1392,7 +1411,7 @@ Before any layout, write a short concept note in the poster file:
 - **Avoid obvious tropes** (motion blur for speed, etc.). Find the less literal idea.
 
 ## Colour
-7. **Default colour structure (corrected by Ben, 23 Nov 2026):** a **dark background** (the palette's dark), a
+7. **(Superseded by Round 83: paper is now the default ground; this structure is for the one colour-ground concept.)** **Default colour structure (corrected by Ben, 23 Nov 2026):** a **dark background** (the palette's dark), a
    **bright middle** made by the image marks (the thresholded image printed in the vivid colour, mid tone as a
    second layer), and **light type over the top** (the pale, or white for one accent). A full vivid wash is an
    option, not the default.

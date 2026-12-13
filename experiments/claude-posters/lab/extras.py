@@ -12,6 +12,7 @@ confirmed the final pick in so many words). Picks as Ben gives them (concept num
     Instagram is left in deliver/motion/ to send him. The daily workflow makes the archive preview.
 The poster's name comes from concepts/<issue>-names.json, matching site/showcase/<issue>-<name>.jpg.
 """
+from mono import poster_js
 import json, os, re, subprocess, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 args = sys.argv[1:]
@@ -24,13 +25,13 @@ m = re.fullmatch(r'(\d)([A-Za-z])', picks[0].strip()); fc, fx = f'c{m[1]}', m[2]
 mtpl = f'concepts/{issue}-{fc}.motion.tpl.js'; moving = VIDEO and os.path.exists(mtpl)   # moving days (STYLE.md Round 36: day 3 of the rotation) have motion templates
 if moving:
     mname = f'{issue}-{fc}-{fx}-motion'
-    open(f'posters/{mname}.js', 'w').write(open(mtpl).read().replace('__CW__', json.dumps(ways[fc][fx])))
+    open(f'posters/{mname}.js', 'w').write(poster_js(open(mtpl).read(), ways[fc][fx]))
     subprocess.run(['node', 'render.mjs', f'posters/{mname}.js'], env={**os.environ, 'FRAMES': '48', 'K': '1'}, check=True)
 for n, pk in enumerate(picks):
     m = re.fullmatch(r'(\d)([A-Za-z])', pk.strip()); c, x = f'c{m[1]}', m[2].lower()
     stem = f'{IG}/{issue}-{names[c]}'
     poster = f'posters/{issue}-{c}-{x}.js'
-    open(poster, 'w').write(open(f'concepts/{issue}-{c}.tpl.js').read().replace('__CW__', json.dumps(ways[c][x])))
+    open(poster, 'w').write(poster_js(open(f'concepts/{issue}-{c}.tpl.js').read(), ways[c][x]))   # mono colourways (D) carry __MONO
     if n == 0 and VIDEO:   # the favourite: render with the build steps captured, then the reel
         subprocess.run(['node', 'render.mjs', poster], env={**os.environ, 'CAP': '1'}, check=True)
         # the two-week reel trial (Ben, 28 Nov 2026; instagram/reel-trial.json): some days open on the finished poster

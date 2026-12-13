@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-13",
+  "queries": [
+    "scientist peering into microscope",
+    "low angle fir tree lights",
+    "top down hair comb strands",
+    "worm's eye view Christmas tree",
+    "gloved hands adjusting microscope dial",
+    "aerial view pine forest",
+    "fisheye lab microscope bench",
+    "close up human hair strand"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "The Milky Way galaxy above dark mountain silhouettes and a layer of low clouds",
+      "credit": "Chan Hoi",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/milky-way-over-dark-mountain-silhouettes-uj-w-v7OFT4?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "silhouette of trees under blue sky",
+      "credit": "Joshua Woroniecki",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/silhouette-of-trees-under-blue-sky-0289jpHHk0o?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "a lone tree is silhouetted against a colorful sunset",
+      "credit": "Bernd 📷 Dittrich",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-lone-tree-is-silhouetted-against-a-colorful-sunset-RZP-GQxkb2w?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "silhouette of trees under blue sky during night time",
+      "credit": "Brad Mann",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/silhouette-of-trees-under-blue-sky-during-night-time-Nbv_sarjVes?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "A Meiji Techno microscope with multiple objective lenses above a black stage",
+      "credit": "Logan Gutierrez",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/meiji-techno-microscope-with-objective-lenses-Rl9bIWKCVF0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "snowy mountain peak under starry sky",
+      "credit": "Manuel Will",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/snowy-mountain-peak-under-starry-sky-gd3t5Dtbwkw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "silhouette of person using microscope",
+      "credit": "National Cancer Institute",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/silhouette-of-person-using-microscope-ct10qdGv1hQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "scientist peering into microscope"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "woman looking on microscope inside room",
+      "credit": "Trust \"Tru\" Katsande",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/woman-looking-on-microscope-inside-room-6q5QG8iIgRo?utm_source=daily_poster&utm_medium=referral",
+      "query": "scientist peering into microscope"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "man sight on white microscope",
+      "credit": "Lucas Vasques",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/man-sight-on-white-microscope-9vnACvX2748?utm_source=daily_poster&utm_medium=referral",
+      "query": "scientist peering into microscope"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "green christmas tree with string lights",
+      "credit": "Morgane Le Breton",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-christmas-tree-with-string-lights-Ym4my-Xj8EY?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle fir tree lights"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "green tree with yellow lights",
+      "credit": "Joanna Kosinska",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-tree-with-yellow-lights-B-2c667KT9o?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle fir tree lights"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "a close up of a tree branch",
+      "credit": "Samuel Steele",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-tree-branch-_EVcetRrBqs?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle fir tree lights"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "woman in gray knit sweater lying on gray couch",
+      "credit": "Tommy van Kessel",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/woman-in-gray-knit-sweater-lying-on-gray-couch-I2kPNnuESak?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down hair comb strands"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "A woman in a black top and pearl necklace lying on concrete steps",
+      "credit": "Sebastian Laverde",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/woman-in-black-top-on-steps-BdCuDMA3drk?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down hair comb strands"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "Textured tree trunk extending upwards with spreading branches",
+      "credit": "Evgenii Dzhivelikian",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/textured-tree-trunk-extending-upwards-with-spreading-branches-ecncmU1N4C8?utm_source=daily_poster&utm_medium=referral",
+      "query": "worm's eye view Christmas tree"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "Looking up at a large tree with spreading branches",
+      "credit": "Klaudia Borowiec",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/looking-up-at-a-large-tree-with-spreading-branches-OgmFJtLixaU?utm_source=daily_poster&utm_medium=referral",
+      "query": "worm's eye view Christmas tree"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "A person adjusting the focus of a Meiji Techno microscope in a laboratory",
+      "credit": "Logan Gutierrez",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/microscope-adjustment-in-laboratory-fN6K30xtiKE?utm_source=daily_poster&utm_medium=referral",
+      "query": "gloved hands adjusting microscope dial"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "a gloved hand operating a microscope in a laboratory",
+      "credit": "Akram Huseyn",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-gloved-hand-operating-a-microscope-in-a-laboratory-Qv8JEwWUhSI?utm_source=daily_poster&utm_medium=referral",
+      "query": "gloved hands adjusting microscope dial"
+    }
+  ]
+}

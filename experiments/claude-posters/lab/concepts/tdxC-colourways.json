@@ -1,0 +1,126 @@
+{
+ "c1": {
+  "a": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "bg": "#C0F2DB",
+   "ink": "#002619",
+   "type": "#002619",
+   "hl": "#F33496",
+   "crop": [
+    0.2,
+    0.12,
+    0.65,
+    0.6
+   ],
+   "thr": 0.3,
+   "sublines": [
+    "The Wallis Annenberg Wildlife Crossing near Los Angeles is now open, the largest of its kind anywhere.",
+    "It took more than four years and $114 million to build a safe passage for animals above the traffic.",
+    "Planted with native vegetation, the span reconnects habitat that a busy highway had split in two."
+   ]
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "bg": "#D4E6FE",
+   "ink": "#2987F1",
+   "type": "#041F3F",
+   "text": "#041F3F",
+   "hl": "#F33446",
+   "crop": [
+    0.1,
+    0.35,
+    0.8,
+    0.45
+   ],
+   "thr": 0.6,
+   "sublines": [
+    "A city council is spending more than \u00a3150,000 to restore chalk streams, among the rarest river habitats on Earth.",
+    "Fed by springs filtered through chalk hills, these streams are mostly found in England, and many have been straightened or starved.",
+    "The restoration project aims to return natural flow, gravel beds and shelter for the wildlife that depends on these waters."
+   ]
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "border": "#FFFFFF",
+   "bg": "#F1E5B8",
+   "mid": "#F6E1A7",
+   "type": "#261F01",
+   "text": "#261F01",
+   "crop": [
+    0.1,
+    0.0,
+    0.8,
+    1.0
+   ],
+   "thr": 0.55,
+   "size": 48,
+   "path": [
+    [
+     2,
+     6
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     21,
+     19
+    ],
+    [
+     24,
+     23
+    ]
+   ],
+   "sublines": [
+    "Nearly a century after a parasitic blight erased them, American chestnuts are being regrown across Appalachia from resistant seedlings.",
+    "New techniques are producing chestnut trees that can survive the fungus which once felled billions of stems across eastern forests.",
+    "Once the backbone of Appalachian woodland, the chestnut vanished from the canopy; scientists and growers are now planting its successors."
+   ]
+  }
+ },
+ "c4": {
+  "a": {
+   "finish": "copy",
+   "stock": "photocopy",
+   "bg": "#31102F",
+   "mid": "#F43BEC",
+   "text": "#FCD7F8",
+   "type": "#FCD7F8",
+   "hl": "#F1CF43",
+   "sublines": [
+    "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
+    "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
+    "Memory, landscape and the post-industrial north unfold in verse and video, mile after mile of motorway."
+   ]
+  }
+ },
+ "c5": {
+  "a": {
+   "finish": "crisp",
+   "stock": "smooth",
+   "bg": "#DDE3FF",
+   "ink": "#161B40",
+   "rule": "#6E717E",
+   "type": "#161B40",
+   "text": "#161B40",
+   "hl": "#F33496",
+   "sublines": [
+    "Anthropic unveils a theoretical method aimed at post-quantum encryption, the codes built to outlast quantum computers.",
+    "The AI company says the discovery poses no practical threat to the security of encrypted information.",
+    "A reminder that every cipher is a promise about mathematics, tested by each new idea that arrives."
+   ]
+  }
+ }
+}

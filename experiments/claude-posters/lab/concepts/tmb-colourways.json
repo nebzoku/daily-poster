@@ -1,0 +1,84 @@
+{
+ "c1": {
+  "a": {
+   "finish": "screen",
+   "stock": "newsprint",
+   "paper": "#E8ECFF",
+   "ink": "#161B40",
+   "hl": "#F33496",
+   "t": 0.75,
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ]
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "rough",
+   "paper": "#FFDBD9",
+   "ink": "#3A0E0F",
+   "hl": "#B5E643",
+   "t": 0.62,
+   "crop": [
+    0.22,
+    0.12,
+    0.66,
+    0.72
+   ],
+   "sublines": [
+    "A new study finds horses can use hydrogen sulfide to make energy, thanks to a genetic quirk.",
+    "The chemical is better known for its smell, yet it may help power equine endurance.",
+    "Scientists say the discovery adds a hidden biochemical layer to the legendary strength and speed of horses."
+   ]
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "stamp",
+   "stock": "uncoated",
+   "paper": "#DBECC1",
+   "ink": "#192400",
+   "hl": "#473CED",
+   "t": 0.84,
+   "crop": [
+    0.18,
+    0.25,
+    0.66,
+    0.72
+   ],
+   "sublines": [
+    "A herd of goats on an Angus farm is helping revive cashmere grown in Scotland.",
+    "Fine undercoat fibre from the herd is being brought back to Scottish farming and textiles.",
+    "From Highland weather to a finished fibre, the goats are testing whether Scotland can grow its own luxury wool."
+   ]
+  }
+ },
+ "c4": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "paper": "#F2F4FF",
+   "ink": "#473CED",
+   "hl": "#F33496",
+   "t": 0.45,
+   "crop": [
+    0.29,
+    0.29,
+    0.39,
+    0.42
+   ],
+   "hlImg": [
+    0.598,
+    0.564
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ]
+  }
+ }
+}

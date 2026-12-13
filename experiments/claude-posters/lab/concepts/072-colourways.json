@@ -1,0 +1,206 @@
+{
+ "c1": {
+  "a": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "photoFx": "riso",
+   "mis": 2,
+   "crop": [
+    0,
+    0,
+    1,
+    0.943
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "type": "#DDE3FF",
+   "text": "#DDE3FF"
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "photoFx": "riso",
+   "mis": 2,
+   "crop": [
+    0,
+    0,
+    1,
+    0.943
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "type": "#FFFFFF",
+   "text": "#FFFFFF"
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "photoFx": "riso",
+   "mis": 2,
+   "crop": [
+    0,
+    0,
+    1,
+    0.943
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "type": "#CFCEF8",
+   "text": "#CFCEF8"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "board",
+   "hl": "#F33496",
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "bg": "#161B40",
+   "mid": "#473CED",
+   "light": "#DDE3FF",
+   "type": "#9E9CF3",
+   "text": "#DDE3FF",
+   "gap": 150,
+   "minGap": 110,
+   "litAt": 0.55
+  },
+  "b": {
+   "finish": "foil-colour",
+   "stock": "board",
+   "hl": "#F33496",
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "bg": "#473CED",
+   "mid": "#161B40",
+   "light": "#DDE3FF",
+   "type": "#DDE3FF",
+   "text": "#DDE3FF",
+   "gap": 150,
+   "minGap": 110,
+   "litAt": 0.55
+  },
+  "c": {
+   "finish": "foil-colour",
+   "stock": "board",
+   "hl": "#F33496",
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "bg": "#F2F4FF",
+   "mid": "#161B40",
+   "light": "#473CED",
+   "type": "#473CED",
+   "text": "#161B40",
+   "gap": 150,
+   "minGap": 110,
+   "litAt": 0.55
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#F33496",
+   "crop": [
+    0.04,
+    0.135,
+    0.94,
+    0.751
+   ],
+   "hlImg": [
+    0.598,
+    0.564
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "paper": "#F2F4FF",
+   "mid": "#473CED",
+   "dark": "#161B40",
+   "type": "#161B40",
+   "ghost": "#ABADB2",
+   "text": "#161B40",
+   "t1": 0.46,
+   "t2": 0.75,
+   "raw": true
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#F33496",
+   "crop": [
+    0.04,
+    0.135,
+    0.94,
+    0.751
+   ],
+   "hlImg": [
+    0.598,
+    0.564
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "paper": "#F2F4FF",
+   "mid": "#9E9CF3",
+   "dark": "#473CED",
+   "type": "#473CED",
+   "ghost": "#ABADB2",
+   "text": "#473CED",
+   "t1": 0.46,
+   "t2": 0.75,
+   "raw": true
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#F33496",
+   "crop": [
+    0.04,
+    0.135,
+    0.94,
+    0.751
+   ],
+   "hlImg": [
+    0.598,
+    0.564
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "paper": "#DDE3FF",
+   "mid": "#6E717E",
+   "dark": "#161B40",
+   "type": "#161B40",
+   "ghost": "#9E9CF3",
+   "text": "#161B40",
+   "t1": 0.46,
+   "t2": 0.75,
+   "raw": true
+  }
+ }
+}

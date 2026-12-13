@@ -18,18 +18,23 @@
 //   turn after 071's matte. The highlight is left out: the sunset is the focal colour.
 // Headline arrangement: centred top and bottom (hourglass, one line each), round a centred subject.
 // Type: Outfit SemiBold, sentence case (the text face as the headline).
-// Finish and paper: riso headline on uncoated stock (Round 77's riso pairing).
+// Finish and paper: riso headline on uncoated stock (Round 77's riso pairing); the riso photo print gentler after Ben's
+//   note (mis 1, grain 6), so the enlarged photo doesn't read as pixels.
+// Revised 13 Dec (Ben): the tree centred horizontally, the photo enlarged cleanly.
 // Mood check: warm, quiet, a little wry; festive dusk, not gloomy.
 window.POSTER = async () => {
   const C = __CW__;
   const D = 'Outfit', T = 'Outfit';
   await fonts([`600 100px "${D}"`, `400 16px "${T}"`]);
-  const pic = await media('media/2026-12-13/design-05-2160.jpg');
+  // Ben, 13 Dec ("centre the tree horizontally"; the photo "looks kind of pixelated"): design-05 is only a 1600 px copy,
+  // so the crop centred on the tree (x 0.08-1.0, the trunk and tip at 0.54 of the photo) is enlarged once, properly
+  // (soft 0.6 px blur to clear the JPEG blocks, Lanczos to 2160 x 3056, light unsharp), saved beside this template
+  const pic = C.photo ? await img(C.photo) : await media('media/2026-12-13/design-05-2160.jpg');
   seed(7201);
   const out = canvas(), g = out.g;
   g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
   snap('bg', out);
-  const ph = boxed(pic, { x: 0, y: 0, w: W, h: H }, { crop: C.crop });
+  const ph = canvas(); ph.g.imageSmoothingQuality = 'high'; cover(ph.g, pic, { x: 0, y: 0, w: W, h: H }, C.photo ? {} : { crop: C.crop });
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, ph); snap('place-photo', p); }
   draw(g, photoPrint(ph, C.photoFx, C));
   snap('step-print-1', out);

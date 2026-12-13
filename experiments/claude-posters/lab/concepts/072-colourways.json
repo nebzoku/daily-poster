@@ -4,7 +4,7 @@
    "finish": "riso",
    "stock": "uncoated",
    "photoFx": "riso",
-   "mis": 2,
+   "mis": 1,
    "crop": [
     0,
     0,
@@ -17,13 +17,15 @@
     "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
    ],
    "type": "#DDE3FF",
-   "text": "#DDE3FF"
+   "text": "#DDE3FF",
+   "photo": "/experiments/claude-posters/lab/concepts/072-c1-photo.jpg",
+   "grain": 6
   },
   "b": {
    "finish": "riso",
    "stock": "uncoated",
    "photoFx": "riso",
-   "mis": 2,
+   "mis": 1,
    "crop": [
     0,
     0,
@@ -36,13 +38,15 @@
     "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
    ],
    "type": "#FFFFFF",
-   "text": "#FFFFFF"
+   "text": "#FFFFFF",
+   "photo": "/experiments/claude-posters/lab/concepts/072-c1-photo.jpg",
+   "grain": 6
   },
   "c": {
    "finish": "riso",
    "stock": "uncoated",
    "photoFx": "riso",
-   "mis": 2,
+   "mis": 1,
    "crop": [
     0,
     0,
@@ -55,7 +59,9 @@
     "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
    ],
    "type": "#CFCEF8",
-   "text": "#CFCEF8"
+   "text": "#CFCEF8",
+   "photo": "/experiments/claude-posters/lab/concepts/072-c1-photo.jpg",
+   "grain": 6
   }
  },
  "c2": {

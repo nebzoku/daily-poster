@@ -29,6 +29,24 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 79 (13 Dec 2026): a centred subject is centred on the sheet; an enlarged photo must not read as pixels
+Ben on No. 072 (picked 2C, A Fir Built Atom by Atom):
+- **A subject framed by centred type sits on the sheet's centre line** (072 1, The smallest / tree twinkles: "would work
+  better if you'd centred the tree horizontally"). The fir's trunk and tip sat at 0.54 of the photo's width, about 40
+  px right of the centred headline. Measure the subject's axis (the trunk, the tip, the silhouette's middle row by row)
+  and crop or zoom so it lands on W / 2 whenever the type is centred round it (Round 59 the other way round: the image
+  follows the type too).
+- **A photograph must never look pixelated** (same poster, the photo printed as shot: "looks kind of pixelated to me,
+  might be print technique"). Two causes, both fixed: the brief's Unsplash design copies were only 1600 px wide (the
+  brief's src asks for w=1600), so a full-bleed poster enlarged them; and the riso photo print added strong per-pixel
+  grain and a 2 px plate offset on top. Now `scripts/media.mjs` asks Unsplash for the design copy at 2160 px; when a
+  photo still has to be enlarged, do it once, properly (a 0.6 px blur to clear the JPEG blocks, Lanczos to the poster's
+  pixel size, a light unsharp: `concepts/072-c1-photo.jpg`) and keep the photo print gentle (`photoPrint` C.grain 6,
+  C.mis 1). Check every photo poster at 1:1 and at phone size for blockiness before sending.
+- **Concept 3 "isn't working at all"** (the editorial stack of all three headlines, one line each, under the Met's 1854
+  microscope photograph thresholded in two inks inside a seven-column circle, one tiny highlight square on the stage).
+  Don't repeat that build: a small three-line stack under a big boxed or circled picture.
+
 ### Round 78 (12 Dec 2026): a turning object keeps one texture all the way round
 - **Use the turntable's frames on every frame of a loop, the rest included** (Ben on 071 2B: the lime globe switching
   off and on was fine, "but the texture in the whole of the dial changes too, it would be better if the texture and

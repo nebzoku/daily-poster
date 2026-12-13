@@ -1529,6 +1529,8 @@ function repeatBlock(dst, lines, sides, { n = 3, lead = null } = {}) {
 //   'halftone' a four-colour halftone: every channel broken into a fine rotated dot screen (C.cell device px), softened
 //              so it reads as a photo from across the room and as dots up close
 //   'copy'     a colour photocopy: contrast pushed, shadows crushed, colours a little washed, toner speckle
+// C.grain sets the per-pixel grain (riso 14, matte 6 by default); C.mis the riso plates' offset in design px. Ben,
+// 13 Dec 2026 (072 1C: "looks kind of pixelated"): on an enlarged photo keep both gentle (grain 6, mis 1).
 function photoPrint(src, fx, C) {
   const w = src.width, h = src.height, id = src.getContext('2d').getImageData(0, 0, w, h), d = id.data, o = new Uint8ClampedArray(d.length);
   seed(C.photoSeed ?? 7150); const nz = () => rand() * 2 - 1;
@@ -1558,9 +1560,9 @@ function photoPrint(src, fx, C) {
     if (fx === 'riso') {   // plates out of register: red drum nudged right and down, blue left
       const qr = (Math.min(h - 1, y + sh) * w + Math.min(w - 1, x + sh)) * 4, qb = (y * w + Math.max(0, x - sh)) * 4;
       r = d[qr]; b = d[qb + 2];
-      const n = nz() * 14; r = lift(r + n, 22); gg = lift(gg + n, 20); b = lift(b + n, 26);
+      const n = nz() * (C.grain ?? 14); r = lift(r + n, 22); gg = lift(gg + n, 20); b = lift(b + n, 26);
     } else if (fx === 'matte') {
-      const l = 0.2126 * r + 0.7152 * gg + 0.0722 * b, s = 0.9, n = nz() * 6;
+      const l = 0.2126 * r + 0.7152 * gg + 0.0722 * b, s = 0.9, n = nz() * (C.grain ?? 6);
       r = lift(l + (r - l) * s + n, 16); gg = lift(l + (gg - l) * s + n, 14); b = lift(l + (b - l) * s + n, 20);
     } else if (fx === 'copy') {
       const l = 0.2126 * r + 0.7152 * gg + 0.0722 * b, s = 0.75, k = (v) => 255 / (1 + Math.exp(-(v - 120) / 34));

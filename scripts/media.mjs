@@ -37,7 +37,10 @@ async function localise(date) {
         if (it.design === rel && existsSync(join(SITE, rel))) continue;
         try {
           await mkdir(dir, { recursive: true });
-          await copy(it.src || it.thumb, join(SITE, rel));
+          // Ben, 13 Dec 2026 (072 1C looked pixelated): the brief's src asks Unsplash for 1600 px, which a full-bleed
+          // poster (2160 px wide) has to enlarge; ask Unsplash for the design copy at WIDTH instead
+          const big = (it.src || it.thumb).replace(/([?&])w=\d+/, `$1w=${WIDTH}`).replace(/([?&])q=\d+/, "$1q=90");
+          await copy(big, join(SITE, rel));
           it.design = rel;
           changed = true;
           console.log(`Saved ${rel} (Unsplash, design copy)`);

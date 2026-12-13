@@ -1690,14 +1690,28 @@
       "makingOf": true,
       "history": {
         "2026-12-13": {
-          "likes": 41,
+          "likes": 44,
           "comments": 2
+        }
+      },
+      "trial": null
+    },
+    "17921822208469973": {
+      "id": "17921822208469973",
+      "permalink": "https://www.instagram.com/reel/Dg5rztRtyIC/",
+      "posted": "2026-12-13T19:59:09+0000",
+      "issue": "071",
+      "makingOf": false,
+      "history": {
+        "2026-12-13": {
+          "likes": 1,
+          "comments": 0
         }
       },
       "trial": null
     }
   },
-  "updated": "2026-12-13T19:11:07.794Z",
+  "updated": "2026-12-13T20:11:55.782Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",

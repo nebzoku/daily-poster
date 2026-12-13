@@ -29,6 +29,23 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 81 (13 Dec 2026): the photograph as shot only now and then; learn from what went out; descriptions from Ben
+- **The photograph as shot is an occasional move, not a fixture** (Ben, 13 Dec: "only do that every now and then
+  rather than one concept every time"). This replaces Round 77's "on most days". Use it when a brief photo is
+  exceptional and can carry the story on its own, and no photo-as-shot concept has run in the last week (check log.md);
+  roughly once a week at most. Round 77's how-to (photoPrint, matte and riso in turn, never flat) still holds, and so
+  does Round 79's (no enlarged, pixelated photo).
+- **Lean into what has been posted recently, and keep it varied** (Ben, 13 Dec). Before designing, look at the posters
+  that have actually gone out lately: the newest dozen entries in `site/data/showcase.json` (open the images in
+  `site/showcase/`). They are Ben's picks, so they show what he wants more of: take the qualities he keeps choosing
+  (strong type-led ideas, one clear image move, paper grounds, clean two-colour thresholds), and make sure today's
+  three concepts don't repeat their arrangement, treatment, image use, colour structure, finish or stock, or each
+  other's. Always within the eight approved styles (Round 69). Say in log.md which recent posts you checked against.
+- **Described days run on descriptions Ben sends** (Ben, 13 Dec: the job can't read @grapharchive). Ben shares
+  @grapharchive posts or captions by hand; each is saved to `inspiration/described/descriptions.json` as OUR paraphrase
+  of the layout (never the caption or image itself, Round 66), with `"source": "ben"`. On the morning before a
+  described day, if fewer than three unused descriptions are left, ask Ben in that morning's message to send some.
+
 ### Round 80 (13 Dec 2026): making-of reels open on the empty artboard
 - **Every making-of reel starts from the empty artboard and reveals the finished poster at the end** (Ben, 13 Dec, after
   the two-week trial, reels 055 to 068 alternating day by day; views read from the app the same morning, saved in

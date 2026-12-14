@@ -57,6 +57,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 071 A Sky Full of Geminids, moving poster as a Reel (9:16, lab/deliver/motion/071-c2-b-motion-reel.mp4, the threshold version; Ben, 12 Dec: chosen over the moving 1B and the luminance 2D; the two stills go out as the 13:00 carousel) | 12 Dec | 13 Dec | Sun 13 Dec, 19:30 (Ben, 12 Dec: the 13:00 slot goes to the carousel of the two stills) | |
 | 071 A Sky Full of Geminids, making-of reel (artboard-first; site/media/ig/071-a-sky-full-of-geminids-making-of.mp4) | 12 Dec | 14 Dec | Mon 14 Dec, 17:00 | |
 | 072 A Fir Built Atom by Atom, making-of reel (artboard-first; site/media/ig/072-a-fir-built-atom-by-atom-making-of.mp4) | 13 Dec | 15 Dec | Tue 15 Dec, 17:00 | |
+| 073 Six Hundred Balloons Lift a Home, making-of reel (artboard-first; Ben, 14 Dec: the reel is 1C's though 3A leads the carousel; site/media/ig/073-six-hundred-balloons-lift-a-home-making-of.mp4) | 14 Dec | 16 Dec | Wed 16 Dec, 17:00 | |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -81,4 +82,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Sat 12 Dec, 13:00: 070's picks as one carousel: 3A The Road Well Taken as the cover, then 1B An Hour of Headlights and 2A Ode to the M62, each with its top pair of close-ups.
 - Sun 13 Dec, 13:00: 071's two stills as one carousel (Ben, 12 Dec, overriding Round 61 for this day): 4A Make a Wish on Gemini (the photograph as shot) as the cover, then 1B December's Slow Rain of Light, each with its close-ups. Ben posts 2B A Sky Full of Geminids (threshold, moving) by hand at 19:30.
 - Mon 14 Dec, 13:00: 072's picks as one carousel: 2C A Fir Built Atom by Atom as the cover, then 1C The Smallest Tree Twinkles (the photograph as shot, re-set with the tree straightened), each with its close-ups.
-- Tue 15 Dec, 13:00: 073's picks as one carousel: 1C Six Hundred Balloons Lift a Home as the cover, then 3A A House Learns to Fly and 2D No Place Like Sky, each with its top pair of close-ups.
+- Tue 15 Dec, 13:00: 073's picks as one carousel: 3A A House Learns to Fly as the cover (Ben, 14 Dec: concept 3 leads so the grid's covers vary; the making-of reel is 1C's), then 1C Six Hundred Balloons Lift a Home and 2D No Place Like Sky, each with its top pair of close-ups.

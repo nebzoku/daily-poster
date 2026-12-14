@@ -48,8 +48,10 @@ window.POSTER = async () => {
   const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
   const sub = balance(C.subline, { ...t, minW: 180, maxW: 300, lines: [4, 4], strict: true });
   const row = M + Math.ceil((R[0].y + R[0].h + 32 - M) / GY32) * GY32;
-  const fr = block(g, C.furniture, M, row, t);
-  const sr = block(g, sub.lines, W - M, row, { ...t, align: 'right' });
+  // on its own layer, laid on at the text-small step (after the dots), so the making-of reel sets it in its turn
+  const smallL = canvas();
+  const fr = block(smallL.g, C.furniture, M, row, t);
+  const sr = block(smallL.g, sub.lines, W - M, row, { ...t, align: 'right' });
 
   // the illustration, printed square on the grid: scamp 02 cropped to the house and its red balloon
   const ill = canvas();
@@ -88,6 +90,7 @@ window.POSTER = async () => {
   for (const d of dots) { dm.g.beginPath(); dm.g.arc(d.x, d.y, d.r, 0, Math.PI * 2); dm.g.fill(); }
   draw(g, tint(dm, C.dot));
   snap('place-dots', out);
+  draw(g, smallL);
   snap('text-small', out);
 
   snapLines(tint(head, C.type), R);

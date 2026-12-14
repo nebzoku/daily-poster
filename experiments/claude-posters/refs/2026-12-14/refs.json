@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-14",
+  "queries": [
+    "low angle helium balloons bunch",
+    "aerial view small house rooftop",
+    "worm's eye view balloon cluster sky",
+    "hands holding balloon strings",
+    "ground crew holding tether rope",
+    "top down view balloon inflation field",
+    "rusty ship anchor close up",
+    "California desert hills aerial view"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "red yellow blue and pink balloons",
+      "credit": "Ankush Minda",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-yellow-blue-and-pink-balloons-FBL09HBLuWg?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "white, blue, and purple balloons",
+      "credit": "Diya Pokharel",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/white-blue-and-purple-balloons-EOebHxC4DaA?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "yellow blue and red hot air balloon",
+      "credit": "Bryce Boehler",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/yellow-blue-and-red-hot-air-balloon-jqdpdtPrKwc?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "hot air balloons in the sky",
+      "credit": "Guilherme Garcia",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/hot-air-balloons-in-the-sky-7vNpL2JgP3A?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "red and black balloons",
+      "credit": "Olga Subach",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-and-black-balloons-pOs9NYjoWOA?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "four blue balloons near white wall",
+      "credit": "Siora Photography",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/four-blue-balloons-near-white-wall-1VDWmab-Glk?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "clouds during golden hour",
+      "credit": "Tom Barrett",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/clouds-during-golden-hour-hgGplX3PFBg?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "Aerial view of a village with winding roads and houses",
+      "credit": "Vít Luštinec",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/aerial-view-of-a-village-with-winding-roads-and-houses-2tAXS8rNG7E?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view small house rooftop"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "A dense urban cityscape with colorful buildings and blue rooftops in Navi Mumbai, India",
+      "credit": "Zoshua Colah",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/dense-urban-cityscape-in-navi-mumbai-jA9FowKkz2A?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view small house rooftop"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "green and white wooden house",
+      "credit": "Jordan Merrick",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-and-white-wooden-house-8XyZfHGzWaM?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view small house rooftop"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "Central Park (Summer), 1865",
+      "credit": "Julius Bien",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/371952",
+      "query": "worm's eye view balloon cluster sky"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "A Great Fair on a Grand Scale, 1894",
+      "credit": "Currier & Ives",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/415912",
+      "query": "worm's eye view balloon cluster sky"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "View on the coast at Deal, ca. 1846",
+      "credit": "Charles Bentley",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/339156",
+      "query": "worm's eye view balloon cluster sky"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "assorted-color plastic toys",
+      "credit": "Amy-Leigh Barnard",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/assorted-color-plastic-toys-u8Z8cJ_BnBg?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands holding balloon strings"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "A hand holding thin orange and yellow yarn against a warm golden background",
+      "credit": "Liana S",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/hand-holding-yarn-with-golden-light-gun93r4skio?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands holding balloon strings"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "A hand holding thin yellow yarn strands against a warm golden background",
+      "credit": "Liana S",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/hand-holding-yellow-yarn-strands-nfyh8zR5ROI?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands holding balloon strings"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "a man holding a rope and a pair of scissors",
+      "credit": "Outward Bound Costa Rica",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-man-holding-a-rope-and-a-pair-of-scissors-KInU1aHweBg?utm_source=daily_poster&utm_medium=referral",
+      "query": "ground crew holding tether rope"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "Person adjusting rigging on a sailboat",
+      "credit": "Owen Sellwood",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-adjusting-rigging-on-a-sailboat-x4b7mrJiUKU?utm_source=daily_poster&utm_medium=referral",
+      "query": "ground crew holding tether rope"
+    }
+  ]
+}

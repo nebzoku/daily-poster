@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 86 (14 Dec 2026): the carousel cover and the making-of reel go to different picks
+- **When Ben picks two or more, the carousel is led by a different poster from the reel's** (Ben, 14 Dec, on 073: "lead
+  the carousel with concept 3 instead of concept 1, that way the cover images vary and it adds more variety to the
+  Instagram page"). His first-listed pick is still his favourite and gets the making-of reel; the carousel's cover is
+  his second pick unless he names another, so the grid post and the reel two days later show two different posters.
+  In `site/data/showcase.json` the cover goes first (the auto-poster takes the issue's first entry as the cover), then
+  the favourite, then the rest in his order; make the reel with `extras.py <issue> <favourite> --video`. With one pick,
+  the same poster does both. The morning message suggests a cover-and-reel split alongside the pick.
+- First run: 073 (3A A House Learns to Fly leads the 15 Dec carousel; the reel is 1C Six Hundred Balloons Lift a Home's).
+
 ### Round 85 (14 Dec 2026): every subline must make sense on its own; photocopies snap edges first
 - **A subline that leans on another gets the one before it** (Ben on 073 2 and 3: "sometimes the subline needs more
   context ... the subline we use on c2 probably needs another qualifying subline to make sense of the story"). 073 2

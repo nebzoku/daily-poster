@@ -315,6 +315,7 @@
     "SKY"
    ],
    "subline": "Organisers staged the flight to chase two world records, turning a cartoon image into a floating structure.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "copy",
    "stock": "photocopy",
    "win": [
@@ -391,6 +392,7 @@
     "SKY"
    ],
    "subline": "Organisers staged the flight to chase two world records, turning a cartoon image into a floating structure.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "copy",
    "stock": "photocopy",
    "win": [
@@ -467,6 +469,7 @@
     "SKY"
    ],
    "subline": "Organisers staged the flight to chase two world records, turning a cartoon image into a floating structure.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "copy",
    "stock": "photocopy",
    "win": [
@@ -543,6 +546,7 @@
     "SKY"
    ],
    "subline": "Organisers staged the flight to chase two world records, turning a cartoon image into a floating structure.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "copy",
    "stock": "photocopy",
    "win": [
@@ -620,6 +624,7 @@
     "LEARNS TO FLY"
    ],
    "subline": "The Riverside County stunt recreated the Pixar film Up and stayed aloft for eight hours.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "letterpress",
    "stock": "rough",
    "band": 9,
@@ -652,6 +657,7 @@
    "ground": "#041F3F",
    "type": "#D4E6FE",
    "text": "#D4E6FE",
+   "furn": "#041F3F",
    "remap": {}
   },
   "b": {
@@ -693,6 +699,7 @@
     "LEARNS TO FLY"
    ],
    "subline": "The Riverside County stunt recreated the Pixar film Up and stayed aloft for eight hours.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "letterpress",
    "stock": "rough",
    "band": 9,
@@ -725,6 +732,7 @@
    "ground": "#2987F1",
    "type": "#041F3F",
    "text": "#041F3F",
+   "furn": "#041F3F",
    "remap": {
     "#2987F1": "#041F3F",
     "#041F3F": "#2987F1",
@@ -777,6 +785,7 @@
     "LEARNS TO FLY"
    ],
    "subline": "The Riverside County stunt recreated the Pixar film Up and stayed aloft for eight hours.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "letterpress",
    "stock": "rough",
    "band": 9,
@@ -809,6 +818,7 @@
    "ground": "#041F3F",
    "type": "#D4E6FE",
    "text": "#D4E6FE",
+   "furn": "#041F3F",
    "remap": {
     "#D4E6FE": "#6A727D",
     "#6A727D": "#D4E6FE",
@@ -861,6 +871,7 @@
     "LEARNS TO FLY"
    ],
    "subline": "The Riverside County stunt recreated the Pixar film Up and stayed aloft for eight hours.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
    "finish": "letterpress",
    "stock": "rough",
    "band": 9,
@@ -893,6 +904,7 @@
    "ground": "#2A2A26",
    "type": "#ECECE8",
    "text": "#ECECE8",
+   "furn": "#12120E",
    "remap": {
     "#2987F1": "#ABABA7",
     "#1B62B1": "#5E5E5A",

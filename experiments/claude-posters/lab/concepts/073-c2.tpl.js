@@ -6,7 +6,7 @@
 //   window on the grid and laid in exactly in register (no tape: it would hide under PLACE), carrying the same
 //   drawing in the day's blue, the sky and the balloons outside, one balloon red. NO / PLACE / LIKE / SKY runs one word per line from the top margin to the
 //   bottom margin, alternating left and right, PLACE edge to edge across the window; letters flip to the paper where
-//   they cross the darkest ink. The furniture and subline sit beside NO on the top margin, in the plain ceiling.
+//   they cross the darkest ink. The first and third sublines sit beside NO on the top margin, in the plain ceiling; the furniture in the bottom-left corner.
 // Story in one line: a real house was flown on balloons, so its living room now looks out on open sky.
 // Everyday thing: your own front room, armchair, lamp and bookshelf, with the window open.
 // Visual idea: home + sky = the story. The room is ordinary and grey (home); the only colour is what's outside
@@ -41,9 +41,16 @@ window.POSTER = async () => {
     const c = canvas(); draw(c.g, room);
     const id = c.g.getImageData(0, 0, c.width, c.height), d = id.data;
     seed(7322);
+    // each pixel first snapped to the nearest of the drawing's own colours, so the soft edge between a line and a
+    // fill (the armchair's red against its black outline) lands on one or the other, never a pale in-between tone
+    // that prints as a broken, fringed line (Ben, 14 Dec, on 073 2: the armchair's edges and lines)
+    const PP = C.cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
     for (let p = 0; p < d.length; p += 4) {
       if (!d[p + 3]) continue;
-      let l = (0.2126 * d[p] + 0.7152 * d[p + 1] + 0.0722 * d[p + 2]) / 255;
+      let bi = 0, bd = 1e9;
+      for (let i = 0; i < PP.length; i++) { const q = PP[i], v = (d[p] - q[0]) ** 2 + (d[p + 1] - q[1]) ** 2 + (d[p + 2] - q[2]) ** 2; if (v < bd) { bd = v; bi = i; } }
+      const s = PP[bi];
+      let l = (0.2126 * s[0] + 0.7152 * s[1] + 0.0722 * s[2]) / 255;
       l = clamp(Math.pow(l, C.gamma) + (rand() - 0.5) * grit);
       const k = Math.min(n - 1, Math.floor(l * n * 0.999)), q = tones[Math.round(k * (tones.length - 1) / (n - 1))];
       d[p] = q[0]; d[p + 1] = q[1]; d[p + 2] = q[2];
@@ -74,14 +81,17 @@ window.POSTER = async () => {
   const notCard = cut(darkM, cardM);
   const headFlip = inter(head, notCard), headInk = cut(head, notCard);
 
-  // small type beside NO on the top margin, in the plain ceiling: furniture from a 32-grid column clear of NO, the
-  // subline ranged right on the right margin, same four lines, first caps on the top margin
+  // small type (Ben, 14 Dec: the subline needs its context, Round 43): the brief's first subline (what happened)
+  // and then the third, two blocks beside NO on the top margin in the brief's order, in the plain ceiling; the
+  // furniture in the bottom-left corner on the bottom margin, in the paper strip left of the drawing
   const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
-  const sub = balance(C.subline, { ...t, minW: 200, maxW: 320, lines: [4, 4], strict: true });
-  console.log('subline', JSON.stringify(sub.lines));
   const fx = M + Math.ceil((R[0].x + R[0].w + 40 - M) / GX32) * GX32;
-  block(g, C.furniture, fx, M, t);
-  block(g, sub.lines, W - M, M, { ...t, align: 'right' });
+  const sub = balance(C.subline, { ...t, minW: 180, maxW: 250, lines: [4, 4], strict: true });
+  const s0 = balance(C.subline0, { ...t, minW: 160, maxW: Math.min(240, W - M - sub.w - 28 - fx), lines: [4, 4], strict: true });
+  const r0 = block(g, s0.lines, fx, M, t);
+  const r1 = block(g, sub.lines, W - M, M, { ...t, align: 'right' });
+  const rf = block(g, C.furniture, M, H - M, { ...t, anchor: 'bottom' });
+  console.log('small', JSON.stringify(s0.lines), JSON.stringify(sub.lines), 'gap', Math.round(r1.x - r0.x - r0.w), 'furn right', Math.round(rf.x + rf.w));
   snap('text-small', out);
 
   const lay = canvas(); draw(lay.g, tint(headInk, C.type)); draw(lay.g, tint(headFlip, C.paper));

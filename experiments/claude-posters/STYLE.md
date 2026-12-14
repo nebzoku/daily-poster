@@ -29,6 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 85 (14 Dec 2026): every subline must make sense on its own; photocopies snap edges first
+- **A subline that leans on another gets the one before it** (Ben on 073 2 and 3: "sometimes the subline needs more
+  context ... the subline we use on c2 probably needs another qualifying subline to make sense of the story"). 073 2
+  carried only the brief's third subline ("Organisers staged the flight to chase two world records...") and 073 3 only
+  the second ("The Riverside County stunt recreated..."): both assume the reader already knows a house flew. Before
+  setting, read the chosen subline cold, as someone who hasn't seen the brief: if it says "the stunt", "the flight",
+  "it", "they" or otherwise points back, or doesn't say what happened, set the brief's earlier subline (usually the
+  first, the what-happened line) beside it as Round 43 does, the two blocks in the brief's order, same line count,
+  same first cap line. Make room by moving the furniture to a clean corner (073 2: bottom left in the paper strip;
+  073 3: top left on a flat sky cell). This makes Round 43 a check on every concept, not an exception.
+- **A drawing turned into a photocopy is snapped to its own colours first** (Ben on 073 2, the armchair: "the edges
+  and lines of armchair specifically" rendered weirdly). Mapping the scamp's luminance straight to tones put the soft
+  pixels between a black outline and a mid fill (the red chair) into a pale in-between tone, so the outline printed
+  broken and fringed. Snap every pixel to the nearest palette colour, then map that colour's lightness to the tones
+  (`copy()` in `concepts/073-c2.tpl.js`).
+
 ### Round 84 (14 Dec 2026): the digest's three moves, each once a week, only where they fit
 - **No digest move every morning.** Ben, 14 Dec: "It should only do the rule if it makes sense to, not force it every
   time. But it should do each move at least once across the whole week and say when." This replaces the "every morning"

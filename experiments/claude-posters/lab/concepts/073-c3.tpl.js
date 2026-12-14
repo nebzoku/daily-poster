@@ -7,7 +7,7 @@
 //   bunch steps out as a block of blues and greys. Below the line the last row of balloons, where the strings gather,
 //   is still drawn, so the pixels resolve into the drawing just above the house.
 //   The red front door is the one hint of colour. The plain navy ground at the foot holds A HOUSE / LEARNS TO FLY
-//   in pale caps, LEARNS TO FLY edge to edge on the bottom margin; the furniture and subline sit beside A HOUSE.
+//   in pale caps, LEARNS TO FLY edge to edge on the bottom margin; the brief's first and second sublines sit beside A HOUSE, the furniture in the top-left corner.
 // Story in one line: 609 balloons carried a real house for eight hours, a cartoon turned into a working object.
 // Everyday thing: a bunch of balloons on strings, and a house with its front door.
 // Visual idea: the many become one shape. Six hundred balloons are too many to count, so they read as a mass of
@@ -78,19 +78,25 @@ window.POSTER = async () => {
   R[0] = place(head, L[0], { left: M, top: R[1].y + base(L[1]) - pitch - base(L[0]) });
   console.log('size', L[0].o.size, 'head top', Math.round(R[0].y), 'pitch', Math.round(pitch));
 
-  // small type beside A HOUSE: furniture from a 32-grid column clear of it, the subline on the right margin, first
-  // caps on A HOUSE's cap line
+  // small type (Ben, 14 Dec: the subline needs its context, Round 43): the brief's first subline (what happened) and
+  // then the second, two five-line blocks beside A HOUSE in the brief's order (four lines don't fit the space), first caps on its cap line; the furniture in the
+  // top-left corner on the top margin, on the flat sky cell of the pixel band
   const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
-  const sub = balance(C.subline, { ...t, minW: 150, maxW: 230, lines: [4, 4], strict: true });
-  const fx = M + Math.ceil((R[0].x + R[0].w + 40 - M) / GX32) * GX32;
-  const fr = block(g, C.furniture, fx, R[0].y, t);
+  const fx = M + Math.ceil((R[0].x + R[0].w + 28 - M) / GX32) * GX32;
+  const sub = balance(C.subline, { ...t, minW: 120, maxW: 172, lines: [5, 5], strict: true });
+  const s0 = balance(C.subline0, { ...t, minW: 150, maxW: Math.min(240, W - M - sub.w - 28 - fx), lines: [5, 5], strict: true });
+  const r0 = block(g, s0.lines, fx, R[0].y, t);
   const sr = block(g, sub.lines, W - M, R[0].y, { ...t, align: 'right' });
-  console.log('furniture', Math.round(fr.x), Math.round(fr.x + fr.w), 'subline', Math.round(sr.x), JSON.stringify(sub.lines));
-  snap('text-small', out);
+  // on its own layer, laid on after printAll (as 070 did), so its soft edge over the pale cell isn't snapped into a
+  // ring of other palette colours; the reel's snap shows it in place
+  const furnL = canvas(); block(furnL.g, C.furniture, M, M, { ...t, color: C.furn });
+  console.log('small', JSON.stringify(s0.lines), JSON.stringify(sub.lines), 'gap', Math.round(sr.x - r0.x - r0.w), 'fx', Math.round(fx), 'headR', Math.round(R[0].x + R[0].w), 'subw', sub.w);
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, furnL); snap('text-small', p); }
 
   snapLines(tint(head, C.type), R);
-  inkTrials(out, (gg, k) => { printAll(gg, C, { seed: 7333, bg: C.ground, wear: 0.12 * k, spread: Math.min(0.85, 0.3 * k) }); printHead(gg, head, C.type, C.finish, { bg: C.ground, seed: 7334, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) }); });
+  inkTrials(out, (gg, k) => { printAll(gg, C, { seed: 7333, bg: C.ground, wear: 0.12 * k, spread: Math.min(0.85, 0.3 * k) }); draw(gg, furnL); printHead(gg, head, C.type, C.finish, { bg: C.ground, seed: 7334, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) }); });
   printAll(g, C, { seed: 7333, bg: C.ground });
+  draw(g, furnL);
   printHead(g, head, C.type, C.finish, { bg: C.ground, seed: 7334, wear: HS.ink.wear, spread: HS.ink.spread });
   snap('printed', out);
   stock(g, C.stock, 7335);

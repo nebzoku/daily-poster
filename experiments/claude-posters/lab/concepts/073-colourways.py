@@ -21,10 +21,10 @@ c1 = dict(base, scamp=SC + 'scamp-02.png', lines=['Six hundred', 'balloons', 'li
           finish='screen', stock='uncoated', crop=[0.53, 0.395, 0.40, 0.307], cloud=[0.38, 0.0, 0.57, 0.42],
           boxRow=19, midShift=0, pow=2.2, rMin=3, rMax=13)
 c2 = dict(base, scamp=SC + 'scamp-04.png', lines=['NO', 'PLACE', 'LIKE', 'SKY'], subline=subs[2],
-          finish='copy', stock='photocopy', win=[12, 13, 8, 6], gamma=1.0, grit=0.03, dy=60, ceiling='#E2EEFE',
+          subline0=subs[0], finish='copy', stock='photocopy', win=[12, 13, 8, 6], gamma=1.0, grit=0.03, dy=60, ceiling='#E2EEFE',
           winCols=[V, '#1B62B1', '#FFFFFF', D, '#000000'], redAt=[505, 712])
 c3 = dict(base, scamp=SC + 'scamp-01.png', lines=['A HOUSE', 'LEARNS TO FLY'], subline=subs[1],
-          finish='letterpress', stock='rough', band=9, cell=[4, 3], soft=1.6, lineLum=24,
+          subline0=subs[0], finish='letterpress', stock='rough', band=9, cell=[4, 3], soft=1.6, lineLum=24,
           drawCols=[V] + SH[V] + [P] + SH[P][1:] + [G, SH[G][0], SH[G][1], D, SH[D][0], SH[D][1], '#000000', '#FFFFFF', HL])
 out = {
  'c1': {'a': dict(c1, paper='#EFF5FF', dot=V, type=D, text=D, remap={}),
@@ -33,9 +33,9 @@ out = {
  'c2': {'a': dict(c2, paper='#FFFFFF', tones=['#000000', G, '#D4D5D7', '#FFFFFF'], type='#000000', text='#000000', tape=P, remap={}),
         'b': dict(c2, paper='#EFF5FF', tones=[D, '#95979C', '#CBCCCE', '#EFF5FF'], type=D, text=D, tape=G, remap={}),
         'c': dict(c2, paper=P, tones=[D, G, '#BACAE0', P], type=D, text=D, tape='#FFFFFF', remap={})},
- 'c3': {'a': dict(c3, ground=D, type=P, text=P, remap={}),
-        'b': dict(c3, ground=V, type=D, text=D, remap=swap(V, D)),
-        'c': dict(c3, ground=D, type=P, text=P, remap=swap(P, G))},
+ 'c3': {'a': dict(c3, ground=D, type=P, text=P, furn=D, remap={}),
+        'b': dict(c3, ground=V, type=D, text=D, furn=D, remap=swap(V, D)),
+        'c': dict(c3, ground=D, type=P, text=P, furn=D, remap=swap(P, G))},
 }
 json.dump(out, open('073-colourways.json', 'w'), indent=1)
 json.dump({'c1': 'six-hundred-balloons-lift-a-home', 'c2': 'no-place-like-sky', 'c3': 'a-house-learns-to-fly'},
@@ -55,5 +55,5 @@ for c in ('c1', 'c2'):
 g = lambda x: x if x == HL else grey(0.7) if x == V else grey(lum(x))   # the blue lifted so the pixel cells still step
 a3 = out['c3']['a']
 out['c3']['d'] = dict(a3, cols=[g(x) for x in a3['cols']], remap={x: g(x) for x in a3['drawCols'] if x != HL}, ground=g(D),
-                      type='#ECECE8', text='#ECECE8', mono=True)
+                      type='#ECECE8', text='#ECECE8', furn='#12120E', mono=True)
 json.dump(out, open('073-colourways.json', 'w'), indent=1)

@@ -29,6 +29,19 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 84 (14 Dec 2026): the digest's three moves, each once a week, only where they fit
+- **No digest move every morning.** Ben, 14 Dec: "It should only do the rule if it makes sense to, not force it every
+  time. But it should do each move at least once across the whole week and say when." This replaces the "every morning"
+  part of the Inspiration digest rule. Borrow a digest move only when it suits the day's story, style and images.
+- **Each "Try this week" move runs at least once in the digest's week** (Monday to Sunday, the ISO week in the digest's
+  name). Before designing, check `log.md` for which of this week's three moves have already run. Pick an untried one
+  if it fits today. By Friday, any move still untried gets priority on a day where it can work. If a move truly can't
+  fit any day left in the week, say so in the message and in `log.md` rather than forcing it.
+- **Say when.** On a day a move runs, the concept note, `log.md` and the morning message name it ("Try this week 2,
+  the technical sheet: concept 2"). Each day's `log.md` line also says which of the three are still untried. The
+  week's last poster run lists all three with the date each ran.
+- Other moves from the digest (outside "Try this week") stay optional, used whenever they fit.
+
 ### Round 83 (13 Dec 2026): paper is the default ground; a fourth colourway in black and white; greyscale January
 Ben, 13 Dec, after the off-white tests and a look through @grapharchive's grid (about eight in ten posters there are
 on white, off-white, cream or pale grey paper, colour coming as one ink or one flat block): "I do sometimes wonder if
@@ -54,8 +67,8 @@ always having a coloured background and computer type makes our design feel less
   `lib.js`: each brief-grid cell split 4 x 4), so a borrowed layout can sit off the eight-column rhythm (a narrow strip,
   an off-centre ring, a third-and-two-thirds split) while still landing on lines. The brief grid stays the outer frame
   (margins), and sizes stay multiples of 8.
-- **So does any concept led by the weekly moodboard** (the inspiration digest, from 30 Nov: at least one concept a
-  morning borrows a named move from it). That concept is laid out on the 32 grid too, on any style day, and its
+- **So does any concept led by the weekly moodboard** (the inspiration digest: a concept borrowing one of its named
+  moves, Round 84). That concept is laid out on the 32 grid too, on any style day, and its
   template carries the line `// grid: 32` so the making-of reel shows the fine guides and snaps text boxes to them
   (`reel.py`, automatic on grid 32 and described days).
 - Grid 32 days keep their own moves (Round 67); this is the grid, not the tiled style.
@@ -758,8 +771,8 @@ From Ben on the Pinterest tests (test-pin-1..3 on briefs 053, 056, 058).
 ### Inspiration digest (from 30 Nov 2026)
 - Each Monday a scheduled task writes `inspiration/<year>-w<week>.md` (see `inspiration/README.md`): moves seen that
   week on Ben's Are.na channel, Siteinspire, The Brand Identity and Brands in Motion. Before designing, read the latest
-  digest. Every morning, at least one concept borrows one named move from it (on moving days, one motion move), and the
-  concept note and `log.md` say which. It is one influence, never the whole morning: STYLE.md and Ben's feedback lead.
+  digest. Borrow a move only when it fits the day; each of its three "Try this week" moves runs at least once in the
+  week, and the concept note, `log.md` and the message say which and when (Round 84, replacing "every morning"). It is one influence, never the whole morning: STYLE.md and Ben's feedback lead.
 
 ### Round 41 (30 Nov 2026, revised the same day): clean space, the editorial layout, and motion that moves the ground
 Ben's notes on 059 in one place, so they never need repeating. Check every item before sending.

@@ -1835,7 +1835,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-14T10:10:55.361Z",
+  "updated": "2026-12-14T11:11:55.748Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -6325,6 +6325,19 @@
         },
         "2026-12-14": {
           "likes": 3,
+          "comments": 0
+        }
+      }
+    },
+    "18501862699107982": {
+      "id": "18501862699107982",
+      "permalink": "https://www.instagram.com/p/Dg7UBZ9idHk/",
+      "posted": "2026-12-14T11:09:31+0000",
+      "title": "A Fir Built Atom by Atom",
+      "issue": "072",
+      "history": {
+        "2026-12-14": {
+          "likes": 0,
           "comments": 0
         }
       }

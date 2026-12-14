@@ -306,6 +306,11 @@
       "texture": {
         "title": "Brushed Concrete ",
         "url": "https://polyhaven.com/a/brushed_concrete"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-14/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -324,6 +329,11 @@
       "texture": {
         "title": "Crepe Satin",
         "url": "https://polyhaven.com/a/crepe_satin"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-14/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -339,7 +349,12 @@
         "creator": "Incg5764",
         "creatorUrl": "https://sketchfab.com/incg5764"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-14/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

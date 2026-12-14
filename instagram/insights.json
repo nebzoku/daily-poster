@@ -1792,7 +1792,7 @@
           "comments": 1
         },
         "2026-12-14": {
-          "likes": 48,
+          "likes": 49,
           "comments": 1
         }
       },
@@ -1810,7 +1810,7 @@
           "comments": 3
         },
         "2026-12-14": {
-          "likes": 48,
+          "likes": 49,
           "comments": 3
         }
       },
@@ -1828,7 +1828,7 @@
           "comments": 1
         },
         "2026-12-14": {
-          "likes": 4,
+          "likes": 5,
           "comments": 1
         }
       },
@@ -1842,14 +1842,14 @@
       "makingOf": true,
       "history": {
         "2026-12-14": {
-          "likes": 50,
+          "likes": 51,
           "comments": 0
         }
       },
       "trial": null
     }
   },
-  "updated": "2026-12-14T22:13:05.305Z",
+  "updated": "2026-12-14T23:13:45.039Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -5976,7 +5976,7 @@
           "comments": 0
         },
         "2026-12-14": {
-          "likes": 8,
+          "likes": 9,
           "comments": 0
         }
       }
@@ -6033,7 +6033,7 @@
           "comments": 0
         },
         "2026-12-14": {
-          "likes": 2,
+          "likes": 3,
           "comments": 0
         }
       }
@@ -6246,7 +6246,7 @@
           "comments": 0
         },
         "2026-12-14": {
-          "likes": 5,
+          "likes": 6,
           "comments": 0
         }
       }
@@ -6338,7 +6338,7 @@
           "comments": 0
         },
         "2026-12-14": {
-          "likes": 3,
+          "likes": 4,
           "comments": 0
         }
       }
@@ -6351,7 +6351,7 @@
       "issue": "072",
       "history": {
         "2026-12-14": {
-          "likes": 2,
+          "likes": 3,
           "comments": 0
         }
       }

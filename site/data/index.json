@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-14",
+    "issue": 73,
+    "colour": "Blue",
+    "headline": "No Place Like Sky",
+    "bg": "#2987F1",
+    "thumb": "https://images.unsplash.com/photo-1597198399495-ff26429c4ad9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Ymx1ZSUyMHNreSUyMGJhbGxvb25zfGVufDF8fHx8MTc5NzIyNTEyNnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Tilt Warp",
+    "text": "Atkinson Hyperlegible",
+    "css": "https://fonts.googleapis.com/css2?family=Tilt+Warp&family=Atkinson+Hyperlegible&display=swap"
+  },
+  {
     "date": "2026-12-13",
     "issue": 72,
     "colour": "Indigo",

@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-14",
+  "style": "a",
+  "palette": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Red",
+    "hex": "#F33446",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "A House Learns to Fly",
+      "angle": "very low worm's-eye looking straight up at the house and balloons",
+      "headlineZone": "bottom",
+      "highlightElement": "the front door of the house",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, risograph print feel with paper grain. Very low worm's-eye view looking straight up from a dry Southern California hillside: a small two-storey clapboard house with a pitched roof and chimney floats high overhead, its underside and foundation beams visible in strong perspective, hundreds of balloons in #2987F1, #D4E6FE, #6A727D and #FFFFFF clustered above it, their strings fanning down in long thin black lines converging to the house. Sky in stepped bands of #2987F1 to #D4E6FE, a few outlined clouds. The house walls in #D4E6FE and #FFFFFF with #041F3F roof shadows. Along the very top edge, tiny silhouetted palm tops and scrub in #041F3F. The bottom 30% of the picture is plain flat #041F3F ground with no detail, no line, nothing crossing it; all strings end before it. The front door is solid red (#F33446), the only red thing in the whole image; it is the focal point. No people, no text, no letters, no logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Six Hundred Balloons Lift a Home",
+      "angle": "high angle looking down on a desert valley, house as a lone object",
+      "headlineZone": "column-left",
+      "highlightElement": "a single balloon tied to the roof ridge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line, slightly worn, flat colour, one cel-shadow tone per surface, risograph print feel, paper grain, thin-line hatching. Very high bird's-eye view looking down past a cloud of balloons onto a small house floating above the Riverside County valley far below: a patchwork of dry fields, a winding road, rows of orange groves and a dry riverbed drawn with short hatched lines, in #6A727D, #D4E6FE, #2987F1 and #041F3F. The house, seen from above with its roof planes in #FFFFFF and #6A727D, sits in the right portion of the frame with hundreds of balloons in tints of #2987F1, #D4E6FE and #FFFFFF bunched around it, their round shadows falling as hard-edged shapes on the land. The left 45% of the picture, top to bottom, is plain flat #041F3F ground with no detail or lines; the scene fills the right 55% and bleeds off the right edge. One single balloon tied at the roof ridge is solid red (#F33446), the only red thing in the whole image; it is the focal point. No people, no text, no letters, no logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "No Place Like Sky",
+      "angle": "lone object in a big sky, wide and distant",
+      "headlineZone": "top",
+      "highlightElement": "a small kite-shaped weathervane on the roof",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line with small breaks, flat colour, cel shading with one shadow tone, stepped-band sky gradient, thin-line hatching, risograph print feel, paper grain. A lone small house lifted by a dense bunch of balloons in #2987F1, #D4E6FE, #FFFFFF and #6A727D drifts in a vast evening sky above low California hills, seen from far away at a slightly low angle. Below it, rolling hills in #041F3F and #6A727D with short hatched blades of grass, a tiny ribbon of road, and a few tiny figures standing on a hilltop seen from behind, drawn very simply, watching: an older woman with a wide-brim hat, skin #D4E6FE, in a long open trench with a belt hanging loose over a balloon-hem skirt, and a tall man with skin #6A727D in a long dark overcoat worn open over a pale knit, wide trousers and chunky sneakers; faces not visible, five-fingered hands at their sides. The top 30% of the picture is plain flat #2987F1 sky with no clouds, no lines, no detail; the subject fills the rest and bleeds off the bottom. The tiny weathervane on the roof is solid red (#F33446), the only red thing in the whole image; it is the focal point. No text, no letters, no logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Left figure: person in light blue trench coat and fedora, seen from behind, feet: The two shoes are not mirror images. Both have the same shape and both toes angle to the picture-right, so one looks like a copy of the other.; The right foot is correct: its inside is on picture-left, facing the left leg.; The left foot has its inside on picture-left, facing away from the right leg, and its fuller outer curve faces the other foot. It is on the wrong leg.; swap: draw the left shoe on the left leg"
+        ],
+        "people": [
+          {
+            "who": "Left figure: person in light blue trench coat and fedora, seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.38,
+                0.71,
+                0.44,
+                0.76
+              ]
+            ],
+            "feetBox": [
+              0.22,
+              0.83,
+              0.4,
+              0.92
+            ]
+          },
+          {
+            "who": "Right figure: bald person in dark navy coat, seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.595,
+                0.69,
+                0.65,
+                0.74
+              ]
+            ],
+            "feetBox": [
+              0.6,
+              0.74,
+              0.8,
+              0.92
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Left figure: person in light blue trench coat and fedora, seen from behind",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the left-hand figure, the person in the light blue trench coat and fedora, who is seen from behind. The arm comes down from the shoulder on the viewer's right, and the cuff of the coat sleeve is visible at the wrist. Because the person faces away from us, that is their RIGHT arm. It hangs straight down at their side. We see the back of the hand, or its outer edge, with the fingers pointing down.",
+            "fingers": [
+              "thumb (leftmost digit, on the side nearest the body, which is where a right hand's thumb should be when its back faces us with fingers down)",
+              "index finger",
+              "middle finger",
+              "ring finger (the little finger is tucked behind or merged with the outer edge of the hand)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Left figure: person in light blue trench coat and fedora, seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind, so the person's left leg is on the picture-left and the right leg is on the picture-right. The left leg's inner side faces picture-right. The right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture-left)",
+                "insideSide": "picture-left",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "right (picture-right)",
+                "insideSide": "picture-left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two shoes are not mirror images. Both have the same shape and both toes angle to the picture-right, so one looks like a copy of the other.",
+              "The right foot is correct: its inside is on picture-left, facing the left leg.",
+              "The left foot has its inside on picture-left, facing away from the right leg, and its fuller outer curve faces the other foot. It is on the wrong leg.",
+              "swap: draw the left shoe on the left leg"
+            ]
+          },
+          {
+            "who": "Right figure: bald person in dark navy coat, seen from behind",
+            "part": "hand 1",
+            "arm": "Boxed hand belongs to the bald person in the dark navy coat on the right, seen from behind. The arm runs up from the cuff to the shoulder on the viewer's left, so it is their LEFT arm. It hangs straight down at their side. We see the back or outer edge of the hand, with the thumb tucked on the far side, towards the front of the body and hidden. The visible edge is the little-finger side, towards the viewer's left.",
+            "fingers": [
+              "index finger (leading the group on the right)",
+              "middle finger",
+              "ring finger",
+              "little finger (outermost, on the viewer's left)",
+              "thumb hidden on the front side of the hand, behind the palm"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Right figure: bald person in dark navy coat, seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind: the person's left leg is on the picture's left and the right leg on the picture's right. The inner side of the left leg faces picture-right, and the inner side of the right leg faces picture-left, toward the other leg.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "No Place Like Sky",
+      "angle": "fish-eye view from inside the house, one-point interior",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the armchair in the living room",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line, flat colour, one cel-shadow tone per surface, risograph print feel, paper grain, thin-line texture of floorboards and wallpaper. Slight fish-eye one-point interior of a cosy living room in a floating house, looking down the room toward an open window at the far end where blue sky, clouds and strings of balloons show, sun pooling on the floorboards in hard-edged shapes. The scene stands in a central column 40% wide, top to bottom: floorboards in #6A727D and #D4E6FE, wallpaper in #FFFFFF with #2987F1 tint, a rug in #041F3F, a bookshelf and a lamp, a tipped-over teacup mid-slide. A elderly Black man with skin #6A727D seen from behind in the armchair-side foreground is replaced by empty space: no people. The left 30% and right 30% strips are plain flat #041F3F ground the whole height, with no detail or line. The armchair is solid red (#F33446), the only red thing in the whole image; it is the focal point. No people, no text, no letters, no logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

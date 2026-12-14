@@ -29,6 +29,33 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 87 (14 Dec 2026): Ben's type library, set the way its specimens set it
+Ben has licensed a library of 109 families: 90 from Pangram Pangram and 19 from Off Type (the OT faces, part of the
+Pangram Pangram network). It lives in the private repo nebzoku/daily-poster-fonts and is loaded into the lab by
+`python3 lab/private_fonts.py` (lab/fonts-private/, gitignored; `--list` prints every family and style). The point
+is more variety in the daily posters.
+- **Use it most days.** At least two of the three concepts set their headline in a library face, a different
+  family on each concept, and no family that appears in log.md in the last seven days. The brief's pairing is
+  still fine for the third concept and for small type. Pick the face for the story and the day's style (on
+  described days, match the description's type class from the library as well as the pairing).
+- **Look at the specimen before setting it (Ben).** WebFetch the family's page,
+  https://pangrampangram.com/products/<family-slug> (Off Type faces are there too), and one or two of its
+  fonts-in-use pages linked from it. Note which weights and widths the specimens and examples feature, the case
+  they set it in (all caps, sentence case or lowercase), how tight the tracking and leading look, which cut is for
+  display and which for text, and what it "pairs well with". Then set the headline that way: those weights, that
+  case. For a library face the specimen wins over the general case rules above (Round 1 rules 0 and 3), but one
+  headline size, no distortion and optical edges still apply. Use the family's Text cut for sublines and small
+  type where it has one, and take a second face from its "pairs well with" list when you need one.
+- **Keep notes.** Add what you learn to experiments/claude-posters/type-specimens.md (one entry per family, with
+  the date), read it first, and only fetch again for a family that isn't there or whose entry is over three months
+  old. The shell can't reach the site: use WebFetch.
+- **Licence.** Never commit the font files to this public repo, copy them into site/, or use them on
+  dailyposter.design. Rendered posters, close-ups and reels are fine.
+- **Credit.** Set the showcase entry's typeUsed, e.g. "Neue Montreal, from Pangram Pangram" or "Jubilee, from
+  Off Type", and name the face in log.md. Put "Pangram Pangram" and "Off Type" under Handles to find until Ben
+  confirms their handles in scripts/lib/type-handles.mjs.
+- If the library can't be cloned, use the brief's pairing and say so in the message to Ben.
+
 ### Round 86 (14 Dec 2026): the carousel cover and the making-of reel go to different picks
 - **When Ben picks two or more, the carousel is led by a different poster from the reel's** (Ben, 14 Dec, on 073: "lead
   the carousel with concept 3 instead of concept 1, that way the cover images vary and it adds more variety to the

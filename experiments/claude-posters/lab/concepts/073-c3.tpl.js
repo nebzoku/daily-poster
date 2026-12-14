@@ -84,9 +84,12 @@ window.POSTER = async () => {
   const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
   const fx = M + Math.ceil((R[0].x + R[0].w + 28 - M) / GX32) * GX32;
   const sub = balance(C.subline, { ...t, minW: 120, maxW: 172, lines: [5, 5], strict: true });
-  const s0 = balance(C.subline0, { ...t, minW: 150, maxW: Math.min(240, W - M - sub.w - 28 - fx), lines: [5, 5], strict: true });
+  const s0 = balance(C.subline0, { ...t, minW: 150, maxW: Math.min(240, W - M - sub.w - 28 - GX32 - fx), lines: [5, 5], strict: true });
+  // both blocks ranged left (Ben, 14 Dec, on 3A): the second from the first 32-grid column clear of the first
   const r0 = block(g, s0.lines, fx, R[0].y, t);
-  const sr = block(g, sub.lines, W - M, R[0].y, { ...t, align: 'right' });
+  const x1 = M + Math.ceil((fx + s0.w + 28 - M) / GX32) * GX32;
+  const sr = block(g, sub.lines, x1, R[0].y, t);
+  if (sr.x + sr.w > W - M) console.log('WARN subline past the margin', Math.round(sr.x + sr.w));
   // on its own layer, laid on after printAll (as 070 did), so its soft edge over the pale cell isn't snapped into a
   // ring of other palette colours; the reel's snap shows it in place
   const furnL = canvas(); block(furnL.g, C.furniture, M, M, { ...t, color: C.furn });

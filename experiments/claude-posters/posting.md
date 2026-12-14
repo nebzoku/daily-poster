@@ -81,4 +81,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Sat 12 Dec, 13:00: 070's picks as one carousel: 3A The Road Well Taken as the cover, then 1B An Hour of Headlights and 2A Ode to the M62, each with its top pair of close-ups.
 - Sun 13 Dec, 13:00: 071's two stills as one carousel (Ben, 12 Dec, overriding Round 61 for this day): 4A Make a Wish on Gemini (the photograph as shot) as the cover, then 1B December's Slow Rain of Light, each with its close-ups. Ben posts 2B A Sky Full of Geminids (threshold, moving) by hand at 19:30.
 - Mon 14 Dec, 13:00: 072's picks as one carousel: 2C A Fir Built Atom by Atom as the cover, then 1C The Smallest Tree Twinkles (the photograph as shot, re-set with the tree straightened), each with its close-ups.
-- Tue 15 Dec, 13:00: 073's picks as one carousel: 1C Six Hundred Balloons Lift a Home as the cover, then 3D A House Learns to Fly (the greyscale version), each with its close-ups.
+- Tue 15 Dec, 13:00: 073's picks as one carousel: 1C Six Hundred Balloons Lift a Home as the cover, then 3A A House Learns to Fly and 2D No Place Like Sky, each with its top pair of close-ups.

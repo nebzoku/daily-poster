@@ -87,9 +87,13 @@ window.POSTER = async () => {
   const t = { font: T, size: 16, weight: 400, lead: 0.9, color: C.text };
   const fx = M + Math.ceil((R[0].x + R[0].w + 40 - M) / GX32) * GX32;
   const sub = balance(C.subline, { ...t, minW: 180, maxW: 250, lines: [4, 4], strict: true });
-  const s0 = balance(C.subline0, { ...t, minW: 160, maxW: Math.min(240, W - M - sub.w - 28 - fx), lines: [4, 4], strict: true });
-  const r0 = block(g, s0.lines, fx, M, t);
+  const s0 = balance(C.subline0, { ...t, minW: 160, maxW: Math.min(240, W - M - sub.w - 28 - GX32 - fx), lines: [4, 4], strict: true });
+  // both blocks ranged right (Ben, 14 Dec, on 2D): the second on the right margin, the first's right edge on the
+  // last 32-grid column line clear of it
   const r1 = block(g, sub.lines, W - M, M, { ...t, align: 'right' });
+  const xr0 = M + Math.floor((r1.x - 28 - M) / GX32) * GX32;
+  const r0 = block(g, s0.lines, xr0, M, { ...t, align: 'right' });
+  if (r0.x < fx - 8) console.log('WARN first subline into NO', Math.round(r0.x), Math.round(fx));
   const rf = block(g, C.furniture, M, H - M, { ...t, anchor: 'bottom' });
   console.log('small', JSON.stringify(s0.lines), JSON.stringify(sub.lines), 'gap', Math.round(r1.x - r0.x - r0.w), 'furn right', Math.round(rf.x + rf.w));
   snap('text-small', out);

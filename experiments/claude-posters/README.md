@@ -22,8 +22,8 @@ Ben picks the ones to post; they go into the archive credited **Daily Poster** (
 ## Ben's type library (STYLE.md Round 87)
 `python3 lab/private_fonts.py` clones the private repo nebzoku/daily-poster-fonts (Pangram Pangram and Off Type,
 109 families, WOFF2) into lab/fonts-private/, which is gitignored, and writes fonts.css for index.html. Every file
-is its own face, named exactly as the file: `ctx.font = '240px "PPNeueMontreal-Bold"'` (no weight keyword; the
-weight is in the name), and `await fonts(['240px "PPNeueMontreal-Bold"'])` before drawing. `--list` prints all
+is its own face, named exactly as the file: `ctx.font = '240px "PPNeueMontreal-Semibold"'` (no weight keyword; the
+weight is in the name), and `await fonts(['240px "PPNeueMontreal-Semibold"'])` before drawing. `--list` prints all
 families and styles. Specimen notes are in type-specimens.md. Never commit the fonts here.
 
 ## The daily run

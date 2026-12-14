@@ -15,3 +15,54 @@ Page: https://pangrampangram.com/products/neue-montreal (microsite neuemontreal.
   (https://pangrampangram.com/blogs/font-in-use/tagged/neue-montreal).
 - Poster use: big sentence-case headline in Bold or Black with tight tracking, Text Book or Light for sublines;
   Editorial New as the serif partner.
+
+## Agrandir (Pangram Pangram), 14 Dec 2026
+- 14 weights in five widths (Tight, Narrow, Normal, Wide, Grand) plus Agrandir Text for body copy; spacing described as tight. Samples sentence case.
+- Pairs well with: Editorial New, Neue Montreal, Object Sans, Pangram Sans. In use: Coolhaus, Bolt, Slug Club.
+- Test (073 balloons): Grand Heavy sentence case, buoyant and friendly.
+
+## Monument Extended (Pangram Pangram), 14 Dec 2026
+- Specimens mark Heavy, Light Italic, Medium, Book; sample sentence case. No Text cut.
+- Pairs well with: Neue Montreal, Editorial New, Formula, Neue Machina.
+- Very wide: a short line fills the measure, so leave room beside it (test 073 house: sublines moved).
+
+## Right Grotesk (Pangram Pangram), 14 Dec 2026
+- Seven display widths (Tall, Compact, Narrow, Tight, Spatial, Wide...) and Text sub-families (Right Grotesk Text). Samples sentence or title case.
+- Pairs well with: Editorial New, Neue Montreal, Neue World, Eiko.
+- Tall cuts in an edge-to-edge one-word-per-line stack grow too tall and the lines collide; use Wide or Compact there.
+
+## Right Serif (Pangram Pangram), 14 Dec 2026
+- 7 weights x 7 widths, for large and medium sizes; Regular-ish styles work small. Samples sentence case.
+- Pairs well with: Right Grotesk, Right Sans, Right Didone, Right Gothic. In use: The Vellum, Fuku.
+- Wide Black needs a wider word space than the default (word 0.7 in the test).
+
+## Editorial New (Pangram Pangram), 14 Dec 2026
+- Specimens mark Ultrabold, Medium Italic, Ultralight Italic, Regular; a narrow serif, light weights "elegant, refined". Mixed/sentence case.
+- Pairs well with: Editorial Old, Editorial Sans, Neue Montreal, Watch.
+- Ultralight Italic holds up big over a photograph (test 072 tree).
+
+## Neue Machina (Pangram Pangram), 14 Dec 2026
+- Plain and Inktrap cuts; specimens mark Black, Semibold Italic, Thin, Regular. Samples sentence case. No Text cut.
+- Pairs well with: Editorial New, Eiko, Neue Montreal, Hatton.
+
+## Supply (Pangram Pangram), 14 Dec 2026
+- Supply Sans and Supply Mono, Thin to Black (library has Ultralight to Bold). Samples sentence case; "looks tight".
+- Pairs well with: Migra, Neue Montreal, Hatton, Gatwick.
+
+## Neue World (Pangram Pangram), 14 Dec 2026
+- 8 weights x 6 widths; a high-contrast display grotesque with serif flavour. Samples sentence case.
+- Pairs well with: Pangram Sans, Neue Montreal, Right Grotesk, Object Sans.
+
+## Formula (Pangram Pangram), 14 Dec 2026
+- Six widths, Thin to Black; the copy mentions Condensed Black Italic. Samples sentence case.
+- Pairs well with: Editorial New, Neue Montreal, Migra, Eiko. In use: Football Manager, INEOS Grenadier.
+
+## Jubilee (Off Type), 14 Dec 2026
+Page: https://off-type.com/products/jubilee (designers Valerio Monopoli, Piero Beninato)
+- Six styles on a sans-to-serif axis: Silver (humanist sans, subheads), Ruby, Golden (hybrid), Diamond (high-contrast serif, for headlines and posters), Sapphire, Platinum (most decorative, mastheads). Thin to Extrabold, with italics.
+- Pairs well with: Négligé, Brut. Test (071): Diamond Regular headline, Silver Regular small type.
+
+## Pergamon (Off Type), 14 Dec 2026
+Page: https://off-type.com/products/pergamon
+- Smooth and Rough, Extralight to Black, "parchment nib contrast".
+- Pairs well with: Brut, Jubilee, Miniature, Rhapsody.

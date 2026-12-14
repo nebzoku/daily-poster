@@ -39,8 +39,9 @@ is more variety in the daily posters.
   still fine for the third concept and for small type. Pick the face for the story and the day's style (on
   described days, match the description's type class from the library as well as the pairing).
 - **Look at the specimen before setting it (Ben).** WebFetch the family's page,
-  https://pangrampangram.com/products/<family-slug> (Off Type faces are there too), and one or two of its
-  fonts-in-use pages linked from it. Note which weights and widths the specimens and examples feature, the case
+  https://pangrampangram.com/products/<family-slug> (Off Type faces: https://off-type.com/products/<slug>), and one or two of its
+  fonts-in-use pages linked from it. WebFetch reads the page text, not the specimen images: the weights it marks, the
+  sample sentences' case and the pairings are what it gives (test, 14 Dec: nearly every family's samples are sentence case). Note which weights and widths the specimens and examples feature, the case
   they set it in (all caps, sentence case or lowercase), how tight the tracking and leading look, which cut is for
   display and which for text, and what it "pairs well with". Then set the headline that way: those weights, that
   case. For a library face the specimen wins over the general case rules above (Round 1 rules 0 and 3), but one

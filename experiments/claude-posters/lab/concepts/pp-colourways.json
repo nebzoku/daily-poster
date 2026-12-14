@@ -1,0 +1,642 @@
+{
+ "c1": {
+  "a": {
+   "crop": [
+    0.3,
+    0.0,
+    0.62,
+    1.0
+   ],
+   "fx": 0.5,
+   "q": 0.2,
+   "split": [
+    [
+     3,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     0,
+     7
+    ]
+   ],
+   "slide": [
+    5,
+    0,
+    3
+   ],
+   "gap": [
+    30,
+    12,
+    2
+   ],
+   "swaps": [
+    [
+     [
+      4,
+      16,
+      4
+     ],
+     [
+      20,
+      16,
+      4
+     ]
+    ],
+    [
+     [
+      16,
+      28,
+      4
+     ],
+     [
+      24,
+      28,
+      4
+     ]
+    ]
+   ],
+   "extra": [
+    [
+     [
+      8,
+      20,
+      4
+     ],
+     [
+      12,
+      8,
+      4
+     ],
+     "rot180"
+    ],
+    [
+     [
+      16,
+      20,
+      4
+     ],
+     [
+      24,
+      8,
+      4
+     ],
+     "flipX"
+    ]
+   ],
+   "ops": [
+    [
+     24,
+     4,
+     4,
+     "flipX"
+    ],
+    [
+     8,
+     8,
+     4,
+     "rot180"
+    ],
+    [
+     12,
+     12,
+     4,
+     "flipY"
+    ],
+    [
+     14,
+     26,
+     2,
+     "flipX"
+    ]
+   ],
+   "blank": [
+    [
+     12,
+     0,
+     4
+    ],
+    [
+     16,
+     0,
+     4
+    ],
+    [
+     20,
+     0,
+     4
+    ],
+    [
+     24,
+     0,
+     4
+    ],
+    [
+     28,
+     0,
+     2
+    ],
+    [
+     30,
+     0,
+     2
+    ],
+    [
+     28,
+     2,
+     2
+    ],
+    [
+     30,
+     2,
+     2
+    ]
+   ],
+   "note": [
+    12,
+    1
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Museum of the Home director Sonia Solicari explores why recreated rooms move visitors in her new book, Real Rooms.",
+   "finish": "foil-colour",
+   "stock": "board",
+   "hl": "#4BF761",
+   "bg": "#FFF1F5",
+   "mid": "#F79ABE",
+   "type": "#F33496",
+   "slot": "#370E21",
+   "edge": "#B1ABAD",
+   "dot": "#370E21",
+   "text": "#370E21",
+   "noD": true
+  }
+ },
+ "c2": {
+  "a": {
+   "crop": [
+    0.05,
+    0.05,
+    0.9,
+    0.87
+   ],
+   "fy": 0.5,
+   "lo": 0.02,
+   "hi": 0.98,
+   "greenTag": 0,
+   "furCol": 1.25,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 069)",
+    "(Thursday 10 December)",
+    "(The Guardian)"
+   ],
+   "subline": "Are we simply nosy, or do rebuilt rooms let us feel a life once lived there?",
+   "finish": "stamp",
+   "stock": "photocopy",
+   "hl": "#4BF761",
+   "bg": "#370E21",
+   "tones": [
+    "#370E21",
+    "#F33496",
+    "#FFD9E6"
+   ],
+   "type": "#FFFFFF",
+   "strip": "#FFD9E6",
+   "text": "#370E21",
+   "tagBg": "#000000",
+   "tagInk": "#FFFFFF",
+   "tagX": "#FFFFFF",
+   "noD": true
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "screen",
+   "stock": "rough",
+   "crop": [
+    0.2,
+    0.34,
+    0.32,
+    0.66
+   ],
+   "slit": 5,
+   "p1": 0.62,
+   "p2": 0.88,
+   "p3": 0.965,
+   "hl": "#F1CF43",
+   "subline": "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
+   "subline2": "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
+   "bg": "#F43BEC",
+   "mid": "#796E77",
+   "vivid": "#31102F",
+   "pale": "#FCD7F8",
+   "type": "#31102F",
+   "text": "#31102F",
+   "headTop": true,
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
+   "busyAt": 0.08,
+   "fillAlways": true,
+   "noD": true
+  }
+ },
+ "c4": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "crop": [
+    0.3,
+    0.38,
+    0.4,
+    0.3
+   ],
+   "td": 0,
+   "tp": 0.96,
+   "hl": "#F1CF43",
+   "subline": "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
+   "bg": "#FEF0FC",
+   "vivid": "#F43BEC",
+   "dark": "#31102F",
+   "pale": "#FFFFFF",
+   "type": "#31102F",
+   "text": "#31102F",
+   "photo": "design-03",
+   "mix": 0.3,
+   "qd": 0.3,
+   "qp": 0.85,
+   "micLayout": "full",
+   "smallMid": true,
+   "noD": true
+  }
+ },
+ "c5": {
+  "a": {
+   "finish": "copy",
+   "stock": "smooth",
+   "crop": [
+    0.28,
+    0.18,
+    0.31,
+    0.61
+   ],
+   "lo": 0.2,
+   "hi": 0.75,
+   "busyAt": 0.1,
+   "hlAt": [
+    0.545,
+    0.575
+   ],
+   "hl": "#F1CF43",
+   "sublines": [
+    "Simeon Barclay's hour-long spoken-word piece The Ruin follows a night drive from Huddersfield along the M62.",
+    "It is the first performance artwork to win the Turner Prize, worth \u00a325,000.",
+    "Memory, landscape and the post-industrial north unfold in verse and video, mile after mile of motorway."
+   ],
+   "fill": "#D7D5D6",
+   "onFill": "#31102F",
+   "bg": "#31102F",
+   "ink": "#F43BEC",
+   "text": "#FCD7F8",
+   "type": "#FCD7F8",
+   "noD": true
+  }
+ },
+ "c6": {
+  "a": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "hl": "#B5E643",
+   "pDim": 0.985,
+   "pBright": 0.997,
+   "sublines": [
+    "The Geminid meteor shower reaches its peak this weekend, lighting up the December night sky.",
+    "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
+    "Each streak is a tiny grain of space debris burning up as Earth passes through its trail."
+   ],
+   "bg": "#8D2EEE",
+   "dim": "#25163B",
+   "star": "#F7F3FF",
+   "type": "#F7F3FF",
+   "tail": "#F7F3FF",
+   "text": "#F7F3FF",
+   "noD": true
+  }
+ },
+ "c7": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "board",
+   "hl": "#B5E643",
+   "t1": 0.4,
+   "t2": 0.8,
+   "drag": 26,
+   "subline": "Whether anyone sees it depends on cloud cover, so forecasters are watching for clear skies.",
+   "fill": "#F0E9FE",
+   "onFill": "#25163B",
+   "bg": "#25163B",
+   "dk": "#736F7C",
+   "mid": "#8D2EEE",
+   "hi": "#E9DFFE",
+   "type": "#E9DFFE",
+   "flipDark": "#E9DFFE",
+   "flipPale": "#25163B",
+   "text": "#E9DFFE",
+   "noD": true
+  }
+ },
+ "c8": {
+  "a": {
+   "finish": "riso",
+   "stock": "uncoated",
+   "photoFx": "riso",
+   "mis": 1,
+   "crop": [
+    0,
+    0,
+    1,
+    0.943
+   ],
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "type": "#CFCEF8",
+   "text": "#CFCEF8",
+   "photo": "/experiments/claude-posters/lab/concepts/072-c1-photo.jpg",
+   "grain": 6,
+   "noD": true
+  }
+ },
+ "c9": {
+  "a": {
+   "finish": "foil-colour",
+   "stock": "board",
+   "hl": "#F33496",
+   "sublines": [
+    "Researchers assembled a fir-shaped molecule from 39 carbon and 17 hydrogen atoms, visible only under specialist microscopes.",
+    "At one fifty-thousandth the width of a human hair, it is billed as the world's tiniest Christmas tree.",
+    "While cities compete to raise the tallest festive tree, scientists went the other way and made theirs twinkle."
+   ],
+   "bg": "#F2F4FF",
+   "mid": "#161B40",
+   "light": "#473CED",
+   "type": "#473CED",
+   "text": "#161B40",
+   "gap": 8,
+   "minGap": 4,
+   "litAt": 0.55,
+   "noD": true
+  }
+ },
+ "c10": {
+  "a": {
+   "cols": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 073)",
+    "(Monday 14 December)",
+    "(The Guardian)"
+   ],
+   "scamp": "/experiments/claude-posters/scamps/2026-12-14/scamp-02.png",
+   "lines": [
+    "Six hundred",
+    "balloons",
+    "lift a home"
+   ],
+   "subline": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
+   "finish": "screen",
+   "stock": "uncoated",
+   "crop": [
+    0.53,
+    0.395,
+    0.4,
+    0.307
+   ],
+   "cloud": [
+    0.38,
+    0.0,
+    0.57,
+    0.42
+   ],
+   "boxRow": 19,
+   "midShift": 0,
+   "pow": 2.2,
+   "rMin": 3,
+   "rMax": 13,
+   "paper": "#FFFFFF",
+   "dot": "#6A727D",
+   "type": "#2987F1",
+   "text": "#041F3F",
+   "remap": {
+    "#2987F1": "#6A727D",
+    "#6A727D": "#2987F1",
+    "#1B62B1": "#4C525A",
+    "#4C525A": "#1B62B1",
+    "#2376D4": "#5C646D",
+    "#5C646D": "#2376D4",
+    "#98B6F5": "#AAADB2",
+    "#AAADB2": "#98B6F5",
+    "#CDD9FA": "#D4D5D7",
+    "#D4D5D7": "#CDD9FA"
+   },
+   "noD": true
+  }
+ },
+ "c11": {
+  "a": {
+   "cols": [
+    "#7B7B77",
+    "#D5D5D1",
+    "#73736F",
+    "#2A2A26",
+    "#5E5E5A",
+    "#6E6E6A",
+    "#ACACA8",
+    "#CBCBC7",
+    "#A1A19D",
+    "#BDBDB9",
+    "#DCDCD8",
+    "#E3E3DF",
+    "#585854",
+    "#676763",
+    "#A6A6A2",
+    "#C8C8C4",
+    "#21211D",
+    "#262622",
+    "#93938F",
+    "#C0C0BC",
+    "#12120E",
+    "#ECECE8",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 073)",
+    "(Monday 14 December)",
+    "(The Guardian)"
+   ],
+   "scamp": "/experiments/claude-posters/scamps/2026-12-14/scamp-04.png",
+   "lines": [
+    "No",
+    "place",
+    "like",
+    "sky"
+   ],
+   "subline": "Organisers staged the flight to chase two world records, turning a cartoon image into a floating structure.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
+   "finish": "copy",
+   "stock": "photocopy",
+   "win": [
+    12,
+    13,
+    8,
+    6
+   ],
+   "gamma": 1.0,
+   "grit": 0.03,
+   "dy": 60,
+   "ceiling": "#DCDCD8",
+   "winCols": [
+    "#7B7B77",
+    "#5E5E5A",
+    "#ECECE8",
+    "#2A2A26",
+    "#12120E"
+   ],
+   "redAt": [
+    505,
+    712
+   ],
+   "paper": "#EEECE6",
+   "tones": [
+    "#12120E",
+    "#73736F",
+    "#C8C8C4",
+    "#ECECE8"
+   ],
+   "type": "#12120E",
+   "text": "#12120E",
+   "tape": "#D5D5D1",
+   "remap": {},
+   "mono": true,
+   "noD": true
+  }
+ },
+ "c12": {
+  "a": {
+   "cols": [
+    "#2987F1",
+    "#D4E6FE",
+    "#6A727D",
+    "#041F3F",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#9BA9BB",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#4C525A",
+    "#5C646D",
+    "#AAADB2",
+    "#D4D5D7",
+    "#02142C",
+    "#031A36",
+    "#95979C",
+    "#CBCCCE",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "hl": "#F33446",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 073)",
+    "(Monday 14 December)",
+    "(The Guardian)"
+   ],
+   "scamp": "/experiments/claude-posters/scamps/2026-12-14/scamp-01.png",
+   "lines": [
+    "A house",
+    "learns to fly"
+   ],
+   "subline": "The Riverside County stunt recreated the Pixar film Up and stayed aloft for eight hours.",
+   "subline0": "A real house rose over southern California on Friday morning, carried by 609 helium-filled balloons.",
+   "finish": "letterpress",
+   "stock": "rough",
+   "band": 9,
+   "cell": [
+    4,
+    3
+   ],
+   "soft": 1.6,
+   "lineLum": 24,
+   "drawCols": [
+    "#2987F1",
+    "#1B62B1",
+    "#2376D4",
+    "#98B6F5",
+    "#CDD9FA",
+    "#D4E6FE",
+    "#BACAE0",
+    "#E2EEFE",
+    "#EFF5FF",
+    "#6A727D",
+    "#4C525A",
+    "#5C646D",
+    "#041F3F",
+    "#02142C",
+    "#031A36",
+    "#000000",
+    "#FFFFFF",
+    "#F33446"
+   ],
+   "ground": "#041F3F",
+   "type": "#D4E6FE",
+   "text": "#D4E6FE",
+   "furn": "#041F3F",
+   "remap": {},
+   "noD": true
+  }
+ }
+}

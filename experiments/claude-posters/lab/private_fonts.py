@@ -7,9 +7,9 @@
 lab/fonts-private/ is gitignored. It holds the WOFF2 files, fonts.css (loaded by index.html) and index.json.
 Each file is one @font-face whose font-family is the file name without .woff2, exactly as the foundry ships it:
 
-    ctx.font = '800 240px "PPNeueMontreal-Bold"'      -> wrong (weight is baked into the face)
-    ctx.font = '240px "PPNeueMontreal-Bold"'          -> right
-    await fonts(['240px "PPNeueMontreal-Bold"'])
+    ctx.font = '800 240px "PPNeueMontreal-Semibold"'      -> wrong (weight is baked into the face)
+    ctx.font = '240px "PPNeueMontreal-Semibold"'          -> right
+    await fonts(['240px "PPNeueMontreal-Semibold"'])
 
 Never copy these files into site/, lab/concepts/ or anywhere else tracked by git, and never put them on the
 public website (STYLE.md Round 87). Rendered posters, close-ups and reels are fine.
@@ -43,7 +43,7 @@ def build():
             face = f[:-6]
             index.setdefault(folder, []).append(face)
             css.append(f'@font-face{{font-family:"{face}";src:url("{folder}/{f}") format("woff2");'
-                       f'font-display:block}}')
+                       f'font-weight:1 1000;font-display:block}}')
     open(os.path.join(DEST, 'fonts.css'), 'w').write('\n'.join(css) + '\n')
     json.dump(index, open(os.path.join(DEST, 'index.json'), 'w'), indent=1)
     return index

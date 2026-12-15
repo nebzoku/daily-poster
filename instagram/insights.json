@@ -1975,9 +1975,23 @@
         }
       },
       "trial": null
+    },
+    "18177556243462355": {
+      "id": "18177556243462355",
+      "permalink": "https://www.instagram.com/reel/Dg-jA_CNJcV/",
+      "posted": "2026-12-15T17:18:35+0000",
+      "issue": "072",
+      "makingOf": true,
+      "history": {
+        "2026-12-15": {
+          "likes": 1,
+          "comments": 0
+        }
+      },
+      "trial": null
     }
   },
-  "updated": "2026-12-15T17:10:52.883Z",
+  "updated": "2026-12-15T18:10:00.334Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -6752,7 +6766,7 @@
       "issue": "073",
       "history": {
         "2026-12-15": {
-          "likes": 1,
+          "likes": 2,
           "comments": 0
         }
       }

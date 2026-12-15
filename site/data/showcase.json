@@ -1,5 +1,29 @@
 [
   {
+    "issue": 74,
+    "date": "2026-12-15",
+    "title": "Wings Over the Water",
+    "designer": "Daily Poster",
+    "image": "showcase/074-wings-over-the-water.jpg",
+    "typeUsed": "Neue Corp, from Pangram Pangram"
+  },
+  {
+    "issue": 74,
+    "date": "2026-12-15",
+    "title": "A River Runs Through Money",
+    "designer": "Daily Poster",
+    "image": "showcase/074-a-river-runs-through-money.jpg",
+    "typeUsed": "Fraktion Mono, from Pangram Pangram"
+  },
+  {
+    "issue": 74,
+    "date": "2026-12-15",
+    "title": "Notes of a Feather",
+    "designer": "Daily Poster",
+    "image": "showcase/074-notes-of-a-feather.jpg",
+    "typeUsed": "Right Didone and Neue Montreal Text, from Pangram Pangram"
+  },
+  {
     "issue": 73,
     "date": "2026-12-14",
     "title": "A House Learns to Fly",

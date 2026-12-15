@@ -304,7 +304,12 @@
         "creator": "BarracudaByte",
         "creatorUrl": "https://sketchfab.com/barracudabyte"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-15/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "feather quill",
@@ -322,6 +327,11 @@
       "texture": {
         "title": "Corrugated Iron 03",
         "url": "https://polyhaven.com/a/corrugated_iron_03"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-15/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -337,7 +347,12 @@
         "creator": "xplanepilot",
         "creatorUrl": "https://sketchfab.com/xplanepilot"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-15/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

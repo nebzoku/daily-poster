@@ -1,0 +1,855 @@
+{
+ "c1": {
+  "a": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "crop": [
+    0.3,
+    0.0,
+    0.68,
+    1.0
+   ],
+   "serial": "EU0742031",
+   "smallCol": 0,
+   "smallRow": 6,
+   "pitch": 7,
+   "amp": 6,
+   "paper": "#F3F4EF",
+   "ink": "#012525",
+   "type": "#012525",
+   "text": "#012525",
+   "hi": 0.92,
+   "gamma": 1.0,
+   "smoothPx": 0.8,
+   "minT": 0.6,
+   "lo": 0.1
+  },
+  "b": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "crop": [
+    0.3,
+    0.0,
+    0.68,
+    1.0
+   ],
+   "serial": "EU0742031",
+   "smallCol": 0,
+   "smallRow": 6,
+   "pitch": 7,
+   "amp": 6,
+   "paper": "#E5FAFA",
+   "ink": "#012525",
+   "type": "#35ADAD",
+   "text": "#012525",
+   "hi": 0.92,
+   "gamma": 1.0,
+   "smoothPx": 0.8,
+   "minT": 0.6,
+   "lo": 0.1
+  },
+  "c": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "crop": [
+    0.3,
+    0.0,
+    0.68,
+    1.0
+   ],
+   "serial": "EU0742031",
+   "smallCol": 0,
+   "smallRow": 6,
+   "pitch": 7,
+   "amp": 6,
+   "paper": "#012525",
+   "ink": "#A0F1F1",
+   "type": "#4CEBEB",
+   "text": "#E5FAFA",
+   "hi": 0.92,
+   "gamma": 1.0,
+   "smoothPx": 0.8,
+   "minT": 0.6,
+   "lo": 0.1
+  },
+  "d": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#BEBEBA",
+    "#D6D6D2",
+    "#73736F",
+    "#2B2B27",
+    "#90908C",
+    "#A9A9A5",
+    "#D1D1CD",
+    "#DEDEDA",
+    "#A2A29E",
+    "#BEBEBA",
+    "#DDDDD9",
+    "#E4E4E0",
+    "#585854",
+    "#676763",
+    "#A6A6A2",
+    "#C8C8C4",
+    "#22221E",
+    "#272723",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8",
+    "#71716D"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "crop": [
+    0.3,
+    0.0,
+    0.68,
+    1.0
+   ],
+   "serial": "EU0742031",
+   "smallCol": 0,
+   "smallRow": 6,
+   "pitch": 7,
+   "amp": 6,
+   "paper": "#EEECE6",
+   "ink": "#2B2B27",
+   "type": "#2B2B27",
+   "text": "#2B2B27",
+   "mono": true,
+   "hi": 0.92,
+   "gamma": 1.0,
+   "smoothPx": 0.8,
+   "minT": 0.6,
+   "lo": 0.1
+  }
+ },
+ "c2": {
+  "a": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "sublines": [
+    "A wildlife-themed design has won the European Central Bank's contest for the first major overhaul of euro notes.",
+    "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+    "The redesigned currency is expected to enter circulation by around 2031, the early 2030s."
+   ],
+   "finish": "riso",
+   "stock": "newsprint",
+   "noteRow": 10,
+   "noteRows": 11,
+   "noteCrop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "riverBox": [
+    8,
+    5,
+    16,
+    5
+   ],
+   "riverCrop": [
+    0.17,
+    0.31,
+    0.45,
+    0.3
+   ],
+   "panelRow": 9,
+   "tbRows": 3,
+   "paper": "#F3F4EF",
+   "grid": "#CBCDCD",
+   "ink": "#012525",
+   "river": "#35ADAD",
+   "type": "#012525",
+   "text": "#012525",
+   "tbFurniture": [
+    "(Daily Poster)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "capRow": 0
+  },
+  "b": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "sublines": [
+    "A wildlife-themed design has won the European Central Bank's contest for the first major overhaul of euro notes.",
+    "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+    "The redesigned currency is expected to enter circulation by around 2031, the early 2030s."
+   ],
+   "finish": "riso",
+   "stock": "newsprint",
+   "noteRow": 10,
+   "noteRows": 11,
+   "noteCrop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "riverBox": [
+    8,
+    5,
+    16,
+    5
+   ],
+   "riverCrop": [
+    0.17,
+    0.31,
+    0.45,
+    0.3
+   ],
+   "panelRow": 9,
+   "tbRows": 3,
+   "paper": "#E5FAFA",
+   "grid": "#A0D5D4",
+   "ink": "#012525",
+   "river": "#4CEBEB",
+   "type": "#012525",
+   "text": "#012525",
+   "tbFurniture": [
+    "(Daily Poster)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "capRow": 0
+  },
+  "c": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "sublines": [
+    "A wildlife-themed design has won the European Central Bank's contest for the first major overhaul of euro notes.",
+    "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+    "The redesigned currency is expected to enter circulation by around 2031, the early 2030s."
+   ],
+   "finish": "riso",
+   "stock": "newsprint",
+   "noteRow": 10,
+   "noteRows": 11,
+   "noteCrop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "riverBox": [
+    8,
+    5,
+    16,
+    5
+   ],
+   "riverCrop": [
+    0.17,
+    0.31,
+    0.45,
+    0.3
+   ],
+   "panelRow": 9,
+   "tbRows": 3,
+   "paper": "#D3D6D6",
+   "grid": "#A8AEAE",
+   "ink": "#485454",
+   "river": "#012525",
+   "type": "#012525",
+   "text": "#012525",
+   "tbFurniture": [
+    "(Daily Poster)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "capRow": 0
+  },
+  "d": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#BEBEBA",
+    "#D6D6D2",
+    "#73736F",
+    "#2B2B27",
+    "#90908C",
+    "#A9A9A5",
+    "#D1D1CD",
+    "#DEDEDA",
+    "#A2A29E",
+    "#BEBEBA",
+    "#DDDDD9",
+    "#E4E4E0",
+    "#585854",
+    "#676763",
+    "#A6A6A2",
+    "#C8C8C4",
+    "#22221E",
+    "#272723",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8",
+    "#71716D"
+   ],
+   "sublines": [
+    "A wildlife-themed design has won the European Central Bank's contest for the first major overhaul of euro notes.",
+    "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+    "The redesigned currency is expected to enter circulation by around 2031, the early 2030s."
+   ],
+   "finish": "riso",
+   "stock": "newsprint",
+   "noteRow": 10,
+   "noteRows": 11,
+   "noteCrop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "riverBox": [
+    8,
+    5,
+    16,
+    5
+   ],
+   "riverCrop": [
+    0.17,
+    0.31,
+    0.45,
+    0.3
+   ],
+   "panelRow": 9,
+   "tbRows": 3,
+   "paper": "#EEECE6",
+   "grid": "#C1C1BD",
+   "ink": "#2B2B27",
+   "river": "#90908C",
+   "type": "#2B2B27",
+   "text": "#2B2B27",
+   "tbFurniture": [
+    "(Daily Poster)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "capRow": 0,
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "foil-colour",
+   "stock": "board",
+   "crop": [
+    0.36,
+    0.0,
+    0.47,
+    1.0
+   ],
+   "fish": [
+    0.415,
+    0.3,
+    0.025,
+    0.06
+   ],
+   "t": 0.36,
+   "bg": "#012525",
+   "ink": "#4CEBEB",
+   "type": "#B6F2F1",
+   "text": "#B6F2F1",
+   "beak": [
+    [
+     0.407,
+     0.287
+    ],
+    [
+     0.505,
+     0.298
+    ],
+    [
+     0.518,
+     0.362
+    ],
+    [
+     0.47,
+     0.335
+    ],
+    [
+     0.407,
+     0.305
+    ]
+   ],
+   "dark": 0.26,
+   "lo": 0.34,
+   "hi": 0.8
+  },
+  "b": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "foil-colour",
+   "stock": "board",
+   "crop": [
+    0.36,
+    0.0,
+    0.47,
+    1.0
+   ],
+   "fish": [
+    0.415,
+    0.3,
+    0.025,
+    0.06
+   ],
+   "t": 0.36,
+   "bg": "#012525",
+   "ink": "#B6F2F1",
+   "type": "#4CEBEB",
+   "text": "#B6F2F1",
+   "beak": [
+    [
+     0.407,
+     0.287
+    ],
+    [
+     0.505,
+     0.298
+    ],
+    [
+     0.518,
+     0.362
+    ],
+    [
+     0.47,
+     0.335
+    ],
+    [
+     0.407,
+     0.305
+    ]
+   ],
+   "dark": 0.26,
+   "lo": 0.34,
+   "hi": 0.8
+  },
+  "c": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#35ADAD",
+    "#42CFCF",
+    "#A0F1F1",
+    "#D0F7F7",
+    "#85B2B1",
+    "#A0D5D4",
+    "#D0F6F5",
+    "#E5FAFA",
+    "#485454",
+    "#586666",
+    "#A8AEAE",
+    "#D3D6D6",
+    "#011818",
+    "#011F1F",
+    "#959898",
+    "#CBCDCD",
+    "#000000",
+    "#FFFFFF",
+    "#F43BEC"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "foil-colour",
+   "stock": "board",
+   "crop": [
+    0.36,
+    0.0,
+    0.47,
+    1.0
+   ],
+   "fish": [
+    0.415,
+    0.3,
+    0.025,
+    0.06
+   ],
+   "t": 0.36,
+   "bg": "#657575",
+   "ink": "#B6F2F1",
+   "type": "#012525",
+   "text": "#012525",
+   "beak": [
+    [
+     0.407,
+     0.287
+    ],
+    [
+     0.505,
+     0.298
+    ],
+    [
+     0.518,
+     0.362
+    ],
+    [
+     0.47,
+     0.335
+    ],
+    [
+     0.407,
+     0.305
+    ]
+   ],
+   "dark": 0.26,
+   "lo": 0.34,
+   "hi": 0.8
+  },
+  "d": {
+   "hl": "#F43BEC",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 074)",
+    "(Tuesday 15 December)",
+    "(The Guardian)"
+   ],
+   "cols": [
+    "#40403C",
+    "#282824",
+    "#8B8B87",
+    "#D3D3CF",
+    "#6E6E6A",
+    "#555551",
+    "#2D2D29",
+    "#20201C",
+    "#5C5C58",
+    "#40403C",
+    "#21211D",
+    "#1A1A16",
+    "#A6A6A2",
+    "#979793",
+    "#585854",
+    "#363632",
+    "#DCDCD8",
+    "#D7D7D3",
+    "#6B6B67",
+    "#3D3D39",
+    "#ECECE8",
+    "#12120E",
+    "#8D8D89"
+   ],
+   "subline": "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
+   "finish": "screen",
+   "stock": "rough",
+   "crop": [
+    0.36,
+    0.0,
+    0.47,
+    1.0
+   ],
+   "fish": [
+    0.415,
+    0.3,
+    0.025,
+    0.06
+   ],
+   "t": 0.36,
+   "bg": "#1C1C18",
+   "ink": "#E2E2DE",
+   "type": "#ECECE8",
+   "text": "#ECECE8",
+   "beak": [
+    [
+     0.407,
+     0.287
+    ],
+    [
+     0.505,
+     0.298
+    ],
+    [
+     0.518,
+     0.362
+    ],
+    [
+     0.47,
+     0.335
+    ],
+    [
+     0.407,
+     0.305
+    ]
+   ],
+   "dark": 0.26,
+   "lo": 0.34,
+   "hi": 0.8,
+   "mono": true
+  }
+ }
+}

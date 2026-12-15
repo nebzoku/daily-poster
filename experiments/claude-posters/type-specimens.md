@@ -66,3 +66,33 @@ Page: https://off-type.com/products/jubilee (designers Valerio Monopoli, Piero B
 Page: https://off-type.com/products/pergamon
 - Smooth and Rough, Extralight to Black, "parchment nib contrast".
 - Pairs well with: Brut, Jubilee, Miniature, Rhapsody.
+
+## Right Didone (Pangram Pangram), 15 Dec 2026
+Page: https://pangrampangram.com/products/right-didone (in use: Print Awards 2024, Trop Taste; the in-use pages
+give no setting details)
+- A high-contrast display Didone with a large x-height; eight sub-families (Tall, Tight, Narrow, Compact, Casual,
+  Wide, Spatial, Italic), seven styles each, variable. The library has Light, Medium, Bold and the width cuts.
+- Samples sentence case ("The wizard quickly jinxed the gnomes..."). No Text cut.
+- Pairs well with: Right Grotesk, Right Serif, Neue Montreal, Right Gothic.
+- Test (074 Notes of a feather): Medium, sentence case, two lines interlocked at about 300 px; Neue Montreal Text
+  Book for the small type. The engraved, banknote voice of a Didone without Bodoni's stiffness.
+
+## Fraktion (Pangram Pangram), 15 Dec 2026
+Page: https://pangrampangram.com/products/fraktion (in use: Omega, Kotcha, 14 SECS TO EARTH, KATA KITA; no setting
+details on the in-use pages)
+- Fraktion Sans and Fraktion Mono, Thin to Black with italics (library: Mono Light, Regular, Bold; Sans Thin, Light,
+  Bold). Squared-off rounds with true verticals "create a steady cadence"; the copy calls its look industrial and
+  all caps.
+- Specimen alphabet mixed case; no sample sentence of its own.
+- Pairs well with: Editorial New, Migra, Eiko, Monument Extended.
+- Test (074 A river runs through money): Mono Bold all caps as the headline of a technical sheet, Mono Regular for
+  every other piece of text (one face for everything).
+
+## Neue Corp (Pangram Pangram), 15 Dec 2026
+Page: https://pangrampangram.com/products/neue-corp (in-use list has no Neue Corp project with details)
+- Eight widths (Compressed, Condensed, Tight, Narrow, Compact, Normal, Wide, Extended), Thin to Black with italics.
+  The Black and Condensed styles draw on Hamilton Mfg. Co. wood types, the wide Bolds on Helvetica Extended, the
+  Regulars on Univers.
+- Samples sentence case. No separate Text cut: Normal Medium works for small type.
+- Pairs well with: Editorial New, Editorial Old, Hatton, Playground.
+- Test (074 Wings over the water): Extended Ultrabold, sentence case, one word per line at about 230 px.

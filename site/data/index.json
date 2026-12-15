@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-15",
+    "issue": 74,
+    "colour": "Teal",
+    "headline": "Notes of a Feather",
+    "bg": "#4CEBEB",
+    "thumb": "https://images.unsplash.com/photo-1449942120512-7a6f1ea6b0c4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dGVhbCUyMHJpdmVyfGVufDF8fHx8MTc5NzMwMzIwM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Bodoni Moda",
+    "text": "Jost",
+    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap"
+  },
+  {
     "date": "2026-12-14",
     "issue": 73,
     "colour": "Blue",

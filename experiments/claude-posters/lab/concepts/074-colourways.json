@@ -55,7 +55,8 @@
    "gamma": 1.0,
    "smoothPx": 0.8,
    "minT": 0.6,
-   "lo": 0.1
+   "lo": 0.1,
+   "card": "#4CEBEB"
   },
   "b": {
    "hl": "#F43BEC",

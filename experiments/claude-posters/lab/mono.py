@@ -62,3 +62,26 @@ def poster_js(tpl, cw):
     if cw.get('mono'):
         pre = 'window.__MONO = ' + json.dumps({'hints': [x for k, x in cw.items() if k in HINT_KEYS and isinstance(x, str)]}) + ';\n'
     return pre + tpl.replace('__CW__', json.dumps(cw))
+
+
+def card(d, colour):
+    """Colourway E (Ben, 15 Dec 2026, STYLE.md Round 88): the mono colourway D printed in black ink on coloured card.
+    D's ground becomes the card colour, its darkest inks (type, text, image ink) pure black, the other greys stay as
+    they are, the highlight stays, and it prints on board. Not a mono colourway (index.html would grey the card)."""
+    gk = next((k for k in GROUND_KEYS if isinstance(d.get(k), str) and HEX.match(d[k])), None)
+    ground = d.get(gk) if gk else None
+    darks = {v.upper() for k, v in d.items() if isinstance(v, str) and HEX.match(v) and k not in HINT_KEYS and k != gk and lum(v) < 0.35}
+
+    def conv(key, x):
+        if isinstance(x, str) and HEX.match(x):
+            if key in HINT_KEYS: return x
+            if ground and x.upper() == ground.upper(): return colour
+            if x.upper() in darks: return '#000000'
+            return x
+        if isinstance(x, dict): return {k: conv(k, v) for k, v in x.items()}
+        if isinstance(x, list): return [conv(key, v) for v in x]
+        return x
+    e = {k: conv(k, v) for k, v in d.items() if k not in ('mono', 'card')}
+    e['stock'] = 'board'
+    if isinstance(e.get('cols'), list): e['cols'] = list(dict.fromkeys([colour, '#000000'] + e['cols']))
+    return e

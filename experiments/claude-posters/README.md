@@ -73,7 +73,7 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    (STYLE.md Round 30). Log it as "illustrated (scamp NN, the move)".
    On 070 (11 Dec) a Nano Banana 3 set of the same scene prompts also arrives in `scamps/2026-12-11/nb3/` (STYLE.md
    Round 64): compare the two sets side by side for Ben and use `SCAMPS_SUB=nb3` for a concept built from a Nano Banana 3 scamp.
-4. Write the three templates and the colourways (only swap which palette colours play background / middle / type). `make.py` adds colourway D (black and white with a hint of colour, `mono.py`) to every concept, and makes every colourway mono in greyscale January (STYLE.md Round 83).
+4. Write the three templates and the colourways (only swap which palette colours play background / middle / type). `make.py` adds colourway D (black and white with a hint of colour, `mono.py`) to every concept, and makes every colourway mono in greyscale January (STYLE.md Round 83). Give one paper concept's colourway A `"card": "<hex>"` and `make.py` also adds colourway E, D in black ink on coloured card (STYLE.md Round 88).
 4a. Mark the build steps in each template for the making-of reel (no effect on the poster): `snap('bg', out)` after the
    background, then after each move `snap('place-<x>', out)` (image or object placed), `snap('step-<group>-<n>', out)`
    (a treatment applied in stages, e.g. pixelation; for the in-between stages draw onto a copy inside

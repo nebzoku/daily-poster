@@ -13,7 +13,7 @@ ways = json.load(open(f"concepts/{issue}-colourways.json"))
 # Ben, 13 Dec 2026 (STYLE.md Round 83): every concept also gets colourway D, black and white with one hint of colour
 # (mono.py), unless its own colourways already have a D or A says "noD"; in greyscale January (6-31 Jan 2027) every
 # colourway is mono, each on its own paper
-from mono import mono, greyscale_january, PAPERS
+from mono import mono, card, greyscale_january, PAPERS
 try:
     _latest = json.load(open("../../../site/data/latest.json"))
     _date = _latest["date"] if issue.isdigit() and int(issue) == int(_latest.get("issue", -1)) else None
@@ -24,6 +24,10 @@ for c, cw in ways.items():
         ways[c] = cw = {k: (v if v.get("mono") else mono(v, PAPERS.get(k, PAPERS["a"]))) for k, v in cw.items()}
     if "d" not in cw and "a" in cw and not cw["a"].get("noD"):
         cw["d"] = mono(cw["a"])
+    # Ben, 15 Dec 2026 (STYLE.md Round 88): colourway E, D's black-and-white sheet printed in black ink on coloured
+    # card. Give A "card": "<palette hex>" (usually the day's vivid) on a paper concept and E is made from D
+    if "e" not in cw and "d" in cw and cw.get("a", {}).get("card"):
+        cw["e"] = card(cw["d"], cw["a"]["card"])
 json.dump(ways, open(f"concepts/{issue}-colourways.json", "w"), indent=1)   # so extras.py and re-renders see D too
 from mono import poster_js
 os.makedirs("posters", exist_ok=True)

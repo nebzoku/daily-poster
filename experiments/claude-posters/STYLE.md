@@ -29,6 +29,21 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 88 (15 Dec 2026): a fifth colourway, E: black ink on coloured card
+- **Most mornings, one paper concept also gets colourway E** (Ben, 15 Dec, on 074 1E Notes of a Feather: "this is
+  cool", used in place of 1A in the archive and the carousel). E is colourway D's black-and-white sheet printed in
+  black ink on coloured card: the ground is the day's vivid (or another palette colour that holds black type well),
+  the type, small type and image ink pure black, any mid greys left as D has them, the highlight kept, and the stock
+  `board` so it reads as card. One ink on a coloured sheet, like a one-colour print on a coloured stock.
+- **How:** give the concept's colourway A `"card": "<hex>"` (074: `"#4CEBEB"`) and `make.py` adds E from D
+  (`card()` in `mono.py`) after D. Pick the concept whose idea is a single dark ink on paper (an engraving, a line
+  drawing, a type-led sheet); skip a concept on a colour ground or one whose image needs its own tones. Never set
+  `mono` on E (index.html would grey the card). Check the highlight still reads on the card: on 074's turquoise the
+  magenta serial number went lilac and faint, so give the hint a tight paper strip or a darker palette hint if it
+  matters to the idea.
+- In the morning message, call it the card colourway and send it with the others (so most mornings there are
+  thirteen posters).
+
 ### Round 87 (14 Dec 2026): Ben's type library, set the way its specimens set it
 Ben has licensed a library of 109 families: 90 from Pangram Pangram and 19 from Off Type (the OT faces, part of the
 Pangram Pangram network). It lives in the private repo nebzoku/daily-poster-fonts and is loaded into the lab by

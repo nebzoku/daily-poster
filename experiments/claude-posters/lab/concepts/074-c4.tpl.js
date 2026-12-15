@@ -57,11 +57,10 @@ window.POSTER = async () => {
   for (const [cv, fn] of [[paperM, (gg) => { gg.fillStyle = '#fff'; gg.fillRect(-nw / 2, -nh / 2, nw, nh); }], [nc, (gg) => { gg.fillStyle = '#fff'; gg.fillRect(-nw / 2, -nh / 2, nw, nh); gg.drawImage(noteIm, -nw / 2, -nh / 2, nw, nh); }]]) {
     cv.g.save(); cv.g.translate(nx, ny); cv.g.rotate(C.note.rot * Math.PI / 180); fn(cv.g); cv.g.restore();
   }
-  // the beak in front of the note, so it is held, not stuck on: the mandibles' own dark pixels inside the beak's
-  // outline are cut out of the note
-  { const bk = canvas(); bk.g.fillStyle = '#fff'; bk.g.beginPath(); C.beak.forEach(([u, v], i) => { const [x, y] = P(u, v); i ? bk.g.lineTo(x, y) : bk.g.moveTo(x, y); }); bk.g.fill();
-    const dark = inter(lumMask(src, 1 - (C.beakT ?? 0.26), { invert: true, blur: 0.8 }), bk);
-    const pm = cut(paperM, alphaThr(blurred(dark, 1.2), 0.3)); paperM.g.setTransform(1, 0, 0, 1, 0, 0); paperM.g.clearRect(0, 0, paperM.width, paperM.height); paperM.g.drawImage(pm, 0, 0); paperM.g.setTransform(K, 0, 0, K, 0, 0); }
+  // the upper mandible in front of the note, so it is held, not stuck on: a clean outline of the top half of the
+  // beak (C.note.upper, poster coordinates, traced on the photo) cut out of the note, the beak's dark showing through
+  { const up = canvas(); up.g.fillStyle = '#fff'; up.g.beginPath(); C.note.upper.forEach(([x, y], i) => (i ? up.g.lineTo(x, y) : up.g.moveTo(x, y))); up.g.closePath(); up.g.fill();
+    const pm = cut(paperM, up); paperM.g.setTransform(1, 0, 0, 1, 0, 0); paperM.g.clearRect(0, 0, paperM.width, paperM.height); paperM.g.drawImage(pm, 0, 0); paperM.g.setTransform(K, 0, 0, K, 0, 0); }
   const engr = inter(lineMask(nc, C.note.d ?? 0.06, { radius: 3 }), paperM);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, nc); snap('place-note', p); }
   draw(g, tint(paperM, C.hl));

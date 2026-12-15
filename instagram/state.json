@@ -749,6 +749,23 @@
       "slot": "2026-12-15 08:00",
       "at": "2026-12-15T08:10:31.013Z",
       "id": "17908997112611847,18088809671335390,18514549540099867,18102800588441480,18124074170060884,18023828867975350,17968243074251166,18112308638571460,18143375452781910"
+    },
+    "poster:showcase/073-a-house-learns-to-fly.jpg": {
+      "slot": "2026-12-15 10:30",
+      "at": "2026-12-15T11:11:14.271Z",
+      "id": "17961446400316645"
+    },
+    "poster:showcase/073-six-hundred-balloons-lift-a-home.jpg": {
+      "slot": "2026-12-15 10:30",
+      "at": "2026-12-15T11:11:14.271Z",
+      "id": "17961446400316645",
+      "in": "poster:showcase/073-a-house-learns-to-fly.jpg"
+    },
+    "poster:showcase/073-no-place-like-sky.jpg": {
+      "slot": "2026-12-15 10:30",
+      "at": "2026-12-15T11:11:14.271Z",
+      "id": "17961446400316645",
+      "in": "poster:showcase/073-a-house-learns-to-fly.jpg"
     }
   },
   "slots": {
@@ -778,7 +795,8 @@
     "2026-12-13 10:30": "poster:showcase/071-make-a-wish-on-gemini-photo.jpg",
     "2026-12-14 08:00": "stories:2026-12-14",
     "2026-12-14 10:30": "poster:showcase/072-a-fir-built-atom-by-atom.jpg",
-    "2026-12-15 08:00": "stories:2026-12-15"
+    "2026-12-15 08:00": "stories:2026-12-15",
+    "2026-12-15 10:30": "poster:showcase/073-a-house-learns-to-fly.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

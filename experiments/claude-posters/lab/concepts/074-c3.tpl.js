@@ -5,7 +5,7 @@
 //   wide, heavy grotesque, stretched in two blocks: Wings and over on the top margin, the and water on the bottom
 //   margin, every line centred, the longest word edge to edge. Where the letters cross the bird or the splash they
 //   flip to the ground's dark, so type and image read as one print. The fish, the one magenta mark, hangs from the
-//   beak. Furniture and subline sit either side of the short word the, ranged to the margins.
+//   beak. Furniture and subline sit side by side in the clear dark under the beak, just above the.
 // Story in one line: the ECB has chosen wildlife for the euro's first big redesign: birds over Europe's waterways.
 // Everyday thing: a kingfisher flashing off a river with a fish, the blue streak everyone hopes to see.
 // Visual idea (the bird + the water's surface = wings over the water): the headline is split by the river's
@@ -61,15 +61,17 @@ window.POSTER = async () => {
   const R = pinBaseline(head, HS.lines, ['C', 'C', 'C', 'C'], 2, pitch);
   console.log('head', HS.size, Math.round(HS.gap), R.map((r) => [r.x, r.y, r.w, r.h].map(Math.round)));
 
-  // small type either side of "the": furniture left, subline right; both blocks four lines,
-  // vertically centred on their word, ranged to the margins
+  // small type in the clear dark field under the bird's beak, above "the": furniture at the left margin, subline 2
+  // beside it two columns in, both four lines with one last baseline on a 32-grid line at least 40 px above "the"
+  // (beside "the" the room was 218 px, which forced the subline to five lines with an orphan)
   const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
-  const capH = 11.5, bh = 3 * 16 * tx.lead + capH;
-  const sub = balance(C.subline, { ...tx, minW: 200, maxW: Math.min(320, R[2].x - M - 40), lines: [4, 4], strict: true });
+  const sub = balance(C.subline, { ...tx, minW: 200, maxW: 300, lines: [4, 4], strict: true });
+  const baseY = M + Math.floor((R[2].y - 40 - M) / GY32) * GY32;
   const sm = canvas();
-  const rF = block(sm.g, C.furniture, M, R[2].y + R[2].h / 2 - bh / 2, tx);
-  const rS = block(sm.g, sub.lines, W - M, R[2].y + R[2].h / 2 - bh / 2, { ...tx, align: 'right' });
-  const gapF = R[2].x - (rF.x + rF.w), gapS = rS.x - (R[2].x + R[2].w);
+  const rF = block(sm.g, C.furniture, M, baseY, { ...tx, anchor: 'bottom' });
+  const rS = block(sm.g, sub.lines, M + 2 * COL, baseY, { ...tx, anchor: 'bottom' });
+  console.log('subline', sub.w, sub.lines.length, 'rows', Math.round(rF.y), Math.round(baseY));
+  const gapF = R[2].y - (rF.y + rF.h), gapS = rS.x - (rF.x + rF.w);
   console.log('small gaps', Math.round(gapF), Math.round(gapS));
   // small type flips where it crosses the ink
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(sm, C.text)); snap('text-small', p); }

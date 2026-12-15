@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-15",
+  "style": "a",
+  "palette": [
+    "#4CEBEB",
+    "#B6F2F1",
+    "#657575",
+    "#012525",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Magenta",
+    "hex": "#F43BEC",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Notes of a Feather",
+      "angle": "giant hand entering from the edge, high angle looking down on a desk",
+      "headlineZone": "top",
+      "highlightElement": "the small kingfisher printed on the banknote",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, risograph print feel with paper grain. Palette only: turquoise #4CEBEB, pale aqua #B6F2F1, slate grey #657575, deep teal-black #012525, black line, white, plus tints and shades. The top 30% of the picture is plain flat pale aqua #B6F2F1 ground with no detail. Below it, seen from very high looking down, a large banknote in pale aqua and white tints lies on a slate-grey desk, drawn with thin-line guilloche hatching, a river engraved as wavy lines across it, a white stork standing in the engraved water and a gannet in flight in the corner. A giant hand enters from the right edge, only hand, wrist and a short cuffed sleeve of an oversized deep-teal corduroy chore jacket cut off by the frame, never an elbow; skin is #B6F2F1 on hand and wrist, five fingers, natural knuckles, full-length thumb, pinching the banknote's corner. Hard-edged shadow of the note on the desk, thin hatched wood grain. The kingfisher on the note is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters, numerals or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person reaching in from the right edge (only a giant hand and dark sleeve are visible)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.56,
+                0.37,
+                0.92,
+                0.63
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person reaching in from the right edge (only a giant hand and dark sleeve are visible)",
+            "part": "hand 1",
+            "arm": "The arm comes in from the right edge. The dark sleeve runs up to the top-right corner and out of frame, so it can't be traced to a shoulder or a body. Going by the hand's geometry, it is a right arm with the back of the hand towards us. The fingers point down and to the left, and the thumb is on the upper-left (viewer's left) side.",
+            "fingers": [
+              "thumb (large, nail visible, pressing on the banknote corner, on the viewer's left side)",
+              "index (curled under, tip just below the thumb)",
+              "middle (tip with nail visible, lower right)",
+              "ring (tip with nail visible, right)",
+              "little (hidden behind the other fingers and the palm)"
+            ],
+            "pass": true,
+            "problems": [
+              "The sleeve leaves the frame at the top-right, so the arm can't be followed to a shoulder or body. This is not a flaw in the hand.",
+              "The thumb is very large and the curled fingers are stubby. This is a stylised proportion, not an anatomical error.",
+              "There is no extra or second thumb, and no fused or forked fingers. The wrist looks continuous."
+            ]
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "A River Runs Through Money",
+      "angle": "one-point perspective from a low river-level view down a waterway, with a banknote-like arch bridge",
+      "headlineZone": "column-left",
+      "highlightElement": "the kingfisher perched on a reed",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line with small breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, thin-line ripples and hatched reeds, risograph feel with paper grain. Palette only: turquoise #4CEBEB, pale aqua #B6F2F1, slate #657575, deep teal-black #012525, black, white and their tints and shades. The left 45% of the picture, top to bottom, is plain flat pale aqua #B6F2F1 ground with no detail. The subject fills the right side and bleeds off the right edge: a strong one-point perspective at water level looking along a calm river in turquoise stepped bands with ripple lines, flanked by tall hatched reeds in deep teal, receding to a series of stone arch bridges and a distant European town in slate tones. A white stork wades in the shallows at the right, and a gannet glides over the far water. A kingfisher perches on a reed in the foreground. The kingfisher is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Wings Over the Water",
+      "angle": "worm's-eye very low looking up at birds in a big sky",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the lead gannet in the flock",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, risograph print feel with paper grain. Palette only: turquoise #4CEBEB, pale aqua #B6F2F1, slate #657575, deep teal-black #012525, black, white and tints and shades. The left 30% and right 30% strips are plain flat pale aqua #B6F2F1 ground the whole height with no detail. The subject stands in a central column 40% wide, top to bottom: seen from a very low worm's-eye view looking straight up from the water surface, a tall slender lighthouse-like stone pier post with brick courses and hatching rises at the bottom centre, while above it a stack of soaring white storks and gannets with outstretched wings, feathers drawn with thin lines, spiral upward through stepped bands of turquoise and aqua sky toward a small white sun. Ripple lines frame the bottom edge in deep teal. The lead gannet near the top of the column is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Notes of a Feather",
+      "angle": "cutaway interior, one-point perspective of a print workshop",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "the freshly printed banknote sheet held up by the printer",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, thin-line hatching on floorboards and paper stacks, risograph print feel with paper grain. Palette only: turquoise #4CEBEB, pale aqua #B6F2F1, slate #657575, deep teal-black #012525, black, white and tints and shades. The top 22% and bottom 22% of the picture are plain flat deep teal #012525 ground with no detail. In the middle band, a one-point perspective interior of a banknote printing workshop seen at a distance: a long press machine in slate receding to the back wall, racks of paper, a window with sun streaming in and hard-edged light pools on the floor. Three small figures, seen in profile or from behind, faces drawn with a few lines. An older woman with skin #657575, grey hair in a topknot and round glasses, wears a long boxy small-check wool coat over a dark drapey skirt, slouchy grey socks, chunky olive trail sneakers. A tall man with skin #B6F2F1, heavy brow, moustache, wears a dark oversized overcoat open over a camp-collar shirt, wide light trousers, high-top canvas sneakers, soft cap. A young man with skin #4CEBEB shade, wears a cropped boxy chore jacket and beret over a pale oxford shirt with tail out, wide sand trousers. Correct anatomy, five fingers, full-length thumbs. The older woman holds up a printed sheet with an engraved stork. The held-up sheet is solid magenta (#F43BEC), the only magenta thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Older woman at left in checked coat holding the pink tablet",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.14,
+                0.48,
+                0.2,
+                0.525
+              ],
+              [
+                0.115,
+                0.505,
+                0.18,
+                0.555
+              ]
+            ],
+            "feetBox": [
+              0.18,
+              0.66,
+              0.3,
+              0.745
+            ]
+          },
+          {
+            "who": "Man in the middle with flat cap and dark long coat",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.28,
+              0.62,
+              0.385,
+              0.71
+            ]
+          },
+          {
+            "who": "Person at right front in teal jacket and beret, seen from behind and side",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.355,
+              0.615,
+              0.47,
+              0.75
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman at left in checked coat holding the pink tablet",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older woman in the checked coat. Her plaid sleeve runs from the hand back to her shoulder. She is in profile, facing the viewer's left towards the tablet, so her left side is the one nearest us. This is her LEFT arm. We see the back of the hand, with the fingers pointing left behind the tablet and the thumb on the upper side, in front of the screen.",
+            "fingers": [
+              "thumb (visible, on the upper edge, resting on the front of the pink tablet)",
+              "index finger (hidden behind the tablet)",
+              "middle finger (hidden behind the tablet)",
+              "ring finger (hidden behind the tablet)",
+              "little finger (hidden behind the tablet)"
+            ],
+            "pass": true,
+            "problems": [
+              "Only the thumb is clearly visible, and the other fingers are hidden behind the tablet. That is allowed.",
+              "The hand is simplified and a bit mitten-like, but there are no extra or fused fingers.",
+              "The thumb is on the correct side for a left hand seen from the back.",
+              "The wrist joins the plaid sleeve without looking broken.",
+              "The other hand at the bottom-left of the close-up is a separate hand and was not judged."
+            ]
+          },
+          {
+            "who": "Older woman at left in checked coat holding the pink tablet",
+            "part": "hand 2",
+            "arm": "In the whole picture the boxed hand is the lower of the older woman's two hands. Her checked sleeve runs back to her shoulder on the near side of her body. She is in profile, facing the viewer's left, so the near arm is her LEFT arm. We see the back of the hand, with the fingers pointing left and slightly up, wrapped round the tablet's lower edge. The thumb is on top, towards the top of the picture, which is correct for a left hand with its back to us and the fingers turned to the left.",
+            "fingers": [
+              "thumb (on top, pressed over the tablet's front edge)",
+              "index finger (curled round the tablet edge)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (small, tucked below and mostly hidden behind the tablet edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman at left in checked coat holding the pink tablet",
+            "part": "feet",
+            "legs": "The woman stands in three-quarter view, turned toward the picture-left. The leg on the picture-left is her RIGHT leg and the leg on the picture-right is her LEFT leg. The inner side of the right leg faces picture-right, and the inner side of the left leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "toward picture-right/away from viewer (foot is seen almost side-on, toe pointing picture-left)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right, partly hidden behind the other shoe)",
+                "insideSide": "toward picture-left/away from viewer (foot is seen almost side-on, toe pointing picture-left and hidden)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in the middle with flat cap and dark long coat",
+            "part": "feet",
+            "legs": "Man faces the viewer. His RIGHT leg is on the picture-left, and its inner side faces picture-right. His LEFT leg is on the picture-right, and its inner side faces picture-left. The legs are straight, with cuffed trousers, and nothing bends the wrong way.",
+            "feet": [
+              {
+                "leg": "right (picture-left)",
+                "insideSide": "toward the viewer, with the toe turned out to picture-left. The round ankle patch is on this inner side. The inside is the side nearest the other leg.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture-right)",
+                "insideSide": "picture-left, toward the other leg. The foot is seen mostly from the front, with the toe cap curving slightly left.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person at right front in teal jacket and beret, seen from behind and side",
+            "part": "feet",
+            "legs": "The person faces left in the picture, turned partly away from the viewer, so the near leg on the picture-left is their LEFT leg and the far leg on the picture-right is their RIGHT leg. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture-left, near leg)",
+                "insideSide": "right side of picture (toward the other leg), with the toe pointing left and the outer side toward the viewer",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture-right, far leg, mostly hidden behind the near leg)",
+                "insideSide": "left side of picture (toward the other leg). Only the heel and rear of the shoe show on the right, and the inside is hidden behind the near leg.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

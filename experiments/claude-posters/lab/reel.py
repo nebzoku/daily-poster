@@ -389,6 +389,99 @@ def shape_step(n, state):
     cur[:] = [b[2], b[3]]
     hold(0.12, cam, rgb(n), lambda t: [('box', *b, True)])
     return rgb(n)
+# Ben, 16 Dec 2026 (075 Mind Over Mould): a stepped / pixel shape never just appears in one drag ("looks fake"). It's
+# built the way a designer builds it: ONE grid cell dragged out, its edge pulled out as far as the row goes, then that
+# rectangle alt-dragged down as a copy and its edges pulled in or out to the next row, and so on, copy after copy.
+# Used for any shape snap that is made of axis-aligned rectangles (two or more of them); a plain rectangle or a curved
+# shape keeps shape_step's single drag.
+def rect_strips(L):
+    """The shape layer as rectangles (design units), top to bottom, one per run of rows with the same horizontal runs,
+    per connected piece. None if it isn't rectilinear (a circle, a drawing) or is a single rectangle."""
+    from scipy import ndimage
+    a = L[..., 3] > 128; lab, nc = ndimage.label(a); pieces = []
+    for i in range(1, nc + 1):
+        m = lab == i
+        if m.sum() < 400 * K * K: continue
+        ys = np.nonzero(m.any(1))[0]; strips = []
+        for y in range(ys[0], ys[-1] + 1):
+            r = m[y]; d = np.diff(np.concatenate([[0], r.astype(np.int8), [0]])); runs = list(zip(np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]))
+            if strips and len(runs) == len(strips[-1][2]) and all(abs(p - q) <= 2 * K and abs(s - t) <= 2 * K for (p, s), (q, t) in zip(runs, strips[-1][2])):
+                strips[-1][1] = y + 1
+            else: strips.append([y, y + 1, runs])
+        strips = [s for s in strips if s[1] - s[0] > 4 * K]   # anti-aliased seams between rows
+        if len(strips) > 40: return None
+        rects = []
+        for y0, y1, runs in strips:
+            for x0, x1 in runs: rects.append(gridbox(x0 / K, y0 / K, x1 / K, y1 / K))
+        # rectilinear? the rectangles must cover the piece
+        R = np.zeros_like(m)
+        for x0, y0, x1, y1 in rects: R[int(y0 * K):int(y1 * K), int(x0 * K):int(x1 * K)] = True
+        if (R & m).sum() / max(1, (R | m).sum()) < 0.93: return None
+        pieces.append(rects)
+    if not pieces or sum(len(p) for p in pieces) < 2: return None
+    return sorted(pieces, key=lambda p: (p[0][1], p[0][0]))
+def pixel_shape_step(n, state, pieces):
+    full = rgb(n); L = layer_of(state, full)
+    a = L[..., 3] > 200; cols_, cnt = np.unique(L[..., :3][a].reshape(-1, 3), axis=0, return_counts=True); tc = cols_[np.argmax(cnt)]
+    def paint(img, r):
+        if r is None: return img
+        x0, y0, x1, y1 = [int(round(v * K)) for v in r]; x0, x1 = sorted((x0, x1)); y0, y1 = sorted((y0, y1))
+        out = img.copy(); out[max(0, y0):max(0, y1), max(0, x0):max(0, x1)] = tc; return out
+    cw, ch = (G32X[1] - G32X[0], G32Y[1] - G32Y[0]) if G32 else (131 / 4, 187 / 4)
+    done = state; nr = 0
+    def pace():
+        PACE[0] = 1.0 if nr < 2 else max(0.22, 0.62 * 0.8 ** (nr - 2))   # working speed for the first copies, then quicker and quicker
+    def edge(r, side, to, cam, last=False):
+        # grab a side handle of the selected rectangle and pull it to `to`
+        x0, y0, x1, y1 = r; my, mx = (y0 + y1) / 2, (x0 + x1) / 2
+        hp = {'r': (x1, my), 'l': (x0, my), 'b': (mx, y1)}[side]
+        move(hp, cam, paint(done, r), lambda t, r=r: [('box', *r, True)])
+        def fn(t, r=r, side=side, hp=hp, base=done):
+            u = path((0, 0), (1, 1), t, 0.02)[0]; v = hp[0 if side in 'rl' else 1]; v = v + (to - v) * u
+            rr = (v, y0, x1, y1) if side == 'l' else (x0, y0, v, y1) if side == 'r' else (x0, y0, x1, v)
+            g = ([('vline', to)] if side in 'rl' else [('hline', to)]) if t > 0.8 else []
+            return dict(poster=paint(base, rr), cursor=(v, hp[1]) if side in 'rl' else (hp[0], v), shape='arrow', press=True, over=[('box', *rr, True)] + g)
+        seg(0.34, fn, cam)
+        r2 = (to, y0, x1, y1) if side == 'l' else (x0, y0, to, y1) if side == 'r' else (x0, y0, x1, to)
+        cur[:] = [to, hp[1]] if side in 'rl' else [hp[0], to]
+        return r2
+    for rects in pieces:
+        bx0 = min(r[0] for r in rects); by0 = min(r[1] for r in rects); bx1 = max(r[2] for r in rects); by1 = max(r[3] for r in rects)
+        cam = ((bx0 + bx1) / 2, (by0 + by1) / 2, max(0.6, min(1.5, SW * 0.8 / (bx1 - bx0 + 120), SH * 0.62 / (by1 - by0 + 120))))
+        prev = None
+        for r in rects:
+            pace()
+            if prev is None:
+                # one cell, dragged out from its corner on the grid
+                c = (r[0], r[1], min(r[2], r[0] + cw), min(r[3], r[1] + ch))
+                camc = (c[0] + 60, c[1] + 40, max(cam[2], 1.6) if nr == 0 else cam[2])
+                move((c[0], c[1]), camc, done, shape='cross')
+                seg(0.3, lambda t, c=c, base=done: (lambda p: dict(poster=paint(base, (c[0], c[1], *p)), cursor=p, shape='cross', press=True,
+                                                         over=[('box', c[0], c[1], *p, False)]))(path((c[0], c[1]), (c[2], c[3]), t, 0.03)), camc)
+                cur[:] = [c[2], c[3]]
+                hold(0.1, camc, paint(done, c), lambda t, c=c: [('box', *c, True)])
+                cr = c
+                if r[2] > cr[2] + 1: cr = edge(cr, 'r', r[2], cam)
+                if r[3] > cr[3] + 1: cr = edge(cr, 'b', r[3], cam)
+            else:
+                # select the rectangle above, alt-drag a copy down onto the next row
+                dy = r[1] - prev[1]; grab = ((prev[0] + min(prev[2], DW)) / 2, (prev[1] + prev[3]) / 2)
+                move(grab, cam, done, lambda t, p=prev: [('box', *p, True)])
+                hold(0.06, cam, done, lambda t, p=prev: [('box', *p, True)], press=True)
+                def dup(t, p=prev, dy=dy, grab=grab, base=done):
+                    yy = dy * path((0, 0), (1, 1), t, 0.05)[0]; q = (p[0], p[1] + yy, p[2], p[3] + yy)
+                    return dict(poster=paint(base, q), cursor=(grab[0], grab[1] + yy), shape='arrow', press=True,
+                                over=[('box', *q, True)] + ([('hline', p[1] + dy)] if t > 0.8 else []))
+                seg(0.32, dup, cam)
+                cur[:] = [grab[0], grab[1] + dy]
+                cr = (prev[0], prev[1] + dy, prev[2], prev[3] + dy)
+                if abs(cr[0] - r[0]) > 1: cr = edge(cr, 'l', r[0], cam)
+                if abs(cr[2] - r[2]) > 1: cr = edge(cr, 'r', r[2], cam)
+                if abs(cr[3] - r[3]) > 1: cr = edge(cr, 'b', r[3], cam)
+            done = paint(done, r); prev = r; nr += 1
+    PACE[0] = 1.0
+    hold(0.15, cam, full, lambda t: [])
+    return full
 # the pencil grid (Ben, 29 Nov 2026): each faint line ruled in along its length with a pencil, one after another,
 # the edge lines first, quickly (they're construction lines, not the event)
 PENCIL_SPANS = []   # segments where the blue guides are off, so the pencil lines themselves show
@@ -453,6 +546,9 @@ while k < len(build):
         while k < len(build) and build[k].startswith(f'step-{grp}-'): names.append(build[k]); k += 1
         state = step_group(names, state); continue
     if kind == 'shape' and diffbox(state, rgb(n)) is None: k += 1; continue   # nothing new (e.g. an old shape-grid snap after pencil-*)
+    if kind == 'shape':
+        _pcs = rect_strips(layer_of(state, rgb(n)))
+        if _pcs: state = pixel_shape_step(n, state, _pcs); k += 1; continue   # Ben, 16 Dec 2026: stepped shapes cell by cell
     ser = re.sub(r'-\d+$', '', n); idx = sum(1 for m in build[:k] if re.sub(r'-\d+$', '', m) == ser) if ser != n else 0
     PACE[0] = 1.0 if idx < 1 else max(0.12, 0.5 * 0.72 ** (idx - 1))   # the first at working speed, then faster and faster
     if ser == 'place-cell':

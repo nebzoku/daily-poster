@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 89 (16 Dec 2026): in the making-of reel, stepped shapes are built cell by cell
+- **A pixelated or stepped shape never appears in one drag** (Ben, 16 Dec, on the 075 Mind Over Mould reel: "you just
+  draw a shape and it appears, which looks fake"). Build it the way a designer would: drag out ONE grid cell, pull its
+  edge out as far as the row goes, then alt-drag that rectangle down as a copy and pull its edges in or out to the next
+  row, and keep duplicating down to make the shape. Every rectangle lands on grid lines (magenta guide when it snaps).
+- **How:** automatic in `reel.py` for any `shape-*` snap that is made of two or more axis-aligned rectangles
+  (`rect_strips()` + `pixel_shape_step()`): each separate piece is built top to bottom, the first copies at working
+  speed and the rest quicker and quicker. A plain rectangle or a curved shape keeps the single drag. Templates need no
+  change: snap the stepped shapes as one `shape-*` step as before.
+
 ### Round 88 (15 Dec 2026): a fifth colourway, E: black ink on coloured card
 - **Most mornings, one paper concept also gets colourway E** (Ben, 15 Dec, on 074 1E Notes of a Feather: "this is
   cool", used in place of 1A in the archive and the carousel). E is colourway D's black-and-white sheet printed in

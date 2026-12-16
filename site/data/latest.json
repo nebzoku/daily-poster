@@ -310,6 +310,11 @@
       "texture": {
         "title": "Brushed Concrete ",
         "url": "https://polyhaven.com/a/brushed_concrete"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-16/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -328,6 +333,11 @@
       "texture": {
         "title": "Rusty Metal 04",
         "url": "https://polyhaven.com/a/rusty_metal_04"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-16/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -346,6 +356,11 @@
       "texture": {
         "title": "Concrete Wall 003",
         "url": "https://polyhaven.com/a/concrete_wall_003"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-16/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

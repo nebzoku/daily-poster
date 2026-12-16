@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-16",
+  "issue": 75,
+  "generatedAt": "2026-12-16T01:05:55.848Z",
+  "colour": {
+    "name": "Jade",
+    "yesterday": "Teal",
+    "tomorrow": "Green"
+  },
+  "story": {
+    "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+    "summary": "Slime moulds are single-celled organisms with no brain, yet studies show they can solve mazes and recreate rail network layouts. Scientists are using them to debate what intelligence really means.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+    "published": "2026-12-15T05:00:13.000Z",
+    "theme": "slime mould and intelligence",
+    "mentions": []
+  },
+  "headlines": [
+    "Mind Over Mould",
+    "One Cell Finds The Way",
+    "The Blob That Maps"
+  ],
+  "sublines": [
+    "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+    "Grown across oat flakes, one species has redrawn the layout of a rail network.",
+    "These unlikely organisms now sit at the centre of a scientific debate about what counts as intelligence."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#4CF1B7",
+      "#C0F2DB",
+      "#67756F",
+      "#002619"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#4CF1B7",
+      "steps": [
+        "#35B186",
+        "#42D4A1",
+        "#A0F5D0",
+        "#D0FAE6"
+      ]
+    },
+    {
+      "colour": "#C0F2DB",
+      "steps": [
+        "#8CB2A1",
+        "#A9D5C1",
+        "#D6F6E7",
+        "#E8FAF1"
+      ]
+    },
+    {
+      "colour": "#67756F",
+      "steps": [
+        "#4A5450",
+        "#5A6661",
+        "#A9AEAC",
+        "#D3D6D5"
+      ]
+    },
+    {
+      "colour": "#002619",
+      "steps": [
+        "#00190F",
+        "#002015",
+        "#959896",
+        "#CBCDCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "coconat",
+    "display": "Coconat",
+    "text": "Be Vietnam Pro",
+    "libre": {
+      "foundry": "Collletttivo",
+      "designer": "Sara Lavazza",
+      "url": "https://www.collletttivo.it/typefaces/coconat"
+    },
+    "reason": "Coconat's soft, rounded, slightly blobby letterforms echo the organic, brainless-yet-clever mould at the heart of the story.",
+    "css": "/fonts/libre/coconat.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/coconat",
+    "textUrl": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+    "download": "/fonts/libre/coconat.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:wQu2rc4Seh4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a fern is growing on a mossy rock",
+      "credit": "Олег Мороз",
+      "creditUrl": "https://unsplash.com/@tengyart?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-fern-is-growing-on-a-mossy-rock-wQu2rc4Seh4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a fern is growing on a mossy rock",
+      "thumb": "https://images.unsplash.com/photo-1644145871171-058f56e3a842?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1644145871171-058f56e3a842?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-01-2160.jpg"
+    },
+    {
+      "id": "met:735626",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Micrographic Design in the Shape of a Labyrinth, early 17th century",
+      "credit": "Anonymous",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/735626",
+      "page": "https://www.metmuseum.org/art/collection/search/735626",
+      "alt": "Micrographic Design in the Shape of a Labyrinth",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-12235-026.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-12235-026.jpg",
+      "local": "media/2026-12-16/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:84a1mgn7Kfg",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of water droplets on a green plant",
+      "credit": "Yoksel 🌿 Zok",
+      "creditUrl": "https://unsplash.com/@yoksel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-water-droplets-on-a-green-plant-84a1mgn7Kfg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of water droplets on a green plant",
+      "thumb": "https://images.unsplash.com/photo-1632053050530-ec2ab1b3a264?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1632053050530-ec2ab1b3a264?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-03-2160.jpg"
+    },
+    {
+      "id": "met:84222",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Handkerchief, mid-19th century",
+      "credit": "French",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/84222",
+      "page": "https://www.metmuseum.org/art/collection/search/84222",
+      "alt": "Handkerchief",
+      "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/DP-41252-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ci/original/DP-41252-001.jpg",
+      "local": "media/2026-12-16/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:MohJ1SBC9uQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown mushrooms on green moss",
+      "credit": "Jesse Bauer",
+      "creditUrl": "https://unsplash.com/@jessebauer?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-mushrooms-on-green-moss-MohJ1SBC9uQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown mushrooms on green moss",
+      "thumb": "https://images.unsplash.com/photo-1600995942515-98058aab6ed1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600995942515-98058aab6ed1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-05-2160.jpg"
+    },
+    {
+      "id": "met:544402",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Pyramid-Shaped Stamp Seal Inscribed With A Labyrinth Design, ca. 2150–2040 B.C.",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/544402",
+      "page": "https://www.metmuseum.org/art/collection/search/544402",
+      "alt": "Pyramid-Shaped Stamp Seal Inscribed With A Labyrinth Design",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/26.7.42Impression.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/26.7.42Impression.jpg",
+      "local": "media/2026-12-16/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:j5dsKp5VKH0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of grass with drops of water on it",
+      "credit": "Yoksel 🌿 Zok",
+      "creditUrl": "https://unsplash.com/@yoksel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-grass-with-drops-of-water-on-it-j5dsKp5VKH0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of grass with drops of water on it",
+      "thumb": "https://images.unsplash.com/photo-1632053048621-8b1acf4f7065?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1632053048621-8b1acf4f7065?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-07-2160.jpg"
+    },
+    {
+      "id": "met:710769",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Textile Design with Alternating Rows of Rosettes with Triangular Petals over a Labyrinth-Like Pattern, 1840",
+      "credit": "Anonymous, Alsatian, 19th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/710769",
+      "page": "https://www.metmuseum.org/art/collection/search/710769",
+      "alt": "Textile Design with Alternating Rows of Rosettes with Triangular Petals over a Labyrinth-Like Pattern",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP889495.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP889495.jpg",
+      "local": "media/2026-12-16/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:7w4lNt7lJb4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white and brown mushrooms on green grass during daytime",
+      "credit": "Jesse Bauer",
+      "creditUrl": "https://unsplash.com/@jessebauer?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-brown-mushrooms-on-green-grass-during-daytime-7w4lNt7lJb4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and brown mushrooms on green grass during daytime",
+      "thumb": "https://images.unsplash.com/photo-1600995616866-d2dc0215774a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600995616866-d2dc0215774a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-09-2160.jpg"
+    },
+    {
+      "id": "met:344561",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Labyrinte de Versailles, 1677",
+      "credit": "Isaac de Benserade",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/344561",
+      "page": "https://www.metmuseum.org/art/collection/search/344561",
+      "alt": "Labyrinte de Versailles",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP210825.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP210825.jpg",
+      "local": "media/2026-12-16/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:EKZU8flajzo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a rock",
+      "credit": "Aaron McLean",
+      "creditUrl": "https://unsplash.com/@aaron1206?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-rock-EKZU8flajzo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a rock",
+      "thumb": "https://images.unsplash.com/photo-1666930241871-5152516f97b6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1666930241871-5152516f97b6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:g2TbT9eVrM8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white snow on green grass",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-snow-on-green-grass-g2TbT9eVrM8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white snow on green grass",
+      "thumb": "https://images.unsplash.com/photo-1620129622293-480448b3c134?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1620129622293-480448b3c134?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:V6nzK_QYN4g",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a blue and white textured background with small stars",
+      "credit": "Aaron Burden",
+      "creditUrl": "https://unsplash.com/@aaronburden?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-blue-and-white-textured-background-with-small-stars-V6nzK_QYN4g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a blue and white textured background with small stars",
+      "thumb": "https://images.unsplash.com/photo-1552332271-fcd3c889767e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1552332271-fcd3c889767e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:hG8BV6Y6YBI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Close-up of a rough, textured grey surface",
+      "credit": "Amin Zabardast",
+      "creditUrl": "https://unsplash.com/@aminzabardast?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-of-a-rough-textured-grey-surface-hG8BV6Y6YBI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Close-up of a rough, textured grey surface",
+      "thumb": "https://images.unsplash.com/photo-1764021996008-a72ad27fa0a0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1764021996008-a72ad27fa0a0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "maze",
+      "material": "weathered concrete",
+      "image": "media/2026-12-16/object-1.png",
+      "thumb": "media/2026-12-16/object-1-thumb.png",
+      "model": {
+        "title": "Simple Maze",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-8802b451d74f4eb2bb547cab14aeee07",
+        "licence": "CC Attribution",
+        "creator": "Grandsloth",
+        "creatorUrl": "https://sketchfab.com/Grandsloth"
+      },
+      "texture": {
+        "title": "Brushed Concrete ",
+        "url": "https://polyhaven.com/a/brushed_concrete"
+      }
+    },
+    {
+      "name": "train locomotive",
+      "material": "rusted iron",
+      "image": "media/2026-12-16/object-2.png",
+      "thumb": "media/2026-12-16/object-2-thumb.png",
+      "model": {
+        "title": "WWI Trench Locomotive",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-4579db0196964cca89d322bfb930f67d",
+        "licence": "CC Attribution",
+        "creator": "Ashley Aslett",
+        "creatorUrl": "https://sketchfab.com/AshleyAslett"
+      },
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
+      }
+    },
+    {
+      "name": "brain",
+      "material": "worn marble",
+      "image": "media/2026-12-16/object-3.png",
+      "thumb": "media/2026-12-16/object-3-thumb.png",
+      "model": {
+        "title": "Brain Areas",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-d64608a3978b47d8a39c5a15795ca8c4",
+        "licence": "CC Attribution",
+        "creator": "Versal",
+        "creatorUrl": "https://sketchfab.com/versal"
+      },
+      "texture": {
+        "title": "Concrete Wall 003",
+        "url": "https://polyhaven.com/a/concrete_wall_003"
+      }
+    }
+  ]
+}

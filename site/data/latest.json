@@ -1,40 +1,38 @@
 {
-  "date": "2026-12-15",
-  "issue": 74,
-  "generatedAt": "2026-12-15T02:53:23.358Z",
+  "date": "2026-12-16",
+  "issue": 75,
+  "generatedAt": "2026-12-16T01:05:55.848Z",
   "colour": {
-    "name": "Teal",
-    "yesterday": "Blue",
-    "tomorrow": "Jade"
+    "name": "Jade",
+    "yesterday": "Teal",
+    "tomorrow": "Green"
   },
   "story": {
-    "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-    "summary": "The European Central Bank has chosen a wildlife-themed design for the first major redesign of euro banknotes. White storks, kingfishers and northern gannets over European waterways will feature, with the new notes expected in circulation around 2031.",
+    "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
+    "summary": "Slime moulds are single-celled organisms with no brain, yet studies show they can solve mazes and recreate rail network layouts. Scientists are using them to debate what intelligence really means.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-    "published": "2026-12-14T18:13:02.000Z",
-    "theme": "currency design and wildlife",
-    "mentions": [
-      "European Central Bank"
-    ]
+    "url": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
+    "published": "2026-12-15T05:00:13.000Z",
+    "theme": "slime mould and intelligence",
+    "mentions": []
   },
   "headlines": [
-    "Notes of a Feather",
-    "A River Runs Through Money",
-    "Wings Over the Water"
+    "Mind Over Mould",
+    "One Cell Finds The Way",
+    "The Blob That Maps"
   ],
   "sublines": [
-    "A wildlife-themed design has won the European Central Bank's contest for the first major overhaul of euro notes.",
-    "White storks, kingfishers and northern gannets will soar over European rivers and waterways on the new banknotes.",
-    "The redesigned currency is expected to enter circulation by around 2031, the early 2030s."
+    "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+    "Grown across oat flakes, one species has redrawn the layout of a rail network.",
+    "These unlikely organisms now sit at the centre of a scientific debate about what counts as intelligence."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#4CEBEB",
-      "#B6F2F1",
-      "#657575",
-      "#012525"
+      "#4CF1B7",
+      "#C0F2DB",
+      "#67756F",
+      "#002619"
     ]
   },
   "always": [
@@ -42,56 +40,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Magenta",
-    "hex": "#F43BEC",
+    "name": "Rose",
+    "hex": "#F33496",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#4CEBEB",
+      "colour": "#4CF1B7",
       "steps": [
-        "#35ADAD",
-        "#42CFCF",
-        "#A0F1F1",
-        "#D0F7F7"
+        "#35B186",
+        "#42D4A1",
+        "#A0F5D0",
+        "#D0FAE6"
       ]
     },
     {
-      "colour": "#B6F2F1",
+      "colour": "#C0F2DB",
       "steps": [
-        "#85B2B1",
-        "#A0D5D4",
-        "#D0F6F5",
-        "#E5FAFA"
+        "#8CB2A1",
+        "#A9D5C1",
+        "#D6F6E7",
+        "#E8FAF1"
       ]
     },
     {
-      "colour": "#657575",
+      "colour": "#67756F",
       "steps": [
-        "#485454",
-        "#586666",
-        "#A8AEAE",
-        "#D3D6D6"
+        "#4A5450",
+        "#5A6661",
+        "#A9AEAC",
+        "#D3D6D5"
       ]
     },
     {
-      "colour": "#012525",
+      "colour": "#002619",
       "steps": [
-        "#011818",
-        "#011F1F",
-        "#959898",
-        "#CBCDCD"
+        "#00190F",
+        "#002015",
+        "#959896",
+        "#CBCDCC"
       ]
     }
   ],
   "type": {
-    "id": "bodoni",
-    "display": "Bodoni Moda",
-    "text": "Jost",
-    "reason": "Bodoni's high-contrast, engraved elegance echoes the fine line work of banknotes, while Jost keeps the facts modern and clear.",
-    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Bodoni+Moda",
-    "textUrl": "https://fonts.google.com/specimen/Jost"
+    "id": "coconat",
+    "display": "Coconat",
+    "text": "Be Vietnam Pro",
+    "libre": {
+      "foundry": "Collletttivo",
+      "designer": "Sara Lavazza",
+      "url": "https://www.collletttivo.it/typefaces/coconat"
+    },
+    "reason": "Coconat's soft, rounded, slightly blobby letterforms echo the organic, brainless-yet-clever mould at the heart of the story.",
+    "css": "/fonts/libre/coconat.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/coconat",
+    "textUrl": "https://fonts.google.com/specimen/Be+Vietnam+Pro",
+    "download": "/fonts/libre/coconat.zip"
   },
   "grid": {
     "format": "A-size",
@@ -109,249 +113,239 @@
   },
   "images": [
     {
-      "id": "unsplash:H4fnu6BLzEo",
+      "id": "unsplash:wQu2rc4Seh4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "closeup photo of calm body of water",
-      "credit": "Noah Rosenfield",
-      "creditUrl": "https://unsplash.com/@noah2199?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/closeup-photo-of-calm-body-of-water-H4fnu6BLzEo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "closeup photo of calm body of water",
-      "thumb": "https://images.unsplash.com/photo-1449942120512-7a6f1ea6b0c4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dGVhbCUyMHJpdmVyfGVufDF8fHx8MTc5NzMwMzIwM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1449942120512-7a6f1ea6b0c4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8dGVhbCUyMHJpdmVyfGVufDF8fHx8MTc5NzMwMzIwM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-15/design-01-2160.jpg"
+      "title": "a fern is growing on a mossy rock",
+      "credit": "Олег Мороз",
+      "creditUrl": "https://unsplash.com/@tengyart?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-fern-is-growing-on-a-mossy-rock-wQu2rc4Seh4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a fern is growing on a mossy rock",
+      "thumb": "https://images.unsplash.com/photo-1644145871171-058f56e3a842?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1644145871171-058f56e3a842?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-01-2160.jpg"
     },
     {
-      "id": "unsplash:DPXytK8Z59Y",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "blue and brown bird on brown tree trunk",
-      "credit": "Boris  Smokrovic",
-      "creditUrl": "https://unsplash.com/@borisworkshop?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/blue-and-brown-bird-on-brown-tree-trunk-DPXytK8Z59Y?utm_source=daily_poster&utm_medium=referral",
-      "alt": "blue and brown bird on brown tree trunk",
-      "thumb": "https://images.unsplash.com/photo-1486365227551-f3f90034a57c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1486365227551-f3f90034a57c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-15/design-02-2160.jpg"
-    },
-    {
-      "id": "met:391742",
+      "id": "met:735626",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Design for Banknote, 1830–1904",
-      "credit": "Robert William Hume",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/391742",
-      "page": "https://www.metmuseum.org/art/collection/search/391742",
-      "alt": "Design for Banknote",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805887.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP805887.jpg",
-      "local": "media/2026-12-15/image-03-2160.jpg"
+      "title": "Micrographic Design in the Shape of a Labyrinth, early 17th century",
+      "credit": "Anonymous",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/735626",
+      "page": "https://www.metmuseum.org/art/collection/search/735626",
+      "alt": "Micrographic Design in the Shape of a Labyrinth",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-12235-026.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-12235-026.jpg",
+      "local": "media/2026-12-16/image-02-2160.jpg"
     },
     {
-      "id": "unsplash:Dytf8JdG66E",
+      "id": "unsplash:84a1mgn7Kfg",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a colorful bird perched on top of a body of water",
-      "credit": "Vincent van Zalinge",
-      "creditUrl": "https://unsplash.com/@vincentvanzalinge?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-colorful-bird-perched-on-top-of-a-body-of-water-Dytf8JdG66E?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a colorful bird perched on top of a body of water",
-      "thumb": "https://images.unsplash.com/photo-1648625882326-27c46e36eefd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1648625882326-27c46e36eefd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-15/design-04-2160.jpg"
+      "title": "a close up of water droplets on a green plant",
+      "credit": "Yoksel 🌿 Zok",
+      "creditUrl": "https://unsplash.com/@yoksel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-water-droplets-on-a-green-plant-84a1mgn7Kfg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of water droplets on a green plant",
+      "thumb": "https://images.unsplash.com/photo-1632053050530-ec2ab1b3a264?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1632053050530-ec2ab1b3a264?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-03-2160.jpg"
     },
     {
-      "id": "met:453397",
+      "id": "met:84222",
       "source": "The Met",
       "licence": "CC0",
-      "title": "A Heron, late 18th century",
+      "title": "Handkerchief, mid-19th century",
+      "credit": "French",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/84222",
+      "page": "https://www.metmuseum.org/art/collection/search/84222",
+      "alt": "Handkerchief",
+      "thumb": "https://images.metmuseum.org/CRDImages/ci/web-large/DP-41252-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ci/original/DP-41252-001.jpg",
+      "local": "media/2026-12-16/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:MohJ1SBC9uQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown mushrooms on green moss",
+      "credit": "Jesse Bauer",
+      "creditUrl": "https://unsplash.com/@jessebauer?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-mushrooms-on-green-moss-MohJ1SBC9uQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown mushrooms on green moss",
+      "thumb": "https://images.unsplash.com/photo-1600995942515-98058aab6ed1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600995942515-98058aab6ed1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-05-2160.jpg"
+    },
+    {
+      "id": "met:544402",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Pyramid-Shaped Stamp Seal Inscribed With A Labyrinth Design, ca. 2150–2040 B.C.",
       "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/453397",
-      "page": "https://www.metmuseum.org/art/collection/search/453397",
-      "alt": "A Heron",
-      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/sf1997-303.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/is/original/sf1997-303.jpg",
-      "local": "media/2026-12-15/image-05-2160.jpg"
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/544402",
+      "page": "https://www.metmuseum.org/art/collection/search/544402",
+      "alt": "Pyramid-Shaped Stamp Seal Inscribed With A Labyrinth Design",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/26.7.42Impression.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/26.7.42Impression.jpg",
+      "local": "media/2026-12-16/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:09PYGQ1Pigo",
+      "id": "unsplash:j5dsKp5VKH0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "people swimming on lake during daytime",
-      "credit": "Tamara Malaniy",
-      "creditUrl": "https://unsplash.com/@tamarushphotos?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/people-swimming-on-lake-during-daytime-09PYGQ1Pigo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "people swimming on lake during daytime",
-      "thumb": "https://images.unsplash.com/photo-1615781940866-997d770386b8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dGVhbCUyMHJpdmVyfGVufDF8fHx8MTc5NzMwMzIwM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1615781940866-997d770386b8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8dGVhbCUyMHJpdmVyfGVufDF8fHx8MTc5NzMwMzIwM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-15/design-06-2160.jpg"
+      "title": "a close up of grass with drops of water on it",
+      "credit": "Yoksel 🌿 Zok",
+      "creditUrl": "https://unsplash.com/@yoksel?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-grass-with-drops-of-water-on-it-j5dsKp5VKH0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of grass with drops of water on it",
+      "thumb": "https://images.unsplash.com/photo-1632053048621-8b1acf4f7065?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1632053048621-8b1acf4f7065?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-07-2160.jpg"
     },
     {
-      "id": "unsplash:vUNQaTtZeOo",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "selective focus photography of blue kingfisher",
-      "credit": "Vincent van Zalinge",
-      "creditUrl": "https://unsplash.com/@vincentvanzalinge?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/selective-focus-photography-of-blue-kingfisher-vUNQaTtZeOo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "selective focus photography of blue kingfisher",
-      "thumb": "https://images.unsplash.com/photo-1444464666168-49d633b86797?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1444464666168-49d633b86797?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-15/design-07-2160.jpg"
-    },
-    {
-      "id": "met:393929",
+      "id": "met:710769",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Banknote vignette showing a zebra, ca. 1824–37",
-      "credit": "Asher Brown Durand",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/393929",
-      "page": "https://www.metmuseum.org/art/collection/search/393929",
-      "alt": "Banknote vignette showing a zebra",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP837983.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP837983.jpg",
-      "local": "media/2026-12-15/image-08-2160.jpg"
+      "title": "Textile Design with Alternating Rows of Rosettes with Triangular Petals over a Labyrinth-Like Pattern, 1840",
+      "credit": "Anonymous, Alsatian, 19th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/710769",
+      "page": "https://www.metmuseum.org/art/collection/search/710769",
+      "alt": "Textile Design with Alternating Rows of Rosettes with Triangular Petals over a Labyrinth-Like Pattern",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP889495.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP889495.jpg",
+      "local": "media/2026-12-16/image-08-2160.jpg"
     },
     {
-      "id": "unsplash:0wMxFlX1OeU",
+      "id": "unsplash:7w4lNt7lJb4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a colorful bird flying over a body of water",
-      "credit": "Siegfried Poepperl",
-      "creditUrl": "https://unsplash.com/@siegfriedpoepperl?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-colorful-bird-flying-over-a-body-of-water-0wMxFlX1OeU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a colorful bird flying over a body of water",
-      "thumb": "https://images.unsplash.com/photo-1718111702237-7e16196b0bb0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1718111702237-7e16196b0bb0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8a2luZ2Zpc2hlcnxlbnwxfHx8fDE3OTczMDMyMDN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-15/design-09-2160.jpg"
+      "title": "white and brown mushrooms on green grass during daytime",
+      "credit": "Jesse Bauer",
+      "creditUrl": "https://unsplash.com/@jessebauer?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-brown-mushrooms-on-green-grass-during-daytime-7w4lNt7lJb4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and brown mushrooms on green grass during daytime",
+      "thumb": "https://images.unsplash.com/photo-1600995616866-d2dc0215774a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1600995616866-d2dc0215774a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9yZXN0JTIwZmxvb3IlMjBmdW5ndXN8ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-16/design-09-2160.jpg"
     },
     {
-      "id": "met:287967",
+      "id": "met:344561",
       "source": "The Met",
       "licence": "CC0",
-      "title": "The Heron, 1853–56",
-      "credit": "John Dillwyn Llewelyn",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/287967",
-      "page": "https://www.metmuseum.org/art/collection/search/287967",
-      "alt": "The Heron",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP143546.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP143546.jpg",
-      "local": "media/2026-12-15/image-10-2160.jpg"
+      "title": "Labyrinte de Versailles, 1677",
+      "credit": "Isaac de Benserade",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/344561",
+      "page": "https://www.metmuseum.org/art/collection/search/344561",
+      "alt": "Labyrinte de Versailles",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP210825.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP210825.jpg",
+      "local": "media/2026-12-16/image-10-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:OIKBzKrTdxA",
+      "id": "unsplash:EKZU8flajzo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A light grey paper texture with subtle vertical creases and a soft fold",
-      "credit": "Heather Green",
-      "creditUrl": "https://unsplash.com/@heathergreengreen?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/light-grey-paper-texture-OIKBzKrTdxA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A light grey paper texture with subtle vertical creases and a soft fold",
-      "thumb": "https://images.unsplash.com/photo-1707134657472-51902d2854a4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YmFua25vdGUlMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MzAzMjA0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1707134657472-51902d2854a4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YmFua25vdGUlMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MzAzMjA0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a close up of a rock",
+      "credit": "Aaron McLean",
+      "creditUrl": "https://unsplash.com/@aaron1206?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-rock-EKZU8flajzo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a rock",
+      "thumb": "https://images.unsplash.com/photo-1666930241871-5152516f97b6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1666930241871-5152516f97b6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "polyhaven:rough_linen",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Rough Linen",
-      "credit": "colormass, Rico Cilliers",
-      "creditUrl": "https://polyhaven.com/a/rough_linen",
-      "page": "https://polyhaven.com/a/rough_linen",
-      "alt": "Rough Linen texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/rough_linen.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_diff_2k.jpg",
-      "local": "media/2026-12-15/texture-02-2160.jpg"
-    },
-    {
-      "id": "unsplash:NxbuURLQqp8",
+      "id": "unsplash:g2TbT9eVrM8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up of a piece of white paper",
-      "credit": "Plufow Le Studio",
-      "creditUrl": "https://unsplash.com/@plufow?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-piece-of-white-paper-NxbuURLQqp8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a piece of white paper",
-      "thumb": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFua25vdGUlMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MzAzMjA0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1712145176570-6cb1d98a126a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFua25vdGUlMjBwYXBlciUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MzAzMjA0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "white snow on green grass",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-snow-on-green-grass-g2TbT9eVrM8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white snow on green grass",
+      "thumb": "https://images.unsplash.com/photo-1620129622293-480448b3c134?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1620129622293-480448b3c134?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGljaGVuJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTczODMxNTZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:tRrIXmtOmL4",
+      "id": "unsplash:V6nzK_QYN4g",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
-      "credit": "apryan widodo",
-      "creditUrl": "https://unsplash.com/@apryan_cahyo?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brushed-metal-surface-with-light-reflection-tRrIXmtOmL4?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A brushed metal surface with fine vertical lines and a diagonal light reflection",
-      "thumb": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZW5ncmF2ZWQlMjBtZXRhbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MzAzMjA0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1667892702884-faa077e80d7b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZW5ncmF2ZWQlMjBtZXRhbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk3MzAzMjA0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a blue and white textured background with small stars",
+      "credit": "Aaron Burden",
+      "creditUrl": "https://unsplash.com/@aaronburden?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-blue-and-white-textured-background-with-small-stars-V6nzK_QYN4g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a blue and white textured background with small stars",
+      "thumb": "https://images.unsplash.com/photo-1552332271-fcd3c889767e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1552332271-fcd3c889767e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:hG8BV6Y6YBI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Close-up of a rough, textured grey surface",
+      "credit": "Amin Zabardast",
+      "creditUrl": "https://unsplash.com/@aminzabardast?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-of-a-rough-textured-grey-surface-hG8BV6Y6YBI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Close-up of a rough, textured grey surface",
+      "thumb": "https://images.unsplash.com/photo-1764021996008-a72ad27fa0a0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1764021996008-a72ad27fa0a0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwc3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzM4MzE1Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "coin",
-      "material": "polished brass",
-      "image": "media/2026-12-15/object-1.png",
-      "thumb": "media/2026-12-15/object-1-thumb.png",
+      "name": "maze",
+      "material": "weathered concrete",
+      "image": "media/2026-12-16/object-1.png",
+      "thumb": "media/2026-12-16/object-1-thumb.png",
       "model": {
-        "title": "Stylized Coin",
+        "title": "Simple Maze",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-8cd6f95c44994ed5944a42892d0ffc10",
+        "url": "https://sketchfab.com/3d-models/none-8802b451d74f4eb2bb547cab14aeee07",
         "licence": "CC Attribution",
-        "creator": "BarracudaByte",
-        "creatorUrl": "https://sketchfab.com/barracudabyte"
-      },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-15/object-1-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "feather quill",
-      "material": "brushed steel",
-      "image": "media/2026-12-15/object-2.png",
-      "thumb": "media/2026-12-15/object-2-thumb.png",
-      "model": {
-        "title": "Quill",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-67771bc3f8024e6faea9af9f6f7d6bfb",
-        "licence": "CC Attribution",
-        "creator": "FlukierJupiter",
-        "creatorUrl": "https://sketchfab.com/FlukierJupiter"
+        "creator": "Grandsloth",
+        "creatorUrl": "https://sketchfab.com/Grandsloth"
       },
       "texture": {
-        "title": "Corrugated Iron 03",
-        "url": "https://polyhaven.com/a/corrugated_iron_03"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-15/object-2-spin/",
-        "ext": "webp"
+        "title": "Brushed Concrete ",
+        "url": "https://polyhaven.com/a/brushed_concrete"
       }
     },
     {
-      "name": "bridge",
-      "material": "weathered limestone",
-      "image": "media/2026-12-15/object-3.png",
-      "thumb": "media/2026-12-15/object-3-thumb.png",
+      "name": "train locomotive",
+      "material": "rusted iron",
+      "image": "media/2026-12-16/object-2.png",
+      "thumb": "media/2026-12-16/object-2-thumb.png",
       "model": {
-        "title": "Stone Bridge",
+        "title": "WWI Trench Locomotive",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-38879ba7169d4944ac3ef85580f5b1a5",
+        "url": "https://sketchfab.com/3d-models/none-4579db0196964cca89d322bfb930f67d",
         "licence": "CC Attribution",
-        "creator": "xplanepilot",
-        "creatorUrl": "https://sketchfab.com/xplanepilot"
+        "creator": "Ashley Aslett",
+        "creatorUrl": "https://sketchfab.com/AshleyAslett"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-15/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
+      }
+    },
+    {
+      "name": "brain",
+      "material": "worn marble",
+      "image": "media/2026-12-16/object-3.png",
+      "thumb": "media/2026-12-16/object-3-thumb.png",
+      "model": {
+        "title": "Brain Areas",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-d64608a3978b47d8a39c5a15795ca8c4",
+        "licence": "CC Attribution",
+        "creator": "Versal",
+        "creatorUrl": "https://sketchfab.com/versal"
+      },
+      "texture": {
+        "title": "Concrete Wall 003",
+        "url": "https://polyhaven.com/a/concrete_wall_003"
       }
     }
   ]

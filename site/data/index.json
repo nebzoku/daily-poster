@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-16",
+    "issue": 75,
+    "colour": "Jade",
+    "headline": "Mind Over Mould",
+    "bg": "#4CF1B7",
+    "thumb": "https://images.unsplash.com/photo-1644145871171-058f56e3a842?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBtb3NzJTIwbWFjcm98ZW58MXx8fHwxNzk3MzgzMTU2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Coconat",
+    "text": "Be Vietnam Pro",
+    "css": "/fonts/libre/coconat.css"
+  },
+  {
     "date": "2026-12-15",
     "issue": 74,
     "colour": "Teal",

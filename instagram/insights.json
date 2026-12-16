@@ -2123,7 +2123,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-16T10:13:18.114Z",
+  "updated": "2026-12-16T11:11:50.559Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -7163,6 +7163,19 @@
         },
         "2026-12-16": {
           "likes": 2,
+          "comments": 0
+        }
+      }
+    },
+    "18230668600340945": {
+      "id": "18230668600340945",
+      "permalink": "https://www.instagram.com/p/DhAdoJ6kTxG/",
+      "posted": "2026-12-16T11:09:39+0000",
+      "title": "Wings Over the Water",
+      "issue": "074",
+      "history": {
+        "2026-12-16": {
+          "likes": 0,
           "comments": 0
         }
       }

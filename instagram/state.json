@@ -771,6 +771,23 @@
       "slot": "2026-12-16 08:00",
       "at": "2026-12-16T08:10:27.578Z",
       "id": "18241726492326271,18293975797293262,18399463660225867,17917545096568456,18125280211959885,18141176524737260,18224190403348393,17961104565270970,18082749875685640"
+    },
+    "poster:showcase/074-wings-over-the-water.jpg": {
+      "slot": "2026-12-16 10:30",
+      "at": "2026-12-16T11:09:43.636Z",
+      "id": "18230668600340945"
+    },
+    "poster:showcase/074-a-river-runs-through-money.jpg": {
+      "slot": "2026-12-16 10:30",
+      "at": "2026-12-16T11:09:43.636Z",
+      "id": "18230668600340945",
+      "in": "poster:showcase/074-wings-over-the-water.jpg"
+    },
+    "poster:showcase/074-notes-of-a-feather.jpg": {
+      "slot": "2026-12-16 10:30",
+      "at": "2026-12-16T11:09:43.636Z",
+      "id": "18230668600340945",
+      "in": "poster:showcase/074-wings-over-the-water.jpg"
     }
   },
   "slots": {
@@ -801,7 +818,8 @@
     "2026-12-14 10:30": "poster:showcase/072-a-fir-built-atom-by-atom.jpg",
     "2026-12-15 08:00": "stories:2026-12-15",
     "2026-12-15 10:30": "poster:showcase/073-a-house-learns-to-fly.jpg",
-    "2026-12-16 08:00": "stories:2026-12-16"
+    "2026-12-16 08:00": "stories:2026-12-16",
+    "2026-12-16 10:30": "poster:showcase/074-wings-over-the-water.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

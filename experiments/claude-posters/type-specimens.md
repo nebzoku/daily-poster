@@ -56,6 +56,9 @@ Page: https://pangrampangram.com/products/neue-montreal (microsite neuemontreal.
 ## Formula (Pangram Pangram), 14 Dec 2026
 - Six widths, Thin to Black; the copy mentions Condensed Black Italic. Samples sentence case.
 - Pairs well with: Editorial New, Neue Montreal, Migra, Eiko. In use: Football Manager, INEOS Grenadier.
+- Used 075 c1 (Mind / over / mould): Narrow Bold, sentence case, three words stacked flush left and interlocked: the
+  Narrow width fills two thirds of the sheet edge to edge where a wide face (Neue Machina Inktrap Ultrabold, tried
+  first) filled only 40%. Holds tight tracking under the stamp finish.
 
 ## Jubilee (Off Type), 14 Dec 2026
 Page: https://off-type.com/products/jubilee (designers Valerio Monopoli, Piero Beninato)
@@ -96,3 +99,17 @@ Page: https://pangrampangram.com/products/neue-corp (in-use list has no Neue Cor
 - Samples sentence case. No separate Text cut: Normal Medium works for small type.
 - Pairs well with: Editorial New, Editorial Old, Hatton, Playground.
 - Test (074 Wings over the water): Extended Ultrabold, sentence case, one word per line at about 230 px.
+
+## Hatton (Pangram Pangram), 16 Dec 2026
+Page: https://pangrampangram.com/products/hatton (fonts in use: Coffee Buro, Pacifff)
+- A humanist serif, "a jewel of a serif, cut in London", Thin to Black with italics (18 styles; the library has
+  Ultralight to Ultrabold). One family, no separate Text cut; marketed for branding, packaging, editorial spreads.
+- Samples sentence case ("Crafted with precision. Shaped by history."); discretionary all-caps ligatures exist but are
+  a feature demo, not the display setting.
+- Pairs well with: Neue Montreal, Air Collection, Mori, Pangram Sans.
+- Used 075 c3 (The blob / that maps): Medium, sentence case, 240 px, words spread to the corners; soft rounded
+  terminals suit a "blob". PP Air Regular Mono (from the pairing list) for the small type.
+
+## Air (Pangram Pangram), 16 Dec 2026 (not fetched: from Hatton's pairing list)
+- A sans with Mono cuts (ExtraLight to Black, each with Mono and italics). Regular Mono at 16 px reads as typewriter
+  compartments for small type (075 c3).

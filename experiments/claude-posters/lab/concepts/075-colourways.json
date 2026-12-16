@@ -1,0 +1,1285 @@
+{
+ "c1": {
+  "a": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Mind",
+    "over",
+    "mould"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "stamp",
+   "stock": "uncoated",
+   "face": "PPFormula-NarrowBold",
+   "pull": [
+    27,
+    6
+   ],
+   "pullChar": "d",
+   "subCol": 7,
+   "blocks": [
+    {
+     "line": 0,
+     "r0": 1,
+     "c0": 19,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "line": 1,
+     "r0": 10,
+     "c0": 23,
+     "rows": [
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "line": 2,
+     "r0": 16,
+     "c0": 22,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "creases": [
+    [
+     540,
+     -20,
+     540,
+     1548
+    ],
+    [
+     -20,
+     764,
+     1100,
+     764
+    ]
+   ],
+   "paper": "#F2F4F0",
+   "type": "#002619",
+   "text": "#002619",
+   "block": "#4CF1B7",
+   "card": "#4CF1B7"
+  },
+  "b": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Mind",
+    "over",
+    "mould"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "stamp",
+   "stock": "uncoated",
+   "face": "PPFormula-NarrowBold",
+   "pull": [
+    27,
+    6
+   ],
+   "pullChar": "d",
+   "subCol": 7,
+   "blocks": [
+    {
+     "line": 0,
+     "r0": 1,
+     "c0": 19,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "line": 1,
+     "r0": 10,
+     "c0": 23,
+     "rows": [
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "line": 2,
+     "r0": 16,
+     "c0": 22,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "creases": [
+    [
+     540,
+     -20,
+     540,
+     1548
+    ],
+    [
+     -20,
+     764,
+     1100,
+     764
+    ]
+   ],
+   "paper": "#FFFFFF",
+   "type": "#000000",
+   "text": "#000000",
+   "block": "#C0F2DB"
+  },
+  "c": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Mind",
+    "over",
+    "mould"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "stamp",
+   "stock": "uncoated",
+   "face": "PPFormula-NarrowBold",
+   "pull": [
+    27,
+    6
+   ],
+   "pullChar": "d",
+   "subCol": 7,
+   "blocks": [
+    {
+     "line": 0,
+     "r0": 1,
+     "c0": 19,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "line": 1,
+     "r0": 10,
+     "c0": 23,
+     "rows": [
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "line": 2,
+     "r0": 16,
+     "c0": 22,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "creases": [
+    [
+     540,
+     -20,
+     540,
+     1548
+    ],
+    [
+     -20,
+     764,
+     1100,
+     764
+    ]
+   ],
+   "paper": "#E8EAE9",
+   "type": "#002619",
+   "text": "#002619",
+   "block": "#67756F"
+  },
+  "d": {
+   "cols": [
+    "#BEBEBA",
+    "#D6D6D2",
+    "#73736F",
+    "#2B2B27",
+    "#90908C",
+    "#AAAAA6",
+    "#D2D2CE",
+    "#DFDFDB",
+    "#A2A29E",
+    "#BFBFBB",
+    "#DEDEDA",
+    "#E4E4E0",
+    "#585854",
+    "#676763",
+    "#A6A6A2",
+    "#C8C8C4",
+    "#22221E",
+    "#272723",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8",
+    "#676763"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Mind",
+    "over",
+    "mould"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "stamp",
+   "stock": "uncoated",
+   "face": "PPFormula-NarrowBold",
+   "pull": [
+    27,
+    6
+   ],
+   "pullChar": "d",
+   "subCol": 7,
+   "blocks": [
+    {
+     "line": 0,
+     "r0": 1,
+     "c0": 19,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "line": 1,
+     "r0": 10,
+     "c0": 23,
+     "rows": [
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "line": 2,
+     "r0": 16,
+     "c0": 22,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "creases": [
+    [
+     540,
+     -20,
+     540,
+     1548
+    ],
+    [
+     -20,
+     764,
+     1100,
+     764
+    ]
+   ],
+   "paper": "#EEECE6",
+   "type": "#2B2B27",
+   "text": "#2B2B27",
+   "block": "#BEBEBA",
+   "card": "#BEBEBA",
+   "mono": true
+  },
+  "e": {
+   "cols": [
+    "#4CF1B7",
+    "#000000",
+    "#BEBEBA",
+    "#D6D6D2",
+    "#73736F",
+    "#90908C",
+    "#AAAAA6",
+    "#D2D2CE",
+    "#DFDFDB",
+    "#A2A29E",
+    "#BFBFBB",
+    "#DEDEDA",
+    "#E4E4E0",
+    "#585854",
+    "#676763",
+    "#A6A6A2",
+    "#C8C8C4",
+    "#22221E",
+    "#272723",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "Mind",
+    "over",
+    "mould"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "stamp",
+   "stock": "board",
+   "face": "PPFormula-NarrowBold",
+   "pull": [
+    27,
+    6
+   ],
+   "pullChar": "d",
+   "subCol": 7,
+   "blocks": [
+    {
+     "line": 0,
+     "r0": 1,
+     "c0": 19,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "line": 1,
+     "r0": 10,
+     "c0": 23,
+     "rows": [
+      2,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "line": 2,
+     "r0": 16,
+     "c0": 22,
+     "rows": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "creases": [
+    [
+     540,
+     -20,
+     540,
+     1548
+    ],
+    [
+     -20,
+     764,
+     1100,
+     764
+    ]
+   ],
+   "paper": "#4CF1B7",
+   "type": "#000000",
+   "text": "#000000",
+   "block": "#BEBEBA"
+  }
+ },
+ "c2": {
+  "a": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONE",
+    "CELL",
+    "FINDS",
+    "THE",
+    "WAY"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-02.png",
+   "inset": 100,
+   "col0": 16,
+   "soft": 1.4,
+   "lineLum": 40,
+   "minHit": 6,
+   "grow": true,
+   "cell": [
+    2,
+    2
+   ],
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "ground": "#002619",
+   "type": "#C0F2DB",
+   "text": "#C0F2DB",
+   "remap": {}
+  },
+  "b": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONE",
+    "CELL",
+    "FINDS",
+    "THE",
+    "WAY"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-02.png",
+   "inset": 100,
+   "col0": 16,
+   "soft": 1.4,
+   "lineLum": 40,
+   "minHit": 6,
+   "grow": true,
+   "cell": [
+    2,
+    2
+   ],
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "ground": "#002619",
+   "type": "#4CF1B7",
+   "text": "#4CF1B7",
+   "remap": {
+    "#4CF1B7": "#C0F2DB",
+    "#C0F2DB": "#4CF1B7"
+   }
+  },
+  "c": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONE",
+    "CELL",
+    "FINDS",
+    "THE",
+    "WAY"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-02.png",
+   "inset": 100,
+   "col0": 16,
+   "soft": 1.4,
+   "lineLum": 40,
+   "minHit": 6,
+   "grow": true,
+   "cell": [
+    2,
+    2
+   ],
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "ground": "#67756F",
+   "type": "#FFFFFF",
+   "text": "#FFFFFF",
+   "remap": {
+    "#002619": "#67756F",
+    "#67756F": "#002619"
+   }
+  },
+  "d": {
+   "cols": [
+    "#12120E",
+    "#22221E",
+    "#272723",
+    "#2B2B27",
+    "#585854",
+    "#676763",
+    "#73736F",
+    "#90908C",
+    "#93938F",
+    "#A2A29E",
+    "#A6A6A2",
+    "#AAAAA6",
+    "#BEBEBA",
+    "#BFBFBB",
+    "#C1C1BD",
+    "#C8C8C4",
+    "#D2D2CE",
+    "#D6D6D2",
+    "#DEDEDA",
+    "#DFDFDB",
+    "#E4E4E0",
+    "#ECECE8",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "ONE",
+    "CELL",
+    "FINDS",
+    "THE",
+    "WAY"
+   ],
+   "subline": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "finish": "machine-letterpress",
+   "stock": "rough",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-02.png",
+   "inset": 100,
+   "col0": 16,
+   "soft": 1.4,
+   "lineLum": 40,
+   "minHit": 6,
+   "grow": true,
+   "cell": [
+    2,
+    2
+   ],
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "ground": "#2B2B27",
+   "type": "#D6D6D2",
+   "text": "#D6D6D2",
+   "remap": {
+    "#4CF1B7": "#BEBEBA",
+    "#C0F2DB": "#D6D6D2",
+    "#67756F": "#73736F",
+    "#002619": "#2B2B27",
+    "#35B186": "#90908C",
+    "#42D4A1": "#AAAAA6",
+    "#A0F5D0": "#D2D2CE",
+    "#D0FAE6": "#DFDFDB",
+    "#8CB2A1": "#A2A29E",
+    "#A9D5C1": "#BFBFBB",
+    "#D6F6E7": "#DEDEDA",
+    "#E8FAF1": "#E4E4E0",
+    "#4A5450": "#585854",
+    "#5A6661": "#676763",
+    "#A9AEAC": "#A6A6A2",
+    "#D3D6D5": "#C8C8C4",
+    "#00190F": "#22221E",
+    "#002015": "#272723",
+    "#959896": "#93938F",
+    "#CBCDCC": "#C1C1BD",
+    "#000000": "#12120E",
+    "#FFFFFF": "#ECECE8"
+   },
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "The blob",
+    "that maps"
+   ],
+   "subline1": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "subline2": "Grown across oat flakes, one species has redrawn the layout of a rail network.",
+   "finish": "foil-flat",
+   "stock": "board",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-03.png",
+   "sc": [
+    848,
+    879,
+    830
+   ],
+   "gapD": 40,
+   "dot": 3.2,
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "paper": "#F4F5F2",
+   "type": "#000000",
+   "text": "#002619",
+   "rule": "#D3D6D5",
+   "dotCol": "#67756F",
+   "remap": {}
+  },
+  "b": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "The blob",
+    "that maps"
+   ],
+   "subline1": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "subline2": "Grown across oat flakes, one species has redrawn the layout of a rail network.",
+   "finish": "foil-flat",
+   "stock": "board",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-03.png",
+   "sc": [
+    848,
+    879,
+    830
+   ],
+   "gapD": 40,
+   "dot": 3.2,
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "paper": "#FFFFFF",
+   "type": "#000000",
+   "text": "#000000",
+   "rule": "#D6F6E7",
+   "dotCol": "#35B186",
+   "remap": {
+    "#4CF1B7": "#35B186"
+   }
+  },
+  "c": {
+   "cols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "The blob",
+    "that maps"
+   ],
+   "subline1": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "subline2": "Grown across oat flakes, one species has redrawn the layout of a rail network.",
+   "finish": "foil-flat",
+   "stock": "board",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-03.png",
+   "sc": [
+    848,
+    879,
+    830
+   ],
+   "gapD": 40,
+   "dot": 3.2,
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "paper": "#E8FAF1",
+   "type": "#002619",
+   "text": "#002619",
+   "rule": "#A9D5C1",
+   "dotCol": "#002619",
+   "remap": {
+    "#C0F2DB": "#FFFFFF",
+    "#D6F6E7": "#FFFFFF"
+   }
+  },
+  "d": {
+   "cols": [
+    "#12120E",
+    "#22221E",
+    "#272723",
+    "#2B2B27",
+    "#585854",
+    "#676763",
+    "#73736F",
+    "#90908C",
+    "#93938F",
+    "#A2A29E",
+    "#A6A6A2",
+    "#AAAAA6",
+    "#BEBEBA",
+    "#BFBFBB",
+    "#C1C1BD",
+    "#C8C8C4",
+    "#D2D2CE",
+    "#D6D6D2",
+    "#DEDEDA",
+    "#DFDFDB",
+    "#E4E4E0",
+    "#ECECE8",
+    "#F33496"
+   ],
+   "hl": "#F33496",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 075)",
+    "(Wednesday 16 December)",
+    "(The Guardian)"
+   ],
+   "lines": [
+    "The blob",
+    "that maps"
+   ],
+   "subline1": "Slime moulds are single cells with no brain, yet experiments show them threading through mazes to reach food.",
+   "subline2": "Grown across oat flakes, one species has redrawn the layout of a rail network.",
+   "finish": "screen",
+   "stock": "uncoated",
+   "scamp": "/experiments/claude-posters/scamps/2026-12-16/scamp-03.png",
+   "sc": [
+    848,
+    879,
+    830
+   ],
+   "gapD": 40,
+   "dot": 3.2,
+   "drawCols": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#35B186",
+    "#42D4A1",
+    "#A0F5D0",
+    "#D0FAE6",
+    "#8CB2A1",
+    "#A9D5C1",
+    "#D6F6E7",
+    "#E8FAF1",
+    "#4A5450",
+    "#5A6661",
+    "#A9AEAC",
+    "#D3D6D5",
+    "#00190F",
+    "#002015",
+    "#959896",
+    "#CBCDCC",
+    "#000000",
+    "#FFFFFF",
+    "#F33496"
+   ],
+   "paper": "#EEECE6",
+   "type": "#12120E",
+   "text": "#2B2B27",
+   "rule": "#C8C8C4",
+   "dotCol": "#73736F",
+   "remap": {
+    "#4CF1B7": "#BEBEBA",
+    "#C0F2DB": "#D6D6D2",
+    "#67756F": "#73736F",
+    "#002619": "#2B2B27",
+    "#35B186": "#90908C",
+    "#42D4A1": "#AAAAA6",
+    "#A0F5D0": "#D2D2CE",
+    "#D0FAE6": "#DFDFDB",
+    "#8CB2A1": "#A2A29E",
+    "#A9D5C1": "#BFBFBB",
+    "#D6F6E7": "#DEDEDA",
+    "#E8FAF1": "#E4E4E0",
+    "#4A5450": "#585854",
+    "#5A6661": "#676763",
+    "#A9AEAC": "#A6A6A2",
+    "#D3D6D5": "#C8C8C4",
+    "#00190F": "#22221E",
+    "#002015": "#272723",
+    "#959896": "#93938F",
+    "#CBCDCC": "#C1C1BD",
+    "#000000": "#12120E",
+    "#FFFFFF": "#ECECE8"
+   },
+   "mono": true
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-16",
+  "style": "a",
+  "palette": [
+    "#4CF1B7",
+    "#C0F2DB",
+    "#67756F",
+    "#002619",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Rose",
+    "hex": "#F33496",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Mind Over Mould",
+      "angle": "very high looking down, overhead view of a lab bench",
+      "headlineZone": "top",
+      "highlightElement": "a single small oat flake at the maze exit",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, risograph print feel with light paper grain. Very high angle looking straight down on a lab bench. The top 30% of the picture is plain flat deep green #002619 ground with no detail and no line work. Below it, a large round glass petri dish filled with pale mint #C0F2DB agar holds a small cut-out maze with thin walls in grey-green #67756F. A branching, vein-like slime mould in bright mint #4CF1B7 spreads through the maze corridors, drawn with thin line and flat colour, finding its way to the exit. Around the dish on a dark #002619 bench: a pair of tweezers, a pencil, a notebook with no readable writing, a small stack of other dishes, all with thin hatching texture and hard graphic shadows. A scientist's hand is not shown. The oat flake at the maze exit is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "One Cell Finds The Way",
+      "angle": "one-point interior perspective down a corridor of a maze, low eye level",
+      "headlineZone": "column-left",
+      "highlightElement": "a small glowing doorway at the far end of the corridor",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, even fine black contour lines with small breaks, one cel-shadow tone per surface, stepped glow bands, risograph feel with paper grain. The left 45% of the picture, top to bottom, is plain flat deep green #002619 ground with no detail. The subject fills the right side and bleeds off the right edge: a strong one-point perspective view down a tall stone-like maze corridor, walls in grey-green #67756F and pale mint #C0F2DB with brick courses drawn in thin line and hard-edged shadow shapes, floor tiles in thin hatching. A single yellow-free bright mint #4CF1B7 slime mould flows along the floor as a branching, glossy-free flat blob with fine veins, taking the correct turn at a junction toward the far end. At the vanishing point a small doorway is the only rose element: the doorway is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No people, no text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Blob That Maps",
+      "angle": "lone object in a big dark field, slightly fish-eye map table view from above at an angle",
+      "headlineZone": "bottom",
+      "highlightElement": "one small station dot at the centre of the network",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, thin-line hatching, risograph print feel, paper grain. The bottom 30% of the picture is plain flat deep green #002619 ground with no detail. The subject fills the top: a large round table-sized map seen from a high angle with slight fish-eye bending at the edges, in pale mint #C0F2DB with grey-green #67756F coastline-like shapes drawn in thin line. A bright mint #4CF1B7 slime mould blob sits at the centre and sends out thin branching veins that link small oat-flake dots across the map, echoing a railway network, with a few real railway-like lines in black ink beside them, sleepers drawn as short hatches. Hard graphic shadows of the table rim fall across the edge. One small station dot at the centre of the network is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No people, no text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Mind Over Mould",
+      "angle": "low angle looking up at a figure in a lab, seen in profile from a distance",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small beanie on the researcher",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone per surface, hard-edged light shapes, risograph feel with paper grain. The left 30% and right 30% strips are plain flat deep green #002619 ground the whole height, no detail. The subject stands in a central column 40% wide, top to bottom, seen from a very low angle looking up: a tall lab shelf unit with stacked petri dishes in grey-green #67756F and mint #C0F2DB, each holding a bright mint #4CF1B7 slime mould in branching veins, and in front, small in the frame, an older researcher with deep grey-green skin #67756F seen in profile, absorbed in studying a dish held in both hands, five fingers correctly drawn with natural knuckles and full-length thumbs. Face drawn with few lines: dot eye, single nose line, short mouth line, round wire glasses, a heavy brow, grey stubble. Outfit: oversized dark utility jacket in #002619 with sleeves scrunched up, open over a pale gathered mint poplin shirt-dress above the knee, sleek flat shoes on bare legs in the same skin colour, drawstring pouch at the hip. The beanie on her head is solid rose (#F33496), the only rose thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "elderly person in pink beanie, dark jacket and pale dress, holding a petri dish, hand 2: The two long fingers pointing left join into a wedge or fork, with a hard V-shaped gap between them. They look fused at the base and unnaturally long.; The ring and little fingers are not drawn clearly. Only a small ambiguous bump sits under the middle finger, so the finger count can't be confirmed.; The thumb is a detached tip that appears from behind the dish rim, far from the other fingers. It joins the hand awkwardly near the knuckle area, which makes the hand anatomy read as wrong.; The back of the hand is flat and wedge-shaped, with scratchy vein lines, so the hand structure is hard to read.; The three curled fingers at the lower left belong to the person's other hand, which is holding the dish. I did not count them.",
+          "elderly person in pink beanie, dark jacket and pale dress, holding a petri dish, feet: Both shoes are drawn in the same orientation, both with toes pointing left, so they are not mirror images of each other.; The shoe on the person's left leg (picture right) has its inside facing away from the other leg, with the fuller outer curve toward the other foot.; swap: draw the left shoe on the left leg (mirror the picture-right shoe so its inside faces the other leg)."
+        ],
+        "people": [
+          {
+            "who": "elderly person in pink beanie, dark jacket and pale dress, holding a petri dish",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.34,
+                0.445,
+                0.45,
+                0.515
+              ],
+              [
+                0.39,
+                0.435,
+                0.53,
+                0.51
+              ]
+            ],
+            "feetBox": [
+              0.51,
+              0.71,
+              0.76,
+              0.98
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "elderly person in pink beanie, dark jacket and pale dress, holding a petri dish",
+            "part": "hand 1",
+            "arm": "In the full picture the boxed hand belongs to the elderly person in the pink beanie. Its forearm runs back to the right, past the dress, to the far shoulder, which is on the viewer's left side of the body. That makes it their RIGHT arm. The big jacket sleeve with the rolled cuff is the other arm, and it ends in the upper hand with two long fingers over the dish. The boxed hand is a RIGHT hand. It holds the dish from underneath with the palm side toward us, and the thumb is on the viewer's LEFT.",
+            "fingers": [
+              "thumb (far left, pointing up along the rim of the dish, away from the body)",
+              "index (curled up, with a nail)",
+              "middle (curled up, with a nail)",
+              "ring (curled up, smaller, with a nail)",
+              "little (hidden behind the other fingers and the dish)"
+            ],
+            "pass": true,
+            "problems": [
+              "The thumb is a bit flat and stylised, with no nail. It is still clearly a single thumb on the correct side.",
+              "The two long pointing fingers at the right edge belong to the person's other hand, so I ignored them.",
+              "No extra, fused or forked fingers, and the wrist joins the forearm cleanly."
+            ]
+          },
+          {
+            "who": "elderly person in pink beanie, dark jacket and pale dress, holding a petri dish",
+            "part": "hand 2",
+            "arm": "In the whole picture, the boxed hand's arm comes from the sleeve cuff at the viewer's right of the hand. It runs back to the shoulder on the viewer's right of the elderly person in the pink beanie. The person faces us, so this is their LEFT arm. We see the back of the hand, fingers pointing left and the thumb on top. For a left hand seen from the back with the fingers turned to the left, that thumb position is plausible.",
+            "fingers": [
+              "thumb (pointing up behind the dish rim, tip at top centre)",
+              "index (long, pointing left)",
+              "middle (long, pointing left, lower)",
+              "ring (only a tiny bump under the middle finger, unclear)",
+              "little (not visible, not clearly drawn)"
+            ],
+            "pass": false,
+            "problems": [
+              "The two long fingers pointing left join into a wedge or fork, with a hard V-shaped gap between them. They look fused at the base and unnaturally long.",
+              "The ring and little fingers are not drawn clearly. Only a small ambiguous bump sits under the middle finger, so the finger count can't be confirmed.",
+              "The thumb is a detached tip that appears from behind the dish rim, far from the other fingers. It joins the hand awkwardly near the knuckle area, which makes the hand anatomy read as wrong.",
+              "The back of the hand is flat and wedge-shaped, with scratchy vein lines, so the hand structure is hard to read.",
+              "The three curled fingers at the lower left belong to the person's other hand, which is holding the dish. I did not count them."
+            ]
+          },
+          {
+            "who": "elderly person in pink beanie, dark jacket and pale dress, holding a petri dish",
+            "part": "feet",
+            "legs": "Person's right leg is on the picture left, inner side faces picture right. Person's left leg is on the picture right, inner side faces picture left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "picture right (toe points left, heel right, ankle opening on the right)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "picture right (toe points left, same orientation as the other shoe, fuller curve toward the other foot)",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both shoes are drawn in the same orientation, both with toes pointing left, so they are not mirror images of each other.",
+              "The shoe on the person's left leg (picture right) has its inside facing away from the other leg, with the fuller outer curve toward the other foot.",
+              "swap: draw the left shoe on the left leg (mirror the picture-right shoe so its inside faces the other leg)."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

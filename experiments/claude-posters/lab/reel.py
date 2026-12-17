@@ -514,6 +514,23 @@ def pencil_step(n, state):
     return rgb(n)
 pencil_step.count = 0
 # 5. the small type in text boxes, the squares repeated along
+# Ben, 17 Dec 2026 (STYLE Round 91): the type sits at the TOP of its text box (first cap on the box's top edge), at the
+# BOTTOM (last baseline on the bottom edge) or exactly in the middle, never two thirds of the way down. The aligned edge
+# is the grid line the type sits on; the other edge runs to the next grid line. Posters put small type on grid lines;
+# if one doesn't, the box still hugs the type's top so it never floats, and the reel says so.
+GYF = sorted(set(GY) | {16 + i * 93.5 for i in range(17)})   # the doubled grid's rows too (Round 48)
+def text_frame(part, ys, y0, y1, name, tol=3.5):
+    top = ys[0] / K
+    rows = part.sum(1); mx = rows.max(); base = next((y for y in ys[::-1] if rows[y] > 0.25 * mx), ys[-1]) / K
+    near = lambda v: min(GYF, key=lambda g: abs(g - v))
+    below = lambda v: min([g for g in GYF if g >= v + 4] or [DH])
+    above = lambda v: max([g for g in GYF if g <= v - 4] or [0.0])
+    if abs(near(top) - top) <= tol: return near(top), below(ys[-1] / K)            # top-aligned on its line
+    if abs(near(base) - base) <= tol: return above(top), near(base)                 # bottom-aligned on its line
+    a, b = above(top), below(ys[-1] / K)
+    if abs((a + b) / 2 - (top + base) / 2) <= tol: return a, b                      # truly centred
+    print(f'warning: {name}: small type off the grid (cap {top:.1f}, baseline {base:.1f}); box hugs its top', file=sys.stderr)
+    return top, below(ys[-1] / K)
 def textbox(name, state):
     # one text box per separate block (a subline and a label side by side are two boxes, set one after the other)
     d = np.abs(state.astype(np.int16) - rgb(name).astype(np.int16)).sum(2) > 24
@@ -524,6 +541,7 @@ def textbox(name, state):
     for gx0, gx1 in groups:
         part = np.zeros_like(d); part[:, gx0:gx1 + 1] = d[:, gx0:gx1 + 1]; ys = np.nonzero(part.any(1))[0]
         x0, y0, x1, y1 = gridbox(gx0 / K, ys[0] / K, (gx1 + 1) / K, (ys[-1] + 1) / K)
+        y0, y1 = text_frame(part, ys, y0, y1, name)
         cam = CAM_OVR[0] or ((x0 + x1) / 2, (y0 + y1) / 2, max(0.9, min(1.9, SW * 0.6 / (x1 - x0))))
         move((x0, y0), cam, state, shape='ibeam')
         seg(0.3, lambda t, state=state, x0=x0, y0=y0, x1=x1, y1=y1: dict(poster=state, cursor=path((x0, y0), (x1, y1), t, 0.02), shape='cross', over=[('box', x0, y0, *path((x0, y0), (x1, y1), t, 0.02), False)]), cam)

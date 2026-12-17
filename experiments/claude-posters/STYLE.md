@@ -29,6 +29,19 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 91 (17 Dec 2026): small type sits at the top, bottom or middle of its text box, on a grid line
+- **Never float type inside a text box** (Ben, 17 Dec, on the 076 Fly Me to Mexico reel: the box was drawn to the grid
+  and the subline sat two thirds of the way down it). Like a real text frame, the type aligns to the very top of its
+  box (first cap height on the top edge), the very bottom (last baseline on the bottom edge), or exactly the middle.
+  The aligned edge is a grid line: so every subline, label and furniture block puts its first cap height or its last
+  baseline ON a grid line (brief grid, doubled grid, or the 32 grid on 32-grid days), never an arbitrary y such as the
+  top of a headline word that happens to be nearby (Round 7 made this the rule; now it is checked).
+- **How:** `reel.py` (`text_frame()`) draws each text box from the line the type is aligned to (top or bottom) to the
+  next grid line on the other side, or centred when the block is truly centred between two lines. A block that is on
+  no line gets a box hugging its top and a warning in the render log: fix the poster, then remake the reel. In
+  templates, place small type with `block(g, lines, x, gy(r), ...)` (cap on row line r) or `anchor: 'bottom'` on a row
+  line, with r a whole or half row (or a 32-grid row on those days).
+
 ### Round 90 (17 Dec 2026): every scanned sheet is folded
 - **Every scanned poster gets the folded-paper creases** (Ben, 17 Dec, after 076: "add the folded paper effect to all
   of these scanned ones going forwards, it's the same effect we had on ydays poster mind over mould"). The sheet reads

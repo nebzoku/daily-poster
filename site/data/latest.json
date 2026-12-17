@@ -301,7 +301,12 @@
         "creator": "firaira",
         "creatorUrl": "https://sketchfab.com/firaira"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-17/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "paper plane",
@@ -319,6 +324,11 @@
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-17/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -334,7 +344,12 @@
         "creator": "Joseph Casetta",
         "creatorUrl": "https://sketchfab.com/jcasetta"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-17/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

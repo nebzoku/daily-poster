@@ -10,7 +10,7 @@ Ben picks the ones to post; they go into the archive credited **Daily Poster** (
 - `lab/`: the toolkit.
   - `lib.js`: type setting (`setOptical`, `sameOptical8`, `pinBlocks`, `pinInterlock`, `breaks`, `balance`, `block`),
     grid (`cell`, `COL`, `ROW`, `M`), masks and treatments (`lumMask`, `lineMask`, `levels`, `tone`, `pixelate`,
-    `stretch`, `ascii`, `pixelCircle`, `xorShapes`, `circleMask`, `rectMask`), ink and paper (`press`, `IM.print`, `printAll` (the whole sheet printed like the headline), `spreadWords`,
+    `stretch`, `ascii`, `pixelCircle`, `xorShapes`, `circleMask`, `rectMask`), ink and paper (`press`, `IM.print`, `scan` (the scanner pass, which folds the sheet with `crease`, STYLE Round 90), `printAll` (the whole sheet printed like the headline), `spreadWords`,
     `IM.paper`, `grain`, `printHead` print styles incl. foils, varnish, emboss; `stock` paper stocks), and the little things (`asterisk`, `pixels`, `label`).
   - `inkm.js`: the Ink Machine's own print code (site/ink-machine), unchanged, wrapped as `IM`.
   - `index.html` + `render.mjs`: renders a poster script to `out/<name>.png` at 2160 × 3056.

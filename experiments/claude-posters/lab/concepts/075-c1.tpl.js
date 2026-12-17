@@ -89,23 +89,9 @@ window.POSTER = async () => {
   pr(g, 1);
   snap('printed', out);
   stock(g, C.stock, 7515);
-  crease(g, C.creases);
-  scan(g, 7516, { amount: 0.8 });
+  scan(g, 7516, { amount: 0.8, creases: C.creases });
   snap('final', out);
   window.__info = { size: HS.size, R, cells };
   return out;
 };
-
-// Fold lines in a sheet that was folded and opened again: along each line a soft ridge, lighter on one side and darker
-// on the other, laid on as luminance (soft-light) so the palette holds. creases: [[x0, y0, x1, y1], ...].
-function crease(g, creases) {
-  for (const [i, [x0, y0, x1, y1]] of creases.entries()) {
-    const c = canvas(), cg = c.g, len = Math.hypot(x1 - x0, y1 - y0), a = Math.atan2(y1 - y0, x1 - x0);
-    cg.translate(x0, y0); cg.rotate(a);
-    const gr = cg.createLinearGradient(0, -14, 0, 14);
-    gr.addColorStop(0, 'rgba(128,128,128,0)'); gr.addColorStop(0.45, 'rgba(238,238,238,0.9)'); gr.addColorStop(0.5, 'rgba(70,70,70,0.9)');
-    gr.addColorStop(0.62, 'rgba(110,110,110,0.5)'); gr.addColorStop(1, 'rgba(128,128,128,0)');
-    cg.fillStyle = gr; cg.fillRect(-10, -14, len + 20, 28);
-    draw(g, c, 'soft-light', 0.55 + 0.1 * i);
-  }
-}
+// crease() moved into lib.js (STYLE Round 90); scan() now folds every scanned sheet.

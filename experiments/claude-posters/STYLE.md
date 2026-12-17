@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 90 (17 Dec 2026): every scanned sheet is folded
+- **Every scanned poster gets the folded-paper creases** (Ben, 17 Dec, after 076: "add the folded paper effect to all
+  of these scanned ones going forwards, it's the same effect we had on ydays poster mind over mould"). The sheet reads
+  as folded in four and opened again before it was scanned: a vertical fold on the centre line and a horizontal fold
+  across the middle, each a soft ridge (light on one side, dark on the other) laid on as luminance so the palette holds.
+- **How:** automatic. `crease()` moved from `concepts/075-c1.tpl.js` into `lib.js`, and `scan()` now folds the sheet
+  first (`FOLDS`, the 075 lines). Any template that calls `scan()` (type, combined, mix and anything scanned) gets it
+  with no change. Pass `scan(g, seed, { creases: [[x0, y0, x1, y1], ...] })` for other folds, or `creases: false` only
+  where a fold would cut something that must stay clean, and say why in the concept note.
+
 ### Round 89 (16 Dec 2026): in the making-of reel, stepped shapes are built cell by cell
 - **A pixelated or stepped shape never appears in one drag** (Ben, 16 Dec, on the 075 Mind Over Mould reel: "you just
   draw a shape and it appears, which looks fake"). Build it the way a designer would: drag out ONE grid cell, pull its

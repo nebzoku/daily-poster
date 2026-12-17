@@ -1057,7 +1057,24 @@ async function spinFrames(obj) {
 // scan(g, seedN): run after stock(). Makes the poster look like a print that has been laid on a flatbed scanner:
 // light falling off unevenly across the glass, one edge a touch darker where the sheet lifts, faint scanner banding
 // along the travel, a little dust and the odd hair. Luminance only, so the palette holds.
-function scan(g, seedN = 1, { amount = 1 } = {}) {
+// Fold lines in a sheet that was folded in four and opened again (Ben, 17 Dec 2026, STYLE Round 90: every scanned
+// sheet gets them, from 075 Mind Over Mould): along each line a soft ridge, lighter on one side and darker on the
+// other, laid on as luminance (soft-light) so the palette holds. creases: [[x0, y0, x1, y1], ...].
+const FOLDS = [[540, -20, 540, 1548], [-20, 764, 1100, 764]];
+function crease(g, creases = FOLDS) {
+  for (const [i, [x0, y0, x1, y1]] of creases.entries()) {
+    const c = canvas(), cg = c.g, len = Math.hypot(x1 - x0, y1 - y0), a = Math.atan2(y1 - y0, x1 - x0);
+    cg.translate(x0, y0); cg.rotate(a);
+    const gr = cg.createLinearGradient(0, -14, 0, 14);
+    gr.addColorStop(0, 'rgba(128,128,128,0)'); gr.addColorStop(0.45, 'rgba(238,238,238,0.9)'); gr.addColorStop(0.5, 'rgba(70,70,70,0.9)');
+    gr.addColorStop(0.62, 'rgba(110,110,110,0.5)'); gr.addColorStop(1, 'rgba(128,128,128,0)');
+    cg.fillStyle = gr; cg.fillRect(-10, -14, len + 20, 28);
+    draw(g, c, 'soft-light', 0.55 + 0.1 * i);
+  }
+}
+// scan(): the scanner pass. It folds the sheet first (creases: the fold lines, FOLDS by default; false for none).
+function scan(g, seedN = 1, { amount = 1, creases = FOLDS } = {}) {
+  if (creases) crease(g, creases);
   seed(seedN * 977 + 3);
   const n = noise(420), m = noise(90), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data, w = c.width, h = c.height;
   const lift = rand() < 0.5 ? 0 : 1, band = new Float32Array(h); let v = 0;

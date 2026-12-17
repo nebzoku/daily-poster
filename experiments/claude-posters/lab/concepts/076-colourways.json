@@ -1,0 +1,567 @@
+{
+ "c1": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "gap": 17,
+   "flyScale": 3.8,
+   "flyAspect": 1.82,
+   "flyCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "flyThr": 0.45,
+   "flyDy": 0,
+   "notch": [
+    0.27,
+    0.73,
+    0.5
+   ],
+   "tapeCol": 4,
+   "handCrop": [
+    0.125,
+    0.487,
+    0.2,
+    0.036
+   ],
+   "handAt": {
+    "x": 40,
+    "w": 480,
+    "h": 112,
+    "dy": 0
+   },
+   "handThr": 0.36,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "hand": "#032707",
+   "paper": "#F1F4EC",
+   "ink": "#35B645",
+   "tape": "#B4D3B4",
+   "card": "#4BF761"
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "gap": 17,
+   "flyScale": 3.8,
+   "flyAspect": 1.82,
+   "flyCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "flyThr": 0.45,
+   "flyDy": 0,
+   "notch": [
+    0.27,
+    0.73,
+    0.5
+   ],
+   "tapeCol": 4,
+   "handCrop": [
+    0.125,
+    0.487,
+    0.2,
+    0.036
+   ],
+   "handAt": {
+    "x": 40,
+    "w": 480,
+    "h": 112,
+    "dy": 0
+   },
+   "handThr": 0.36,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "hand": "#032707",
+   "paper": "#CDF0CD",
+   "ink": "#5D665C",
+   "tape": "#EDF9ED"
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "gap": 17,
+   "flyScale": 3.8,
+   "flyAspect": 1.82,
+   "flyCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "flyThr": 0.45,
+   "flyDy": 0,
+   "notch": [
+    0.27,
+    0.73,
+    0.5
+   ],
+   "tapeCol": 4,
+   "handCrop": [
+    0.125,
+    0.487,
+    0.2,
+    0.036
+   ],
+   "handAt": {
+    "x": 40,
+    "w": 480,
+    "h": 112,
+    "dy": 0
+   },
+   "handThr": 0.36,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "hand": "#032707",
+   "paper": "#EDF9ED",
+   "ink": "#022105",
+   "tape": "#96B096"
+  },
+  "d": {
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "gap": 17,
+   "flyScale": 3.8,
+   "flyAspect": 1.82,
+   "flyCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "flyThr": 0.45,
+   "flyDy": 0,
+   "notch": [
+    0.27,
+    0.73,
+    0.5
+   ],
+   "tapeCol": 4,
+   "handCrop": [
+    0.125,
+    0.487,
+    0.2,
+    0.036
+   ],
+   "handAt": {
+    "x": 40,
+    "w": 480,
+    "h": 112,
+    "dy": 0
+   },
+   "handThr": 0.36,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "hand": "#1C1C18",
+   "paper": "#EEECE6",
+   "ink": "#1C1C18",
+   "tape": "#BFBFBB",
+   "card": "#BDBDB9",
+   "mono": true
+  },
+  "e": {
+   "finish": "letterpress",
+   "stock": "board",
+   "gap": 17,
+   "flyScale": 3.8,
+   "flyAspect": 1.82,
+   "flyCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "flyThr": 0.45,
+   "flyDy": 0,
+   "notch": [
+    0.27,
+    0.73,
+    0.5
+   ],
+   "tapeCol": 4,
+   "handCrop": [
+    0.125,
+    0.487,
+    0.2,
+    0.036
+   ],
+   "handAt": {
+    "x": 40,
+    "w": 480,
+    "h": 112,
+    "dy": 0
+   },
+   "handThr": 0.36,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "hand": "#000000",
+   "paper": "#4BF761",
+   "ink": "#000000",
+   "tape": "#BFBFBB"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "screen",
+   "stock": "smooth",
+   "gap": 12,
+   "lead": 6,
+   "headRow": 16,
+   "clear": 40,
+   "stampD": 144,
+   "minD": 0.8,
+   "aspect": 1.82,
+   "stampCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "stampThr": 0.45,
+   "notch": [
+    0.36,
+    0.64,
+    0.34
+   ],
+   "spread": 0.4,
+   "dens": 0.9,
+   "tilt": 0.8,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "paper": "#EDF9ED",
+   "ink": "#032707"
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "smooth",
+   "gap": 12,
+   "lead": 6,
+   "headRow": 16,
+   "clear": 40,
+   "stampD": 144,
+   "minD": 0.8,
+   "aspect": 1.82,
+   "stampCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "stampThr": 0.45,
+   "notch": [
+    0.36,
+    0.64,
+    0.34
+   ],
+   "spread": 0.4,
+   "dens": 0.9,
+   "tilt": 0.8,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "paper": "#F4F3EE",
+   "ink": "#35B645"
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "smooth",
+   "gap": 12,
+   "lead": 6,
+   "headRow": 16,
+   "clear": 40,
+   "stampD": 144,
+   "minD": 0.8,
+   "aspect": 1.82,
+   "stampCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "stampThr": 0.45,
+   "notch": [
+    0.36,
+    0.64,
+    0.34
+   ],
+   "spread": 0.4,
+   "dens": 0.9,
+   "tilt": 0.8,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "paper": "#D4D6D4",
+   "ink": "#4D544C"
+  },
+  "d": {
+   "finish": "screen",
+   "stock": "smooth",
+   "gap": 12,
+   "lead": 6,
+   "headRow": 16,
+   "clear": 40,
+   "stampD": 144,
+   "minD": 0.8,
+   "aspect": 1.82,
+   "stampCrop": [
+    0.14,
+    0.245,
+    0.71,
+    0.52
+   ],
+   "stampThr": 0.45,
+   "notch": [
+    0.36,
+    0.64,
+    0.34
+   ],
+   "spread": 0.4,
+   "dens": 0.9,
+   "tilt": 0.8,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "subline": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "hl": "#2987F1",
+   "paper": "#EEECE6",
+   "ink": "#2B2B27",
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "riso",
+   "stock": "rough",
+   "gap": 10,
+   "lines": [
+    "\u2018THEY GIVE",
+    "US JOY\u2019"
+   ],
+   "quoteW": 0.2,
+   "imgCol": 1,
+   "aspect": 1.72,
+   "crop": [
+    0.21,
+    0.29,
+    0.58,
+    0.45
+   ],
+   "imgDy": 0,
+   "silThr": 0.42,
+   "inset": 3,
+   "delta": 0.022,
+   "radius": 7,
+   "shade": 0.72,
+   "subRow": 1.25,
+   "furnRow": 6.75,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "sub1": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "sub3": "Local people welcome the arrival each year, saying the butterflies give them joy.",
+   "hl": "#2987F1",
+   "cols": [
+    "#4BF761",
+    "#CDF0CD",
+    "#6B756A",
+    "#032707",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "paper": "#4BF761",
+   "ink": "#032707"
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "rough",
+   "gap": 10,
+   "lines": [
+    "\u2018THEY GIVE",
+    "US JOY\u2019"
+   ],
+   "quoteW": 0.2,
+   "imgCol": 1,
+   "aspect": 1.72,
+   "crop": [
+    0.21,
+    0.29,
+    0.58,
+    0.45
+   ],
+   "imgDy": 0,
+   "silThr": 0.42,
+   "inset": 3,
+   "delta": 0.022,
+   "radius": 7,
+   "shade": 0.72,
+   "subRow": 1.25,
+   "furnRow": 6.75,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "sub1": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "sub3": "Local people welcome the arrival each year, saying the butterflies give them joy.",
+   "hl": "#2987F1",
+   "cols": [
+    "#4BF761",
+    "#CDF0CD",
+    "#6B756A",
+    "#032707",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "paper": "#CDF0CD",
+   "ink": "#4D544C"
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "rough",
+   "gap": 10,
+   "lines": [
+    "\u2018THEY GIVE",
+    "US JOY\u2019"
+   ],
+   "quoteW": 0.2,
+   "imgCol": 1,
+   "aspect": 1.72,
+   "crop": [
+    0.21,
+    0.29,
+    0.58,
+    0.45
+   ],
+   "imgDy": 0,
+   "silThr": 0.42,
+   "inset": 3,
+   "delta": 0.022,
+   "radius": 7,
+   "shade": 0.72,
+   "subRow": 1.25,
+   "furnRow": 6.75,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "sub1": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "sub3": "Local people welcome the arrival each year, saying the butterflies give them joy.",
+   "hl": "#2987F1",
+   "cols": [
+    "#4BF761",
+    "#CDF0CD",
+    "#6B756A",
+    "#032707",
+    "#FFFFFF",
+    "#000000"
+   ],
+   "paper": "#032707",
+   "ink": "#4BF761"
+  },
+  "d": {
+   "finish": "riso",
+   "stock": "rough",
+   "gap": 10,
+   "lines": [
+    "\u2018THEY GIVE",
+    "US JOY\u2019"
+   ],
+   "quoteW": 0.2,
+   "imgCol": 1,
+   "aspect": 1.72,
+   "crop": [
+    0.21,
+    0.29,
+    0.58,
+    0.45
+   ],
+   "imgDy": 0,
+   "silThr": 0.42,
+   "inset": 3,
+   "delta": 0.022,
+   "radius": 7,
+   "shade": 0.72,
+   "subRow": 1.25,
+   "furnRow": 6.75,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 076)",
+    "(Thursday 17 December)",
+    "(BBC News)"
+   ],
+   "sub1": "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+   "sub3": "Local people welcome the arrival each year, saying the butterflies give them joy.",
+   "hl": "#2987F1",
+   "cols": [
+    "#BDBDB9",
+    "#D7D7D3",
+    "#747470",
+    "#2B2B27",
+    "#ECECE8",
+    "#12120E"
+   ],
+   "paper": "#EEECE6",
+   "ink": "#2B2B27",
+   "mono": true
+  }
+ }
+}

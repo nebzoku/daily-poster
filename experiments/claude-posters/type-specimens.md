@@ -40,6 +40,9 @@ Page: https://pangrampangram.com/products/neue-montreal (microsite neuemontreal.
 - Specimens mark Ultrabold, Medium Italic, Ultralight Italic, Regular; a narrow serif, light weights "elegant, refined". Mixed/sentence case.
 - Pairs well with: Editorial Old, Editorial Sans, Neue Montreal, Watch.
 - Ultralight Italic holds up big over a photograph (test 072 tree).
+- Used 076 c1 (Fly / me / to / Mexico): Regular, sentence case, the stretched one word per line at 376 px, Mexico edge
+  to edge. Its narrow, high-contrast Regular holds tight tracking (gap 17 to reach the margins) under letterpress on
+  uncoated; the round i dot is easy to find and swap for an object.
 
 ## Neue Machina (Pangram Pangram), 14 Dec 2026
 - Plain and Inktrap cuts; specimens mark Black, Semibold Italic, Thin, Regular. Samples sentence case. No Text cut.
@@ -69,6 +72,9 @@ Page: https://off-type.com/products/jubilee (designers Valerio Monopoli, Piero B
 Page: https://off-type.com/products/pergamon
 - Smooth and Rough, Extralight to Black, "parchment nib contrast".
 - Pairs well with: Brut, Jubilee, Miniature, Rhapsody.
+- Used 076 c2 (Millions arrive / on paper wings), 17 Dec 2026: Rough Semibold, sentence case, two centred lines at
+  136 px. The Rough cut's soft inky edges and nib-cut forms (the r with its hooked arm, a calligraphic a) sit well with
+  stamped marks; it reads more hand-lettered than bookish, so keep it to a short, warm headline.
 
 ## Right Didone (Pangram Pangram), 15 Dec 2026
 Page: https://pangrampangram.com/products/right-didone (in use: Print Awards 2024, Trop Taste; the in-use pages

@@ -17,7 +17,8 @@
 // Headline arrangement: centred top and bottom with the picture between (after Round 19's Vinho Verde move).
 // Type: Hanken Grotesk ExtraBold, ALL CAPS: the brief's text face swapped to the headline (the sans in caps of the
 //   morning), the brief's display face Cormorant Garamond kept out (two serifs already). Small type Hanken Grotesk.
-// Highlight: the two quotation marks.
+// Highlight: the two quotation marks. (Ben, 17 Dec, on 3C: the quotation marks removed, so THEY GIVE runs the full
+//   width on the top margin; C.quotes false.)
 // Finish and paper: riso on rough: a one-drum risograph on a toothy coloured sheet, like a community notice.
 // Colour: the one colour-ground concept (Round 83): the day's vivid as the sheet, the dark as the ink.
 // Mood check: warm and plain-spoken; the quote carries the joy, the small butterfly keeps it gentle.
@@ -37,7 +38,7 @@ window.POSTER = async () => {
   console.log('head', HS.size, JSON.stringify(R.map((r) => [r.x, r.y, r.w, r.h].map(Math.round))), JSON.stringify(HS.ink));
   // the quotation marks: the pieces of ink left of THEY's T and right of JOY's Y (each line's first / last component)
   const marks = canvas();
-  for (const [i, side] of [[0, 'L'], [1, 'R']]) {
+  for (const [i, side] of (C.quotes === false ? [] : [[0, 'L'], [1, 'R']])) {
     const r = R[i], qw = C.quoteW * HS.size, box = side === 'L' ? { x: r.x - 2, y: r.y - 2, w: qw, h: r.h * 0.5 } : { x: r.x + r.w - qw + 2, y: r.y - 2, w: qw, h: r.h * 0.5 };
     draw(marks.g, inter(head, rectMask(box)));
   }

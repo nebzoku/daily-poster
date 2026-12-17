@@ -477,8 +477,8 @@
    "stock": "rough",
    "gap": 10,
    "lines": [
-    "\u2018THEY GIVE",
-    "US JOY\u2019"
+    "THEY GIVE",
+    "US JOY"
    ],
    "quoteW": 0.2,
    "imgCol": 1,
@@ -515,7 +515,8 @@
     "#000000"
    ],
    "paper": "#032707",
-   "ink": "#4BF761"
+   "ink": "#4BF761",
+   "quotes": false
   },
   "d": {
    "finish": "riso",

@@ -2273,7 +2273,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-17T10:11:05.880Z",
+  "updated": "2026-12-17T11:13:11.157Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -7594,6 +7594,19 @@
         },
         "2026-12-17": {
           "likes": 4,
+          "comments": 0
+        }
+      }
+    },
+    "18140137960777308": {
+      "id": "18140137960777308",
+      "permalink": "https://www.instagram.com/p/DhDCbk-GGBQ/",
+      "posted": "2026-12-17T11:09:45+0000",
+      "title": "One Cell Finds the Way",
+      "issue": "075",
+      "history": {
+        "2026-12-17": {
+          "likes": 0,
           "comments": 0
         }
       }

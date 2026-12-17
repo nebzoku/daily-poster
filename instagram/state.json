@@ -793,6 +793,23 @@
       "slot": "2026-12-17 08:00",
       "at": "2026-12-17T08:09:52.721Z",
       "id": "18663654946021218,18200710705393095,18007219226809673,18150703339594017,18082506209734886,17936219919164508,17903848953611484,18044543570899898,18345360607302535"
+    },
+    "poster:showcase/075-one-cell-finds-the-way.jpg": {
+      "slot": "2026-12-17 10:30",
+      "at": "2026-12-17T11:09:54.968Z",
+      "id": "18140137960777308"
+    },
+    "poster:showcase/075-mind-over-mould.jpg": {
+      "slot": "2026-12-17 10:30",
+      "at": "2026-12-17T11:09:54.968Z",
+      "id": "18140137960777308",
+      "in": "poster:showcase/075-one-cell-finds-the-way.jpg"
+    },
+    "poster:showcase/075-the-blob-that-maps.jpg": {
+      "slot": "2026-12-17 10:30",
+      "at": "2026-12-17T11:09:54.968Z",
+      "id": "18140137960777308",
+      "in": "poster:showcase/075-one-cell-finds-the-way.jpg"
     }
   },
   "slots": {
@@ -823,7 +840,8 @@
     "2026-12-15 10:30": "poster:showcase/073-a-house-learns-to-fly.jpg",
     "2026-12-16 08:00": "stories:2026-12-16",
     "2026-12-16 10:30": "poster:showcase/074-wings-over-the-water.jpg",
-    "2026-12-17 08:00": "stories:2026-12-17"
+    "2026-12-17 08:00": "stories:2026-12-17",
+    "2026-12-17 10:30": "poster:showcase/075-one-cell-finds-the-way.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

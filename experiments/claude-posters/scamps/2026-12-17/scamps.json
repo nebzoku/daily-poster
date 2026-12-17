@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-17",
+  "style": "a",
+  "palette": [
+    "#4BF761",
+    "#CDF0CD",
+    "#6B756A",
+    "#032707",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Fly Me to Mexico",
+      "angle": "very high looking down, bird's-eye over a mountain forest",
+      "headlineZone": "top",
+      "highlightElement": "a single butterfly at the centre of the swarm, its wings solid blue",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines, one cel-shadow tone per surface, risograph print feel with paper grain. Very high bird's-eye view looking down on a steep Mexican mountain valley of dark fir forest, drawn with thin hatched needle texture and ridge lines, hard-edged shadow shapes. A huge river of hundreds of small monarch butterflies streams diagonally down the valley from the top right, wings drawn as simple flat shapes in light green #4BF761 and pale #CDF0CD with black veins. Forest in deep shade #032707 and grey-green #6B756A, a winding pale #CDF0CD dirt road and tiny terraced fields. The top 30% of the image is plain flat pale #CDF0CD ground with no detail, no line, nothing crossing it. The subject fills the lower 70% and bleeds off the bottom. No people, no text, no logos. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF and their tints and shades. The single butterfly at the centre of the swarm is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Millions Arrive on Paper Wings",
+      "angle": "very low worm's-eye looking up through tree trunks",
+      "headlineZone": "column-left",
+      "highlightElement": "the small knitted beanie on the boy looking up",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration, clean ink line and flat colour, fine worn black contour, one cel-shadow tone, thin-line bark grooves, paper grain, risograph feel. Very low worm's-eye angle looking up at tall oyamel fir trunks converging toward the sky, branches thickly hung with clusters of monarch butterflies in light green #4BF761 and white. The left 45% of the picture, top to bottom, is plain flat pale #CDF0CD ground with no detail and nothing crossing it. The subject fills the right 55%: at the bottom right, seen from behind and in small profile, an elderly Mexican woman with skin #6B756A, grey braid, wearing a cropped boxy twill chore jacket in grey-green open over a flared dark denim midi skirt, loosely tied dark scarf, moccasin lace-ups over slouchy ribbed socks, large suede slouchy tote; beside her a small boy with skin #CDF0CD pointing upward, five fingers, natural thumb, in oversized sweater and wide trousers. Faces drawn with few lines, dot eyes, no smiles. The boy's knitted beanie is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Palette: #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Older woman with grey braid, jacket, green skirt, feet: Both moccasins are drawn in the same side profile. Both point right, with the lacing and bow on the same side. They are identical copies, not mirror images, so they are not a left/right pair.; The shoe on the left leg is a copy of the right shoe, so its inside faces away from the other leg. Swap: draw the left shoe on the left leg.; Both shoes point sideways, but the body faces away from the viewer. The feet should point away or be angled slightly outward."
+        ],
+        "people": [
+          {
+            "who": "Older woman with grey braid, jacket, green skirt",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.7,
+                0.755,
+                0.76,
+                0.81
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.87,
+              0.74,
+              0.975
+            ]
+          },
+          {
+            "who": "Child in blue beanie pointing up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.745,
+                0.68,
+                0.79,
+                0.72
+              ],
+              [
+                0.765,
+                0.85,
+                0.81,
+                0.885
+              ]
+            ],
+            "feetBox": [
+              0.78,
+              0.86,
+              0.95,
+              0.975
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman with grey braid, jacket, green skirt",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older woman with the grey braid. She is seen from behind, facing away from us, so her right arm is on the viewer's right. The arm runs from her right shoulder, down the sleeve of the grey jacket and out of the cuff. It is her RIGHT arm, hanging relaxed at her side. We see the back of the hand, and the thumb side is turned to the front, away from us.",
+            "fingers": [
+              "index finger (leftmost, nearest her body, angled out slightly)",
+              "middle finger",
+              "ring finger",
+              "little finger (rightmost, outer edge)",
+              "thumb: not visible, hidden on the far side of the hanging hand"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman with grey braid, jacket, green skirt",
+            "part": "feet",
+            "legs": "The woman is seen from behind, so her LEFT leg is on the left of the picture and her RIGHT leg is on the right. The inner side of the left leg is its right side in the picture. The inner side of the right leg is its left side in the picture.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "left side of picture (the shoe is a right-foot shoe, so its inside is on the far side and faces away from the other leg)",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left side of picture, toward the other leg",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both moccasins are drawn in the same side profile. Both point right, with the lacing and bow on the same side. They are identical copies, not mirror images, so they are not a left/right pair.",
+              "The shoe on the left leg is a copy of the right shoe, so its inside faces away from the other leg. Swap: draw the left shoe on the left leg.",
+              "Both shoes point sideways, but the body faces away from the viewer. The feet should point away or be angled slightly outward."
+            ]
+          },
+          {
+            "who": "Child in blue beanie pointing up",
+            "part": "hand 1",
+            "arm": "The child in the blue beanie. The arm runs up and to the left from the child's shoulder, which is on the viewer's left side of the torso. The child is turned in profile to the viewer's left, so this is the child's LEFT arm. The hand is seen palm towards us, with the thumb on the viewer's right.",
+            "fingers": [
+              "index finger (extended straight up, on the right of the hand)",
+              "middle finger (curled into the palm, upper bump on the left)",
+              "ring finger (curled, middle bump)",
+              "little finger (curled, lower bump)",
+              "thumb (tucked behind or beside the palm on the viewer's right, not clearly drawn)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Child in blue beanie pointing up",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the child in the blue beanie. The arm runs up from the hand into a dark green sleeve cuff and on to the child's shoulder. The child faces viewer's left, so we see their left side. This is the child's LEFT arm, hanging down at their side. We see the back of the hand, with the thumb on the viewer's left, which is the front, away from the body.",
+            "fingers": [
+              "thumb (small, on the viewer's left, pointing forward and down)",
+              "index",
+              "middle",
+              "ring",
+              "little (the rightmost lobe, next to the trouser leg)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Child in blue beanie pointing up",
+            "part": "feet",
+            "legs": "The child is seen from behind in a three-quarter view. The picture-left leg is their LEFT leg and the picture-right leg is their RIGHT leg. The inner sides face each other across the gap between the legs: the right side of the left leg and the left side of the right leg.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right side of the picture, toward the other leg. The shoe is nearly side-on with the toe cap at the left and the heel at the right.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left side of the picture, toward the other leg. The heel is raised and the sole shows, with the fuller outer curve on the right and the narrower inner side at the left where the toe cap is.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Forest Turns Orange",
+      "angle": "one-point perspective down a forest path, slight fish-eye at edges",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "the blue trail marker flag on a wooden post at the path's vanishing point",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration, clean ink line and flat colour, fine slightly broken black contour, cel shading with one shadow tone, stepped-band glows, hatched grass blades, paper grain, risograph feel. One-point perspective down a mountain path into a forest, slight fish-eye curve at the edges; both sides lined with tall fir trunks covered in dense monarch butterflies rendered as light #4BF761 and #CDF0CD flecks, shafts of sunlight as stepped pale bands on the dark #032707 forest floor. Walking away from us along the path, small and seen from behind, a middle-aged man with skin #6B756A in a long dark oversized overcoat open over a pale knit, wide trousers, suede sneakers, flat cap, and a young woman with skin #CDF0CD in a cropped fuzzy half-zip fleece, very wide balloon-leg trousers, snug light beanie, both with five-fingered hands, faces not visible. The top 22% and bottom 22% of the picture are plain flat #032707 ground with no detail or line. The subject owns the middle band only. The wooden post trail marker flag at the path's end is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF. No text.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Person in white fluffy outfit and beanie (right, seen from behind), hand 2: The fingers are drawn as thin strips separated only by black lines. They look fused and bunched, like a fork or rake, and are hard to count as separate fingers.; The thumb is a short, blunt stub on the viewer's left, which is the body side. A right hand hanging at the side seen from behind should have its thumb pointing forward, not inward towards the torso, so the thumb placement is wrong.; The count is ambiguous: a stub plus about four narrow fingers, with the little finger merging into the palm edge. It is not clear that there are exactly five distinct digits.; The palm and back of the hand are muddled. Interior lines suggest a palm crease, but the hand is shown from behind.; The cuff-to-hand join is abrupt and the wrist is narrow."
+        ],
+        "people": [
+          {
+            "who": "Man in dark coat and flat cap (left, seen from behind)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.455,
+                0.67,
+                0.5,
+                0.72
+              ]
+            ],
+            "feetBox": [
+              0.3,
+              0.72,
+              0.48,
+              0.86
+            ]
+          },
+          {
+            "who": "Person in white fluffy outfit and beanie (right, seen from behind)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.525,
+                0.68,
+                0.57,
+                0.72
+              ],
+              [
+                0.685,
+                0.685,
+                0.715,
+                0.715
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.62,
+              0.71,
+              0.86
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in dark coat and flat cap (left, seen from behind)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the dark coat and flat cap, who is seen from behind. His arm runs down from his shoulder on the viewer's right, so it is his RIGHT arm. It hangs at his side. We see the back of the hand, with the fingers curled loosely downward. The thumb should be on the front/viewer's-left side, tucked against the thigh and hidden.",
+            "fingers": [
+              "index (curled, visible)",
+              "middle (curled, visible)",
+              "ring (curled, visible)",
+              "little (curled, visible)",
+              "thumb (hidden behind the hand, on the side next to the body)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in dark coat and flat cap (left, seen from behind)",
+            "part": "feet",
+            "legs": "Man seen from behind: his left leg is on the picture's left and his right leg is on the picture's right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person in white fluffy outfit and beanie (right, seen from behind)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the person in the white fluffy outfit and beanie, who is seen from behind. Their back is to us, so the arm on the viewer's left is their LEFT arm. I traced it from the cuff of the fluffy sleeve up to the left shoulder. The arm hangs down at their side. We see the back or outer side of the hand, and the thumb should be on the far side, facing forward and hidden from us.",
+            "fingers": [
+              "index finger (left of the hand, partly hidden)",
+              "middle finger",
+              "ring finger",
+              "little finger (outer edge, nearest the viewer's right)"
+            ],
+            "pass": true,
+            "problems": [
+              "The hand is simplified. The fingertips bunch together, and the thumb is hidden, which is plausible for a relaxed left hand seen from behind.",
+              "The wrist and cuff join cleanly. I found no extra fingers, no second thumb and no broken wrist."
+            ]
+          },
+          {
+            "who": "Person in white fluffy outfit and beanie (right, seen from behind)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the person in the white fluffy outfit and beanie, seen from behind. It hangs from the arm on the viewer's right, which is the person's RIGHT arm. We see the back of the hand or its outer side. A correct thumb would point forward, away from us. At most it would show as a sliver on the front edge.",
+            "fingers": [
+              "thumb (short stub on the viewer's left, the body side)",
+              "index (long narrow strip)",
+              "middle (long narrow strip)",
+              "ring (narrow strip squeezed against the neighbouring finger)",
+              "little (pointed tip at the lower right, merging with the edge of the palm)"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are drawn as thin strips separated only by black lines. They look fused and bunched, like a fork or rake, and are hard to count as separate fingers.",
+              "The thumb is a short, blunt stub on the viewer's left, which is the body side. A right hand hanging at the side seen from behind should have its thumb pointing forward, not inward towards the torso, so the thumb placement is wrong.",
+              "The count is ambiguous: a stub plus about four narrow fingers, with the little finger merging into the palm edge. It is not clear that there are exactly five distinct digits.",
+              "The palm and back of the hand are muddled. Interior lines suggest a palm crease, but the hand is shown from behind.",
+              "The cuff-to-hand join is abrupt and the wrist is narrow."
+            ]
+          },
+          {
+            "who": "Person in white fluffy outfit and beanie (right, seen from behind)",
+            "part": "feet",
+            "legs": "Person is seen from behind. Their left leg is on the picture's left and their right leg is on the picture's right. The inner side of the left leg faces picture-right, and the inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Millions Arrive on Paper Wings",
+      "angle": "lone object in a big sky, slightly low looking up",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "one monarch butterfly at the top of the column with solid blue wings",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration, clean ink line and flat colour, fine worn black contour, one cel-shadow tone, stepped-band sky gradient, paper grain, risograph feel. A tall central column 40% wide, top to bottom, holds the subject: a slender pale ribbon of migrating monarch butterflies rising in a spiral from a rocky Mexican hilltop with a single fir tree at the bottom, up into a big sky, wings as flat light green #4BF761 and white shapes with black veins and thin hatched detail on the rock. In the lower part a small figure seen in profile from behind, a woman with skin #6B756A in a long open light mac with cuffs turned back, wide dark trousers, chunky loafers, round glasses, raising one hand with five fingers to the sky. The left 30% and right 30% strips are plain flat pale #CDF0CD ground the whole height, with no detail, no line, no clouds. Sky inside the column uses stepped bands of #CDF0CD and #4BF761 tints. The one butterfly at the very top of the ribbon is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. Palette only #4BF761, #CDF0CD, #6B756A, #032707, #000000, #FFFFFF. No text, no logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Scientist in white lab coat standing on rock, looking up at butterflies, hand 1: The hand is a left hand on a left arm. The thumb is on the viewer's right, pointing in toward the torso side.; Because the person is turned away from us with the hand raised forward, we should see the back of the left hand. Its thumb should then be on the viewer's left, toward the front and away from the body. The drawn thumb side contradicts this.; If the palm is toward us, the thumb should still point away from the person's body. It does not.; The hand is a flat grey shape with no knuckles or palm detail. It is unclear whether we see the palm or the back, so the thumb placement cannot be justified.; The fingers are long and splayed, and the leftmost finger looks nearly as thumb-like as the right one. This makes it ambiguous which digit is the thumb."
+        ],
+        "people": [
+          {
+            "who": "Scientist in white lab coat standing on rock, looking up at butterflies",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.46,
+                0.61,
+                0.52,
+                0.66
+              ]
+            ],
+            "feetBox": [
+              0.51,
+              0.77,
+              0.67,
+              0.93
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Scientist in white lab coat standing on rock, looking up at butterflies",
+            "part": "hand 1",
+            "arm": "The scientist's LEFT arm. The scientist is seen mostly from behind and side, with the face in profile looking up and to the viewer's left. The raised arm runs from the near shoulder out to the cuffed sleeve and the boxed hand. We see the hand with the fingers up. The thumb is drawn on the viewer's RIGHT, on the side toward the person's body.",
+            "fingers": [
+              "little finger (far left, angled out)",
+              "ring finger",
+              "middle finger (tallest)",
+              "index finger",
+              "thumb (short, angled out on the right)"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a left hand on a left arm. The thumb is on the viewer's right, pointing in toward the torso side.",
+              "Because the person is turned away from us with the hand raised forward, we should see the back of the left hand. Its thumb should then be on the viewer's left, toward the front and away from the body. The drawn thumb side contradicts this.",
+              "If the palm is toward us, the thumb should still point away from the person's body. It does not.",
+              "The hand is a flat grey shape with no knuckles or palm detail. It is unclear whether we see the palm or the back, so the thumb placement cannot be justified.",
+              "The fingers are long and splayed, and the leftmost finger looks nearly as thumb-like as the right one. This makes it ambiguous which digit is the thumb."
+            ]
+          },
+          {
+            "who": "Scientist in white lab coat standing on rock, looking up at butterflies",
+            "part": "feet",
+            "legs": "The person is seen from behind and turned to the left. The picture-left leg is their LEFT leg, and its inner side faces right. The picture-right leg is their RIGHT leg, and its inner side faces left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right (away from the viewer, toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

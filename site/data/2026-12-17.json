@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-17",
+  "issue": 76,
+  "generatedAt": "2026-12-17T05:10:41.545Z",
+  "colour": {
+    "name": "Green",
+    "yesterday": "Jade",
+    "tomorrow": "Lime"
+  },
+  "story": {
+    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+    "summary": "Millions of monarch butterflies have completed their autumn migration from Canada to their wintering forests in Mexico. The two-month journey began between late August and September, and locals say the arrival brings them joy.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-16T21:19:43.000Z",
+    "theme": "butterfly migration and forests",
+    "mentions": []
+  },
+  "headlines": [
+    "Fly Me to Mexico",
+    "Millions Arrive on Paper Wings",
+    "The Forest Turns Orange"
+  ],
+  "sublines": [
+    "Millions of monarch butterflies have reached their winter forests in Mexico after a two-month journey from Canada.",
+    "They set out between late August and September, racing ahead of the cold across a whole continent.",
+    "Local people welcome the arrival each year, saying the butterflies give them joy."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#4BF761",
+      "#CDF0CD",
+      "#6B756A",
+      "#032707"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#4BF761",
+      "steps": [
+        "#35B645",
+        "#41DA54",
+        "#A0F9A6",
+        "#D0FCD2"
+      ]
+    },
+    {
+      "colour": "#CDF0CD",
+      "steps": [
+        "#96B096",
+        "#B4D3B4",
+        "#DEF5DE",
+        "#EDF9ED"
+      ]
+    },
+    {
+      "colour": "#6B756A",
+      "steps": [
+        "#4D544C",
+        "#5D665C",
+        "#AAAEAA",
+        "#D4D6D4"
+      ]
+    },
+    {
+      "colour": "#032707",
+      "steps": [
+        "#021A04",
+        "#022105",
+        "#959895",
+        "#CBCDCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "cormorant",
+    "display": "Cormorant Garamond",
+    "text": "Hanken Grotesk",
+    "reason": "Delicate, high-contrast serif letterforms echo the fragile, veined wings of the monarchs and sit calmly against green forest imagery.",
+    "css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond&family=Hanken+Grotesk&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Cormorant+Garamond",
+    "textUrl": "https://fonts.google.com/specimen/Hanken+Grotesk"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:ugnrXk1129g",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "aerial photo of green trees",
+      "credit": "Marita Kavelashvili",
+      "creditUrl": "https://unsplash.com/@maritaextrabold?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/aerial-photo-of-green-trees-ugnrXk1129g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "aerial photo of green trees",
+      "thumb": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmlyJTIwZm9yZXN0JTIwbWlzdHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmlyJTIwZm9yZXN0JTIwbWlzdHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-17/design-01-2160.jpg"
+    },
+    {
+      "id": "met:43763",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Butterfly, 17th century",
+      "credit": "China",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/43763",
+      "page": "https://www.metmuseum.org/art/collection/search/43763",
+      "alt": "Butterfly",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP225840.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP225840.jpg",
+      "local": "media/2026-12-17/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:ZIlP3SGjd8U",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green leafed tree with sunlight at daytime",
+      "credit": "D. Jameson RAGE",
+      "creditUrl": "https://unsplash.com/@rage_devil_jameson?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-leafed-tree-with-sunlight-at-daytime-ZIlP3SGjd8U?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green leafed tree with sunlight at daytime",
+      "thumb": "https://images.unsplash.com/photo-1489644484856-f3ddc0adc923?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBsZWF2ZXMlMjBzdW5saWdodHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1489644484856-f3ddc0adc923?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z3JlZW4lMjBsZWF2ZXMlMjBzdW5saWdodHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-17/design-03-2160.jpg"
+    },
+    {
+      "id": "met:307746",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Stamp, Butterfly, 14th–early 16th century",
+      "credit": "Mexica (Aztec)",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/307746",
+      "page": "https://www.metmuseum.org/art/collection/search/307746",
+      "alt": "Stamp, Butterfly",
+      "thumb": "https://images.metmuseum.org/CRDImages/ao/web-large/00.5.1169_b.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ao/original/00.5.1169_b.jpg",
+      "local": "media/2026-12-17/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:upR8raSXvwg",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A foggy forest filled with lots of trees",
+      "credit": "Philipp",
+      "creditUrl": "https://unsplash.com/@picture_scape?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-foggy-forest-filled-with-lots-of-trees-upR8raSXvwg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A foggy forest filled with lots of trees",
+      "thumb": "https://images.unsplash.com/photo-1732130318657-c8740c0f5215?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlyJTIwZm9yZXN0JTIwbWlzdHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1732130318657-c8740c0f5215?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlyJTIwZm9yZXN0JTIwbWlzdHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-17/design-05-2160.jpg"
+    },
+    {
+      "id": "met:43809",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Butterfly, 18th century",
+      "credit": "China",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/43809",
+      "page": "https://www.metmuseum.org/art/collection/search/43809",
+      "alt": "Butterfly",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP225845.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP225845.jpg",
+      "local": "media/2026-12-17/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:FZP3XVFSz0M",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green plant leaves",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-plant-leaves-FZP3XVFSz0M?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green plant leaves",
+      "thumb": "https://images.unsplash.com/photo-1533038023143-de7a62a9d779?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBsZWF2ZXMlMjBzdW5saWdodHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1533038023143-de7a62a9d779?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBsZWF2ZXMlMjBzdW5saWdodHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-17/design-07-2160.jpg"
+    },
+    {
+      "id": "met:659901",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Cutout, ca. 1892",
+      "credit": "Lockwood de Forest",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/659901",
+      "page": "https://www.metmuseum.org/art/collection/search/659901",
+      "alt": "Cutout",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/DP-13343-008.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/DP-13343-008.jpg",
+      "local": "media/2026-12-17/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:aL7SA1ASVdQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green pine trees during daytime",
+      "credit": "Andrew Coelho",
+      "creditUrl": "https://unsplash.com/@andrewcoelho?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-pine-trees-during-daytime-aL7SA1ASVdQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green pine trees during daytime",
+      "thumb": "https://images.unsplash.com/photo-1488330890490-c291ecf62571?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8ZmlyJTIwZm9yZXN0JTIwbWlzdHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1488330890490-c291ecf62571?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8ZmlyJTIwZm9yZXN0JTIwbWlzdHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-17/design-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:PmavFpEkCeE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "selective focus photography of green leaf",
+      "credit": "Jeswin Thomas",
+      "creditUrl": "https://unsplash.com/@jeswinthomas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/selective-focus-photography-of-green-leaf-PmavFpEkCeE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "selective focus photography of green leaf",
+      "thumb": "https://images.unsplash.com/photo-1567464594644-951627b95e27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBsZWF2ZXMlMjBzdW5saWdodHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1567464594644-951627b95e27?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z3JlZW4lMjBsZWF2ZXMlMjBzdW5saWdodHxlbnwxfHx8fDE3OTc0ODQyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-17/design-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzQ4NDI0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzQ4NDI0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:qiWaWWhehTo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "credit": "Nicholas Bullett",
+      "creditUrl": "https://unsplash.com/@munkstt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/vibrant-green-moss-texture-qiWaWWhehTo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "thumb": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NDg0MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1708022772151-26030f4a4ba4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NDg0MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:MS9Tnh3if1o",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "plain white woven textile texture",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-woven-textile-texture-MS9Tnh3if1o?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white woven textile texture",
+      "thumb": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzQ4NDI0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1615799998603-7c6270a45196?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzQ4NDI0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:Yg_CR7xMR2Q",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green moss on tree trunk",
+      "credit": "streetsh",
+      "creditUrl": "https://unsplash.com/@streetsh?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-moss-on-tree-trunk-Yg_CR7xMR2Q?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green moss on tree trunk",
+      "thumb": "https://images.unsplash.com/photo-1625345819272-b75fc0cfa541?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NDg0MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1625345819272-b75fc0cfa541?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bW9zcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NDg0MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "compass",
+      "material": "polished brass",
+      "image": "media/2026-12-17/object-1.png",
+      "thumb": "media/2026-12-17/object-1-thumb.png",
+      "model": {
+        "title": "Old Compass",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-49dd4dbfc330420f9520126bb8460652",
+        "licence": "CC Attribution",
+        "creator": "firaira",
+        "creatorUrl": "https://sketchfab.com/firaira"
+      },
+      "texture": null
+    },
+    {
+      "name": "paper plane",
+      "material": "brushed steel",
+      "image": "media/2026-12-17/object-2.png",
+      "thumb": "media/2026-12-17/object-2-thumb.png",
+      "model": {
+        "title": "Paper Airplane",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-36d00a94129f4556bfffbe6f191f092c",
+        "licence": "CC Attribution",
+        "creator": "gloryfish",
+        "creatorUrl": "https://sketchfab.com/gloryfish"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "lantern",
+      "material": "weathered copper",
+      "image": "media/2026-12-17/object-3.png",
+      "thumb": "media/2026-12-17/object-3-thumb.png",
+      "model": {
+        "title": "Japanese Lantern",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-2ca3f1b33e0d41fca89718ec5932e5e2",
+        "licence": "CC Attribution",
+        "creator": "Joseph Casetta",
+        "creatorUrl": "https://sketchfab.com/jcasetta"
+      },
+      "texture": null
+    }
+  ]
+}

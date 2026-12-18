@@ -63,8 +63,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   element go and the idea still read? If so, take it out.
 - **Minimal and chic is the aim:** paper, one ink or one flat field, big type, one move. Count the elements before
   sending.
-- Also on 077 (Ben): 1A leads the carousel AND gets the making-of reel. When Ben names one poster for both, that
-  overrides Round 86's split for that day.
+- Also on 077 (Ben): 1A leads the carousel and is the archive image, and the making-of reel is made from another
+  colourway of the same concept (1C). A reel can come from a colourway that isn't in the archive; extras.py gives it
+  the concept's name, so keep the archived colourway's close-ups (it writes the reel colourway's over them).
 
 ### Round 91 (17 Dec 2026): small type sits at the top, bottom or middle of its text box, on a grid line
 - **Never float type inside a text box** (Ben, 17 Dec, on the 076 Fly Me to Mexico reel: the box was drawn to the grid

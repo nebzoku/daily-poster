@@ -61,6 +61,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 074 A River Runs Through Money, making-of reel (artboard-first; Ben, 15 Dec: the reel is 2A's though 3A leads the carousel; site/media/ig/074-a-river-runs-through-money-making-of.mp4) | 15 Dec | 17 Dec | Thu 17 Dec, 17:00 | |
 | 075 Mind Over Mould, making-of reel (artboard-first; Ben, 16 Dec: the reel is 1A's though 2B leads the carousel; site/media/ig/075-mind-over-mould-making-of.mp4) | 16 Dec | 18 Dec | Fri 18 Dec, 17:00 | sent to Ben 16 Dec |
 | 076 Fly Me to Mexico, making-of reel (artboard-first; Ben, 17 Dec: the reel is 1E's though 2B leads the carousel; site/media/ig/076-fly-me-to-mexico-making-of.mp4) | 17 Dec | 19 Dec | Sat 19 Dec, 17:00 | sent to Ben 17 Dec |
+| 077 Time Flies When You're Older, making-of reel of 1C (dark ground; Ben, 18 Dec: the reel is 1C's while 1A leads the carousel and is the archive image; artboard-first, 28.7 s; site/media/ig/077-time-flies-when-youre-older-making-of.mp4) | 18 Dec | 20 Dec | Sun 20 Dec, 17:00 | sent to Ben 18 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -89,4 +90,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Wed 16 Dec, 13:00: 074's picks as one carousel: 3A Wings Over the Water as the cover (the banknote-in-the-beak version, 4A; Ben, 15 Dec: it leads; the making-of reel is 2A's), then 2A A River Runs Through Money and 1E Notes of a Feather (black ink on turquoise card, in place of 1A), each with its top pair of close-ups.
 - Thu 17 Dec, 13:00: 075's picks as one carousel: 2B One Cell Finds the Way as the cover (Round 86: the making-of reel is 1A's), then 1A Mind Over Mould and 3C The Blob That Maps, each with its top pair of close-ups.
 - Fri 18 Dec, 13:00: 076's picks as one carousel: 2B Millions Arrive on Paper Wings as the cover (Round 86: the making-of reel is 1E's), then 1E Fly Me to Mexico (black on the vivid card) and 3C They Give Us Joy (quotation marks removed), each with its top pair of close-ups.
-- Sat 19 Dec, 13:00: 077's picks as one carousel: 1A Time Flies When You're Older as the cover (Ben, 18 Dec: 1A leads AND gets the making-of reel, overriding Round 86 for this day), then 3A The Long Shortening of Years, each with all four close-ups.
+- Sat 19 Dec, 13:00: 077's picks as one carousel: 1A Time Flies When You're Older as the cover (Ben, 18 Dec: 1A leads and is the archive image; the making-of reel is 1C's), then 3A The Long Shortening of Years, each with all four close-ups.

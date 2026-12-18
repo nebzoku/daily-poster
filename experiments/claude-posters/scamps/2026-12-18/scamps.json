@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-18",
+  "style": "a",
+  "palette": [
+    "#B5E643",
+    "#DBECC1",
+    "#6F7467",
+    "#192400",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Indigo",
+    "hex": "#473CED",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Time Flies When You're Older",
+      "angle": "very low worm's-eye looking up at a lone object in a big sky",
+      "headlineZone": "top",
+      "highlightElement": "a single small bird in flight at the top of the flock, wings spread",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, stepped-band sky, risograph print feel with paper grain. Very low worm's-eye view looking up at a tall old stone clock tower with a plain round clock face (no numerals, no text, hands only) rising against a big sky, strong one-point perspective converging upward, brick courses drawn in thin hatched lines. A flock of small birds streaks past the tower in a diagonal line, swallows drawn simply in black ink and #DBECC1. The top 30% of the picture is plain flat #DBECC1 ground with no detail, no clouds, no lines, left calm for a headline. Below it the tower in #6F7467 with shadow side in #192400, sky in stepped bands of #B5E643 tint and #DBECC1, grass tufts at the bottom edge with short hatched blades. Hard-edged shadow shapes. Palette only #B5E643, #DBECC1, #6F7467, #192400, #000000, #FFFFFF plus tints and shades. The lead bird is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. No people, no text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Long Shortening of Years",
+      "angle": "one-point interior perspective down a long corridor",
+      "headlineZone": "column-left",
+      "highlightElement": "a small round wall clock hanging at the far end of the corridor",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band glows, risograph print feel with paper grain. A strong one-point interior perspective down a long gallery corridor of framed family photographs that start large near us and shrink toward a distant vanishing point, the frames getting smaller and closer together (blank abstract pictures, no text). Floorboards drawn in thin lines converge to the end; a hard-edged pool of sunlight from a window lies on the floor. The left 45% of the picture, top to bottom, is plain flat #DBECC1 ground with no detail; the corridor fills the right 55% and bleeds off the right edge. Walls in #6F7467 and #B5E643 tints, floor in #192400 shade with #DBECC1 light pool, black ink lines. A tiny distant figure seen from behind, an elderly man with white hair in a long dark oversized overcoat worn open over matching wide trousers, pale knit knotted at the shoulders, suede sneakers, skin #6F7467 tint, walks away down the corridor, face not visible, hands drawn with five fingers. A small round wall clock without numerals at the far end is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Lone man in a long coat walking away down the corridor, seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.468,
+              0.62,
+              0.537,
+              0.693
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Lone man in a long coat walking away down the corridor, seen from behind",
+            "part": "feet",
+            "legs": "Man seen from behind. His left leg is on the picture's left and its inner side faces right. His right leg is on the picture's right and its inner side faces left. The legs are straight, with no odd bends.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Anatomy of a Passing Hour",
+      "angle": "very high looking down, cutaway of an hourglass-like sand timer on a table",
+      "headlineZone": "bottom",
+      "highlightElement": "a single grain-sized small ball of sand falling mid-air through the neck of the hourglass",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band glows, thin-line hatching, risograph print feel with paper grain. A very high angle looking down at a big glass hourglass cut away like a cross-section anatomy diagram, lying on its side across a wooden desk, with its sand drawn in flat #B5E643 and #DBECC1 bands and fine hatched ripples; around it arranged precisely like a specimen layout: a pocket watch with no numerals, a small brass key, a cup of tea with a spiral of steam, a pair of round glasses, a pencil. Hard-edged shadows in #192400 and #6F7467 on desk. A pair of hands with five fingers each, shown only at the edge: one adult hand in #6F7467 skin shade enters from the top-right edge with a short cuffed sleeve cut off by the frame, holding the pencil; the sleeve is a chunky knit in #DBECC1. The bottom 30% of the picture is plain flat #192400 ground with no detail, left calm for a headline; the subject fills the top 70% and the hand stays out of the plain area. One falling grain of sand mid-air in the hourglass neck is solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Person at top right (only arm, hand and sleeve visible, holding a pencil)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.59,
+                0.2,
+                0.88,
+                0.5
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Person at top right (only arm, hand and sleeve visible, holding a pencil)",
+            "part": "hand 1",
+            "arm": "The arm comes in from the top right with a pale-yellow ribbed cuff. It belongs to a person sitting beyond the top-right edge, facing the table toward the lower left. Judged from that facing, it is their right arm. We see the back of the hand, with the fingers pointing down-left. The thumb is on the lower-right side of the hand, which is the person's left side. That is correct for a right hand seen from the back.",
+            "fingers": [
+              "thumb (lower right, nail visible, lying under the pencil)",
+              "index finger (long, pointing down-left, nail visible, steadies the pencil)",
+              "middle finger (curled beside the index, knuckle lines visible)",
+              "ring finger (curled, partly hidden)",
+              "little finger (curled, at the far left edge)"
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Time Flies When You're Older",
+      "angle": "fish-eye street view, slight fisheye curve at the edges",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the small wristwatch strap-less pocket watch held by the grandmother",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, risograph print feel with paper grain. Slight fish-eye view of a quiet park path in a central column 40% wide, top to bottom; the left 30% and right 30% strips are plain flat #DBECC1 ground, completely empty, no detail, the whole height. In the central column, a path curves between trees, hard-edged shadows of branches across it, short hatched grass blades. On the path an elderly woman, seen in profile and small, walks slowly with a woven tote: skin #6F7467 shade, grey hair in a high topknot, round glasses, small dash eyes, a single line nose, wearing a cropped cable-knit sweater in #B5E643 with balloon sleeves over a long striped oversized shirt with the hem out, high-rise wide pleated trousers over chunky lug-sole loafers. Ahead of her a small child in profile, skin #DBECC1 tint, runs in an oversized dark fleece and wide shorts, a blur of speed lines behind. Five fingers, natural hands. The old woman holds a small round pocket watch without numerals in one hand, solid indigo (#473CED), the only indigo thing in the whole image; it is the focal point. Trees in #192400 and #6F7467. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Elderly woman with gray bun, lime sweater, carrying basket and holding a stopwatch, hand 1: The forearm and hand extend backward from the body, away from the way she is walking and looking. The far right arm does not trace back to a plausible shoulder or elbow, so the arm looks mis-attached or broken at the wrist.; The fingers on the right of the watch are narrow, pointed and overlapping. The individual fingers are hard to tell apart and look fused or forked, so the count is ambiguous.; The thumb is long and pointed, and it is not clear whether we see the palm or the back of the hand. Whether the thumb is on the correct side for a right hand therefore can't be confirmed.; The grip on the stopwatch is not convincing. The fingertips seem to float beside the watch rather than wrapping around it.",
+          "Small child running on the right, dark jacket and shorts, hand 1: The clenched fist is too small and unclear to count the fingers one by one.; The three or four curled finger loops on the left merge into each other, so the individual fingers are hard to tell apart.; On the right there is a forked black scribble of two or three thin strokes. It looks like a twig or a split line and does not read as a thumb, so it looks like a forked or extra digit.; The thumb is not clearly drawn wrapping over the fingers, so it is unclear whether the thumb is on the correct side.; The fist looks pasted onto the cuff and is not clearly connected to the sleeve, so the wrist looks awkward.",
+          "Small child running on the right, dark jacket and shorts, hand 2: The fist is a featureless mitten-like blob. I cannot count or name any fingers (thumb, index, middle, ring, little).; The thumb cannot be found. There is no clear thumb wrapped over the curled fingers, so I cannot check that it is on the correct side for a right hand.; The knuckle bumps on top look lumpy and fused, with a notch that does not read as a real finger division.; The hand is pale cream and much lighter than the dark sleeve. It looks stuck on, and the cuff-to-wrist join is abrupt, so the wrist looks slightly odd.; The hand sticks out past the right edge of the panel into the margin."
+        ],
+        "people": [
+          {
+            "who": "Elderly woman with gray bun, lime sweater, carrying basket and holding a stopwatch",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.5,
+                0.47,
+                0.57,
+                0.54
+              ],
+              [
+                0.33,
+                0.59,
+                0.4,
+                0.64
+              ]
+            ],
+            "feetBox": [
+              0.26,
+              0.58,
+              0.56,
+              0.79
+            ]
+          },
+          {
+            "who": "Small child running on the right, dark jacket and shorts",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.64,
+                0.67,
+                0.68,
+                0.7
+              ],
+              [
+                0.79,
+                0.64,
+                0.83,
+                0.68
+              ]
+            ],
+            "feetBox": [
+              0.61,
+              0.68,
+              0.81,
+              0.78
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Elderly woman with gray bun, lime sweater, carrying basket and holding a stopwatch",
+            "part": "hand 1",
+            "arm": "The boxed arm belongs to the elderly woman, who is in profile facing the viewer's left. Her near arm is the left, and it hangs down holding the basket. The boxed arm is the far arm, her right. Its lime sleeve comes out from behind her torso and the forearm points backward, to the viewer's right and away from the direction she is facing. The hand is held palm-up or palm-towards-us, with the thumb on the viewer's left. That is the right thumb side for a right hand seen palm-on, but the arm's origin and direction are confusing.",
+            "fingers": [
+              "thumb (long, pointed, on the viewer's left, lying along the stopwatch edge)",
+              "index (right side, tip pointing up behind the watch)",
+              "middle (right side, tip visible)",
+              "ring (curled in front of the watch's right edge)",
+              "little (curled, partly hidden, ambiguous)"
+            ],
+            "pass": false,
+            "problems": [
+              "The forearm and hand extend backward from the body, away from the way she is walking and looking. The far right arm does not trace back to a plausible shoulder or elbow, so the arm looks mis-attached or broken at the wrist.",
+              "The fingers on the right of the watch are narrow, pointed and overlapping. The individual fingers are hard to tell apart and look fused or forked, so the count is ambiguous.",
+              "The thumb is long and pointed, and it is not clear whether we see the palm or the back of the hand. Whether the thumb is on the correct side for a right hand therefore can't be confirmed.",
+              "The grip on the stopwatch is not convincing. The fingertips seem to float beside the watch rather than wrapping around it."
+            ]
+          },
+          {
+            "who": "Elderly woman with gray bun, lime sweater, carrying basket and holding a stopwatch",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the elderly woman. The arm comes down from the shoulder nearest us, under the lime sweater sleeve. She is walking to the viewer's right, so we see her right side. This is her RIGHT arm, and we see the back of her right hand. The thumb is on the viewer's right, towards her front, which is correct for a right hand hanging at her side with the back of the hand towards us. The raised arm holding the stopwatch is her left arm.",
+            "fingers": [
+              "index finger (curled, on the left of the fist)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, at the far left edge of the fist)",
+              "thumb (on the right side, wrapped round the basket handle, partly hidden by the handle)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Elderly woman with gray bun, lime sweater, carrying basket and holding a stopwatch",
+            "part": "feet",
+            "legs": "The woman is in right-facing profile, so the viewer sees her right side. The nearer leg is her RIGHT and the farther leg is her LEFT. In the picture, the trailing leg is on the left, and the leading leg is on the right. The two legs face each other across the gap between them. The inner side of the left-hand leg faces right, and the inner side of the right-hand leg faces left.",
+            "feet": [
+              {
+                "leg": "trailing leg (picture left)",
+                "insideSide": "right (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "leading leg (picture right)",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Small child running on the right, dark jacket and shorts",
+            "part": "hand 1",
+            "arm": "The small running child's RIGHT arm. The child is in profile facing the viewer's right, so we see their right side. The arm is swung backward, the sleeve overlaps the torso, and it joins the right shoulder. We see the back or outer side of the hand, with the fist hanging down and the thumb side toward the child's body (viewer's right).",
+            "fingers": [
+              "index finger (curled, outline only)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, hard to separate from the others)",
+              "thumb (expected on the viewer's right, but it is only a thin forked scribble)"
+            ],
+            "pass": false,
+            "problems": [
+              "The clenched fist is too small and unclear to count the fingers one by one.",
+              "The three or four curled finger loops on the left merge into each other, so the individual fingers are hard to tell apart.",
+              "On the right there is a forked black scribble of two or three thin strokes. It looks like a twig or a split line and does not read as a thumb, so it looks like a forked or extra digit.",
+              "The thumb is not clearly drawn wrapping over the fingers, so it is unclear whether the thumb is on the correct side.",
+              "The fist looks pasted onto the cuff and is not clearly connected to the sleeve, so the wrist looks awkward."
+            ]
+          },
+          {
+            "who": "Small child running on the right, dark jacket and shorts",
+            "part": "hand 2",
+            "arm": "The small running child's RIGHT arm (the near arm, since the child faces right and we see their right side). It comes from the shoulder at about (510, 665), bends at the elbow and reaches forward and slightly down, ending in the boxed fist. We see the back or side of the fist, not the palm. For a right fist seen from this side the thumb should be on top or in front, wrapped over the curled fingers.",
+            "fingers": [
+              "No individual fingers can be told apart. The hand is one pale rounded lump.",
+              "Two or three small bumps on the top edge could be knuckles or a thumb tip, but none can be named."
+            ],
+            "pass": false,
+            "problems": [
+              "The fist is a featureless mitten-like blob. I cannot count or name any fingers (thumb, index, middle, ring, little).",
+              "The thumb cannot be found. There is no clear thumb wrapped over the curled fingers, so I cannot check that it is on the correct side for a right hand.",
+              "The knuckle bumps on top look lumpy and fused, with a notch that does not read as a real finger division.",
+              "The hand is pale cream and much lighter than the dark sleeve. It looks stuck on, and the cuff-to-wrist join is abrupt, so the wrist looks slightly odd.",
+              "The hand sticks out past the right edge of the panel into the margin."
+            ]
+          },
+          {
+            "who": "Small child running on the right, dark jacket and shorts",
+            "part": "feet",
+            "legs": "The child runs to the right and we see them in side view, so the near leg is their right leg. One leg is swung back (picture left) and one is forward (picture right). The inner sides face each other across the gap between the legs.",
+            "feet": [
+              {
+                "leg": "back leg (picture left)",
+                "insideSide": "Side view with the toe pointing down and back. No clear inside or outside, but the foot is plausible and nothing points the wrong way.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "front leg (picture right)",
+                "insideSide": "Side view with the toe pointing right. No clear inside or outside, but nothing is reversed.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

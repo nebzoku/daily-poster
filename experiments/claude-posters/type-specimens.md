@@ -119,3 +119,26 @@ Page: https://pangrampangram.com/products/hatton (fonts in use: Coffee Buro, Pac
 ## Air (Pangram Pangram), 16 Dec 2026 (not fetched: from Hatton's pairing list)
 - A sans with Mono cuts (ExtraLight to Black, each with Mono and italics). Regular Mono at 16 px reads as typewriter
   compartments for small type (075 c3).
+
+## Radio Grotesk (Pangram Pangram), 18 Dec 2026
+Page: https://pangrampangram.com/products/radio-grotesk (designers Jack Harvatt and Mat Desjardins, v2 by Fred
+Wiltshire; fonts in use: Print Awards 2024, Vinvinvin; maxibestof lists web use, no setting details)
+- A classic grotesk, Thin to Black with italics (library: Ultralight, Light, Regular, Bold, Black and italics);
+  variable. The specimen panels mark Black, Light Italic, Thin and Regular.
+- No sample sentences on the page (character sets only), so no case of its own: the general rule holds (a grotesque
+  headline can go all caps). No Text cut; Regular works at 16 px.
+- No "pairs well with" list on the page.
+- Used 077 c1 (TIME FLIES WHEN / YOU'RE OLDER): Black caps, a two-line block repeated three times at 136 px, gap 30
+  (tight, no touching under crisp; machine-screen ran the I and M together). Reads as the heavy grotesque of a
+  technical data sheet.
+
+## Eiko (Pangram Pangram), 18 Dec 2026
+Page: https://pangrampangram.com/products/eiko (designer Caio Kondo, a tribute to Eiko Ishioka, with kana; fonts in
+use: Côt Parrilla, Re:Label, Veuve Clicquot, Everbloom, FC Style, Eva Marco Estudio)
+- A high-contrast display serif, Thin to Heavy (library adds Black) with italics; variable. The specimens mark
+  Thin, Regular, Heavy and Medium Italic.
+- Taglines in sentence case ("A tribute in type."); caps only in the case-sensitive-forms demo. No Text cut.
+- Pairs well with: Neue Montreal, Agrandir, Formula, Monument Extended.
+- Used 077 c3 (The long / shortening // of years): Heavy, sentence case, 200 px, three lines interlocked (shortening
+  edge to edge), gap 20; Neue Montreal Text Book for the small type. Its ball terminals and hairline joins hold up
+  under a graphite foil.

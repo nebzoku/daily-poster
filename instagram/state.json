@@ -815,6 +815,23 @@
       "slot": "2026-12-18 08:00",
       "at": "2026-12-18T08:07:34.461Z",
       "id": "18127322908922998,18156559369528743,18662112241042824,18153196618528870,17936114220163200,18113582201347623,17915547117604497,18062742551573386,18099714809159803"
+    },
+    "poster:showcase/076-millions-arrive-on-paper-wings.jpg": {
+      "slot": "2026-12-18 10:30",
+      "at": "2026-12-18T11:10:20.743Z",
+      "id": "18130404031684837"
+    },
+    "poster:showcase/076-fly-me-to-mexico.jpg": {
+      "slot": "2026-12-18 10:30",
+      "at": "2026-12-18T11:10:20.743Z",
+      "id": "18130404031684837",
+      "in": "poster:showcase/076-millions-arrive-on-paper-wings.jpg"
+    },
+    "poster:showcase/076-they-give-us-joy.jpg": {
+      "slot": "2026-12-18 10:30",
+      "at": "2026-12-18T11:10:20.743Z",
+      "id": "18130404031684837",
+      "in": "poster:showcase/076-millions-arrive-on-paper-wings.jpg"
     }
   },
   "slots": {
@@ -845,7 +862,8 @@
     "2026-12-16 10:30": "poster:showcase/074-wings-over-the-water.jpg",
     "2026-12-17 08:00": "stories:2026-12-17",
     "2026-12-17 10:30": "poster:showcase/075-one-cell-finds-the-way.jpg",
-    "2026-12-18 08:00": "stories:2026-12-18"
+    "2026-12-18 08:00": "stories:2026-12-18",
+    "2026-12-18 10:30": "poster:showcase/076-millions-arrive-on-paper-wings.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

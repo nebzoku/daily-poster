@@ -1844,7 +1844,7 @@
           "comments": 0
         },
         "2026-12-18": {
-          "likes": 61,
+          "likes": 62,
           "comments": 0
         }
       },
@@ -2434,14 +2434,14 @@
       "makingOf": true,
       "history": {
         "2026-12-18": {
-          "likes": 26,
-          "comments": 2
+          "likes": 34,
+          "comments": 4
         }
       },
       "trial": null
     }
   },
-  "updated": "2026-12-18T21:12:03.824Z",
+  "updated": "2026-12-18T22:17:15.497Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -6623,7 +6623,7 @@
           "comments": 1
         },
         "2026-12-18": {
-          "likes": 23,
+          "likes": 24,
           "comments": 1
         }
       }

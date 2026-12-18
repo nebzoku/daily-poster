@@ -1,4 +1,4 @@
-// No. 077 · Concept 3 · Grid 32 · "The long / shortening // of years" · PP Eiko Heavy, sentence case.
+// No. 077 · Concept 3 · Grid 32 · "The long / shortening // of years" · PP Eiko Heavy, sentence case. Re-inked 18 Dec.
 // grid: 32
 // Composition: The whole sheet is the 32 x 32 grid filled cell by cell, in reading order, with the years of an
 //   eighty-year life, alternating lime and off-white paper. Each year gets cells in proportion to how long it feels:
@@ -20,7 +20,13 @@
 //   sets its taglines in sentence case ("A tribute in type."), so: sentence case, Heavy for weight over the mosaic,
 //   tight tracking and interlocked lines. Small type in PP Neue Montreal Text Book, from its "pairs well with" list.
 // Headline arrangement: split top and bottom: a top block ranged right, a bottom line ranged left.
-// Finish and paper: foil-satin (graphite) on board: a heavy, quiet graphite foil for the serif; board under a foil.
+// Finish and paper: screen on uncoated, a standard flat ink (Ben, 18 Dec, STYLE Round 94: first sent as foil-satin on
+//   board, but a block foil is printed over a flat coloured stock, almost never over printed ink like the mosaic, and
+//   that was throwing the poster off).
+// Layout options (Ben, 18 Dec: "different ways of laying out the headline, stretched top centre, bottom centred"):
+//   C.layout 'split' (as sent), 'stretch3' (three lines centred, top margin, middle, bottom margin), 'stretch5' (one
+//   word per line, centred stretch), 'centredTB' (centred top block and centred bottom line), 'stretchLR' (one word per
+//   line alternating left and right); C.small places the small type for the centred ones. See 077-c3-options.json.
 // Highlight: the eightieth year, bottom right.
 // Mood check: gentle and wistful, not morbid: the bright lime years at the top carry it.
 window.POSTER = async () => {
@@ -53,7 +59,12 @@ window.POSTER = async () => {
 
   // the headline
   const HS = inkSafe(C.lines, { font: D, weight: 400, size: 200, gap: C.gap ?? 20, minGap: 8, word: 0.24 }, W - 2 * M, { finish: C.finish });
-  const head = canvas(), R = pinInterlock(head, HS.lines, ['R', 'R', 'L'], 2, 4);
+  // the arrangement (Ben, 18 Dec: options round the stretched and centred settings)
+  const lay = C.layout ?? 'split', n = HS.lines.length, head = canvas();
+  const R = lay === 'split' ? pinInterlock(head, HS.lines, ['R', 'R', 'L'], 2, 4)
+    : lay === 'centredTB' ? pinInterlock(head, HS.lines, ['C', 'C', 'C'], 2, 4)
+    : lay === 'stretchLR' ? stretchStack(head, HS.lines, HS.lines.map((_, i) => (i % 2 ? 'R' : 'L')))
+    : stretchStack(head, HS.lines, HS.lines.map(() => 'C'));   // 'stretch3' and 'stretch5': centred, top margin to bottom margin
   console.log('head', HS.size, Math.round(HS.gap), JSON.stringify(R.map((r) => [r.x, r.y, r.w, r.h].map(Math.round))), JSON.stringify(HS.ink));
 
   // age tags at text size where their year begins, clear of the headline
@@ -69,15 +80,28 @@ window.POSTER = async () => {
 
   // furniture and subline 1: two four-line blocks, last baselines on a row line above "of years", on tight strips
   const sub = balance(C.subline, { ...t, minW: 140, maxW: 260, lines: [4, 4], strict: true });
-  const by = gy(C.smallRow);
   const tmp = canvas();
-  const fr = block(tmp.g, C.furniture, gx(C.furnCol), by, { ...t, anchor: 'bottom' });
-  const sr = block(tmp.g, sub.lines, gx(C.subCol), by, { ...t, anchor: 'bottom' });
+  let fr, sr;
+  if (!C.small || C.small.mode === 'split') {
+    const by = gy(C.smallRow);
+    fr = block(tmp.g, C.furniture, gx(C.furnCol), by, { ...t, anchor: 'bottom' });
+    sr = block(tmp.g, sub.lines, gx(C.subCol), by, { ...t, anchor: 'bottom' });
+  } else {
+    // centred layouts: the furniture on the left margin and the subline ranged right on the right margin, the pair
+    // centred on the gap between two lines ('between') or on one short line ('beside'), first cap on a 32-grid row
+    const bh = 11.5 + 3 * 16 * 0.9, q = C.small;
+    const yc = q.mode === 'between' ? (R[q.a].y + R[q.a].h + R[q.b].y) / 2 : R[q.i].y + R[q.i].h / 2;
+    const r = Math.round((yc - bh / 2 - M) / GY32), y = gy(r);
+    fr = block(tmp.g, C.furniture, M, y, t);
+    sr = block(tmp.g, sub.lines, W - M, y, { ...t, align: 'right' }); sr.right = true;
+    const hit = R.filter((h) => [fr, sr].some((b) => b.x < h.x + h.w + 24 && b.x + b.w > h.x - 24 && b.y < h.y + h.h + 24 && b.y + b.h > h.y - 24));
+    console.log('small row', r, hit.length ? 'TOUCHES THE HEADLINE' : 'clear');
+  }
   if (C.strips) {
     const strip = canvas(); strip.g.fillStyle = '#fff';
     for (const [q, L] of [[fr, C.furniture], [sr, sub.lines]]) {
       const mc = canvas(10, 10).g; mc.font = `400 16px "${T}"`; mc.letterSpacing = '-0.32px';
-      L.forEach((l, i) => { const w = mc.measureText(l).width, b = q.y + 11.5 + i * 16 * 0.9 + 0; strip.g.fillRect(q.x - 3, b - 13, w + 6, 16.4); });
+      L.forEach((l, i) => { const w = mc.measureText(l).width, b = q.y + 11.5 + i * 16 * 0.9 + 0, x = q.right ? q.x + q.w - w : q.x; strip.g.fillRect(x - 3, b - 13, w + 6, 16.4); });
     }
     draw(g, tint(strip, C.strip));
   }

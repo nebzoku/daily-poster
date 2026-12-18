@@ -378,8 +378,8 @@
  },
  "c3": {
   "a": {
-   "finish": "foil-satin",
-   "stock": "board",
+   "finish": "screen",
+   "stock": "uncoated",
    "lines": [
     "The long",
     "shortening",
@@ -415,8 +415,8 @@
    "strip": "#F2F5EC"
   },
   "b": {
-   "finish": "foil-satin",
-   "stock": "board",
+   "finish": "screen",
+   "stock": "uncoated",
    "lines": [
     "The long",
     "shortening",
@@ -452,8 +452,8 @@
    "strip": "#FFFFFF"
   },
   "c": {
-   "finish": "foil-satin",
-   "stock": "board",
+   "finish": "screen",
+   "stock": "uncoated",
    "lines": [
     "The long",
     "shortening",

@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 94 (18 Dec 2026): a foil or emboss sits on flat paper, not over printed ink
+- **Raised and foiled type goes on a flat sheet of coloured stock** (Ben, 18 Dec, on 077 3A, the Eiko headline in
+  graphite foil over the lime-and-paper year mosaic: "whenever you see embossed type like that it's usually over a flat
+  paper stock in a colour. It's very rare that you would print underneath a block foil like that, which I think is
+  throwing that poster off"). A foil, emboss, deboss or raised varnish is a finish on the paper itself: use it only where
+  the type sits on one flat colour of stock (a coloured board, a pale paper), with at most small type or a little
+  printed matter elsewhere on the sheet, never over an image, a mosaic, a threshold or blocks of printed ink. Where the
+  headline crosses printed areas, use an ink (letterpress, screen, riso, stamp, crisp).
+- 077 3A was remade in screen ink on uncoated the same morning (`concepts/077-c3.tpl.js`).
+- Check before sending: for every foil or raised finish, is everything under the headline one flat colour of stock?
+
 ### Round 93 (18 Dec 2026): centre an image by its contents, measured on what prints
 - **Centre the subject optically, never by the picture's frame** (Ben, 18 Dec: "you have a habit of not centring
   images like the hourglass"). A photo's frame, and even the object's own geometry, is not what the eye centres: it

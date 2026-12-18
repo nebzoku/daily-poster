@@ -2425,9 +2425,23 @@
         }
       },
       "trial": null
+    },
+    "17928244476222881": {
+      "id": "17928244476222881",
+      "permalink": "https://www.instagram.com/reel/DhGdAc2NeS5/",
+      "posted": "2026-12-18T18:59:57+0000",
+      "issue": "075",
+      "makingOf": true,
+      "history": {
+        "2026-12-18": {
+          "likes": 0,
+          "comments": 0
+        }
+      },
+      "trial": null
     }
   },
-  "updated": "2026-12-18T18:12:20.575Z",
+  "updated": "2026-12-18T19:12:20.773Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -8045,7 +8059,7 @@
       "issue": "076",
       "history": {
         "2026-12-18": {
-          "likes": 2,
+          "likes": 3,
           "comments": 0
         }
       }

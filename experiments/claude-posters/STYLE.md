@@ -29,6 +29,26 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 93 (18 Dec 2026): centre an image by its contents, measured on what prints
+- **Centre the subject optically, never by the picture's frame** (Ben, 18 Dec: "you have a habit of not centring
+  images like the hourglass"). A photo's frame, and even the object's own geometry, is not what the eye centres: it
+  centres the ink that prints. 077 2's hourglass was placed by its frame (axis 0.49 of the photo, set by eye), but the
+  rim light on its right and the dark left post lost in the threshold put the printed glass 70 px right of the centre
+  line. Round 79 (centre the tree) was the same habit.
+- **How:** `opticalCentre(img, { rows, thr | lum })` in `lib.js` finds where a subject sits in an image from its
+  contents (the silhouette's per-row midpoints against the border's colour, median over the rows). `checkCentred(layer,
+  name, { rows })` measures a layer as it will print (the thresholded mask, the toned image, the cut-out) and logs its
+  optical axis and the error in design px. Whenever an image or object is meant to be centred (centred type, Round 59;
+  a centred focal object, Round 74): place it, treat it, `checkCentred` the treated layer, shift by the error and
+  rebuild until it is within 4 px (`concepts/077-c2.tpl.js`, `build()`: 70.1 px off, then 0.0). Limit `rows` to the
+  subject's body (skip a plinth, a table, a cropped edge). The same goes for a subject centred on a column or a box:
+  measure against that axis.
+- **If the subject's axis and its printed mass disagree** (side lighting: on 077 2, once the visible mass was centred,
+  the glass's neck sat left of the line), the treatment is losing one side: lower the threshold or lift the shadows
+  on the dark side until the silhouette is whole, then centre. Don't choose between a centred axis and centred ink.
+- **Check it before sending, every centred image, every style** (step 5's checks): the template logs `optical ...:
+  centred` for each; an `OFF CENTRE` line is a fix, not a note.
+
 ### Round 92 (18 Dec 2026): no stock symbol of the subject, and no measuring device laid over the picture
 - **Skip the obvious motif** (Ben, 18 Dec, ditching 077 2, Anatomy of a Passing Hour: "the hourglass is too obvious a
   motif"). For a story about time, an hourglass, clock or sundial is the first picture anyone would reach for, so it

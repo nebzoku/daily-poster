@@ -41,17 +41,30 @@ window.POSTER = async () => {
 
   // the hourglass: the photo scaled so its frame top sits under the headline, its axis on the centre line
   const sw = glass.naturalWidth, sh = glass.naturalHeight, s = C.scale, top = headBot + C.gapTop;
-  const pr0 = { x: W / 2 - C.axis * sw * s, y: top - C.frameTop * sh * s, w: sw * s, h: sh * s };
-  const photo = canvas(); photo.g.drawImage(glass, pr0.x, pr0.y, pr0.w, pr0.h);
-  // the table under the base is cropped away: nothing of the photo below the cut line prints
-  const cutY = pr0.y + C.tableCut * sh * s;
-  photo.g.clearRect(0, cutY, W, H);
-  const sideY = pr0.y + C.sideCut[0] * sh * s, xl = pr0.x + C.sideCut[1] * sw * s, xr = pr0.x + C.sideCut[2] * sw * s;
-  photo.g.clearRect(0, sideY, xl, H); photo.g.clearRect(xr, sideY, W - xr, H);
+  // Round 93: centred by what PRINTS, not by the photo's frame: the lit right post and the dark left one made the
+  // thresholded glass sit about 70 px right of the centre line when the frame was centred. Place, threshold,
+  // measure the printed layer's optical axis (checkCentred), shift by the error, and do it again.
+  const build = (ax) => {
+    const pr0 = { x: W / 2 - ax * sw * s, y: top - C.frameTop * sh * s, w: sw * s, h: sh * s };
+    const photo = canvas(); photo.g.drawImage(glass, pr0.x, pr0.y, pr0.w, pr0.h);
+    // the table under the base is cropped away: nothing of the photo below the cut line prints
+    const cutY = pr0.y + C.tableCut * sh * s;
+    photo.g.clearRect(0, cutY, W, H);
+    const sideY = pr0.y + C.sideCut[0] * sh * s, xl = pr0.x + C.sideCut[1] * sw * s, xr = pr0.x + C.sideCut[2] * sw * s;
+    photo.g.clearRect(0, sideY, xl, H); photo.g.clearRect(xr, sideY, W - xr, H);
+    const lv = levels(photo, C.lo, C.hi);
+    return { pr0, photo, lv, cutY, sideY, glassM: lumMask(lv, C.thr, { blur: 0.6 }) };
+  };
+  let ax = C.axis, B = build(ax);
+  for (let i = 0; i < 2; i++) {
+    const off = checkCentred(B.glassM, `hourglass pass ${i + 1}`, { rows: [top / H, B.sideY / H] });
+    if (Math.abs(off) <= 4) break;
+    ax += off / (sw * s); B = build(ax);
+  }
+  checkCentred(B.glassM, 'hourglass final', { rows: [top / H, B.sideY / H] });
+  const { pr0, photo, lv, cutY, glassM } = B;
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, photo); snap('place-hourglass', p); }
-  const lv = levels(photo, C.lo, C.hi);
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(lv, '#000'), 'source-over'); draw(p.g, lv, 'luminosity'); snap('step-threshold-1', p); }
-  const glassM = lumMask(lv, C.thr, { blur: 0.6 });
 
   // the ruler of minutes: 61 bars from margin to margin, every fifth taller, the band on 32-grid rows
   const neckY = pr0.y + C.neckY * sh * s, rN = Math.round((neckY - M) / GY32);

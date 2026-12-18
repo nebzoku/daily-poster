@@ -1536,6 +1536,44 @@ function repeatBlock(dst, lines, sides, { n = 3, lead = null } = {}) {
   return { R, tops, blockH, pitch };
 }
 
+// ---------- round 93: centre the subject by what it looks like, not by the picture's frame (Ben, 18 Dec 2026) ----------
+// opticalCentre(src, o): where the subject actually sits in an image, from its contents. The background is the median
+// colour of the image's border; the subject is every pixel further than o.thr (0..1, default 0.14) from it (or, with
+// o.lum, brighter than o.lum: for a lit object on black). For each row the silhouette's left and right edges give a
+// midpoint; the axis is the median of those midpoints (robust to side lighting, shadows and a stray handle), and
+// `mass` is the plain centroid for comparison. o.rows = [y0, y1] (fractions) limits it to a band (e.g. skip a table
+// or plinth). Returns fractions of the source's width and height: { x, y, mass, top, bottom, left, right }.
+// Use: put x on the sheet's centre line (W / 2 - x * drawnWidth) whenever an image or object is meant to be centred,
+// and log `optical` offsets in the template; checkCentred() measures the finished layer.
+function opticalCentre(src, o = {}) {
+  const sw = src.naturalWidth || src.width, sh = src.naturalHeight || src.height, s = Math.min(1, 480 / Math.max(sw, sh));
+  const w = Math.max(8, Math.round(sw * s)), h = Math.max(8, Math.round(sh * s));
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d');
+  g.drawImage(src, 0, 0, w, h); const d = g.getImageData(0, 0, w, h).data;
+  const px = (x, y) => { const q = (y * w + x) * 4; return [d[q], d[q + 1], d[q + 2], d[q + 3]]; };
+  const border = []; for (let x = 0; x < w; x++) border.push(px(x, 0), px(x, h - 1)); for (let y = 0; y < h; y++) border.push(px(0, y), px(w - 1, y));
+  const med = (a) => a.sort((p, q) => p - q)[a.length >> 1], bg = [0, 1, 2].map((k) => med(border.map((p) => p[k])));
+  const thr = (o.thr ?? 0.14) * 441, y0 = Math.floor((o.rows?.[0] ?? 0) * h), y1 = Math.ceil((o.rows?.[1] ?? 1) * h);
+  const isS = (x, y) => { const [r, gg, b, a] = px(x, y); if (a < 40) return false; if (o.lum != null) return (0.2126 * r + 0.7152 * gg + 0.0722 * b) / 255 > o.lum; return Math.hypot(r - bg[0], gg - bg[1], b - bg[2]) > thr; };
+  const mids = []; let sx = 0, n = 0, top = 1, bottom = 0, left = 1, right = 0;
+  const run = Math.max(2, Math.round(w * 0.006));   // ignore specks: an edge needs a few subject pixels in a row
+  for (let y = y0; y < y1; y++) {
+    let L = -1, R = -1, k = 0;
+    for (let x = 0; x < w; x++) { if (isS(x, y)) { k++; sx += x; n++; if (k >= run && L < 0) L = x - k + 1; } else k = 0; }
+    k = 0; for (let x = w - 1; x >= 0; x--) { if (isS(x, y)) { k++; if (k >= run) { R = x + k - 1; break; } } else k = 0; }
+    if (L >= 0 && R > L) { mids.push((L + R) / 2 / w); top = Math.min(top, y / h); bottom = Math.max(bottom, y / h); left = Math.min(left, L / w); right = Math.max(right, R / w); }
+  }
+  if (!mids.length) return { x: 0.5, y: 0.5, mass: 0.5, top: 0, bottom: 1, left: 0, right: 1, rowsUsed: 0 };
+  return { x: med([...mids]), y: (top + bottom) / 2, mass: n ? sx / n / w : 0.5, top, bottom, left, right, rowsUsed: mids.length };
+}
+// checkCentred(layer, name): measure a drawn layer (a mask or the image as placed on the sheet, transparent elsewhere)
+// and log how far its optical axis is from the centre line, in design px. Ben's tolerance: 4 px.
+function checkCentred(layer, name = 'subject', o = {}) {
+  const c = opticalCentre(layer, { lum: o.lum ?? 0.02, rows: o.rows }), off = (c.x - 0.5) * W;
+  console.log(`optical ${name}: axis ${(c.x * W).toFixed(1)} px, ${Math.abs(off) <= 4 ? 'centred' : 'OFF CENTRE'} by ${off.toFixed(1)} px`);
+  return off;
+}
+
 // ---------- round 77: a photograph as shot, printed subtly (Ben, 12 Dec 2026) ----------
 // photoPrint(src, fx, C): "you can still print photography, so we shouldn't just do it flat". The photo keeps
 // its own colours, but goes through a print process, subtly. C.photoFx:

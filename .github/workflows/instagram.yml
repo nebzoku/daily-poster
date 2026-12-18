@@ -63,6 +63,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/inspiration-catchup.sh || echo "::warning::Couldn't check the moodboard notes."
 
+      # 18 Dec 2026: two runs queued back to back (the 08:04 schedule and the 08:07 cron-job.org dispatch) both posted
+      # the brief's stories, because checkout gives the commit the run was TRIGGERED at, from before the first run had
+      # saved instagram/state.json. Read the latest state just before deciding what's due.
+      - name: Read the latest posting log
+        run: git fetch -q origin main && git checkout -q -B main origin/main && git log -1 --format='state as of %h %s'
+
       - name: Post what's due
         env:
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
@@ -103,5 +109,9 @@ jobs:
           git add instagram
           git diff --cached --quiet && exit 0
           git commit -m "Instagram: posted $(TZ=Europe/London date '+%F %H:%M')"
-          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done
-          echo "::warning::Couldn't save the Instagram log."
+          for i in 1 2 3 4; do
+            if git pull --rebase -q; then git push && exit 0; else git rebase --abort 2>/dev/null || true; fi
+            sleep $((i * 15))
+          done
+          # a conflict here means another run changed the log meanwhile (possibly a double post): fail loudly
+          echo "::error::Couldn't save the Instagram log."; exit 1

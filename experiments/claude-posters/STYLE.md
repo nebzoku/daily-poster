@@ -29,6 +29,23 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 92 (18 Dec 2026): no stock symbol of the subject, and no measuring device laid over the picture
+- **Skip the obvious motif** (Ben, 18 Dec, ditching 077 2, Anatomy of a Passing Hour: "the hourglass is too obvious a
+  motif"). For a story about time, an hourglass, clock or sundial is the first picture anyone would reach for, so it
+  makes the poster generic, even when the brief's own photo is a good one. When the story's subject is an abstract idea
+  (time, memory, luck), let the type or the data carry it (077 1 and 3: bars and a mosaic of years, which he picked),
+  or find a less literal image. Use the stock symbol only if it is turned into something unexpected, never as the
+  picture itself.
+- **No overlaid measurement as an extra layer** (same poster: the 61-bar minute ruler over the hourglass was "one
+  element too many and stops the poster being minimalist and chic"). A ruler, scale, graph or tick row laid over an
+  image is a second idea on top of the first. A poster gets the image OR the data graphic, and the headline. If the
+  measurement is the idea, it is the whole image (077 1's bars), not an overlay. Ask of every concept: could one
+  element go and the idea still read? If so, take it out.
+- **Minimal and chic is the aim:** paper, one ink or one flat field, big type, one move. Count the elements before
+  sending.
+- Also on 077 (Ben): 1A leads the carousel AND gets the making-of reel. When Ben names one poster for both, that
+  overrides Round 86's split for that day.
+
 ### Round 91 (17 Dec 2026): small type sits at the top, bottom or middle of its text box, on a grid line
 - **Never float type inside a text box** (Ben, 17 Dec, on the 076 Fly Me to Mexico reel: the box was drawn to the grid
   and the subline sat two thirds of the way down it). Like a real text frame, the type aligns to the very top of its

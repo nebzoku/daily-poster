@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-18",
+    "issue": 77,
+    "colour": "Lime",
+    "headline": "Time Flies When You're Older",
+    "bg": "#B5E643",
+    "thumb": "https://images.unsplash.com/photo-1749480744575-595215a55e7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "Necto Mono",
+    "text": "Libre Baskerville",
+    "css": "/fonts/libre/necto-mono.css"
+  },
+  {
     "date": "2026-12-17",
     "issue": 76,
     "colour": "Green",

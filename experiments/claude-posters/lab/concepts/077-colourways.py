@@ -27,7 +27,9 @@ cw2 = {
     'c': {**c2, 'bg': LIME, 'ink': DARK, 'type': DARK, 'text': DARK},
 }
 
-c3 = dict(finish='screen', stock='uncoated', lines=['The long', 'shortening', 'of years'], gap=20, years=80,
+L3, L5 = ['The long', 'shortening', 'of years'], ['The', 'long', 'shortening', 'of', 'years']
+# Ben, 18 Dec: option 3 (one word per line, the centred stretch) replaces the split layout as 3A-D
+c3 = dict(finish='screen', stock='uncoated', lines=L5, layout='stretch5', small={'mode': 'beside', 'i': 3}, gap=20, years=80,
           tags=[1, 2, 3, 5, 10, 20, 40], smallRow=26, furnCol=16, subCol=23, strips=True,
           furniture=FURN, subline=SUB1, hl=HL)
 cw3 = {
@@ -39,11 +41,11 @@ cw3 = {
 ways = {'c1': cw1, 'c2': cw2, 'c3': cw3}
 extra = os.environ.get('ONLY')
 json.dump(ways if not extra else {extra: ways[extra]}, open('077-colourways.json', 'w'), indent=1)
-L5 = ['The', 'long', 'shortening', 'of', 'years']
 opts = {
-    'o2': {**cw3['a'], 'layout': 'stretch3', 'small': {'mode': 'between', 'a': 0, 'b': 1}},
+    'o1': {**cw3['a'], 'layout': 'split', 'lines': L3, 'small': {'mode': 'split'}},
+    'o2': {**cw3['a'], 'layout': 'stretch3', 'lines': L3, 'small': {'mode': 'between', 'a': 0, 'b': 1}},
     'o3': {**cw3['a'], 'layout': 'stretch5', 'lines': L5, 'small': {'mode': 'beside', 'i': 3}},
-    'o4': {**cw3['a'], 'layout': 'centredTB', 'small': {'mode': 'between', 'a': 1, 'b': 2}},
+    'o4': {**cw3['a'], 'layout': 'centredTB', 'lines': L3, 'small': {'mode': 'between', 'a': 1, 'b': 2}},
     'o5': {**cw3['a'], 'layout': 'stretchLR', 'lines': L5, 'small': {'mode': 'between', 'a': 0, 'b': 1}},
 }
 json.dump(opts, open('077-c3-options.json', 'w'), indent=1)

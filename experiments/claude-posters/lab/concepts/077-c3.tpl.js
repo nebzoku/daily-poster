@@ -1,4 +1,4 @@
-// No. 077 · Concept 3 · Grid 32 · "The long / shortening // of years" · PP Eiko Heavy, sentence case. Re-inked 18 Dec.
+// No. 077 · Concept 3 · Grid 32 · "The / long / shortening / of / years" · PP Eiko Heavy, sentence case. Re-inked 18 Dec.
 // grid: 32
 // Composition: The whole sheet is the 32 x 32 grid filled cell by cell, in reading order, with the years of an
 //   eighty-year life, alternating lime and off-white paper. Each year gets cells in proportion to how long it feels:
@@ -19,7 +19,9 @@
 // Type: PP Eiko (Pangram Pangram, Caio Kondo), Heavy. Its page features Thin, Regular, Heavy and Medium Italic and
 //   sets its taglines in sentence case ("A tribute in type."), so: sentence case, Heavy for weight over the mosaic,
 //   tight tracking and interlocked lines. Small type in PP Neue Montreal Text Book, from its "pairs well with" list.
-// Headline arrangement: split top and bottom: a top block ranged right, a bottom line ranged left.
+// Headline arrangement: one word per line, the centred stretch (The / long / shortening / of / years, first cap on the
+//   top margin, last ink on the bottom margin), the small type either side of "of". Ben, 18 Dec, chose this (option 3)
+//   over the split top block right / bottom line left first sent.
 // Finish and paper: screen on uncoated, a standard flat ink (Ben, 18 Dec, STYLE Round 94: first sent as foil-satin on
 //   board, but a block foil is printed over a flat coloured stock, almost never over printed ink like the mosaic, and
 //   that was throwing the poster off).

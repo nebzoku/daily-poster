@@ -48,6 +48,9 @@ opts = {
     'o4': {**cw3['a'], 'layout': 'centredTB', 'lines': L3, 'small': {'mode': 'between', 'a': 1, 'b': 2}},
     'o5': {**cw3['a'], 'layout': 'stretchLR', 'lines': L5, 'small': {'mode': 'between', 'a': 0, 'b': 1}},
 }
+# Ben, 18 Dec: one green ink and paper, the words revealed by masking (three greens to compare)
+for k, ink in (('g1', LIME), ('g2', '#84A92F'), ('g3', DARK)):
+    opts[k] = {**cw3['a'], 'mask': True, 'years1': ink, 'hl': ink, 'text': ink, 'type': ink}
 json.dump(opts, open('077-c3-options.json', 'w'), indent=1)
 json.dump({'c1': 'time-flies-when-youre-older', 'c2': 'anatomy-of-a-passing-hour', 'c3': 'the-long-shortening-of-years'},
           open('077-names.json', 'w'), indent=1)

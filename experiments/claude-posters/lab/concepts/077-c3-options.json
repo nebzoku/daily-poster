@@ -214,5 +214,140 @@
   "type": "#000000",
   "text": "#192400",
   "strip": "#F2F5EC"
+ },
+ "g1": {
+  "finish": "screen",
+  "stock": "uncoated",
+  "lines": [
+   "The",
+   "long",
+   "shortening",
+   "of",
+   "years"
+  ],
+  "layout": "stretch5",
+  "small": {
+   "mode": "beside",
+   "i": 3
+  },
+  "gap": 20,
+  "years": 80,
+  "tags": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   40
+  ],
+  "smallRow": 26,
+  "furnCol": 16,
+  "subCol": 23,
+  "strips": true,
+  "furniture": [
+   "(Daily Poster)",
+   "(No. 077)",
+   "(Friday 18 December)",
+   "(The Guardian)"
+  ],
+  "subline": "Physicist Jim Al-Khalili explains why the years seem to shorten as we grow older.",
+  "hl": "#B5E643",
+  "paper": "#F2F5EC",
+  "years1": "#B5E643",
+  "type": "#B5E643",
+  "text": "#B5E643",
+  "strip": "#F2F5EC",
+  "mask": true
+ },
+ "g2": {
+  "finish": "screen",
+  "stock": "uncoated",
+  "lines": [
+   "The",
+   "long",
+   "shortening",
+   "of",
+   "years"
+  ],
+  "layout": "stretch5",
+  "small": {
+   "mode": "beside",
+   "i": 3
+  },
+  "gap": 20,
+  "years": 80,
+  "tags": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   40
+  ],
+  "smallRow": 26,
+  "furnCol": 16,
+  "subCol": 23,
+  "strips": true,
+  "furniture": [
+   "(Daily Poster)",
+   "(No. 077)",
+   "(Friday 18 December)",
+   "(The Guardian)"
+  ],
+  "subline": "Physicist Jim Al-Khalili explains why the years seem to shorten as we grow older.",
+  "hl": "#84A92F",
+  "paper": "#F2F5EC",
+  "years1": "#84A92F",
+  "type": "#84A92F",
+  "text": "#84A92F",
+  "strip": "#F2F5EC",
+  "mask": true
+ },
+ "g3": {
+  "finish": "screen",
+  "stock": "uncoated",
+  "lines": [
+   "The",
+   "long",
+   "shortening",
+   "of",
+   "years"
+  ],
+  "layout": "stretch5",
+  "small": {
+   "mode": "beside",
+   "i": 3
+  },
+  "gap": 20,
+  "years": 80,
+  "tags": [
+   1,
+   2,
+   3,
+   5,
+   10,
+   20,
+   40
+  ],
+  "smallRow": 26,
+  "furnCol": 16,
+  "subCol": 23,
+  "strips": true,
+  "furniture": [
+   "(Daily Poster)",
+   "(No. 077)",
+   "(Friday 18 December)",
+   "(The Guardian)"
+  ],
+  "subline": "Physicist Jim Al-Khalili explains why the years seem to shorten as we grow older.",
+  "hl": "#192400",
+  "paper": "#F2F5EC",
+  "years1": "#192400",
+  "type": "#192400",
+  "text": "#192400",
+  "strip": "#F2F5EC",
+  "mask": true
  }
 }

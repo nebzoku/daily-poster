@@ -29,6 +29,8 @@
 //   C.layout 'split' (as sent), 'stretch3' (three lines centred, top margin, middle, bottom margin), 'stretch5' (one
 //   word per line, centred stretch), 'centredTB' (centred top block and centred bottom line), 'stretchLR' (one word per
 //   line alternating left and right); C.small places the small type for the centred ones. See 077-c3-options.json.
+// C.mask (Ben, 18 Dec, to try): one green ink and the paper only; each letter flips the year under it (paper over ink,
+//   ink over paper), so the words are revealed by the mosaic rather than printed over it.
 // Highlight: the eightieth year, bottom right.
 // Mood check: gentle and wistful, not morbid: the bright lime years at the top carry it.
 window.POSTER = async () => {
@@ -114,7 +116,12 @@ window.POSTER = async () => {
   snapLines(tint(head, C.type), R);
   const pr = (gg, k) => {
     printAll(gg, C, { seed: N + 1, bg: C.paper, wear: 0.08 * k, spread: Math.min(0.85, 0.15 * k) });
-    printHead(gg, head, C.type, C.finish, { bg: C.paper, seed: N + 2, wear: (HS.ink.wear ?? 0.3) * k, spread: Math.min(0.85, (HS.ink.spread ?? 0.3) * k), light: 0.5 });
+    const ik = { wear: (HS.ink.wear ?? 0.3) * k, spread: Math.min(0.85, (HS.ink.spread ?? 0.3) * k), light: 0.5 };
+    if (C.mask) {   // Ben, 18 Dec: one green ink and the paper; the words revealed by masking the years, not printed on top
+      const yrs = union(ink, last);
+      printHead(gg, inter(head, yrs), C.paper, C.finish, { ...ik, bg: C.years1, seed: N + 2 });
+      printHead(gg, cut(head, yrs), C.years1, C.finish, { ...ik, bg: C.paper, seed: N + 5 });
+    } else printHead(gg, head, C.type, C.finish, { ...ik, bg: C.paper, seed: N + 2 });
   };
   inkTrials(out, pr);
   pr(g, 1);

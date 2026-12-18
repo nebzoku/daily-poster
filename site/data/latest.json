@@ -311,7 +311,12 @@
         "creator": "noitamina_",
         "creatorUrl": "https://sketchfab.com/noitamina_"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-18/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "pocket watch",
@@ -326,7 +331,12 @@
         "creator": "K-",
         "creatorUrl": "https://sketchfab.com/K-"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-18/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "sundial",
@@ -344,6 +354,11 @@
       "texture": {
         "title": "Granite Tile 04",
         "url": "https://polyhaven.com/a/granite_tile_04"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-18/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

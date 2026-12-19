@@ -29,6 +29,21 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 95 (19 Dec 2026): space a headline in its box by the x-height and the baseline, not the ink
+- **The eye compares the white space optically** (Ben, 19 Dec, on 078 2B, The naming / of the shrew, centred in its
+  cream band: the ink-to-edge gaps were equal but the top looked tighter). In **sentence case**, the gap from the box's
+  top edge to the first line's **x-height** equals the gap from the last line's **baseline** to the box's bottom edge:
+  ascenders and capitals poke up into the top gap and descenders hang into the bottom one, and neither counts. In
+  **all caps**, measure from the first line's **cap height** instead (with caps, ink-to-edge already looks right).
+- Applies wherever a headline is spaced inside something: a band, a box, a strip, a panel, the space between two
+  rules or between an image and an edge. If the gaps can't match, make the box taller (Ben: "making the strip taller
+  to account for it"), keeping the box itself where the layout wants it (078 2B: the band stays centred on the sheet).
+- **How:** `opticalSpan(lines, R, { caps })` in `lib.js` gives the block's optical top (x-height or cap line) and its
+  last baseline; centre that span in the box (`concepts/078-c2.tpl.js`, `C.bandY`). Small type in a gap under the
+  headline sits in the middle of the gap from that baseline to the edge.
+- Check before sending: for every boxed or banded headline, measure x-height (or cap height) to the top edge and
+  baseline to the bottom edge; they match within 4 px.
+
 ### Round 94 (18 Dec 2026): a foil or emboss sits on flat paper, not over printed ink
 - **Raised and foiled type goes on a flat sheet of coloured stock** (Ben, 18 Dec, on 077 3A, the Eiko headline in
   graphite foil over the lime-and-paper year mosaic: "whenever you see embossed type like that it's usually over a flat

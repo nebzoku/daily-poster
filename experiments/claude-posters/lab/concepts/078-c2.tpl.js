@@ -189,7 +189,7 @@ window.POSTER = async () => {
   }
   else R = pinInterlock(head, HS.lines, C.sides, LAY === 'middle' ? HS.lines.length : C.split, C.caps ? 12 : 6);
   if (LAY === 'middle') {   // the block AND its small type (Ben, 3 Dec: the hippo's subline was pushed into the drawing) centred in the band together
-    const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)) + (C.bandY ? 0 : smallH), mid = C.bandY ? (C.bandY[0] + C.bandY[1]) / 2 : (band[0] + band[1]) / 2, dy = Math.round(mid - (y0 + y1) / 2);   // Ben, 19 Dec: with C.bandY the headline alone is centred in the band, the same gap above and below it
+    const os = C.bandY ? opticalSpan(HS.lines, R, { caps: C.caps }) : null, y0 = os ? os.top : Math.min(...R.map((r) => r.y)), y1 = os ? os.bottom : Math.max(...R.map((r) => r.y + r.h)) + smallH, mid = C.bandY ? (C.bandY[0] + C.bandY[1]) / 2 : (band[0] + band[1]) / 2, dy = Math.round(mid - (y0 + y1) / 2);   // Ben, 19 Dec (Round 95): with C.bandY the headline alone is centred in the band OPTICALLY: band top to the first line's x-height (cap height in caps) = last baseline to band foot
     const moved = canvas(); offset(moved.g, head, 0, dy); head = moved; R = R.map((r) => ({ ...r, y: r.y + dy }));
   }
   // each headline block's band: the scamp's most common colour there, made flat
@@ -241,7 +241,8 @@ window.POSTER = async () => {
   const fb = top ? M + Math.ceil((fb0 - M) / GY32) * GY32 : M + Math.floor((fb0 - M) / GY32) * GY32;   // on a 32-grid row line (Round 91)
   // Ben, 19 Dec: the small type sits exactly in the middle of the gap between the headline and the band's foot (Round 91's middle of its box)
   const capS = (() => { const cg2 = canvas(10, 10).g; cg2.font = `500 16px "${C.text_font}"`; return cg2.measureText('H').actualBoundingBoxAscent; })();
-  const fbM = C.bandY ? Math.round(Math.max(...R.map((r) => r.y + r.h)) + (C.bandY[1] - Math.max(...R.map((r) => r.y + r.h)) - (capS + 16 * 0.9 * (C.furniture.length - 1))) / 2) : null;
+  const lastBase = C.bandY ? opticalSpan(HS.lines, R, { caps: C.caps }).bottom : 0;
+  const fbM = C.bandY ? Math.round(lastBase + (C.bandY[1] - lastBase - (capS + 16 * 0.9 * (C.furniture.length - 1))) / 2) : null;
   const sm = canvas();
   // is the bottom of the sheet plain (one colour across, at least 1.2 rows up from the bottom margin, clear of the headline)?
   const bottomFree = LAY !== 'block' && LAY !== 'stretch' && (() => {

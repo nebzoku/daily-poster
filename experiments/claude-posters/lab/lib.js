@@ -1519,6 +1519,18 @@ function busyBehind(src, r) {
   for (let j = 0; j < h; j += 5) for (let i = 0; i < w; i += 5) { const q = (j * w + i) * 4, l = (0.2126 * d[q] + 0.7152 * d[q + 1] + 0.0722 * d[q + 2]) / 255; s1 += l; s2 += l * l; n++; }
   return n ? Math.sqrt(Math.max(0, s2 / n - (s1 / n) ** 2)) : 0;
 }
+// Ben, 19 Dec 2026 (STYLE Round 95): the OPTICAL top and bottom of a set headline block, for spacing it inside a box or
+// band. The eye compares the white space to the x-height and the baseline, not to the ink: in sentence case the top is
+// the first line's x-height line (ascenders and capitals poke above it), in all caps the first line's cap height; the
+// bottom is always the last line's baseline (descenders hang below it). Centre [top, bottom] in the box so the gap
+// from its top edge to the top equals the gap from the bottom to its bottom edge. lines: the set lines (setOptical /
+// inkSafe objects) in the order of R, the placed ink rects.
+function opticalSpan(lines, R, { caps = false } = {}) {
+  const t0 = lines[0], tn = lines[lines.length - 1], o = t0.o, g = canvas(10, 10).g;
+  g.font = `${o.style || 'normal'} ${o.weight || 400} ${o.size}px "${o.font}"`;
+  const top = R[0].y + (t0.base - t0.box.y) - g.measureText(caps ? 'H' : 'x').actualBoundingBoxAscent;
+  return { top, bottom: R[R.length - 1].y + (tn.base - tn.box.y) };
+}
 // The headline repeated (Ben, 8 Dec 2026, STYLE Round 68, from the Radioactive Man reference): the WHOLE headline
 // block set two or three times down the layout, identical, at one size, evenly spaced, each with a thin info row (the
 // furniture on one line) just above it, not a small texture of many rows. Places `lines` (set lines, ranged per sides)

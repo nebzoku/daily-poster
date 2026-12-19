@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 96 (19 Dec 2026): never hand-edit an illustration
+- **Don't patch the drawing** (Ben, 19 Dec, after two tries at resizing a leg on 078 1A, Small Enough to Miss: "don't
+  try and fix illustrations ... they look crap and badly executed ... obviously been edited"). Never cut, scale, move
+  or repaint parts of a scamp: no enlarged limbs, no moved hands or objects, no filled-in gaps. A patched drawing reads
+  as edited straight away and is worse than the flaw it fixes.
+- **If a scamp has a flaw, either use it as drawn or ask for a new drawing.** Say what's wrong in the morning message
+  and offer a redraw through the illustration machine (a line in `requests/illo-test.txt`, pushed, which draws new
+  scamps in CI); pick another scamp when the flaw is bad. Spot it before sending: check each figure's limbs for
+  depth (the leg or arm nearer the camera is never the smaller one; the shoes show which foot is which: the inside
+  of one foot, the outside of the other) as well as the limb checker's counts.
+- Crops, colourway swaps, the palette snap and the calming round the type (`illo-scamp.tpl.js`) are not edits to the
+  drawing and stay. Placing type where the scamp left plain ground, sliding the whole drawing (`C.inset`) and cropping
+  it are fine.
+
 ### Round 95 (19 Dec 2026): space a headline in its box by the x-height and the baseline, not the ink
 - **The eye compares the white space optically** (Ben, 19 Dec, on 078 2B, The naming / of the shrew, centred in its
   cream band: the ink-to-edge gaps were equal but the top looked tighter). In **sentence case**, the gap from the box's

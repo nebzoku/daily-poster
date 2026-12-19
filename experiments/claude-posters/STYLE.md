@@ -29,19 +29,24 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 96 (19 Dec 2026): never hand-edit an illustration
-- **Don't patch the drawing** (Ben, 19 Dec, after two tries at resizing a leg on 078 1A, Small Enough to Miss: "don't
-  try and fix illustrations ... they look crap and badly executed ... obviously been edited"). Never cut, scale, move
-  or repaint parts of a scamp: no enlarged limbs, no moved hands or objects, no filled-in gaps. A patched drawing reads
-  as edited straight away and is worse than the flaw it fixes.
-- **If a scamp has a flaw, either use it as drawn or ask for a new drawing.** Say what's wrong in the morning message
-  and offer a redraw through the illustration machine (a line in `requests/illo-test.txt`, pushed, which draws new
-  scamps in CI); pick another scamp when the flaw is bad. Spot it before sending: check each figure's limbs for
-  depth (the leg or arm nearer the camera is never the smaller one; the shoes show which foot is which: the inside
-  of one foot, the outside of the other) as well as the limb checker's counts.
+### Round 96 (19 Dec 2026): an edit to an illustration must be invisible, or it doesn't happen
+- **Edits are fine only where no viewer could spot them** (Ben, 19 Dec, on 078). Moving the hand and magnifying glass
+  up inside the flat yellow on 078 2B left no evidence and was fine. The two tries at resizing a leg on 078 1A, Small
+  Enough to Miss, both showed: a line round the top of the sock (attempt 1) and a second hiking sock overlaid on the
+  first (attempt 2). Ben: "they look crap and badly executed ... obviously been edited".
+- **What can work:** moving a whole, self-contained object across a flat field of one colour, where the gap it leaves
+  is refilled with that same flat colour and nothing else has to be redrawn (2B's hand and lens). **What can't:**
+  scaling or redrawing part of a figure (a limb, a sock, a shoe), anything where the old and new pieces overlap, or
+  where outlines, textures or folds have to join up. Those leave seams, doubled edges and duplicated detail.
+- **Check every edit at 1:1 before sending:** no seam or outline where the piece was cut, no doubled shapes, no ghost
+  of the old position, the line weight matching. If any tell shows, undo it.
+- **Otherwise use the scamp as drawn or ask for a redraw.** Say what's wrong in the morning message and offer a new
+  drawing through the illustration machine (a line in `requests/illo-test.txt`, pushed, which draws new scamps in CI),
+  or pick another scamp. Spot flaws before sending: check each figure's limbs for depth (the leg or arm nearer the
+  camera is never the smaller one; the shoes show which foot is which, the inside of one foot and the outside of the
+  other) as well as the limb checker's counts.
 - Crops, colourway swaps, the palette snap and the calming round the type (`illo-scamp.tpl.js`) are not edits to the
-  drawing and stay. Placing type where the scamp left plain ground, sliding the whole drawing (`C.inset`) and cropping
-  it are fine.
+  drawing, and neither are sliding the whole drawing (`C.inset`) or cropping it.
 
 ### Round 95 (19 Dec 2026): space a headline in its box by the x-height and the baseline, not the ink
 - **The eye compares the white space optically** (Ben, 19 Dec, on 078 2B, The naming / of the shrew, centred in its

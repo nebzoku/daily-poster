@@ -837,6 +837,17 @@
       "slot": "2026-12-19 08:00",
       "at": "2026-12-19T08:10:48.554Z",
       "id": "17885313120543813,18001654680063247,18129168364901728,17958776079344068,18116861816582161,18443892268195625,17903427711399456,18399767458160360,18121419052821036"
+    },
+    "poster:showcase/077-time-flies-when-youre-older.jpg": {
+      "slot": "2026-12-19 10:30",
+      "at": "2026-12-19T10:44:28.343Z",
+      "id": "17955372210057864"
+    },
+    "poster:showcase/077-the-long-shortening-of-years.jpg": {
+      "slot": "2026-12-19 10:30",
+      "at": "2026-12-19T10:44:28.343Z",
+      "id": "17955372210057864",
+      "in": "poster:showcase/077-time-flies-when-youre-older.jpg"
     }
   },
   "slots": {
@@ -867,7 +878,8 @@
     "2026-12-17 10:30": "poster:showcase/075-one-cell-finds-the-way.jpg",
     "2026-12-18 08:00": "stories:2026-12-18",
     "2026-12-18 10:30": "poster:showcase/076-millions-arrive-on-paper-wings.jpg",
-    "2026-12-19 08:00": "stories:2026-12-19"
+    "2026-12-19 08:00": "stories:2026-12-19",
+    "2026-12-19 10:30": "poster:showcase/077-time-flies-when-youre-older.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

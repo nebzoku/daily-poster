@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-19",
+  "style": "a",
+  "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Teal",
+    "hex": "#4CEBEB",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Small Enough to Miss",
+      "angle": "worm's-eye from the trail surface, one-point perspective down a receding mountain path",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew on the trail edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line with flat colour, one cel-shadow tone per surface, thin hatched texture, stepped bands only in the sky, risograph feel with paper grain. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black and white plus tints and shades. The top 30% of the picture is plain flat cream (#F1E5B8) sky with no detail at all. Camera is flat on the ground of a gravel trail in Colorado's San Juan mountains, worm's-eye, the path receding in one-point perspective between hatched tufts of alpine grass and scattered stones, jagged peaks low on the horizon below the sky. In the foreground bottom-left sits a tiny long-nosed shrew, small but clearly drawn with whiskers and tiny feet. Two hikers walk away along the path in the middle distance, seen from behind, absorbed in conversation, never glancing down. Left: a tall woman, skin #F1E5B8, in a long boxy small-check wool coat in grey-brown over a longer dark drapey skirt, slouchy grey ribbed socks, chunky olive trail sneakers, hair in a claw clip. Right: a stocky older man, skin #5A4A2A, in an unstructured dark chore jacket open over a dark work shirt, faded khaki work pants with deep rolled cuffs, chunky dark hiking boots with light laces, flat cap. Each pair of shoes is a mirrored left and right with correct depth, the nearer leg never smaller than the far one. Faces not visible. Five-fingered hands, natural anatomy. No text or logos. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman in checked coat (left), seen from behind, hand 1: Only three finger shapes are clearly drawn, and they look like a mitten with no knuckles or joints.; The thumb is unclear. A thin sliver on the inner edge could be the thumb, but it is not separated from the palm and does not read as a thumb for a hanging right hand seen from behind.; The hand bends sharply at the wrist and hooks inward towards the coat. The wrist and palm are wide and blocky, and the hand does not look anatomically natural.; The finger lines are two simple parallel strokes. It is not clear whether the fingers are separate or fused.",
+          "Man in flat cap and black jacket (right), seen from behind, hand 1: The fingers cannot be counted one by one. The curled lower fingers are fused into one lumpy shape with only a few outline strokes.; The long, dotted digit on the right is forked away from the main hand like a separate prong. It is not clear whether it is the thumb or the index finger.; The thumb is on the wrong side. For a left hand hanging with the back towards us, the thumb should be on the outer (viewer's left) side or hidden at the front. Here the only separate digit is on the inner side, next to the man's body and trouser leg.; The hand's structure is hard to read. The wrist and palm blend into a single shape, with inconsistent shading (flat brown on one half, halftone dots on the other), so the hand looks malformed."
+        ],
+        "people": [
+          {
+            "who": "Woman in checked coat (left), seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.43,
+                0.53,
+                0.49,
+                0.58
+              ]
+            ],
+            "feetBox": [
+              0.28,
+              0.69,
+              0.47,
+              0.79
+            ]
+          },
+          {
+            "who": "Man in flat cap and black jacket (right), seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.54,
+                0.53,
+                0.6,
+                0.59
+              ]
+            ],
+            "feetBox": [
+              0.58,
+              0.55,
+              0.78,
+              0.79
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in checked coat (left), seen from behind",
+            "part": "hand 1",
+            "arm": "The boxed arm is the woman's RIGHT arm. She is seen from behind, so her right arm is on the viewer's right. It runs down from her right shoulder inside the checked coat sleeve. The hand hangs at her side, and we see its outer back or side, with the thumb side towards her body (viewer's left).",
+            "fingers": [
+              "Thin strip on the left against the coat, possibly the thumb, but it is not clearly separate",
+              "Upper finger, probably the index, curling left",
+              "Middle finger, curling left",
+              "Lower finger, probably the ring or little finger, curling left",
+              "Any remaining finger is hidden"
+            ],
+            "pass": false,
+            "problems": [
+              "Only three finger shapes are clearly drawn, and they look like a mitten with no knuckles or joints.",
+              "The thumb is unclear. A thin sliver on the inner edge could be the thumb, but it is not separated from the palm and does not read as a thumb for a hanging right hand seen from behind.",
+              "The hand bends sharply at the wrist and hooks inward towards the coat. The wrist and palm are wide and blocky, and the hand does not look anatomically natural.",
+              "The finger lines are two simple parallel strokes. It is not clear whether the fingers are separate or fused."
+            ]
+          },
+          {
+            "who": "Woman in checked coat (left), seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind, so the woman's left leg is on the left of the picture and her right leg is on the right. The inner side of the left leg faces right. The inner side of the right leg faces left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in flat cap and black jacket (right), seen from behind",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the flat cap and black jacket, who is seen from behind. It comes from his arm on the viewer's left, which is his LEFT arm. It hangs down by his side. We see it from behind, so mostly the back of the hand or its outer edge. The thumb should be on the viewer's left (outer side) if the back of the hand faces us, or hidden at the front edge if we see it side-on.",
+            "fingers": [
+              "a long, narrow, dotted-shaded digit hanging straight down on the viewer's right, on the body side (could be a thumb or an index finger; unclear)",
+              "a smooth, tapered, brown hand mass on the left with a curled lump at the bottom that could be two or three fingers merged together (middle, ring and little cannot be told apart)"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers cannot be counted one by one. The curled lower fingers are fused into one lumpy shape with only a few outline strokes.",
+              "The long, dotted digit on the right is forked away from the main hand like a separate prong. It is not clear whether it is the thumb or the index finger.",
+              "The thumb is on the wrong side. For a left hand hanging with the back towards us, the thumb should be on the outer (viewer's left) side or hidden at the front. Here the only separate digit is on the inner side, next to the man's body and trouser leg.",
+              "The hand's structure is hard to read. The wrist and palm blend into a single shape, with inconsistent shading (flat brown on one half, halftone dots on the other), so the hand looks malformed."
+            ]
+          },
+          {
+            "who": "Man in flat cap and black jacket (right), seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind: the picture-left leg is the man's LEFT leg and the picture-right leg is his RIGHT leg. The left leg's inner side faces picture-right. The right leg's inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right (toward the other leg). The boot is turned slightly outward, with the toe and laces pointing left and the outer side facing the viewer.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left (toward the other leg). The sole is fuller and more curved on the right edge, which is the outside.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Small Enough to Miss",
+      "angle": "very high angle, straight down from above onto a mountain trail",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew beside a rock at the trail edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, thin hatched grass blades and gravel texture, hard-edged shadow shapes, risograph print feel with paper grain. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black and white plus tints and shades. The top 30% of the picture is plain flat #F1E5B8 ground colour with no lines or detail, no heads and no objects. Below it, the camera looks straight down from high above at a narrow dirt trail winding diagonally through alpine tundra in Colorado's San Juan mountains, with hatched grass tufts, small yellow (#F1CF43) flower dots, lichen-stained boulders and hard long shadows. Two hikers walk the trail, seen from above and behind, tiny heads and shoulders, mid-stride, chatting and looking at the far view. One is a broad man, skin #A88C3A, in a boxy dark fleece with funnel collar, off-white cropped straight trousers, chunky black lug-sole hiking boots, round tinted sunglasses pushed up. The other is a slim older woman, skin #F1E5B8, in a bright cropped rib-knit funnel-neck sweater in yellow over a gingham shirt with tails out, full dark drawstring midi skirt, chunky lace-up work boots, square glasses, grey bun. Boots are mirrored left and right pairs with true depth. A small shrew crouches by a rock at the trail edge, just ahead of their feet, unnoticed, with a tiny cast shadow. No text, no logos. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Bald man in black jacket and cream trousers (left), hand 1: The curled fingers at the bottom are fused into one tapering mass with a few parallel lines. You can't count them one by one, and it is unclear whether there are two, three or four.; The thumb is a short, stubby lobe. It looks more like a bulge of the hand than a proper thumb, and it doesn't clearly connect to the palm.; The palm creases show a palm view. His back is to us and his arm hangs at his side, so we should see the back or edge of the hand. The thumb placement and hand orientation therefore don't fit a left hand hanging naturally.; The overall hand shape is ambiguous and blobby, so the anatomy doesn't read as five clear digits.",
+          "Bald man in black jacket and cream trousers (left), hand 2: The hand is a mitten-like blob. Four fingers are not drawn as separate digits and cannot be counted one by one.; The fingers look fused. A few hatch lines on the right edge stand in for finger separations.; The thumb is not clearly shown. The small loop at the bottom left could be a thumb or a curled finger, so which hand this is cannot be confirmed from the drawing.; The wrist and cuff join is awkward. The hand bulges and then hooks sharply inward at the bottom, which reads as a lumpy, boneless shape rather than a relaxed right hand.",
+          "Bald man in black jacket and cream trousers (left), feet: Both boots point right and show the same side view, so they are copies of each other, not mirror images.; The right-leg boot has its inside on the picture-right, away from the left leg. Its fuller outer curve faces the other foot. swap: draw the left shoe on the right leg.",
+          "Older woman in yellow sweater and black skirt (right), hand 1: The hand is a mitten-like wedge. The fingers are drawn as a few long parallel lines that run together into two blunt tips at the bottom.; The fingers are fused. The lines suggest about three or four fingers, but they cannot be counted one by one and only two tips are visible.; There is no distinct thumb. A hanging right hand seen from the back should show the thumb on the viewer's left, but that side is just a smooth bulge.; The hand is flat and wide, and it joins the forearm in a stiff, slightly kinked way, so the wrist looks odd.",
+          "Older woman in yellow sweater and black skirt (right), feet: The two boots look like the same boot drawn twice, not a mirrored pair. Both have the toe pointing right, the laces on top, and the heel counter at the lower left. The left boot's inside is on the right, toward the other leg, so it is correct. The right boot has the same orientation, so its inside is also on the right, facing away from the left leg. That makes it the wrong shoe for that leg. Swap: draw the left shoe on the right leg, so the right foot has a proper right boot with its inside on the left."
+        ],
+        "people": [
+          {
+            "who": "Bald man in black jacket and cream trousers (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.24,
+                0.55,
+                0.3,
+                0.6
+              ],
+              [
+                0.45,
+                0.56,
+                0.51,
+                0.6
+              ]
+            ],
+            "feetBox": [
+              0.25,
+              0.57,
+              0.47,
+              0.79
+            ]
+          },
+          {
+            "who": "Older woman in yellow sweater and black skirt (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.69,
+                0.51,
+                0.74,
+                0.55
+              ]
+            ],
+            "feetBox": [
+              0.54,
+              0.6,
+              0.73,
+              0.69
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Bald man in black jacket and cream trousers (left)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the bald man in the black jacket and cream trousers. He is walking away from us, so his back is to the viewer. The arm hangs from the shoulder on the viewer's left, which makes it his LEFT arm. It is shown hanging down with the hand loosely curled. We seem to see the palm side, with the thumb on the viewer's right, towards his body.",
+            "fingers": [
+              "thumb (short rounded lobe on the viewer's right, split off by a notch)",
+              "index (curled, lower left)",
+              "middle (curled, merged with its neighbour)",
+              "ring or little (unclear, one or two fused slivers at the bottom)"
+            ],
+            "pass": false,
+            "problems": [
+              "The curled fingers at the bottom are fused into one tapering mass with a few parallel lines. You can't count them one by one, and it is unclear whether there are two, three or four.",
+              "The thumb is a short, stubby lobe. It looks more like a bulge of the hand than a proper thumb, and it doesn't clearly connect to the palm.",
+              "The palm creases show a palm view. His back is to us and his arm hangs at his side, so we should see the back or edge of the hand. The thumb placement and hand orientation therefore don't fit a left hand hanging naturally.",
+              "The overall hand shape is ambiguous and blobby, so the anatomy doesn't read as five clear digits."
+            ]
+          },
+          {
+            "who": "Bald man in black jacket and cream trousers (left)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the bald man in the black jacket and cream trousers. He is seen from behind, walking away from us, so the arm on the viewer's right is his RIGHT arm. The sleeve runs from his right shoulder down to the cuff, and the hand hangs relaxed at his side. We see the back of the hand, with the thumb side towards the viewer's left, which is the front of his body.",
+            "fingers": [
+              "a rounded loop at the bottom left, possibly the thumb tip or a curled fingertip",
+              "a few short ink lines on the right edge that could suggest the other fingers, but no separate fingers can be told apart"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a mitten-like blob. Four fingers are not drawn as separate digits and cannot be counted one by one.",
+              "The fingers look fused. A few hatch lines on the right edge stand in for finger separations.",
+              "The thumb is not clearly shown. The small loop at the bottom left could be a thumb or a curled finger, so which hand this is cannot be confirmed from the drawing.",
+              "The wrist and cuff join is awkward. The hand bulges and then hooks sharply inward at the bottom, which reads as a lumpy, boneless shape rather than a relaxed right hand."
+            ]
+          },
+          {
+            "who": "Bald man in black jacket and cream trousers (left)",
+            "part": "feet",
+            "legs": "The man is seen from behind. His left leg is on the picture-left (the front leg, ending in the boot at lower left). His right leg is on the picture-right (the rear leg, ending in the boot at right). The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both boots point right and show the same side view, so they are copies of each other, not mirror images.",
+              "The right-leg boot has its inside on the picture-right, away from the left leg. Its fuller outer curve faces the other foot. swap: draw the left shoe on the right leg."
+            ]
+          },
+          {
+            "who": "Older woman in yellow sweater and black skirt (right)",
+            "part": "hand 1",
+            "arm": "The older woman in the yellow sweater and black skirt, seen from behind, so the boxed arm on the viewer's right is her RIGHT arm. It hangs down at her side and we see the back of the hand. The thumb should be on the viewer's left, the side nearest her body.",
+            "fingers": [
+              "index (merged with the others)",
+              "middle (merged)",
+              "ring (merged)",
+              "little (right edge, merged)"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a mitten-like wedge. The fingers are drawn as a few long parallel lines that run together into two blunt tips at the bottom.",
+              "The fingers are fused. The lines suggest about three or four fingers, but they cannot be counted one by one and only two tips are visible.",
+              "There is no distinct thumb. A hanging right hand seen from the back should show the thumb on the viewer's left, but that side is just a smooth bulge.",
+              "The hand is flat and wide, and it joins the forearm in a stiff, slightly kinked way, so the wrist looks odd."
+            ]
+          },
+          {
+            "who": "Older woman in yellow sweater and black skirt (right)",
+            "part": "feet",
+            "legs": "She is seen from behind. Her LEFT leg is the lower-left leg in the crop, and her RIGHT leg is the upper-right leg. The inner side of the left leg faces right, toward the right leg. The inner side of the right leg faces left, toward the left leg.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two boots look like the same boot drawn twice, not a mirrored pair. Both have the toe pointing right, the laces on top, and the heel counter at the lower left. The left boot's inside is on the right, toward the other leg, so it is correct. The right boot has the same orientation, so its inside is also on the right, facing away from the left leg. That makes it the wrong shoe for that leg. Swap: draw the left shoe on the right leg, so the right foot has a proper right boot with its inside on the left."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Small Enough to Miss",
+      "angle": "split high-angle composition: distant skyline above, top-down trail below",
+      "headlineZone": "middle",
+      "highlightElement": "the tiny shrew on the trail",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line with flat colour, one cel-shadow tone per surface, thin-line hatching, stepped sky bands, risograph feel with paper grain. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black and white plus tints and shades. A plain band across the middle third of the picture, edge to edge, is flat #F1E5B8 with no lines or detail; nothing crosses it. In the top third: a wide stepped-band sky in pale yellow tints above the jagged, snow-streaked San Juan mountain ridge of south-west Colorado, with a line of three tiny hikers with poles silhouetted on the skyline. In the bottom third: the camera looks steeply down onto a dusty trail with hatched grass edges and pebbles. Two hikers are passing at the bottom edge, cropped by the frame at the knee, so only legs and boots show: one wears light wide-leg trousers cuffed once and dark high-top canvas sneakers, skin #757265; the other wears long dark drapey skirt hem and chunky olive trail sneakers with slouchy grey socks, skin #F1E5B8. Mirrored left and right shoes with correct depth, the nearer leg never smaller than the far. Between them, mid-trail and unnoticed, a tiny whiskered shrew scurries, with a small hard shadow. No text, no logos. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Three tiny hikers on distant ridge (silhouettes): 6 arms, 6 legs, 6 hands, 6 feet"
+        ],
+        "people": [
+          {
+            "who": "Left foreground person in cuffed light trousers and black high-top sneakers",
+            "arms": 0,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.04,
+              0.58,
+              0.45,
+              0.97
+            ]
+          },
+          {
+            "who": "Right foreground person in black skirt, grey socks and hiking shoes",
+            "arms": 0,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.58,
+              0.73,
+              0.95,
+              0.97
+            ]
+          },
+          {
+            "who": "Three tiny hikers on distant ridge (silhouettes)",
+            "arms": 6,
+            "legs": 6,
+            "hands": 6,
+            "feet": 6,
+            "handBoxes": [],
+            "feetBox": []
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Small Enough to Miss",
+      "angle": "fish-eye worm's-eye at ground level, a boot looming overhead",
+      "headlineZone": "column-left",
+      "highlightElement": "the tiny shrew in the foreground",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line with flat colour, one cel-shadow tone per surface, hatched texture on soil and grass, hard-edged shadows, stepped sky bands, risograph feel with paper grain. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black and white plus tints and shades. The left 45% of the picture, top to bottom, is plain flat #F1CF43 ground colour with no detail. The subject fills the right side and bleeds off the right edge. Camera is at ground level with slight fish-eye distortion on a Colorado San Juan trail. In the right foreground bottom, a tiny shrew sniffs at a pebble among hatched grass blades. Above it a hiker strides past in profile, walking left to right, unaware, drawn from low so the boots are big near the camera and the body tapers upward, head small against pale sky with a few distant peaks. The hiker is a lean middle-aged man with a heavy brow and a moustache, skin #8A6F2E, wearing a long funnel-collar checked wool overcoat closed at the chest in grey-brown, light cropped straight trousers, mid-height suede hiking boots, a washed dad cap pulled low; faces drawn with a dot eye and a few lines, no smile. The boots are a mirrored left and right pair, the nearer leg never smaller than the far one, the planted boot sole showing tread. Hands with five fingers. No text, no logos. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Hiker man in grey plaid coat and cap",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.55,
+                0.34,
+                0.64,
+                0.33
+              ],
+              [
+                0.66,
+                0.23,
+                0.77,
+                0.32
+              ]
+            ],
+            "feetBox": [
+              0.47,
+              0.4,
+              0.96,
+              0.82
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Hiker man in grey plaid coat and cap",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the hiker man. Tracing the arm from the fist at his chest, the sleeve runs out to the viewer's right and up to the shoulder on the viewer's right. He faces us, so that is his LEFT arm. In the close-up we see the back of the left hand, with the fingers curled into a fist pointing to the viewer's left. The wrist is on the right, and the thumb would be on the top edge, tucked behind the strap.",
+            "fingers": [
+              "index finger (curled, top of the fist)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, bottom of the fist)",
+              "thumb (hidden behind the fist and the backpack strap it grips)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Hiker man in grey plaid coat and cap",
+            "part": "feet",
+            "legs": "The man faces the viewer. His RIGHT leg is on the picture left (back leg), and his LEFT leg is on the picture right (front leg). The inner side of the picture-left leg faces picture right. The inner side of the picture-right leg faces picture left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "picture right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "picture left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

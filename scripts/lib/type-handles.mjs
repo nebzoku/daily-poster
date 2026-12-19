@@ -9,6 +9,7 @@ export const TYPE_HANDLES = {
   "Google Fonts": "googlefonts",   // Ben, 10 Dec 2026 (he sent the account)
   "Collletttivo": "collletttivo",   // Ben, 7 Dec 2026
   "Pangram Pangram": "pangram.pangram",   // Ben, 19 Dec 2026 (instagram.com/pangram.pangram)
+  "Off Type": "off____type",   // Ben, 19 Dec 2026 (instagram.com/off____type)
   // "Velvetyne": "",
   "Tunera Type Foundry": "tunera.xyz",   // Ben, 7 Dec 2026
   // "The League of Moveable Type": "",

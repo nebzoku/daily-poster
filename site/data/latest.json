@@ -308,7 +308,12 @@
         "creator": "Aparicio Silva 3D",
         "creatorUrl": "https://sketchfab.com/apariciosilva3D"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-19/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "magnifying glass",
@@ -323,7 +328,12 @@
         "creator": "Incg5764",
         "creatorUrl": "https://sketchfab.com/incg5764"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-19/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "microscope",
@@ -338,7 +348,12 @@
         "creator": "lionclaw0612",
         "creatorUrl": "https://sketchfab.com/lionclaw0612"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-19/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

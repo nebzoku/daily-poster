@@ -26,6 +26,15 @@ Page: https://pangrampangram.com/products/neue-montreal (microsite neuemontreal.
 - Pairs well with: Neue Montreal, Editorial New, Formula, Neue Machina.
 - Very wide: a short line fills the measure, so leave room beside it (test 073 house: sublines moved).
 
+## Monument, Condensed width (Pangram Pangram), 19 Dec 2026
+Page: https://pangrampangram.com/products/monument (fonts in use: Terreno Barrio Hotel, Ronan Space Systems, Caravan Club,
+BEYA, Melbourne Student Design Festival; the fontsinuse page wouldn't load)
+- Five widths as separate families (Condensed, Narrow, Normal, Wide, Extended), nine weights each, upright and italic;
+  the library has Thin, Light, Regular, Bold, Black per width. Sample sentences in sentence case. No Text cut.
+- Pairs well with: Editorial New, Editorial Old, Fragment, Lettra Mono.
+- Used 078 c1 (Small enough / to miss): Condensed Black, sentence case (the specimen's case over the condensed-caps
+  rule), two lines on the top margin at display size; small type in Lettra Mono Regular from the pairing list.
+
 ## Right Grotesk (Pangram Pangram), 14 Dec 2026
 - Seven display widths (Tall, Compact, Narrow, Tight, Spatial, Wide...) and Text sub-families (Right Grotesk Text). Samples sentence or title case.
 - Pairs well with: Editorial New, Neue Montreal, Neue World, Eiko.
@@ -67,6 +76,8 @@ Page: https://pangrampangram.com/products/neue-montreal (microsite neuemontreal.
 Page: https://off-type.com/products/jubilee (designers Valerio Monopoli, Piero Beninato)
 - Six styles on a sans-to-serif axis: Silver (humanist sans, subheads), Ruby, Golden (hybrid), Diamond (high-contrast serif, for headlines and posters), Sapphire, Platinum (most decorative, mastheads). Thin to Extrabold, with italics.
 - Pairs well with: Négligé, Brut. Test (071): Diamond Regular headline, Silver Regular small type.
+- Used 078 c2 (The naming / of the shrew), 19 Dec 2026: Diamond Regular, sentence case, two centred lines in a plain
+  band; Silver Regular for the furniture and subline. Its bracketed, high-contrast forms read like a playbill.
 
 ## Pergamon (Off Type), 14 Dec 2026
 Page: https://off-type.com/products/pergamon

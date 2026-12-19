@@ -45,10 +45,14 @@ window.POSTER = async () => {
     for (let y = L.from; y < L.Y; y++) for (let x = 0; x < sw; x++) {
       const q = (y * sw + x) * 4, isCream = Math.abs(dd[q] - cream[0]) + Math.abs(dd[q + 1] - cream[1]) + Math.abs(dd[q + 2] - cream[2]) < 60;
       if (inside(x, y) && !isCream) continue;            // the lens and its rim, moved
-      const col = y < L.band ? yel : cream; dd[q] = col[0]; dd[q + 1] = col[1]; dd[q + 2] = col[2];
+      const col = y < (L.top ?? L.band) - 14 ? yel : cream; dd[q] = col[0]; dd[q + 1] = col[1]; dd[q + 2] = col[2];
     }
     cg.putImageData(id, 0, 0);
-    cg.drawImage(im, L.ruleX, L.band - 14, 300, 28, 0, L.band - 14, sw, 28);   // the band's top rule, from a clean stretch
+    // Ben, 19 Dec (second note): the gap above the headline must match the one below, so the band is taller, still
+    // centred: its top rule moves up to row L.top and everything from L.bot down (its bottom rule, the grass) moves down L.db
+    cg.drawImage(im, L.ruleX, L.band - 14, 300, 28, 0, L.top - 14, sw, 28);   // the band's top rule, from a clean stretch
+    if (L.db) { const low = document.createElement('canvas'); low.width = sw; low.height = sh - L.bot; low.getContext('2d').drawImage(c, 0, L.bot, sw, sh - L.bot, 0, 0, sw, sh - L.bot);
+      cg.fillStyle = `rgb(${cream.join(',')})`; cg.fillRect(0, L.bot, sw, L.db); cg.drawImage(low, 0, L.bot + L.db); }
     return c;
   })();
   const out = canvas(), g = out.g;
@@ -174,7 +178,7 @@ window.POSTER = async () => {
   }
   if (band) {   // shrink the headline until it and its small type fit the band with 32 px clear above and below
     const blockH = (hs) => { const t = pinInterlock(canvas(), hs.lines, hs.lines.map(() => 'C'), hs.lines.length, C.caps ? 12 : 6); return Math.max(...t.map((r) => r.y + r.h)) - Math.min(...t.map((r) => r.y)); };
-    let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - (C.bandPad ?? 112); i++) { mw *= 0.88; HS = hsFor(mw); }
+    if (C.bandY) HS = hsFor(C.headW); else { let mw = W - 2 * M; for (let i = 0; i < 8 && blockH(HS) + smallH > band[1] - band[0] - (C.bandPad ?? 112); i++) { mw *= 0.88; HS = hsFor(mw); } }
   }
   let head = canvas(), R;
   if (LAY === 'stretch') R = stretchStack(head, HS.lines, C.sides);
@@ -185,7 +189,7 @@ window.POSTER = async () => {
   }
   else R = pinInterlock(head, HS.lines, C.sides, LAY === 'middle' ? HS.lines.length : C.split, C.caps ? 12 : 6);
   if (LAY === 'middle') {   // the block AND its small type (Ben, 3 Dec: the hippo's subline was pushed into the drawing) centred in the band together
-    const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)) + smallH, dy = Math.round((band[0] + band[1]) / 2 - (y0 + y1) / 2);
+    const y0 = Math.min(...R.map((r) => r.y)), y1 = Math.max(...R.map((r) => r.y + r.h)) + (C.bandY ? 0 : smallH), mid = C.bandY ? (C.bandY[0] + C.bandY[1]) / 2 : (band[0] + band[1]) / 2, dy = Math.round(mid - (y0 + y1) / 2);   // Ben, 19 Dec: with C.bandY the headline alone is centred in the band, the same gap above and below it
     const moved = canvas(); offset(moved.g, head, 0, dy); head = moved; R = R.map((r) => ({ ...r, y: r.y + dy }));
   }
   // each headline block's band: the scamp's most common colour there, made flat
@@ -235,6 +239,9 @@ window.POSTER = async () => {
   const first = bands[0], top = first.isTop;
   const fb0 = top ? Math.max(...blocks[0].map((r) => r.y + r.h)) + 28 : Math.min(...blocks[0].map((r) => r.y)) - 28;
   const fb = top ? M + Math.ceil((fb0 - M) / GY32) * GY32 : M + Math.floor((fb0 - M) / GY32) * GY32;   // on a 32-grid row line (Round 91)
+  // Ben, 19 Dec: the small type sits exactly in the middle of the gap between the headline and the band's foot (Round 91's middle of its box)
+  const capS = (() => { const cg2 = canvas(10, 10).g; cg2.font = `500 16px "${C.text_font}"`; return cg2.measureText('H').actualBoundingBoxAscent; })();
+  const fbM = C.bandY ? Math.round(Math.max(...R.map((r) => r.y + r.h)) + (C.bandY[1] - Math.max(...R.map((r) => r.y + r.h)) - (capS + 16 * 0.9 * (C.furniture.length - 1))) / 2) : null;
   const sm = canvas();
   // is the bottom of the sheet plain (one colour across, at least 1.2 rows up from the bottom margin, clear of the headline)?
   const bottomFree = LAY !== 'block' && LAY !== 'stretch' && (() => {
@@ -270,8 +277,8 @@ window.POSTER = async () => {
     block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
     block(sm.g, sub2.lines, x0 + COL * 2, fb, { ...t, align: al, anchor: 'top' });
   } else {
-    block(sm.g, C.furniture, M, fb, { ...t, anchor: top ? 'top' : 'bottom' });
-    block(sm.g, subLines, W - M, fb, { ...t, align: 'right', anchor: top ? 'top' : 'bottom' });
+    block(sm.g, C.furniture, M, fbM ?? fb, { ...t, anchor: fbM != null || top ? 'top' : 'bottom' });
+    block(sm.g, subLines, W - M, fbM ?? fb, { ...t, align: 'right', anchor: fbM != null || top ? 'top' : 'bottom' });
   }
   // Ben, 27 Nov: no flat band. A box across the zone cut the illustration off and made it less full bleed. Instead, only
   // just round the letters (and the small type), faint detail (snow texture, soft shading, anything close to the zone's

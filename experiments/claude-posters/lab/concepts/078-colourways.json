@@ -345,16 +345,24 @@
    "remap": {},
    "lift": {
     "Y": 1140,
-    "d": 300,
+    "d": 340,
     "cx": 603,
     "cy": 910,
     "rx": 218,
     "ry": 229,
     "band": 917,
     "from": 560,
-    "ruleX": 1200
+    "ruleX": 1200,
+    "top": 870,
+    "bot": 1600,
+    "db": 49
    },
-   "bandPad": 24
+   "bandPad": 24,
+   "bandY": [
+    515,
+    1013
+   ],
+   "headW": 812
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-19/scamp-02.png",
@@ -426,16 +434,24 @@
    },
    "lift": {
     "Y": 1140,
-    "d": 300,
+    "d": 340,
     "cx": 603,
     "cy": 910,
     "rx": 218,
     "ry": 229,
     "band": 917,
     "from": 560,
-    "ruleX": 1200
+    "ruleX": 1200,
+    "top": 870,
+    "bot": 1600,
+    "db": 49
    },
-   "bandPad": 24
+   "bandPad": 24,
+   "bandY": [
+    515,
+    1013
+   ],
+   "headW": 812
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-19/scamp-02.png",
@@ -507,16 +523,24 @@
    },
    "lift": {
     "Y": 1140,
-    "d": 300,
+    "d": 340,
     "cx": 603,
     "cy": 910,
     "rx": 218,
     "ry": 229,
     "band": 917,
     "from": 560,
-    "ruleX": 1200
+    "ruleX": 1200,
+    "top": 870,
+    "bot": 1600,
+    "db": 49
    },
-   "bandPad": 24
+   "bandPad": 24,
+   "bandY": [
+    515,
+    1013
+   ],
+   "headW": 812
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-19/scamp-02.png",
@@ -600,18 +624,26 @@
    },
    "lift": {
     "Y": 1140,
-    "d": 300,
+    "d": 340,
     "cx": 603,
     "cy": 910,
     "rx": 218,
     "ry": 229,
     "band": 917,
     "from": 560,
-    "ruleX": 1200
+    "ruleX": 1200,
+    "top": 870,
+    "bot": 1600,
+    "db": 49
    },
    "bandPad": 24,
    "highlight": "#4CEBEB",
-   "mono": true
+   "mono": true,
+   "bandY": [
+    515,
+    1013
+   ],
+   "headW": 812
   }
  },
  "c3": {

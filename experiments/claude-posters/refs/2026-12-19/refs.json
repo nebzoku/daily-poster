@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-19",
+  "queries": [
+    "scientist holding magnifying glass boulder",
+    "biologist hands holding tiny shrew",
+    "microscope close-up low angle",
+    "San Juan mountains Colorado aerial view",
+    "researcher crouching rocky alpine talus",
+    "shrew on rock macro",
+    "top down scientist microscope hands",
+    "worm's eye view boulder field mountains"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "Golden aspen trees in autumn with dramatic clouds",
+      "credit": "Alex Moliski",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/golden-aspen-trees-in-autumn-with-dramatic-clouds-pf1pRg5wa8g?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "yellow tree",
+      "credit": "Meritt Thomas",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/yellow-tree-srhw9CoLivM?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
+      "credit": "LR HULTS",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/aspen-trees-on-rocky-mountain-slope-3ivx545Yp0I?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
+      "credit": "Artem Korolev",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/yellow-flowers-on-rocky-mountain-ridge-BKrXV2-NOhk?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "A forest filled with lots of tall trees",
+      "credit": "Brandon Stoll",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-forest-filled-with-lots-of-tall-trees-TUMVrvqrmOM?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "a person standing on top of a large rock",
+      "credit": "Simon Hurry",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-standing-on-top-of-a-large-rock-OmPwlQ1aRNM?utm_source=daily_poster&utm_medium=referral",
+      "query": "scientist holding magnifying glass boulder"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "a black and white photo of a person holding a small animal",
+      "credit": "Lara Lone",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-person-holding-a-small-animal-0uqrkBrALLs?utm_source=daily_poster&utm_medium=referral",
+      "query": "biologist hands holding tiny shrew"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "person holding gray mouse on pink textile",
+      "credit": "Alexas_Fotos",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-gray-mouse-on-pink-textile-3L6dhuGMlZU?utm_source=daily_poster&utm_medium=referral",
+      "query": "biologist hands holding tiny shrew"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "person holding brown and black frog",
+      "credit": "Hilde Demeester",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-brown-and-black-frog-z2kzetqh7IQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "biologist hands holding tiny shrew"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "Dakkeh, 1853–54",
+      "credit": "John Beasley Greene",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/283149",
+      "query": "microscope close-up low angle"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "a view of a mountain range with a house in the foreground",
+      "credit": "Mick Kirchman",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-view-of-a-mountain-range-with-a-house-in-the-foreground-HrGBOlyASYE?utm_source=daily_poster&utm_medium=referral",
+      "query": "San Juan mountains Colorado aerial view"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "green trees on green grass field near mountain under blue sky during daytime",
+      "credit": "Michael Herren",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-trees-on-green-grass-field-near-mountain-under-blue-sky-during-daytime-isUbwuqTlYc?utm_source=daily_poster&utm_medium=referral",
+      "query": "San Juan mountains Colorado aerial view"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "green trees on mountain under white clouds during daytime",
+      "credit": "Leslie Cross",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-trees-on-mountain-under-white-clouds-during-daytime-xwzClDYVxJM?utm_source=daily_poster&utm_medium=referral",
+      "query": "San Juan mountains Colorado aerial view"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "person walking on rocky road near mountains during daytime",
+      "credit": "Lech Naumovich",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-walking-on-rocky-road-near-mountains-during-daytime--FfOV51Ig8k?utm_source=daily_poster&utm_medium=referral",
+      "query": "researcher crouching rocky alpine talus"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "A pika perched on a large grey rock in a mountain talus field",
+      "credit": "William Croucher",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/pika-on-grey-mountain-rock-RRP8vLbUioI?utm_source=daily_poster&utm_medium=referral",
+      "query": "researcher crouching rocky alpine talus"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "silhouette of person using microscope",
+      "credit": "National Cancer Institute",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/silhouette-of-person-using-microscope-ct10qdGv1hQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down scientist microscope hands"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "A person adjusting the focus of a Meiji Techno microscope in a laboratory",
+      "credit": "Logan Gutierrez",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/microscope-adjustment-in-laboratory-fN6K30xtiKE?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down scientist microscope hands"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "a gloved hand operating a microscope in a laboratory",
+      "credit": "Akram Huseyn",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-gloved-hand-operating-a-microscope-in-a-laboratory-Qv8JEwWUhSI?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down scientist microscope hands"
+    }
+  ]
+}

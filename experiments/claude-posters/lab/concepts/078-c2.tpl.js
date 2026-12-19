@@ -278,8 +278,8 @@ window.POSTER = async () => {
     block(sm.g, C.furniture, x0, fb, { ...t, align: al, anchor: 'top' });
     block(sm.g, sub2.lines, x0 + COL * 2, fb, { ...t, align: al, anchor: 'top' });
   } else {
-    block(sm.g, C.furniture, M, fbM ?? fb, { ...t, anchor: fbM != null || top ? 'top' : 'bottom' });
-    block(sm.g, subLines, W - M, fbM ?? fb, { ...t, align: 'right', anchor: fbM != null || top ? 'top' : 'bottom' });
+    block(sm.g, C.furniture, M, C.bandY ? C.bandY[1] - M : fb, { ...t, anchor: C.bandY || !top ? 'bottom' : 'top' });   // Ben, 19 Dec: last baseline the side margin (M) above the band's foot
+    block(sm.g, subLines, W - M, C.bandY ? C.bandY[1] - M : fb, { ...t, align: 'right', anchor: C.bandY || !top ? 'bottom' : 'top' });
   }
   // Ben, 27 Nov: no flat band. A box across the zone cut the illustration off and made it less full bleed. Instead, only
   // just round the letters (and the small type), faint detail (snow texture, soft shading, anything close to the zone's

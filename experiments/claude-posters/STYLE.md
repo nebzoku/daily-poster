@@ -40,7 +40,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   to account for it"), keeping the box itself where the layout wants it (078 2B: the band stays centred on the sheet).
 - **How:** `opticalSpan(lines, R, { caps })` in `lib.js` gives the block's optical top (x-height or cap line) and its
   last baseline; centre that span in the box (`concepts/078-c2.tpl.js`, `C.bandY`). Small type in a gap under the
-  headline sits in the middle of the gap from that baseline to the edge.
+  headline sits on the box's foot instead (Ben, 19 Dec, on the same poster: "the space below them from baseline to
+  edge of box is the same as the margin left and right"): its last baseline the side margin (M) above the box's
+  bottom edge, its ink edges on the side margins, so the small type is inset the same distance on three sides.
 - Check before sending: for every boxed or banded headline, measure x-height (or cap height) to the top edge and
   baseline to the bottom edge; they match within 4 px.
 

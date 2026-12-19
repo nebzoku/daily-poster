@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-19",
+  "style": "a",
+  "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Teal",
+    "hex": "#4CEBEB",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Naming of the Shrew",
+      "angle": "very high angle looking straight down onto a field-camp table",
+      "headlineZone": "column-left",
+      "highlightElement": "the small paper specimen tag tied to the shrew's foot",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean, fine, slightly worn black ink line with flat colour, one cel-shadow tone per surface, no gradients, risograph print feel, paper grain. The left 45% of the picture, top to bottom, is plain flat cream (#F1E5B8) ground with no detail at all. In the right 55%, seen from very high above, a scarred wooden field-camp table with thin-line plank grain and hard shadow shapes. Two scientists seen in profile, small, absorbed. A older woman, skin flat #757265, with a high topknot and oversized square glasses, wears a bright cropped #F1CF43 rib-knit funnel-neck sweater over a gingham shirt with tails out, full dark #261F01 drawstring midi skirt, chunky lace-up work boots. Beside her a young heavy-set man, skin flat #F1E5B8 with a darker hard shadow, wire glasses and a snug beret, wears a cropped boxy chore jacket over a pale oxford shirt with the tail out, very wide pleated sand trousers stacking over derby shoes. Both lean over a tiny shrew lying on a folded cloth beside a notebook, hand lens and pencil; hands anatomically right with five fingers and full thumbs. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The specimen tag is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Older woman in yellow sweater and black skirt (left), feet: Both boots are the same shoe in the same orientation. Both point right and show the same side. They are not a mirrored left/right pair.; With the legs side by side, the insides of both feet cannot both face the other leg. At least one boot is on the wrong foot. Swap: draw the left shoe on the left leg and the right shoe on the right leg. The picture-left boot shows its outer side and the picture-right boot shows its inner side, so redraw one as a mirror image of the other."
+        ],
+        "people": [
+          {
+            "who": "Older woman in yellow sweater and black skirt (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.6,
+                0.35,
+                0.69,
+                0.385
+              ],
+              [
+                0.57,
+                0.375,
+                0.66,
+                0.408
+              ]
+            ],
+            "feetBox": [
+              0.325,
+              0.62,
+              0.555,
+              0.717
+            ]
+          },
+          {
+            "who": "Man in beret and grey jacket (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.705,
+                0.345,
+                0.78,
+                0.378
+              ],
+              [
+                0.745,
+                0.42,
+                0.825,
+                0.456
+              ]
+            ],
+            "feetBox": [
+              0.81,
+              0.57,
+              0.94,
+              0.665
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman in yellow sweater and black skirt (left)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older woman in the yellow sweater. Her upper, outstretched arm runs from the yellow sleeve back to her shoulder on the viewer's right. She faces us, so that is her LEFT arm. We see the BACK of the hand, fingers pointing right along the table, with the thumb on the lower side (towards the viewer and the tabletop edge). This fits a left hand seen palm-down.",
+            "fingers": [
+              "thumb (lower edge, short, with a nail)",
+              "index finger",
+              "middle finger",
+              "ring finger",
+              "little finger (the upper fingers are drawn closely together, with the tips of the two lower ones clearly visible)"
+            ],
+            "pass": true,
+            "problems": [
+              "Fingers are stylised and bunched together, so the individual tips are hard to separate, but there are no more than five digits.",
+              "No extra thumb, and the thumb is on the correct side for a left hand seen from the back.",
+              "The wrist joins the sleeve cleanly."
+            ]
+          },
+          {
+            "who": "Older woman in yellow sweater and black skirt (left)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the older woman in the yellow sweater. Her sleeve runs back to her near shoulder. She faces the viewer's right, so this is her RIGHT arm, the one nearer us. It shows the back of the hand, with the fingers pointing to the viewer's right and the thumb tucked underneath on the lower side.",
+            "fingers": [
+              "index finger: extended straight to the right, pointing at the paper",
+              "middle finger: curled down into the fist, shown by a crease line",
+              "ring finger: curled down into the fist, shown by a crease line",
+              "little finger: curled, the small rounded knuckle on the right edge",
+              "thumb: tucked under the curled fingers along the lower edge of the hand"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older woman in yellow sweater and black skirt (left)",
+            "part": "feet",
+            "legs": "The woman is turned toward the table, but her skirt and legs face the viewer. Her RIGHT leg is on the picture-left and her LEFT leg is on the picture-right. The inner side of the picture-left leg is its right side, and the inner side of the picture-right leg is its left side.",
+            "feet": [
+              {
+                "leg": "right leg (picture-left)",
+                "insideSide": "left (toe points down and to the right, so the inside faces away from the other leg)",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "left leg (picture-right)",
+                "insideSide": "left (toe points right, so the inside faces away from the other leg)",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both boots are the same shoe in the same orientation. Both point right and show the same side. They are not a mirrored left/right pair.",
+              "With the legs side by side, the insides of both feet cannot both face the other leg. At least one boot is on the wrong foot. Swap: draw the left shoe on the left leg and the right shoe on the right leg. The picture-left boot shows its outer side and the picture-right boot shows its inner side, so redraw one as a mirror image of the other."
+            ]
+          },
+          {
+            "who": "Man in beret and grey jacket (right)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the beret and grey jacket. His arm runs from the cuff back up to the shoulder on the far side of his body, behind his torso. He faces viewer-left, so his left side is toward us, and this far arm is his RIGHT arm. We see the back of the hand, with the fingers pointing to viewer's left and the thumb on the lower (viewer's near) side.",
+            "fingers": [
+              "thumb (lower, pointing left, separated from the other fingers)",
+              "index finger (upper cluster, tip visible)",
+              "middle finger (upper cluster, tip visible, tucked beside the index)",
+              "ring finger (mostly hidden behind the middle finger, suggested by the contour lines)",
+              "little finger (hidden or merged in the upper cluster)"
+            ],
+            "pass": true,
+            "problems": [
+              "The upper finger group is simplified: only two tips show, and the ring and little fingers are implied by lines. This is acceptable as overlapping fingers.",
+              "There are no extra fingers, no second thumb and no forking.",
+              "The thumb is on the correct side for a right hand seen from the back with the fingers pointing left.",
+              "The wrist joins the sleeve cuff cleanly."
+            ]
+          },
+          {
+            "who": "Man in beret and grey jacket (right)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the man in the beret and grey jacket on the right. His sleeve runs from his shoulder down to the cuff at the hand. He faces left, so we see his left side, which makes this his LEFT arm. We see the back of the hand (nails visible), and it rests flat on the table with the fingers pointing left. The thumb is on the top (far) side, toward his body's midline, which is correct for a left hand seen from its outer side.",
+            "fingers": [
+              "thumb (top, short, lying along the upper edge of the hand)",
+              "index finger (nail visible)",
+              "middle finger (nail visible)",
+              "ring finger (nail visible)",
+              "little finger (lowest, nail visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in beret and grey jacket (right)",
+            "part": "feet",
+            "legs": "The man faces left towards the table, so we see his left side. The nearer leg (right in the picture, with the deep cuff) is his left leg. The leg partly hidden behind it (left in the picture) is his right leg. Both legs are seen almost in profile, one behind the other, so the inner sides are hard to tell apart. The far leg is on the viewer's side of the near leg's inner side.",
+            "feet": [
+              {
+                "leg": "left (near leg)",
+                "insideSide": "Away from the viewer, hidden. The toe points left and the heel is on the right. The visible side is the outer side.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far leg, partly hidden)",
+                "insideSide": "Toe points left. It shows the same side-on view as the near shoe, with the inner side turned slightly towards the viewer.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Small Enough to Miss",
+      "angle": "split composition: giant hand reaching down from the top, ground-level close view below",
+      "headlineZone": "middle",
+      "highlightElement": "the glass lens of the magnifying glass",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, stepped bands rather than gradients, risograph print feel, paper grain. A plain flat pale #F1E5B8 band across the middle third of the picture, edge to edge, with no detail and nothing crossing it. Above the band: an enlarged hand enters from the top edge holding a round magnifying glass with a dark #261F01 handle, pointing downward; only the hand, wrist and a short forearm in a rolled-up cuffed sleeve of a dark #261F01 funnel-collar fleece are visible, the sleeve cut off by the frame, never an elbow. Skin flat #757265 on hand and wrist, five fingers, natural knuckles, full-length thumb. Background above is plain #F1CF43 yellow, stopping short of the band. Below the band: a meadow floor in close view, hatched blades of grass in #757265 and #261F01 on #F1CF43, a few columbine flowers, pebbles, and a tiny dark-grey shrew with a long snout nestled between stems, almost hidden, small against the big space. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The magnifying glass lens is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The magnifying glass (the lens and its dark rim) hangs down into the plain beige band that is kept clear for the headline. The lens bottom reaches about 45% of the picture height, but the plain band starts at about 36%. About a third of the lens sits inside the type area. Move the hand and magnifying glass up, or shrink them. The whole glass must stay in the top yellow section, above the beige panel. It must not overlap the panel's top edge."
+        ],
+        "people": [
+          {
+            "who": "Giant hand holding magnifying glass, entering from top edge (sleeve cropped by frame)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.45,
+                0.09,
+                0.78,
+                0.33
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Ice Age Survivor Underfoot",
+      "angle": "vertical cutaway section through a mountain, sky to burrow",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the small ice crystal beside the shrew in its nest chamber",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, stepped bands rather than gradients, thin-line hatching, risograph print feel, paper grain. The left 30% and right 30% of the picture are plain flat #F1E5B8 ground for the whole height, with no detail. In the central column, 40% wide, top to bottom, a cutaway cross-section of a San Juan mountain slope. At the top, a stepped-band sky in #F1CF43 and cream, a jagged snow-dusted peak and a few spruce trees drawn in black line and #757265. Below the surface line, hatched layers of soil and rock in #757265, #261F01 and #F1CF43, with twisting roots, a half-buried mammoth tooth fossil in cream, and a ghostly pale band hinting at an old glacier. At the bottom, a small rounded burrow chamber holds a tiny curled shrew in cream with dark line, whiskers and long nose. Quietly humorous, calm and observant. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The ice crystal is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Ice Age Survivor Underfoot",
+      "angle": "very low worm's-eye view from ground level looking up",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew on the trail",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, hard shadows, risograph print feel, paper grain. The top 30% of the picture is plain flat #F1E5B8 sky with no detail. The subject fills the rest, bleeding off the bottom: a dramatic worm's-eye view from a mountain trail, hatched blades of grass and pebbles huge in the foreground, a tiny shrew with a long pointed snout sitting on a flat stone at lower centre. Looming above it, two hikers striding past, cropped at the chest so no faces show. One man, skin flat #757265 on his visible hands, wears an unstructured dark #261F01 chore jacket open over a dark work shirt, faded light khaki work pants with deep rolled cuffs, chunky dark hiking boots with light laces. A woman, skin flat #F1E5B8 with a hard shadow, wears a long boxy small-check wool coat over a longer dark drapey skirt, slouchy grey ribbed socks, chunky olive trail sneakers. Distant San Juan peaks in #757265 and #F1CF43 sit low behind them. Palette only #F1CF43, #F1E5B8, #757265, #261F01, black, white. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Both people's bodies run up to the top edge of the picture, so the top ~30% isn't a clean plain area for the headline. The left person's jacket, shoulders and neck, and the right person's plaid coat, collar and chin, all cross into it. An illustrator should lower or shrink the figures, or crop them lower. Alternatively, they could extend the plain beige sky above them so the top quarter to third is empty.",
+          "The limb anatomy is otherwise fine. Each person has two arms, two hands, two legs and two feet, all connected correctly with no bent joints. Skin tone is consistent on each person."
+        ],
+        "people": [
+          {
+            "who": "Left person (dark jacket, khaki trousers, brown boots)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.1,
+                0.28,
+                0.21,
+                0.37
+              ],
+              [
+                0.47,
+                0.28,
+                0.54,
+                0.36
+              ]
+            ],
+            "feetBox": [
+              0.08,
+              0.28,
+              0.57,
+              0.72
+            ]
+          },
+          {
+            "who": "Right person (plaid coat, grey skirt, green sneakers)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.61,
+                0.27,
+                0.69,
+                0.34
+              ],
+              [
+                0.87,
+                0.26,
+                0.95,
+                0.34
+              ]
+            ],
+            "feetBox": [
+              0.52,
+              0.52,
+              0.97,
+              0.7
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

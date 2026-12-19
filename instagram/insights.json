@@ -2583,9 +2583,23 @@
         }
       },
       "trial": null
+    },
+    "18123005042275085": {
+      "id": "18123005042275085",
+      "permalink": "https://www.instagram.com/reel/DhJA213NMt0/",
+      "posted": "2026-12-19T18:51:44+0000",
+      "issue": "076",
+      "makingOf": true,
+      "history": {
+        "2026-12-19": {
+          "likes": 0,
+          "comments": 0
+        }
+      },
+      "trial": null
     }
   },
-  "updated": "2026-12-19T18:11:13.747Z",
+  "updated": "2026-12-19T19:13:50.436Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -8462,7 +8476,7 @@
           "comments": 0
         },
         "2026-12-19": {
-          "likes": 1,
+          "likes": 2,
           "comments": 0
         }
       }

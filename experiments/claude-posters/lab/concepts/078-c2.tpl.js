@@ -12,15 +12,16 @@
 //   sits between the looker and the looked-at. The lens is the stock symbol of discovery (Round 92), so it is turned:
 //   it looks at the headline band, not at the shrew, which is still in the grass below, missed.
 // Image: scamp-02 (split composition: a giant hand from the top, ground-level close view below). It failed the checker
-//   only because the lens hung into the type band; as the checker asked, the hand and lens are lifted 230 scamp px
-//   (C.lift), the band's cream filling the gap, so the band is plain. Hand: five fingers, one thumb, no elbow.
+//   only because the lens hung into the type band; as the checker asked, the hand and lens are lifted 300 scamp px
+//   inside the yellow (C.lift), so the band is plain. Ben, 19 Dec: the band stays where the drawing has it, centred on
+//   the sheet with the same gap above and below; only the hand and lens move. Hand: five fingers, one thumb, no elbow.
 // Type: OT Jubilee Diamond Regular (Off Type; type-specimens.md, 14 Dec: Diamond is the high-contrast serif for
 //   headlines and posters, sentence case, Regular for display), small type in Jubilee Silver Regular as the specimen
 //   pairs them. The serif headline in sentence case for the morning (Round 11).
 // Finish and paper: letterpress on smooth: a classic theatre-bill serif bitten into a smooth sheet.
 // MOODBOARD: digest 2026-w51, Layout and grid, "The subject in the bottom third, sky above" (Together for Sphere):
 //   the subject kept in the lowest third so a plain field above is ready for type. Taken: the grass and shrew held in
-//   the bottom third, the field above left plain for the name (the hand and lens lifted further to widen it).
+//   the bottom third, the field above left plain for the name (the hand and lens lifted clear of it).
 //   Changed: the plain field is a cream band between two yellows, and the headline and small type sit on the 32 x 32
 //   grid (Round 82), the small type's first caps on a 32-grid row. (The week's three "Try this week" moves all ran 073-075.)
 // Arrangement: the middle band, centred, the image owning top and bottom.
@@ -32,13 +33,22 @@ window.POSTER = async () => {
   await fonts([`${C.weight} 100px "${C.font}"`, `500 16px "${C.text_font}"`]);
   const sc = await (async () => {
     const im = await img(C.scamp); if (!C.lift) return im;
-    // Ben's checker on scamp-02: "Move the hand and magnifying glass up". Everything above the lens's lowest point
-    // (the hand, the lens and the yellow/cream edge) moves up by C.lift[1] scamp px; the gap left under it is the band's cream
-    const sw = im.naturalWidth, sh = im.naturalHeight, c = document.createElement('canvas'); c.width = sw; c.height = sh;
+    // Ben's checker on scamp-02: "Move the hand and magnifying glass up". Ben, 19 Dec: the cream band stays where the
+    // drawing has it, centred on the sheet with the same gap above and below (scamp rows 917 to 1609 land at 543 and
+    // 984 on the poster), so only the hand and lens move up C.lift.d scamp px inside the yellow; where the lens was, the
+    // band's cream and the field's yellow are filled back in and the band's top rule redrawn across.
+    const L = C.lift, sw = im.naturalWidth, sh = im.naturalHeight, c = document.createElement('canvas'); c.width = sw; c.height = sh;
     const cg = c.getContext('2d'); cg.drawImage(im, 0, 0);
-    const [Y, d] = C.lift, cream = cg.getImageData(60, Y + 140, 1, 1).data;
-    cg.drawImage(im, 0, 0, sw, Y, 0, -d, sw, Y);
-    cg.fillStyle = `rgb(${cream[0]},${cream[1]},${cream[2]})`; cg.fillRect(0, Y - d, sw, d);
+    cg.drawImage(im, 0, 0, sw, L.Y, 0, -L.d, sw, L.Y);
+    const id = cg.getImageData(0, 0, sw, sh), dd = id.data, yel = [239, 200, 61], cream = [240, 226, 181];
+    const cy = L.cy - L.d, rule = L.band - L.d, inside = (x, y) => { const p = Math.abs(y - rule) <= 9 ? -3 : 4; return y < L.Y - L.d && ((x - L.cx) / (L.rx + p)) ** 2 + ((y - cy) / (L.ry + p)) ** 2 <= 1; };   // rows below the moved strip are the old drawing: always filled; the old rule's ends trimmed off the rim
+    for (let y = L.from; y < L.Y; y++) for (let x = 0; x < sw; x++) {
+      const q = (y * sw + x) * 4, isCream = Math.abs(dd[q] - cream[0]) + Math.abs(dd[q + 1] - cream[1]) + Math.abs(dd[q + 2] - cream[2]) < 60;
+      if (inside(x, y) && !isCream) continue;            // the lens and its rim, moved
+      const col = y < L.band ? yel : cream; dd[q] = col[0]; dd[q + 1] = col[1]; dd[q + 2] = col[2];
+    }
+    cg.putImageData(id, 0, 0);
+    cg.drawImage(im, L.ruleX, L.band - 14, 300, 28, 0, L.band - 14, sw, 28);   // the band's top rule, from a clean stretch
     return c;
   })();
   const out = canvas(), g = out.g;

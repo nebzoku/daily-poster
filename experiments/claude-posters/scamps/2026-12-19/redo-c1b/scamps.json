@@ -1,0 +1,737 @@
+{
+  "date": "2026-12-19",
+  "style": "a",
+  "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Teal",
+    "hex": "#4CEBEB",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Small Enough to Miss",
+      "angle": "extreme worm's-eye view from ground level on a mountain trail, centred",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew on the flat stone at lower centre",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky, thin-line hatching, risograph feel, paper grain. The top 30% of the picture is plain flat ground in cream #F1E5B8, no detail at all; below it a clean rectangular panel squared to the edges holds the scene. Worm's-eye view from the dirt of a mountain trail: huge hatched grass blades and big pebbles in the foreground. On a flat grey stone (#757265) at lower centre sits a TINY shrew with a long pointed snout, far smaller than a hiking boot. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. Looming above, two hikers stride past side by side across the whole width, cut off at the chest by the panel's top edge, no faces. Left: a man (skin #A8892A) in an unstructured dark chore jacket (#261F01) open over a dark work shirt with a pale chambray cuff, faded light khaki work pants (#F1E5B8 shade) with deep rolled cuffs, a clip at the hip, chunky dark hiking boots with light laces. Right: a woman (skin #F1E5B8 tint) in a long boxy small-check wool coat over a longer dark drapey skirt with deep hem, slouchy grey ribbed socks, chunky olive trail sneakers. For each person the leg nearer the camera is drawn larger than the far leg, never smaller; shoes are a correct mirrored left and right pair. Low distant San Juan peaks in #757265 behind them, sky in stepped bands of pale yellow #F1CF43 tints. Correct anatomy, no text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Left walker (dark jacket, khaki cuffed trousers, dark lace-up boots), hand 2: The thumb is in the middle of the hand with fingers on both sides: three fingertips on its left and one big lobe on its right. A thumb should sit at the edge of the hand.; The thumb comes from the wrist crease and crosses over the knuckles, so the finger arrangement is unclear. It is not obvious which of the lobes is the index finger, and the right lobe looks like a fifth or forked digit.; The fingers are short, bunched and blob-like, and some look fused. The hand does not read as a consistent left hand with the back or palm toward us.; The thumb side does not match a left hand hanging at the side. The thumb should be on the body side or front edge, not in the middle.",
+          "Left walker (dark jacket, khaki cuffed trousers, dark lace-up boots), feet: The two boots are not mirror images. Both are drawn as the same boot in the same side view, with the toe pointing right and the laces on the same side.; The picture-right boot (person's left leg) has its inside on the right, so its fuller outer curve faces the other foot. It is a right boot on a left leg. Swap: draw the left shoe on the left leg."
+        ],
+        "people": [
+          {
+            "who": "Left walker (dark jacket, khaki cuffed trousers, dark lace-up boots)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.07,
+                0.38,
+                0.17,
+                0.485
+              ],
+              [
+                0.44,
+                0.37,
+                0.545,
+                0.462
+              ]
+            ],
+            "feetBox": [
+              0.04,
+              0.39,
+              0.6,
+              0.815
+            ]
+          },
+          {
+            "who": "Right walker (houndstooth coat, dark skirt, grey socks, olive trail shoes)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.69,
+                0.385,
+                0.775,
+                0.482
+              ]
+            ],
+            "feetBox": [
+              0.48,
+              0.64,
+              0.96,
+              0.8
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Left walker (dark jacket, khaki cuffed trousers, dark lace-up boots)",
+            "part": "hand 1",
+            "arm": "Right arm of the left walker (dark jacket, khaki trousers). The sleeve runs up to the shoulder on the viewer's left, and he faces us. The hand hangs at his side with the BACK of the hand towards us and the thumb on the viewer's right, which is the side nearest his body. That is correct for a right hand turned back-forward.",
+            "fingers": [
+              "little finger (far left, hanging down)",
+              "ring finger",
+              "middle finger",
+              "index finger (longest visible tip, centre-right)",
+              "thumb (short, on the viewer's right, nail visible, tucked beside the index finger)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Left walker (dark jacket, khaki cuffed trousers, dark lace-up boots)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the left walker (dark jacket, khaki trousers). Tracing the dark sleeve with its light blue cuff up to the shoulder, it is their LEFT arm, on the viewer's right because the body faces us. It hangs down with the hand relaxed. We see roughly the back or side of the hand, and the thumb should be on the viewer's left, nearest the body.",
+            "fingers": [
+              "thumb (large, with a visible nail, lying diagonally across the middle of the hand)",
+              "finger 1 (leftmost fingertip, below the thumb)",
+              "finger 2 (second fingertip)",
+              "finger 3 (third fingertip)",
+              "finger 4 (separate rounded lobe on the far right edge)"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is in the middle of the hand with fingers on both sides: three fingertips on its left and one big lobe on its right. A thumb should sit at the edge of the hand.",
+              "The thumb comes from the wrist crease and crosses over the knuckles, so the finger arrangement is unclear. It is not obvious which of the lobes is the index finger, and the right lobe looks like a fifth or forked digit.",
+              "The fingers are short, bunched and blob-like, and some look fused. The hand does not read as a consistent left hand with the back or palm toward us.",
+              "The thumb side does not match a left hand hanging at the side. The thumb should be on the body side or front edge, not in the middle."
+            ]
+          },
+          {
+            "who": "Left walker (dark jacket, khaki cuffed trousers, dark lace-up boots)",
+            "part": "feet",
+            "legs": "The torso faces the viewer, so the person's RIGHT leg is on the picture-left (trailing leg, going back and down to the left). Their LEFT leg is on the picture-right (the leading, near-vertical leg). The inner side of the picture-left leg faces right, toward the other leg. The inner side of the picture-right leg faces left.",
+            "feet": [
+              {
+                "leg": "right leg (picture-left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture-right)",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two boots are not mirror images. Both are drawn as the same boot in the same side view, with the toe pointing right and the laces on the same side.",
+              "The picture-right boot (person's left leg) has its inside on the right, so its fuller outer curve faces the other foot. It is a right boot on a left leg. Swap: draw the left shoe on the left leg."
+            ]
+          },
+          {
+            "who": "Right walker (houndstooth coat, dark skirt, grey socks, olive trail shoes)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the right-hand walker in the houndstooth coat and dark skirt. The sleeve runs down from the shoulder on the viewer's left of the coat. She walks to the viewer's right, so we see her right side, and this is her RIGHT arm. We see the BACK of the hand, with the fingers pointing down. The thumb is on the viewer's right, the front side of her body, which is correct for a right hand hanging with the back towards us.",
+            "fingers": [
+              "little finger (far left, shortest, tip at the lower left)",
+              "ring finger",
+              "middle finger (longest, centre)",
+              "index finger",
+              "thumb (right edge, short and angled, tucked slightly behind the index finger)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Right walker (houndstooth coat, dark skirt, grey socks, olive trail shoes)",
+            "part": "feet",
+            "legs": "The person faces the viewer, so their RIGHT leg is on the left of the picture and their LEFT leg is on the right. The inner side of the picture-left leg faces right. The inner side of the picture-right leg faces left.",
+            "feet": [
+              {
+                "leg": "right leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Small Enough to Miss",
+      "angle": "worm's-eye with slight fish-eye distortion at the edges, camera pressed to the trail",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew on the flat stone at lower centre",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): editorial illustration in clean ink line, flat colour, one cel-shadow tone per surface, stepped-band sky, thin hatching, risograph print feel, paper grain. The top 30% is plain flat ground in yellow #F1CF43 with no detail or lines; the scene sits in a clean rectangular panel below it with straight edges. Camera at ground level with a slight fish-eye curve at the edges, looking up along the trail: giant hatched grass blades and oversized pebbles frame the bottom corners. At lower centre a flat stone (#757265) carries a TINY shrew with a long pointed snout, much smaller than a hiking boot. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. Two hikers stride side by side across the picture, cropped at the chest by the panel's top edge, no faces visible. Man (skin #6B5420): dark chore jacket open over a dark work shirt with chambray cuff showing, faded light khaki work pants with deep rolled cuffs and a clip at the hip, chunky dark hiking boots with light laces. Woman (skin #F1E5B8): long boxy small-check wool coat over a longer dark drapey skirt, slouchy grey ribbed socks, chunky olive trail sneakers. The leg nearer the camera on each person is larger than the far leg, never smaller; shoes are a mirrored left and right pair. Distant San Juan peaks low behind them in grey #757265 and cream, sky in stepped cream and white bands. Correct anatomy, no text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Right walker (checked coat, grey skirt, olive sneakers), hand 1: The four fingers are crowded together at the bottom with their tips nearly touching. They read as fused, and the finger count is unclear.; The finger gaps are drawn as long black wedges that start at different points on the palm. The knuckle creases don't line up with them.; The thumb is a thin, stiff finger-like shape sticking out from the far side of the palm. It looks forked and detached, and it is not anatomically natural. For a right hand hanging at her side with the back towards us, the thumb should point forward, not in towards her torso.; The hand looks flat and too wide at the wrist, and the cuff end is awkward.",
+          "Right walker (checked coat, grey skirt, olive sneakers), hand 2: The hand shows a palm crease and a thumb-pad bulge, which means the palm is towards us. It also shows a thumbnail, which means the back of the hand is towards us. These two cues contradict each other.; The thumb is very long and runs from the wrist across the hand. Its tip ends down among the knuckles, and its outline merges with the index finger. This makes the right side of the hand look like a wide fused or forked mass.; The fingers are short and stubby with no nails and are bunched together, which makes the finger count hard to read. The hand reads as four fingers plus an odd thumb.; The wrist is wide and the join with the sleeve is awkward, so the thumb placement does not look consistent with a left hand."
+        ],
+        "people": [
+          {
+            "who": "Left walker (dark jacket, khaki trousers, brown skin, black boots)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.08,
+                0.31,
+                0.19,
+                0.42
+              ],
+              [
+                0.48,
+                0.31,
+                0.58,
+                0.4
+              ]
+            ],
+            "feetBox": [
+              0.04,
+              0.33,
+              0.67,
+              0.8
+            ]
+          },
+          {
+            "who": "Right walker (checked coat, grey skirt, olive sneakers)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.63,
+                0.35,
+                0.72,
+                0.43
+              ],
+              [
+                0.86,
+                0.32,
+                0.95,
+                0.4
+              ]
+            ],
+            "feetBox": [
+              0.49,
+              0.58,
+              0.98,
+              0.75
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Left walker (dark jacket, khaki trousers, brown skin, black boots)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the left walker (dark jacket, khaki trousers). Tracing it up, the hand leads to the cuff of the jacket sleeve, then to the shoulder on the viewer's left. The torso faces us, so this is the person's RIGHT arm. It hangs down with the back of the hand towards us. The thumb is on the viewer's right, on the side nearest the body, which is correct for a right hand seen from the back.",
+            "fingers": [
+              "thumb (viewer's right side, nail visible, pointing down along the body side)",
+              "index finger (curled and foreshortened, beside the thumb)",
+              "middle finger (long, tip at the bottom)",
+              "ring finger (tip at the bottom, next to the middle finger)",
+              "little finger (outermost on the viewer's left, curled and partly hidden)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Left walker (dark jacket, khaki trousers, brown skin, black boots)",
+            "part": "hand 2",
+            "arm": "Tracing the boxed hand's sleeve up into the dark jacket, it belongs to the left walker (dark jacket, khaki trousers, brown skin, black boots). The torso is turned towards us, and this arm is on the viewer's right, so it is the walker's LEFT arm. It hangs down and swings slightly forward. The close-up shows the back of the left hand, fingers pointing down, with the thumb on the viewer's right (the inner side, towards the walker's front).",
+            "fingers": [
+              "thumb (viewer's right, short with a nail, folded in towards the palm)",
+              "index finger (curled, partly overlapped by the thumb)",
+              "middle finger",
+              "ring finger",
+              "little finger (leftmost fingertip)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Left walker (dark jacket, khaki trousers, brown skin, black boots)",
+            "part": "feet",
+            "legs": "The person walks toward the picture's right in near side-view. The nearer, forward leg on the right of the picture is their RIGHT leg. The rear leg on the left of the picture is their LEFT leg. The legs overlap and cross, so the inner sides face each other along the stride. The right leg's inner side faces left and back. The left leg's inner side faces right, toward the viewer.",
+            "feet": [
+              {
+                "leg": "right (front, picture right)",
+                "insideSide": "left / away from the viewer, toward the other leg",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (rear, picture left)",
+                "insideSide": "right / toward the viewer, toward the other leg",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Right walker (checked coat, grey skirt, olive sneakers)",
+            "part": "hand 1",
+            "arm": "The boxed hand hangs from the sleeve of the checked coat on the right-hand walker. The sleeve runs up to the shoulder on the viewer's left side of her body. She is cropped at the neck and her torso is turned towards us, so this is her RIGHT arm. We see the back of the hand, with the fingers pointing down. The thumb is on the viewer's right, towards her torso.",
+            "fingers": [
+              "thumb (far right, short, nail showing, separated from the other fingers by a long black gap)",
+              "index (right-most of the four bunched fingers, short tip)",
+              "middle (centre, tip overlaps its neighbours)",
+              "ring (tip bunched against the middle finger)",
+              "little (left-most, its tip is hidden behind the edge of the palm and is hard to read)"
+            ],
+            "pass": false,
+            "problems": [
+              "The four fingers are crowded together at the bottom with their tips nearly touching. They read as fused, and the finger count is unclear.",
+              "The finger gaps are drawn as long black wedges that start at different points on the palm. The knuckle creases don't line up with them.",
+              "The thumb is a thin, stiff finger-like shape sticking out from the far side of the palm. It looks forked and detached, and it is not anatomically natural. For a right hand hanging at her side with the back towards us, the thumb should point forward, not in towards her torso.",
+              "The hand looks flat and too wide at the wrist, and the cuff end is awkward."
+            ]
+          },
+          {
+            "who": "Right walker (checked coat, grey skirt, olive sneakers)",
+            "part": "hand 2",
+            "arm": "Right walker (checked coat, grey skirt). The boxed hand hangs from the sleeve at the far right of the coat. The torso faces us, so this is the walker's LEFT arm. It is shown hanging down with the thumb on the viewer's right. The palm and the back of the hand are mixed together.",
+            "fingers": [
+              "thumb (long, with a nail, lying diagonally across the hand towards the viewer's right)",
+              "index (right edge, partly merged with the thumb's outline)",
+              "middle",
+              "ring",
+              "little (leftmost)"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand shows a palm crease and a thumb-pad bulge, which means the palm is towards us. It also shows a thumbnail, which means the back of the hand is towards us. These two cues contradict each other.",
+              "The thumb is very long and runs from the wrist across the hand. Its tip ends down among the knuckles, and its outline merges with the index finger. This makes the right side of the hand look like a wide fused or forked mass.",
+              "The fingers are short and stubby with no nails and are bunched together, which makes the finger count hard to read. The hand reads as four fingers plus an odd thumb.",
+              "The wrist is wide and the join with the sleeve is awkward, so the thumb placement does not look consistent with a left hand."
+            ]
+          },
+          {
+            "who": "Right walker (checked coat, grey skirt, olive sneakers)",
+            "part": "feet",
+            "legs": "The person walks to the picture's right, so we see their right side. The leg on the picture's right is the nearer one, their RIGHT leg. The leg on the picture's left is the trailing one, their LEFT leg. The inner sides face each other: the right side of the left leg and the left side of the right leg.",
+            "feet": [
+              {
+                "leg": "left leg (picture left, trailing foot)",
+                "insideSide": "right side of the picture, toward the other leg",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right leg (picture right, leading foot)",
+                "insideSide": "left side of the picture, toward the other leg. The toe points right and the near side shown is the outer side.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Small Enough to Miss",
+      "angle": "low worm's-eye from the left edge of the trail, strong one-point perspective with the path converging",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew on the flat stone at lower centre",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration, fine worn black ink contour, flat colour areas, single cel-shadow tone, stepped sky bands, thin-line texture, risograph feel, paper grain. The top 30% is plain flat white (#FFFFFF) ground with nothing drawn; below it a clean squared rectangular panel contains the scene. Very low camera on a mountain trail in one-point perspective, the dirt path running away between hikers' boots toward small distant San Juan peaks (#757265 with cream snow). Hatched grass blades and big pebbles loom huge in the foreground. A flat stone at lower centre holds a TINY shrew with a long pointed snout, far smaller than a boot. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. Two hikers stride past side by side, cut off at the chest by the panel's top edge, no faces. Man (skin #A8892A): unstructured dark chore jacket open over a dark work shirt with chambray cuff, light khaki work pants with deep rolled cuffs, hip clip, chunky dark hiking boots with light laces. Woman (skin #8A6D22): long boxy small-check wool coat over a longer dark drapey skirt showing a deep hem, slouchy grey ribbed socks, chunky olive trail sneakers. The nearer leg of each person is drawn larger than the far leg, never smaller; shoes are mirrored left and right pairs. Sky in stepped pale yellow #F1CF43 tint bands. Correct anatomy, no text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Left person in dark jacket and khaki cuffed trousers (cropped at chest), hand 1: The boxed region contains no hand. The close-up shows only grass blades with dark outlines, on a cream background, and a thick outline at the right edge that belongs to the trouser leg.; No fingers, thumb, palm or wrist can be seen, so a finger count and thumb-side check are impossible.; The box is misplaced. It does not cover the left person's hand, which hangs at the end of their right arm higher up on the left, and it does not cover the other visible hands.; The hand check cannot be passed because the boxed area has no hand to check.",
+          "Left person in dark jacket and khaki cuffed trousers (cropped at chest), hand 2: The fingers are fused into one tapering mass. Only 3 engraved lines and 2 small fingertip bumps at the bottom show, so the four fingers can't be counted and told apart.; The thumb is on the wrong side. For a left hand hanging with the back towards us, the thumb should sit on the viewer's left and look attached at the base. Here it is a separate stubby lobe, and a dark gap cuts into the palm above it. It reads as pointing in towards the body or as a second digit, not a natural thumb.; The thumb has a visible nail at its front, which doesn't fit the hand's orientation.; The hand's anatomy is confused: the tips of the fingers and the thumb sit at nearly the same level, so it looks like a forked or mitten-like hand.",
+          "Right person in checked coat and grey skirt (cropped at chest), hand 1: The thumb is not convincing. A round nail-like circle sits in the middle of the palm, and the thumb outline runs back up towards the wrist, so it looks like a knuckle or nail stuck onto the hand.; The fingers at the bottom are bunched into overlapping lobes. They look fused, and it is hard to tell which is the index, middle, ring and little finger.; There is a stray line on the right side of the hand that looks like a fifth finger or a split in the index finger. This makes the finger count unreliable.; The hand is turned so that it is unclear whether we see the palm or the back. The thumb and nail do not fit either view for a left hand.; The wrist bends sharply where it leaves the sleeve and looks slightly broken."
+        ],
+        "people": [
+          {
+            "who": "Left person in dark jacket and khaki cuffed trousers (cropped at chest)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.09,
+                0.54,
+                0.17,
+                0.65
+              ],
+              [
+                0.42,
+                0.33,
+                0.51,
+                0.42
+              ]
+            ],
+            "feetBox": [
+              0.11,
+              0.57,
+              0.45,
+              0.77
+            ]
+          },
+          {
+            "who": "Right person in checked coat and grey skirt (cropped at chest)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.89,
+                0.34,
+                0.96,
+                0.42
+              ],
+              [
+                0.6,
+                0.3,
+                0.66,
+                0.34
+              ]
+            ],
+            "feetBox": [
+              0.58,
+              0.6,
+              0.92,
+              0.76
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Left person in dark jacket and khaki cuffed trousers (cropped at chest)",
+            "part": "hand 1",
+            "arm": "The red box sits over tall grass to the left of the left person's cuffed trouser leg, at about knee-to-shin height. No arm leads to it. The nearest arm is the left person's right arm, on the viewer's left. That arm ends in a hand higher up, around y=370–440, well above the box.",
+            "fingers": [],
+            "pass": false,
+            "problems": [
+              "The boxed region contains no hand. The close-up shows only grass blades with dark outlines, on a cream background, and a thick outline at the right edge that belongs to the trouser leg.",
+              "No fingers, thumb, palm or wrist can be seen, so a finger count and thumb-side check are impossible.",
+              "The box is misplaced. It does not cover the left person's hand, which hangs at the end of their right arm higher up on the left, and it does not cover the other visible hands.",
+              "The hand check cannot be passed because the boxed area has no hand to check."
+            ]
+          },
+          {
+            "who": "Left person in dark jacket and khaki cuffed trousers (cropped at chest)",
+            "part": "hand 2",
+            "arm": "Boxed hand belongs to the left person in the dark jacket, who faces us. Tracing up the sleeve, it comes from the arm on the viewer's right, so it is that person's LEFT arm. It hangs down at their side, and the back of the hand seems to be towards us.",
+            "fingers": [
+              "thumb (short lobe on the viewer's left, the body side, with a nail, pointing down)",
+              "index (merged into the finger mass)",
+              "middle (merged into the finger mass)",
+              "ring (only suggested by the lines)",
+              "little (only suggested by the lines)"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are fused into one tapering mass. Only 3 engraved lines and 2 small fingertip bumps at the bottom show, so the four fingers can't be counted and told apart.",
+              "The thumb is on the wrong side. For a left hand hanging with the back towards us, the thumb should sit on the viewer's left and look attached at the base. Here it is a separate stubby lobe, and a dark gap cuts into the palm above it. It reads as pointing in towards the body or as a second digit, not a natural thumb.",
+              "The thumb has a visible nail at its front, which doesn't fit the hand's orientation.",
+              "The hand's anatomy is confused: the tips of the fingers and the thumb sit at nearly the same level, so it looks like a forked or mitten-like hand."
+            ]
+          },
+          {
+            "who": "Left person in dark jacket and khaki cuffed trousers (cropped at chest)",
+            "part": "feet",
+            "legs": "The person faces the viewer. Their RIGHT leg is on the left of the picture, and its inner side faces right. Their LEFT leg is on the right of the picture, and its inner side faces left. Both legs bend normally.",
+            "feet": [
+              {
+                "leg": "right leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Right person in checked coat and grey skirt (cropped at chest)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the person on the right in the checked coat and grey skirt. The arm runs up from the hand, through the checked sleeve, to the shoulder on the viewer's right. She faces us, so this is her LEFT arm. Her other hand is in the coat pocket. The left hand hangs down at her side, and we seem to see the palm side. If so, the thumb should be on the viewer's left, towards her body.",
+            "fingers": [
+              "thumb (short, with a round nail-like circle in the middle of the hand, on the viewer's left)",
+              "index (large lobe on the right, unclear)",
+              "middle (bottom, unclear)",
+              "ring (bottom left, unclear)",
+              "little (far lower left, unclear)"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is not convincing. A round nail-like circle sits in the middle of the palm, and the thumb outline runs back up towards the wrist, so it looks like a knuckle or nail stuck onto the hand.",
+              "The fingers at the bottom are bunched into overlapping lobes. They look fused, and it is hard to tell which is the index, middle, ring and little finger.",
+              "There is a stray line on the right side of the hand that looks like a fifth finger or a split in the index finger. This makes the finger count unreliable.",
+              "The hand is turned so that it is unclear whether we see the palm or the back. The thumb and nail do not fit either view for a left hand.",
+              "The wrist bends sharply where it leaves the sleeve and looks slightly broken."
+            ]
+          },
+          {
+            "who": "Right person in checked coat and grey skirt (cropped at chest)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the right person (checked coat, grey skirt). It is tucked into the coat's chest pocket. Tracing the arm up from the pocket, it comes from that person's shoulder on the viewer's left. The person faces us, so this is their right arm. The hand is almost entirely hidden inside the pocket. Only a small brown patch of skin shows through the pocket opening, and no palm or back is clearly visible. No thumb side can be determined.",
+            "fingers": [
+              "No individual fingers are visible. Only a small wedge of brown skin shows inside the pocket opening, which is probably the knuckle or finger edge of a hand in the pocket."
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Right person in checked coat and grey skirt (cropped at chest)",
+            "part": "feet",
+            "legs": "The person faces the viewer, so their RIGHT leg is on the picture left and their LEFT leg is on the picture right. The right leg's inner side faces picture-right. The left leg's inner side faces picture-left. The two legs face each other across the gap.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Small Enough to Miss",
+      "angle": "worm's-eye at ground level in low raking light, hard shadows stretching toward the viewer",
+      "headlineZone": "top",
+      "highlightElement": "the tiny shrew on the flat stone at lower centre",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): editorial illustration in clean ink line and flat colour, one cel-shadow tone per surface, stepped-band sky, thin hatched texture, hard graphic shadows, risograph print feel, paper grain. The top 30% is plain flat ground in cream #F1E5B8 with no detail; the scene occupies a clean rectangular panel beneath with straight edges. Worm's-eye view from the trail in low late light: long hard-edged shadows of the hikers fall across the dirt toward us, hatched grass blades and large pebbles huge in the foreground. A flat stone (#757265) at lower centre carries a TINY shrew with a long pointed snout, much smaller than a hiking boot. The shrew is solid teal (#4CEBEB), the only teal thing in the whole image; it is the focal point. Two hikers stride side by side across the whole width, cropped at the chest by the panel's top edge, no faces. Man (skin #6B5420): dark chore jacket open over a dark work shirt with chambray cuff, faded light khaki work pants with deep rolled cuffs and a hip clip, chunky dark hiking boots with light laces. Woman (skin #F1E5B8): long boxy small-check wool coat over a longer dark drapey skirt, slouchy grey ribbed socks, chunky olive trail sneakers. Each person's nearer leg is larger than the far leg, never smaller; shoes are a true mirrored left and right pair. Low San Juan peaks in grey behind, sky in stepped yellow #F1CF43 and cream bands. Correct anatomy, no text, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Left walker (dark jacket, khaki trousers, boots), hand 2: The thumb is wrong. A thumb with a nail sits in the centre of the hand, overlapping the finger bases. Its outline seems to run from the wrist across the back of the hand.; It points straight down in line with the four fingers. It does not branch off from the side of the hand.; The four fingertips are bunched together at the bottom with unclear overlaps, so the fingers look fused or crowded. The hand looks like it has two overlapping sets of fingers.; It is unclear whether the palm or the back of the hand faces us. The thumb position fits neither view for a left hand.; The wrist looks stiff and bent where the hand meets the cuff.",
+          "Left walker (dark jacket, khaki trousers, boots), feet: The two boots look like the same boot drawn twice from the same side, not a mirrored pair. Both toes point right with the laces and sidewall in the same place. One of them is on the wrong foot.; The left leg is the planted leg on the picture right. Its boot has its outer curve toward the other leg and its inside facing away from it.; swap: draw the left shoe on the left leg. The boot on the picture-right leg should be the mirror image of the other boot.",
+          "Right walker (tweed coat, skirt, grey socks, trail shoes), hand 1: Only four digits are visible. Three long fingers hang side by side and only one short digit is on the right, so the finger count is unclear.; The thumb cannot be identified. The short digit on the right is shaped and placed like a little finger, but the order of fingers would then be reversed for a right hand seen from the back.; The leftmost side of the palm has no thumb, and the palm is a wide flat slab. This does not fit a right hand seen from the back, which should show the thumb on the viewer's right.; The long fingers are close together with nearly parallel outlines and look partly fused. The finger lengths do not follow a natural pattern.; The hand does not read as clearly right or left, so the thumb side cannot be checked against the arm.",
+          "Right walker (tweed coat, skirt, grey socks, trail shoes), hand 2: I count six digits: a thumb with a nail, a large extra finger or lobe at the far right, and about four fingers in the middle and left.; The thumb is on the wrong side. This is a left hand seen from the back, so the thumb should be on the viewer's left, next to her body. Here it is on the outer side, which reads as a thumb pointing away from the body.; The fingers are fused or overlapping, with ambiguous forked shapes in the middle, so they cannot be told apart.; The thumb and the large right-hand shape look like two thumbs or a doubled index finger.; The back of the hand and wrist have confusing internal lines. The thumb base looks like a crease that reads as a second palm.",
+          "Right walker (tweed coat, skirt, grey socks, trail shoes), feet: Both shoes show the same side panel and the same lace side to the viewer, and both toes point right. They look like two copies of the same shoe, not a mirrored pair.; The far (picture-left) shoe shows its outer panel to the viewer, with its inside turned away from the other foot. This is the wrong shoe for that leg.; swap: draw the left shoe on the left leg"
+        ],
+        "people": [
+          {
+            "who": "Left walker (dark jacket, khaki trousers, boots)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.18,
+                0.31,
+                0.27,
+                0.41
+              ],
+              [
+                0.49,
+                0.31,
+                0.57,
+                0.4
+              ]
+            ],
+            "feetBox": [
+              0.11,
+              0.32,
+              0.64,
+              0.74
+            ]
+          },
+          {
+            "who": "Right walker (tweed coat, skirt, grey socks, trail shoes)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.62,
+                0.33,
+                0.71,
+                0.42
+              ],
+              [
+                0.8,
+                0.33,
+                0.87,
+                0.42
+              ]
+            ],
+            "feetBox": [
+              0.52,
+              0.56,
+              0.93,
+              0.71
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Left walker (dark jacket, khaki trousers, boots)",
+            "part": "hand 1",
+            "arm": "The boxed arm belongs to the left walker in the dark jacket and khaki trousers. It hangs from his shoulder on the viewer's left, and the body is turned three-quarters towards us, so it is his RIGHT arm. We see the BACK of his right hand, with the fingers pointing down and the thumb on the viewer's right, towards his body and the direction of travel.",
+            "fingers": [
+              "thumb (short, on the viewer's right, nail visible)",
+              "index finger",
+              "middle finger",
+              "ring finger",
+              "little finger (outermost, on the viewer's left, shortest)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Left walker (dark jacket, khaki trousers, boots)",
+            "part": "hand 2",
+            "arm": "The left walker (dark jacket, khaki trousers) is facing us, so the boxed hand is on the viewer's right. It hangs from his LEFT arm, which comes from his left shoulder through the jacket sleeve with its blue-grey cuff. Hanging down, with the back or thumb side towards us, a left hand should have its thumb on the viewer's left (the side nearest his body) or pointing forward, not in the middle.",
+            "fingers": [
+              "thumb (nail drawn in the middle of the hand, on top of the fingers)",
+              "index",
+              "middle",
+              "ring",
+              "little"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb is wrong. A thumb with a nail sits in the centre of the hand, overlapping the finger bases. Its outline seems to run from the wrist across the back of the hand.",
+              "It points straight down in line with the four fingers. It does not branch off from the side of the hand.",
+              "The four fingertips are bunched together at the bottom with unclear overlaps, so the fingers look fused or crowded. The hand looks like it has two overlapping sets of fingers.",
+              "It is unclear whether the palm or the back of the hand faces us. The thumb position fits neither view for a left hand.",
+              "The wrist looks stiff and bent where the hand meets the cuff."
+            ]
+          },
+          {
+            "who": "Left walker (dark jacket, khaki trousers, boots)",
+            "part": "feet",
+            "legs": "The torso faces the viewer, so the person's right leg is on the picture left (the trailing leg) and their left leg is on the picture right (the planted leg). The inner side of the right leg faces picture right. The inner side of the left leg faces picture left. The two legs overlap while walking.",
+            "feet": [
+              {
+                "leg": "right (picture left, trailing leg)",
+                "insideSide": "picture right, toward the other leg. This is hard to read because the boot is seen from the side.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right, planted leg)",
+                "insideSide": "picture right, away from the other leg. It is drawn the same way as the other boot, with the same sidewall and lace offset.",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two boots look like the same boot drawn twice from the same side, not a mirrored pair. Both toes point right with the laces and sidewall in the same place. One of them is on the wrong foot.",
+              "The left leg is the planted leg on the picture right. Its boot has its outer curve toward the other leg and its inside facing away from it.",
+              "swap: draw the left shoe on the left leg. The boot on the picture-right leg should be the mirror image of the other boot."
+            ]
+          },
+          {
+            "who": "Right walker (tweed coat, skirt, grey socks, trail shoes)",
+            "part": "hand 1",
+            "arm": "The boxed hand hangs from the sleeve of the right-hand walker (tweed coat, skirt), on the viewer's left side of her body. She faces us, so it is her RIGHT arm. The close-up shows the back of the hand (knuckle marks), hanging down. A right hand seen from the back should have its thumb on the viewer's right, the side nearest her body.",
+            "fingers": [
+              "leftmost long finger (index?) with a knuckle dot",
+              "second long finger (middle?) with a knuckle dot",
+              "third long finger (ring?) with a knuckle dot",
+              "short digit on the right edge, which could be the thumb or the little finger"
+            ],
+            "pass": false,
+            "problems": [
+              "Only four digits are visible. Three long fingers hang side by side and only one short digit is on the right, so the finger count is unclear.",
+              "The thumb cannot be identified. The short digit on the right is shaped and placed like a little finger, but the order of fingers would then be reversed for a right hand seen from the back.",
+              "The leftmost side of the palm has no thumb, and the palm is a wide flat slab. This does not fit a right hand seen from the back, which should show the thumb on the viewer's right.",
+              "The long fingers are close together with nearly parallel outlines and look partly fused. The finger lengths do not follow a natural pattern.",
+              "The hand does not read as clearly right or left, so the thumb side cannot be checked against the arm."
+            ]
+          },
+          {
+            "who": "Right walker (tweed coat, skirt, grey socks, trail shoes)",
+            "part": "hand 2",
+            "arm": "The boxed hand is on the viewer's right of the right-hand walker (tweed coat, skirt). Its tweed sleeve comes down from her shoulder on that side. Her body is turned towards us, so this is her LEFT arm. The hand hangs at her side with the back of the hand towards us. A left hand like this should have its thumb on the viewer's left, next to her body. Here the thumb is on the viewer's right, on the outer side.",
+            "fingers": [
+              "thumb (short, with a nail, on the outer/right side)",
+              "extra long finger or lobe at the far right edge",
+              "finger 1 (middle, long)",
+              "finger 2 (ring)",
+              "finger 3 (little)",
+              "partial finger at the far left, next to the coat"
+            ],
+            "pass": false,
+            "problems": [
+              "I count six digits: a thumb with a nail, a large extra finger or lobe at the far right, and about four fingers in the middle and left.",
+              "The thumb is on the wrong side. This is a left hand seen from the back, so the thumb should be on the viewer's left, next to her body. Here it is on the outer side, which reads as a thumb pointing away from the body.",
+              "The fingers are fused or overlapping, with ambiguous forked shapes in the middle, so they cannot be told apart.",
+              "The thumb and the large right-hand shape look like two thumbs or a doubled index finger.",
+              "The back of the hand and wrist have confusing internal lines. The thumb base looks like a crease that reads as a second palm."
+            ]
+          },
+          {
+            "who": "Right walker (tweed coat, skirt, grey socks, trail shoes)",
+            "part": "feet",
+            "legs": "The figure is front/three-quarter on top, but both feet point to the picture's right. The leg on the picture's left (shoe at about x 360-450) is the far leg, which reads as her LEFT. The leg on the picture's right (shoe at about x 520-635) is the near leg, which reads as her RIGHT. The inner sides of the legs face each other, so the left leg's inner side is to the right and the right leg's inner side is to the left.",
+            "feet": [
+              {
+                "leg": "left (picture-left leg)",
+                "insideSide": "picture-left. The visible side panel is the outer side, and the inside should face the other leg on the right.",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "right (picture-right leg)",
+                "insideSide": "picture-left, toward the other leg, with the outer side panel facing the viewer",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both shoes show the same side panel and the same lace side to the viewer, and both toes point right. They look like two copies of the same shoe, not a mirrored pair.",
+              "The far (picture-left) shoe shows its outer panel to the viewer, with its inside turned away from the other foot. This is the wrong shoe for that leg.",
+              "swap: draw the left shoe on the left leg"
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-19",
+  "issue": 78,
+  "generatedAt": "2026-12-19T05:12:39.232Z",
+  "colour": {
+    "name": "Yellow",
+    "yesterday": "Lime",
+    "tomorrow": "Orange"
+  },
+  "story": {
+    "title": "Scientists discover first new land mammal in the US for 88 years",
+    "summary": "Scientists have described a shrew species previously unknown to biology in the remote San Juan mountains of south-west Colorado. It is the first new land mammal found in the US in 88 years, and it has probably lived there since the Pleistocene.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "published": "2026-12-18T22:38:28.000Z",
+    "theme": "mammal discovery and mountains",
+    "mentions": []
+  },
+  "headlines": [
+    "The Naming of the Shrew",
+    "Small Enough to Miss",
+    "Ice Age Survivor Underfoot"
+  ],
+  "sublines": [
+    "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+    "Researchers think the species has lived in the high Colorado mountains since the Pleistocene era, and say it is thriving there.",
+    "Hidden in plain sight for millennia, the animal shows how much of the natural world is still undescribed."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F1CF43",
+      "#F1E5B8",
+      "#757265",
+      "#261F01"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Teal",
+    "hex": "#4CEBEB",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F1CF43",
+      "steps": [
+        "#B1982F",
+        "#D4B63A",
+        "#F5DF9D",
+        "#FAEDCF"
+      ]
+    },
+    {
+      "colour": "#F1E5B8",
+      "steps": [
+        "#B1A886",
+        "#D4CAA2",
+        "#F5EDD1",
+        "#FAF5E6"
+      ]
+    },
+    {
+      "colour": "#757265",
+      "steps": [
+        "#545248",
+        "#666458",
+        "#AEADA8",
+        "#D6D5D3"
+      ]
+    },
+    {
+      "colour": "#261F01",
+      "steps": [
+        "#191401",
+        "#201A01",
+        "#989795",
+        "#CDCCCB"
+      ]
+    }
+  ],
+  "type": {
+    "id": "ronzino",
+    "display": "Ronzino",
+    "text": "Libre Caslon Text",
+    "libre": {
+      "foundry": "Collletttivo",
+      "designer": "Luigi Gorlero and Nunzio Mazzaferro",
+      "url": "https://www.collletttivo.it/typefaces/ronzino"
+    },
+    "reason": "Ronzino's quirky, characterful letterforms suit a tiny, newly named creature, while the Caslon text face adds the feel of a natural-history label.",
+    "css": "/fonts/libre/ronzino.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/ronzino",
+    "textUrl": "https://fonts.google.com/specimen/Libre+Caslon+Text",
+    "download": "/fonts/libre/ronzino.zip"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "met:544116",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Figure of a Shrew, 305–30 BCE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/544116",
+      "page": "https://www.metmuseum.org/art/collection/search/544116",
+      "alt": "Figure of a Shrew",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/DT225884.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/DT225884.jpg",
+      "local": "media/2026-12-19/image-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:pf1pRg5wa8g",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Golden aspen trees in autumn with dramatic clouds",
+      "credit": "Alex Moliski",
+      "creditUrl": "https://unsplash.com/@alexmoliski?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/golden-aspen-trees-in-autumn-with-dramatic-clouds-pf1pRg5wa8g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Golden aspen trees in autumn with dramatic clouds",
+      "thumb": "https://images.unsplash.com/photo-1761158825118-8124f2d0f904?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761158825118-8124f2d0f904?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:srhw9CoLivM",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "yellow tree",
+      "credit": "Meritt Thomas",
+      "creditUrl": "https://unsplash.com/@merittthomas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/yellow-tree-srhw9CoLivM?utm_source=daily_poster&utm_medium=referral",
+      "alt": "yellow tree",
+      "thumb": "https://images.unsplash.com/photo-1571166336947-0da8475bde89?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1571166336947-0da8475bde89?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-03-2160.jpg"
+    },
+    {
+      "id": "met:570715",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Shrew surmounting a box for animal mummy, 664–30 BCE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/570715",
+      "page": "https://www.metmuseum.org/art/collection/search/570715",
+      "alt": "Shrew surmounting a box for animal mummy",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/90.6.292_EGDP014938.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/90.6.292_EGDP014938.jpg",
+      "local": "media/2026-12-19/image-04-2160.jpg"
+    },
+    {
+      "id": "met:49079",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mountain Landscape, ca. 1761–63",
+      "credit": "Soga Shōhaku",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/49079",
+      "page": "https://www.metmuseum.org/art/collection/search/49079",
+      "alt": "Mountain Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/36_100_66_O2_sf.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/36_100_66_O2_sf.jpg",
+      "local": "media/2026-12-19/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:3ivx545Yp0I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
+      "credit": "LR HULTS",
+      "creditUrl": "https://unsplash.com/@stluhdog?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/aspen-trees-on-rocky-mountain-slope-3ivx545Yp0I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
+      "thumb": "https://images.unsplash.com/photo-1793112011403-0bcdcbcdaac5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1793112011403-0bcdcbcdaac5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:BKrXV2-NOhk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
+      "credit": "Artem Korolev",
+      "creditUrl": "https://unsplash.com/@artemisss666?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/yellow-flowers-on-rocky-mountain-ridge-BKrXV2-NOhk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
+      "thumb": "https://images.unsplash.com/photo-1786233074035-ad7fc8835cd4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBtZWFkb3clMjBtb3NzfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1786233074035-ad7fc8835cd4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBtZWFkb3clMjBtb3NzfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:TUMVrvqrmOM",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A forest filled with lots of tall trees",
+      "credit": "Brandon Stoll",
+      "creditUrl": "https://unsplash.com/@brandonstoll?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-forest-filled-with-lots-of-tall-trees-TUMVrvqrmOM?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A forest filled with lots of tall trees",
+      "thumb": "https://images.unsplash.com/photo-1730045120225-10165bcbf2e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1730045120225-10165bcbf2e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-08-2160.jpg"
+    },
+    {
+      "id": "met:570736",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Shrew-mouse surmounting shrine-shaped box for an animal mummy, 664–30 BCE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/570736",
+      "page": "https://www.metmuseum.org/art/collection/search/570736",
+      "alt": "Shrew-mouse surmounting shrine-shaped box for an animal mummy",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/04.2.656_EGDP014766.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/04.2.656_EGDP014766.jpg",
+      "local": "media/2026-12-19/image-09-2160.jpg"
+    },
+    {
+      "id": "met:45642",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mountain Landscape",
+      "credit": "Gakuo Zokyu",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/45642",
+      "page": "https://www.metmuseum.org/art/collection/search/45642",
+      "alt": "Mountain Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-36_100_10_jps-006.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-36_100_10_jps-006.jpg",
+      "local": "media/2026-12-19/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:k4Lt0CjUnb0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:4u629vFD3vI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown tree trunk during daytime",
+      "credit": "Clay Banks",
+      "creditUrl": "https://unsplash.com/@claybanks?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-tree-trunk-during-daytime-4u629vFD3vI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown tree trunk during daytime",
+      "thumb": "https://images.unsplash.com/photo-1616108738832-504f7b6addf2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFyayUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1616108738832-504f7b6addf2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFyayUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:aerial_rocks_02",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Aerial Rocks 02",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/aerial_rocks_02",
+      "page": "https://polyhaven.com/a/aerial_rocks_02",
+      "alt": "Aerial Rocks 02 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_rocks_02.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
+      "local": "media/2026-12-19/texture-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "boulder",
+      "material": "weathered granite",
+      "image": "media/2026-12-19/object-1.png",
+      "thumb": "media/2026-12-19/object-1-thumb.png",
+      "model": {
+        "title": "Rock boulder (game ready asset)",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-0079cb0e717c4aeebe6bca21ec21b0d9",
+        "licence": "CC Attribution",
+        "creator": "Aparicio Silva 3D",
+        "creatorUrl": "https://sketchfab.com/apariciosilva3D"
+      },
+      "texture": null
+    },
+    {
+      "name": "magnifying glass",
+      "material": "polished brass",
+      "image": "media/2026-12-19/object-2.png",
+      "thumb": "media/2026-12-19/object-2-thumb.png",
+      "model": {
+        "title": "Styled Magnifying Glass",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-2d456cf49dd248739f3fb9616036c239",
+        "licence": "CC Attribution",
+        "creator": "Incg5764",
+        "creatorUrl": "https://sketchfab.com/incg5764"
+      },
+      "texture": null
+    },
+    {
+      "name": "microscope",
+      "material": "brushed steel",
+      "image": "media/2026-12-19/object-3.png",
+      "thumb": "media/2026-12-19/object-3-thumb.png",
+      "model": {
+        "title": "Microscope",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-dd9e73d51edb43198bd40d0bbd2dd54e",
+        "licence": "CC Attribution",
+        "creator": "lionclaw0612",
+        "creatorUrl": "https://sketchfab.com/lionclaw0612"
+      },
+      "texture": null
+    }
+  ]
+}

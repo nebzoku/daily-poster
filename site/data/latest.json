@@ -1,41 +1,38 @@
 {
-  "date": "2026-12-18",
-  "issue": 77,
-  "generatedAt": "2026-12-18T05:12:26.877Z",
+  "date": "2026-12-19",
+  "issue": 78,
+  "generatedAt": "2026-12-19T05:12:39.232Z",
   "colour": {
-    "name": "Lime",
-    "yesterday": "Green",
-    "tomorrow": "Yellow"
+    "name": "Yellow",
+    "yesterday": "Lime",
+    "tomorrow": "Orange"
   },
   "story": {
-    "title": "Why does time speed up as we age? - video",
-    "summary": "Physicist and broadcaster Jim Al-Khalili, who gives this year's Royal Institution Christmas lectures on the science of time, explains why time seems to speed up as we age. The video interview with the Guardian's Nicola Davis looks at how we perceive the passing years.",
+    "title": "Scientists discover first new land mammal in the US for 88 years",
+    "summary": "Scientists have described a shrew species previously unknown to biology in the remote San Juan mountains of south-west Colorado. It is the first new land mammal found in the US in 88 years, and it has probably lived there since the Pleistocene.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/science/video/2026/dec/17/time-travel-is-possible-heres-how-video",
-    "published": "2026-12-17T12:03:31.000Z",
-    "theme": "time and physics",
-    "mentions": [
-      "Jim Al-Khalili",
-      "Royal Institution"
-    ]
+    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+    "published": "2026-12-18T22:38:28.000Z",
+    "theme": "mammal discovery and mountains",
+    "mentions": []
   },
   "headlines": [
-    "Time Flies When You're Older",
-    "The Long Shortening of Years",
-    "Anatomy of a Passing Hour"
+    "The Naming of the Shrew",
+    "Small Enough to Miss",
+    "Ice Age Survivor Underfoot"
   ],
   "sublines": [
-    "Physicist Jim Al-Khalili explains why the years seem to shorten as we grow older.",
-    "He is giving this year's Royal Institution Christmas lectures, Britain's best-known science talks, on the nature of time.",
-    "From clocks to the brain, the lectures ask what time really is and why we feel it differently."
+    "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+    "Researchers think the species has lived in the high Colorado mountains since the Pleistocene era, and say it is thriving there.",
+    "Hidden in plain sight for millennia, the animal shows how much of the natural world is still undescribed."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#B5E643",
-      "#DBECC1",
-      "#6F7467",
-      "#192400"
+      "#F1CF43",
+      "#F1E5B8",
+      "#757265",
+      "#261F01"
     ]
   },
   "always": [
@@ -43,62 +40,62 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Indigo",
-    "hex": "#473CED",
+    "name": "Teal",
+    "hex": "#4CEBEB",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#B5E643",
+      "colour": "#F1CF43",
       "steps": [
-        "#84A92F",
-        "#9FCA3A",
-        "#CFEE9D",
-        "#E5F5CF"
+        "#B1982F",
+        "#D4B63A",
+        "#F5DF9D",
+        "#FAEDCF"
       ]
     },
     {
-      "colour": "#DBECC1",
+      "colour": "#F1E5B8",
       "steps": [
-        "#A1AD8D",
-        "#C1D0AA",
-        "#E7F2D6",
-        "#F1F8E9"
+        "#B1A886",
+        "#D4CAA2",
+        "#F5EDD1",
+        "#FAF5E6"
       ]
     },
     {
-      "colour": "#6F7467",
+      "colour": "#757265",
       "steps": [
-        "#50534A",
-        "#61655A",
-        "#ACAEA9",
-        "#D5D6D3"
+        "#545248",
+        "#666458",
+        "#AEADA8",
+        "#D6D5D3"
       ]
     },
     {
-      "colour": "#192400",
+      "colour": "#261F01",
       "steps": [
-        "#0F1700",
-        "#151E00",
-        "#969895",
-        "#CCCCCB"
+        "#191401",
+        "#201A01",
+        "#989795",
+        "#CDCCCB"
       ]
     }
   ],
   "type": {
-    "id": "necto-mono",
-    "display": "Necto Mono",
-    "text": "Libre Baskerville",
+    "id": "ronzino",
+    "display": "Ronzino",
+    "text": "Libre Caslon Text",
     "libre": {
       "foundry": "Collletttivo",
-      "designer": "Marco Condello",
-      "url": "https://www.collletttivo.it/typefaces/necto-mono"
+      "designer": "Luigi Gorlero and Nunzio Mazzaferro",
+      "url": "https://www.collletttivo.it/typefaces/ronzino"
     },
-    "reason": "Necto Mono's even, clock-tick rhythm paired with a bookish Baskerville suits a lecture on the measure of time.",
-    "css": "/fonts/libre/necto-mono.css",
-    "displayUrl": "https://www.collletttivo.it/typefaces/necto-mono",
-    "textUrl": "https://fonts.google.com/specimen/Libre+Baskerville",
-    "download": "/fonts/libre/necto-mono.zip"
+    "reason": "Ronzino's quirky, characterful letterforms suit a tiny, newly named creature, while the Caslon text face adds the feel of a natural-history label.",
+    "css": "/fonts/libre/ronzino.css",
+    "displayUrl": "https://www.collletttivo.it/typefaces/ronzino",
+    "textUrl": "https://fonts.google.com/specimen/Libre+Caslon+Text",
+    "download": "/fonts/libre/ronzino.zip"
   },
   "grid": {
     "format": "A-size",
@@ -116,137 +113,174 @@
   },
   "images": [
     {
-      "id": "unsplash:x0UWDdKpx2o",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "Abstract green shapes and curves",
-      "credit": "Filipe Nobre",
-      "creditUrl": "https://unsplash.com/@filipenobre?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/abstract-green-shapes-and-curves-x0UWDdKpx2o?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Abstract green shapes and curves",
-      "thumb": "https://images.unsplash.com/photo-1749480744575-595215a55e7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1749480744575-595215a55e7e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-18/design-01-2160.jpg"
-    },
-    {
-      "id": "unsplash:dihyYBP9VN8",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a glass with a liquid in it",
-      "credit": "Andraes Arteaga",
-      "creditUrl": "https://unsplash.com/@andraes_arteaga?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-glass-with-a-liquid-in-it-dihyYBP9VN8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a glass with a liquid in it",
-      "thumb": "https://images.unsplash.com/photo-1660728800047-c172f5a57014?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG91cmdsYXNzJTIwc2FuZHxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1660728800047-c172f5a57014?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG91cmdsYXNzJTIwc2FuZHxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-18/design-02-2160.jpg"
-    },
-    {
-      "id": "met:1454",
+      "id": "met:544116",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Carriage Clock, ca. 1890",
-      "credit": "Boston Clock Company",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/1454",
-      "page": "https://www.metmuseum.org/art/collection/search/1454",
-      "alt": "Carriage Clock",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/233549.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/233549.jpg",
-      "local": "media/2026-12-18/image-03-2160.jpg"
-    },
-    {
-      "id": "met:392073",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Philosopher with an Hourglass, 1620–74",
-      "credit": "Jan Lievens",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/392073",
-      "page": "https://www.metmuseum.org/art/collection/search/392073",
-      "alt": "Philosopher with an Hourglass",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP814944.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP814944.jpg",
-      "local": "media/2026-12-18/image-04-2160.jpg"
-    },
-    {
-      "id": "unsplash:aJ5r9uI3VnU",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A halved lime with a gold push pin stuck in the top on a light purple background",
-      "credit": "Moment InFocus",
-      "creditUrl": "https://unsplash.com/@momentinfocus?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/halved-lime-with-gold-push-pin-aJ5r9uI3VnU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A halved lime with a gold push pin stuck in the top on a light purple background",
-      "thumb": "https://images.unsplash.com/photo-1794077972531-3babd458138a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1794077972531-3babd458138a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-18/design-05-2160.jpg"
-    },
-    {
-      "id": "unsplash:ozuQ8EY2CRA",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "An antique hourglass with sand flowing",
-      "credit": "Callum Mullin",
-      "creditUrl": "https://unsplash.com/@cmbgraphicdesign?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/an-antique-hourglass-with-sand-flowing-ozuQ8EY2CRA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "An antique hourglass with sand flowing",
-      "thumb": "https://images.unsplash.com/photo-1766179031087-088a7d0e9ae3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG91cmdsYXNzJTIwc2FuZHxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1766179031087-088a7d0e9ae3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG91cmdsYXNzJTIwc2FuZHxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-18/design-06-2160.jpg"
-    },
-    {
-      "id": "met:8026",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Sundial, ca. 1800",
-      "credit": "Goldsmith Chandlee",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/8026",
-      "page": "https://www.metmuseum.org/art/collection/search/8026",
-      "alt": "Sundial",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/238354.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/238354.jpg",
-      "local": "media/2026-12-18/image-07-2160.jpg"
-    },
-    {
-      "id": "met:202374",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Hourglass, 18th century",
+      "title": "Figure of a Shrew, 305–30 BCE",
       "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/202374",
-      "page": "https://www.metmuseum.org/art/collection/search/202374",
-      "alt": "Hourglass",
-      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/170299.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/es/original/170299.jpg",
-      "local": "media/2026-12-18/image-08-2160.jpg"
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/544116",
+      "page": "https://www.metmuseum.org/art/collection/search/544116",
+      "alt": "Figure of a Shrew",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/DT225884.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/DT225884.jpg",
+      "local": "media/2026-12-19/image-01-2160.jpg"
     },
     {
-      "id": "met:342746",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Lord and lady walking with figure of death hiding behind a tree, holding an hourglass, The Promenade after Dürer, ca. 1500–34",
-      "credit": "Marcantonio Raimondi",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/342746",
-      "page": "https://www.metmuseum.org/art/collection/search/342746",
-      "alt": "Lord and lady walking with figure of death hiding behind a tree, holding an hourglass, The Promenade after Dürer",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820345.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP820345.jpg",
-      "local": "media/2026-12-18/image-09-2160.jpg"
-    },
-    {
-      "id": "unsplash:IWbc3uGkwPs",
+      "id": "unsplash:pf1pRg5wa8g",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up of a lime slice on a white background",
-      "credit": "Eve Maier",
-      "creditUrl": "https://unsplash.com/@maierfoto?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-lime-slice-on-a-white-background-IWbc3uGkwPs?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a lime slice on a white background",
-      "thumb": "https://images.unsplash.com/photo-1623445399252-7ab5243a6fd6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1623445399252-7ab5243a6fd6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bGltZSUyMGdyZWVuJTIwY2xvY2t8ZW58MXx8fHwxNzk3NTcwNzQ3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-18/design-10-2160.jpg"
+      "title": "Golden aspen trees in autumn with dramatic clouds",
+      "credit": "Alex Moliski",
+      "creditUrl": "https://unsplash.com/@alexmoliski?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/golden-aspen-trees-in-autumn-with-dramatic-clouds-pf1pRg5wa8g?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Golden aspen trees in autumn with dramatic clouds",
+      "thumb": "https://images.unsplash.com/photo-1761158825118-8124f2d0f904?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761158825118-8124f2d0f904?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:srhw9CoLivM",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "yellow tree",
+      "credit": "Meritt Thomas",
+      "creditUrl": "https://unsplash.com/@merittthomas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/yellow-tree-srhw9CoLivM?utm_source=daily_poster&utm_medium=referral",
+      "alt": "yellow tree",
+      "thumb": "https://images.unsplash.com/photo-1571166336947-0da8475bde89?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1571166336947-0da8475bde89?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-03-2160.jpg"
+    },
+    {
+      "id": "met:570715",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Shrew surmounting a box for animal mummy, 664–30 BCE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/570715",
+      "page": "https://www.metmuseum.org/art/collection/search/570715",
+      "alt": "Shrew surmounting a box for animal mummy",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/90.6.292_EGDP014938.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/90.6.292_EGDP014938.jpg",
+      "local": "media/2026-12-19/image-04-2160.jpg"
+    },
+    {
+      "id": "met:49079",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mountain Landscape, ca. 1761–63",
+      "credit": "Soga Shōhaku",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/49079",
+      "page": "https://www.metmuseum.org/art/collection/search/49079",
+      "alt": "Mountain Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/36_100_66_O2_sf.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/36_100_66_O2_sf.jpg",
+      "local": "media/2026-12-19/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:3ivx545Yp0I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
+      "credit": "LR HULTS",
+      "creditUrl": "https://unsplash.com/@stluhdog?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/aspen-trees-on-rocky-mountain-slope-3ivx545Yp0I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
+      "thumb": "https://images.unsplash.com/photo-1793112011403-0bcdcbcdaac5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1793112011403-0bcdcbcdaac5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:BKrXV2-NOhk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
+      "credit": "Artem Korolev",
+      "creditUrl": "https://unsplash.com/@artemisss666?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/yellow-flowers-on-rocky-mountain-ridge-BKrXV2-NOhk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
+      "thumb": "https://images.unsplash.com/photo-1786233074035-ad7fc8835cd4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBtZWFkb3clMjBtb3NzfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1786233074035-ad7fc8835cd4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBtZWFkb3clMjBtb3NzfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:TUMVrvqrmOM",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A forest filled with lots of tall trees",
+      "credit": "Brandon Stoll",
+      "creditUrl": "https://unsplash.com/@brandonstoll?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-forest-filled-with-lots-of-tall-trees-TUMVrvqrmOM?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A forest filled with lots of tall trees",
+      "thumb": "https://images.unsplash.com/photo-1730045120225-10165bcbf2e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1730045120225-10165bcbf2e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-19/design-08-2160.jpg"
+    },
+    {
+      "id": "met:570736",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Shrew-mouse surmounting shrine-shaped box for an animal mummy, 664–30 BCE",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/570736",
+      "page": "https://www.metmuseum.org/art/collection/search/570736",
+      "alt": "Shrew-mouse surmounting shrine-shaped box for an animal mummy",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/04.2.656_EGDP014766.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/04.2.656_EGDP014766.jpg",
+      "local": "media/2026-12-19/image-09-2160.jpg"
+    },
+    {
+      "id": "met:45642",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mountain Landscape",
+      "credit": "Gakuo Zokyu",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/45642",
+      "page": "https://www.metmuseum.org/art/collection/search/45642",
+      "alt": "Mountain Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-36_100_10_jps-006.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-36_100_10_jps-006.jpg",
+      "local": "media/2026-12-19/image-10-2160.jpg"
     }
   ],
   "textures": [
+    {
+      "id": "unsplash:k4Lt0CjUnb0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:4u629vFD3vI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown tree trunk during daytime",
+      "credit": "Clay Banks",
+      "creditUrl": "https://unsplash.com/@claybanks?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-tree-trunk-during-daytime-4u629vFD3vI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown tree trunk during daytime",
+      "thumb": "https://images.unsplash.com/photo-1616108738832-504f7b6addf2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFyayUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1616108738832-504f7b6addf2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFyayUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:aerial_rocks_02",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Aerial Rocks 02",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/aerial_rocks_02",
+      "page": "https://polyhaven.com/a/aerial_rocks_02",
+      "alt": "Aerial Rocks 02 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_rocks_02.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
+      "local": "media/2026-12-19/texture-03-2160.jpg"
+    },
     {
       "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
@@ -256,110 +290,55 @@
       "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzU3MDc0N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzU3MDc0N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:zwMUC0o9_74",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A textured gold leaf surface with visible overlapping seams and a soft shadow",
-      "credit": "Colin Watts",
-      "creditUrl": "https://unsplash.com/@colinwatts?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/gold-leaf-surface-with-soft-shadow-zwMUC0o9_74?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A textured gold leaf surface with visible overlapping seams and a soft shadow",
-      "thumb": "https://images.unsplash.com/photo-1733935156769-fe0c2a600d6c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMGJyYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1733935156769-fe0c2a600d6c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMGJyYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "polyhaven:painted_plaster_wall",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Painted Plaster Wall",
-      "credit": "Amal Kumar",
-      "creditUrl": "https://polyhaven.com/a/painted_plaster_wall",
-      "page": "https://polyhaven.com/a/painted_plaster_wall",
-      "alt": "Painted Plaster Wall texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_plaster_wall.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
-      "local": "media/2026-12-18/texture-03-2160.jpg"
-    },
-    {
-      "id": "unsplash:oZgj_nQQvuo",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "yellow textile in close up photography",
-      "credit": "Katie Harp",
-      "creditUrl": "https://unsplash.com/@kharp?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/yellow-textile-in-close-up-photography-oZgj_nQQvuo?utm_source=daily_poster&utm_medium=referral",
-      "alt": "yellow textile in close up photography",
-      "thumb": "https://images.unsplash.com/photo-1545873681-d8affd67677b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMGJyYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1545873681-d8affd67677b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8YnJ1c2hlZCUyMGJyYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTc1NzA3NDd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "hourglass",
-      "material": "polished brass and glass",
-      "image": "media/2026-12-18/object-1.png",
-      "thumb": "media/2026-12-18/object-1-thumb.png",
+      "name": "boulder",
+      "material": "weathered granite",
+      "image": "media/2026-12-19/object-1.png",
+      "thumb": "media/2026-12-19/object-1-thumb.png",
       "model": {
-        "title": "Hourglass",
+        "title": "Rock boulder (game ready asset)",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-45347868524748a1bcdeba3b579a2e3c",
+        "url": "https://sketchfab.com/3d-models/none-0079cb0e717c4aeebe6bca21ec21b0d9",
         "licence": "CC Attribution",
-        "creator": "noitamina_",
-        "creatorUrl": "https://sketchfab.com/noitamina_"
+        "creator": "Aparicio Silva 3D",
+        "creatorUrl": "https://sketchfab.com/apariciosilva3D"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-18/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "pocket watch",
-      "material": "worn polished brass",
-      "image": "media/2026-12-18/object-2.png",
-      "thumb": "media/2026-12-18/object-2-thumb.png",
+      "name": "magnifying glass",
+      "material": "polished brass",
+      "image": "media/2026-12-19/object-2.png",
+      "thumb": "media/2026-12-19/object-2-thumb.png",
       "model": {
-        "title": "Pocket Watch",
+        "title": "Styled Magnifying Glass",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-64f285846fa344a5b0deadc02a5f00e0",
+        "url": "https://sketchfab.com/3d-models/none-2d456cf49dd248739f3fb9616036c239",
         "licence": "CC Attribution",
-        "creator": "K-",
-        "creatorUrl": "https://sketchfab.com/K-"
+        "creator": "Incg5764",
+        "creatorUrl": "https://sketchfab.com/incg5764"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-18/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "sundial",
-      "material": "weathered stone",
-      "image": "media/2026-12-18/object-3.png",
-      "thumb": "media/2026-12-18/object-3-thumb.png",
+      "name": "microscope",
+      "material": "brushed steel",
+      "image": "media/2026-12-19/object-3.png",
+      "thumb": "media/2026-12-19/object-3-thumb.png",
       "model": {
-        "title": "CT4012 - Clock: Sundial",
+        "title": "Microscope",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-629cd7e55be145cf8fad5735af63ea33",
+        "url": "https://sketchfab.com/3d-models/none-dd9e73d51edb43198bd40d0bbd2dd54e",
         "licence": "CC Attribution",
-        "creator": "J. Pennell",
-        "creatorUrl": "https://sketchfab.com/jaminthecloud"
+        "creator": "lionclaw0612",
+        "creatorUrl": "https://sketchfab.com/lionclaw0612"
       },
-      "texture": {
-        "title": "Granite Tile 04",
-        "url": "https://polyhaven.com/a/granite_tile_04"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-18/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

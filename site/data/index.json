@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-19",
+    "issue": 78,
+    "colour": "Yellow",
+    "headline": "The Naming of the Shrew",
+    "bg": "#F1CF43",
+    "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/DT225884.jpg",
+    "display": "Ronzino",
+    "text": "Libre Caslon Text",
+    "css": "/fonts/libre/ronzino.css"
+  },
+  {
     "date": "2026-12-18",
     "issue": 77,
     "colour": "Lime",

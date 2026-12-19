@@ -938,5 +938,583 @@
    "highlight": "#4CEBEB",
    "mono": true
   }
+ },
+ "c4": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-01.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small enough",
+    "to miss"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-01.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small enough",
+    "to miss"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-01.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small enough",
+    "to miss"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-01.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small enough",
+    "to miss"
+   ],
+   "sides": [
+    "L",
+    "L"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#C1C1BD",
+    "#B1982F": "#92928E",
+    "#D4B63A": "#ABABA7",
+    "#F5DF9D": "#D1D1CD",
+    "#FAEDCF": "#DDDDD9",
+    "#F1E5B8": "#D5D5D1",
+    "#B1A886": "#A1A19D",
+    "#D4CAA2": "#BEBEBA",
+    "#F5EDD1": "#DCDCD8",
+    "#FAF5E6": "#E3E3DF",
+    "#757265": "#73736F",
+    "#545248": "#585854",
+    "#666458": "#676763",
+    "#AEADA8": "#A6A6A2",
+    "#D6D5D3": "#C8C8C4",
+    "#261F01": "#2C2C28",
+    "#191401": "#23231F",
+    "#201A01": "#282824",
+    "#989795": "#93938F",
+    "#CDCCCB": "#C1C1BD",
+    "#000000": "#12120E",
+    "#FFFFFF": "#ECECE8"
+   },
+   "highlight": "#4CEBEB",
+   "mono": true
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-04.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small",
+    "enough",
+    "to",
+    "miss"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-04.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small",
+    "enough",
+    "to",
+    "miss"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#757265",
+    "#B1982F": "#545248",
+    "#D4B63A": "#666458",
+    "#F5DF9D": "#AEADA8",
+    "#FAEDCF": "#D6D5D3",
+    "#757265": "#F1CF43",
+    "#545248": "#B1982F",
+    "#666458": "#D4B63A",
+    "#AEADA8": "#F5DF9D",
+    "#D6D5D3": "#FAEDCF"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-04.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small",
+    "enough",
+    "to",
+    "miss"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#F1E5B8",
+    "#B1982F": "#B1A886",
+    "#D4B63A": "#D4CAA2",
+    "#F5DF9D": "#F5EDD1",
+    "#FAEDCF": "#FAF5E6",
+    "#F1E5B8": "#F1CF43",
+    "#B1A886": "#B1982F",
+    "#D4CAA2": "#D4B63A",
+    "#F5EDD1": "#F5DF9D",
+    "#FAF5E6": "#FAEDCF"
+   }
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-19/redo-c1/scamp-04.png",
+   "font": "PPMonumentCondensed-Black",
+   "weight": 400,
+   "text_font": "PPLettraMono-Regular",
+   "caps": false,
+   "lines": [
+    "Small",
+    "enough",
+    "to",
+    "miss"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "column-left",
+   "cols": [
+    "#F1CF43",
+    "#B1982F",
+    "#D4B63A",
+    "#F5DF9D",
+    "#FAEDCF",
+    "#F1E5B8",
+    "#B1A886",
+    "#D4CAA2",
+    "#F5EDD1",
+    "#FAF5E6",
+    "#757265",
+    "#545248",
+    "#666458",
+    "#AEADA8",
+    "#D6D5D3",
+    "#261F01",
+    "#191401",
+    "#201A01",
+    "#989795",
+    "#CDCCCB",
+    "#000000",
+    "#FFFFFF",
+    "#4CEBEB"
+   ],
+   "palette": [
+    "#F1CF43",
+    "#F1E5B8",
+    "#757265",
+    "#261F01"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 078)",
+    "(Saturday 19 December)",
+    "(The Guardian)"
+   ],
+   "subline": "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
+   "finish": "riso",
+   "stock": "rough",
+   "remap": {
+    "#F1CF43": "#C1C1BD",
+    "#B1982F": "#92928E",
+    "#D4B63A": "#ABABA7",
+    "#F5DF9D": "#D1D1CD",
+    "#FAEDCF": "#DDDDD9",
+    "#F1E5B8": "#D5D5D1",
+    "#B1A886": "#A1A19D",
+    "#D4CAA2": "#BEBEBA",
+    "#F5EDD1": "#DCDCD8",
+    "#FAF5E6": "#E3E3DF",
+    "#757265": "#73736F",
+    "#545248": "#585854",
+    "#666458": "#676763",
+    "#AEADA8": "#A6A6A2",
+    "#D6D5D3": "#C8C8C4",
+    "#261F01": "#2C2C28",
+    "#191401": "#23231F",
+    "#201A01": "#282824",
+    "#989795": "#93938F",
+    "#CDCCCB": "#C1C1BD",
+    "#000000": "#12120E",
+    "#FFFFFF": "#ECECE8"
+   },
+   "highlight": "#4CEBEB",
+   "mono": true
+  }
  }
 }

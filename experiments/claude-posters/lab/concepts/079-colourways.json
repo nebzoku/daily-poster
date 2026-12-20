@@ -41,7 +41,11 @@
     "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
    ],
    "pullX": 0.06,
-   "pullY": 0.5
+   "pullY": 0.5,
+   "motion": {
+    "spin": true,
+    "wordCycles": 3
+   }
   },
   "c": {
    "bg": "#F1592A",

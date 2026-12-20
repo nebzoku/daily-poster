@@ -145,4 +145,4 @@ const SETUP = async (C) => {
     return out;
   };
 };
-window.MOTION = async () => SETUP(__CW__);
+window.MOTION = async () => { const C = __CW__; return SETUP({ ...C, ...(C.motion || {}) }); };   // C.motion: settings for the moving version only (1B: the turning moon)

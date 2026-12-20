@@ -220,7 +220,8 @@
    ],
    "moonCols": 2,
    "earthCol": 5,
-   "circle": true
+   "circle": true,
+   "textWeight": 700
   },
   "b": {
    "bg": "#3A1004",
@@ -249,7 +250,8 @@
    ],
    "moonCols": 2,
    "earthCol": 5,
-   "circle": true
+   "circle": true,
+   "textWeight": 700
   },
   "c": {
    "bg": "#F1592A",
@@ -278,7 +280,8 @@
    ],
    "moonCols": 2,
    "earthCol": 5,
-   "circle": true
+   "circle": true,
+   "textWeight": 700
   },
   "d": {
    "bg": "#C9C7C1",
@@ -308,7 +311,8 @@
    ],
    "moonCols": 2,
    "earthCol": 5,
-   "circle": true
+   "circle": true,
+   "textWeight": 700
   }
  }
 }

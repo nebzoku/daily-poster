@@ -29,6 +29,16 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 100 (20 Dec 2026): bold small type on heavy textured stock
+- **Small type in a sans goes Bold when the sheet is a heavy, textured stock** (Ben, 20 Dec, on 079 3C, Schibsted
+  Grotesk at 16 px on board: "go for bold, and perhaps always apply it to geometric sans serif typefaces only when on
+  this high gsm textured paper"). On `board` (and `rough`), the paper's tooth eats into a Regular stroke at 16 px; set
+  the subline, furniture and labels in the face's Bold (700) instead. 3C: Regular, Medium and Bold compared at 1:1;
+  Medium barely differed, Bold sat clearly above the texture with the same line breaks.
+- Only for a sans (geometric or grotesque) small type on those stocks. A serif or mono small type, or any stock that
+  isn't heavy and toothy (smooth, uncoated, newsprint, photocopy), keeps its usual weight. Check the line count still
+  matches the furniture after the switch (Bold is wider).
+
 ### Round 99 (20 Dec 2026): circles and ellipses are sized and placed on the grid too
 - **A round shape's bounding box lands on grid lines** (Ben, 20 Dec, on the 079 3C reel: "none of the circles are
   aligned to the grid ... it just looks like you are ignoring the grid otherwise when it could quite closely be mapped

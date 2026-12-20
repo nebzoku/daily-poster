@@ -54,6 +54,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   frames for colour where no element of that colour is.
 - **Small type a moving word crosses is drawn after the headline**, in the paper colour on top of the letter (079 1B: the
   furniture was hidden under The as it passed). Round 17's flip only works if the flipped type is drawn last.
+- **The turning moon on 079 1B is a one-off** (Ben, 20 Dec: "this only makes sense because subject matter is a moon and
+  moons are spherical"). Don't wrap a flat image round a sphere on other days; a turning object comes from the brief's
+  turntable (Round 60), or doesn't turn.
 
 ### Round 97 (20 Dec 2026): the fold lines on a flat printed sheet too
 - **The creases aren't only for scanned sheets** (Ben, 20 Dec, on 079 2A Bright Moon Rising, a flat night-brown flyer:

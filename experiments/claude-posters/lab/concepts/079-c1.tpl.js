@@ -135,6 +135,7 @@ const SETUP = async (C) => {
       const ink = { wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) };
       printHead(gg, offInk, C.type, C.finish, { bg: C.bg, seed: 7913, ...ink });
       printHead(gg, onInk, C.bg, C.finish, { bg: C.moon, seed: 7914, ...ink });
+      draw(gg, tint(smOn, C.bg));   // small type a word crosses reads in the paper colour ON the letter (it was hidden under it)
     };
     inkTrials(out, pr);
     pr(g, 1);

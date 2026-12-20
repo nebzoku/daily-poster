@@ -17,7 +17,8 @@
     "postManually": true,
     "typeUsed": "Mori, from Pangram Pangram",
     "video": "showcase/079-the-moon-draws-near.mp4",
-    "loops": 3
+    "loops": 3,
+    "preview": "showcase/079-the-moon-draws-near-preview.mp4"
   },
   {
     "issue": 79,

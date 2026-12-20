@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-20",
+  "style": "a",
+  "palette": [
+    "#F1592A",
+    "#FFDCD1",
+    "#7D6E69",
+    "#3A1004",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Blue",
+    "hex": "#2987F1",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Bright Moon Rising",
+      "angle": "very high angle looking down a snowy street, one-point perspective",
+      "headlineZone": "top",
+      "highlightElement": "the small hand-held lantern carried by the woman",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line with flat colour, one cel-shadow tone per surface, stepped-band glows, thin-line hatching on snow and roof tiles, risograph print feel, paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF and their tints and shades. The top 30% of the picture is plain flat #3A1004 ground with no detail. Below it, a very high one-point view looks down a narrow snowy street between steep tiled rooftops toward the horizon, where an enormous pale #FFDCD1 supermoon rises, ringed by stepped orange and pink glow bands, cold hard-edged blue-grey shadow shapes across the snow. A woman is seen small from behind, walking away down the middle of the street. Skin #7D6E69 on neck and hands. Her outfit: long open double-breasted trench in #7D6E69 with the belt hanging loose, fitted button vest in #3A1004 over a micro-check shirt with the collar out, light balloon-hem poplin midi skirt in #FFDCD1, #F1592A suede Mary Jane flats, slouchy tote on her shoulder, small hoops, hair pulled back. Her hand holds a tiny lantern with correct five-finger anatomy. The lantern is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "lone walker in grey trench coat seen from behind, carrying a blue lantern, hand 1: The fingers cannot be counted one by one. Index, middle, ring and little finger are fused into one long pointed blob with only crease lines to suggest separate fingers.; The stub on the right is ambiguous. It is too short and detached to be a clear thumb, and it is in an odd place for a left hand seen from behind.; The overall hand shape is distorted. It is a wide, wedge-like palm that tapers to a point, not a believable hanging hand with separate fingers.; The wrist is thin and bends sharply where it leaves the cuff, so it looks slightly broken."
+        ],
+        "people": [
+          {
+            "who": "lone walker in grey trench coat seen from behind, carrying a blue lantern",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.385,
+                0.735,
+                0.45,
+                0.78
+              ],
+              [
+                0.585,
+                0.728,
+                0.64,
+                0.765
+              ]
+            ],
+            "feetBox": [
+              0.45,
+              0.845,
+              0.56,
+              0.94
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "lone walker in grey trench coat seen from behind, carrying a blue lantern",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the lone walker in the grey trench coat, who is seen from behind. It is their LEFT arm, on the viewer's left. The sleeve with its cuff comes down from the left shoulder. We see the back of the hand, and the hand hangs down at the walker's side. With the back of the hand towards us, the thumb should be on the viewer's right, on the inner side next to the coat, or hidden.",
+            "fingers": [
+              "One short rounded stub on the viewer's right, which could be read as a thumb or as a finger",
+              "One long tapering pointed mass on the left and bottom, with several curved crease lines. It looks like the other fingers fused together into a single blade or mitten shape."
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers cannot be counted one by one. Index, middle, ring and little finger are fused into one long pointed blob with only crease lines to suggest separate fingers.",
+              "The stub on the right is ambiguous. It is too short and detached to be a clear thumb, and it is in an odd place for a left hand seen from behind.",
+              "The overall hand shape is distorted. It is a wide, wedge-like palm that tapers to a point, not a believable hanging hand with separate fingers.",
+              "The wrist is thin and bends sharply where it leaves the cuff, so it looks slightly broken."
+            ]
+          },
+          {
+            "who": "lone walker in grey trench coat seen from behind, carrying a blue lantern",
+            "part": "hand 2",
+            "arm": "Tracing the boxed arm up the sleeve with its cuffs to the shoulder, it belongs to the lone walker in the grey trench coat. She is seen from behind, so this is her RIGHT arm, on the viewer's right. The close-up shows the back of her right hand, fingers curled down around the lantern handle. The thumb is on the viewer's left, tucked under the fist.",
+            "fingers": [
+              "thumb (curled, small bump at lower left of the fist)",
+              "index (curled)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, at the right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "lone walker in grey trench coat seen from behind, carrying a blue lantern",
+            "part": "feet",
+            "legs": "Seen from behind: the person's left leg is on the picture left and their right leg is on the picture right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "The Moon Draws Near",
+      "angle": "worm's-eye very low looking up at a wooden water tower",
+      "headlineZone": "column-left",
+      "highlightElement": "a small paper lantern hanging from the tower ladder",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, stepped-band sky glows, thin-line hatching, plank grooves and ripples, risograph print feel, paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF and their tints and shades. The left 45% of the picture, top to bottom, is plain flat #3A1004 ground with no detail. The subject fills the right side and bleeds off the right edge: a dramatic worm's-eye view from a rooftop looking steeply up the spindly legs and cross-braces of a wooden water tower, with a gigantic #FFDCD1 supermoon looming behind its tank, cut by the frame edge, in stepped bands of orange glow on a dark brown sky. At the foot of the tower, small, an older man stands in profile looking up, skin #B89A90, heavy brow, a few simple lines for the face, wire glasses. He wears a long funnel-collar checked wool overcoat in #7D6E69 and #3A1004 closed at the chest, light cropped straight trousers in #FFDCD1, suede hiking boots, a washed dad cap pulled low, hands with five fingers in coat pockets. A small paper lantern hangs from the ladder. The lantern is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in plaid overcoat and cap standing at the foot of the water tower, looking up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.56,
+                0.77,
+                0.63,
+                0.82
+              ]
+            ],
+            "feetBox": [
+              0.51,
+              0.87,
+              0.63,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in plaid overcoat and cap standing at the foot of the water tower, looking up",
+            "part": "hand 1",
+            "arm": "The man in the plaid overcoat and cap. He faces the viewer's left, so we see his left side. This is his left arm, the one nearer to us. It runs from his shoulder down the front of the coat to the pocket. We see the outer side of the sleeve, and the hand is inside the pocket. The thumb side can't be judged because the hand is hidden.",
+            "fingers": [
+              "No fingers are visible.",
+              "The whole hand is hidden in the coat pocket.",
+              "I can't see a thumb, index, middle, ring or little finger, so none are extra, fused or misplaced."
+            ],
+            "pass": true,
+            "problems": [
+              "None that break the rules. The sleeve ends in a cuff, and a small pocket-flap edge sits just below it. The hand is fully tucked away, so there are no extra, fused or forked fingers and no second thumb. The wrist isn't visible, so it can't look broken."
+            ]
+          },
+          {
+            "who": "Man in plaid overcoat and cap standing at the foot of the water tower, looking up",
+            "part": "feet",
+            "legs": "The man stands in side view facing right, so the viewer sees his right side. The nearer leg, on the right of the box, is his RIGHT leg, and its inner side faces left. The farther leg, on the left of the box and partly hidden, is his LEFT leg, and its inner side faces right. The legs are close together and both are straight with normal ankles.",
+            "feet": [
+              {
+                "leg": "right (near, right in picture)",
+                "insideSide": "Toe points right in profile. The inner side faces away from the viewer, toward the other leg, so it is not visible.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (far, left in picture, mostly hidden)",
+                "insideSide": "Toe points right in profile. Only the heel and ankle show. Its inner side faces the viewer and the other leg.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Closest Moon in Eight Years",
+      "angle": "slight fish-eye looking up over a rooftop terrace",
+      "headlineZone": "middle",
+      "highlightElement": "the enamel mug held by the grandmother",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, stepped-band glows, thin-line hatching, risograph print feel, paper grain, with slight fish-eye curvature at the edges. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF and their tints and shades. A plain flat #3A1004 band across the middle third of the picture, edge to edge, holds no detail and nothing crosses it. Above the band: a huge #FFDCD1 supermoon filling the upper third, haloed by stepped orange bands, over a few chimney silhouettes. Below the band: a rooftop terrace seen from low, with railings and potted shrubs drawn in hatched line, and three people small and from behind or in profile, gazing up. A grandmother, skin #7D6E69, silver bun, wears a dark wool coat draped over her shoulders, oatmeal cardigan, flowing grey midi skirt, black tights, chunky white running sneakers, and holds a mug. A teenage boy, skin #FFDCD1, wears a long muted overcoat over a #F1592A hoodie with the hood out, and a black beanie. A tall bearded man, skin #4A2418, wears a long dark open overcoat over matching wide trousers with a pale knit knotted at his shoulders. Correct anatomy, five-finger hands. The mug is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Limb anatomy checks out: each person has no more than two arms, legs, hands or feet, and all limbs connect to the right bodies. Hands or feet that are hidden (in a pocket, under a coat, behind a bush or railing) count as present.",
+          "Layout problem: the three standing figures rise into the plain dark wall area that should stay clear for the headline. The woman's head and mug, the middle person's head and the man's head and shoulders all reach up to about y=500–650. That is well into the middle third, and it leaves clean space of only about 13% of the picture height. Fix: lower the figures or shrink them so their heads sit below the plain band. Alternatively, move the whole band of plain wall up or make it bigger, so that at least a quarter of the picture is clear edge to edge."
+        ],
+        "people": [
+          {
+            "who": "Older woman with grey bun (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.47,
+                0.605,
+                0.54,
+                0.655
+              ]
+            ],
+            "feetBox": [
+              0.31,
+              0.73,
+              0.49,
+              0.945
+            ]
+          },
+          {
+            "who": "Middle person in grey coat and orange scarf",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.58,
+                0.755,
+                0.63,
+                0.805
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Bearded man in dark coat and white scarf (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.84,
+                0.66,
+                0.9,
+                0.72
+              ]
+            ],
+            "feetBox": [
+              0.75,
+              0.66,
+              0.93,
+              0.95
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Bright Moon Rising",
+      "angle": "cutaway cross-section of a tall narrow townhouse, straight-on elevation",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a tiny bauble on the Christmas tree in the window",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine, slightly worn black ink line and flat colour, one cel-shadow tone per surface, stepped-band glows, thin-line hatching on bricks, floorboards and roof tiles, risograph print feel, paper grain. Palette only #F1592A, #FFDCD1, #7D6E69, #3A1004, #000000, #FFFFFF and their tints and shades. The left 30% and right 30% strips are plain flat #3A1004 ground the whole height with no detail. The subject stays inside the central 40% column, top to bottom: a cutaway of a tall, narrow four-storey townhouse, its front wall removed to show stacked rooms in warm #FFDCD1 and #F1592A tones, with a steep tiled roof and chimney at the top, a large pale supermoon rising directly behind the roof inside the column with stepped orange glow bands. In the middle room a woman stands in profile at the window, skin #7D6E69, small dot eyes, a single nose line, round glasses. She wears a snug #F1592A beanie, a chunky boxy crewneck sweater over a white shirt with the tail hanging out, high-waisted wide trousers cropped above the ankle, suede clogs, and bright socks; five-finger hands on the sill. Beside her is a small Christmas tree. A cat sits on the roof. The tree bauble is solid blue (#2987F1), the only blue thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman in orange beanie and sweater at the window (middle floor), hand 1: Fingers are merged into one blob. The upper finger shape has double lines, so it looks like two fingers fused into one wide, forked form.; Only two finger tips are clearly outlined. The count cannot be matched to five, and the individual fingers can't be named.; The thumb can't be identified. The lower grey finger could be a thumb, but it sits where a thumb wouldn't be for a right hand lying flat. The thumb side is ambiguous.; The hand is flat and mitten-like, with a grey shadow patch that doesn't read as separate fingers. The shading makes the anatomy confusing.; The wrist and cuff join awkwardly, and the hand seems to come out of the sleeve at an odd angle.",
+          "Woman in orange beanie and sweater at the window (middle floor), hand 2: The fingers are fused into one mitten-like wedge, with only two or three stray lines inside the shape.; I can't count five distinct fingers, and the lines don't match any clear finger boundaries.; There is no recognisable thumb. For a left hand resting palm-down, the thumb should be a separate digit on the near side, and here it is missing or blended into the palm.; The two-tone shading (tan on top, grey below) cuts across the hand and doesn't follow the finger shapes. This makes the anatomy read as unclear.; The hand is too smooth and tapered, so it looks more like a paddle or glove than a hand.",
+          "Man decorating the tree in the attic, hand 1: The fingers are small, crowded and merge into one cluster of dark outlines against the grey tree. I can't count five distinct digits one by one.; No clear thumb appears on the expected side. It should be on the top edge for a left hand seen from the back and pointing left.; The hand is a tan lump at the end of the sleeve, with fingers that look fused or forked where they grip the branch.; The wrist joins the sleeve awkwardly, so the hand's anatomy looks unconvincing."
+        ],
+        "people": [
+          {
+            "who": "Woman in orange beanie and sweater at the window (middle floor)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.34,
+                0.562,
+                0.41,
+                0.586
+              ],
+              [
+                0.3,
+                0.58,
+                0.37,
+                0.604
+              ]
+            ],
+            "feetBox": [
+              0.39,
+              0.6,
+              0.53,
+              0.82
+            ]
+          },
+          {
+            "who": "Man decorating the tree in the attic",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.62,
+                0.33,
+                0.665,
+                0.358
+              ]
+            ],
+            "feetBox": [
+              0.645,
+              0.36,
+              0.695,
+              0.41
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in orange beanie and sweater at the window (middle floor)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the woman in the orange beanie and sweater. She faces the viewer's left, so we see her left side. The arm in the box is the far one, which comes out from behind her torso at the cuff. It is her RIGHT arm. The hand lies flat on the window sill with the fingers pointing to the viewer's left. It looks like the back of the hand is towards us, but this is unclear. The thumb should be on the side nearest her body or on top, and it can't be identified.",
+            "fingers": [
+              "Upper long finger (pointing left, drawn with two parallel lines, so it may be two fingers fused: index and middle?)",
+              "Lower short grey finger (pointing left, below the first one, possibly ring or thumb)",
+              "No clearly separated thumb, ring or little finger can be seen"
+            ],
+            "pass": false,
+            "problems": [
+              "Fingers are merged into one blob. The upper finger shape has double lines, so it looks like two fingers fused into one wide, forked form.",
+              "Only two finger tips are clearly outlined. The count cannot be matched to five, and the individual fingers can't be named.",
+              "The thumb can't be identified. The lower grey finger could be a thumb, but it sits where a thumb wouldn't be for a right hand lying flat. The thumb side is ambiguous.",
+              "The hand is flat and mitten-like, with a grey shadow patch that doesn't read as separate fingers. The shading makes the anatomy confusing.",
+              "The wrist and cuff join awkwardly, and the hand seems to come out of the sleeve at an odd angle."
+            ]
+          },
+          {
+            "who": "Woman in orange beanie and sweater at the window (middle floor)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the woman in the orange beanie and orange sweater. Her body is turned to the viewer's left, toward the window, so her left side is nearest us. The arm goes back from the ribbed cuff to her near shoulder, so it is her LEFT arm. The hand lies flat and palm-down on the window sill. We see it from the side and back, with the fingers pointing left. The thumb should be on the near, lower edge, facing us.",
+            "fingers": [
+              "Index finger: a long upper finger outlined by a stroke line",
+              "Middle finger: possibly a second long finger below the index, but it is not clearly separate",
+              "Ring and little fingers: not distinguishable, merged into the tapering shape",
+              "Thumb: not identifiable, since no distinct thumb separates from the lower edge"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are fused into one mitten-like wedge, with only two or three stray lines inside the shape.",
+              "I can't count five distinct fingers, and the lines don't match any clear finger boundaries.",
+              "There is no recognisable thumb. For a left hand resting palm-down, the thumb should be a separate digit on the near side, and here it is missing or blended into the palm.",
+              "The two-tone shading (tan on top, grey below) cuts across the hand and doesn't follow the finger shapes. This makes the anatomy read as unclear.",
+              "The hand is too smooth and tapered, so it looks more like a paddle or glove than a hand."
+            ]
+          },
+          {
+            "who": "Woman in orange beanie and sweater at the window (middle floor)",
+            "part": "feet",
+            "legs": "The person is in profile facing left, so the viewer sees their left side. The near leg (picture-left, hip to ankle) is the LEFT leg. The far leg (picture-right, partly hidden) is the RIGHT leg. The legs overlap, so the inner sides mostly face into the picture, not left or right.",
+            "feet": [
+              {
+                "leg": "left (near leg)",
+                "insideSide": "Faces into the picture, away from the viewer. The foot is in side profile with the toe on the left. The outer side with the buckle strap is toward the viewer.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far leg)",
+                "insideSide": "Faces toward the viewer, so it is seen from its inner side. The toe points left, matching the near foot. The heel is on the right.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man decorating the tree in the attic",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the attic, who stands to the right of the tree and faces left. His arm runs from his shoulder, down through the orange sleeve and out to the tree. We see his left side, so this is his LEFT arm. It is seen from the side, with the back of the hand towards us. The fingers point left into the tree, so the thumb should be on the top edge.",
+            "fingers": [
+              "Several stacked dark finger shapes at the left end of the hand. They look like roughly 4 curled fingers (index, middle, ring and little?), and I can't tell them apart.",
+              "No thumb can be clearly identified. The top shape could be the thumb, but it reads as just another finger."
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are small, crowded and merge into one cluster of dark outlines against the grey tree. I can't count five distinct digits one by one.",
+              "No clear thumb appears on the expected side. It should be on the top edge for a left hand seen from the back and pointing left.",
+              "The hand is a tan lump at the end of the sleeve, with fingers that look fused or forked where they grip the branch.",
+              "The wrist joins the sleeve awkwardly, so the hand's anatomy looks unconvincing."
+            ]
+          },
+          {
+            "who": "Man decorating the tree in the attic",
+            "part": "feet",
+            "legs": "The man seems to face the viewer, with his legs close together. The picture-left leg is his right leg, and its inner side faces right. The picture-right leg is his left leg, and its inner side faces left. The dividing line between the legs is in the middle.",
+            "feet": [
+              {
+                "leg": "right leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": [
+              "Only small orange slivers of the feet show below the trouser hems. They have no clear toe or heel shape, so left and right can't be told apart. Nothing shows a swapped shoe.",
+              "The two feet look the same, like a matching pair.",
+              "The legs are straight, with no odd bends at the knees or ankles."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

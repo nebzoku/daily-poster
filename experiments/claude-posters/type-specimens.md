@@ -153,3 +153,26 @@ use: Côt Parrilla, Re:Label, Veuve Clicquot, Everbloom, FC Style, Eva Marco Est
 - Used 077 c3 (The long / shortening // of years): Heavy, sentence case, 200 px, three lines interlocked (shortening
   edge to edge), gap 20; Neue Montreal Text Book for the small type. Its ball terminals and hairline joins hold up
   under a graphite foil.
+
+## Mori (Pangram Pangram), 20 Dec 2026
+Page: https://pangrampangram.com/products/mori (designer Caio Kondo, with Mat Desjardins and Satsuki Arakaki; journal
+interview https://pangrampangram.com/blogs/journal/mori; fonts in use: Omega, GSAP, Bélanger, Burnaby Lake, GNT Branding,
+XANÁ, none with setting details)
+- "A workhorse Grotesk" inspired by contemporary Japanese design: Thin to Black (Thin, Extralight, Light, Book,
+  Regular, Medium, Semibold, Bold, Extrabold, Heavy, Black) with italics; variable. The specimen blocks mark Black,
+  Thin Italic, Extrabold and Regular.
+- Taglines in sentence case ("Subtle power. Sharp precision."). No separate Text cut; Regular works at 16 px.
+- Pairs well with: Museum, Kyoto, Editorial New, Fragment; the designer also suggests Neue World and the bitmap faces.
+- Used 079 c1 (The moon / draws near): Black, sentence case, 4 words pushed to the corners at about 200 px, gap 22;
+  Regular for the small type. Round, open bowls (o, e) and a plain double-storey a: a friendly, heavy grotesk.
+
+## Neue York (Pangram Pangram), 20 Dec 2026
+Page: https://pangrampangram.com/products/neue-york (designers Andrea Biggio, Francesca Bolognini, Mat Desjardins, with
+Collins, New York; font in use: Masani Pizza, Neue York Normal for text beside a custom wordmark)
+- Three widths, Normal, Narrow and Condensed, eight weights each (Thin to Black) with italics, variable cuts. The page:
+  Condensed is "taller and tighter for headlines", Normal suits text and continuous reading.
+- Sample sentences on the width cards in sentence case ("The five boxing wizards jump quickly..."), so sentence case
+  wins over the condensed-caps rule.
+- Pairs well with: Frama, Lettra Mono, Editorial Old, Fragment.
+- Used 079 c2 (Bright moon / rising): Condensed Black, sentence case, a two-line centred block on the bottom margin at
+  about 320 px; Normal Regular for the small type, as the page suggests.

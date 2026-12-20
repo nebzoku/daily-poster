@@ -1,0 +1,104 @@
+// No. 079 · Concept 3 · "Closest moon / in eight years" · MOVING · EDITORIAL (Round 41: all three sublines) · Gloock
+// Composition: A pale grey sheet, like an almanac plate. Across its lower two thirds runs one fine dark hairline, a wide
+//   ellipse: the moon's orbit, drawn out of true so its lopsidedness shows. Near its right-hand end sits the Earth, a
+//   small blue dot, the one spot of the highlight; and right beside it, at the near end of the orbit, the moon itself,
+//   an 1871 photograph printed in white ink on the grey, so it is the brightest thing on the sheet. The headline is one
+//   centred block on the top margin in Gloock, sentence case, tight: Closest moon / in eight years, in the day's orange.
+//   Along the bottom margin, four small centred columns, one to every two grid columns, all four lines deep on one
+//   baseline: the furniture and the brief's three sublines, like the notes under a diagram in an old astronomy book.
+// Story in one line: the year's last full moon, a cold supermoon, rises just before Christmas Eve, closer than at any
+//   time in eight years, so it will look larger and brighter.
+// Everyday thing: the textbook diagram of the moon going round the Earth; the full moon looking bigger some nights.
+// Visual idea (the orbit + the moon at its nearest point = the closest moon in eight years): the poster shows why, not
+//   just that: the moon at perigee, right by the Earth, and drawn a little larger there than at the far end.
+// Image: image-05, Lewis Rutherfurd's 1871 photograph of the full moon (the Met, CC0), the left disc of the stereo pair:
+//   one of the first sharp photographs of it. Thresholded in two colours, white ink for the lit surface, the grey paper
+//   for the seas; a round subject, so its own edge is the circle.
+// Type: Gloock (the brief's display face; its round-bellied, high-contrast serif "looks like a moon"), sentence case,
+//   tight leading and tracking: the serif in sentence case this morning. Schibsted Grotesk small type (the brief's pair).
+// Finish and paper: foil-colour on board: the headline in an orange foil on a thick grey board, nothing printed under it
+//   (Round 94), the diagram and columns in crisp ink.
+// Headline arrangement: one centred block on the top margin, the diagram hanging below it; centred because the orbit is
+//   centred (Round 59), the four columns centred on their own columns too.
+// Motion (.motion.tpl.js): rest at perigee; the moon sets off round the orbit, quick near the Earth and slowing as it
+//   swings out to the far end (Kepler's second law, the real way an orbit runs), shrinking a little with distance; it
+//   hangs at the far end, then falls back towards the Earth, speeding up, growing, and eases to a stop exactly at the
+//   near end; the Earth's blue dot answers it the whole way round, drawn out a touch towards the moon (the tide), most
+//   when the moon is closest; the orbit line runs behind the moon; a long rest.
+// Mood check: clear and curious, a lesson in the sky; the grey paper and white moon keep it cold and bright.
+const SETUP = async (C) => {
+  const D = 'Gloock', T = 'Schibsted Grotesk', N = 7931;
+  await fonts([`400 100px "${D}"`, `400 16px "${T}"`]);
+  const ph = await media('media/2026-12-20/image-05-2160.jpg');
+  seed(N);
+
+  // the orbit: an ellipse centred on the sheet's centre line, the Earth at its right-hand focus
+  const O = { cx: W / 2, cy: C.orbitY, a: C.a, b: C.b }; O.c = Math.sqrt(O.a * O.a - O.b * O.b); O.e = O.c / O.a;
+  const earth = { x: O.cx + O.c, y: O.cy, r: C.earthR };
+  const posAt = (u) => {   // u: fraction of an orbit from perigee (mean anomaly), solved for the true position
+    const Mn = 2 * Math.PI * u; let E = Mn; for (let k = 0; k < 12; k++) E = E - (E - O.e * Math.sin(E) - Mn) / (1 - O.e * Math.cos(E));
+    const x = O.cx + O.a * Math.cos(E), y = O.cy - O.b * Math.sin(E), d = O.a * (1 - O.e * Math.cos(E));
+    return { x, y, d };
+  };
+  const dMin = O.a - O.c, dMax = O.a + O.c;
+  const rOf = (d) => C.moonR * (1 - (1 - 1 / C.ratio) * (d - dMin) / (dMax - dMin));   // the real ratio: about 14% larger at perigee
+
+  // the moon: Rutherfurd's left disc (centre 651.5, 535, radius 307 in the 2160 px file), white ink where it is lit;
+  // built once at its largest, drawn smaller as a rigid piece
+  const big = canvas(); const Rb = C.moonR, bx = W / 2, by = H / 2;
+  { const s = Rb / 307, g = big.g; g.save(); g.beginPath(); g.arc(bx, by, Rb, 0, Math.PI * 2); g.clip(); g.imageSmoothingQuality = 'high';
+    g.drawImage(ph, bx - 651.5 * s, by - 535 * s, ph.width * s, ph.height * s); g.restore(); }
+  const inkB = inter(lumMask(big, C.thr, { blur: 0.5 }), circleMask(bx, by, Rb - 1));
+  const moonAt = (p) => { const r = rOf(p.d), s = r / Rb, c = canvas(); c.g.save(); c.g.translate(p.x, p.y); c.g.scale(s, s); c.g.translate(-bx, -by); draw(c.g, inkB); c.g.restore(); return { m: c, disc: circleMask(p.x, p.y, r + 3), r }; };
+
+  // the headline: one centred block on the top margin, interlocked
+  const HS = inkSafe(['Closest moon', 'in eight years'], { font: D, weight: 400, size: 160, gap: C.gap ?? 16, minGap: 6, word: 0.24 }, W - 2 * M, { finish: C.finish });
+  const head = canvas(), R = pinInterlock(head, HS.lines, ['C', 'C'], 2, 8);
+
+  // the four columns on the bottom margin: furniture and the three sublines, each centred on its two grid columns
+  const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
+  const furn = ['(Daily Poster)', '(No. 079)', '(Sunday 20 December)', '(The Guardian)'];
+  const subs = C.sublines.map((s) => balance(s, { ...tx, minW: 140, maxW: COL * 2 - 28, lines: [4, 4], strict: true }));
+  const sm = canvas();
+  const blocks = [furn, ...subs.map((s) => s.lines)].map((ls, k) => block(sm.g, ls, M + COL * (2 * k + 1), H - M, { ...tx, align: 'center', anchor: 'bottom' }));
+
+  const orbitLine = canvas(); { const g = orbitLine.g; g.strokeStyle = '#fff'; g.lineWidth = C.line; g.beginPath(); g.ellipse(O.cx, O.cy, O.a, O.b, 0, 0, Math.PI * 2); g.stroke(); }
+  const earthAt = (p) => {   // the Earth drawn out a touch towards the moon: the tide, strongest at perigee
+    const c = canvas(), g = c.g, ang = Math.atan2(p.y - earth.y, p.x - earth.x), k = 1 + C.tide * Math.pow(dMin / p.d, 3);
+    g.fillStyle = '#fff'; g.save(); g.translate(earth.x, earth.y); g.rotate(ang); g.beginPath(); g.ellipse(0, 0, earth.r * k, earth.r / Math.sqrt(k), 0, 0, Math.PI * 2); g.fill(); g.restore(); return c;
+  };
+
+  // the timeline (4 s): rest at perigee, once round the orbit (eased in and out, Kepler in between), rest
+  const uOf = (t) => seg(t, 0.14, 0.9, ease.inOutCubic);
+
+  return async (t) => {
+    seed(N);
+    const p = posAt(uOf(t) % 1), mo = moonAt(p);
+    const out = canvas(), g = out.g;
+    g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+    snap('bg', out);
+    draw(g, tint(cut(orbitLine, mo.disc), C.line_c));
+    snap('shape-orbit', out);
+    draw(g, tint(earthAt(p), C.hl));
+    snap('place-earth', out);
+    if (CAPTURE) { const q = canvas(); draw(q.g, out); const ph2 = canvas(); ph2.g.save(); ph2.g.translate(p.x - bx, p.y - by); draw(ph2.g, big); ph2.g.restore(); draw(q.g, ph2); snap('place-moon', q); }
+    draw(g, tint(mo.m, C.moon));
+    snap('step-thr-1', out);
+    draw(g, tint(sm, C.text));
+    snap('text-small', out);
+    snapLines(tint(head, C.type), R);
+    const pr = (gg, k) => {
+      printAll(gg, C, { seed: 7932, wear: 0.3 * k, spread: Math.min(0.85, 0.5 * k) });
+      const ink = { wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) };
+      printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 7933, ...ink, light: C.light ?? 0.5 });
+    };
+    inkTrials(out, pr);
+    pr(g, 1);
+    snap('printed', out);
+    stock(g, C.stock, 7934);
+    snap('final', out);
+    window.__info = { size: HS.size, gap: HS.o.gap, R, blocks, subs: subs.map((s) => s.lines), moon: p, r: mo.r };
+    return out;
+  };
+};
+window.MOTION = async () => SETUP(__CW__);

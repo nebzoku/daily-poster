@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-20",
+  "queries": [
+    "low angle telescope night sky",
+    "full moon rising over rooftops",
+    "hands adjusting telescope focus",
+    "child pointing at moon",
+    "brass bell hanging worm's eye",
+    "aerial view snowy village night",
+    "family gazing up silhouette",
+    "top down brass bell snow"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "a snowy field with trees and the moon in the sky",
+      "credit": "Samuel Girven",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-snowy-field-with-trees-and-the-moon-in-the-sky-0oFMlPv5yPs?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "full moon",
+      "credit": "Ganapathy Kumar",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/full-moon-9kbsq91NFwg?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "fullmoon scnery",
+      "credit": "Jennifer Aldrich",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/fullmoon-scnery-bEmovE0QJxw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "full moon over green trees",
+      "credit": "Mohamed Shaffaf",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/full-moon-over-green-trees-K0ckmZGaFDE?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "A full moon is seen in the night sky",
+      "credit": "Peyman Shojaei",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-full-moon-is-seen-in-the-night-sky-l3hz6VL81ms?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "a planet in space",
+      "credit": "Heather Wilde",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-planet-in-space-ya7R1JbS-5w?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "black tripod on snow covered ground under starry night",
+      "credit": "Ken Cheung",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/black-tripod-on-snow-covered-ground-under-starry-night-WKcS19JBFVU?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle telescope night sky"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "a telescope on a tripod in a field with the night sky in the background",
+      "credit": "Akbar Nemati",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-telescope-on-a-tripod-in-a-field-with-the-night-sky-in-the-background-AwhDNkJlSX4?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle telescope night sky"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "man standing beside telescope with tripod",
+      "credit": "Jaro Bielik",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/man-standing-beside-telescope-with-tripod-jycCxoLjcZ0?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle telescope night sky"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "brown and white concrete building under blue sky during daytime",
+      "credit": "Jesper Kronholm",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-and-white-concrete-building-under-blue-sky-during-daytime-CMIDk3a8VHQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "full moon rising over rooftops"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "a full moon is seen over a rooftop of a building",
+      "credit": "Joshua Kettle",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-full-moon-is-seen-over-a-rooftop-of-a-building-nRhQTVNqggg?utm_source=daily_poster&utm_medium=referral",
+      "query": "full moon rising over rooftops"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "Full moon rises over a hazy cityscape at dusk",
+      "credit": "Garvit Nama",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/full-moon-rises-over-a-hazy-cityscape-at-dusk-G8mW-JoHFmE?utm_source=daily_poster&utm_medium=referral",
+      "query": "full moon rising over rooftops"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "woman looking through a telescope during daytime",
+      "credit": "Drew Coffman",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/woman-looking-through-a-telescope-during-daytime-BCBTLsBspqY?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands adjusting telescope focus"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "view of camera film from camera lens",
+      "credit": "Caleb Woods",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/view-of-camera-film-from-camera-lens-i0bWz4ALYQ4?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands adjusting telescope focus"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "person holding black and silver binoculars",
+      "credit": "Erik Mclean",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-black-and-silver-binoculars-NddUlXdptsI?utm_source=daily_poster&utm_medium=referral",
+      "query": "hands adjusting telescope focus"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "a silhouette of a person pointing at the sky",
+      "credit": "A M",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-silhouette-of-a-person-pointing-at-the-sky-6FgdKZBM6u8?utm_source=daily_poster&utm_medium=referral",
+      "query": "child pointing at moon"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "person holding a full moon",
+      "credit": "Kitera Dent",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-a-full-moon-nb-Q93eRr6M?utm_source=daily_poster&utm_medium=referral",
+      "query": "child pointing at moon"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "person lying on grass during daytime",
+      "credit": "Clay Banks",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-lying-on-grass-during-daytime-YFZ-kMS0nFs?utm_source=daily_poster&utm_medium=referral",
+      "query": "child pointing at moon"
+    }
+  ]
+}

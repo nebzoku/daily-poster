@@ -2745,9 +2745,23 @@
         }
       },
       "trial": null
+    },
+    "17948347353392133": {
+      "id": "17948347353392133",
+      "permalink": "https://www.instagram.com/reel/DhLaQnatajy/",
+      "posted": "2026-12-20T17:41:24+0000",
+      "issue": "077",
+      "makingOf": true,
+      "history": {
+        "2026-12-20": {
+          "likes": 6,
+          "comments": 1
+        }
+      },
+      "trial": null
     }
   },
-  "updated": "2026-12-20T17:12:09.549Z",
+  "updated": "2026-12-20T18:11:43.719Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -8947,7 +8961,7 @@
       "issue": "078",
       "history": {
         "2026-12-20": {
-          "likes": 0,
+          "likes": 1,
           "comments": 0
         }
       }

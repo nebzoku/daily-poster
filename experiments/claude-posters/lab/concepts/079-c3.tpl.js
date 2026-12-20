@@ -28,7 +28,7 @@
 // Mood check: clear and curious, a lesson in the sky; the grey paper and white moon keep it cold and bright.
 const SETUP = async (C) => {
   const D = 'Gloock', T = 'Schibsted Grotesk', N = 7931;
-  await fonts([`400 100px "${D}"`, `400 16px "${T}"`]);
+  await fonts([`400 100px "${D}"`, `${C.textWeight ?? 400} 16px "${T}"`]);
   const ph = await media('media/2026-12-20/image-05-2160.jpg');
   seed(N);
 
@@ -64,7 +64,7 @@ const SETUP = async (C) => {
   const head = canvas(), R = pinInterlock(head, HS.lines, ['C', 'C'], 2, 8);
 
   // the four columns on the bottom margin: furniture and the three sublines, each centred on its two grid columns
-  const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
+  const tx = { font: T, size: 16, weight: C.textWeight ?? 400, lead: 1.15 };   // Ben, 20 Dec: heavier small type reads better on the textured board
   const furn = ['(Daily Poster)', '(No. 079)', '(Sunday 20 December)', '(The Guardian)'];
   const subs = C.sublines.map((s) => balance(s, { ...tx, minW: 140, maxW: COL * 2 - 28, lines: [4, 4], strict: true }));
   const sm = canvas();

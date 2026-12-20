@@ -33,7 +33,15 @@ const SETUP = async (C) => {
   seed(N);
 
   // the orbit: an ellipse centred on the sheet's centre line, the Earth at its right-hand focus
-  const O = { cx: W / 2, cy: C.orbitY, a: C.a, b: C.b }; O.c = Math.sqrt(O.a * O.a - O.b * O.b); O.e = O.c / O.a;
+  // Ben, 20 Dec: every circle sized and placed on the grid. The orbit's bounding box runs from column line 1 to 7 and
+  // from row line 3 to the half-row 6.5 (C.orbit = [col0, col1, row0, row1]); the moon at perigee is two columns wide,
+  // centred on column line 7, so its edges sit on column 6 and the right margin; the Earth on the orbit's centre line
+  const [oc0, oc1, or0, or1] = C.orbit, ox0 = M + oc0 * COL, ox1 = M + oc1 * COL, oy0 = M + or0 * ROW, oy1 = M + or1 * ROW;
+  C = { ...C, a: (ox1 - ox0) / 2, b: (oy1 - oy0) / 2, orbitY: (oy0 + oy1) / 2, moonR: C.moonCols * COL / 2 };
+  // the Earth must sit at the focus, so the focus is put on a column line (C.earthCol) and the height follows from it,
+  // within 4 px of the row lines; the orbit's centre line is a row line, so the Earth and the moon sit on it too
+  if (C.earthCol != null) { const cc = M + C.earthCol * COL - (ox0 + ox1) / 2; C.b = Math.sqrt(C.a * C.a - cc * cc); console.log(`orbit: b ${C.b.toFixed(1)} against the rows' ${((oy1 - oy0) / 2).toFixed(1)}`); }
+  const O = { cx: (ox0 + ox1) / 2, cy: C.orbitY, a: C.a, b: C.b }; O.c = Math.sqrt(O.a * O.a - O.b * O.b); O.e = O.c / O.a;
   const earth = { x: O.cx + O.c, y: O.cy, r: C.earthR };
   const posAt = (u) => {   // u: fraction of an orbit from perigee (mean anomaly), solved for the true position
     const Mn = 2 * Math.PI * u; let E = Mn; for (let k = 0; k < 12; k++) E = E - (E - O.e * Math.sin(E) - Mn) / (1 - O.e * Math.cos(E));

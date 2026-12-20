@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 99 (20 Dec 2026): circles and ellipses are sized and placed on the grid too
+- **A round shape's bounding box lands on grid lines** (Ben, 20 Dec, on the 079 3C reel: "none of the circles are
+  aligned to the grid ... it just looks like you are ignoring the grid otherwise when it could quite closely be mapped
+  to it"). Round 38 already puts every box on grid lines; circles and ellipses count. Size a circle in whole or half
+  columns (or rows) and put its edges, or its centre, on lines: 3C's orbit now runs column 1 to 7 and row 3 to 7, the
+  moon is two columns wide from column 6 to the margin and centred on row 5, and the Earth sits on column 5 and row 5.
+- **Where the geometry fixes something, put that on a line and let the rest follow** (the Earth must be at the orbit's
+  focus, so the focus goes on column 5 and the orbit's height follows, landing within 4 px of the rows). A circle
+  can't fit both a whole number of columns and of rows (131 x 187 px cells): fit the axis that reads, and centre it on
+  a line in the other. Check it in the reel with the grid on, as Ben sees it.
+
 ### Round 98 (20 Dec 2026): draw whole shapes and lay things over them; no stray colour in a moving image
 - **A shape that passes behind something is drawn whole, and the thing in front covers it** (Ben, 20 Dec, on the 079 3C
   reel, Closest Moon in Eight Years: the orbit arrived as an ellipse already cut where the moon sits; "no one would draw

@@ -198,12 +198,8 @@
    "hl": "#2987F1",
    "finish": "foil-colour",
    "stock": "board",
-   "orbitY": 880,
-   "a": 400,
-   "b": 320,
-   "moonR": 120,
    "ratio": 1.14,
-   "earthR": 14,
+   "earthR": 16,
    "tide": 0.08,
    "line": 2,
    "thr": 0.6,
@@ -211,7 +207,15 @@
     "The year's final full moon arrives as a cold supermoon just before Christmas Eve.",
     "At its nearest point since 2018, the moon will look larger and brighter than usual.",
     "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
-   ]
+   ],
+   "orbit": [
+    1,
+    7,
+    3,
+    7
+   ],
+   "moonCols": 2,
+   "earthCol": 5
   },
   "b": {
    "bg": "#3A1004",
@@ -222,12 +226,8 @@
    "hl": "#2987F1",
    "finish": "foil-colour",
    "stock": "board",
-   "orbitY": 880,
-   "a": 400,
-   "b": 320,
-   "moonR": 120,
    "ratio": 1.14,
-   "earthR": 14,
+   "earthR": 16,
    "tide": 0.08,
    "line": 2,
    "thr": 0.6,
@@ -235,7 +235,15 @@
     "The year's final full moon arrives as a cold supermoon just before Christmas Eve.",
     "At its nearest point since 2018, the moon will look larger and brighter than usual.",
     "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
-   ]
+   ],
+   "orbit": [
+    1,
+    7,
+    3,
+    7
+   ],
+   "moonCols": 2,
+   "earthCol": 5
   },
   "c": {
    "bg": "#F1592A",
@@ -246,12 +254,8 @@
    "hl": "#2987F1",
    "finish": "foil-colour",
    "stock": "board",
-   "orbitY": 880,
-   "a": 400,
-   "b": 320,
-   "moonR": 120,
    "ratio": 1.14,
-   "earthR": 14,
+   "earthR": 16,
    "tide": 0.08,
    "line": 2,
    "thr": 0.6,
@@ -259,7 +263,15 @@
     "The year's final full moon arrives as a cold supermoon just before Christmas Eve.",
     "At its nearest point since 2018, the moon will look larger and brighter than usual.",
     "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
-   ]
+   ],
+   "orbit": [
+    1,
+    7,
+    3,
+    7
+   ],
+   "moonCols": 2,
+   "earthCol": 5
   },
   "d": {
    "bg": "#C9C7C1",
@@ -270,12 +282,8 @@
    "hl": "#2987F1",
    "finish": "crisp",
    "stock": "uncoated",
-   "orbitY": 880,
-   "a": 400,
-   "b": 320,
-   "moonR": 120,
    "ratio": 1.14,
-   "earthR": 14,
+   "earthR": 16,
    "tide": 0.08,
    "line": 2,
    "thr": 0.6,
@@ -284,7 +292,15 @@
     "At its nearest point since 2018, the moon will look larger and brighter than usual.",
     "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
    ],
-   "mono": true
+   "mono": true,
+   "orbit": [
+    1,
+    7,
+    3,
+    7
+   ],
+   "moonCols": 2,
+   "earthCol": 5
   }
  }
 }

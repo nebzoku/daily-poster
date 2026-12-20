@@ -117,7 +117,10 @@ const SETUP = async (C) => {
     const mk = spinAt ? spinAt(C.rock ? C.rock * Math.PI / 180 * Math.sin(2 * Math.PI * t) : 2 * Math.PI * t) : moonAt(swell(t));   // C.rock: a slow rock of that many degrees either way (libration) instead of a full turn
     draw(g, tint(mk, C.moon));
     snap('step-thr-1', out);
-    const { h: head, R } = headAt(pull.map((p, i) => (spinAt ? [0, 0] : [p[0] * amt(t, i), p[1] * amt(t, i)])));   // spin test: the words hold still
+    // with the spin (Ben, 20 Dec: "try the moving text as well as turning moon, I think the overlap will be interesting"):
+    // the words draw in and out C.wordCycles times while the moon makes its one slow turn (C.wordCycles 0: they hold still)
+    const tw = spinAt ? (t * (C.wordCycles ?? 0)) % 1 : t, still = spinAt && !C.wordCycles;
+    const { h: head, R } = headAt(pull.map((p, i) => (still ? [0, 0] : [p[0] * amt(tw, i), p[1] * amt(tw, i)])));
     // small type: where a word crosses it, it flips to the paper
     const smOn = inter(sm, head), smOff = cut(sm, head);
     { const p = canvas(); draw(p.g, out); draw(p.g, tint(sm, C.text)); snap('text-small', p); }

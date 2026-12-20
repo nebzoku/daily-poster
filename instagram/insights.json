@@ -2747,7 +2747,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-20T10:14:02.647Z",
+  "updated": "2026-12-20T11:13:30.814Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -8935,6 +8935,19 @@
         },
         "2026-12-20": {
           "likes": 1,
+          "comments": 0
+        }
+      }
+    },
+    "17909455353606112": {
+      "id": "17909455353606112",
+      "permalink": "https://www.instagram.com/p/DhKw5e2j5rp/",
+      "posted": "2026-12-20T11:10:29+0000",
+      "title": "Ice Age Survivor Underfoot",
+      "issue": "078",
+      "history": {
+        "2026-12-20": {
+          "likes": 0,
           "comments": 0
         }
       }

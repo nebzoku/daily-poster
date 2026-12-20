@@ -29,6 +29,19 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 98 (20 Dec 2026): draw whole shapes and lay things over them; no stray colour in a moving image
+- **A shape that passes behind something is drawn whole, and the thing in front covers it** (Ben, 20 Dec, on the 079 3C
+  reel, Closest Moon in Eight Years: the orbit arrived as an ellipse already cut where the moon sits; "no one would draw
+  a pre-cut ellipse like that"). Draw the full line or shape, then place the object over it, with a disc of the ground
+  colour under a thresholded object so the line doesn't show through its gaps. Never `cut()` a shape in advance to
+  make room for something placed later: the reel shows the cut before the reason for it arrives.
+- **In a moving poster, a colour only appears where its element is** (Ben, same day, on the 079 1B loop: orange specks
+  inside the brown moon "look like a mistake or glitch ... orange should only be driven by placement of type"). The
+  cause: the engraving was scaled each frame, its resampled edges became in-between tones, and `printAll` snapped them
+  to the nearest colour in the colourway, which was the orange type. Any mask that is scaled, rotated or moved by part of
+  a pixel is made binary again (`alphaThr(mask, 0.5)`) or moved by whole pixels before it is tinted. Check a few motion
+  frames for colour where no element of that colour is.
+
 ### Round 97 (20 Dec 2026): the fold lines on a flat printed sheet too
 - **The creases aren't only for scanned sheets** (Ben, 20 Dec, on 079 2A Bright Moon Rising, a flat night-brown flyer:
   "wondering if concept 2 would benefit from the fold line, works well in scanned paper"). A poster printed as a flat

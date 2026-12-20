@@ -44,7 +44,8 @@ const SETUP = async (C) => {
   const disc = canvas(); { const s = R0 / 1005, g = disc.g; g.save(); g.beginPath(); g.arc(cx0, cy0, R0, 0, Math.PI * 2); g.clip();
     g.imageSmoothingQuality = 'high'; g.drawImage(eng, cx0 - 1098 * s, cy0 - 1185 * s, eng.width * s, eng.height * s); g.restore(); }
   const moonInk = inter(lumMask(disc, 1 - C.thr, { invert: true, blur: 0.5 }), circleMask(cx0, cy0, R0 - 1));
-  const moonAt = (sc) => { if (sc === 1) return moonInk; const c = canvas(); c.g.save(); c.g.translate(cx0, cy0); c.g.scale(sc, sc); c.g.translate(-cx0, -cy0); draw(c.g, moonInk); c.g.restore(); return c; };
+  const moonAt = (sc) => { if (sc === 1) return moonInk; const c = canvas(); c.g.save(); c.g.translate(cx0, cy0); c.g.scale(sc, sc); c.g.translate(-cx0, -cy0); draw(c.g, moonInk); c.g.restore(); return alphaThr(c, 0.5); };   // binary again after scaling: a resampled edge's
+  // in-between tones snapped to the orange type colour in printAll and showed as orange specks in the moon (Ben, 20 Dec)
 
   // the headline: two lines at one size, the widest edge to edge; each word then pushed into its corner
   const HS = inkSafe(['The moon', 'draws near'], { font: D, weight: 400, size: 200, gap: C.gap ?? 22, minGap: 10, word: 0.3 }, W - 2 * M, { finish: C.finish });

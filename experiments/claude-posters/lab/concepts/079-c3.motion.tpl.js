@@ -49,7 +49,7 @@ const SETUP = async (C) => {
   { const s = Rb / 307, g = big.g; g.save(); g.beginPath(); g.arc(bx, by, Rb, 0, Math.PI * 2); g.clip(); g.imageSmoothingQuality = 'high';
     g.drawImage(ph, bx - 651.5 * s, by - 535 * s, ph.width * s, ph.height * s); g.restore(); }
   const inkB = inter(lumMask(big, C.thr, { blur: 0.5 }), circleMask(bx, by, Rb - 1));
-  const moonAt = (p) => { const r = rOf(p.d), s = r / Rb, c = canvas(); c.g.save(); c.g.translate(p.x, p.y); c.g.scale(s, s); c.g.translate(-bx, -by); draw(c.g, inkB); c.g.restore(); return { m: c, disc: circleMask(p.x, p.y, r + 3), r }; };
+  const moonAt = (p) => { const r = rOf(p.d), s = r / Rb, c = canvas(); c.g.save(); c.g.translate(p.x, p.y); c.g.scale(s, s); c.g.translate(-bx, -by); draw(c.g, inkB); c.g.restore(); return { m: alphaThr(c, 0.5), disc: circleMask(p.x, p.y, r + 3), r }; };
 
   // the headline: one centred block on the top margin, interlocked
   const HS = inkSafe(['Closest moon', 'in eight years'], { font: D, weight: 400, size: 160, gap: C.gap ?? 16, minGap: 6, word: 0.24 }, W - 2 * M, { finish: C.finish });
@@ -77,11 +77,14 @@ const SETUP = async (C) => {
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
-    draw(g, tint(cut(orbitLine, mo.disc), C.line_c));
+    // Ben, 20 Dec: the orbit is drawn as one whole ellipse, and the moon laid over it covers the line (its disc in the
+    // ground colour first, so the line doesn't show through the seas); never a pre-cut ellipse
+    draw(g, tint(orbitLine, C.line_c));
     snap('shape-orbit', out);
     draw(g, tint(earthAt(p), C.hl));
     snap('place-earth', out);
     if (CAPTURE) { const q = canvas(); draw(q.g, out); const ph2 = canvas(); ph2.g.save(); ph2.g.translate(p.x - bx, p.y - by); draw(ph2.g, big); ph2.g.restore(); draw(q.g, ph2); snap('place-moon', q); }
+    draw(g, tint(circleMask(p.x, p.y, mo.r - 0.5), C.bg));
     draw(g, tint(mo.m, C.moon));
     snap('step-thr-1', out);
     draw(g, tint(sm, C.text));

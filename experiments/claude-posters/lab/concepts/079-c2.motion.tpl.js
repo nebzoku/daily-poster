@@ -35,7 +35,7 @@ const SETUP = async (C) => {
   const disc = canvas(); { const s = R0 / 586, g = disc.g; g.save(); g.beginPath(); g.arc(cx0, R0 + 40, R0, 0, Math.PI * 2); g.clip();
     g.imageSmoothingQuality = 'high'; g.drawImage(ph, cx0 - 757 * s, R0 + 40 - 612 * s, ph.width * s, ph.height * s); g.restore(); }
   const ink0 = inter(lumMask(disc, C.thr, { blur: 0.6 }), circleMask(cx0, R0 + 40, R0 - 1));
-  const moonAt = (cy) => { const c = canvas(); draw(c.g, ink0); const o = canvas(); offset(o.g, c, 0, cy - (R0 + 40)); return o; };
+  const moonAt = (cy) => { const c = canvas(); draw(c.g, ink0); const o = canvas(); offset(o.g, c, 0, Math.round(cy - (R0 + 40))); return o; };   // whole pixels: no resampled in-between tones for printAll to snap
 
   // the headline: one centred block on the bottom margin, Bright moon edge to edge, interlocked
   const HS = inkSafe(['Bright moon', 'rising'], { font: D, weight: 400, size: 320, gap: C.gap ?? 22, minGap: 10, word: 0.22 }, W - 2 * M, { finish: C.finish });

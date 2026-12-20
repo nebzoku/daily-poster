@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-19",
-  "issue": 78,
-  "generatedAt": "2026-12-19T05:12:39.232Z",
+  "date": "2026-12-20",
+  "issue": 79,
+  "generatedAt": "2026-12-20T05:13:21.358Z",
   "colour": {
-    "name": "Yellow",
-    "yesterday": "Lime",
-    "tomorrow": "Orange"
+    "name": "Orange",
+    "yesterday": "Yellow",
+    "tomorrow": "Red"
   },
   "story": {
-    "title": "Scientists discover first new land mammal in the US for 88 years",
-    "summary": "Scientists have described a shrew species previously unknown to biology in the remote San Juan mountains of south-west Colorado. It is the first new land mammal found in the US in 88 years, and it has probably lived there since the Pleistocene.",
+    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+    "summary": "The year's last full moon, a cold supermoon, will rise on the run-up to Christmas Eve. It will be closer to Earth than at any time in eight years, so it will look larger and brighter.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
-    "published": "2026-12-18T22:38:28.000Z",
-    "theme": "mammal discovery and mountains",
+    "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+    "published": "2026-12-19T09:00:32.000Z",
+    "theme": "moon and night sky",
     "mentions": []
   },
   "headlines": [
-    "The Naming of the Shrew",
-    "Small Enough to Miss",
-    "Ice Age Survivor Underfoot"
+    "Bright Moon Rising",
+    "The Moon Draws Near",
+    "Closest Moon in Eight Years"
   ],
   "sublines": [
-    "A tiny shrew, new to science, has been found in Colorado's San Juan mountains, the first new US land mammal in 88 years.",
-    "Researchers think the species has lived in the high Colorado mountains since the Pleistocene era, and say it is thriving there.",
-    "Hidden in plain sight for millennia, the animal shows how much of the natural world is still undescribed."
+    "The year's final full moon arrives as a cold supermoon just before Christmas Eve.",
+    "At its nearest point since 2018, the moon will look larger and brighter than usual.",
+    "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F1CF43",
-      "#F1E5B8",
-      "#757265",
-      "#261F01"
+      "#F1592A",
+      "#FFDCD1",
+      "#7D6E69",
+      "#3A1004"
     ]
   },
   "always": [
@@ -40,62 +40,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Teal",
-    "hex": "#4CEBEB",
+    "name": "Blue",
+    "hex": "#2987F1",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F1CF43",
+      "colour": "#F1592A",
       "steps": [
-        "#B1982F",
-        "#D4B63A",
-        "#F5DF9D",
-        "#FAEDCF"
+        "#B13F1C",
+        "#D44D24",
+        "#F5A498",
+        "#FAD1CD"
       ]
     },
     {
-      "colour": "#F1E5B8",
+      "colour": "#FFDCD1",
       "steps": [
-        "#B1A886",
-        "#D4CAA2",
-        "#F5EDD1",
-        "#FAF5E6"
+        "#BCA199",
+        "#E1C2B8",
+        "#FFE7E0",
+        "#FFF2EE"
       ]
     },
     {
-      "colour": "#757265",
+      "colour": "#7D6E69",
       "steps": [
-        "#545248",
-        "#666458",
-        "#AEADA8",
-        "#D6D5D3"
+        "#5A4F4B",
+        "#6D605C",
+        "#B2ABA9",
+        "#D7D5D4"
       ]
     },
     {
-      "colour": "#261F01",
+      "colour": "#3A1004",
       "steps": [
-        "#191401",
-        "#201A01",
-        "#989795",
-        "#CDCCCB"
+        "#280902",
+        "#320D03",
+        "#9B9695",
+        "#CECCCB"
       ]
     }
   ],
   "type": {
-    "id": "ronzino",
-    "display": "Ronzino",
-    "text": "Libre Caslon Text",
-    "libre": {
-      "foundry": "Collletttivo",
-      "designer": "Luigi Gorlero and Nunzio Mazzaferro",
-      "url": "https://www.collletttivo.it/typefaces/ronzino"
-    },
-    "reason": "Ronzino's quirky, characterful letterforms suit a tiny, newly named creature, while the Caslon text face adds the feel of a natural-history label.",
-    "css": "/fonts/libre/ronzino.css",
-    "displayUrl": "https://www.collletttivo.it/typefaces/ronzino",
-    "textUrl": "https://fonts.google.com/specimen/Libre+Caslon+Text",
-    "download": "/fonts/libre/ronzino.zip"
+    "id": "gloock",
+    "display": "Gloock",
+    "text": "Schibsted Grotesk",
+    "reason": "Gloock's high-contrast, round-bellied serif looks like a moon in a night sky and gives the poster a warm, ceremonial tone.",
+    "css": "https://fonts.googleapis.com/css2?family=Gloock&family=Schibsted+Grotesk&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Gloock",
+    "textUrl": "https://fonts.google.com/specimen/Schibsted+Grotesk"
   },
   "grid": {
     "format": "A-size",
@@ -113,174 +107,137 @@
   },
   "images": [
     {
-      "id": "met:544116",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Figure of a Shrew, 305–30 BCE",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/544116",
-      "page": "https://www.metmuseum.org/art/collection/search/544116",
-      "alt": "Figure of a Shrew",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/DT225884.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/DT225884.jpg",
-      "local": "media/2026-12-19/image-01-2160.jpg"
-    },
-    {
-      "id": "unsplash:pf1pRg5wa8g",
+      "id": "unsplash:0oFMlPv5yPs",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Golden aspen trees in autumn with dramatic clouds",
-      "credit": "Alex Moliski",
-      "creditUrl": "https://unsplash.com/@alexmoliski?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/golden-aspen-trees-in-autumn-with-dramatic-clouds-pf1pRg5wa8g?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Golden aspen trees in autumn with dramatic clouds",
-      "thumb": "https://images.unsplash.com/photo-1761158825118-8124f2d0f904?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1761158825118-8124f2d0f904?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-19/design-02-2160.jpg"
+      "title": "a snowy field with trees and the moon in the sky",
+      "credit": "Samuel Girven",
+      "creditUrl": "https://unsplash.com/@sgir_v?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-snowy-field-with-trees-and-the-moon-in-the-sky-0oFMlPv5yPs?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a snowy field with trees and the moon in the sky",
+      "thumb": "https://images.unsplash.com/photo-1669820509956-0dbae3b237b2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8d2ludGVyJTIwZHVzayUyMHNreXxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1669820509956-0dbae3b237b2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8d2ludGVyJTIwZHVzayUyMHNreXxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-20/design-01-2160.jpg"
     },
     {
-      "id": "unsplash:srhw9CoLivM",
+      "id": "unsplash:9kbsq91NFwg",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "yellow tree",
-      "credit": "Meritt Thomas",
-      "creditUrl": "https://unsplash.com/@merittthomas?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/yellow-tree-srhw9CoLivM?utm_source=daily_poster&utm_medium=referral",
-      "alt": "yellow tree",
-      "thumb": "https://images.unsplash.com/photo-1571166336947-0da8475bde89?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1571166336947-0da8475bde89?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-19/design-03-2160.jpg"
+      "title": "full moon",
+      "credit": "Ganapathy Kumar",
+      "creditUrl": "https://unsplash.com/@gkumar2175?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/full-moon-9kbsq91NFwg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "full moon",
+      "thumb": "https://images.unsplash.com/photo-1479186479563-2af7090284c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1479186479563-2af7090284c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-20/design-02-2160.jpg"
     },
     {
-      "id": "met:570715",
+      "id": "met:36742",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Shrew surmounting a box for animal mummy, 664–30 BCE",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/570715",
-      "page": "https://www.metmuseum.org/art/collection/search/570715",
-      "alt": "Shrew surmounting a box for animal mummy",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/90.6.292_EGDP014938.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/90.6.292_EGDP014938.jpg",
-      "local": "media/2026-12-19/image-04-2160.jpg"
+      "title": "Wild Geese Flying under the Full Moon, ca. 1833",
+      "credit": "Utagawa Hiroshige",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/36742",
+      "page": "https://www.metmuseum.org/art/collection/search/36742",
+      "alt": "Wild Geese Flying under the Full Moon",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP121523.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP121523.jpg",
+      "local": "media/2026-12-20/image-03-2160.jpg"
     },
     {
-      "id": "met:49079",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Mountain Landscape, ca. 1761–63",
-      "credit": "Soga Shōhaku",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/49079",
-      "page": "https://www.metmuseum.org/art/collection/search/49079",
-      "alt": "Mountain Landscape",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/36_100_66_O2_sf.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/36_100_66_O2_sf.jpg",
-      "local": "media/2026-12-19/image-05-2160.jpg"
-    },
-    {
-      "id": "unsplash:3ivx545Yp0I",
+      "id": "unsplash:bEmovE0QJxw",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
-      "credit": "LR HULTS",
-      "creditUrl": "https://unsplash.com/@stluhdog?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/aspen-trees-on-rocky-mountain-slope-3ivx545Yp0I?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A patch of golden aspen trees on a rocky mountain slope surrounded by evergreen forest",
-      "thumb": "https://images.unsplash.com/photo-1793112011403-0bcdcbcdaac5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1793112011403-0bcdcbcdaac5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-19/design-06-2160.jpg"
+      "title": "fullmoon scnery",
+      "credit": "Jennifer Aldrich",
+      "creditUrl": "https://unsplash.com/@jma245?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fullmoon-scnery-bEmovE0QJxw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fullmoon scnery",
+      "thumb": "https://images.unsplash.com/photo-1571021963618-95b6cb8b9971?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1571021963618-95b6cb8b9971?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-20/design-04-2160.jpg"
     },
     {
-      "id": "unsplash:BKrXV2-NOhk",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
-      "credit": "Artem Korolev",
-      "creditUrl": "https://unsplash.com/@artemisss666?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/yellow-flowers-on-rocky-mountain-ridge-BKrXV2-NOhk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Small yellow flowers and orange lichen growing on a jagged rocky mountain ridge",
-      "thumb": "https://images.unsplash.com/photo-1786233074035-ad7fc8835cd4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBtZWFkb3clMjBtb3NzfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1786233074035-ad7fc8835cd4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBtZWFkb3clMjBtb3NzfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-19/design-07-2160.jpg"
-    },
-    {
-      "id": "unsplash:TUMVrvqrmOM",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "A forest filled with lots of tall trees",
-      "credit": "Brandon Stoll",
-      "creditUrl": "https://unsplash.com/@brandonstoll?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-forest-filled-with-lots-of-tall-trees-TUMVrvqrmOM?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A forest filled with lots of tall trees",
-      "thumb": "https://images.unsplash.com/photo-1730045120225-10165bcbf2e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1730045120225-10165bcbf2e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z29sZGVuJTIwYXNwZW4lMjBmb3Jlc3R8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-19/design-08-2160.jpg"
-    },
-    {
-      "id": "met:570736",
+      "id": "met:813902",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Shrew-mouse surmounting shrine-shaped box for an animal mummy, 664–30 BCE",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/570736",
-      "page": "https://www.metmuseum.org/art/collection/search/570736",
-      "alt": "Shrew-mouse surmounting shrine-shaped box for an animal mummy",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/04.2.656_EGDP014766.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/04.2.656_EGDP014766.jpg",
-      "local": "media/2026-12-19/image-09-2160.jpg"
+      "title": "Full Moon: The Left Hand Moon was Photographed June 2nd, 1871. The Right Hand Moon was Photographed Aug. 29, 1871, 1871",
+      "credit": "Lewis Morris Rutherfurd",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/813902",
+      "page": "https://www.metmuseum.org/art/collection/search/813902",
+      "alt": "Full Moon: The Left Hand Moon was Photographed June 2nd, 1871. The Right Hand Moon was Photographed Aug. 29, 1871",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP74723.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP74723.jpg",
+      "local": "media/2026-12-20/image-05-2160.jpg"
     },
     {
-      "id": "met:45642",
+      "id": "unsplash:K0ckmZGaFDE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "full moon over green trees",
+      "credit": "Mohamed Shaffaf",
+      "creditUrl": "https://unsplash.com/@shaffuscanvas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/full-moon-over-green-trees-K0ckmZGaFDE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "full moon over green trees",
+      "thumb": "https://images.unsplash.com/photo-1607277963975-7daa543cc122?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1607277963975-7daa543cc122?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-20/design-06-2160.jpg"
+    },
+    {
+      "id": "met:845805",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Mountain Landscape",
-      "credit": "Gakuo Zokyu",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/45642",
-      "page": "https://www.metmuseum.org/art/collection/search/45642",
-      "alt": "Mountain Landscape",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-36_100_10_jps-006.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-36_100_10_jps-006.jpg",
-      "local": "media/2026-12-19/image-10-2160.jpg"
+      "title": "Moonlit Landscape, 1794–95",
+      "credit": "Nagasawa Rosetsu 長澤蘆雪",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/845805",
+      "page": "https://www.metmuseum.org/art/collection/search/845805",
+      "alt": "Moonlit Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-TR_168_1ab_2020_sr1-006.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-TR_168_1ab_2020_sr1-006.jpg",
+      "local": "media/2026-12-20/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:l3hz6VL81ms",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A full moon is seen in the night sky",
+      "credit": "Peyman Shojaei",
+      "creditUrl": "https://unsplash.com/@withpeyman?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-full-moon-is-seen-in-the-night-sky-l3hz6VL81ms?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A full moon is seen in the night sky",
+      "thumb": "https://images.unsplash.com/photo-1724135319026-642e7ec3b9a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1724135319026-642e7ec3b9a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-20/design-08-2160.jpg"
+    },
+    {
+      "id": "met:393543",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Full Moon, 1635",
+      "credit": "Claude Mellan",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/393543",
+      "page": "https://www.metmuseum.org/art/collection/search/393543",
+      "alt": "Full Moon",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP822421.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP822421.jpg",
+      "local": "media/2026-12-20/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:ya7R1JbS-5w",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a planet in space",
+      "credit": "Heather Wilde",
+      "creditUrl": "https://unsplash.com/@heather_wilde?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-planet-in-space-ya7R1JbS-5w?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a planet in space",
+      "thumb": "https://images.unsplash.com/photo-1657905041924-ffa7ab898773?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1657905041924-ffa7ab898773?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-20/design-10-2160.jpg"
     }
   ],
   "textures": [
-    {
-      "id": "unsplash:k4Lt0CjUnb0",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "white textured paper or plaster surface",
-      "credit": "João Vítor Duarte",
-      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:4u629vFD3vI",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "brown tree trunk during daytime",
-      "credit": "Clay Banks",
-      "creditUrl": "https://unsplash.com/@claybanks?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/brown-tree-trunk-during-daytime-4u629vFD3vI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "brown tree trunk during daytime",
-      "thumb": "https://images.unsplash.com/photo-1616108738832-504f7b6addf2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFyayUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1616108738832-504f7b6addf2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8YmFyayUyMHRleHR1cmV8ZW58MXx8fHwxNzk3NjU3MTU5fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "polyhaven:aerial_rocks_02",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Aerial Rocks 02",
-      "credit": "Rob Tuytel",
-      "creditUrl": "https://polyhaven.com/a/aerial_rocks_02",
-      "page": "https://polyhaven.com/a/aerial_rocks_02",
-      "alt": "Aerial Rocks 02 texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/aerial_rocks_02.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_rocks_02/aerial_rocks_02_diff_2k.jpg",
-      "local": "media/2026-12-19/texture-03-2160.jpg"
-    },
     {
       "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
@@ -290,70 +247,95 @@
       "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzY1NzE1OXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:xTaOPMa6wAE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "beige linen fabric texture background",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "beige linen fabric texture background",
+      "thumb": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:i0fCUofGjV8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "close up of dark blue ice surface with cracks",
+      "credit": "Nick Iliasov",
+      "creditUrl": "https://unsplash.com/@nikwes?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-of-dark-blue-ice-surface-with-cracks-i0fCUofGjV8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "close up of dark blue ice surface with cracks",
+      "thumb": "https://images.unsplash.com/photo-1546453667-8a8d2d07bc20?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1546453667-8a8d2d07bc20?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:decrepit_wallpaper",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Decrepit Wallpaper",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/decrepit_wallpaper",
+      "page": "https://polyhaven.com/a/decrepit_wallpaper",
+      "alt": "Decrepit Wallpaper texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/decrepit_wallpaper.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/decrepit_wallpaper/decrepit_wallpaper_diff_2k.jpg",
+      "local": "media/2026-12-20/texture-04-2160.jpg"
     }
   ],
   "objects": [
     {
-      "name": "boulder",
-      "material": "weathered granite",
-      "image": "media/2026-12-19/object-1.png",
-      "thumb": "media/2026-12-19/object-1-thumb.png",
+      "name": "telescope",
+      "material": "brushed brass",
+      "image": "media/2026-12-20/object-1.png",
+      "thumb": "media/2026-12-20/object-1-thumb.png",
       "model": {
-        "title": "Rock boulder (game ready asset)",
+        "title": "Gregorian reflecting telescope (1700s)",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-0079cb0e717c4aeebe6bca21ec21b0d9",
-        "licence": "CC Attribution",
-        "creator": "Aparicio Silva 3D",
-        "creatorUrl": "https://sketchfab.com/apariciosilva3D"
+        "url": "https://sketchfab.com/3d-models/none-385fa9f09a064c8b8d81e5085e2d76f4",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-19/object-1-spin/",
-        "ext": "webp"
+      "texture": null
+    },
+    {
+      "name": "moon sphere",
+      "material": "pale weathered marble",
+      "image": "media/2026-12-20/object-2.png",
+      "thumb": "media/2026-12-20/object-2-thumb.png",
+      "model": {
+        "title": "Moon",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-4db2273f6dd943b8ad7fa5e3b1b2431a",
+        "licence": "CC Attribution",
+        "creator": "Akshat",
+        "creatorUrl": "https://sketchfab.com/shooter24994"
+      },
+      "texture": {
+        "title": "Marble Cliff 04",
+        "url": "https://polyhaven.com/a/marble_cliff_04"
       }
     },
     {
-      "name": "magnifying glass",
-      "material": "polished brass",
-      "image": "media/2026-12-19/object-2.png",
-      "thumb": "media/2026-12-19/object-2-thumb.png",
+      "name": "bell",
+      "material": "polished bronze",
+      "image": "media/2026-12-20/object-3.png",
+      "thumb": "media/2026-12-20/object-3-thumb.png",
       "model": {
-        "title": "Styled Magnifying Glass",
+        "title": "Bell",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-2d456cf49dd248739f3fb9616036c239",
+        "url": "https://sketchfab.com/3d-models/none-897bc8230df54a1cad474492771880d8",
         "licence": "CC Attribution",
-        "creator": "Incg5764",
-        "creatorUrl": "https://sketchfab.com/incg5764"
+        "creator": "jQueary",
+        "creatorUrl": "https://sketchfab.com/jqueary1991"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-19/object-2-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "microscope",
-      "material": "brushed steel",
-      "image": "media/2026-12-19/object-3.png",
-      "thumb": "media/2026-12-19/object-3-thumb.png",
-      "model": {
-        "title": "Microscope",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-dd9e73d51edb43198bd40d0bbd2dd54e",
-        "licence": "CC Attribution",
-        "creator": "lionclaw0612",
-        "creatorUrl": "https://sketchfab.com/lionclaw0612"
-      },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-19/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

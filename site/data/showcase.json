@@ -1,5 +1,32 @@
 [
   {
+    "issue": 79,
+    "date": "2026-12-20",
+    "title": "Bright Moon Rising",
+    "designer": "Daily Poster",
+    "image": "showcase/079-bright-moon-rising.jpg",
+    "archiveOnly": true,
+    "typeUsed": "Neue York, from Pangram Pangram"
+  },
+  {
+    "issue": 79,
+    "date": "2026-12-20",
+    "title": "The Moon Draws Near",
+    "designer": "Daily Poster",
+    "image": "showcase/079-the-moon-draws-near.jpg",
+    "postManually": true,
+    "typeUsed": "Mori, from Pangram Pangram"
+  },
+  {
+    "issue": 79,
+    "date": "2026-12-20",
+    "title": "Closest Moon in Eight Years",
+    "designer": "Daily Poster",
+    "image": "showcase/079-closest-moon-in-eight-years.jpg",
+    "archiveOnly": true,
+    "typeUsed": "Gloock (Duarte Pinto) and Schibsted Grotesk (Bakken & Bæck, Henrik Kongsvoll), from Google Fonts"
+  },
+  {
     "issue": 78,
     "date": "2026-12-19",
     "title": "Ice Age Survivor Underfoot",

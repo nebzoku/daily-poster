@@ -302,7 +302,12 @@
         "creator": "Virtual Museums of Małopolska",
         "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-20/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "moon sphere",
@@ -320,6 +325,11 @@
       "texture": {
         "title": "Marble Cliff 04",
         "url": "https://polyhaven.com/a/marble_cliff_04"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-20/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -335,7 +345,12 @@
         "creator": "jQueary",
         "creatorUrl": "https://sketchfab.com/jqueary1991"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-20/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

@@ -39,6 +39,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   focus, so the focus goes on column 5 and the orbit's height follows, landing within 4 px of the rows). A circle
   can't fit both a whole number of columns and of rows (131 x 187 px cells): fit the axis that reads, and centre it on
   a line in the other. Check it in the reel with the grid on, as Ben sees it.
+- **But a true circle beats an ellipse squeezed to fit the rows** (Ben, later the same day, on the archive page: "I
+  wonder if this one should be all circles? I know this goes against grid but will look better; it also needs to be
+  centred between headlines and sublines"). When every other shape on the sheet is round, keep the shape round and let
+  it break the rows: 3C's orbit is now a circle six columns wide, centred vertically between the headline's ink
+  (descenders included) and the small type's first caps, the same gap above and below (159 px each, Round 48), the
+  Earth a plain dot off its centre on column 5. The grid still sets its width and the Earth's column.
 
 ### Round 98 (20 Dec 2026): draw whole shapes and lay things over them; no stray colour in a moving image
 - **A shape that passes behind something is drawn whole, and the thing in front covers it** (Ben, 20 Dec, on the 079 3C

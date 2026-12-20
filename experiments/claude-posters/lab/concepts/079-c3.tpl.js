@@ -45,10 +45,10 @@ const SETUP = async (C) => {
   const earth = { x: O.cx + O.c, y: O.cy, r: C.earthR };
   const posAt = (u) => {   // u: fraction of an orbit from perigee (mean anomaly), solved for the true position
     const Mn = 2 * Math.PI * u; let E = Mn; for (let k = 0; k < 12; k++) E = E - (E - O.e * Math.sin(E) - Mn) / (1 - O.e * Math.cos(E));
-    const x = O.cx + O.a * Math.cos(E), y = O.cy - O.b * Math.sin(E), d = O.a * (1 - O.e * Math.cos(E));
+    const x = O.cx + O.a * Math.cos(E), y = O.cy - O.b * Math.sin(E), d = O.circle ? Math.hypot(x - earth.x, y - earth.y) : O.a * (1 - O.e * Math.cos(E));
     return { x, y, d };
   };
-  const dMin = O.a - O.c, dMax = O.a + O.c;
+  let dMin = O.a - O.c, dMax = O.a + O.c;
   const rOf = (d) => C.moonR * (1 - (1 - 1 / C.ratio) * (d - dMin) / (dMax - dMin));   // the real ratio: about 14% larger at perigee
 
   // the moon: Rutherfurd's left disc (centre 651.5, 535, radius 307 in the 2160 px file), white ink where it is lit;
@@ -70,6 +70,17 @@ const SETUP = async (C) => {
   const sm = canvas();
   const blocks = [furn, ...subs.map((s) => s.lines)].map((ls, k) => block(sm.g, ls, M + COL * (2 * k + 1), H - M, { ...tx, align: 'center', anchor: 'bottom' }));
 
+  // Ben, 20 Dec (on the archive page): "should be all circles ... also needs to be centred between headlines and
+  // sublines". C.circle: the orbit is a true circle, six columns wide as before; the Earth stays off its centre, on
+  // column C.earthCol (the real orbit is close to a circle with the Earth a little off-centre, which is what makes one
+  // full moon nearer than another); the circle centred vertically between the headline's ink (descenders included)
+  // and the columns' first caps; the Earth a plain dot
+  if (C.circle) {
+    const top = Math.max(...R.map((r) => r.y + r.h)), bot = Math.min(...blocks.map((b) => b.y));
+    O.b = O.a; O.cy = (top + bot) / 2; O.c = M + C.earthCol * COL - O.cx; O.e = O.c / O.a; O.circle = true;
+    earth.x = O.cx + O.c; earth.y = O.cy; dMin = O.a - O.c; dMax = O.a + O.c;
+    console.log(`orbit circle: r ${O.a.toFixed(1)}, centre y ${O.cy.toFixed(1)}, gaps ${(O.cy - O.a - top).toFixed(1)} / ${(bot - O.cy - O.a).toFixed(1)}`);
+  }
   const orbitLine = canvas(); { const g = orbitLine.g; g.strokeStyle = '#fff'; g.lineWidth = C.line; g.beginPath(); g.ellipse(O.cx, O.cy, O.a, O.b, 0, 0, Math.PI * 2); g.stroke(); }
   const earthAt = (p) => {   // the Earth drawn out a touch towards the moon: the tide, strongest at perigee
     const c = canvas(), g = c.g, ang = Math.atan2(p.y - earth.y, p.x - earth.x), k = 1 + C.tide * Math.pow(dMin / p.d, 3);

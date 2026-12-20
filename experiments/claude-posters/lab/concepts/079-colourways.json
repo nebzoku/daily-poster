@@ -204,7 +204,7 @@
    "stock": "board",
    "ratio": 1.14,
    "earthR": 16,
-   "tide": 0.08,
+   "tide": 0,
    "line": 2,
    "thr": 0.6,
    "sublines": [
@@ -219,7 +219,8 @@
     7
    ],
    "moonCols": 2,
-   "earthCol": 5
+   "earthCol": 5,
+   "circle": true
   },
   "b": {
    "bg": "#3A1004",
@@ -232,7 +233,7 @@
    "stock": "board",
    "ratio": 1.14,
    "earthR": 16,
-   "tide": 0.08,
+   "tide": 0,
    "line": 2,
    "thr": 0.6,
    "sublines": [
@@ -247,7 +248,8 @@
     7
    ],
    "moonCols": 2,
-   "earthCol": 5
+   "earthCol": 5,
+   "circle": true
   },
   "c": {
    "bg": "#F1592A",
@@ -260,7 +262,7 @@
    "stock": "board",
    "ratio": 1.14,
    "earthR": 16,
-   "tide": 0.08,
+   "tide": 0,
    "line": 2,
    "thr": 0.6,
    "sublines": [
@@ -275,7 +277,8 @@
     7
    ],
    "moonCols": 2,
-   "earthCol": 5
+   "earthCol": 5,
+   "circle": true
   },
   "d": {
    "bg": "#C9C7C1",
@@ -288,7 +291,7 @@
    "stock": "uncoated",
    "ratio": 1.14,
    "earthR": 16,
-   "tide": 0.08,
+   "tide": 0,
    "line": 2,
    "thr": 0.6,
    "sublines": [
@@ -304,7 +307,8 @@
     7
    ],
    "moonCols": 2,
-   "earthCol": 5
+   "earthCol": 5,
+   "circle": true
   }
  }
 }

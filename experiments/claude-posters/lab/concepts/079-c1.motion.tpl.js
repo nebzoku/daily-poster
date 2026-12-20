@@ -68,10 +68,10 @@ const SETUP = async (C) => {
 
   // the timeline (4 s): rest; the moon swells and the words follow it in, each a beat behind; a held beat; back home in
   // the reverse order; rest
-  const inOf = (t, i) => stagger(t, i, 0.12, 0.42, 0.045, ease.outExpo), outOf = (t, i) => stagger(t, 3 - i, 0.62, 0.9, 0.04, ease.inOutCubic);
+  const inOf = (t, i) => stagger(t, i, 0.14, 0.36, 0.04, ease.outExpo), outOf = (t, i) => stagger(t, 3 - i, 0.52, 0.74, 0.04, ease.inOutCubic);
   const amt = (t, i) => inOf(t, i) * (1 - outOf(t, i));
   const pull = homes.map((r) => [(cx0 - (r.x + r.w / 2)) * C.pullX, (cy0 - (r.y + r.h / 2)) * C.pullY]);
-  const swell = (t) => 1 + (C.swell - 1) * seg(t, 0.1, 0.4, ease.inOutCubic) * (1 - seg(t, 0.6, 0.92, ease.inOutCubic));
+  const swell = (t) => 1 + (C.swell - 1) * seg(t, 0.12, 0.4, ease.inOutCubic) * (1 - seg(t, 0.52, 0.84, ease.inOutCubic));
 
   return async (t) => {
     seed(N);

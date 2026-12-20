@@ -63,7 +63,8 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 076 Fly Me to Mexico, making-of reel (artboard-first; Ben, 17 Dec: the reel is 1E's though 2B leads the carousel; site/media/ig/076-fly-me-to-mexico-making-of.mp4) | 17 Dec | 19 Dec | Sat 19 Dec, 17:00 | sent to Ben 17 Dec |
 | 077 Time Flies When You're Older, making-of reel of 1C (dark ground; Ben, 18 Dec: the reel is 1C's while 1A leads the carousel and is the archive image; artboard-first, 28.7 s; site/media/ig/077-time-flies-when-youre-older-making-of.mp4) | 18 Dec | 20 Dec | Sun 20 Dec, 17:00 | sent to Ben 18 Dec |
 | 078 Ice Age Survivor Underfoot, making-of reel of 3C (artboard-first, no node graph by the trial; Ben, 19 Dec: moved from 1A to 3C after 1A's leg; 3C also leads the carousel, his call; site/media/ig/078-ice-age-survivor-underfoot-making-of.mp4) | 19 Dec | 21 Dec | Mon 21 Dec, 17:00 | sent to Ben 19 Dec |
-| 079 The Moon Draws Near, moving poster as a Reel (1B; 9:16 from lab/deliver/motion/ once Ben says yes to the moving version and the making-of reel; no carousel on a moving day, Round 61) | 20 Dec | 21 Dec | Mon 21 Dec, 13:00 | |
+| 079 The Moon Draws Near, moving poster as a Reel (1B; 9:16: lab/deliver/motion/079-c1-b-motion-reel.mp4, cover 079-c1-b-motion-reel-cover.jpg; no carousel on a moving day, Round 61) | 20 Dec | 21 Dec | Mon 21 Dec, 13:00 | sent to Ben 20 Dec |
+| 079 Closest Moon in Eight Years, making-of reel of 3C (Ben, 20 Dec: the reel goes to concept 3, not the moving poster; artboard-first, 23.1 s; site/media/ig/079-closest-moon-in-eight-years-making-of.mp4) | 20 Dec | 22 Dec | Tue 22 Dec, 17:00 | sent to Ben 20 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

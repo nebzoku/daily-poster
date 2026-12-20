@@ -99,6 +99,8 @@ const SETUP = async (C) => {
     pr(g, 1);
     snap('printed', out);
     stock(g, C.stock, 7926);
+    // Ben, 20 Dec: the folded-sheet creases (Round 90) tried on this one too, like a flyer folded in four and opened
+    if (C.creases) crease(g);
     snap('final', out);
     window.__info = { size: HS.size, gap: HS.o.gap, R, fb, sb, sub: sub.lines, tittleRect };
     return out;

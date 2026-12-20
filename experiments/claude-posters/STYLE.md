@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 97 (20 Dec 2026): the fold lines on a flat printed sheet too
+- **The creases aren't only for scanned sheets** (Ben, 20 Dec, on 079 2A Bright Moon Rising, a flat night-brown flyer:
+  "wondering if concept 2 would benefit from the fold line, works well in scanned paper"). A poster printed as a flat
+  sheet (a flyer, a gig poster, one ink on cheap stock) can carry Round 90's folds too: folded in four and opened again.
+  Call `crease(g)` after `stock()` (`C.creases` in `concepts/079-c2.tpl.js`). The ridge is luminance only, so the palette
+  holds, and it reads best on a big flat field or across a big shape (the horizontal fold through the moon).
+- Offer it where the sheet is meant to feel handled and printed. Leave it off a foil or raised finish on board (a thick
+  board doesn't fold) and anywhere a fold would cut through small type.
+
 ### Round 96 (19 Dec 2026): an edit to an illustration must be invisible, or it doesn't happen
 - **Edits are fine only where no viewer could spot them** (Ben, 19 Dec, on 078). Moving the hand and magnifying glass
   up inside the flat yellow on 078 2B left no evidence and was fine. The two tries at resizing a leg on 078 1A, Small

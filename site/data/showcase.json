@@ -15,7 +15,9 @@
     "designer": "Daily Poster",
     "image": "showcase/079-the-moon-draws-near.jpg",
     "postManually": true,
-    "typeUsed": "Mori, from Pangram Pangram"
+    "typeUsed": "Mori, from Pangram Pangram",
+    "video": "showcase/079-the-moon-draws-near.mp4",
+    "loops": 3
   },
   {
     "issue": 79,

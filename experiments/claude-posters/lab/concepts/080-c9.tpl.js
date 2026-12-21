@@ -1,18 +1,20 @@
 // No. 080 · Concept 9 · "Before the / traffic came" · started from a screenshot Ben sent (21 Dec): a field of shapes cut by
 //   nested bands, three columns of big tight type over it, some lines flipping colour as they cross. grid: 32
-// Changed from the reference: flat portrait rectangles on the brief's own grid, not circles (Ben, 21 Dec): the shape of a
-//   photograph, checkerboarded, with bigger rectangles masking through; the colours are grey, black and red with lime; the columns are the three sublines.
-// Type: PP Neue Gstaad Bold, sentence case. Drawn sharp; crispTexture() only (STYLE Round 102).
+// Changed from the reference: flat squares on the grid, not circles (Ben, 21 Dec), checkerboarded, with nested square masks
+//   turned 45 degrees, 0, 45 in turn; the colours are grey, black and red with lime; the columns are the three sublines.
+// Type: PP Neue Gstaad Bold, sentence case. Drawn sharp; then paperTexture() (STYLE Round 103).
 window.POSTER = async () => {
   const C = __CW__; seed(8091);
   const D = 'PPNeueGstaad-Bold'; await fonts([`100px "${D}"`]);
   const out = canvas(), g = out.g; g.fillStyle = C.bg; g.fillRect(0, 0, W, H); snap('bg', out);
-  // flat rectangles only (Ben, 21 Dec: squares or rectangles in place of the circles, checkerboarded, on the grid; the shape
-  // of photographs, never drawn as photographs): a checkerboard of the brief's grid cells, with bigger nested rectangles
-  // masking through it, each band swapping the two colours (C.rings: half-widths in grid cells, on the doubled grid)
-  const wk = W * K, hk = H * K, art = canvas(), id0 = art.g.createImageData(wk, hk), n = C.n ?? 1;
-  for (let py = 0; py < hk; py++) for (let px = 0; px < wk; px++) { const u = (px / K - M) / COL, v = (py / K - M) / ROW, r = Math.max(Math.abs(u - 4), Math.abs(v - 4)); let s = (Math.floor(u / n + 40) + Math.floor(v / n + 40)) & 1; for (const q of C.rings) if (r < q) s ^= 1; if (s) { const i = (py * wk + px) * 4; id0.data[i] = id0.data[i + 1] = id0.data[i + 2] = id0.data[i + 3] = 255; } }
-  art.g.putImageData(id0, 0, 0);
+  // a checkerboard on the grid with nested square masks, each turned 45 degrees from the last, its own checkerboard turning
+  // with it, so every mask's edge shows (Ben, 21 Dec). C.masks: [half side in columns, squares across, turned?], each
+  // one's corners touching the sides of the one outside it
+  const art = canvas(), cx = W / 2, cy = H / 2;
+  const squares = (q, half, n) => { const s = 2 * half / n; q.fillStyle = '#fff'; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if ((x + y + (C.flip || 0)) & 1) q.fillRect(-half + x * s, -half + y * s, s, s); };
+  { const q = art.g; q.fillStyle = '#fff'; for (let y = -8; y < 8; y++) for (let x = -5; x < 5; x++) if ((x + y) & 1) q.fillRect(cx + x * COL, cy + y * COL, COL, COL); }
+  C.masks.forEach(([h, n, turned], i) => { const q = art.g, half = h * COL; q.save(); q.translate(cx, cy); if (turned) q.rotate(Math.PI / 4); q.beginPath(); q.rect(-half, -half, 2 * half, 2 * half); q.clip(); q.globalCompositeOperation = 'destination-out'; q.fillRect(-half - 2, -half - 2, 2 * half + 4, 2 * half + 4); q.globalCompositeOperation = 'source-over'; squares(q, half, n); q.restore();
+    if (C.gapw) { q.save(); q.translate(cx, cy); if (turned) q.rotate(Math.PI / 4); q.globalCompositeOperation = 'destination-out'; q.lineWidth = C.gapw; q.strokeRect(-half, -half, 2 * half, 2 * half); q.restore(); } });
   const shapes = art; draw(g, tint(shapes, C.ink)); snap('shape-prints', out);
   const o = { font: D, weight: 400, gap: 22, minGap: 9, word: 0.22 };
   const HS = inkSafe(['traffic came'], { ...o, size: 190 }, W - 2 * M, { preset: 'clean', wear: 0.05, spread: 0.05 }), l1 = setOptical('Before the', { ...HS.o, size: HS.size, gap: HS.gap });
@@ -25,5 +27,5 @@ window.POSTER = async () => {
   lay(g, flipM, C.fb, C.fi); draw(g, tint(solidM, C.text)); snap('text-columns', out);
   snapLines(union(tint(h1, C.hl), tint(h2, C.text)), R);
   lay(g, h2, C.fb, C.fi); draw(g, tint(h1, C.hl)); snap('printed', out);
-  crispTexture(g, 8093); snap('final', out); return out;
+  paperTexture(g, 'uncoated', 8093, { ink: 0.08 }); snap('final', out); return out;
 };

@@ -29,6 +29,18 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 103 (21 Dec 2026): texture back on, but only as light and shade over sharp artwork
+- **Graphic posters keep the paper and ink texture; the type keeps its edges** (Ben, 21 Dec: "can we add the texture back in? But
+  without the type getting messed up"). Draw everything sharp, then finish with `paperTexture(g, stock, seed, { ink })` in
+  `lib.js`: soft ink density inside the solids, then the paper's surface and handling wear, all over the finished sheet, so
+  nothing is re-cut. `ink` about 0.08 on greys, 0.11 on strong colour. This replaces "finish with crispTexture()" in Round 102.
+- **Where it went wrong** (his two close-ups, 080 9 and 10): `printAll` splits a sheet into colour plates and spreads each one;
+  where small or medium type sits on busy shapes or flips colour, the plates overlap and leave rims, blobs and pale fringes round the
+  letters. "It didn't happen often": on simpler sheets the usual print process is still fine, and small type is never affected by it.
+  Never run `printAll` over type that crosses or flips on shapes; use `paperTexture()` there. Zoom in to check either way.
+- **Nested masks are turned, so their edges show** (Ben, on 080 9's checkerboard: each larger mask turned 45 degrees, then 0, then
+  45 again). Lined up with the pattern outside it, a mask disappears. A thin gap of ground along each edge helps too.
+
 ### Round 102 (21 Dec 2026): crisp type on graphic posters; shapes that belong to the story; Japanese only as a light touch
 - **Design it crisp, then add texture that can't touch an edge** (Ben, 21 Dec, on the moodboard-led 080s: "design everything
   super crisp and make sure the type looks really crisp, and then apply a texture, but don't make the texture affect the

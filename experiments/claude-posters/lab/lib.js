@@ -1661,3 +1661,14 @@ function crispTexture(g, seedN = 1, { grain: am = 0.05, drift = 0.01 } = {}) {
   for (let p = 0; p < n.length; p++) { const v = clamp(0.5 + (n[p] - 0.5) * am * 6 + (b[p] - 0.5) * drift * 6) * 255; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
   c.g.putImageData(id, 0, 0); draw(g, c, 'soft-light', 0.55);
 }
+// paperTexture(g, kind, seedN, o): real paper and ink texture over crisp artwork (Ben, 21 Dec 2026: "add the texture back in, but
+// without the type getting messed up"). Works on the finished, sharp sheet as light and shade only: the ink's density varies
+// softly inside the solid colours (o.ink), then the paper's own surface and handling wear (stock()). Nothing is re-cut,
+// spread or worn at an edge, so every letter keeps the exact outline it was drawn with. o.paper: the paper's strength 0..1.
+function paperTexture(g, kind = 'uncoated', seedN = 1, { ink = 0.1, paper: pa = 1 } = {}) {
+  const clean = canvas(); draw(clean.g, g.canvas);
+  if (ink) { seed(seedN * 401 + 7); const a = noise(1.3), b = noise(26), f = noise(0.5), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data;   // fine mottle, soft patches, speckle
+    for (let p = 0; p < a.length; p++) { const v = clamp(0.5 + ((a[p] - 0.5) * 1.3 + (b[p] - 0.5) * 0.5 + (f[p] - 0.5) * 1.2) * ink * 2.4) * 255; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
+    c.g.putImageData(id, 0, 0); draw(g, c, 'soft-light', 0.9); draw(g, c, 'overlay', 0.25); }
+  if (pa) { const t = canvas(); draw(t.g, g.canvas); stock(t.g, kind, seedN); draw(g, t, 'source-over', pa); }
+}

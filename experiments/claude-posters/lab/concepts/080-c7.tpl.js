@@ -3,7 +3,7 @@
 //   is photographs; SAIL sits on the bottom margin; the subline is ranged right in the bottom corner; everything crisp.
 // grid: 32
 // Idea: the harbour is crammed with photographs. They are flat cards, shape only: no pictures (Ben, 21 Dec).
-// Type: PP Pangram Sans, Bold caps and Medium captions. Drawn sharp; crispTexture() only.
+// Type: PP Pangram Sans, Bold caps and Medium captions. Drawn sharp; then paperTexture().
 window.POSTER = async () => {
   const C = __CW__; seed(8071);
   const D = 'PPPangramSans-Bold', T = 'PPPangramSans-Medium'; await fonts([`100px "${D}"`, `100px "${T}"`]);
@@ -24,5 +24,5 @@ window.POSTER = async () => {
   });
   const tx = { font: T, size: 16, weight: 400, lead: 1.1, color: C.type }, s1 = balance(C.sublines[0], { ...tx, minW: 200, maxW: 300, lines: [4, 4], strict: true });
   block(g, ['(Daily Poster)', '(No. 080)', '(Monday 21 December)', '(The Guardian)'], M, H - M, { ...tx, anchor: 'bottom' }); block(g, s1.lines, W - M, H - M, { ...tx, anchor: 'bottom', align: 'right' }); snap('text-small', out);
-  snap('printed', out); crispTexture(g, 8073); snap('final', out); return out;
+  snap('printed', out); paperTexture(g, 'uncoated', 8073, { ink: 0.11 }); snap('final', out); return out;
 };

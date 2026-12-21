@@ -32,5 +32,5 @@ window.POSTER = async () => {
   const f = C.ts; g.font = `${f}px "${T}"`; g.letterSpacing = '-0.6px';
   C.labels.forEach(([t, c, r, v]) => { const x = M + c * GX32, y = M + r * GY32, q = f * 0.62; g.save(); g.translate(x, y); if (v) g.rotate(-Math.PI / 2); g.fillStyle = C.text; g.fillRect(0, -q - f * 0.04, q, q); g.fillText(t, q + f * 0.35, 0); g.restore(); });
   snap('text-labels', out);
-  crispTexture(g, 8082, { grain: 0.02 }); snap('final', out); return out;
+  paperTexture(g, 'uncoated', 8082, { ink: 0.05 }); snap('final', out); return out;
 };

@@ -49,5 +49,5 @@ window.POSTER = async () => {
   const comp = (q) => { draw(q, tint(hS, C.type)); draw(q, tint(hR, C.type2)); if (C.jp) draw(q, tint(jp, C.jp.col)); draw(q, tint(fp, C.pen)); draw(q, tint(fo, C.penLine)); draw(q, sm); };
   comp(g); snap('text-small', out);
   snap('printed', out);
-  crispTexture(g, 8103); snap('final', out); return out;
+  paperTexture(g, 'uncoated', 8103, { ink: 0.11 }); snap('final', out); return out;
 };

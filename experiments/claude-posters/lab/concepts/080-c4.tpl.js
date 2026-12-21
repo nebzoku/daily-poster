@@ -39,6 +39,6 @@ window.POSTER = async () => {
   };
   snapLines(tint(head, C.type), R);
   pr(g); snap('printed', out);
-  crispTexture(g, 8044); snap('final', out);
+  paperTexture(g, 'uncoated', 8044, { ink: 0.11 }); snap('final', out);
   return out;
 };

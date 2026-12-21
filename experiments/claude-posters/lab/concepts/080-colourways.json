@@ -1,0 +1,1624 @@
+{
+ "c1": {
+  "a": {
+   "bg": "#FFF1F1",
+   "rule": "#E1C1BF",
+   "fill": "#F33446",
+   "win": "#FFF1F1",
+   "type": "#FFF1F1",
+   "text": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "crop": [
+    0,
+    2160
+   ],
+   "top": 410,
+   "row": 5,
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "roof": [
+    [
+     0,
+     626
+    ],
+    [
+     72,
+     648
+    ],
+    [
+     72,
+     468
+    ],
+    [
+     173,
+     406
+    ],
+    [
+     252,
+     429
+    ],
+    [
+     255,
+     708
+    ],
+    [
+     554,
+     789
+    ],
+    [
+     549,
+     622
+    ],
+    [
+     622,
+     583
+    ],
+    [
+     706,
+     593
+    ],
+    [
+     723,
+     847
+    ],
+    [
+     914,
+     896
+    ],
+    [
+     899,
+     734
+    ],
+    [
+     986,
+     691
+    ],
+    [
+     1051,
+     708
+    ],
+    [
+     1073,
+     950
+    ],
+    [
+     1207,
+     979
+    ],
+    [
+     1185,
+     828
+    ],
+    [
+     1267,
+     795
+    ],
+    [
+     1320,
+     809
+    ],
+    [
+     1346,
+     1025
+    ],
+    [
+     1423,
+     1037
+    ],
+    [
+     1405,
+     904
+    ],
+    [
+     1483,
+     878
+    ],
+    [
+     1531,
+     893
+    ],
+    [
+     1558,
+     1080
+    ],
+    [
+     1610,
+     1094
+    ],
+    [
+     1590,
+     968
+    ],
+    [
+     1656,
+     943
+    ],
+    [
+     1705,
+     953
+    ],
+    [
+     1735,
+     1128
+    ],
+    [
+     1764,
+     1135
+    ],
+    [
+     1744,
+     1018
+    ],
+    [
+     1800,
+     998
+    ],
+    [
+     1850,
+     1004
+    ],
+    [
+     1878,
+     1169
+    ],
+    [
+     1894,
+     1174
+    ],
+    [
+     1871,
+     1068
+    ],
+    [
+     1937,
+     1045
+    ],
+    [
+     1970,
+     1054
+    ],
+    [
+     1999,
+     1202
+    ],
+    [
+     2074,
+     1224
+    ],
+    [
+     2160,
+     1256
+    ]
+   ],
+   "wins": [
+    [
+     511,
+     994,
+     641,
+     1282
+    ],
+    [
+     972,
+     1094,
+     1073,
+     1332
+    ],
+    [
+     1310,
+     1166,
+     1404,
+     1361
+    ],
+    [
+     1562,
+     1217,
+     1642,
+     1397
+    ],
+    [
+     1771,
+     1260,
+     1829,
+     1426
+    ]
+   ],
+   "door": [
+    789,
+    1498,
+    886,
+    1699
+   ]
+  },
+  "b": {
+   "bg": "#FFFFFF",
+   "rule": "#D7D4D4",
+   "fill": "#3A0E0F",
+   "win": "#FFFFFF",
+   "type": "#FFDBD9",
+   "text": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "crop": [
+    0,
+    2160
+   ],
+   "top": 410,
+   "row": 5,
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "roof": [
+    [
+     0,
+     626
+    ],
+    [
+     72,
+     648
+    ],
+    [
+     72,
+     468
+    ],
+    [
+     173,
+     406
+    ],
+    [
+     252,
+     429
+    ],
+    [
+     255,
+     708
+    ],
+    [
+     554,
+     789
+    ],
+    [
+     549,
+     622
+    ],
+    [
+     622,
+     583
+    ],
+    [
+     706,
+     593
+    ],
+    [
+     723,
+     847
+    ],
+    [
+     914,
+     896
+    ],
+    [
+     899,
+     734
+    ],
+    [
+     986,
+     691
+    ],
+    [
+     1051,
+     708
+    ],
+    [
+     1073,
+     950
+    ],
+    [
+     1207,
+     979
+    ],
+    [
+     1185,
+     828
+    ],
+    [
+     1267,
+     795
+    ],
+    [
+     1320,
+     809
+    ],
+    [
+     1346,
+     1025
+    ],
+    [
+     1423,
+     1037
+    ],
+    [
+     1405,
+     904
+    ],
+    [
+     1483,
+     878
+    ],
+    [
+     1531,
+     893
+    ],
+    [
+     1558,
+     1080
+    ],
+    [
+     1610,
+     1094
+    ],
+    [
+     1590,
+     968
+    ],
+    [
+     1656,
+     943
+    ],
+    [
+     1705,
+     953
+    ],
+    [
+     1735,
+     1128
+    ],
+    [
+     1764,
+     1135
+    ],
+    [
+     1744,
+     1018
+    ],
+    [
+     1800,
+     998
+    ],
+    [
+     1850,
+     1004
+    ],
+    [
+     1878,
+     1169
+    ],
+    [
+     1894,
+     1174
+    ],
+    [
+     1871,
+     1068
+    ],
+    [
+     1937,
+     1045
+    ],
+    [
+     1970,
+     1054
+    ],
+    [
+     1999,
+     1202
+    ],
+    [
+     2074,
+     1224
+    ],
+    [
+     2160,
+     1256
+    ]
+   ],
+   "wins": [
+    [
+     511,
+     994,
+     641,
+     1282
+    ],
+    [
+     972,
+     1094,
+     1073,
+     1332
+    ],
+    [
+     1310,
+     1166,
+     1404,
+     1361
+    ],
+    [
+     1562,
+     1217,
+     1642,
+     1397
+    ],
+    [
+     1771,
+     1260,
+     1829,
+     1426
+    ]
+   ],
+   "door": [
+    789,
+    1498,
+    886,
+    1699
+   ]
+  },
+  "c": {
+   "bg": "#FFFFFF",
+   "rule": "#D7D4D4",
+   "fill": "#FFDBD9",
+   "win": "#3A0E0F",
+   "type": "#F33446",
+   "text": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "crop": [
+    0,
+    2160
+   ],
+   "top": 410,
+   "row": 5,
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "roof": [
+    [
+     0,
+     626
+    ],
+    [
+     72,
+     648
+    ],
+    [
+     72,
+     468
+    ],
+    [
+     173,
+     406
+    ],
+    [
+     252,
+     429
+    ],
+    [
+     255,
+     708
+    ],
+    [
+     554,
+     789
+    ],
+    [
+     549,
+     622
+    ],
+    [
+     622,
+     583
+    ],
+    [
+     706,
+     593
+    ],
+    [
+     723,
+     847
+    ],
+    [
+     914,
+     896
+    ],
+    [
+     899,
+     734
+    ],
+    [
+     986,
+     691
+    ],
+    [
+     1051,
+     708
+    ],
+    [
+     1073,
+     950
+    ],
+    [
+     1207,
+     979
+    ],
+    [
+     1185,
+     828
+    ],
+    [
+     1267,
+     795
+    ],
+    [
+     1320,
+     809
+    ],
+    [
+     1346,
+     1025
+    ],
+    [
+     1423,
+     1037
+    ],
+    [
+     1405,
+     904
+    ],
+    [
+     1483,
+     878
+    ],
+    [
+     1531,
+     893
+    ],
+    [
+     1558,
+     1080
+    ],
+    [
+     1610,
+     1094
+    ],
+    [
+     1590,
+     968
+    ],
+    [
+     1656,
+     943
+    ],
+    [
+     1705,
+     953
+    ],
+    [
+     1735,
+     1128
+    ],
+    [
+     1764,
+     1135
+    ],
+    [
+     1744,
+     1018
+    ],
+    [
+     1800,
+     998
+    ],
+    [
+     1850,
+     1004
+    ],
+    [
+     1878,
+     1169
+    ],
+    [
+     1894,
+     1174
+    ],
+    [
+     1871,
+     1068
+    ],
+    [
+     1937,
+     1045
+    ],
+    [
+     1970,
+     1054
+    ],
+    [
+     1999,
+     1202
+    ],
+    [
+     2074,
+     1224
+    ],
+    [
+     2160,
+     1256
+    ]
+   ],
+   "wins": [
+    [
+     511,
+     994,
+     641,
+     1282
+    ],
+    [
+     972,
+     1094,
+     1073,
+     1332
+    ],
+    [
+     1310,
+     1166,
+     1404,
+     1361
+    ],
+    [
+     1562,
+     1217,
+     1642,
+     1397
+    ],
+    [
+     1771,
+     1260,
+     1829,
+     1426
+    ]
+   ],
+   "door": [
+    789,
+    1498,
+    886,
+    1699
+   ]
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "rule": "#C9C7C1",
+   "fill": "#BDBBB5",
+   "win": "#1C1C18",
+   "type": "#1C1C18",
+   "text": "#1C1C18",
+   "hl": "#B5E643",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "crop": [
+    0,
+    2160
+   ],
+   "top": 410,
+   "row": 5,
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "roof": [
+    [
+     0,
+     626
+    ],
+    [
+     72,
+     648
+    ],
+    [
+     72,
+     468
+    ],
+    [
+     173,
+     406
+    ],
+    [
+     252,
+     429
+    ],
+    [
+     255,
+     708
+    ],
+    [
+     554,
+     789
+    ],
+    [
+     549,
+     622
+    ],
+    [
+     622,
+     583
+    ],
+    [
+     706,
+     593
+    ],
+    [
+     723,
+     847
+    ],
+    [
+     914,
+     896
+    ],
+    [
+     899,
+     734
+    ],
+    [
+     986,
+     691
+    ],
+    [
+     1051,
+     708
+    ],
+    [
+     1073,
+     950
+    ],
+    [
+     1207,
+     979
+    ],
+    [
+     1185,
+     828
+    ],
+    [
+     1267,
+     795
+    ],
+    [
+     1320,
+     809
+    ],
+    [
+     1346,
+     1025
+    ],
+    [
+     1423,
+     1037
+    ],
+    [
+     1405,
+     904
+    ],
+    [
+     1483,
+     878
+    ],
+    [
+     1531,
+     893
+    ],
+    [
+     1558,
+     1080
+    ],
+    [
+     1610,
+     1094
+    ],
+    [
+     1590,
+     968
+    ],
+    [
+     1656,
+     943
+    ],
+    [
+     1705,
+     953
+    ],
+    [
+     1735,
+     1128
+    ],
+    [
+     1764,
+     1135
+    ],
+    [
+     1744,
+     1018
+    ],
+    [
+     1800,
+     998
+    ],
+    [
+     1850,
+     1004
+    ],
+    [
+     1878,
+     1169
+    ],
+    [
+     1894,
+     1174
+    ],
+    [
+     1871,
+     1068
+    ],
+    [
+     1937,
+     1045
+    ],
+    [
+     1970,
+     1054
+    ],
+    [
+     1999,
+     1202
+    ],
+    [
+     2074,
+     1224
+    ],
+    [
+     2160,
+     1256
+    ]
+   ],
+   "wins": [
+    [
+     511,
+     994,
+     641,
+     1282
+    ],
+    [
+     972,
+     1094,
+     1073,
+     1332
+    ],
+    [
+     1310,
+     1166,
+     1404,
+     1361
+    ],
+    [
+     1562,
+     1217,
+     1642,
+     1397
+    ],
+    [
+     1771,
+     1260,
+     1829,
+     1426
+    ]
+   ],
+   "door": [
+    789,
+    1498,
+    886,
+    1699
+   ],
+   "mono": true
+  }
+ },
+ "c2": {
+  "a": {
+   "bg": "#FFFFFF",
+   "type": "#F33446",
+   "ink": "#3A0E0F",
+   "text": "#3A0E0F",
+   "hl": "#B5E643",
+   "card": "#F33446",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "size": 176,
+   "pitch": 0.92,
+   "vw": 760,
+   "ovw": 366,
+   "ovh": 165,
+   "crop": [
+    0.12,
+    0.15,
+    0.76,
+    0.57
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "coach": [
+    [
+     1306,
+     767
+    ],
+    [
+     1345,
+     763
+    ],
+    [
+     1376,
+     767
+    ],
+    [
+     1380,
+     801
+    ],
+    [
+     1390,
+     802
+    ],
+    [
+     1402,
+     807
+    ],
+    [
+     1400,
+     826
+    ],
+    [
+     1394,
+     850
+    ],
+    [
+     1365,
+     850
+    ],
+    [
+     1337,
+     836
+    ],
+    [
+     1332,
+     844
+    ],
+    [
+     1317,
+     844
+    ],
+    [
+     1312,
+     834
+    ],
+    [
+     1300,
+     836
+    ],
+    [
+     1294,
+     821
+    ],
+    [
+     1296,
+     801
+    ],
+    [
+     1307,
+     799
+    ]
+   ]
+  },
+  "b": {
+   "bg": "#FFF1F1",
+   "type": "#3A0E0F",
+   "ink": "#F33446",
+   "text": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "size": 176,
+   "pitch": 0.92,
+   "vw": 760,
+   "ovw": 366,
+   "ovh": 165,
+   "crop": [
+    0.12,
+    0.15,
+    0.76,
+    0.57
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "coach": [
+    [
+     1306,
+     767
+    ],
+    [
+     1345,
+     763
+    ],
+    [
+     1376,
+     767
+    ],
+    [
+     1380,
+     801
+    ],
+    [
+     1390,
+     802
+    ],
+    [
+     1402,
+     807
+    ],
+    [
+     1400,
+     826
+    ],
+    [
+     1394,
+     850
+    ],
+    [
+     1365,
+     850
+    ],
+    [
+     1337,
+     836
+    ],
+    [
+     1332,
+     844
+    ],
+    [
+     1317,
+     844
+    ],
+    [
+     1312,
+     834
+    ],
+    [
+     1300,
+     836
+    ],
+    [
+     1294,
+     821
+    ],
+    [
+     1296,
+     801
+    ],
+    [
+     1307,
+     799
+    ]
+   ]
+  },
+  "c": {
+   "bg": "#7D6D6C",
+   "type": "#FFF1F1",
+   "ink": "#3A0E0F",
+   "text": "#FFF1F1",
+   "hl": "#B5E643",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "size": 176,
+   "pitch": 0.92,
+   "vw": 760,
+   "ovw": 366,
+   "ovh": 165,
+   "crop": [
+    0.12,
+    0.15,
+    0.76,
+    0.57
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "coach": [
+    [
+     1306,
+     767
+    ],
+    [
+     1345,
+     763
+    ],
+    [
+     1376,
+     767
+    ],
+    [
+     1380,
+     801
+    ],
+    [
+     1390,
+     802
+    ],
+    [
+     1402,
+     807
+    ],
+    [
+     1400,
+     826
+    ],
+    [
+     1394,
+     850
+    ],
+    [
+     1365,
+     850
+    ],
+    [
+     1337,
+     836
+    ],
+    [
+     1332,
+     844
+    ],
+    [
+     1317,
+     844
+    ],
+    [
+     1312,
+     834
+    ],
+    [
+     1300,
+     836
+    ],
+    [
+     1294,
+     821
+    ],
+    [
+     1296,
+     801
+    ],
+    [
+     1307,
+     799
+    ]
+   ]
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "type": "#1C1C18",
+   "ink": "#262622",
+   "text": "#262622",
+   "hl": "#B5E643",
+   "card": "#62625E",
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "size": 176,
+   "pitch": 0.92,
+   "vw": 760,
+   "ovw": 366,
+   "ovh": 165,
+   "crop": [
+    0.12,
+    0.15,
+    0.76,
+    0.57
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "coach": [
+    [
+     1306,
+     767
+    ],
+    [
+     1345,
+     763
+    ],
+    [
+     1376,
+     767
+    ],
+    [
+     1380,
+     801
+    ],
+    [
+     1390,
+     802
+    ],
+    [
+     1402,
+     807
+    ],
+    [
+     1400,
+     826
+    ],
+    [
+     1394,
+     850
+    ],
+    [
+     1365,
+     850
+    ],
+    [
+     1337,
+     836
+    ],
+    [
+     1332,
+     844
+    ],
+    [
+     1317,
+     844
+    ],
+    [
+     1312,
+     834
+    ],
+    [
+     1300,
+     836
+    ],
+    [
+     1294,
+     821
+    ],
+    [
+     1296,
+     801
+    ],
+    [
+     1307,
+     799
+    ]
+   ],
+   "mono": true
+  },
+  "e": {
+   "bg": "#F33446",
+   "type": "#000000",
+   "ink": "#000000",
+   "text": "#000000",
+   "hl": "#B5E643",
+   "finish": "inked-deboss",
+   "stock": "board",
+   "size": 176,
+   "pitch": 0.92,
+   "vw": 760,
+   "ovw": 366,
+   "ovh": 165,
+   "crop": [
+    0.12,
+    0.15,
+    0.76,
+    0.57
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "coach": [
+    [
+     1306,
+     767
+    ],
+    [
+     1345,
+     763
+    ],
+    [
+     1376,
+     767
+    ],
+    [
+     1380,
+     801
+    ],
+    [
+     1390,
+     802
+    ],
+    [
+     1402,
+     807
+    ],
+    [
+     1400,
+     826
+    ],
+    [
+     1394,
+     850
+    ],
+    [
+     1365,
+     850
+    ],
+    [
+     1337,
+     836
+    ],
+    [
+     1332,
+     844
+    ],
+    [
+     1317,
+     844
+    ],
+    [
+     1312,
+     834
+    ],
+    [
+     1300,
+     836
+    ],
+    [
+     1294,
+     821
+    ],
+    [
+     1296,
+     801
+    ],
+    [
+     1307,
+     799
+    ]
+   ]
+  }
+ },
+ "c3": {
+  "a": {
+   "bg": "#FFF1F1",
+   "field": "#F33446",
+   "ink": "#3A0E0F",
+   "type": "#FFF1F1",
+   "typeP": "#F33446",
+   "textF": "#3A0E0F",
+   "textP": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "riso",
+   "stock": "rough",
+   "split": 11,
+   "side": "R",
+   "crop": [
+    86,
+    1318,
+    1454
+   ],
+   "thr": 0.4,
+   "rig": 0.05,
+   "smallRow": 11,
+   "cols": [
+    0,
+    16,
+    24.5
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "flag": [
+    [
+     304,
+     442
+    ],
+    [
+     354,
+     412
+    ],
+    [
+     353,
+     468
+    ],
+    [
+     328,
+     461
+    ]
+   ]
+  },
+  "b": {
+   "bg": "#FFF1F1",
+   "field": "#FFDBD9",
+   "ink": "#3A0E0F",
+   "type": "#F33446",
+   "typeP": "#F33446",
+   "textF": "#3A0E0F",
+   "textP": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "riso",
+   "stock": "rough",
+   "split": 11,
+   "side": "R",
+   "crop": [
+    86,
+    1318,
+    1454
+   ],
+   "thr": 0.4,
+   "rig": 0.05,
+   "smallRow": 11,
+   "cols": [
+    0,
+    16,
+    24.5
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "flag": [
+    [
+     304,
+     442
+    ],
+    [
+     354,
+     412
+    ],
+    [
+     353,
+     468
+    ],
+    [
+     328,
+     461
+    ]
+   ]
+  },
+  "c": {
+   "bg": "#D7D4D4",
+   "field": "#7D6D6C",
+   "ink": "#3A0E0F",
+   "type": "#FFDBD9",
+   "typeP": "#F33446",
+   "textF": "#FFF1F1",
+   "textP": "#3A0E0F",
+   "hl": "#B5E643",
+   "finish": "riso",
+   "stock": "rough",
+   "split": 11,
+   "side": "R",
+   "crop": [
+    86,
+    1318,
+    1454
+   ],
+   "thr": 0.4,
+   "rig": 0.05,
+   "smallRow": 11,
+   "cols": [
+    0,
+    16,
+    24.5
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "flag": [
+    [
+     304,
+     442
+    ],
+    [
+     354,
+     412
+    ],
+    [
+     353,
+     468
+    ],
+    [
+     328,
+     461
+    ]
+   ]
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "field": "#C3C1BB",
+   "ink": "#1C1C18",
+   "type": "#1C1C18",
+   "typeP": "#1C1C18",
+   "textF": "#1C1C18",
+   "textP": "#1C1C18",
+   "hl": "#B5E643",
+   "finish": "riso",
+   "stock": "rough",
+   "split": 11,
+   "side": "R",
+   "crop": [
+    86,
+    1318,
+    1454
+   ],
+   "thr": 0.4,
+   "rig": 0.05,
+   "smallRow": 11,
+   "cols": [
+    0,
+    16,
+    24.5
+   ],
+   "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+   ],
+   "flag": [
+    [
+     304,
+     442
+    ],
+    [
+     354,
+     412
+    ],
+    [
+     353,
+     468
+    ],
+    [
+     328,
+     461
+    ]
+   ],
+   "mono": true
+  }
+ }
+}

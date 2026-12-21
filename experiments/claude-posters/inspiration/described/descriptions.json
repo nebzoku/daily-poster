@@ -6,7 +6,8 @@
   "permalink": null,
   "source": "ben",
   "description": "A tall black-and-white technical sheet: fine rules, tables of numbers and boxed divisions packed edge to edge, with a strip of irregular black-and-white squares down the left side. Over the whole precise grid, one loose hand-drawn contour line in a single bright colour wanders and sometimes breaks into dots, and a small cluster of large solid circles in a second colour sits near the middle as the only big flat shapes. Small serif headings run along the top and bottom edges.",
-  "type": "serif (small headings) with mono figures in the tables"
+  "type": "serif (small headings) with mono figures in the tables",
+  "used": "080-c1"
  },
  {
   "id": "ben-02",
@@ -24,7 +25,8 @@
   "permalink": null,
   "source": "ben",
   "description": "A single word set very large in a muted colour, its letters scattered one by one round an open ring: stepping down both sides and curving across the bottom, each letter at its own angle and loosely spaced, the ring never closed. Small compact blocks of black text gather at the top, a small centred heading sits in the hollow of the ring, and a few fine monospaced lines sit below it near the foot. Lots of empty space inside the ring.",
-  "type": "mono with serifs (typewriter), large, for the scattered word and the text blocks"
+  "type": "mono with serifs (typewriter), large, for the scattered word and the text blocks",
+  "used": "080-c2"
  },
  {
   "id": "ben-04",
@@ -33,7 +35,8 @@
   "permalink": null,
   "source": "ben",
   "description": "The sheet split vertically: about two thirds a strong flat colour, carrying huge italic serif words in a second colour, set diagonally and cropped by the panel's edges, thick and thin strokes in strong contrast. The remaining third is a pale strip holding four small, orderly groups of information, each a little italic heading with tiny text turned sideways. A hard straight edge where the two panels meet puts the huge cropped type right against the tiny ordered blocks.",
-  "type": "italic serif with high contrast, very large; tiny mono for the information groups"
+  "type": "italic serif with high contrast, very large; tiny mono for the information groups",
+  "used": "080-c3"
  },
  {
   "id": "ben-05",

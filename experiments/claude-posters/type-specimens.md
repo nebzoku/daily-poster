@@ -176,3 +176,24 @@ Collins, New York; font in use: Masani Pizza, Neue York Normal for text beside a
 - Pairs well with: Frama, Lettra Mono, Editorial Old, Fragment.
 - Used 079 c2 (Bright moon / rising): Condensed Black, sentence case, a two-line centred block on the bottom margin at
   about 320 px; Normal Regular for the small type, as the page suggests.
+
+## Editorial Old (Pangram Pangram), 21 Dec 2026
+Page: https://pangrampangram.com/products/editorial-old (designers Mat Desjardins, Fred Wiltshire, Francesca Bolognini;
+fonts in use: no caff, Not so Early, Delve, Löyly, Atelier Orea, NU3; the in-use pages not fetched)
+- An organic old-style serif, Thin to Heavy with italics (16 styles; the library has Ultralight, Thin, Regular, Bold,
+  Heavy). The specimen lists mark Heavy, Medium Italic, Thin and Regular. Built for long copy, with enough character
+  for titles; no separate Text cut. Discretionary ligatures in caps and lowercase.
+- Samples sentence case. No tracking or leading guidance on the page.
+- Pairs well with: Editorial New, Editorial Sans, Neue Montreal, Fragment.
+- Used 080 c1 (Once upon / a townscape): Regular, sentence case, 216 px, two interlocked lines. Its long flat serifs meet
+  before the stems do: minGap 15 keeps every pair apart under letterpress without opening the word.
+
+## Migra (Pangram Pangram), 21 Dec 2026
+Page: https://pangrampangram.com/products/migra (designer Valerio Monopoli; fonts in use: Breathe in, Studio 9 7/6, Myum !,
+Teixinha, National Museum in Gdańsk, Gaspard Premier; the in-use pages not fetched)
+- A sharp, expressive display serif ("grace in flight, claws on landing"); the panels mark Black, Semibold, Light and
+  Regular. The library has Extralight, Light, Regular, Extrabold and italics, plus Black Italic. No Text cut.
+- Samples sentence case.
+- Pairs well with: Neue Montreal, Editorial New, Pangram Sans Rounded, Pangram Sans.
+- Used 080 c3 (Harbours / full of sail): Extrabold Italic, sentence case, 232 px, two lines interlocked; the f's long
+  tail reaches the left margin. Neue Montreal Text Bold for the small type (heavy textured stock, Round 100).

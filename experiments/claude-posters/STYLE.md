@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 101 (21 Dec 2026): work from the moodboard's pictures, not from written descriptions
+- **The described concepts fell flat** (Ben, 21 Dec, on 080 1 to 3: "these all don't work very well, I'm not sure the
+  describing thing is working as well as we had hoped ... can we try and directly be influenced by the moodboard more?").
+  The descriptions are text paraphrases of @grapharchive posts, and the Pinterest notes are text too: the pictures
+  were never seen while designing, so the results came out polite. On trial the same day: concepts 4 to 6 from the Pinterest
+  notes, 7 to 10 from four screenshots Ben sent into the session. His verdict on them isn't in yet.
+- **What his four screenshots have in common:** dense, filled sheets; two or three flat colours at full strength; type as
+  the picture, colliding with shapes and flipping where it crosses them; coarse bitmap or grain; small type scattered or
+  turned, not tucked in corners. (Never commit the screenshots: other designers' work.)
+- Whether described days stay in the rotation is Ben's call; nothing in the rotation has changed.
+
 ### Round 100 (20 Dec 2026): bold small type on heavy textured stock
 - **Small type in a sans goes Bold when the sheet is a heavy, textured stock** (Ben, 20 Dec, on 079 3C, Schibsted
   Grotesk at 16 px on board: "go for bold, and perhaps always apply it to geometric sans serif typefaces only when on

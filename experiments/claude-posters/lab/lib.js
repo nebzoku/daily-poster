@@ -1641,3 +1641,14 @@ function photoPrint(src, fx, C) {
   }
   const c = canvas(); c.g.setTransform(1, 0, 0, 1, 0, 0); c.g.putImageData(new ImageData(o, w, h), 0, 0); return c;
 }
+
+// ---------- moodboard-led posters (Ben, 21 Dec 2026): coarse print grain ----------
+// stipple(src, cell, gamma, lo, hi, seedN): a photo turned into coarse black grain, as in the grainy photocopied and riso
+// pictures on Ben's board: each cell (design px) is ink or paper by its darkness against a random threshold. lo / hi:
+// the levels percentiles. Returns a mask; transparent source stays empty.
+function stipple(src, cell = 1.6, gamma = 1, lo = 0.1, hi = 0.8, seedN = 1) {
+  const L = levels(src, lo, hi), w = Math.ceil(src.width / K / cell), h = Math.ceil(src.height / K / cell), s = document.createElement('canvas'); s.width = w; s.height = h;
+  const sg = s.getContext('2d'); sg.imageSmoothingQuality = 'high'; sg.drawImage(L, 0, 0, w, h); const id = sg.getImageData(0, 0, w, h), d = id.data; seed(seedN * 733 + 5);
+  for (let i = 0; i < d.length; i += 4) { const k = Math.pow(1 - (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255, gamma), a = d[i + 3] > 128 && k > 0.12 + 0.7 * rand(); d[i] = d[i + 1] = d[i + 2] = 255; d[i + 3] = a ? 255 : 0; }
+  sg.putImageData(id, 0, 0); const c = canvas(src.width / K, src.height / K); c.g.imageSmoothingEnabled = false; c.g.drawImage(s, 0, 0, w * cell, h * cell); return c;
+}

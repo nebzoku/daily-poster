@@ -306,7 +306,12 @@
         "creator": "Yevhenii_D",
         "creatorUrl": "https://sketchfab.com/YevheniiDubiaha"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-21/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "anchor",
@@ -324,6 +329,11 @@
       "texture": {
         "title": "Rusty Metal 04",
         "url": "https://polyhaven.com/a/rusty_metal_04"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-21/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -339,7 +349,12 @@
         "creator": "Memorie",
         "creatorUrl": "https://sketchfab.com/Memorie"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-21/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

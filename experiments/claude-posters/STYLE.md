@@ -29,6 +29,26 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 102 (21 Dec 2026): crisp type on graphic posters; shapes that belong to the story; Japanese only as a light touch
+- **Design it crisp, then add texture that can't touch an edge** (Ben, 21 Dec, on the moodboard-led 080s: "design everything
+  super crisp and make sure the type looks really crisp, and then apply a texture, but don't make the texture affect the
+  line drawings ... on typography, all the edges need to look really crisp and really sharp ... those are telltale signs that AI
+  have designed it, not a human"). On graphic, type-led posters: no `printAll`, no `printHead`, no `stock()`; draw clean and finish with
+  `crispTexture()` (lib.js: fine even grain, luminance only). Flat colour stays flat: no streaks or patches. Roughened edges
+  are still fine on illustration. Zoom into every piece of type at 1:1, small type included, before sending.
+- **Turn the reference's shape into one that belongs to the story** (080 9: the reference's circles became flat portrait
+  rectangles on the grid, checkerboarded, because the story is photographs; 080 7: the word strips became squarer cards with
+  the word along the bottom edge). Shape only: flat and evocative, no pictures inside and no literal Polaroids unless he asks.
+  It also stops the poster reading as a copy, and so does changing the reference's colours.
+- **More of the highlight is fine when it earns it** (080 9: lime across the type).
+- **Japanese (or other) characters are an occasional option, never a habit** (Ben, same day: "just where it makes sense and adds
+  to layout, they should be subtle and only show up as decoration. Not all the time. Could even be an option for me to choose").
+  Small, in a gap the layout leaves, offered as an extra colourway beside the plain one. The words must be correct and mean
+  something in the poster (080 10B: the Japanese "once upon a time, in a certain town"); tell Ben the translation.
+- The headline's last line sits on the bottom margin (080 7 was too high); a subline in the bottom right corner is ranged right.
+- **Better results than the described concepts** (Ben: "definitely creating way more interesting outcomes than when you're following the
+  descriptions"). Kept in the mix: 4, 7, 8, 9, 10. Dropped: 5 and 6 (and 1 to 3).
+
 ### Round 101 (21 Dec 2026): work from the moodboard's pictures, not from written descriptions
 - **The described concepts fell flat** (Ben, 21 Dec, on 080 1 to 3: "these all don't work very well, I'm not sure the
   describing thing is working as well as we had hoped ... can we try and directly be influenced by the moodboard more?").

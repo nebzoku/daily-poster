@@ -1652,3 +1652,12 @@ function stipple(src, cell = 1.6, gamma = 1, lo = 0.1, hi = 0.8, seedN = 1) {
   for (let i = 0; i < d.length; i += 4) { const k = Math.pow(1 - (0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]) / 255, gamma), a = d[i + 3] > 128 && k > 0.12 + 0.7 * rand(); d[i] = d[i + 1] = d[i + 2] = 255; d[i + 3] = a ? 255 : 0; }
   sg.putImageData(id, 0, 0); const c = canvas(src.width / K, src.height / K); c.g.imageSmoothingEnabled = false; c.g.drawImage(s, 0, 0, w * cell, h * cell); return c;
 }
+// crispTexture(g, seedN, o): the finish for graphic, type-led posters (Ben, 21 Dec 2026, STYLE Round 102: "design everything
+// super crisp ... then apply a texture, but don't make the texture affect the line drawings"). Everything is drawn as clean
+// vector-sharp shapes with no printAll / printHead / stock(); this lays a fine, even paper grain and a very soft tonal drift
+// over the whole sheet as luminance only. No relief, no edge wear, no displacement, so every edge stays exactly as drawn.
+function crispTexture(g, seedN = 1, { grain: am = 0.05, drift = 0.01 } = {}) {
+  seed(seedN * 613 + 9); const n = noise(0.7), b = noise(320), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data;
+  for (let p = 0; p < n.length; p++) { const v = clamp(0.5 + (n[p] - 0.5) * am * 6 + (b[p] - 0.5) * drift * 6) * 255; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
+  c.g.putImageData(id, 0, 0); draw(g, c, 'soft-light', 0.55);
+}

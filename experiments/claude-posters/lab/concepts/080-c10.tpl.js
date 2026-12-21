@@ -41,8 +41,13 @@ window.POSTER = async () => {
   const tx = { font: T, size: 16, weight: 400, lead: 1.1, color: C.text }, sm = canvas();
   const furn = ['(Daily Poster)', '(No. 080)', '(Monday 21 December)', '(The Guardian)'], s1 = balance(C.sublines[0], { ...tx, minW: 200, maxW: 420, lines: [4, 4], strict: true });
   const at = (c, r) => [M + c * GX32, M + r * GY32]; block(sm.g, furn, ...at(...C.f), tx); block(sm.g, s1.lines, ...at(...C.s), tx);
-  const comp = (q) => { draw(q, tint(hS, C.type)); draw(q, tint(hR, C.type2)); draw(q, tint(fp, C.pen)); draw(q, tint(fo, C.penLine)); draw(q, sm); };
+  // Japanese, set vertically (Ben, 21 Dec): the opening of a Japanese fairy tale, "once upon a time, in a certain town"
+  const jp = canvas();
+  if (C.jp) { const F = new FontFace('Noto JP Black', 'url(node_modules/@fontsource/noto-sans-jp/files/noto-sans-jp-japanese-900-normal.woff2)'); document.fonts.add(await F.load());
+    jp.g.font = `${C.jp.size}px "Noto JP Black"`; jp.g.fillStyle = '#fff'; jp.g.textAlign = 'center'; jp.g.textBaseline = 'middle';
+    C.jp.lines.forEach((ln, i) => [...ln].forEach((ch, j) => { const x = M + C.jp.c * GX32 - C.jp.size / 2 - i * C.jp.size * 1.4, y = M + C.jp.r * GY32 + (j + 0.5) * C.jp.size * 1.08; if (ch === '、') jp.g.fillText(ch, x + C.jp.size * 0.6, y - C.jp.size * 0.6); else jp.g.fillText(ch, x, y); })); }
+  const comp = (q) => { draw(q, tint(hS, C.type)); draw(q, tint(hR, C.type2)); if (C.jp) draw(q, tint(jp, C.jp.col)); draw(q, tint(fp, C.pen)); draw(q, tint(fo, C.penLine)); draw(q, sm); };
   comp(g); snap('text-small', out);
-  printAll(g, C, { style: 'riso', seed: 8102, wear: 0.1, spread: 0.2 }); snap('printed', out);
-  stock(g, C.stock, 8103); snap('final', out); return out;
+  snap('printed', out);
+  crispTexture(g, 8103); snap('final', out); return out;
 };

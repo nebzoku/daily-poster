@@ -1,29 +1,28 @@
-// No. 080 · Concept 7 · "HARBOURS / FULL OF / SAIL" · from a screenshot Ben sent (21 Dec): a heap of outlined word labels
-//   jammed over giant capitals, one flat colour and white. grid: 32
-// Taken: the outlined labels, tilted and overlapping, in the ground's own colour so they hide what is under them, and the
-//   giant caps behind at top, middle and foot. Changed: the words, the face, the colour, and the reason: the labels are
-//   the boats, crammed into the harbour until the headline is hemmed in. Every word comes from the brief.
-// Type: PP Pangram Sans, Regular labels and Bold caps. Finish and paper: screen on uncoated.
+// No. 080 · Concept 7 · "HARBOURS / FULL OF / SAIL" · from a screenshot Ben sent (21 Dec): a heap of labels jammed over giant
+//   capitals. Ben's notes, 21 Dec: the labels become Polaroids, squarer, with the word along the bottom, because the story
+//   is photographs; SAIL sits on the bottom margin; the subline is ranged right in the bottom corner; everything crisp.
+// grid: 32
+// Idea: the harbour is crammed with photographs. They are flat cards, shape only: no pictures (Ben, 21 Dec).
+// Type: PP Pangram Sans, Bold caps and Medium captions. Drawn sharp; crispTexture() only.
 window.POSTER = async () => {
   const C = __CW__; seed(8071);
-  const D = 'PPPangramSans-Bold', T = 'PPPangramSans-Medium';
-  await fonts([`100px "${D}"`, `100px "${T}"`]);
+  const D = 'PPPangramSans-Bold', T = 'PPPangramSans-Medium'; await fonts([`100px "${D}"`, `100px "${T}"`]);
   const out = canvas(), g = out.g; g.fillStyle = C.bg; g.fillRect(0, 0, W, H); snap('bg', out);
-  const S = C.size, opt = { font: D, size: S, weight: 400, gap: 44, minGap: 30, word: 0.3 };
-  const L = ['HARBOURS', 'FULL OF', 'SAIL'].map((t) => setOptical(t, opt)), head = canvas(), cap = L[1].box.h;
-  const R = [place(head, L[0], { cx: W / 2, top: M + 24 }), place(head, L[1], { cx: W / 2, top: C.midY }), place(head, L[2], { cx: W / 2, bottom: H - M - 24 })];
-  L.forEach((t) => console.log(t.text, Math.round(t.box.w), cap));
-  draw(g, tint(head, C.type)); snapLines(tint(head, C.type), R);
-  // labels: [word, x, y, degrees, filled?] centres on the 32 grid's half cells, drawn in order (later ones on top)
-  C.labels.forEach(([w, cx, cy, a, f], i) => {
-    g.save(); g.translate(M + cx * GX32, M + cy * GY32); g.rotate(a * Math.PI / 180); g.font = `${C.lab}px "${T}"`; g.letterSpacing = '-1px';
-    const m = g.measureText(w), tw = m.width, bw = tw + 44, bh = C.lab * 1.28;
-    g.fillStyle = f ? C.hl : C.bg; g.fillRect(-bw / 2, -bh / 2, bw, bh); g.strokeStyle = C.line; g.lineWidth = 3.5; g.strokeRect(-bw / 2, -bh / 2, bw, bh);
-    g.fillStyle = f ? C.dark : C.type; g.fillText(w, -tw / 2, C.lab * 0.34); g.restore(); if (i % 6 === 5) snap(`place-labels-${i}`, out);
+  const HS = sameOptical8(['HARBOURS'], { font: D, weight: 400, size: 208, gap: 44, minGap: 24, word: 0.3 }, W - 2 * M), o = { font: D, weight: 400, size: HS.size, gap: HS.gap, minGap: 24, word: 0.3 };
+  const L = [HS.lines[0], setOptical('FULL OF', o), setOptical('SAIL', o)], head = canvas();
+  const R = [place(head, L[0], { cx: W / 2, top: M }), place(head, L[1], { cx: W / 2, top: C.midY }), place(head, L[2], { cx: W / 2, bottom: H - M })];
+  draw(g, tint(head, C.type)); snapLines(tint(head, C.type), R); console.log('size', HS.size, R.map((r) => [r.y, r.y + r.h].map(Math.round)).join(' | '));
+  // the cards: flat, a little taller than wide, the word along the bottom edge (Ben: evocative of a Polaroid by shape alone,
+  // no pictures); filled with the ground so each hides what is under it. C.win: a plain flat square inside, or none
+  const cw = C.cw, ch = Math.round(cw * 1.14), pad = Math.round(cw * 0.075);
+  C.cards.forEach(([w, c, r, a, f], i) => {
+    g.save(); g.translate(M + c * GX32, M + r * GY32); g.rotate(a * Math.PI / 180); const x = -cw / 2, y = -ch / 2;
+    g.fillStyle = f ? C.hl : C.card; g.fillRect(x, y, cw, ch); if (C.win) { g.fillStyle = f ? C.hlText : C.win; g.fillRect(x + pad, y + pad, cw - 2 * pad, cw - 2 * pad); }
+    g.strokeStyle = C.edge; g.lineWidth = C.lw; g.strokeRect(x, y, cw, ch);
+    g.fillStyle = f ? C.hlText : C.cap; g.font = `${C.cs}px "${T}"`; g.letterSpacing = `${-0.02 * C.cs}px`; g.fillText(w, x + pad, y + ch - pad - (C.win ? 2 : 4)); g.restore();
+    if (i % 5 === 4) snap(`place-cards-${i}`, out);
   });
-  // small type in the clear water either side of SAIL
   const tx = { font: T, size: 16, weight: 400, lead: 1.1, color: C.type }, s1 = balance(C.sublines[0], { ...tx, minW: 200, maxW: 300, lines: [4, 4], strict: true });
-  block(g, ['(Daily Poster)', '(No. 080)', '(Monday 21 December)', '(The Guardian)'], M, H - M, { ...tx, anchor: 'bottom' }); block(g, s1.lines, M + 24 * GX32, H - M, { ...tx, anchor: 'bottom' }); snap('text-small', out);
-  snap('printed', out);   // flat colour as drawn: the print step would eat the hairline boxes
-  stock(g, C.stock, 8073); snap('final', out); return out;
+  block(g, ['(Daily Poster)', '(No. 080)', '(Monday 21 December)', '(The Guardian)'], M, H - M, { ...tx, anchor: 'bottom' }); block(g, s1.lines, W - M, H - M, { ...tx, anchor: 'bottom', align: 'right' }); snap('text-small', out);
+  snap('printed', out); crispTexture(g, 8073); snap('final', out); return out;
 };

@@ -31,8 +31,7 @@ window.POSTER = async () => {
   const tx = { font: T, size: 16, weight: 400, lead: 1.1, color: C.text }, sm = canvas();
   const furn = ['(Daily Poster)', '(No. 080)', '(Monday 21 December)', '(The Guardian)'], s1 = balance(C.sublines[0], { ...tx, minW: 200, maxW: 420, lines: [4, 4], strict: true });
   const pr = (q) => {
-    printAll(q, C, { bg: C.p2, style: 'machine-riso', wear: 0.2, spread: 0.3, seed: 8042 });
-    printHead(q, head, C.type, C.finish, { bg: C.p2, seed: 8043, wear: 0.25, spread: 0.2 });
+    draw(q, tint(head, C.type));
     draw(q, tint(rope, C.rope));
     // small type sits on two tight flat bars at the centre seam, like the pin's info in the gutter
     const bar = (lines, x, y) => { const m = canvas(), r = block(m.g, lines, x, y, tx); q.fillStyle = C.bar; q.fillRect(r.x - 8, r.y - 8, r.w + 16, r.h + 16); draw(q, m); return r; };
@@ -40,6 +39,6 @@ window.POSTER = async () => {
   };
   snapLines(tint(head, C.type), R);
   pr(g); snap('printed', out);
-  stock(g, C.stock, 8044); snap('final', out);
+  crispTexture(g, 8044); snap('final', out);
   return out;
 };

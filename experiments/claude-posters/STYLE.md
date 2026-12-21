@@ -33,7 +33,8 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **Pixel or mosaic blocks sit on the poster grid** (Ben, 21 Dec, on 080 8A: "remake the pixelated one but instead using
   the grid? We can use a 64x64 if you need"). Cells run between the margins, 32 across by 64 down (or 64 x 64 for a finer
   picture), and the outside ones carry on to the paper edge. Never divide the paper into an arbitrary number of blocks.
-  Label squares are one 64-grid column wide and sit in block corners; words keep off the highlight blocks.
+  Ben's pick was 64 x 64 (080 8C). A label's marker fills one whole pixel, so it is a rectangle, not a square floating
+  in the pixel, and the type stands on the rectangle's bottom edge; words keep off the highlight blocks.
 - **S before A in big caps needs tucking by eye** (Ben, on SAIL in 080 7A: "move the S closer to the A"): the even gap
   leaves a hole over the A's foot. About -38 thousandths of an em with print edges on; look at it after printing, a
   sliver of ground must stay. The same goes for A beside S, T, V and Y.

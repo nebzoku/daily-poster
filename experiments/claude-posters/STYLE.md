@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 105 (21 Dec 2026): described days are now moodboard days
+- **Moodboard replaces described in the rotation** (Ben, 21 Dec, after the moodboard-led 080s: "way stronger", "way more interesting
+  outcomes than when you're following the descriptions"). ORDER = [type, grid 32, illustrated, moving, moodboard, combined, classic,
+  mix]; the first is No. 088, 29 December. Every concept starts from a screenshot Ben sends, looked at as a picture. This
+  replaces Rounds 66 and 81's described days; `inspiration/described/` is kept but no longer used.
+- **Remind Ben the day before** (he asked): in the morning message and notification, and again at 18:00 if fewer than three have come.
+- **Screenshots live only in the private repo** nebzoku/daily-poster-fonts, `moodboard/<issue>/`. Never in this public one.
+- Fewer than three: unused ones from earlier folders, then the Pinterest notes, and say so.
+
 ### Round 104 (21 Dec 2026): print edges on a sliding scale of type size
 - **How rough a letter's edge is depends on how big it is** (Ben, 21 Dec, after Round 103: "we have lost some nice detail in the
   print edges now as the type is so crisp ... a sliding scale of noise around the type depending on its size, with smaller sublines
@@ -87,7 +96,7 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **What his four screenshots have in common:** dense, filled sheets; two or three flat colours at full strength; type as
   the picture, colliding with shapes and flipping where it crosses them; coarse bitmap or grain; small type scattered or
   turned, not tucked in corners. (Never commit the screenshots: other designers' work.)
-- Whether described days stay in the rotation is Ben's call; nothing in the rotation has changed.
+- Described days were replaced the same day (Round 105).
 
 ### Round 100 (20 Dec 2026): bold small type on heavy textured stock
 - **Small type in a sans goes Bold when the sheet is a heavy, textured stock** (Ben, 20 Dec, on 079 3C, Schibsted

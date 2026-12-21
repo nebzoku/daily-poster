@@ -30,8 +30,8 @@ families and styles. Specimen notes are in type-specimens.md. Never commit the f
 **Style rotation (Ben, 27 Nov 2026, STYLE.md Round 36):** each morning's three concepts are all in one style, rotating
 day by day: day = `(issue - 57) % 5 + 1`: 1 classic, 2 type with scanned paper and handwriting, 3 moving, 4 illustrated,
 5 combined. From No. 068 it is eight styles in a new order (STYLE.md Round 69): style = ORDER[(issue - 68) % 8], ORDER = [type,
-grid 32, illustrated, moving, described, combined, classic, mix], with described
-(concepts from written poster descriptions in `inspiration/described/descriptions.json`, reinterpreted) and 7 grid 32
+grid 32, illustrated, moving, moodboard, combined, classic, mix], with moodboard
+(from 21 Dec 2026, STYLE.md Round 105: concepts from screenshots Ben sends the day before, kept in the private repo's `moodboard/<issue>/`; it replaced described) and 7 grid 32
 (tiled and mosaic layouts on a 32 x 32 grid, `style7-refs.md`) and mix (each concept borrows from two or three styles). Steps 3b and 3c below and the moving-poster section apply on their own days; on the other days skip them.
 Picks go out on Instagram as one grid post a day (favourite as cover, other picks as slides).
 

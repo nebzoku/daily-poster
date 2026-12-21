@@ -39,16 +39,19 @@ window.POSTER = async () => {
   // are a visibly different colour (top left corner for a level label, bottom left for one on end)
   // square and cap height are exactly one 64-grid column, the gap after the square half of one
   const cap = GX32 / 2, sp = cap / 2; g.font = `100px "${T}"`; const f = cap / g.measureText('H').actualBoundingBoxAscent * 100; g.font = `${f}px "${T}"`; g.letterSpacing = '-0.6px'; const taken = [];
+  // C.pixel: the marker fills one whole pixel, a rectangle, and the type stands on its bottom edge (Ben, 21 Dec, 8B); on end, the
+  // pixel is exactly a cap height wide, so the type runs flush with both its sides
+  const mw = C.pixel ? cw : cap, mh = C.pixel ? ch : cap;
   const at = (x, y) => (x < 0 || y < 0 || x >= nx || y >= ny ? null : cols[y * nx + x]), differs = (p, q) => { if (!p || !q) return false; const A = hex(p), B = hex(q); return Math.abs(A[0] - B[0]) + Math.abs(A[1] - B[1]) + Math.abs(A[2] - B[2]) > 36; };
   C.labels.forEach(([t, c, r, v]) => {
-    const X0 = c * GX32 / cw, Y0 = r * GY32 / ch - (v ? 0 : 0.7), len = cap + sp + g.measureText(t).width; let best = null;
+    const X0 = c * GX32 / cw, Y0 = r * GY32 / ch - (v ? 0 : 0.7), len = (v ? mh : mw) + sp + g.measureText(t).width, deep = v ? mw : mh; let best = null;
     for (let y = 1; y < ny - 1; y++) for (let x = 1; x < nx; x++) {
       const me = at(x, y); if (!differs(me, at(x - 1, y)) || !differs(me, at(x, v ? y + 1 : y - 1))) continue;
-      const px = X(x), py = Y(v ? y + 1 : y), box = v ? [px, py - len, cap, len] : [px, py, len, cap]; if (box[0] + box[2] > W - M || box[1] < M) continue;
+      const px = X(x), py = Y(v ? y + 1 : y), box = v ? [px, py - len, deep, len] : [px, py, len, deep]; if (box[0] + box[2] > W - M || box[1] < M) continue;
       if (taken.some((q) => box[0] < q[0] + q[2] + 24 && box[0] + box[2] + 24 > q[0] && box[1] < q[1] + q[3] + 24 && box[1] + box[3] + 24 > q[1])) continue;
       const lumOf = (h) => { const z = hex(h); return 0.2126 * z[0] + 0.7152 * z[1] + 0.0722 * z[2]; }, under = (() => { let n = 0, k = 0; for (let yy = box[1] + 2; yy < box[1] + box[3]; yy += ch / 2) for (let xx = box[0] + 2; xx < box[0] + box[2]; xx += cw / 2) { const h = at(Math.floor((xx - M) / cw), Math.floor((yy - M) / ch)); if (h) { n++; k += h === C.hl ? 3 : lumOf(h) < 100; } } return k / n; })(), dark = 9 * under, dd = Math.hypot((x - X0) * cw, ((v ? y + 1 : y) - Y0) * ch) / 40 + dark; if (!best || dd < best.dd) best = { dd, px, py, box };
     }
-    taken.push(best.box); const { px, py } = best; g.save(); g.translate(px, py); if (v) g.rotate(-Math.PI / 2); g.fillStyle = C.text; g.fillRect(0, 0, cap, cap); g.fillText(t, cap + sp, cap); g.restore(); });
+    taken.push(best.box); const { px, py } = best; g.save(); g.translate(px, py); if (v) g.rotate(-Math.PI / 2); g.fillStyle = C.text; g.fillRect(0, 0, v ? mh : mw, deep); g.fillText(t, (v ? mh : mw) + sp, deep); g.restore(); });
   snap('text-labels', out);
   paperTexture(g, 'uncoated', 8082, { ink: 0.05 }); snap('final', out); return out;
 };

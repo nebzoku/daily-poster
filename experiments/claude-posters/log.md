@@ -143,3 +143,5 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 
 080 final (Ben, 21 Dec: "yes perfect let's update"): print edges by type size (STYLE Round 104) on 9B, 7A and 10C; 8A's labels locked to the corners of the colour blocks; 10C's small type moved left onto the margin. Archive images, close-ups and 9B's reel remade.
 - 21 Dec 2026, 080 later notes: 7A's S tucked to the A; 8A rebuilt on the grid, 32 x 64 (8B is 64 x 64, kept as an option); archive typefaces now show what each poster sets (30 older entries corrected).
+
+080 8C (Ben, 21 Dec): 8B with each black marker filling one whole pixel, type standing on its bottom edge. Sent to him; not in the archive yet.

@@ -2323,6 +2323,154 @@
    "ny": 64,
    "join": 0.75,
    "wide": 4
+  },
+  "c": {
+   "sky": [
+    "#D62D3D",
+    "#F33446",
+    "#F5606C",
+    "#F79A9E",
+    "#FACDCF",
+    "#FFE7E5"
+   ],
+   "land": [
+    "#9B9696",
+    "#B2ABAB",
+    "#B2ABAB",
+    "#E1C1BF",
+    "#FFDBD9",
+    "#FFE7E5",
+    "#FFF1F1",
+    "#FFFFFF"
+   ],
+   "hot": "#B32331",
+   "hl": "#B5E643",
+   "text": "#000000",
+   "crop": [
+    0.33,
+    0.03,
+    0.4,
+    0.93
+   ],
+   "limes": [
+    [
+     42,
+     39,
+     1,
+     7
+    ],
+    [
+     14,
+     50,
+     4,
+     1
+    ],
+    [
+     52,
+     56,
+     1,
+     3
+    ]
+   ],
+   "grain": 46,
+   "labels": [
+    [
+     "BEFORE THE TRAFFIC CAME",
+     1,
+     6.5,
+     0
+    ],
+    [
+     "ONCE UPON A TOWNSCAPE",
+     17,
+     6.5,
+     0
+    ],
+    [
+     "HARBOURS",
+     1,
+     11,
+     0
+    ],
+    [
+     "FULL OF SAIL",
+     20,
+     13.8,
+     1
+    ],
+    [
+     "FIRST SEASIDE VISITORS",
+     1,
+     14,
+     0
+    ],
+    [
+     "NO. 080",
+     25,
+     13.8,
+     0
+    ],
+    [
+     "21 DECEMBER",
+     22,
+     16,
+     0
+    ],
+    [
+     "EMPTY TOWN CENTRES",
+     9.5,
+     17.5,
+     0
+    ],
+    [
+     "ONCE UPON A TOWNSCAPE",
+     3,
+     27,
+     1
+    ],
+    [
+     "FAMILIAR PLACES",
+     12.5,
+     25,
+     1
+    ],
+    [
+     "EARLY 20TH CENTURY",
+     15,
+     22.5,
+     0
+    ],
+    [
+     "BEFORE THE TRAFFIC CAME",
+     29.5,
+     28,
+     1
+    ],
+    [
+     "JANETTE ROSING COLLECTION",
+     1,
+     29.5,
+     0
+    ],
+    [
+     "DAILY POSTER",
+     19,
+     27.5,
+     0
+    ],
+    [
+     "THE GUARDIAN",
+     17,
+     30.8,
+     0
+    ]
+   ],
+   "stock": "newsprint",
+   "nx": 64,
+   "ny": 64,
+   "join": 0.75,
+   "wide": 4,
+   "pixel": true
   }
  },
  "c9": {

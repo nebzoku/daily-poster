@@ -1,20 +1,19 @@
 // No. 080 · Concept 9 · "Before the / traffic came" · started from a screenshot Ben sent (21 Dec): a field of shapes cut by
 //   nested bands, three columns of big tight type over it, some lines flipping colour as they cross. grid: 32
-// Changed from the reference: flat squares on the grid, not circles (Ben, 21 Dec), checkerboarded, with nested square masks
-//   turned 45 degrees, 0, 45 in turn; the colours are grey, black and red with lime; the columns are the three sublines.
+// Changed from the reference: flat squares on the grid, not circles (Ben, 21 Dec), checkerboarded, with nested rectangular masks
+//   square to the page and the pattern inside them turned 45 degrees, 0, 45 in turn; the colours are grey, black and red with lime; the columns are the three sublines.
 // Type: PP Neue Gstaad Bold, sentence case. Drawn sharp; then paperTexture() (STYLE Round 103).
 window.POSTER = async () => {
   const C = __CW__; seed(8091);
   const D = 'PPNeueGstaad-Bold'; await fonts([`100px "${D}"`]);
   const out = canvas(), g = out.g; g.fillStyle = C.bg; g.fillRect(0, 0, W, H); snap('bg', out);
-  // a checkerboard on the grid with nested square masks, each turned 45 degrees from the last, its own checkerboard turning
-  // with it, so every mask's edge shows (Ben, 21 Dec). C.masks: [half side in columns, squares across, turned?], each
-  // one's corners touching the sides of the one outside it
-  const art = canvas(), cx = W / 2, cy = H / 2;
-  const squares = (q, half, n) => { const s = 2 * half / n; q.fillStyle = '#fff'; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if ((x + y + (C.flip || 0)) & 1) q.fillRect(-half + x * s, -half + y * s, s, s); };
-  { const q = art.g; q.fillStyle = '#fff'; for (let y = -8; y < 8; y++) for (let x = -5; x < 5; x++) if ((x + y) & 1) q.fillRect(cx + x * COL, cy + y * COL, COL, COL); }
-  C.masks.forEach(([h, n, turned], i) => { const q = art.g, half = h * COL; q.save(); q.translate(cx, cy); if (turned) q.rotate(Math.PI / 4); q.beginPath(); q.rect(-half, -half, 2 * half, 2 * half); q.clip(); q.globalCompositeOperation = 'destination-out'; q.fillRect(-half - 2, -half - 2, 2 * half + 4, 2 * half + 4); q.globalCompositeOperation = 'source-over'; squares(q, half, n); q.restore();
-    if (C.gapw) { q.save(); q.translate(cx, cy); if (turned) q.rotate(Math.PI / 4); q.globalCompositeOperation = 'destination-out'; q.lineWidth = C.gapw; q.strokeRect(-half, -half, 2 * half, 2 * half); q.restore(); } });
+  // a checkerboard with nested rectangular masks. The masks never turn: they sit square on the grid's lines. Only the
+  // checkerboard inside each one turns, 45 degrees, 0, 45, going in (Ben, 21 Dec). C.masks: [half width in columns, half
+  // height in rows, turned?]; C.tile: [w, h] of a tile in design px
+  const art = canvas(), cx = M + 4 * COL, cy = M + 4 * ROW, [tw, th] = C.tile;
+  const board = (q, turned) => { q.save(); q.translate(cx, cy); if (turned) q.rotate(Math.PI / 4); q.fillStyle = '#fff'; for (let y = -16; y < 16; y++) for (let x = -16; x < 16; x++) if ((x + y) & 1) q.fillRect(x * tw, y * th, tw, th); q.restore(); };
+  board(art.g, false);
+  C.masks.forEach(([hw, hh, turned]) => { const q = art.g, r = [cx - hw * COL, cy - hh * ROW, 2 * hw * COL, 2 * hh * ROW]; q.clearRect(r[0] - C.gapw / 2, r[1] - C.gapw / 2, r[2] + C.gapw, r[3] + C.gapw); q.save(); q.beginPath(); q.rect(r[0] + C.gapw / 2, r[1] + C.gapw / 2, r[2] - C.gapw, r[3] - C.gapw); q.clip(); board(q, turned); q.restore(); });
   const shapes = art; draw(g, tint(shapes, C.ink)); snap('shape-prints', out);
   const o = { font: D, weight: 400, gap: 22, minGap: 9, word: 0.22 };
   const HS = inkSafe(['traffic came'], { ...o, size: 190 }, W - 2 * M, { preset: 'clean', wear: 0.05, spread: 0.05 }), l1 = setOptical('Before the', { ...HS.o, size: HS.size, gap: HS.gap });

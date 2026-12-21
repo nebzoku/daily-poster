@@ -38,8 +38,10 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   where small or medium type sits on busy shapes or flips colour, the plates overlap and leave rims, blobs and pale fringes round the
   letters. "It didn't happen often": on simpler sheets the usual print process is still fine, and small type is never affected by it.
   Never run `printAll` over type that crosses or flips on shapes; use `paperTexture()` there. Zoom in to check either way.
-- **Nested masks are turned, so their edges show** (Ben, on 080 9's checkerboard: each larger mask turned 45 degrees, then 0, then
-  45 again). Lined up with the pattern outside it, a mask disappears. A thin gap of ground along each edge helps too.
+- **Nested masks stay square to the page; only the pattern inside them turns** (Ben, on 080 9's checkerboard: "you only need to
+  alternately rotate the rectangles within the larger rectangle masks, the larger rectangle masks should never rotate"). The masks sit
+  on grid lines, and the pattern inside goes 45 degrees, 0, 45 from the outside in, so each edge shows where the pattern
+  changes direction. A thin gap of ground along each edge helps too.
 
 ### Round 102 (21 Dec 2026): crisp type on graphic posters; shapes that belong to the story; Japanese only as a light touch
 - **Design it crisp, then add texture that can't touch an edge** (Ben, 21 Dec, on the moodboard-led 080s: "design everything

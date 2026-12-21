@@ -38,7 +38,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **Print each piece of type whole, then clip it where it flips colour**, never as colour plates: that is what caused the rims and
   blobs (Round 103). Background shapes get a light edge too, no specks. `paperTexture()` still goes over everything last.
 - Turned on per colourway with `"edges": true` (080 templates 7, 9 and 10). Level chosen by eye: the first try made the middle type
-  rougher than the headline, the second made the headline look torn. Ben's verdict on the final level is still to come.
+  rougher than the headline, the second made the headline look torn. Ben on the final level: "yes perfect". Use it from now on for graphic, type-led posters.
+- **Marks and labels over a pixel ground lock into it** (Ben, on 080 8): each black square sits flush in the corner of a visible colour
+  block and its words run on from it (`080-c8.tpl.js` finds the nearest corner), never floating between blocks. Steer black type off
+  dark blocks.
+- **Small type in a corner sits exactly on the margin** (Ben, on 080 10: 6 px in was "too far to the right").
 
 ### Round 103 (21 Dec 2026): texture back on, but only as light and shade over sharp artwork
 - **Graphic posters keep the paper and ink texture; the type keeps its edges** (Ben, 21 Dec: "can we add the texture back in? But

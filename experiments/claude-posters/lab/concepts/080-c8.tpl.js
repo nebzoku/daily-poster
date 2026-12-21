@@ -17,20 +17,33 @@ window.POSTER = async () => {
   const lums = []; for (let i = 0; i < nx * ny; i++) lums.push((0.2126 * d[i * 4] + 0.7152 * d[i * 4 + 1] + 0.0722 * d[i * 4 + 2]) / 255); const so = [...lums].sort((a, b) => a - b), rank = (v) => so.findIndex((q) => q >= v) / so.length;
   // blocks: mostly one cell, some joined down or across so the rhythm is uneven; colour by the painting: its blues take one
   // family of tints, its warm sand and figures the other, by depth
-  const used = new Uint8Array(nx * ny);
+  const used = new Uint8Array(nx * ny), cols = new Array(nx * ny);
   for (let y = 0; y < ny; y++) for (let x = 0; x < nx; x++) {
     if (used[y * nx + x]) continue; const q = y * nx + x, r = d[q * 4], gg = d[q * 4 + 1], b = d[q * 4 + 2];
     const tall = rand() < 0.16 ? 2 + Math.floor(rand() * 4) : 1, wide = tall === 1 && rand() < 0.35 ? 2 + Math.floor(rand() * 2) : 1;
     for (let j = 0; j < tall && y + j < ny; j++) for (let k = 0; k < wide && x + k < nx; k++) used[(y + j) * nx + x + k] = 1;
     const fam = b > r + 6 ? sky : land, v = clamp(rank(lums[q]) + (rand() - 0.5) * 0.26, 0, 0.999), c = r > b + 70 && r > gg + 50 ? C.hot : fam[Math.floor(v * fam.length)];
+    for (let j = 0; j < tall && y + j < ny; j++) for (let k = 0; k < wide && x + k < nx; k++) cols[(y + j) * nx + x + k] = c;
     g.fillStyle = c; g.fillRect(x * cw - 0.3, y * ch - 0.3, wide * cw + 0.6, tall * ch + 0.6);
   }
-  C.limes.forEach(([x, y, a, b]) => { g.fillStyle = C.hl; g.fillRect(x * cw, y * ch, a * cw, b * ch); });
+  C.limes.forEach(([x, y, a, b]) => { for (let j = 0; j < b; j++) for (let k = 0; k < a; k++) cols[(y + j) * nx + x + k] = C.hl; g.fillStyle = C.hl; g.fillRect(x * cw, y * ch, a * cw, b * ch); });
   snap('step-pixels-1', out);
   // grain over every block
   { const id = g.getImageData(0, 0, W * K, H * K), q = id.data; for (let y = 0; y < H * K; y += 2) for (let x = 0; x < W * K; x += 2) { const n = (rand() - 0.5) * C.grain; for (const [a, b] of [[0, 0], [1, 0], [0, 1], [1, 1]]) { const p = ((y + b) * W * K + x + a) * 4; q[p] += n; q[p + 1] += n; q[p + 2] += n; } } g.putImageData(id, 0, 0); }
-  const f = C.ts; g.font = `${f}px "${T}"`; g.letterSpacing = '-0.6px';
-  C.labels.forEach(([t, c, r, v]) => { const x = M + c * GX32, y = M + r * GY32, q = f * 0.62; g.save(); g.translate(x, y); if (v) g.rotate(-Math.PI / 2); g.fillStyle = C.text; g.fillRect(0, -q - f * 0.04, q, q); g.fillText(t, q + f * 0.35, 0); g.restore(); });
+  // the labels: each black square sits flush in the corner of a colour block and its words follow on from it (Ben, 21 Dec).
+  // C.labels' column and row are only where to look: each one snaps to the nearest block corner whose two outer neighbours
+  // are a visibly different colour (top left corner for a level label, bottom left for one on end)
+  const f = C.ts; g.font = `${f}px "${T}"`; g.letterSpacing = '-0.6px'; const cap = g.measureText('H').actualBoundingBoxAscent, taken = [];
+  const at = (x, y) => (x < 0 || y < 0 || x >= nx || y >= ny ? null : cols[y * nx + x]), differs = (p, q) => { if (!p || !q) return false; const A = hex(p), B = hex(q); return Math.abs(A[0] - B[0]) + Math.abs(A[1] - B[1]) + Math.abs(A[2] - B[2]) > 36; };
+  C.labels.forEach(([t, c, r, v]) => {
+    const X0 = (M + c * GX32) / cw, Y0 = (M + r * GY32) / ch - (v ? 0 : 0.7), len = cap + f * 0.35 + g.measureText(t).width; let best = null;
+    for (let y = 1; y < ny - 1; y++) for (let x = 1; x < nx; x++) {
+      const me = at(x, y); if (!differs(me, at(x - 1, y)) || !differs(me, at(x, v ? y + 1 : y - 1))) continue;
+      const px = x * cw, py = (v ? y + 1 : y) * ch, box = v ? [px, py - len, cap, len] : [px, py, len, cap]; if (box[0] + box[2] > W - M || box[1] < M) continue;
+      if (taken.some((q) => box[0] < q[0] + q[2] + 24 && box[0] + box[2] + 24 > q[0] && box[1] < q[1] + q[3] + 24 && box[1] + box[3] + 24 > q[1])) continue;
+      const lumOf = (h) => { const z = hex(h); return 0.2126 * z[0] + 0.7152 * z[1] + 0.0722 * z[2]; }, under = (() => { let n = 0, k = 0; for (let yy = box[1] + 2; yy < box[1] + box[3]; yy += ch / 2) for (let xx = box[0] + 2; xx < box[0] + box[2]; xx += cw / 2) { const h = at(Math.floor(xx / cw), Math.floor(yy / ch)); if (h) { n++; k += lumOf(h) < 100; } } return k / n; })(), dark = 9 * under, dd = Math.hypot((x - X0) * cw, ((v ? y + 1 : y) - Y0) * ch) / 40 + dark; if (!best || dd < best.dd) best = { dd, px, py, box };
+    }
+    taken.push(best.box); const { px, py } = best; g.save(); g.translate(px, py); if (v) g.rotate(-Math.PI / 2); g.fillStyle = C.text; g.fillRect(0, 0, cap, cap); g.fillText(t, cap + f * 0.35, cap); g.restore(); });
   snap('text-labels', out);
   paperTexture(g, 'uncoated', 8082, { ink: 0.05 }); snap('final', out); return out;
 };

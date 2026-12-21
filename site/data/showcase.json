@@ -1,5 +1,37 @@
 [
   {
+    "issue": 80,
+    "date": "2026-12-21",
+    "title": "Harbours Full of Sail",
+    "designer": "Daily Poster",
+    "image": "showcase/080-harbours-full-of-sail.jpg",
+    "typeUsed": "Pangram Sans, from Pangram Pangram"
+  },
+  {
+    "issue": 80,
+    "date": "2026-12-21",
+    "title": "Before the Traffic Came",
+    "designer": "Daily Poster",
+    "image": "showcase/080-before-the-traffic-came.jpg",
+    "typeUsed": "Neue Gstaad, from Pangram Pangram"
+  },
+  {
+    "issue": 80,
+    "date": "2026-12-21",
+    "title": "First Seaside Visitors",
+    "designer": "Daily Poster",
+    "image": "showcase/080-first-seaside-visitors.jpg",
+    "typeUsed": "Telegraf, from Pangram Pangram"
+  },
+  {
+    "issue": 80,
+    "date": "2026-12-21",
+    "title": "Once Upon a Townscape",
+    "designer": "Daily Poster",
+    "image": "showcase/080-once-upon-a-townscape.jpg",
+    "typeUsed": "Pangram Sans and Telegraf, from Pangram Pangram"
+  },
+  {
     "issue": 79,
     "date": "2026-12-20",
     "title": "Bright Moon Rising",

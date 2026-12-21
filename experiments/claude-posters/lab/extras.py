@@ -21,14 +21,14 @@ issue, picks = [a for a in args if a != '--video'][0], [a for a in args if a != 
 IG = '../../../site/media/ig'
 names, ways = json.load(open(f'concepts/{issue}-names.json')), json.load(open(f'concepts/{issue}-colourways.json'))
 # on moving days the favourite moves: render its frames first, so the making-of reel can end with the motion
-m = re.fullmatch(r'(\d)([A-Za-z])', picks[0].strip()); fc, fx = f'c{m[1]}', m[2].lower()
+m = re.fullmatch(r'(\d+)([A-Za-z])', picks[0].strip()); fc, fx = f'c{m[1]}', m[2].lower()
 mtpl = f'concepts/{issue}-{fc}.motion.tpl.js'; moving = VIDEO and os.path.exists(mtpl)   # moving days (STYLE.md Round 36: day 3 of the rotation) have motion templates
 if moving:
     mname = f'{issue}-{fc}-{fx}-motion'
     open(f'posters/{mname}.js', 'w').write(poster_js(open(mtpl).read(), ways[fc][fx]))
     subprocess.run(['node', 'render.mjs', f'posters/{mname}.js'], env={**os.environ, 'FRAMES': '48', 'K': '1'}, check=True)
 for n, pk in enumerate(picks):
-    m = re.fullmatch(r'(\d)([A-Za-z])', pk.strip()); c, x = f'c{m[1]}', m[2].lower()
+    m = re.fullmatch(r'(\d+)([A-Za-z])', pk.strip()); c, x = f'c{m[1]}', m[2].lower()
     stem = f'{IG}/{issue}-{names[c]}'
     poster = f'posters/{issue}-{c}-{x}.js'
     open(poster, 'w').write(poster_js(open(f'concepts/{issue}-{c}.tpl.js').read(), ways[c][x]))   # mono colourways (D) carry __MONO

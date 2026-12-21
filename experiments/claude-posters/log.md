@@ -146,4 +146,4 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 
 080 8C (Ben, 21 Dec): 8B with each black marker filling one whole pixel, type standing on its bottom edge. In the archive and the carousel in place of 8A (Ben: yes).
 
-080 8C making-of reel (Ben, 21 Dec: "interested to see it"): lab/deliver/reel/080-c8-c-making-of.mp4, 24.2 s, sent to him. 9B's is still the scheduled 080 reel unless he says otherwise.
+080 8C making-of reel (Ben, 21 Dec: "interested to see it"): lab/deliver/reel/080-c8-c-making-of.mp4, 24.2 s, sent to him. It is the 080 reel, Wed 23 Dec 17:00 (Ben: yes); 9B's is a spare.

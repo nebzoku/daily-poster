@@ -102,9 +102,11 @@ guides = [('v', 16 + i * 131) for i in range(9)] + [('h', 16 + i * 187) for i in
 # template says `// grid: 32` (one borrowing a move from the weekly moodboard digest)
 _tpl = f'concepts/{issue}-{concept}.tpl.js'
 G32 = (bool(os.environ.get('GRID32')) or (int(issue) >= 68 and (int(issue) - 68) % 8 in (1, 4))
-       or (os.path.exists(_tpl) and '// grid: 32' in open(_tpl).read()))
-G32X = [16 + i * (DW - 32) / 32 for i in range(33)]; G32Y = [16 + i * (DH - 32) / 32 for i in range(33)]
-fine = ([('v', x) for i, x in enumerate(G32X) if i % 4] + [('h', y) for i, y in enumerate(G32Y) if i % 4]) if G32 else []
+       or (os.path.exists(_tpl) and re.search(r'grid: (32|64)', open(_tpl).read()) is not None))
+# `grid: 64` in the template (080 8C): the 32 grid with every cell halved, as guides and for snapping
+NF = 64 if os.path.exists(_tpl) and 'grid: 64' in open(_tpl).read() else 32
+G32X = [16 + i * (DW - 32) / NF for i in range(NF + 1)]; G32Y = [16 + i * (DH - 32) / NF for i in range(NF + 1)]
+fine = ([('v', x) for i, x in enumerate(G32X) if i % (NF // 8)] + [('h', y) for i, y in enumerate(G32Y) if i % (NF // 8)]) if G32 else []
 show_guides = {'on': False}
 # Boxes drawn in the reel (text boxes, shapes dragged out) always run exactly from grid line to grid line (Ben, 28 Nov:
 # no rogue boxes of our own size): each edge goes out to the nearest column / row line (or the sheet's edge), and an
@@ -376,7 +378,7 @@ def step_group(names, state):
     move((zc[0] + 90, zc[1] + 30), ZOOM, state)
     for n in names:
         hold(0.1, ZOOM, rgb(n), press=True)
-        hold(0.18, ZOOM, rgb(n))
+        hold(0.18 if NF == 32 else 0.36, ZOOM, rgb(n))   # a grid 64 mosaic is the event: a longer look at each setting
     return rgb(names[-1])
 def shape_step(n, state):
     b = gridbox(*diffbox(state, rgb(n))); cam = ((b[0] + b[2]) / 2, (b[1] + b[3]) / 2, max(0.75, min(1.4, SW * 0.7 / (b[2] - b[0] + 60), SH * 0.6 / (b[3] - b[1] + 60))))
@@ -401,7 +403,7 @@ def rect_strips(L):
     a = L[..., 3] > 128; lab, nc = ndimage.label(a); pieces = []
     for i in range(1, nc + 1):
         m = lab == i
-        if m.sum() < 400 * K * K: continue
+        if m.sum() < (400 if NF == 32 else 300) * K * K: continue
         ys = np.nonzero(m.any(1))[0]; strips = []
         for y in range(ys[0], ys[-1] + 1):
             r = m[y]; d = np.diff(np.concatenate([[0], r.astype(np.int8), [0]])); runs = list(zip(np.nonzero(d == 1)[0], np.nonzero(d == -1)[0]))
@@ -448,6 +450,7 @@ def pixel_shape_step(n, state, pieces):
     for rects in pieces:
         bx0 = min(r[0] for r in rects); by0 = min(r[1] for r in rects); bx1 = max(r[2] for r in rects); by1 = max(r[3] for r in rects)
         cam = ((bx0 + bx1) / 2, (by0 + by1) / 2, max(0.6, min(1.5, SW * 0.8 / (bx1 - bx0 + 120), SH * 0.62 / (by1 - by0 + 120))))
+        if NF == 64 and nr and all(len(q) == 1 for q in pieces): cam = (DW / 2, DH / 2, 0.92)   # single pixels filled all over the sheet: the camera stays put
         prev = None
         for r in rects:
             pace()
@@ -455,6 +458,7 @@ def pixel_shape_step(n, state, pieces):
                 # one cell, dragged out from its corner on the grid
                 c = (r[0], r[1], min(r[2], r[0] + cw), min(r[3], r[1] + ch))
                 camc = (c[0] + 60, c[1] + 40, max(cam[2], 1.6) if nr == 0 else cam[2])
+                if cam[:2] == (DW / 2, DH / 2): camc = cam
                 move((c[0], c[1]), camc, done, shape='cross')
                 seg(0.3, lambda t, c=c, base=done: (lambda p: dict(poster=paint(base, (c[0], c[1], *p)), cursor=p, shape='cross', press=True,
                                                          over=[('box', c[0], c[1], *p, False)]))(path((c[0], c[1]), (c[2], c[3]), t, 0.03)), camc)
@@ -541,13 +545,17 @@ def textbox(name, state):
     for gx0, gx1 in groups:
         part = np.zeros_like(d); part[:, gx0:gx1 + 1] = d[:, gx0:gx1 + 1]; ys = np.nonzero(part.any(1))[0]
         x0, y0, x1, y1 = gridbox(gx0 / K, ys[0] / K, (gx1 + 1) / K, (ys[-1] + 1) / K)
-        y0, y1 = text_frame(part, ys, y0, y1, name)
+        side = (ys[-1] - ys[0]) > 2.5 * (gx1 - gx0)   # type set on end, reading upwards: its box is a tall one and it fills from the bottom
+        if not side: y0, y1 = text_frame(part, ys, y0, y1, name)
         cam = CAM_OVR[0] or ((x0 + x1) / 2, (y0 + y1) / 2, max(0.9, min(1.9, SW * 0.6 / (x1 - x0))))
         move((x0, y0), cam, state, shape='ibeam')
         seg(0.3, lambda t, state=state, x0=x0, y0=y0, x1=x1, y1=y1: dict(poster=state, cursor=path((x0, y0), (x1, y1), t, 0.02), shape='cross', over=[('box', x0, y0, *path((x0, y0), (x1, y1), t, 0.02), False)]), cam)
         cur[:] = [x1, y1]
         L = layer_of(state, rgb(name)); L[..., 3] *= part.astype(np.uint8)
-        seg(0.38, lambda t, state=state, L=L, x0=x0, y0=y0, x1=x1, y1=y1: dict(poster=over(state, L, int(x0 * K + (x1 - x0) * K * ease(t))), cursor=(x1, y1), shape='ibeam', over=[('box', x0, y0, x1, y1, False)]), cam)
+        def fill(t, state=state, L=L, x0=x0, y0=y0, x1=x1, y1=y1, side=side):
+            if not side: return over(state, L, int(x0 * K + (x1 - x0) * K * ease(t)))
+            m = L.copy(); m[:max(0, int(y1 * K - (y1 - y0) * K * ease(t))), :, 3] = 0; return over(state, m)
+        seg(0.38, lambda t, fill=fill, x0=x0, y0=y0, x1=x1, y1=y1: dict(poster=fill(t), cursor=(x1, y1), shape='ibeam', over=[('box', x0, y0, x1, y1, False)]), cam)
         state = over(state, L)
         hold(0.12, cam, state, lambda t, x0=x0, y0=y0, x1=x1, y1=y1: [('box', x0, y0, x1, y1, True)])
     return rgb(name)
@@ -925,9 +933,10 @@ def frame(fi):
         fim = Image.fromarray(F, 'RGBA'); fw, fh = round(F.shape[1] / K * s), round(F.shape[0] / K * s)
         if fw > 0 and fh > 0: img.paste(fim.resize((fw, fh), Image.LANCZOS if s < K else Image.BICUBIC), (round(X(ox_)), round(Y(oy_))), fim.resize((fw, fh), Image.LANCZOS if s < K else Image.BICUBIC))
     if grid_on(T):
+        fd, fc_ = (ImageDraw.Draw(img, 'RGBA'), (46, 96, 122, 80)) if NF == 64 else (dr, (46, 96, 122))   # 64 lines each way: fainter, so the picture shows
         for k, p in fine:
-            if k == 'v': dr.line([(X(p), Y(0)), (X(p), Y(DH))], fill=(46, 96, 122), width=1)
-            else: dr.line([(X(0), Y(p)), (X(DW), Y(p))], fill=(46, 96, 122), width=1)
+            if k == 'v': fd.line([(X(p), Y(0)), (X(p), Y(DH))], fill=fc_, width=1)
+            else: fd.line([(X(0), Y(p)), (X(DW), Y(p))], fill=fc_, width=1)
         for k, p in guides:
             if k == 'v': dr.line([(X(p), Y(0)), (X(p), Y(DH))], fill=GUIDE, width=1)
             else: dr.line([(X(0), Y(p)), (X(DW), Y(p))], fill=GUIDE, width=1)

@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-21",
+  "style": "a",
+  "palette": [
+    "#F33446",
+    "#FFDBD9",
+    "#7D6D6C",
+    "#3A0E0F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Once Upon a Townscape",
+      "angle": "very high looking down on a town square and rooftops",
+      "headlineZone": "top",
+      "highlightElement": "a single lime door on a small shop at the corner of the square",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking down on an early 20th-century British market town: terraced shopfronts, chimney pots, slate roofs with thin-line hatching, cobbled square with brick-course and cobble texture, a town clock tower, a church spire. The top 30% of the picture is plain flat pale pink (#FFDBD9) ground with no detail, no lines. Below it the town fills the rest and bleeds off the bottom, roofs in #F33446, #7D6D6C and #3A0E0F, walls in #FFDBD9 and tints, hard-edged long shadows across the square. The square is almost empty: a handcart, a lone horse and a few tiny figures seen from above and behind. Figure 1 wears a long open dark trench over a knit vest, skin #7D6D6C; figure 2 a woman in a boxy cropped jacket over a full midi skirt and a loose scarf, skin #FFDBD9; each with a tiny simply drawn head. Correct anatomy, five fingers where hands show. The shop door is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in dark coat walking in the foreground street",
+            "arms": 2,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.41,
+              0.9,
+              0.46,
+              0.88
+            ]
+          },
+          {
+            "who": "Woman in long skirt in the middle of the street",
+            "arms": 2,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.545,
+              0.8,
+              0.58,
+              0.83
+            ]
+          },
+          {
+            "who": "Small child standing near the right kerb",
+            "arms": 2,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.64,
+              0.86,
+              0.665,
+              0.875
+            ]
+          },
+          {
+            "who": "Tiny figure near the shopfront by the horse",
+            "arms": 2,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.556,
+              0.645,
+              0.575,
+              0.652
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in long skirt in the middle of the street",
+            "part": "feet",
+            "legs": "Two legs under a long skirt. The woman looks to be facing the viewer, so the leg on the picture-left is her RIGHT leg and the leg on the picture-right is her LEFT leg. The inner side of the picture-left leg faces right. The inner side of the picture-right leg faces left.",
+            "feet": [
+              {
+                "leg": "picture-left leg (her right)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "picture-right leg (her left)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Small child standing near the right kerb",
+            "part": "feet",
+            "legs": "Tiny figure, so hips and knees are not visible. Two legs show in the close-up. Their inner sides face each other: the picture-left leg's right side and the picture-right leg's left side. I can't tell which is the person's left or right, because the body direction is ambiguous. The shoes are judged by whether the inside faces the other leg.",
+            "feet": [
+              {
+                "leg": "picture-left leg",
+                "insideSide": "right (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "picture-right leg",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Tiny figure near the shopfront by the horse",
+            "part": "feet",
+            "legs": "The figure is tiny and seen from a distance. Two legs appear as two dark vertical strokes, with the left one in the image slightly thicker and rounder at the bottom. Which leg is the person's left and which is the right can't be determined, because the figure is too small and shows no clear front or back. The gap between the two legs is the inner side of each: the right side of the picture-left leg and the left side of the picture-right leg.",
+            "feet": [
+              {
+                "leg": "picture-left leg",
+                "insideSide": "right (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "picture-right leg",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Before the Traffic Came",
+      "angle": "one-point perspective down the middle of an empty high street, low to the ground",
+      "headlineZone": "column-left",
+      "highlightElement": "a lime bicycle leaning against a lamppost",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band sky, risograph print feel with paper grain. The left 45% of the picture, top to bottom, is plain flat deep maroon (#3A0E0F) ground with no detail or lines. The right side holds a strong one-point perspective view, camera low near the road, looking along an almost empty early 20th-century British high street receding to a vanishing point; terraced shops with awnings, brick courses, cast-iron lamppost, cobbled road with thin-line texture, hard window-shaped shadows across the road, a stepped sky in #F33446 and #FFDBD9 bands. Tiny far-off figures: an elderly man with a flat cap and heavy moustache, skin #7D6D6C, in a long overcoat worn open over a chunky knit, and a woman in a wide pleated skirt with a boxy cropped jacket and round glasses, skin #FFDBD9, seen from behind, walking absorbed in conversation. A single horse-drawn cart far away. Correct anatomy, five fingers. The bicycle leaning against the lamppost is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. The scene bleeds off the right edge. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Woman in green top and blue skirt, hand 1: The hand is a small hook or claw shape of a few curved lines. It has no readable fingers.; I can't count five fingers or pick out a thumb. The inner curved strokes look like one or two fused fingers.; The thumb side doesn't match the hand's orientation. A hanging right hand should have a clear thumb on a definite side, and none can be identified.; The wrist is two thin, uneven lines coming out of the cuff. It is much narrower than the sleeve and looks pinched, almost broken.; The hand is tiny compared with the forearm and sleeve.",
+          "Woman in green top and blue skirt, feet: Both shoes point the same way (toes to the picture's left, heels to the right), and they look like identical copies, not mirror images. The left shoe has its inside toward the right leg, which is correct. The right shoe has its fuller outer curve toward the left leg and its inside toward the picture's right, away from the other leg. That makes it a left shoe on the right leg. Swap: draw the right shoe on the right leg."
+        ],
+        "people": [
+          {
+            "who": "Man in flat cap and long coat (center street)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.73,
+              0.65,
+              0.83,
+              0.75
+            ]
+          },
+          {
+            "who": "Woman in green top and blue skirt",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.805,
+                0.655,
+                0.845,
+                0.69
+              ]
+            ],
+            "feetBox": [
+              0.83,
+              0.71,
+              0.88,
+              0.755
+            ]
+          },
+          {
+            "who": "Distant cart driver (tiny)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in flat cap and long coat (center street)",
+            "part": "feet",
+            "legs": "The man faces the viewer. His right leg is on the picture left and his left leg is on the picture right. The inner side of each leg faces the gap between them: the right side of the picture-left leg, and the left side of the picture-right leg.",
+            "feet": [
+              {
+                "leg": "right leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in green top and blue skirt",
+            "part": "hand 1",
+            "arm": "The woman in the green top and blue skirt. The arm comes down from her shoulder on the viewer's left side. She is turned three-quarters toward us and faces left, so I read it as her RIGHT arm. It hangs down at her side. I can't tell whether we see the palm or the back of the hand, and the thumb side is unclear.",
+            "fingers": [
+              "Thumb: not clearly identifiable",
+              "Index: not distinguishable",
+              "Middle: not distinguishable",
+              "Ring: not distinguishable",
+              "Little: not distinguishable"
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a small hook or claw shape of a few curved lines. It has no readable fingers.",
+              "I can't count five fingers or pick out a thumb. The inner curved strokes look like one or two fused fingers.",
+              "The thumb side doesn't match the hand's orientation. A hanging right hand should have a clear thumb on a definite side, and none can be identified.",
+              "The wrist is two thin, uneven lines coming out of the cuff. It is much narrower than the sleeve and looks pinched, almost broken.",
+              "The hand is tiny compared with the forearm and sleeve."
+            ]
+          },
+          {
+            "who": "Woman in green top and blue skirt",
+            "part": "feet",
+            "legs": "The woman is seen from behind. Her left leg is on the picture's left and her right leg is on the picture's right. The inner side of the left leg is the picture's right side. The inner side of the right leg is the picture's left side.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "right",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both shoes point the same way (toes to the picture's left, heels to the right), and they look like identical copies, not mirror images. The left shoe has its inside toward the right leg, which is correct. The right shoe has its fuller outer curve toward the left leg and its inside toward the picture's right, away from the other leg. That makes it a left shoe on the right leg. Swap: draw the right shoe on the right leg."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Harbours Full of Sail",
+      "angle": "slight fish-eye view from a quayside, low, looking across a crowded harbour",
+      "headlineZone": "bottom",
+      "highlightElement": "a lime pennant flag at the top of one boat's mast",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band sky, risograph print feel with paper grain. The bottom 30% of the picture is plain flat pale pink (#FFDBD9) ground with no detail or lines. The upper 70% shows an early 20th-century British fishing harbour in slight fish-eye perspective with curving edges: dozens of sailing boats crowded together, masts and rigging crossing like fine black lines, tan sails in #FFDBD9 and #F33446 patches, hulls in #3A0E0F and #7D6D6C, rippled water drawn with short thin strokes, a stone quay with brick-course texture and cottages on a hillside behind, stepped sky bands. On the quay at left a stocky fisherwoman in profile, skin #7D6D6C, with a head scarf, long open wool coat over a chunky knit and wide skirt, hauling a rope; a young man seen from behind in a cap and cuffed wide trousers, skin #FFDBD9. Faces tiny, few lines. Five fingers, natural hands. The pennant at the top of one mast is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Man in flat cap and dark jacket seen from behind, hand 1: The fingers are a muddle of small shapes at the bottom of the hand. I can't count five clear fingers, and I can't tell which is the thumb.; The shapes look fused or forked: a pointed flap on the right and small blobs on the left. They don't read as a natural curled hand.; The thumb position doesn't make sense for a left hand seen from behind. Any thumb on the left would be tucked against the trouser leg and is not clearly drawn.; The hand is oddly shaped and too short for the forearm. The wrist is also drawn awkwardly, with a dark sleeve strip beside the pale skin, so the wrist looks broken or disjointed.; The hand overlaps the dark boat hull, and the outlines merge. This makes the finger shapes even harder to read."
+        ],
+        "people": [
+          {
+            "who": "Woman in coat and headscarf holding rope (left foreground)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.145,
+                0.51,
+                0.23,
+                0.57
+              ],
+              [
+                0.29,
+                0.525,
+                0.36,
+                0.565
+              ]
+            ],
+            "feetBox": [
+              0.06,
+              0.64,
+              0.33,
+              0.725
+            ]
+          },
+          {
+            "who": "Man in flat cap and dark jacket seen from behind",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.47,
+                0.58,
+                0.53,
+                0.63
+              ]
+            ],
+            "feetBox": [
+              0.37,
+              0.58,
+              0.52,
+              0.73
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Woman in coat and headscarf holding rope (left foreground)",
+            "part": "hand 1",
+            "arm": "The woman's RIGHT arm. It comes down from her right shoulder, on the viewer's left, through the coat sleeve and ribbed cuff. We see the back of the hand, in a fist. The thumb is on the upper, rope side, pointing right and away from her body.",
+            "fingers": [
+              "thumb (on top, wrapped over the rope, drawn as a single line)",
+              "index (curled, first knuckle bump at the right end)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, smallest, at the lower left of the fist)"
+            ],
+            "pass": true,
+            "problems": [
+              "The fist is simplified and the curled fingers are small and a bit lumpy.",
+              "The thumb is only a thin line over the rope and is not clearly separate from the index finger.",
+              "Finger count: no more than five, and there is only one thumb.",
+              "Thumb position: it is on the correct side for a right hand gripping a rope.",
+              "Wrist: it joins the ribbed cuff smoothly and does not look broken.",
+              "Fingers: none are fused, forked or extra."
+            ]
+          },
+          {
+            "who": "Woman in coat and headscarf holding rope (left foreground)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the woman in the coat and headscarf on the left. Her body faces us, with her head turned in profile to the right. Her arm runs from the shoulder on the viewer's right, down the coat sleeve and a knitted sweater cuff, to the boxed hand. That makes it her LEFT arm and LEFT hand. We see the BACK of the hand, with the knuckles towards us and the fingers curled down around the rope. The thumb should be on the underside, away from us, behind the rope, so it is hidden.",
+            "fingers": [
+              "index finger (curled round the rope, leftmost of the visible fingers)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, smallest, at the right end of the fist)",
+              "thumb (hidden behind the fist and the rope)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in coat and headscarf holding rope (left foreground)",
+            "part": "feet",
+            "legs": "The woman faces the viewer, with her head turned to the picture right. Her left leg is on the picture right and her right leg is on the picture left. The inner side of the picture-left leg (her right) faces picture right. The inner side of the picture-right leg (her left) faces picture left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in flat cap and dark jacket seen from behind",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the flat cap and dark jacket, seen from behind. His arm hangs from his shoulder on the viewer's right side of his body. He faces away from us, so this is his left arm, with the hand at his side. The hand is seen side-on, with the back of the hand or the edge of the palm towards us. The thumb would be on the side nearest his body, which is the viewer's left.",
+            "fingers": [
+              "A small blob at the bottom left that could be a thumb or a curled finger",
+              "A second curl of fingertip shapes at the bottom, unclear which finger",
+              "A pointed flap on the right that might be another finger",
+              "No clear separate index, middle, ring or little finger can be told apart"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are a muddle of small shapes at the bottom of the hand. I can't count five clear fingers, and I can't tell which is the thumb.",
+              "The shapes look fused or forked: a pointed flap on the right and small blobs on the left. They don't read as a natural curled hand.",
+              "The thumb position doesn't make sense for a left hand seen from behind. Any thumb on the left would be tucked against the trouser leg and is not clearly drawn.",
+              "The hand is oddly shaped and too short for the forearm. The wrist is also drawn awkwardly, with a dark sleeve strip beside the pale skin, so the wrist looks broken or disjointed.",
+              "The hand overlaps the dark boat hull, and the outlines merge. This makes the finger shapes even harder to read."
+            ]
+          },
+          {
+            "who": "Man in flat cap and dark jacket seen from behind",
+            "part": "feet",
+            "legs": "Seen from behind: the man's left leg is on the left of the picture and his right leg is on the right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left. The gap between the legs is in the middle.",
+            "feet": [
+              {
+                "leg": "left leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Once Upon a Townscape",
+      "angle": "cutaway of a seaside promenade and beach seen from a low angle looking up at a pier",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a lime beach ball held by a small child",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, risograph print feel with paper grain. The left 30% and right 30% strips are plain flat deep maroon (#3A0E0F) ground the whole height, with no detail or lines. In the central column, 40% wide, top to bottom: a tall low-angle view up an early 20th-century British seaside scene, a pier with iron legs and a pavilion rising upward, striped bathing machine and a deckchair row on the sand in #F33446, #FFDBD9 and #7D6D6C, thin-line ripples and hatched sand, hard shadow shapes, a stepped sky band at the top. Early holidaymakers small and absorbed: a heavyset older man in rolled trousers and a knotted handkerchief hat, skin #FFDBD9, in a deckchair seen in profile; a woman in a long open mac over a full pleated skirt and round glasses, skin #7D6D6C, paddling, seen from behind; a small child in a woolly jumper holding a ball, skin #7D6D6C. Faces drawn with a few dots and lines. Correct anatomy, five fingers. The child's beach ball is solid lime (#B5E643), the only lime thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The old man's deckchair (back, armrest and legs, about x 8%–25%) extends left over the edge of the picture into the plain dark left panel that is reserved for type.",
+          "The old man's head and paper hat (about x 16%) also cross the picture edge into the plain left panel. Move the man and his chair right so that they sit fully inside the illustrated area and leave the left strip clean.",
+          "The limbs are otherwise fine. Each person has the correct number of arms, legs, hands and feet, and skin colour is consistent."
+        ],
+        "people": [
+          {
+            "who": "Old man in deckchair",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.28,
+                0.57,
+                0.37,
+                0.62
+              ],
+              [
+                0.37,
+                0.54,
+                0.45,
+                0.58
+              ]
+            ],
+            "feetBox": [
+              0.27,
+              0.56,
+              0.56,
+              0.73
+            ]
+          },
+          {
+            "who": "Woman wading, holding skirt",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.56,
+                0.505,
+                0.62,
+                0.55
+              ],
+              [
+                0.74,
+                0.51,
+                0.8,
+                0.55
+              ]
+            ],
+            "feetBox": [
+              0.59,
+              0.63,
+              0.78,
+              0.7
+            ]
+          },
+          {
+            "who": "Toddler with green ball",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.49,
+                0.81,
+                0.56,
+                0.86
+              ]
+            ],
+            "feetBox": [
+              0.58,
+              0.86,
+              0.73,
+              0.97
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

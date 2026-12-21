@@ -31,7 +31,8 @@ window.POSTER = async () => {
   }
   C.limes.forEach(([x, y, a, b]) => { for (let j = 0; j < b; j++) for (let k = 0; k < a; k++) cols[(y + j) * nx + x + k] = C.hl; block(C.hl, x, y, a, b); });
   // grain over every block
-  { const id = g.getImageData(0, 0, W * K, H * K), q = id.data; for (let y = 0; y < H * K; y += 2) for (let x = 0; x < W * K; x += 2) { const n = (rand() - 0.5) * C.grain; for (const [a, b] of [[0, 0], [1, 0], [0, 1], [1, 1]]) { const p = ((y + b) * W * K + x + a) * 4; q[p] += n; q[p + 1] += n; q[p + 2] += n; } } g.putImageData(id, 0, 0); }
+  const flat = CAPTURE ? canvas() : null, grainN = CAPTURE ? new Float32Array(W * K * H * K) : null; if (flat) draw(flat.g, out);
+  { const id = g.getImageData(0, 0, W * K, H * K), q = id.data; for (let y = 0; y < H * K; y += 2) for (let x = 0; x < W * K; x += 2) { const n = (rand() - 0.5) * C.grain; for (const [a, b] of [[0, 0], [1, 0], [0, 1], [1, 1]]) { const p = ((y + b) * W * K + x + a) * 4; if (grainN) grainN[p / 4] = n; q[p] += n; q[p + 1] += n; q[p + 2] += n; } } g.putImageData(id, 0, 0); }
   // the labels: each black square sits flush in the corner of a colour block and its words follow on from it (Ben, 21 Dec).
   // C.labels' column and row are only where to look: each one snaps to the nearest block corner whose two outer neighbours
   // are a visibly different colour (top left corner for a level label, bottom left for one on end)
@@ -63,6 +64,12 @@ window.POSTER = async () => {
     C.limes.forEach((b, i) => { p = at(p); cell(p, C.hl, ...b); snap(`shape-lime${i}`, p); });
     p = at(p); marks.forEach(([, x, y, v]) => { p.g.fillStyle = C.text; const u = v ? y - mh : y; p.g.fillRect(x, u, mw, mh); }); snap('shape-marks', p);
     marks.forEach(([s, x, y, v], i) => { p = at(p); p.g.font = g.font; p.g.letterSpacing = g.letterSpacing; p.g.translate(x, y); if (v) p.g.rotate(-Math.PI / 2); p.g.fillStyle = C.text; p.g.fillText(s, (v ? mh : mw) + sp, v ? mw : mh); snap(`text-label-${String(i + 1).padStart(2, '0')}`, p); });
+    // the print up close: the same grain tried light, too heavy, eased back, then the poster's own (Ben, 21 Dec: "the hit where
+    // we zoom in and show texture being added and tweaked")
+    for (const [nm, k] of [['ink-light', 0.4], ['ink-heavy', 2.6], ['ink-mid', 1.6]]) {
+      const c = at(flat), id = c.g.getImageData(0, 0, W * K, H * K), q = id.data; for (let i = 0; i < grainN.length; i++) for (let m = 0; m < 3; m++) q[i * 4 + m] += grainN[i] * k; c.g.putImageData(id, 0, 0);
+      marks.forEach(([s, x, y, v]) => { c.g.save(); c.g.font = g.font; c.g.letterSpacing = g.letterSpacing; c.g.translate(x, y); if (v) c.g.rotate(-Math.PI / 2); c.g.fillStyle = C.text; c.g.fillRect(0, 0, v ? mh : mw, v ? mw : mh); c.g.fillText(s, (v ? mh : mw) + sp, v ? mw : mh); c.g.restore(); }); snap(nm, c);
+    }
     snap('printed', out);
   }
   paperTexture(g, 'uncoated', 8082, { ink: 0.05 }); snap('final', out); return out;

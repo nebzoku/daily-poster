@@ -755,6 +755,10 @@ def spots(img_a, img_b, n=3):
         g[max(0, yy - 9):yy + 10, max(0, xx - 9):xx + 10] = 0
     return out
 P = spots(state, rgb('ink-heavy' if 'ink-heavy' in S else 'printed'))
+if NF == 64:   # a mosaic is the same grain all over: look at it round three of the labels, spread through the list
+    _lb = [n for n, _ in snaps if n.startswith('text-label-')]; _i = [int(round((len(_lb) - 1) * q)) for q in (0.3, 0.72, 0.07)]
+    _bx = [diffbox(rgb(_lb[j - 1]) if j else rgb('shape-marks'), rgb(_lb[j])) for j in _i]; P = [((b[0] + b[2]) / 2, (b[1] + b[3]) / 2 + 24) for b in _bx]
+if 'ink-heavy' not in S: print('warning: no ink-light / ink-heavy / ink-mid snaps, so no close-up of the texture going on (Ben wants that beat in every reel: STYLE Round 106)', file=sys.stderr)
 trials = [] if 'ink-heavy' not in S else [(P[0], 2.3, 'ink-light'), (P[0], 2.3, 'ink-heavy'), (P[1], 2.0, 'ink-heavy'), (P[1], 2.0, 'ink-mid'), (P[2], 2.1, 'ink-mid'), (P[2], 2.1, 'printed')]
 # The paper comes on up close, before the ink trials (Ben, 28 Nov: so people see the texture while we're zoomed in),
 # and every trial is then shown on that paper. The paper is the difference the stock made (final - printed), laid

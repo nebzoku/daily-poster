@@ -44,6 +44,10 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   the grid at 8, 16, 32, back to 16, then 64 across, greys, the reds, the rest of the palette, cells joined into longer
   blocks, the lime and black pixels filled one by one, then the labels. Put `grid: 64` in the template and `reel.py` draws
   and snaps to 64, keeps the camera still while single pixels are filled, and types sideways labels from the bottom up.
+- **Every making-of reel has the close-up where the texture goes on and is tweaked** (Ben, 21 Dec: "I like that hit as it
+  shows detail"). The template must snap `ink-light`, `ink-heavy`, `ink-mid` before `printed` (`inkTrials()`, or the
+  poster's own grain at 0.4, 2.6 and 1.6 as in `080-c8.tpl.js`); without them reel.py skips the beat and warns. Up to
+  about 29 s in all is fine. 080 9B's reel went out of the builder without it.
 
 ### Round 105 (21 Dec 2026): described days are now moodboard days
 - **Moodboard replaces described in the rotation** (Ben, 21 Dec, after the moodboard-led 080s: "way stronger", "way more interesting

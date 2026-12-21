@@ -183,7 +183,8 @@
     "date": "2026-12-14",
     "title": "No Place Like Sky",
     "designer": "Daily Poster",
-    "image": "showcase/073-no-place-like-sky.jpg"
+    "image": "showcase/073-no-place-like-sky.jpg",
+    "typeUsed": "Atkinson Hyperlegible (Braille Institute, Applied Design Works, Elliott Scott and others), from Google Fonts"
   },
   {
     "issue": 72,
@@ -235,7 +236,8 @@
     "date": "2026-12-11",
     "title": "The Road Well Taken",
     "designer": "Daily Poster",
-    "image": "showcase/070-the-road-well-taken.jpg"
+    "image": "showcase/070-the-road-well-taken.jpg",
+    "typeUsed": "Martian Mono (Roman Shamin, Evil Martians), from Google Fonts"
   },
   {
     "issue": 70,
@@ -256,14 +258,16 @@
     "date": "2026-12-10",
     "title": "A Room With a Past",
     "designer": "Daily Poster",
-    "image": "showcase/069-a-room-with-a-past.jpg"
+    "image": "showcase/069-a-room-with-a-past.jpg",
+    "typeUsed": "Libre Franklin (Impallari Type), from Google Fonts"
   },
   {
     "issue": 69,
     "date": "2026-12-10",
     "title": "The Bedroom Behind the Rope",
     "designer": "Daily Poster",
-    "image": "showcase/069-the-bedroom-behind-the-rope.jpg"
+    "image": "showcase/069-the-bedroom-behind-the-rope.jpg",
+    "typeUsed": "Libre Franklin (Impallari Type), from Google Fonts"
   },
   {
     "issue": 69,
@@ -277,7 +281,8 @@
     "date": "2026-12-09",
     "title": "The Chemistry of Stamina",
     "designer": "Daily Poster",
-    "image": "showcase/068-the-chemistry-of-stamina.jpg"
+    "image": "showcase/068-the-chemistry-of-stamina.jpg",
+    "typeUsed": "Manrope (Mikhail Sharanda), from Google Fonts"
   },
   {
     "issue": 68,
@@ -291,21 +296,24 @@
     "date": "2026-12-09",
     "title": "Born to Run on Sulfur",
     "designer": "Daily Poster",
-    "image": "showcase/068-born-to-run-on-sulfur.jpg"
+    "image": "showcase/068-born-to-run-on-sulfur.jpg",
+    "typeUsed": "Manrope (Mikhail Sharanda), from Google Fonts"
   },
   {
     "issue": 67,
     "date": "2026-12-08",
     "title": "Fortune on the Wall",
     "designer": "Daily Poster",
-    "image": "showcase/067-fortune-on-the-wall.jpg"
+    "image": "showcase/067-fortune-on-the-wall.jpg",
+    "typeUsed": "Instrument Sans (Rodrigo Fuenzalida, Jordan Egstad), from Google Fonts"
   },
   {
     "issue": 67,
     "date": "2026-12-08",
     "title": "The Year Everyone Wanted",
     "designer": "Daily Poster",
-    "image": "showcase/067-the-year-everyone-wanted.jpg"
+    "image": "showcase/067-the-year-everyone-wanted.jpg",
+    "typeUsed": "Instrument Sans (Rodrigo Fuenzalida, Jordan Egstad), from Google Fonts"
   },
   {
     "issue": 67,
@@ -319,7 +327,8 @@
     "date": "2026-12-07",
     "title": "A Forgotten Palace Wakes",
     "designer": "Daily Poster",
-    "image": "showcase/066-a-forgotten-palace-wakes.jpg"
+    "image": "showcase/066-a-forgotten-palace-wakes.jpg",
+    "typeUsed": "Archivo Narrow (Omnibus-Type), from Google Fonts"
   },
   {
     "issue": 66,
@@ -404,7 +413,8 @@
     "date": "2026-12-04",
     "title": "A Bridge for the Wild",
     "designer": "Daily Poster",
-    "image": "showcase/063-a-bridge-for-the-wild.jpg"
+    "image": "showcase/063-a-bridge-for-the-wild.jpg",
+    "typeUsed": "Geist (Andrés Briganti, Mateo Zaragoza, Guillermo Rauch and others), from Google Fonts"
   },
   {
     "issue": 62,
@@ -418,7 +428,8 @@
     "date": "2026-12-03",
     "title": "A Trillion Glimpses of Home",
     "designer": "Daily Poster",
-    "image": "showcase/062-a-trillion-glimpses-of-home.jpg"
+    "image": "showcase/062-a-trillion-glimpses-of-home.jpg",
+    "typeUsed": "EB Garamond (Georg Duffner, Octavio Pardo), from Google Fonts"
   },
   {
     "issue": 62,
@@ -433,7 +444,8 @@
     "date": "2026-12-02",
     "title": "Beneath the Chalk a Current",
     "designer": "Daily Poster",
-    "image": "showcase/061-beneath-the-chalk-a-current.jpg"
+    "image": "showcase/061-beneath-the-chalk-a-current.jpg",
+    "typeUsed": "Onest (Dmitri Voloshin, Andrey Kudryavtsev), from Google Fonts"
   },
   {
     "issue": 61,
@@ -447,7 +459,8 @@
     "date": "2026-12-02",
     "title": "Rare Rivers Run Clear Again",
     "designer": "Daily Poster",
-    "image": "showcase/061-rare-rivers-run-clear-again.jpg"
+    "image": "showcase/061-rare-rivers-run-clear-again.jpg",
+    "typeUsed": "Onest (Dmitri Voloshin, Andrey Kudryavtsev), from Google Fonts"
   },
   {
     "issue": 60,
@@ -461,7 +474,8 @@
     "date": "2026-12-01",
     "title": "Unbreakable on Paper Only",
     "designer": "Daily Poster",
-    "image": "showcase/060-unbreakable-on-paper-only.jpg"
+    "image": "showcase/060-unbreakable-on-paper-only.jpg",
+    "typeUsed": "Public Sans (USWDS, Dan Williams, Pablo Impallari and others), from Google Fonts"
   },
   {
     "issue": 59,
@@ -539,28 +553,32 @@
     "date": "2026-11-27",
     "title": "Where No Road Reaches",
     "designer": "Daily Poster",
-    "image": "showcase/056-where-no-road-reaches.jpg"
+    "image": "showcase/056-where-no-road-reaches.jpg",
+    "typeUsed": "Sora (Jonathan Barnbrook, Julián Moncada), from Google Fonts"
   },
   {
     "issue": 56,
     "date": "2026-11-27",
     "title": "Turkeys Fall From Alaskan Skies",
     "designer": "Daily Poster",
-    "image": "showcase/056-turkeys-fall-from-alaskan-skies.jpg"
+    "image": "showcase/056-turkeys-fall-from-alaskan-skies.jpg",
+    "typeUsed": "Sora (Jonathan Barnbrook, Julián Moncada), from Google Fonts"
   },
   {
     "issue": 55,
     "date": "2026-11-26",
     "title": "The Ball Never Landed",
     "designer": "Daily Poster",
-    "image": "showcase/055-the-ball-never-landed.jpg"
+    "image": "showcase/055-the-ball-never-landed.jpg",
+    "typeUsed": "Instrument Serif (Rodrigo Fuenzalida, Jordan Egstad) and Azeret Mono (Displaay, Martin Vácha), from Google Fonts"
   },
   {
     "issue": 55,
     "date": "2026-11-26",
     "title": "Caught Between Road and Rope",
     "designer": "Daily Poster",
-    "image": "showcase/055-caught-between-road-and-rope.jpg"
+    "image": "showcase/055-caught-between-road-and-rope.jpg",
+    "typeUsed": "Azeret Mono (Displaay, Martin Vácha), from Google Fonts"
   },
   {
     "issue": 54,
@@ -571,7 +589,8 @@
     "video": "showcase/054-back-from-functional-extinction.mp4",
     "postManually": true,
     "preview": "showcase/054-back-from-functional-extinction-preview.mp4",
-    "loops": 3
+    "loops": 3,
+    "typeUsed": "Schibsted Grotesk (Bakken & Bæck, Henrik Kongsvoll), from Google Fonts"
   },
   {
     "issue": 53,
@@ -585,35 +604,40 @@
     "date": "2026-11-24",
     "title": "The Smallest Planet Steps Out",
     "designer": "Daily Poster",
-    "image": "showcase/053-the-smallest-planet-steps-out.jpg"
+    "image": "showcase/053-the-smallest-planet-steps-out.jpg",
+    "typeUsed": "Young Serif (Bastien Sozeau) and Work Sans (Wei Huang), from Google Fonts"
   },
   {
     "issue": 53,
     "date": "2026-11-24",
     "title": "Chasing Light Near the Sun",
     "designer": "Daily Poster",
-    "image": "showcase/053-chasing-light-near-the-sun.jpg"
+    "image": "showcase/053-chasing-light-near-the-sun.jpg",
+    "typeUsed": "Work Sans (Wei Huang), from Google Fonts"
   },
   {
     "issue": 52,
     "date": "2026-11-23",
     "title": "Every Wall Became a Garden",
     "designer": "Daily Poster",
-    "image": "showcase/052-every-wall-became-a-garden.jpg"
+    "image": "showcase/052-every-wall-became-a-garden.jpg",
+    "typeUsed": "Manrope (Mikhail Sharanda), from Google Fonts"
   },
   {
     "issue": 52,
     "date": "2026-11-23",
     "title": "Morris by Day Himself by Night",
     "designer": "Daily Poster",
-    "image": "showcase/052-morris-by-day-himself-by-night.jpg"
+    "image": "showcase/052-morris-by-day-himself-by-night.jpg",
+    "typeUsed": "Manrope (Mikhail Sharanda), from Google Fonts"
   },
   {
     "issue": 52,
     "date": "2026-11-23",
     "title": "A Workman’s House of Wonder",
     "designer": "Daily Poster",
-    "image": "showcase/052-a-workmans-house-of-wonder.jpg"
+    "image": "showcase/052-a-workmans-house-of-wonder.jpg",
+    "typeUsed": "Manrope (Mikhail Sharanda), from Google Fonts"
   },
   {
     "issue": 51,
@@ -641,14 +665,16 @@
     "date": "2026-11-21",
     "title": "First Taste of a Hot Year",
     "designer": "Daily Poster",
-    "image": "showcase/050-first-taste-of-a-hot-year.jpg"
+    "image": "showcase/050-first-taste-of-a-hot-year.jpg",
+    "typeUsed": "Libre Franklin (Impallari Type), from Google Fonts"
   },
   {
     "issue": 50,
     "date": "2026-11-21",
     "title": "The Summer Bottled Early",
     "designer": "Daily Poster",
-    "image": "showcase/050-the-summer-bottled-early.jpg"
+    "image": "showcase/050-the-summer-bottled-early.jpg",
+    "typeUsed": "Libre Franklin (Impallari Type), from Google Fonts"
   },
   {
     "issue": 49,
@@ -737,7 +763,8 @@
     "designer": "Ben Harwood",
     "image": "showcase/042-nine-hundred-million-galaxies-2.jpg",
     "instagram": "benjamin_harwood",
-    "url": "https://benharwood.design"
+    "url": "https://benharwood.design",
+    "typeUsed": "Geist Mono (Andrés Briganti, Mateo Zaragoza, Guillermo Rauch and others), from Google Fonts"
   },
   {
     "issue": 42,
@@ -1029,7 +1056,8 @@
     "designer": "Ben Harwood",
     "image": "showcase/032-nine-stones-against-the-trawl-alt-2.jpg",
     "instagram": "benjamin_harwood",
-    "url": "https://benharwood.design"
+    "url": "https://benharwood.design",
+    "typeUsed": "Anton (Vernon Adams), from Google Fonts"
   },
   {
     "issue": 31,
@@ -1038,7 +1066,8 @@
     "designer": "Ben Harwood",
     "image": "showcase/031-every-name-still-counts.jpg",
     "instagram": "benjamin_harwood",
-    "url": "https://benharwood.design"
+    "url": "https://benharwood.design",
+    "typeUsed": "Anton (Vernon Adams), from Google Fonts"
   },
   {
     "issue": 31,
@@ -1047,7 +1076,8 @@
     "designer": "Ben Harwood",
     "image": "showcase/031-a-kilometre-of-missing-names.jpg",
     "instagram": "benjamin_harwood",
-    "url": "https://benharwood.design"
+    "url": "https://benharwood.design",
+    "typeUsed": "IBM Plex Mono (Mike Abbink, Bold Monday), from Google Fonts"
   },
   {
     "issue": 31,

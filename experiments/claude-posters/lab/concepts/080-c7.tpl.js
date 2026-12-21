@@ -9,7 +9,7 @@ window.POSTER = async () => {
   const D = 'PPPangramSans-Bold', T = 'PPPangramSans-Medium'; await fonts([`100px "${D}"`, `100px "${T}"`]);
   const out = canvas(), g = out.g; g.fillStyle = C.bg; g.fillRect(0, 0, W, H); snap('bg', out);
   const HS = sameOptical8(['HARBOURS'], { font: D, weight: 400, size: 208, gap: 44, minGap: 24, word: 0.3 }, W - 2 * M), o = { font: D, weight: 400, size: HS.size, gap: HS.gap, minGap: 24, word: 0.3 };
-  const L = [HS.lines[0], setOptical('FULL OF', o), setOptical('SAIL', o)], head = canvas();
+  const L = [HS.lines[0], setOptical('FULL OF', o), setOptical('SAIL', { ...o, kern: { 1: C.kernSA ?? -38 } })], head = canvas();
   const R = [place(head, L[0], { cx: W / 2, top: M }), place(head, L[1], { cx: W / 2, top: C.midY }), place(head, L[2], { cx: W / 2, bottom: H - M })];
   draw(g, C.edges ? typePrint(head, HS.size, C.type, { finish: 'riso', bg: C.bg, seed: 8074 }) : tint(head, C.type)); snapLines(tint(head, C.type), R); console.log('size', HS.size, R.map((r) => [r.y, r.y + r.h].map(Math.round)).join(' | '));
   // the cards: flat, a little taller than wide, the word along the bottom edge (Ben: evocative of a Polaroid by shape alone,

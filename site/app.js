@@ -400,14 +400,22 @@
   let posters = [];
   const posterTitle = (x) => x.title;   // several posters can share a headline; no need to mark which came first
 
-  // Each poster picks up its day's colour and typefaces from the index.
+  // The faces a poster really sets, as plain names: "Eiko and Neue Montreal Text, from Pangram Pangram" gives two.
+  // typeUsed in showcase.json wins; without it the poster used the pairing in its brief.
+  const facesOf = (x, day) => (x.typeUsed
+    ? x.typeUsed.replace(/\([^)]*\)/g, "").split(/,| and /)
+      .map((s) => s.replace(/^\s*with\s+/, "").replace(/\s+(by .*|labels)$/, "").trim())
+      .filter((s) => s && !/^from |lettering$/.test(s))
+    : [day.display, day.display && day.text].filter(Boolean));
+
+  // Each poster picks up its day's colour from the index, and its own typefaces.
   function preparePosters() {
     posters = [...showcase]
       .sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.issue || 0) - (a.issue || 0))
       .map((x) => {
         const day = index.find((d) => d.date === x.date) || {};
-        return { ...x, colour: day.colour || "", hex: day.bg || "",
-          type: day.display ? (day.text ? `${day.display} + ${day.text}` : day.display) : "" };
+        const faces = facesOf(x, day);
+        return { ...x, colour: day.colour || "", hex: day.bg || "", faces, type: faces.join(" + ") };
       });
   }
 
@@ -418,7 +426,7 @@
       ["date", "All days", uniq("date"), dayLabel],
       ["headline", "All headlines", uniq("title"), (t) => t],
       ["colour", "All colours", uniq("colour"), (t) => t],
-      ["type", "All typefaces", uniq("type"), (t) => t],
+      ["type", "All typefaces", [...new Set(posters.flatMap((x) => x.faces))].sort((a, b) => a.localeCompare(b)), (t) => t],
     ];
     const selects = groups.map(([key, all, opts, label]) => {
       const sel = el("select", { "aria-label": all.replace("All ", "Filter by "), class: filt[key] ? "on" : "",
@@ -435,7 +443,7 @@
 
   const shown = () => posters.filter((x) =>
     (!filt.date || x.date === filt.date) && (!filt.headline || x.title === filt.headline) &&
-    (!filt.colour || x.colour === filt.colour) && (!filt.type || x.type === filt.type));
+    (!filt.colour || x.colour === filt.colour) && (!filt.type || x.faces.includes(filt.type)));
 
   // Moving posters play a short silent snippet in the grid while they're on screen.
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;

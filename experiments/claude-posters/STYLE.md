@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 106 (21 Dec 2026): pixel blocks are the grid; S and A tucked; the archive names the faces a poster sets
+- **Pixel or mosaic blocks sit on the poster grid** (Ben, 21 Dec, on 080 8A: "remake the pixelated one but instead using
+  the grid? We can use a 64x64 if you need"). Cells run between the margins, 32 across by 64 down (or 64 x 64 for a finer
+  picture), and the outside ones carry on to the paper edge. Never divide the paper into an arbitrary number of blocks.
+  Label squares are one 64-grid column wide and sit in block corners; words keep off the highlight blocks.
+- **S before A in big caps needs tucking by eye** (Ben, on SAIL in 080 7A: "move the S closer to the A"): the even gap
+  leaves a hole over the A's foot. About -38 thousandths of an em with print edges on; look at it after printing, a
+  sliver of ground must stay. The same goes for A beside S, T, V and Y.
+- **showcase.json `typeUsed` is filled in for every poster that doesn't set exactly the brief's two faces**, one-face
+  posters included. The archive's caption, typeface filter and the post captions all read it.
+
 ### Round 105 (21 Dec 2026): described days are now moodboard days
 - **Moodboard replaces described in the rotation** (Ben, 21 Dec, after the moodboard-led 080s: "way stronger", "way more interesting
   outcomes than when you're following the descriptions"). ORDER = [type, grid 32, illustrated, moving, moodboard, combined, classic,

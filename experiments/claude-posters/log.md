@@ -142,3 +142,4 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 080 9B making-of reel (Ben, 21 Dec: yes): one tile dragged out, copied into a row and a board, then the pattern in each mask turned in place. For it the three text columns moved down half a 32-grid row (23 px) so their first caps sit on a grid line (Round 91); archive image and close-ups remade to match.
 
 080 final (Ben, 21 Dec: "yes perfect let's update"): print edges by type size (STYLE Round 104) on 9B, 7A and 10C; 8A's labels locked to the corners of the colour blocks; 10C's small type moved left onto the margin. Archive images, close-ups and 9B's reel remade.
+- 21 Dec 2026, 080 later notes: 7A's S tucked to the A; 8A rebuilt on the grid, 32 x 64 (8B is 64 x 64, kept as an option); archive typefaces now show what each poster sets (31 older entries corrected).

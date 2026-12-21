@@ -100,7 +100,7 @@
           "comments": 0
         },
         "2026-12-21": {
-          "likes": 52,
+          "likes": 53,
           "comments": 0
         }
       },
@@ -2911,9 +2911,23 @@
         }
       },
       "trial": null
+    },
+    "18010186742991719": {
+      "id": "18010186742991719",
+      "permalink": "https://www.instagram.com/reel/DhNleyFtJBO/",
+      "posted": "2026-12-21T13:28:54+0000",
+      "issue": "079",
+      "makingOf": false,
+      "history": {
+        "2026-12-21": {
+          "likes": 0,
+          "comments": 1
+        }
+      },
+      "trial": null
     }
   },
-  "updated": "2026-12-21T13:12:51.898Z",
+  "updated": "2026-12-21T14:13:12.428Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",

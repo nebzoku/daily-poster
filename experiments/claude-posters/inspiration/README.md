@@ -13,6 +13,12 @@ source, never the images, frames or films themselves.
   the API: the "Pinterest moodboard" workflow (`.github/workflows/inspiration-pinterest.yml`,
   `scripts/inspiration-pinterest.mjs`, Ben's "Daily Poster Moodboard" app, read-only) writes the moves in words to
   `inspiration/pinterest/<year>-w<week>.md` early each Monday. Fold them in; they are Ben's own eye, so weight them most.
+  **The pictures themselves** (Ben, 21 Dec 2026: the descriptions don't do it on their own) are saved by the same workflow
+  to `pinterest/` in the private repo nebzoku/daily-poster-fonts, as `<pin id>.<ext>` with an `index.json` (date, title,
+  link, file). Clone it outside this repo (or run `python3 lab/private_fonts.py`, which puts it in the gitignored
+  `lab/fonts-private/`), look at every pin before writing about it, trust the picture over the words, and put the pins in
+  Ben's private moodboard. If the repo or a picture can't be reached, use the words and say so. Never copy a pin into
+  this repo, `site/` or a poster.
 - Are.na channel (optional, if Ben starts one): ADD-LINK-HERE
 - Siteinspire: https://www.siteinspire.com
 - The Brand Identity: https://the-brandidentity.com

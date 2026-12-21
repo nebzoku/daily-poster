@@ -3,7 +3,9 @@ name: Pinterest moodboard
 # Ben's Pinterest board for the weekly moodboard (experiments/claude-posters/inspiration/README.md).
 #   Weekly (Mondays, before the Weekly moodboard at 05:47 London): reads the newest pins on his "design" board through
 #   the Pinterest API (the "Daily Poster Moodboard" app, read-only) and saves the moves in words to
-#   experiments/claude-posters/inspiration/pinterest/<week>.md. No images are committed.
+#   experiments/claude-posters/inspiration/pinterest/<week>.md. No images are committed to this repo (it is public).
+#   Pictures (Ben, 21 Dec 2026): the pins themselves are saved to pinterest/ in the PRIVATE repo nebzoku/daily-poster-fonts,
+#   when the secret PINS_REPO_TOKEN is set (a fine-grained token for that one repo only, Contents: Read and write).
 #   Connect (once, by hand): Run workflow with the code from Pinterest's approval page in "code"; the refresh token is
 #   saved straight to the repo's secrets and never shown.
 # Needs secrets: PINTEREST_APP_ID, PINTEREST_APP_SECRET, GH_SECRETS_TOKEN (a fine-grained token that may write this
@@ -38,6 +40,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # cloned outside this repo's folder, so a picture can't be committed here by mistake
+      - name: Open the private repo for the pictures
+        if: github.event_name != 'push' && github.event.inputs.code == ''
+        env:
+          PINS_REPO_TOKEN: ${{ secrets.PINS_REPO_TOKEN }}
+        run: |
+          if [ -z "$PINS_REPO_TOKEN" ]; then echo "::warning::PINS_REPO_TOKEN isn't set, so the pin pictures aren't saved (words only)."; exit 0; fi
+          d="$RUNNER_TEMP/private-pins"
+          if ! git clone -q --depth 1 "https://x-access-token:$PINS_REPO_TOKEN@github.com/nebzoku/daily-poster-fonts" "$d"; then
+            echo "::warning::Couldn't open nebzoku/daily-poster-fonts: check PINS_REPO_TOKEN. Words only this time."; rm -rf "$d"; exit 0; fi
+          # never save other designers' work anywhere public
+          private=$(GH_TOKEN="$PINS_REPO_TOKEN" gh api repos/nebzoku/daily-poster-fonts --jq .private || true)
+          if [ "$private" != "true" ]; then echo "::warning::Couldn't confirm that nebzoku/daily-poster-fonts is private, so no pictures are saved."; rm -rf "$d"; exit 0; fi
+          echo "PIN_IMAGES_DIR=$d/pinterest" >> "$GITHUB_ENV"
       - name: Connect, or read the board
         env:
           PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
@@ -74,3 +90,15 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Pinterest notes"
           for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 15)); done
+      - name: Save the pictures to the private repo
+        if: ${{ !cancelled() && env.PIN_IMAGES_DIR != '' }}
+        run: |
+          cd "$RUNNER_TEMP/private-pins"
+          git config user.name "daily-poster-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d pinterest ] || exit 0
+          git add pinterest
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Pinterest pictures"
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 15)); done
+          echo "::error::The pin pictures couldn't be pushed: PINS_REPO_TOKEN needs Contents: Read and write on nebzoku/daily-poster-fonts."; exit 1

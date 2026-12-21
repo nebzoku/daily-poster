@@ -8,12 +8,15 @@
 // The app ("Daily Poster Moodboard", Trial access, boards:read + pins:read) only ever reads Ben's own board. Pinterest
 // renews the refresh token on every use (continuous refresh tokens last 60 days), so each run writes the new one to
 // $TOKEN_OUT and the workflow saves it back to the repo's secrets (GH_SECRETS_TOKEN). Images are looked at and
-// described; they are never committed (other designers' work, public repo). Output:
+// described; they are never committed to this repo (other designers' work, public repo). Ben, 21 Dec 2026: the words
+// don't do the pins justice, so when PIN_IMAGES_DIR is set (a clone of the PRIVATE repo nebzoku/daily-poster-fonts, its
+// pinterest/ folder) every pin on the board not already there (the newest 100) is saved as <pin id>.<ext>, with
+// index.json listing each pin's date, title, link and file. Output:
 //   experiments/claude-posters/inspiration/pinterest/<YYYY>-w<NN>.md
 //
 // Env: PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN (weekly), ANTHROPIC_API_KEY, TOKEN_OUT (file for
 // the renewed refresh token), PINTEREST_BOARD (default "design"), DAYS (default 8; the first run takes the newest 30).
-import { writeFile, mkdir, readdir } from "node:fs/promises";
+import { writeFile, mkdir, readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const ROOT = new URL("../", import.meta.url).pathname;
@@ -112,6 +115,33 @@ if (process.env.WARDROBE) {
   await writeFile(file, `# Wardrobe for illustrated people\n\nMade by scripts/inspiration-pinterest.mjs (WARDROBE=1) from Ben's Pinterest boards "${wardrobeBoards.map((b) => b.name).join('", "')}" (${notes.length} pins, ${new Date().toISOString().slice(0, 10)}). Words only: the photos stay on Pinterest. The illustration machine (scripts/illo-gen.mjs) dresses every person in a scene from these outfits (STYLE.md Round 53).\n\n${guide}\n`);
   console.log("wrote", file); process.exit(0);
 }
+
+// The pictures, for the private repo only. A failure here never stops the notes. The log is public: counts only.
+if (process.env.PIN_IMAGES_DIR) {
+  try {
+    const dir = process.env.PIN_IMAGES_DIR, indexFile = join(dir, "index.json");
+    await mkdir(dir, { recursive: true });
+    const raw = await readFile(indexFile, "utf8").catch((e) => { if (e.code === "ENOENT") return "[]"; throw e; });
+    const index = JSON.parse(raw), have = new Set(index.map((x) => x.id));
+    const EXT = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif" };
+    let saved = 0, missed = 0;
+    for (const p of pins) {
+      if (have.has(p.id) || !/^\d+$/.test(p.id)) continue;
+      try {
+        const im = p.media?.images || {}, url = (im["1200x"] || im["600x"] || im["400x300"] || Object.values(im)[0] || {}).url;
+        const r = url && await fetch(url), ext = r?.ok && EXT[(r.headers.get("content-type") || "").split(";")[0]];
+        if (!ext) { missed++; continue; }
+        await writeFile(join(dir, `${p.id}.${ext}`), Buffer.from(await r.arrayBuffer()));
+        index.push({ id: p.id, saved: p.created_at.slice(0, 10), title: (p.title || p.description || "").split("\n")[0].slice(0, 100), link: `https://www.pinterest.com/pin/${p.id}/`, file: `${p.id}.${ext}` });
+        saved++;
+      } catch { missed++; }
+    }
+    index.sort((a, b) => b.saved.localeCompare(a.saved) || b.id.localeCompare(a.id));
+    await writeFile(indexFile, JSON.stringify(index, null, 1) + "\n");
+    console.log(`Pictures for the private repo: ${saved} new, ${index.length} in all, ${missed} couldn't be fetched.`);
+  } catch (e) { console.log(`::warning::The pin pictures weren't saved: ${e.message}`); }
+}
+
 const firstRun = !(await readdir(OUT_DIR).catch(() => [])).some((f) => /^\d{4}-w\d\d\.md$/.test(f));
 const since = Date.now() - DAYS * 864e5;
 const picked = (firstRun ? pins.slice(0, 30) : pins.filter((p) => Date.parse(p.created_at) >= since)).slice(0, 30);

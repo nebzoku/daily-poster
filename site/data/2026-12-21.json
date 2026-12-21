@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-21",
+  "issue": 80,
+  "generatedAt": "2026-12-21T05:12:24.883Z",
+  "colour": {
+    "name": "Red",
+    "yesterday": "Orange",
+    "tomorrow": "Rose"
+  },
+  "story": {
+    "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
+    "summary": "A large collection of early 20th-century photographs, gathered by Janette Rosing, shows British towns, harbours and seaside resorts just before a wave of technological change. The images record familiar townscapes with sailing boats crowding harbours, early holidaymakers on beaches and town centres almost empty of traffic.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
+    "published": "2026-12-20T12:00:10.000Z",
+    "theme": "historic photography and towns",
+    "mentions": [
+      "Janette Rosing"
+    ]
+  },
+  "headlines": [
+    "Once Upon a Townscape",
+    "Before the Traffic Came",
+    "Harbours Full of Sail"
+  ],
+  "sublines": [
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F33446",
+      "#FFDBD9",
+      "#7D6D6C",
+      "#3A0E0F"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Lime",
+    "hex": "#B5E643",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F33446",
+      "steps": [
+        "#B32331",
+        "#D62D3D",
+        "#F79A9E",
+        "#FACDCF"
+      ]
+    },
+    {
+      "colour": "#FFDBD9",
+      "steps": [
+        "#BCA19F",
+        "#E1C1BF",
+        "#FFE7E5",
+        "#FFF1F1"
+      ]
+    },
+    {
+      "colour": "#7D6D6C",
+      "steps": [
+        "#5A4E4D",
+        "#6D5F5E",
+        "#B2ABAB",
+        "#D7D4D4"
+      ]
+    },
+    {
+      "colour": "#3A0E0F",
+      "steps": [
+        "#280708",
+        "#320B0C",
+        "#9B9696",
+        "#CECCCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "dm",
+    "display": "DM Serif Display",
+    "text": "DM Mono",
+    "reason": "A high-contrast serif with a mono companion feels like a captioned archive print from a vanished era.",
+    "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Mono&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/DM+Serif+Display",
+    "textUrl": "https://fonts.google.com/specimen/DM+Mono"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "met:631050",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Harbor Scene, ca. 1855",
+      "credit": "Thomas Sutton",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/631050",
+      "page": "https://www.metmuseum.org/art/collection/search/631050",
+      "alt": "Harbor Scene",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP320078.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP320078.jpg",
+      "local": "media/2026-12-21/image-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:p-9vsViolnU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white and yellow boats on dock during daytime",
+      "credit": "Nick Fewings",
+      "creditUrl": "https://unsplash.com/@jannerboy62?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-yellow-boats-on-dock-during-daytime-p-9vsViolnU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and yellow boats on dock during daytime",
+      "thumb": "https://images.unsplash.com/photo-1590147074903-b9ad6ba9eb5a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1590147074903-b9ad6ba9eb5a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-02-2160.jpg"
+    },
+    {
+      "id": "met:10464",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "At the Seaside, ca. 1892",
+      "credit": "William Merritt Chase",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/10464",
+      "page": "https://www.metmuseum.org/art/collection/search/10464",
+      "alt": "At the Seaside",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DT95.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/DT95.jpg",
+      "local": "media/2026-12-21/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:fFUBw5bF38s",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown concrete building during daytime",
+      "credit": "Greg Willson",
+      "creditUrl": "https://unsplash.com/@gregwillson?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-concrete-building-during-daytime-fFUBw5bF38s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown concrete building during daytime",
+      "thumb": "https://images.unsplash.com/photo-1568293207619-df44ae062a9c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1568293207619-df44ae062a9c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-04-2160.jpg"
+    },
+    {
+      "id": "met:393943",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Banknote vignette with the main street of a town, ca. 1824–37",
+      "credit": "Asher Brown Durand",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/393943",
+      "page": "https://www.metmuseum.org/art/collection/search/393943",
+      "alt": "Banknote vignette with the main street of a town",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP837982.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP837982.jpg",
+      "local": "media/2026-12-21/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:gEnuJC5oEyo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a fishing boat in the water near a light house",
+      "credit": "Nick Fewings",
+      "creditUrl": "https://unsplash.com/@jannerboy62?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-fishing-boat-in-the-water-near-a-light-house-gEnuJC5oEyo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a fishing boat in the water near a light house",
+      "thumb": "https://images.unsplash.com/photo-1687706418918-1c95d829b478?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1687706418918-1c95d829b478?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:N7jHJ_p5Z6E",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A row of red umbrellas sitting on top of a building",
+      "credit": "Suzanne Rushton",
+      "creditUrl": "https://unsplash.com/@suzanne_ella?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-row-of-red-umbrellas-sitting-on-top-of-a-building-N7jHJ_p5Z6E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A row of red umbrellas sitting on top of a building",
+      "thumb": "https://images.unsplash.com/photo-1727410300709-fc66efc212c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1727410300709-fc66efc212c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-07-2160.jpg"
+    },
+    {
+      "id": "met:811656",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Harbor Scene, ca. 1764",
+      "credit": "Joseph Vernet",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/811656",
+      "page": "https://www.metmuseum.org/art/collection/search/811656",
+      "alt": "Harbor Scene",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP881958.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP881958.jpg",
+      "local": "media/2026-12-21/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:INzcU8bU_-k",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white and blue boats on sea during daytime",
+      "credit": "Nick Fewings",
+      "creditUrl": "https://unsplash.com/@jannerboy62?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-blue-boats-on-sea-during-daytime-INzcU8bU_-k?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and blue boats on sea during daytime",
+      "thumb": "https://images.unsplash.com/photo-1601498052034-3c265991f662?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601498052034-3c265991f662?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-09-2160.jpg"
+    },
+    {
+      "id": "met:362134",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Three Girls Playing at Ball at the Seaside, ca. 1890–1910",
+      "credit": "James W. Allen",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/362134",
+      "page": "https://www.metmuseum.org/art/collection/search/362134",
+      "alt": "Three Girls Playing at Ball at the Seaside",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800717.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP800717.jpg",
+      "local": "media/2026-12-21/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "polyhaven:red_brick",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Red Brick",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/red_brick",
+      "page": "https://polyhaven.com/a/red_brick",
+      "alt": "Red Brick texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/red_brick.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_diff_2k.jpg",
+      "local": "media/2026-12-21/texture-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:weathered_brown_planks",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Weathered Brown Planks",
+      "credit": "Dimitrios Savva, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/weathered_brown_planks",
+      "page": "https://polyhaven.com/a/weathered_brown_planks",
+      "alt": "Weathered Brown Planks texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/weathered_brown_planks.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+      "local": "media/2026-12-21/texture-03-2160.jpg"
+    },
+    {
+      "id": "polyhaven:painted_plaster_wall",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Painted Plaster Wall",
+      "credit": "Amal Kumar",
+      "creditUrl": "https://polyhaven.com/a/painted_plaster_wall",
+      "page": "https://polyhaven.com/a/painted_plaster_wall",
+      "alt": "Painted Plaster Wall texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_plaster_wall.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+      "local": "media/2026-12-21/texture-04-2160.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "sailing boat",
+      "material": "weathered wood and brass",
+      "image": "media/2026-12-21/object-1.png",
+      "thumb": "media/2026-12-21/object-1-thumb.png",
+      "model": {
+        "title": "Sailboat",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-84f398b362bf47b495822f529d69a696",
+        "licence": "CC Attribution",
+        "creator": "Yevhenii_D",
+        "creatorUrl": "https://sketchfab.com/YevheniiDubiaha"
+      },
+      "texture": null
+    },
+    {
+      "name": "anchor",
+      "material": "rusted iron",
+      "image": "media/2026-12-21/object-2.png",
+      "thumb": "media/2026-12-21/object-2-thumb.png",
+      "model": {
+        "title": "Heavy Rusty Anchor",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-3f95a9814ab14cf78e4999e990ac82ff",
+        "licence": "CC Attribution",
+        "creator": "Incg5764",
+        "creatorUrl": "https://sketchfab.com/incg5764"
+      },
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
+      }
+    },
+    {
+      "name": "street lamp",
+      "material": "cast iron, black painted",
+      "image": "media/2026-12-21/object-3.png",
+      "thumb": "media/2026-12-21/object-3-thumb.png",
+      "model": {
+        "title": "Low-Poly Lamp Post",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-c466684e819a4428b6d8ed50537615e4",
+        "licence": "CC Attribution",
+        "creator": "Memorie",
+        "creatorUrl": "https://sketchfab.com/Memorie"
+      },
+      "texture": null
+    }
+  ]
+}

@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-21",
+    "issue": 80,
+    "colour": "Red",
+    "headline": "Once Upon a Townscape",
+    "bg": "#F33446",
+    "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP320078.jpg",
+    "display": "DM Serif Display",
+    "text": "DM Mono",
+    "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Mono&display=swap"
+  },
+  {
     "date": "2026-12-20",
     "issue": 79,
     "colour": "Orange",

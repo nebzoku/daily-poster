@@ -1,38 +1,40 @@
 {
-  "date": "2026-12-20",
-  "issue": 79,
-  "generatedAt": "2026-12-20T05:13:21.358Z",
+  "date": "2026-12-21",
+  "issue": 80,
+  "generatedAt": "2026-12-21T05:12:24.883Z",
   "colour": {
-    "name": "Orange",
-    "yesterday": "Yellow",
-    "tomorrow": "Red"
+    "name": "Red",
+    "yesterday": "Orange",
+    "tomorrow": "Rose"
   },
   "story": {
-    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-    "summary": "The year's last full moon, a cold supermoon, will rise on the run-up to Christmas Eve. It will be closer to Earth than at any time in eight years, so it will look larger and brighter.",
+    "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
+    "summary": "A large collection of early 20th-century photographs, gathered by Janette Rosing, shows British towns, harbours and seaside resorts just before a wave of technological change. The images record familiar townscapes with sailing boats crowding harbours, early holidaymakers on beaches and town centres almost empty of traffic.",
     "source": "The Guardian",
-    "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-    "published": "2026-12-19T09:00:32.000Z",
-    "theme": "moon and night sky",
-    "mentions": []
+    "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
+    "published": "2026-12-20T12:00:10.000Z",
+    "theme": "historic photography and towns",
+    "mentions": [
+      "Janette Rosing"
+    ]
   },
   "headlines": [
-    "Bright Moon Rising",
-    "The Moon Draws Near",
-    "Closest Moon in Eight Years"
+    "Once Upon a Townscape",
+    "Before the Traffic Came",
+    "Harbours Full of Sail"
   ],
   "sublines": [
-    "The year's final full moon arrives as a cold supermoon just before Christmas Eve.",
-    "At its nearest point since 2018, the moon will look larger and brighter than usual.",
-    "A supermoon happens when a full moon coincides with the moon's closest approach to Earth."
+    "Janette Rosing's collection of early 20th-century photographs records British towns on the edge of technological change.",
+    "Fishing harbours crammed with sailing boats, first seaside visitors and town centres empty of cars fill the archive.",
+    "The images offer a rare, haunting glimpse of familiar places at what the collection's story calls a pivotal time."
   ],
   "palette": {
     "name": "Vivid",
     "colours": [
-      "#F1592A",
-      "#FFDCD1",
-      "#7D6E69",
-      "#3A1004"
+      "#F33446",
+      "#FFDBD9",
+      "#7D6D6C",
+      "#3A0E0F"
     ]
   },
   "always": [
@@ -40,56 +42,56 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Blue",
-    "hex": "#2987F1",
+    "name": "Lime",
+    "hex": "#B5E643",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F1592A",
+      "colour": "#F33446",
       "steps": [
-        "#B13F1C",
-        "#D44D24",
-        "#F5A498",
-        "#FAD1CD"
+        "#B32331",
+        "#D62D3D",
+        "#F79A9E",
+        "#FACDCF"
       ]
     },
     {
-      "colour": "#FFDCD1",
+      "colour": "#FFDBD9",
       "steps": [
-        "#BCA199",
-        "#E1C2B8",
-        "#FFE7E0",
-        "#FFF2EE"
+        "#BCA19F",
+        "#E1C1BF",
+        "#FFE7E5",
+        "#FFF1F1"
       ]
     },
     {
-      "colour": "#7D6E69",
+      "colour": "#7D6D6C",
       "steps": [
-        "#5A4F4B",
-        "#6D605C",
-        "#B2ABA9",
-        "#D7D5D4"
+        "#5A4E4D",
+        "#6D5F5E",
+        "#B2ABAB",
+        "#D7D4D4"
       ]
     },
     {
-      "colour": "#3A1004",
+      "colour": "#3A0E0F",
       "steps": [
-        "#280902",
-        "#320D03",
-        "#9B9695",
-        "#CECCCB"
+        "#280708",
+        "#320B0C",
+        "#9B9696",
+        "#CECCCC"
       ]
     }
   ],
   "type": {
-    "id": "gloock",
-    "display": "Gloock",
-    "text": "Schibsted Grotesk",
-    "reason": "Gloock's high-contrast, round-bellied serif looks like a moon in a night sky and gives the poster a warm, ceremonial tone.",
-    "css": "https://fonts.googleapis.com/css2?family=Gloock&family=Schibsted+Grotesk&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Gloock",
-    "textUrl": "https://fonts.google.com/specimen/Schibsted+Grotesk"
+    "id": "dm",
+    "display": "DM Serif Display",
+    "text": "DM Mono",
+    "reason": "A high-contrast serif with a mono companion feels like a captioned archive print from a vanished era.",
+    "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Mono&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/DM+Serif+Display",
+    "textUrl": "https://fonts.google.com/specimen/DM+Mono"
   },
   "grid": {
     "format": "A-size",
@@ -107,137 +109,150 @@
   },
   "images": [
     {
-      "id": "unsplash:0oFMlPv5yPs",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a snowy field with trees and the moon in the sky",
-      "credit": "Samuel Girven",
-      "creditUrl": "https://unsplash.com/@sgir_v?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-snowy-field-with-trees-and-the-moon-in-the-sky-0oFMlPv5yPs?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a snowy field with trees and the moon in the sky",
-      "thumb": "https://images.unsplash.com/photo-1669820509956-0dbae3b237b2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8d2ludGVyJTIwZHVzayUyMHNreXxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1669820509956-0dbae3b237b2?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8d2ludGVyJTIwZHVzayUyMHNreXxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-20/design-01-2160.jpg"
-    },
-    {
-      "id": "unsplash:9kbsq91NFwg",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "full moon",
-      "credit": "Ganapathy Kumar",
-      "creditUrl": "https://unsplash.com/@gkumar2175?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/full-moon-9kbsq91NFwg?utm_source=daily_poster&utm_medium=referral",
-      "alt": "full moon",
-      "thumb": "https://images.unsplash.com/photo-1479186479563-2af7090284c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1479186479563-2af7090284c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-20/design-02-2160.jpg"
-    },
-    {
-      "id": "met:36742",
+      "id": "met:631050",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Wild Geese Flying under the Full Moon, ca. 1833",
-      "credit": "Utagawa Hiroshige",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/36742",
-      "page": "https://www.metmuseum.org/art/collection/search/36742",
-      "alt": "Wild Geese Flying under the Full Moon",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP121523.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/DP121523.jpg",
-      "local": "media/2026-12-20/image-03-2160.jpg"
+      "title": "Harbor Scene, ca. 1855",
+      "credit": "Thomas Sutton",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/631050",
+      "page": "https://www.metmuseum.org/art/collection/search/631050",
+      "alt": "Harbor Scene",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP320078.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP320078.jpg",
+      "local": "media/2026-12-21/image-01-2160.jpg"
     },
     {
-      "id": "unsplash:bEmovE0QJxw",
+      "id": "unsplash:p-9vsViolnU",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "fullmoon scnery",
-      "credit": "Jennifer Aldrich",
-      "creditUrl": "https://unsplash.com/@jma245?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/fullmoon-scnery-bEmovE0QJxw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "fullmoon scnery",
-      "thumb": "https://images.unsplash.com/photo-1571021963618-95b6cb8b9971?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1571021963618-95b6cb8b9971?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-20/design-04-2160.jpg"
+      "title": "white and yellow boats on dock during daytime",
+      "credit": "Nick Fewings",
+      "creditUrl": "https://unsplash.com/@jannerboy62?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-yellow-boats-on-dock-during-daytime-p-9vsViolnU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and yellow boats on dock during daytime",
+      "thumb": "https://images.unsplash.com/photo-1590147074903-b9ad6ba9eb5a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1590147074903-b9ad6ba9eb5a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-02-2160.jpg"
     },
     {
-      "id": "met:813902",
+      "id": "met:10464",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Full Moon: The Left Hand Moon was Photographed June 2nd, 1871. The Right Hand Moon was Photographed Aug. 29, 1871, 1871",
-      "credit": "Lewis Morris Rutherfurd",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/813902",
-      "page": "https://www.metmuseum.org/art/collection/search/813902",
-      "alt": "Full Moon: The Left Hand Moon was Photographed June 2nd, 1871. The Right Hand Moon was Photographed Aug. 29, 1871",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP74723.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP74723.jpg",
-      "local": "media/2026-12-20/image-05-2160.jpg"
+      "title": "At the Seaside, ca. 1892",
+      "credit": "William Merritt Chase",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/10464",
+      "page": "https://www.metmuseum.org/art/collection/search/10464",
+      "alt": "At the Seaside",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DT95.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/DT95.jpg",
+      "local": "media/2026-12-21/image-03-2160.jpg"
     },
     {
-      "id": "unsplash:K0ckmZGaFDE",
+      "id": "unsplash:fFUBw5bF38s",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "full moon over green trees",
-      "credit": "Mohamed Shaffaf",
-      "creditUrl": "https://unsplash.com/@shaffuscanvas?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/full-moon-over-green-trees-K0ckmZGaFDE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "full moon over green trees",
-      "thumb": "https://images.unsplash.com/photo-1607277963975-7daa543cc122?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1607277963975-7daa543cc122?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-20/design-06-2160.jpg"
+      "title": "brown concrete building during daytime",
+      "credit": "Greg Willson",
+      "creditUrl": "https://unsplash.com/@gregwillson?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-concrete-building-during-daytime-fFUBw5bF38s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown concrete building during daytime",
+      "thumb": "https://images.unsplash.com/photo-1568293207619-df44ae062a9c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1568293207619-df44ae062a9c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-04-2160.jpg"
     },
     {
-      "id": "met:845805",
+      "id": "met:393943",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Moonlit Landscape, 1794–95",
-      "credit": "Nagasawa Rosetsu 長澤蘆雪",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/845805",
-      "page": "https://www.metmuseum.org/art/collection/search/845805",
-      "alt": "Moonlit Landscape",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-TR_168_1ab_2020_sr1-006.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-TR_168_1ab_2020_sr1-006.jpg",
-      "local": "media/2026-12-20/image-07-2160.jpg"
+      "title": "Banknote vignette with the main street of a town, ca. 1824–37",
+      "credit": "Asher Brown Durand",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/393943",
+      "page": "https://www.metmuseum.org/art/collection/search/393943",
+      "alt": "Banknote vignette with the main street of a town",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP837982.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP837982.jpg",
+      "local": "media/2026-12-21/image-05-2160.jpg"
     },
     {
-      "id": "unsplash:l3hz6VL81ms",
+      "id": "unsplash:gEnuJC5oEyo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A full moon is seen in the night sky",
-      "credit": "Peyman Shojaei",
-      "creditUrl": "https://unsplash.com/@withpeyman?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-full-moon-is-seen-in-the-night-sky-l3hz6VL81ms?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A full moon is seen in the night sky",
-      "thumb": "https://images.unsplash.com/photo-1724135319026-642e7ec3b9a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1724135319026-642e7ec3b9a1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-20/design-08-2160.jpg"
+      "title": "a fishing boat in the water near a light house",
+      "credit": "Nick Fewings",
+      "creditUrl": "https://unsplash.com/@jannerboy62?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-fishing-boat-in-the-water-near-a-light-house-gEnuJC5oEyo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a fishing boat in the water near a light house",
+      "thumb": "https://images.unsplash.com/photo-1687706418918-1c95d829b478?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1687706418918-1c95d829b478?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-06-2160.jpg"
     },
     {
-      "id": "met:393543",
+      "id": "unsplash:N7jHJ_p5Z6E",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A row of red umbrellas sitting on top of a building",
+      "credit": "Suzanne Rushton",
+      "creditUrl": "https://unsplash.com/@suzanne_ella?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-row-of-red-umbrellas-sitting-on-top-of-a-building-N7jHJ_p5Z6E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A row of red umbrellas sitting on top of a building",
+      "thumb": "https://images.unsplash.com/photo-1727410300709-fc66efc212c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1727410300709-fc66efc212c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwYnJpY2slMjB0ZXJyYWNlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-07-2160.jpg"
+    },
+    {
+      "id": "met:811656",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Full Moon, 1635",
-      "credit": "Claude Mellan",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/393543",
-      "page": "https://www.metmuseum.org/art/collection/search/393543",
-      "alt": "Full Moon",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP822421.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP822421.jpg",
-      "local": "media/2026-12-20/image-09-2160.jpg"
+      "title": "Harbor Scene, ca. 1764",
+      "credit": "Joseph Vernet",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/811656",
+      "page": "https://www.metmuseum.org/art/collection/search/811656",
+      "alt": "Harbor Scene",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP881958.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP881958.jpg",
+      "local": "media/2026-12-21/image-08-2160.jpg"
     },
     {
-      "id": "unsplash:ya7R1JbS-5w",
+      "id": "unsplash:INzcU8bU_-k",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a planet in space",
-      "credit": "Heather Wilde",
-      "creditUrl": "https://unsplash.com/@heather_wilde?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-planet-in-space-ya7R1JbS-5w?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a planet in space",
-      "thumb": "https://images.unsplash.com/photo-1657905041924-ffa7ab898773?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1657905041924-ffa7ab898773?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8b3JhbmdlJTIwbW9vbnxlbnwxfHx8fDE3OTc3NDM2MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-20/design-10-2160.jpg"
+      "title": "white and blue boats on sea during daytime",
+      "credit": "Nick Fewings",
+      "creditUrl": "https://unsplash.com/@jannerboy62?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-blue-boats-on-sea-during-daytime-INzcU8bU_-k?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and blue boats on sea during daytime",
+      "thumb": "https://images.unsplash.com/photo-1601498052034-3c265991f662?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601498052034-3c265991f662?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8ZmlzaGluZyUyMGJvYXRzJTIwaGFyYm91cnxlbnwxfHx8fDE3OTc4Mjk5NDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-21/design-09-2160.jpg"
+    },
+    {
+      "id": "met:362134",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Three Girls Playing at Ball at the Seaside, ca. 1890–1910",
+      "credit": "James W. Allen",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/362134",
+      "page": "https://www.metmuseum.org/art/collection/search/362134",
+      "alt": "Three Girls Playing at Ball at the Seaside",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800717.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP800717.jpg",
+      "local": "media/2026-12-21/image-10-2160.jpg"
     }
   ],
   "textures": [
+    {
+      "id": "polyhaven:red_brick",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Red Brick",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/red_brick",
+      "page": "https://polyhaven.com/a/red_brick",
+      "alt": "Red Brick texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/red_brick.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_brick/red_brick_diff_2k.jpg",
+      "local": "media/2026-12-21/texture-01-2160.jpg"
+    },
     {
       "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
@@ -247,110 +262,84 @@
       "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzgyOTk0NXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:xTaOPMa6wAE",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "beige linen fabric texture background",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/beige-linen-fabric-texture-background-xTaOPMa6wAE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "beige linen fabric texture background",
-      "thumb": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bGluZW4lMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:i0fCUofGjV8",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "close up of dark blue ice surface with cracks",
-      "credit": "Nick Iliasov",
-      "creditUrl": "https://unsplash.com/@nikwes?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/close-up-of-dark-blue-ice-surface-with-cracks-i0fCUofGjV8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "close up of dark blue ice surface with cracks",
-      "thumb": "https://images.unsplash.com/photo-1546453667-8a8d2d07bc20?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1546453667-8a8d2d07bc20?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5Nzc0MzYwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "polyhaven:decrepit_wallpaper",
+      "id": "polyhaven:weathered_brown_planks",
       "source": "Poly Haven",
       "licence": "CC0",
-      "title": "Decrepit Wallpaper",
-      "credit": "Rob Tuytel",
-      "creditUrl": "https://polyhaven.com/a/decrepit_wallpaper",
-      "page": "https://polyhaven.com/a/decrepit_wallpaper",
-      "alt": "Decrepit Wallpaper texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/decrepit_wallpaper.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/decrepit_wallpaper/decrepit_wallpaper_diff_2k.jpg",
-      "local": "media/2026-12-20/texture-04-2160.jpg"
+      "title": "Weathered Brown Planks",
+      "credit": "Dimitrios Savva, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/weathered_brown_planks",
+      "page": "https://polyhaven.com/a/weathered_brown_planks",
+      "alt": "Weathered Brown Planks texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/weathered_brown_planks.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+      "local": "media/2026-12-21/texture-03-2160.jpg"
+    },
+    {
+      "id": "polyhaven:painted_plaster_wall",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Painted Plaster Wall",
+      "credit": "Amal Kumar",
+      "creditUrl": "https://polyhaven.com/a/painted_plaster_wall",
+      "page": "https://polyhaven.com/a/painted_plaster_wall",
+      "alt": "Painted Plaster Wall texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_plaster_wall.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+      "local": "media/2026-12-21/texture-04-2160.jpg"
     }
   ],
   "objects": [
     {
-      "name": "telescope",
-      "material": "brushed brass",
-      "image": "media/2026-12-20/object-1.png",
-      "thumb": "media/2026-12-20/object-1-thumb.png",
+      "name": "sailing boat",
+      "material": "weathered wood and brass",
+      "image": "media/2026-12-21/object-1.png",
+      "thumb": "media/2026-12-21/object-1-thumb.png",
       "model": {
-        "title": "Gregorian reflecting telescope (1700s)",
+        "title": "Sailboat",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-385fa9f09a064c8b8d81e5085e2d76f4",
-        "licence": "CC0 Public Domain",
-        "creator": "Virtual Museums of Małopolska",
-        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+        "url": "https://sketchfab.com/3d-models/none-84f398b362bf47b495822f529d69a696",
+        "licence": "CC Attribution",
+        "creator": "Yevhenii_D",
+        "creatorUrl": "https://sketchfab.com/YevheniiDubiaha"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-20/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "moon sphere",
-      "material": "pale weathered marble",
-      "image": "media/2026-12-20/object-2.png",
-      "thumb": "media/2026-12-20/object-2-thumb.png",
+      "name": "anchor",
+      "material": "rusted iron",
+      "image": "media/2026-12-21/object-2.png",
+      "thumb": "media/2026-12-21/object-2-thumb.png",
       "model": {
-        "title": "Moon",
+        "title": "Heavy Rusty Anchor",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-4db2273f6dd943b8ad7fa5e3b1b2431a",
+        "url": "https://sketchfab.com/3d-models/none-3f95a9814ab14cf78e4999e990ac82ff",
         "licence": "CC Attribution",
-        "creator": "Akshat",
-        "creatorUrl": "https://sketchfab.com/shooter24994"
+        "creator": "Incg5764",
+        "creatorUrl": "https://sketchfab.com/incg5764"
       },
       "texture": {
-        "title": "Marble Cliff 04",
-        "url": "https://polyhaven.com/a/marble_cliff_04"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-20/object-2-spin/",
-        "ext": "webp"
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
       }
     },
     {
-      "name": "bell",
-      "material": "polished bronze",
-      "image": "media/2026-12-20/object-3.png",
-      "thumb": "media/2026-12-20/object-3-thumb.png",
+      "name": "street lamp",
+      "material": "cast iron, black painted",
+      "image": "media/2026-12-21/object-3.png",
+      "thumb": "media/2026-12-21/object-3-thumb.png",
       "model": {
-        "title": "Bell",
+        "title": "Low-Poly Lamp Post",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-897bc8230df54a1cad474492771880d8",
+        "url": "https://sketchfab.com/3d-models/none-c466684e819a4428b6d8ed50537615e4",
         "licence": "CC Attribution",
-        "creator": "jQueary",
-        "creatorUrl": "https://sketchfab.com/jqueary1991"
+        "creator": "Memorie",
+        "creatorUrl": "https://sketchfab.com/Memorie"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-20/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

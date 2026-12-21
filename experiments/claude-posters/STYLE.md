@@ -48,6 +48,10 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   shows detail"). The template must snap `ink-light`, `ink-heavy`, `ink-mid` before `printed` (`inkTrials()`, or the
   poster's own grain at 0.4, 2.6 and 1.6 as in `080-c8.tpl.js`); without them reel.py skips the beat and warns. Up to
   about 29 s in all is fine. 080 9B's reel went out of the builder without it.
+- **Columns of big text: one colour to a column, and the page filled to the bottom** (Ben, 21 Dec, on 080 9B, then his pick
+  9E over a split headline and a photo). Don't flip colour phrase by phrase: set each subline whole in its own colour,
+  number and furniture included, over a ground dark enough for the weakest colour (red needs near-black). Step the columns
+  down the sheet from left to right, with the furniture on the bottom margin, so no big empty band is left below.
 
 ### Round 105 (21 Dec 2026): described days are now moodboard days
 - **Moodboard replaces described in the rotation** (Ben, 21 Dec, after the moodboard-led 080s: "way stronger", "way more interesting

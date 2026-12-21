@@ -41,7 +41,7 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **Nested masks stay square to the page; only the pattern inside them turns** (Ben, on 080 9's checkerboard: "you only need to
   alternately rotate the rectangles within the larger rectangle masks, the larger rectangle masks should never rotate"). The masks sit
   on grid lines, and the pattern inside goes 45 degrees, 0, 45 from the outside in, so each edge shows where the pattern
-  changes direction. A thin gap of ground along each edge helps too.
+  changes direction. No stroke or gap round the masks: the patterns bleed right up to each other (Ben, on 9B).
 
 ### Round 102 (21 Dec 2026): crisp type on graphic posters; shapes that belong to the story; Japanese only as a light touch
 - **Design it crisp, then add texture that can't touch an edge** (Ben, 21 Dec, on the moodboard-led 080s: "design everything

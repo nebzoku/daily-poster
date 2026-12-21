@@ -134,3 +134,5 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 080 fourth round (Ben, 21 Dec, STYLE Round 103): paper and ink texture back over sharp artwork on 4, 7, 8, 9, 10 (paperTexture, uncoated); 9's checkerboard now has four nested square masks turned 45 / 0 / 45 / 0 degrees with thin gaps, still in five colourways (E with bigger squares).
 
 080 concept 9 again (Ben, 21 Dec): the nested masks no longer turn; they sit on the brief grid (six, four and two cells wide and tall) and only the checkerboard inside them turns, 45 / 0 / 45. A to D grid-cell rectangles, E square tiles.
+
+080 9B (Ben, 21 Dec: "9b is best"): the gap round each mask removed, the patterns bleed edge to edge.

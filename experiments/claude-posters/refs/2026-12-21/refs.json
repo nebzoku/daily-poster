@@ -2,13 +2,13 @@
   "date": "2026-12-21",
   "queries": [
     "sailing boats crowded harbour aerial view",
-    "vintage seaside holidaymakers on beach",
-    "anchor close up rusty chain",
-    "old cast iron street lamp low angle",
+    "vintage anchor close up rusty",
+    "cast iron street lamp low angle",
+    "Edwardian holidaymakers beach sitting deckchairs",
+    "child holding parent's hand seaside",
     "empty town centre cobbled street",
-    "fishing boat mast worm's eye",
-    "harbour quay top down boats",
-    "woman holding hat seaside promenade"
+    "worm's eye view sailing boat mast",
+    "top down fishing harbour boats"
   ],
   "refs": [
     {
@@ -85,93 +85,93 @@
     },
     {
       "file": "ref-09.jpg",
-      "title": "people on beach during daytime",
-      "credit": "Boston Public Library",
+      "title": "a broken umbrella sitting on top of a sandy beach",
+      "credit": "Armands Brants",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/people-on-beach-during-daytime-5SNEVZXLsIY?utm_source=daily_poster&utm_medium=referral",
-      "query": "vintage seaside holidaymakers on beach"
+      "page": "https://unsplash.com/photos/a-broken-umbrella-sitting-on-top-of-a-sandy-beach-BX8w_quWj_c?utm_source=daily_poster&utm_medium=referral",
+      "query": "vintage anchor close up rusty"
     },
     {
       "file": "ref-10.jpg",
-      "title": "people on beach with umbrella painting",
-      "credit": "Boston Public Library",
+      "title": "brass anchor near beige wall",
+      "credit": "Rostyslav Kondrat",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/people-on-beach-with-umbrella-painting-SlY7LbKRvGs?utm_source=daily_poster&utm_medium=referral",
-      "query": "vintage seaside holidaymakers on beach"
+      "page": "https://unsplash.com/photos/brass-anchor-near-beige-wall-mxuwZ15w_U8?utm_source=daily_poster&utm_medium=referral",
+      "query": "vintage anchor close up rusty"
     },
     {
       "file": "ref-11.jpg",
-      "title": "Crowded beach with people sunbathing under umbrellas",
-      "credit": "Rae Bush",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/crowded-beach-with-people-sunbathing-under-umbrellas-_ZrtlLGOz6E?utm_source=daily_poster&utm_medium=referral",
-      "query": "vintage seaside holidaymakers on beach"
-    },
-    {
-      "file": "ref-12.jpg",
       "title": "brown anchor",
       "credit": "Grant Durr",
       "source": "Unsplash",
       "licence": "Unsplash License",
       "page": "https://unsplash.com/photos/brown-anchor-21ztbENjzeI?utm_source=daily_poster&utm_medium=referral",
-      "query": "anchor close up rusty chain"
+      "query": "vintage anchor close up rusty"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "Arts et Métiers (Ancien Modèle), 1864",
+      "credit": "Charles Marville",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/288026",
+      "query": "cast iron street lamp low angle"
     },
     {
       "file": "ref-13.jpg",
-      "title": "black metal chain on grey concrete floor",
-      "credit": "Sophie Walker",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/black-metal-chain-on-grey-concrete-floor-3NjBnYmbsDg?utm_source=daily_poster&utm_medium=referral",
-      "query": "anchor close up rusty chain"
+      "title": "Bronze frog, ca. 575–550 BCE",
+      "credit": "Etruscan",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/247068",
+      "query": "cast iron street lamp low angle"
     },
     {
       "file": "ref-14.jpg",
-      "title": "blue and brown metal chain link fence",
-      "credit": "Zdeněk Macháček",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/blue-and-brown-metal-chain-link-fence-PEy4qZCLXss?utm_source=daily_poster&utm_medium=referral",
-      "query": "anchor close up rusty chain"
+      "title": "[Street with Lamp Post and Wine Shop], 1850s",
+      "credit": "Unknown",
+      "source": "The Met",
+      "licence": "CC0",
+      "page": "https://www.metmuseum.org/art/collection/search/631027",
+      "query": "cast iron street lamp low angle"
     },
     {
       "file": "ref-15.jpg",
-      "title": "A street lamp silhouetted against a clear blue sky",
-      "credit": "Oleksii Tsaryuk",
+      "title": "chairs on a beach",
+      "credit": "Raymond Kotewicz",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/a-street-lamp-silhouetted-against-a-clear-blue-sky-YlEhcg3puz4?utm_source=daily_poster&utm_medium=referral",
-      "query": "old cast iron street lamp low angle"
+      "page": "https://unsplash.com/photos/chairs-on-a-beach-F2KX8iI1gbU?utm_source=daily_poster&utm_medium=referral",
+      "query": "Edwardian holidaymakers beach sitting deckchairs"
     },
     {
       "file": "ref-16.jpg",
-      "title": "A vintage black metal street lamp with two glass globes against a clear blue sky",
-      "credit": "Jonah Townsley",
+      "title": "blue and white striped folding chair on beach during daytime",
+      "credit": "Ekkanat Sartsoongnern",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/vintage-black-metal-street-lamp--pHzQkgnhUE?utm_source=daily_poster&utm_medium=referral",
-      "query": "old cast iron street lamp low angle"
+      "page": "https://unsplash.com/photos/blue-and-white-striped-folding-chair-on-beach-during-daytime-MqzoxlkBNAA?utm_source=daily_poster&utm_medium=referral",
+      "query": "Edwardian holidaymakers beach sitting deckchairs"
     },
     {
       "file": "ref-17.jpg",
-      "title": "An ornate metal street lamp with three glass globes against a pale sky",
-      "credit": "Jonah Townsley",
+      "title": "two beach chairs sitting on top of a sandy beach",
+      "credit": "David S",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/ornate-metal-street-lamp-with-globes-kjHuE0wtaOE?utm_source=daily_poster&utm_medium=referral",
-      "query": "old cast iron street lamp low angle"
+      "page": "https://unsplash.com/photos/two-beach-chairs-sitting-on-top-of-a-sandy-beach-stWOUCV9iRc?utm_source=daily_poster&utm_medium=referral",
+      "query": "Edwardian holidaymakers beach sitting deckchairs"
     },
     {
       "file": "ref-18.jpg",
-      "title": "Town square with buildings lit up at night",
-      "credit": "Lutz Stallknecht",
+      "title": "a person holding the hand of another person on a boat",
+      "credit": "Mahdi Baghaeian",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "page": "https://unsplash.com/photos/town-square-with-buildings-lit-up-at-night-oWBzQZU3rP4?utm_source=daily_poster&utm_medium=referral",
-      "query": "empty town centre cobbled street"
+      "page": "https://unsplash.com/photos/a-person-holding-the-hand-of-another-person-on-a-boat-fsTpZIr21OI?utm_source=daily_poster&utm_medium=referral",
+      "query": "child holding parent's hand seaside"
     }
   ]
 }

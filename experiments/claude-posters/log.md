@@ -147,3 +147,5 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 080 8C (Ben, 21 Dec): 8B with each black marker filling one whole pixel, type standing on its bottom edge. In the archive and the carousel in place of 8A (Ben: yes).
 
 080 8C making-of reel (Ben, 21 Dec: "interested to see it"): lab/deliver/reel/080-c8-c-making-of.mp4, 29.1 s with the texture close-up, sent to him. It is the 080 reel, Wed 23 Dec 17:00 (Ben: yes); 9B's is a spare.
+
+080 9D, 9E, 9F (Ben, 21 Dec: 9B's bottom is empty, one colour per column for legibility): darker grey board, columns lime / red / pale pink, sublines set whole. D: "traffic came" on the bottom margin; E: columns step down the page; F: Thomas Sutton's Harbor Scene (ca. 1855, The Met) in the black squares of the bottom two rows. Sent to him; 9B still in the archive and carousel.

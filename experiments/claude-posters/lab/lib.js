@@ -1672,3 +1672,25 @@ function paperTexture(g, kind = 'uncoated', seedN = 1, { ink = 0.1, paper: pa = 
     c.g.putImageData(id, 0, 0); draw(g, c, 'soft-light', 0.9); draw(g, c, 'overlay', 0.25); }
   if (pa) { const t = canvas(); draw(t.g, g.canvas); stock(t.g, kind, seedN); draw(g, t, 'source-over', pa); }
 }
+
+// ---------- print edges on a sliding scale of type size (Ben, 21 Dec 2026, STYLE Round 104) ----------
+// "we have lost some nice detail in the print edges now the type is so crisp ... a sliding scale ... depending on its size":
+// small type as drawn, mid sizes with a little print edge, display type with the full print finish.
+// edgeFor(size): how far (design px) an edge may wander at a type size: 0 up to 20 px, about 0.2 at 47, 1 by 120.
+const edgeFor = (size) => (size <= 20 ? 0 : Math.min(1, Math.pow((size - 20) / 100, 1.25)));
+// inkEdge(mask, px, seedN): the mask with its edge roughened by up to about px, plus a few pinholes. Nothing spreads: the
+// letters keep their weight and never run together. px 0 returns the mask untouched.
+function inkEdge(mask, px, seedN = 1, holes = 1) {
+  if (px <= 0.02) return mask;
+  seed(seedN * 877 + 11); const c = canvas(mask.width / K, mask.height / K), g = c.g, s = 0.35 + px * 0.55; g.filter = `blur(${s * K}px)`; draw(g, mask); g.filter = 'none';
+  const w = c.width, h = c.height, a = noise(0.6 + px * 0.35, w / K, h / K), b = noise(2 + px * 2.2, w / K, h / K), id = g.getImageData(0, 0, w, h), d = id.data, amp = Math.min(0.42, px / (s * 2.5));
+  for (let p = 0; p < a.length; p++) { const v = d[p * 4 + 3] / 255; if (!v) continue; const n = (a[p] - 0.5) * 1.5 + (b[p] - 0.5) * 0.9; let o = smooth(0.4, 0.6, v + n * 2 * amp); if (v > 0.95 && holes && a[p] < 0.055 * px) o *= 0.5; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = 255; d[p * 4 + 3] = o * 255; }
+  g.putImageData(id, 0, 0); return c;
+}
+// typePrint(mask, size, colour, o): a layer of type printed for its size: display type (120 px and up) through the full
+// print finish (printHead, o.finish), smaller type through inkEdge. The type is printed WHOLE, so where it flips colour over
+// shapes, make one layer per colour and clip each with the (printed) shape mask: no plates meet, so no rims or blobs.
+function typePrint(mask, size, colour, { finish = 'riso', bg = '#000000', seed: sd = 1 } = {}) {
+  if (size >= 120) { const c = canvas(); printHead(c.g, inkEdge(mask, 0.55, sd), colour, finish, { bg, seed: sd }); return c; }
+  return tint(inkEdge(mask, edgeFor(size), sd), colour);
+}

@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 104 (21 Dec 2026): print edges on a sliding scale of type size
+- **How rough a letter's edge is depends on how big it is** (Ben, 21 Dec, after Round 103: "we have lost some nice detail in the
+  print edges now as the type is so crisp ... a sliding scale of noise around the type depending on its size, with smaller sublines
+  having barely anything, mid range size type having some and then large type being treated as it has been up to this point").
+  `typePrint(mask, size, colour, { finish })` in `lib.js`: up to 20 px exactly as drawn; mid sizes (about 25 to 100 px) a slight
+  edge (`edgeFor(size)`, 0.2 px at 47); display type (120 px and up) the full print finish with a visible edge.
+- **Print each piece of type whole, then clip it where it flips colour**, never as colour plates: that is what caused the rims and
+  blobs (Round 103). Background shapes get a light edge too, no specks. `paperTexture()` still goes over everything last.
+- Turned on per colourway with `"edges": true` (080 templates 7, 9 and 10). Level chosen by eye: the first try made the middle type
+  rougher than the headline, the second made the headline look torn. Ben's verdict on the final level is still to come.
+
 ### Round 103 (21 Dec 2026): texture back on, but only as light and shade over sharp artwork
 - **Graphic posters keep the paper and ink texture; the type keeps its edges** (Ben, 21 Dec: "can we add the texture back in? But
   without the type getting messed up"). Draw everything sharp, then finish with `paperTexture(g, stock, seed, { ink })` in

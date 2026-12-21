@@ -46,7 +46,7 @@ window.POSTER = async () => {
   if (C.jp) { const F = new FontFace('Noto JP Black', 'url(node_modules/@fontsource/noto-sans-jp/files/noto-sans-jp-japanese-900-normal.woff2)'); document.fonts.add(await F.load());
     jp.g.font = `${C.jp.size}px "Noto JP Black"`; jp.g.fillStyle = '#fff'; jp.g.textAlign = 'center'; jp.g.textBaseline = 'middle';
     C.jp.lines.forEach((ln, i) => [...ln].forEach((ch, j) => { const x = M + C.jp.c * GX32 - C.jp.size / 2 - i * C.jp.size * 1.4, y = M + C.jp.r * GY32 + (j + 0.5) * C.jp.size * 1.08; if (ch === '、') jp.g.fillText(ch, x + C.jp.size * 0.6, y - C.jp.size * 0.6); else jp.g.fillText(ch, x, y); })); }
-  const comp = (q) => { draw(q, tint(hS, C.type)); draw(q, tint(hR, C.type2)); if (C.jp) draw(q, tint(jp, C.jp.col)); draw(q, tint(fp, C.pen)); draw(q, tint(fo, C.penLine)); draw(q, sm); };
+  const comp = (q) => { draw(q, C.edges ? typePrint(hS, HS.size, C.type, { finish: 'riso', bg: C.bg, seed: 8105 }) : tint(hS, C.type)); draw(q, tint(hR, C.type2)); if (C.jp) draw(q, tint(jp, C.jp.col)); draw(q, tint(fp, C.pen)); draw(q, tint(C.edges ? inkEdge(fo, 0.35, 8106) : fo, C.penLine)); draw(q, sm); };
   comp(g); snap('text-small', out);
   snap('printed', out);
   paperTexture(g, 'uncoated', 8103, { ink: 0.11 }); snap('final', out); return out;

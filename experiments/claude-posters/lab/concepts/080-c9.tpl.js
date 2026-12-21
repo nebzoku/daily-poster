@@ -26,14 +26,20 @@ window.POSTER = async () => {
   const HS = inkSafe(['traffic came'], { ...o, size: 190 }, W - 2 * M, { preset: 'clean', wear: 0.05, spread: 0.05 }), l1 = setOptical('Before the', { ...HS.o, size: HS.size, gap: HS.gap });
   const h1 = canvas(), h2 = canvas(), base = (t) => t.base - t.box.y, b1 = M + base(l1), R = [place(h1, l1, { left: M, top: M }), place(h2, HS.lines[0], { right: W - M, top: b1 + HS.size * 0.86 - base(HS.lines[0]) })];
   // columns: the three sublines, large and tight, ragged; every other one flips
-  const solidM = canvas(), flipM = canvas(), colSnaps = [], S = C.cs, colW = (W - 2 * M - 2 * 20) / 3; C.info = [];
+  const solidM = canvas(), flipM = canvas(), colSnaps = [], tagM = canvas(), S = C.cs, colW = (W - 2 * M - 2 * 20) / 3; C.info = [];
   const lines = (t) => { const m = canvas(10, 10).g; m.font = `${S}px "${D}"`; m.letterSpacing = `${-0.02 * S}px`; return breakLines(m, t, colW); };
-  C.cols.forEach((col, i) => { let y = M + C.top * GY32; const x = M + i * (colW + 20); col.forEach(([t, kind]) => { const m = kind === 'flip' ? flipM : solidM, sz = kind === 'tag' ? 20 : S, L = kind === 'tag' ? [t] : lines(t); const mk = m; const b = block(mk.g, L, x, y, { font: D, size: sz, weight: 400, lead: 0.98, color: '#fff' }); y = b.y + b.h + (kind === 'tag' ? 16 : 44); }); if (CAPTURE) { const a = canvas(), b = canvas(); draw(a.g, solidM); draw(b.g, flipM); colSnaps.push([a, b]); } });
+  C.cols.forEach((col, i) => { let y = M + C.top * GY32; const x = M + i * (colW + 20); col.forEach(([t, kind]) => { const m = kind === 'flip' ? flipM : solidM, sz = kind === 'tag' ? 20 : S, L = kind === 'tag' ? [t] : lines(t); const mk = m; if (kind === 'tag') block(tagM.g, L, x, y, { font: D, size: sz, weight: 400, lead: 0.98, color: '#fff' }); const b = block(mk.g, L, x, y, { font: D, size: sz, weight: 400, lead: 0.98, color: '#fff' }); y = b.y + b.h + (kind === 'tag' ? 16 : 44); }); if (CAPTURE) { const a = canvas(), b = canvas(); draw(a.g, solidM); draw(b.g, flipM); colSnaps.push([a, b]); } });
   const lay = (q, mask, c1, c2) => { draw(q, tint(cut(mask, shapes), c1)); draw(q, tint(inter(mask, shapes), c2)); };
   colSnaps.forEach(([a, b], i) => { const p = canvas(); draw(p.g, out); lay(p.g, b, C.fb, C.fi); draw(p.g, tint(a, C.text)); snap(`text-col-${i + 1}`, p); });
   lay(g, flipM, C.fb, C.fi); draw(g, tint(solidM, C.text));
   { const l = canvas(); draw(l.g, tint(h1, C.hl)); lay(l.g, h2, C.fb, C.fi); snapLines(l, R); }
   lay(g, h2, C.fb, C.fi); draw(g, tint(h1, C.hl));
+  // print edges by size (STYLE Round 104): the finished sheet is laid down again, layer by layer
+  if (C.edges) { const F = C.finish2 || 'riso', sh = inkEdge(shapes, 0.3, 8101, 0); g.fillStyle = C.bg; g.fillRect(0, 0, W, H); draw(g, tint(sh, C.ink));
+    const flip = (m, size, c1, c2, sd) => { draw(g, cut(typePrint(m, size, c1, { finish: F, bg: C.bg, seed: sd }), sh)); draw(g, inter(typePrint(m, size, c2, { finish: F, bg: C.ink, seed: sd }), sh)); };
+    const tag = canvas(), col = canvas(); draw(tag.g, tagM); draw(col.g, cut(solidM, tagM));
+    flip(flipM, C.cs, C.fb, C.fi, 8102); draw(g, typePrint(col, C.cs, C.text, { seed: 8103 })); draw(g, tint(tag, C.text));
+    flip(h2, HS.size, C.fb, C.fi, 8104); draw(g, typePrint(h1, HS.size, C.hl, { finish: F, bg: C.bg, seed: 8105 })); }
   inkTrials(out, (q, k) => paperTexture(q, 'uncoated', 8093, { ink: 0.08 * (k > 1.5 ? 3 : k > 1 ? 1.8 : 0.25), paper: 0 }));
   paperTexture(g, 'uncoated', 8093, { ink: 0.08, paper: 0 }); snap('printed', out);
   paperTexture(g, 'uncoated', 8093, { ink: 0 }); snap('final', out); return out;

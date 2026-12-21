@@ -65,6 +65,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 078 Ice Age Survivor Underfoot, making-of reel of 3C (artboard-first, no node graph by the trial; Ben, 19 Dec: moved from 1A to 3C after 1A's leg; 3C also leads the carousel, his call; site/media/ig/078-ice-age-survivor-underfoot-making-of.mp4) | 19 Dec | 21 Dec | Mon 21 Dec, 17:00 | sent to Ben 19 Dec |
 | 079 The Moon Draws Near, moving poster as a Reel (1B, the turning moon with the words drawing in, Ben 20 Dec; 9:16: lab/deliver/motion/079-c1-b-motion-reel.mp4, cover 079-c1-b-motion-reel-cover.jpg; no carousel on a moving day, Round 61) | 20 Dec | 21 Dec | Mon 21 Dec, 13:00 | sent to Ben 20 Dec |
 | 079 Closest Moon in Eight Years, making-of reel of 3C (Ben, 20 Dec: the reel goes to concept 3, not the moving poster; artboard-first, 23.1 s; site/media/ig/079-closest-moon-in-eight-years-making-of.mp4) | 20 Dec | 22 Dec | Tue 22 Dec, 17:00 | sent to Ben 20 Dec |
+| 080 Before the Traffic Came, making-of reel of 9B (Ben, 21 Dec: yes; 7A leads the carousel, Round 86; artboard-first, 24.8 s; site/media/ig/080-before-the-traffic-came-making-of.mp4) | 21 Dec | 23 Dec | Wed 23 Dec, 17:00 | sent to Ben 21 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

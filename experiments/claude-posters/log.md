@@ -138,3 +138,5 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 080 9B (Ben, 21 Dec: "9b is best"): the gap round each mask removed, the patterns bleed edge to edge.
 
 080 picks (Ben, 21 Dec): 9B, 7A, 8A and 10C ("the red one with the square shapes ... the pixelated one ... the third of concept 10 ... we could do 4"). The making-of reel is 9B's, once he says yes. extras.py now takes two-digit concept numbers.
+
+080 9B making-of reel (Ben, 21 Dec: yes): one tile dragged out, copied into a row and a board, then the pattern in each mask turned in place. For it the three text columns moved down half a 32-grid row (23 px) so their first caps sit on a grid line (Round 91); archive image and close-ups remade to match.

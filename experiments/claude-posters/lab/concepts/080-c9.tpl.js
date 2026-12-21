@@ -14,17 +14,27 @@ window.POSTER = async () => {
   const board = (q, turned) => { q.save(); q.translate(cx, cy); if (turned) q.rotate(Math.PI / 4); q.fillStyle = '#fff'; for (let y = -16; y < 16; y++) for (let x = -16; x < 16; x++) if ((x + y) & 1) q.fillRect(x * tw, y * th, tw, th); q.restore(); };
   board(art.g, false);
   C.masks.forEach(([hw, hh, turned]) => { const q = art.g, r = [cx - hw * COL, cy - hh * ROW, 2 * hw * COL, 2 * hh * ROW]; q.clearRect(r[0] - C.gapw / 2, r[1] - C.gapw / 2, r[2] + C.gapw, r[3] + C.gapw); q.save(); q.beginPath(); q.rect(r[0] + C.gapw / 2, r[1] + C.gapw / 2, r[2] - C.gapw, r[3] - C.gapw); q.clip(); board(q, turned); q.restore(); });
-  const shapes = art; draw(g, tint(shapes, C.ink)); snap('shape-prints', out);
+  const shapes = art;
+  if (CAPTURE) {   // the build, for the reel: one tile, its copies, then each mask's pattern turned in place
+    const sheet = (m, nm) => { const p = canvas(); draw(p.g, out); draw(p.g, tint(m, C.ink)); snap(nm, p); }, tiles = (fn) => { const c = canvas(); c.g.fillStyle = '#fff'; for (let y = -16; y < 16; y++) for (let x = -16; x < 16; x++) if (((x + y) & 1) && fn(x, y)) c.g.fillRect(cx + x * tw, cy + y * th, tw, th); return c; };
+    sheet(tiles((x, y) => y === -3 && x === -4), 'shape-tile'); sheet(tiles((x, y) => y === -3), 'place-row'); sheet(tiles(() => true), 'place-rows');
+    const st = tiles(() => true), turn = (m, [hw, hh], deg) => { const c = canvas(), q = c.g; draw(q, m); const b = [cx - hw * COL, cy - hh * ROW, 2 * hw * COL, 2 * hh * ROW]; q.clearRect(...b); q.save(); q.beginPath(); q.rect(...b); q.clip(); q.translate(cx, cy); q.rotate(deg * Math.PI / 180); q.fillStyle = '#fff'; for (let y = -16; y < 16; y++) for (let x = -16; x < 16; x++) if ((x + y) & 1) q.fillRect(x * tw, y * th, tw, th); q.restore(); return c; };
+    let cur = st; C.masks.forEach((k, i) => { (k[2] ? [10, 25, 60, 45] : [30, 15, -10, 0]).forEach((d, j) => sheet(turn(cur, k, d), `step-mask${'abc'[i]}-${j + 1}`)); cur = turn(cur, k, k[2] ? 45 : 0); });
+  }
+  draw(g, tint(shapes, C.ink)); if (!CAPTURE) snap('shape-prints', out);
   const o = { font: D, weight: 400, gap: 22, minGap: 9, word: 0.22 };
   const HS = inkSafe(['traffic came'], { ...o, size: 190 }, W - 2 * M, { preset: 'clean', wear: 0.05, spread: 0.05 }), l1 = setOptical('Before the', { ...HS.o, size: HS.size, gap: HS.gap });
   const h1 = canvas(), h2 = canvas(), base = (t) => t.base - t.box.y, b1 = M + base(l1), R = [place(h1, l1, { left: M, top: M }), place(h2, HS.lines[0], { right: W - M, top: b1 + HS.size * 0.86 - base(HS.lines[0]) })];
   // columns: the three sublines, large and tight, ragged; every other one flips
-  const solidM = canvas(), flipM = canvas(), S = C.cs, colW = (W - 2 * M - 2 * 20) / 3; C.info = [];
+  const solidM = canvas(), flipM = canvas(), colSnaps = [], S = C.cs, colW = (W - 2 * M - 2 * 20) / 3; C.info = [];
   const lines = (t) => { const m = canvas(10, 10).g; m.font = `${S}px "${D}"`; m.letterSpacing = `${-0.02 * S}px`; return breakLines(m, t, colW); };
-  C.cols.forEach((col, i) => { let y = M + C.top * GY32; const x = M + i * (colW + 20); col.forEach(([t, kind]) => { const m = kind === 'flip' ? flipM : solidM, sz = kind === 'tag' ? 20 : S, L = kind === 'tag' ? [t] : lines(t); const mk = m; const b = block(mk.g, L, x, y, { font: D, size: sz, weight: 400, lead: 0.98, color: '#fff' }); y = b.y + b.h + (kind === 'tag' ? 16 : 44); }); });
+  C.cols.forEach((col, i) => { let y = M + C.top * GY32; const x = M + i * (colW + 20); col.forEach(([t, kind]) => { const m = kind === 'flip' ? flipM : solidM, sz = kind === 'tag' ? 20 : S, L = kind === 'tag' ? [t] : lines(t); const mk = m; const b = block(mk.g, L, x, y, { font: D, size: sz, weight: 400, lead: 0.98, color: '#fff' }); y = b.y + b.h + (kind === 'tag' ? 16 : 44); }); if (CAPTURE) { const a = canvas(), b = canvas(); draw(a.g, solidM); draw(b.g, flipM); colSnaps.push([a, b]); } });
   const lay = (q, mask, c1, c2) => { draw(q, tint(cut(mask, shapes), c1)); draw(q, tint(inter(mask, shapes), c2)); };
-  lay(g, flipM, C.fb, C.fi); draw(g, tint(solidM, C.text)); snap('text-columns', out);
-  snapLines(union(tint(h1, C.hl), tint(h2, C.text)), R);
-  lay(g, h2, C.fb, C.fi); draw(g, tint(h1, C.hl)); snap('printed', out);
-  paperTexture(g, 'uncoated', 8093, { ink: 0.08 }); snap('final', out); return out;
+  colSnaps.forEach(([a, b], i) => { const p = canvas(); draw(p.g, out); lay(p.g, b, C.fb, C.fi); draw(p.g, tint(a, C.text)); snap(`text-col-${i + 1}`, p); });
+  lay(g, flipM, C.fb, C.fi); draw(g, tint(solidM, C.text));
+  { const l = canvas(); draw(l.g, tint(h1, C.hl)); lay(l.g, h2, C.fb, C.fi); snapLines(l, R); }
+  lay(g, h2, C.fb, C.fi); draw(g, tint(h1, C.hl));
+  inkTrials(out, (q, k) => paperTexture(q, 'uncoated', 8093, { ink: 0.08 * (k > 1.5 ? 3 : k > 1 ? 1.8 : 0.25), paper: 0 }));
+  paperTexture(g, 'uncoated', 8093, { ink: 0.08, paper: 0 }); snap('printed', out);
+  paperTexture(g, 'uncoated', 8093, { ink: 0 }); snap('final', out); return out;
 };

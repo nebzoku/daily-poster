@@ -197,3 +197,19 @@ Teixinha, National Museum in Gdańsk, Gaspard Premier; the in-use pages not fetc
 - Pairs well with: Neue Montreal, Editorial New, Pangram Sans Rounded, Pangram Sans.
 - Used 080 c3 (Harbours / full of sail): Extrabold Italic, sentence case, 232 px, two lines interlocked; the f's long
   tail reaches the left margin. Neue Montreal Text Bold for the small type (heavy textured stock, Round 100).
+
+## Altera (Pangram Pangram), 22 Dec 2026
+- Nine sub-families of 8 styles each (Sans, Sleek, Elegant, Wedge, Text, Ancient, Serif, Carve, Sharpe) plus variable
+  cuts; Regular and Bold are the weights the page calls out (the Essentials pack). Samples in sentence case ("Few black
+  taxis drive up major roads on quiet hazy nights."), Sans and Serif sharing the same sentence. All-purpose: "from
+  understated editorial text to bold identities, expressive headlines". No in-use project named for it on the page.
+- Pairs well with: Neue Montreal, Editorial New, Editorial Old, Frama. Text cut for small type: Altera Text.
+- Used 081 c1 (Lessons / set in stone): Altera Carve Bold, sentence case, 200 px centred block on the top margin; Carve
+  is a chunky, soft-wedged serif with chiselled terminals. At 200 px the long line needed only gap 31 to reach the
+  margins; small type in Altera Text Regular at 16 px.
+
+## Right Serif, used 081 c2 (22 Dec 2026)
+- Bold (normal width), sentence case, 128 px, Beneath Alexander's edge to edge by opening the tracking (gap 22) rather
+  than the word space. Medium needed a very wide word space at the same size; Compact Black reads close to Altera Carve.
+- Neue World Semi Condensed Ultrabold was tried for the same line and dropped: its hairlines vanish under an ink edge
+  and the letters break apart (A, x) on newsprint.

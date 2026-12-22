@@ -1,0 +1,1235 @@
+{
+ "c1": {
+  "a": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Lessons",
+    "set",
+    "in stone"
+   ],
+   "hand": {
+    "x": 166,
+    "y": 200,
+    "s": 0.533
+   },
+   "edge": {
+    "row": 43,
+    "slope": 0.25,
+    "loose": 5
+   },
+   "joint": 0.8,
+   "smallRow": 8,
+   "paper": "#F6F3F1",
+   "type": "#F33496",
+   "text": "#370E21",
+   "line": "#370E21",
+   "shade": "#E1BFCA",
+   "shade2": "#BC9FA9",
+   "stone": "#FFFFFF",
+   "stone2": "#FFD9E6",
+   "grout": "#BC9FA9"
+  },
+  "b": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Lessons",
+    "set",
+    "in stone"
+   ],
+   "hand": {
+    "x": 166,
+    "y": 200,
+    "s": 0.533
+   },
+   "edge": {
+    "row": 43,
+    "slope": 0.25,
+    "loose": 5
+   },
+   "joint": 0.8,
+   "smallRow": 8,
+   "paper": "#FFD9E6",
+   "type": "#370E21",
+   "text": "#370E21",
+   "line": "#370E21",
+   "shade": "#F33496",
+   "shade2": "#D62D83",
+   "stone": "#FFFFFF",
+   "stone2": "#FFF1F5",
+   "grout": "#E1BFCA"
+  },
+  "c": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Lessons",
+    "set",
+    "in stone"
+   ],
+   "hand": {
+    "x": 166,
+    "y": 200,
+    "s": 0.533
+   },
+   "edge": {
+    "row": 43,
+    "slope": 0.25,
+    "loose": 5
+   },
+   "joint": 0.8,
+   "smallRow": 8,
+   "paper": "#E9E7E8",
+   "type": "#000000",
+   "text": "#000000",
+   "line": "#000000",
+   "shade": "#F33496",
+   "shade2": "#F79ABE",
+   "stone": "#FFF1F5",
+   "stone2": "#FFD9E6",
+   "grout": "#B1ABAD"
+  },
+  "d": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Lessons",
+    "set",
+    "in stone"
+   ],
+   "hand": {
+    "x": 166,
+    "y": 200,
+    "s": 0.533
+   },
+   "edge": {
+    "row": 43,
+    "slope": 0.25,
+    "loose": 5
+   },
+   "joint": 0.8,
+   "smallRow": 8,
+   "paper": "#D9D7D1",
+   "type": "#1C1C18",
+   "text": "#1C1C18",
+   "line": "#1C1C18",
+   "shade": "#A9A7A1",
+   "shade2": "#8A8882",
+   "stone": "#FFFFFF",
+   "stone2": "#EEECE6",
+   "grout": "#A9A7A1",
+   "mono": true
+  }
+ },
+ "c2": {
+  "a": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "Thousands of tiny pieces of coloured stone, laid more than two thousand years ago, are now back in daylight.",
+   "lines": [
+    "Stones that",
+    "remember",
+    "Aristotle"
+   ],
+   "step": [
+    4,
+    2
+   ],
+   "lead": 10,
+   "pick": 5,
+   "subW": 220,
+   "subLines": 6,
+   "frag": {
+    "c": 9,
+    "r": 14.5,
+    "cols": 19,
+    "thr": 0.42,
+    "noise": 0.1,
+    "red": 0.74,
+    "dusty": 0.88
+   },
+   "dusty": 6,
+   "tess": [
+    [
+     [
+      238,
+      368
+     ],
+     [
+      480,
+      388
+     ],
+     [
+      492,
+      520
+     ],
+     [
+      506,
+      684
+     ],
+     [
+      420,
+      676
+     ],
+     [
+      226,
+      614
+     ]
+    ],
+    [
+     [
+      496,
+      362
+     ],
+     [
+      560,
+      350
+     ],
+     [
+      788,
+      346
+     ],
+     [
+      782,
+      440
+     ],
+     [
+      790,
+      600
+     ],
+     [
+      700,
+      606
+     ],
+     [
+      640,
+      612
+     ],
+     [
+      518,
+      626
+     ],
+     [
+      506,
+      520
+     ]
+    ],
+    [
+     [
+      820,
+      336
+     ],
+     [
+      1050,
+      350
+     ],
+     [
+      1036,
+      480
+     ],
+     [
+      1030,
+      612
+     ],
+     [
+      900,
+      584
+     ],
+     [
+      812,
+      556
+     ]
+    ],
+    [
+     [
+      330,
+      694
+     ],
+     [
+      480,
+      696
+     ],
+     [
+      560,
+      656
+     ],
+     [
+      690,
+      648
+     ],
+     [
+      738,
+      740
+     ],
+     [
+      716,
+      840
+     ],
+     [
+      706,
+      966
+     ],
+     [
+      500,
+      950
+     ],
+     [
+      330,
+      952
+     ]
+    ],
+    [
+     [
+      764,
+      664
+     ],
+     [
+      940,
+      676
+     ],
+     [
+      922,
+      820
+     ],
+     [
+      926,
+      946
+     ],
+     [
+      760,
+      934
+     ]
+    ],
+    [
+     [
+      958,
+      632
+     ],
+     [
+      1204,
+      632
+     ],
+     [
+      1204,
+      760
+     ],
+     [
+      1196,
+      896
+     ],
+     [
+      960,
+      912
+     ],
+     [
+      944,
+      800
+     ],
+     [
+      966,
+      740
+     ]
+    ],
+    [
+     [
+      700,
+      980
+     ],
+     [
+      940,
+      968
+     ],
+     [
+      980,
+      1150
+     ],
+     [
+      960,
+      1220
+     ],
+     [
+      900,
+      1258
+     ],
+     [
+      680,
+      1220
+     ]
+    ]
+   ],
+   "paper": "#F3F0F0",
+   "type": "#000000",
+   "text": "#000000",
+   "echo": "#FACDDD",
+   "stone": "#FFFFFF",
+   "ink": "#000000",
+   "tile": "#F33496"
+  },
+  "b": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "Thousands of tiny pieces of coloured stone, laid more than two thousand years ago, are now back in daylight.",
+   "lines": [
+    "Stones that",
+    "remember",
+    "Aristotle"
+   ],
+   "step": [
+    4,
+    2
+   ],
+   "lead": 10,
+   "pick": 5,
+   "subW": 220,
+   "subLines": 6,
+   "frag": {
+    "c": 9,
+    "r": 14.5,
+    "cols": 19,
+    "thr": 0.42,
+    "noise": 0.1,
+    "red": 0.74,
+    "dusty": 0.88
+   },
+   "dusty": 6,
+   "tess": [
+    [
+     [
+      238,
+      368
+     ],
+     [
+      480,
+      388
+     ],
+     [
+      492,
+      520
+     ],
+     [
+      506,
+      684
+     ],
+     [
+      420,
+      676
+     ],
+     [
+      226,
+      614
+     ]
+    ],
+    [
+     [
+      496,
+      362
+     ],
+     [
+      560,
+      350
+     ],
+     [
+      788,
+      346
+     ],
+     [
+      782,
+      440
+     ],
+     [
+      790,
+      600
+     ],
+     [
+      700,
+      606
+     ],
+     [
+      640,
+      612
+     ],
+     [
+      518,
+      626
+     ],
+     [
+      506,
+      520
+     ]
+    ],
+    [
+     [
+      820,
+      336
+     ],
+     [
+      1050,
+      350
+     ],
+     [
+      1036,
+      480
+     ],
+     [
+      1030,
+      612
+     ],
+     [
+      900,
+      584
+     ],
+     [
+      812,
+      556
+     ]
+    ],
+    [
+     [
+      330,
+      694
+     ],
+     [
+      480,
+      696
+     ],
+     [
+      560,
+      656
+     ],
+     [
+      690,
+      648
+     ],
+     [
+      738,
+      740
+     ],
+     [
+      716,
+      840
+     ],
+     [
+      706,
+      966
+     ],
+     [
+      500,
+      950
+     ],
+     [
+      330,
+      952
+     ]
+    ],
+    [
+     [
+      764,
+      664
+     ],
+     [
+      940,
+      676
+     ],
+     [
+      922,
+      820
+     ],
+     [
+      926,
+      946
+     ],
+     [
+      760,
+      934
+     ]
+    ],
+    [
+     [
+      958,
+      632
+     ],
+     [
+      1204,
+      632
+     ],
+     [
+      1204,
+      760
+     ],
+     [
+      1196,
+      896
+     ],
+     [
+      960,
+      912
+     ],
+     [
+      944,
+      800
+     ],
+     [
+      966,
+      740
+     ]
+    ],
+    [
+     [
+      700,
+      980
+     ],
+     [
+      940,
+      968
+     ],
+     [
+      980,
+      1150
+     ],
+     [
+      960,
+      1220
+     ],
+     [
+      900,
+      1258
+     ],
+     [
+      680,
+      1220
+     ]
+    ]
+   ],
+   "paper": "#FFF1F5",
+   "type": "#F33496",
+   "text": "#370E21",
+   "echo": "#FACDDD",
+   "stone": "#FFFFFF",
+   "ink": "#370E21",
+   "tile": "#F33496"
+  },
+  "c": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "Thousands of tiny pieces of coloured stone, laid more than two thousand years ago, are now back in daylight.",
+   "lines": [
+    "Stones that",
+    "remember",
+    "Aristotle"
+   ],
+   "step": [
+    4,
+    2
+   ],
+   "lead": 10,
+   "pick": 5,
+   "subW": 220,
+   "subLines": 6,
+   "frag": {
+    "c": 9,
+    "r": 14.5,
+    "cols": 19,
+    "thr": 0.42,
+    "noise": 0.1,
+    "red": 0.74,
+    "dusty": 0.88
+   },
+   "dusty": 6,
+   "tess": [
+    [
+     [
+      238,
+      368
+     ],
+     [
+      480,
+      388
+     ],
+     [
+      492,
+      520
+     ],
+     [
+      506,
+      684
+     ],
+     [
+      420,
+      676
+     ],
+     [
+      226,
+      614
+     ]
+    ],
+    [
+     [
+      496,
+      362
+     ],
+     [
+      560,
+      350
+     ],
+     [
+      788,
+      346
+     ],
+     [
+      782,
+      440
+     ],
+     [
+      790,
+      600
+     ],
+     [
+      700,
+      606
+     ],
+     [
+      640,
+      612
+     ],
+     [
+      518,
+      626
+     ],
+     [
+      506,
+      520
+     ]
+    ],
+    [
+     [
+      820,
+      336
+     ],
+     [
+      1050,
+      350
+     ],
+     [
+      1036,
+      480
+     ],
+     [
+      1030,
+      612
+     ],
+     [
+      900,
+      584
+     ],
+     [
+      812,
+      556
+     ]
+    ],
+    [
+     [
+      330,
+      694
+     ],
+     [
+      480,
+      696
+     ],
+     [
+      560,
+      656
+     ],
+     [
+      690,
+      648
+     ],
+     [
+      738,
+      740
+     ],
+     [
+      716,
+      840
+     ],
+     [
+      706,
+      966
+     ],
+     [
+      500,
+      950
+     ],
+     [
+      330,
+      952
+     ]
+    ],
+    [
+     [
+      764,
+      664
+     ],
+     [
+      940,
+      676
+     ],
+     [
+      922,
+      820
+     ],
+     [
+      926,
+      946
+     ],
+     [
+      760,
+      934
+     ]
+    ],
+    [
+     [
+      958,
+      632
+     ],
+     [
+      1204,
+      632
+     ],
+     [
+      1204,
+      760
+     ],
+     [
+      1196,
+      896
+     ],
+     [
+      960,
+      912
+     ],
+     [
+      944,
+      800
+     ],
+     [
+      966,
+      740
+     ]
+    ],
+    [
+     [
+      700,
+      980
+     ],
+     [
+      940,
+      968
+     ],
+     [
+      980,
+      1150
+     ],
+     [
+      960,
+      1220
+     ],
+     [
+      900,
+      1258
+     ],
+     [
+      680,
+      1220
+     ]
+    ]
+   ],
+   "paper": "#FFD9E6",
+   "type": "#370E21",
+   "text": "#370E21",
+   "echo": "#F79ABE",
+   "stone": "#FFFFFF",
+   "ink": "#370E21",
+   "tile": "#F33496"
+  },
+  "d": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "Thousands of tiny pieces of coloured stone, laid more than two thousand years ago, are now back in daylight.",
+   "lines": [
+    "Stones that",
+    "remember",
+    "Aristotle"
+   ],
+   "step": [
+    4,
+    2
+   ],
+   "lead": 10,
+   "pick": 5,
+   "subW": 220,
+   "subLines": 6,
+   "frag": {
+    "c": 9,
+    "r": 14.5,
+    "cols": 19,
+    "thr": 0.42,
+    "noise": 0.1,
+    "red": 0.74,
+    "dusty": 0.88
+   },
+   "dusty": 6,
+   "tess": [
+    [
+     [
+      238,
+      368
+     ],
+     [
+      480,
+      388
+     ],
+     [
+      492,
+      520
+     ],
+     [
+      506,
+      684
+     ],
+     [
+      420,
+      676
+     ],
+     [
+      226,
+      614
+     ]
+    ],
+    [
+     [
+      496,
+      362
+     ],
+     [
+      560,
+      350
+     ],
+     [
+      788,
+      346
+     ],
+     [
+      782,
+      440
+     ],
+     [
+      790,
+      600
+     ],
+     [
+      700,
+      606
+     ],
+     [
+      640,
+      612
+     ],
+     [
+      518,
+      626
+     ],
+     [
+      506,
+      520
+     ]
+    ],
+    [
+     [
+      820,
+      336
+     ],
+     [
+      1050,
+      350
+     ],
+     [
+      1036,
+      480
+     ],
+     [
+      1030,
+      612
+     ],
+     [
+      900,
+      584
+     ],
+     [
+      812,
+      556
+     ]
+    ],
+    [
+     [
+      330,
+      694
+     ],
+     [
+      480,
+      696
+     ],
+     [
+      560,
+      656
+     ],
+     [
+      690,
+      648
+     ],
+     [
+      738,
+      740
+     ],
+     [
+      716,
+      840
+     ],
+     [
+      706,
+      966
+     ],
+     [
+      500,
+      950
+     ],
+     [
+      330,
+      952
+     ]
+    ],
+    [
+     [
+      764,
+      664
+     ],
+     [
+      940,
+      676
+     ],
+     [
+      922,
+      820
+     ],
+     [
+      926,
+      946
+     ],
+     [
+      760,
+      934
+     ]
+    ],
+    [
+     [
+      958,
+      632
+     ],
+     [
+      1204,
+      632
+     ],
+     [
+      1204,
+      760
+     ],
+     [
+      1196,
+      896
+     ],
+     [
+      960,
+      912
+     ],
+     [
+      944,
+      800
+     ],
+     [
+      966,
+      740
+     ]
+    ],
+    [
+     [
+      700,
+      980
+     ],
+     [
+      940,
+      968
+     ],
+     [
+      980,
+      1150
+     ],
+     [
+      960,
+      1220
+     ],
+     [
+      900,
+      1258
+     ],
+     [
+      680,
+      1220
+     ]
+    ]
+   ],
+   "paper": "#D3D1CB",
+   "type": "#1C1C18",
+   "text": "#1C1C18",
+   "echo": "#B4B2AC",
+   "stone": "#FFFFFF",
+   "ink": "#1C1C18",
+   "tile": "#6E6C68",
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Beneath Alexander\u2019s",
+    "classroom floor"
+   ],
+   "scale": 1.39,
+   "smallRow": 6.5,
+   "bg": "#F33496",
+   "type": "#000000",
+   "text": "#000000",
+   "line": "#000000",
+   "shade": "#B3236D",
+   "floor": "#FFFFFF"
+  },
+  "b": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Beneath Alexander\u2019s",
+    "classroom floor"
+   ],
+   "scale": 1.39,
+   "smallRow": 6.5,
+   "bg": "#F9F7F6",
+   "type": "#F33496",
+   "text": "#000000",
+   "line": "#000000",
+   "shade": "#D7D4D5",
+   "floor": "#F33496"
+  },
+  "c": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Beneath Alexander\u2019s",
+    "classroom floor"
+   ],
+   "scale": 1.39,
+   "smallRow": 6.5,
+   "bg": "#FFD9E6",
+   "type": "#370E21",
+   "text": "#370E21",
+   "line": "#370E21",
+   "shade": "#F79ABE",
+   "floor": "#FFFFFF"
+  },
+  "d": {
+   "hl": "#4BF761",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "lines": [
+    "Beneath Alexander\u2019s",
+    "classroom floor"
+   ],
+   "scale": 1.39,
+   "smallRow": 6.5,
+   "bg": "#CFCDC7",
+   "type": "#1C1C18",
+   "text": "#1C1C18",
+   "line": "#1C1C18",
+   "shade": "#A3A19B",
+   "floor": "#FFFFFF",
+   "mono": true
+  }
+ }
+}

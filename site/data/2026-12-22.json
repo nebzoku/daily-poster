@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-22",
+  "issue": 81,
+  "generatedAt": "2026-12-22T05:13:51.099Z",
+  "colour": {
+    "name": "Rose",
+    "yesterday": "Red",
+    "tomorrow": "Magenta"
+  },
+  "story": {
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "summary": "A large mosaic has been unearthed at the ancient site in Greece where Aristotle is said to have taught the young Alexander the Great. Greece's culture minister called it one of the most beautiful mosaics from the Classical era.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-21T17:59:27.000Z",
+    "theme": "archaeology and ancient Greece",
+    "mentions": []
+  },
+  "headlines": [
+    "Lessons Set in Stone",
+    "Beneath Alexander's Classroom Floor",
+    "Stones That Remember Aristotle"
+  ],
+  "sublines": [
+    "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+    "Greece's culture minister calls it one of the most beautiful mosaics found from the Classical era.",
+    "Thousands of tiny pieces of coloured stone, laid more than two thousand years ago, are now back in daylight."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F33496",
+      "#FFD9E6",
+      "#7C6D72",
+      "#370E21"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Green",
+    "hex": "#4BF761",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F33496",
+      "steps": [
+        "#B3236D",
+        "#D62D83",
+        "#F79ABE",
+        "#FACDDD"
+      ]
+    },
+    {
+      "colour": "#FFD9E6",
+      "steps": [
+        "#BC9FA9",
+        "#E1BFCA",
+        "#FFE5EE",
+        "#FFF1F5"
+      ]
+    },
+    {
+      "colour": "#7C6D72",
+      "steps": [
+        "#594E52",
+        "#6C5F64",
+        "#B1ABAD",
+        "#D7D4D5"
+      ]
+    },
+    {
+      "colour": "#370E21",
+      "steps": [
+        "#260715",
+        "#2F0B1C",
+        "#9B9697",
+        "#CECCCC"
+      ]
+    }
+  ],
+  "type": {
+    "id": "tenor",
+    "display": "Tenor Sans",
+    "text": "Spectral",
+    "reason": "Tenor Sans has the clean, carved-capital calm of classical inscriptions, and Spectral gives the facts a scholarly, bookish voice.",
+    "css": "https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Spectral&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Tenor+Sans",
+    "textUrl": "https://fonts.google.com/specimen/Spectral"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:BPE1mtPSrsQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "the ruins of the ancient city of pompei",
+      "credit": "Emir Aydın",
+      "creditUrl": "https://unsplash.com/@emirsaydin?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/the-ruins-of-the-ancient-city-of-pompei-BPE1mtPSrsQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "the ruins of the ancient city of pompei",
+      "thumb": "https://images.unsplash.com/photo-1687825372830-d2fc1d6b76e0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bWFyYmxlJTIwcnVpbnN8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1687825372830-d2fc1d6b76e0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bWFyYmxlJTIwcnVpbnN8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-22/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:-lrcTzeNUIQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Ancient ruins with columns under a cloudy sky",
+      "credit": "BEN ELLIOTT",
+      "creditUrl": "https://unsplash.com/@benjaminelliott?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/ancient-ruins-with-columns-under-a-cloudy-sky--lrcTzeNUIQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Ancient ruins with columns under a cloudy sky",
+      "thumb": "https://images.unsplash.com/photo-1775649134690-8a616cd3974c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWFyYmxlJTIwcnVpbnN8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1775649134690-8a616cd3974c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWFyYmxlJTIwcnVpbnN8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-22/design-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:dGD7R9R4ZiI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Ancient stone doorway overlooking the sea at sunset",
+      "credit": "Sebastiano Corti",
+      "creditUrl": "https://unsplash.com/@sebacorti?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/ancient-stone-doorway-overlooking-the-sea-at-sunset-dGD7R9R4ZiI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Ancient stone doorway overlooking the sea at sunset",
+      "thumb": "https://images.unsplash.com/photo-1655658738987-cb154cc56c4a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bWFyYmxlJTIwcnVpbnN8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1655658738987-cb154cc56c4a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bWFyYmxlJTIwcnVpbnN8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-22/design-03-2160.jpg"
+    },
+    {
+      "id": "met:708072",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mosaic Tesserae, 6th–15th century",
+      "credit": "Byzantine",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/708072",
+      "page": "https://www.metmuseum.org/art/collection/search/708072",
+      "alt": "Mosaic Tesserae",
+      "thumb": "https://images.metmuseum.org/CRDImages/md/web-large/2016_10_1_17_MED_s01.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/md/original/2016_10_1_17_MED_s01.jpg",
+      "local": "media/2026-12-22/image-04-2160.jpg"
+    },
+    {
+      "id": "met:708074",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mosaic Tesserae, 6th–15th century",
+      "credit": "Byzantine",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/708074",
+      "page": "https://www.metmuseum.org/art/collection/search/708074",
+      "alt": "Mosaic Tesserae",
+      "thumb": "https://images.metmuseum.org/CRDImages/md/web-large/2016_11_1_50_MED_s01.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/md/original/2016_11_1_50_MED_s01.jpg",
+      "local": "media/2026-12-22/image-05-2160.jpg"
+    },
+    {
+      "id": "met:322774",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Mosaic fragment, ca. 3rd–7th century CE",
+      "credit": "Sasanian",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/322774",
+      "page": "https://www.metmuseum.org/art/collection/search/322774",
+      "alt": "Mosaic fragment",
+      "thumb": "https://images.metmuseum.org/CRDImages/an/web-large/DP348718.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/an/original/DP348718.jpg",
+      "local": "media/2026-12-22/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:z9uSN7J85fg",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a circular light fixture mounted on a pink wall",
+      "credit": "Colin Watts",
+      "creditUrl": "https://unsplash.com/@colinwatts?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-circular-light-fixture-mounted-on-a-pink-wall-z9uSN7J85fg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a circular light fixture mounted on a pink wall",
+      "thumb": "https://images.unsplash.com/photo-1674825042865-9db0bddbac00?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm9zZSUyMHN0b25lfGVufDF8fHx8MTc5NzkxNjQzMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1674825042865-9db0bddbac00?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cm9zZSUyMHN0b25lfGVufDF8fHx8MTc5NzkxNjQzMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-22/design-07-2160.jpg"
+    },
+    {
+      "id": "met:343560",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Greek Vase featuring Eros, 18th century",
+      "credit": "Anonymous, French, 18th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/343560",
+      "page": "https://www.metmuseum.org/art/collection/search/343560",
+      "alt": "Greek Vase featuring Eros",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP808978.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP808978.jpg",
+      "local": "media/2026-12-22/image-08-2160.jpg"
+    },
+    {
+      "id": "met:341319",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Circular Drawing of a Classical Interior with Fire in Brazier, Greek Vase and Circular Tripod Table, 19th century",
+      "credit": "Jules-Frédéric Bouchet",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/341319",
+      "page": "https://www.metmuseum.org/art/collection/search/341319",
+      "alt": "Circular Drawing of a Classical Interior with Fire in Brazier, Greek Vase and Circular Tripod Table",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805443.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP805443.jpg",
+      "local": "media/2026-12-22/image-09-2160.jpg"
+    },
+    {
+      "id": "met:339716",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Origin of the Greek Vase, 1900–1910",
+      "credit": "Auguste Rodin",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/339716",
+      "page": "https://www.metmuseum.org/art/collection/search/339716",
+      "alt": "Origin of the Greek Vase",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP216716.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP216716.jpg",
+      "local": "media/2026-12-22/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:UjupleczBOY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a marble surface",
+      "credit": "Scott Webb",
+      "creditUrl": "https://unsplash.com/@scottwebb?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-marble-surface-UjupleczBOY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a marble surface",
+      "thumb": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzkxNjQzMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1566305977571-5666677c6e98?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzkxNjQzMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:_0sEjWfAK3Q",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a wall with some paint on it",
+      "credit": "Wesley Tingey",
+      "creditUrl": "https://unsplash.com/@wesleyphotography?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-wall-with-some-paint-on-it-_0sEjWfAK3Q?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a wall with some paint on it",
+      "thumb": "https://images.unsplash.com/photo-1555181937-efe4e074a301?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cm91Z2glMjBwbGFzdGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTc5MTY0MzF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1555181937-efe4e074a301?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cm91Z2glMjBwbGFzdGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTc5MTY0MzF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:NQs6mMiUuJs",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A textured wall with two distinct color blocks",
+      "credit": "Pawel Czerwinski",
+      "creditUrl": "https://unsplash.com/@pawel_czerwinski?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-textured-wall-with-two-distinct-color-blocks-NQs6mMiUuJs?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A textured wall with two distinct color blocks",
+      "thumb": "https://images.unsplash.com/photo-1778222239168-c61866c8e3a3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8dGVycmFjb3R0YSUyMHRleHR1cmV8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1778222239168-c61866c8e3a3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8dGVycmFjb3R0YSUyMHRleHR1cmV8ZW58MXx8fHwxNzk3OTE2NDMxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:R53t-Tg6J4c",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "plain white textured plaster surface",
+      "credit": "NordWood Themes",
+      "creditUrl": "https://unsplash.com/@nordwood?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/plain-white-textured-plaster-surface-R53t-Tg6J4c?utm_source=daily_poster&utm_medium=referral",
+      "alt": "plain white textured plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzkxNjQzMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1604147706283-d7119b5b822c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c3RvbmUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5NzkxNjQzMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "amphora",
+      "material": "weathered terracotta",
+      "image": "media/2026-12-22/object-1.png",
+      "thumb": "media/2026-12-22/object-1-thumb.png",
+      "model": {
+        "title": "Amphora",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-174e9df0d4c94928ac1b03a972051966",
+        "licence": "CC Attribution",
+        "creator": "Anskar",
+        "creatorUrl": "https://sketchfab.com/Anskar"
+      },
+      "texture": {
+        "title": "Roof Tiles",
+        "url": "https://polyhaven.com/a/roof_tiles"
+      }
+    },
+    {
+      "name": "marble column",
+      "material": "worn white marble",
+      "image": "media/2026-12-22/object-2.png",
+      "thumb": "media/2026-12-22/object-2-thumb.png",
+      "model": {
+        "title": "Greek Doric Column",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-d294f4a24b834f418c7d01daeb49c727",
+        "licence": "CC Attribution",
+        "creator": "ChrisCLP",
+        "creatorUrl": "https://sketchfab.com/ChrisCLP"
+      },
+      "texture": {
+        "title": "Concrete Wall 003",
+        "url": "https://polyhaven.com/a/concrete_wall_003"
+      }
+    },
+    {
+      "name": "laurel crown",
+      "material": "aged bronze",
+      "image": "media/2026-12-22/object-3.png",
+      "thumb": "media/2026-12-22/object-3-thumb.png",
+      "model": {
+        "title": "Laurel Wreath",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-3f68ca39015b421299d2b05a9ae189af",
+        "licence": "CC Attribution",
+        "creator": "Sleepingcattoo",
+        "creatorUrl": "https://sketchfab.com/Sleepingcattoo"
+      },
+      "texture": {
+        "title": "Blue Plaster Weathered",
+        "url": "https://polyhaven.com/a/blue_plaster_weathered"
+      }
+    }
+  ]
+}

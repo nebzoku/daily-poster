@@ -196,7 +196,13 @@
    "size": 128,
    "font": "PPRightSerif-Bold",
    "small": "PPRightSans-Medium",
-   "calm": 0.6
+   "calm": 0.6,
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ]
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-22/scamp-02.png",
@@ -283,7 +289,13 @@
    "size": 128,
    "font": "PPRightSerif-Bold",
    "small": "PPRightSans-Medium",
-   "calm": 0.6
+   "calm": 0.6,
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ]
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-22/scamp-02.png",
@@ -370,7 +382,13 @@
    "size": 128,
    "font": "PPRightSerif-Bold",
    "small": "PPRightSans-Medium",
-   "calm": 0.6
+   "calm": 0.6,
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ]
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-22/scamp-02.png",
@@ -470,7 +488,13 @@
    "size": 128,
    "font": "PPRightSerif-Bold",
    "small": "PPRightSans-Medium",
-   "calm": 0.6
+   "calm": 0.6,
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ]
   }
  },
  "c3": {

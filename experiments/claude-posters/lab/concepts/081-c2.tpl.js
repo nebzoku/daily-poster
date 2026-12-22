@@ -60,14 +60,13 @@ window.POSTER = async () => {
   // the buried floor: a card cut on the 32 grid, in register, carrying the drawing in colour
   const b = g32(C.win[0], C.win[1], C.win[2], C.win[3]);
   const cardM = card(g, b, C.paper, 8203);
-  snap('place-card', out);
   const col = canvas(); draw(col.g, src);
   const P = C.snap.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16))), TO = C.snap.map((h) => (C.map[h] || h));
   { const x0 = Math.round(b.x * K), y0 = Math.round(b.y * K), w = Math.round(b.w * K), h = Math.round(b.h * K), id = col.g.getImageData(x0, y0, w, h), d = id.data, T2 = TO.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
     for (let p = 0; p < d.length; p += 4) { let bi = 0, bd = 1e9; for (let i = 0; i < P.length; i++) { const q = P[i], v = (d[p] - q[0]) ** 2 + (d[p + 1] - q[1]) ** 2 + (d[p + 2] - q[2]) ** 2; if (v < bd) { bd = v; bi = i; } } d[p] = T2[bi][0]; d[p + 1] = T2[bi][1]; d[p + 2] = T2[bi][2]; }
     col.g.putImageData(id, x0, y0); }
   draw(g, inter(col, cardM));
-  snap('step-window-1', out);
+  snap('place-card', out);   // the card arrives with the colour already printed on it
 
   // the headline: one centred block on the bottom margin, Beneath Alexander's edge to edge
   // tight tracking kept; the long line is brought to the margins by opening its one word space (Round 14), never the letters
@@ -103,7 +102,7 @@ window.POSTER = async () => {
   // the established process (Rounds 14 and 103): the whole sheet through printAll, the headline through printHead, then
   //   the stock and the scan
   const printType = (gg) => { printHead(gg, headInk, C.type, C.finish, { bg: C.paper, seed: 8204 }); printHead(gg, headFlip, C.flip, C.finish, { bg: C.tones[0], seed: 8205 }); };
-  inkTrials(out, (gg, k) => { printAll(gg, C, { seed: 8208, bg: C.paper, boxes: [b], wear: 0.3 * k, spread: Math.min(0.85, 0.5 * k) }); printType(gg); });
+  inkTrials(out, (gg, k) => { printSheet(gg, C, { seed: 8208, bg: C.paper, boxes: [b], wear: 0.18 * k, spread: Math.min(0.85, 0.45 * k), calm: Math.max(0.35, Math.min(0.9, 1 - (1 - C.calm) * k)) }); printType(gg); });
   printSheet(g, C, { seed: 8208, bg: C.paper, boxes: [b], calm: C.calm });
   printType(g);
   snap('printed', out);

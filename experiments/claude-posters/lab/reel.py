@@ -355,7 +355,10 @@ def fit_step(n, state, cam):
     hold(0.08, cam, lambda t: rgb(n), lambda t: [('box', *pb, True)])
     return full
 def place_step(n, state):
-    L = layer_of(state, rgb(n)); pb = bb_of(L); off = (rng.uniform(120, 200) * rng.choice([-1, 1]), rng.uniform(80, 140))
+    L = layer_of(state, rgb(n)); pb = bb_of(L)
+    if n == 'place-card':   # a card is a solid piece: whole rectangle, no holes where its picture matches what's under it (081 2A)
+        y0, y1, x0, x1 = (int(round(v * K)) for v in (pb[1], pb[3], pb[0], pb[2])); L[y0:y1, x0:x1, 3] = 255
+    off = (rng.uniform(120, 200) * rng.choice([-1, 1]), rng.uniform(80, 140))
     grab = ((pb[0] + pb[2]) / 2 + off[0], (pb[1] + pb[3]) / 2 + off[1])
     cam = ((pb[0] + pb[2]) / 2 + off[0] / 2, (pb[1] + pb[3]) / 2 + off[1] / 2, max(0.7, min(1.3, SH * 0.7 / (pb[3] - pb[1] + 200), SW * 0.85 / (pb[2] - pb[0] + 200))))
     move(grab, cam, state, extra=0.05)

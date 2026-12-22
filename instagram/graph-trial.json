@@ -10,6 +10,10 @@
   "078-c3-c": {
    "issue": "078",
    "arm": "no-graph"
+  },
+  "081-c2-a": {
+   "issue": "081",
+   "arm": "graph"
   }
  }
 }

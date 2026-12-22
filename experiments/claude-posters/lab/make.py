@@ -34,6 +34,8 @@ os.makedirs("posters", exist_ok=True)
 files = []
 for c, cw in ways.items():
     tpl = open(f"concepts/{issue}-{c}.tpl.js").read()
+    if not any(k in tpl for k in ("printAll(", "printSheet(")) and "// crisp route:" not in tpl:   # STYLE.md Round 107
+        print(f"WARNING {issue}-{c}: the sheet isn't inked (no printAll or printSheet) and no '// crisp route:' reason is given")
     for k, v in cw.items():
         f = f"posters/{issue}-{c}-{k}.js"; open(f, "w").write(poster_js(tpl, v)); files.append(f)
 for i in range(0, len(files), 3):   # three at a time keeps each render well inside the time limits

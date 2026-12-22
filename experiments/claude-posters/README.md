@@ -82,7 +82,7 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    boxes get their own `place-` snap, so they're dragged in, never set in a text box); then
    `snapLines(<headline tinted>, R)`, `inkTrials(out, (g, k) => <print the sheet and headline with ink k×>)`,
    `snap('printed', out)` after the headline is printed and `snap('final', out)` at the end. See 053-c3 or 052-c2.
-4b. In each template, draw everything except the headline, then `printAll(g, C, ...)`, then `printHead`, then `stock`.
+4b. In each template, draw everything except the headline, then `printAll(g, C, ...)`, then `printHead`, then `stock`. This is the default every day; a detailed drawing or photocopy uses `printSheet` in place of `printAll` (STYLE.md Round 107).
 5. `python3 make.py <issue>`, then **look at every poster** and fix what breaks the rules: headline on the margins
    (cap height top, descenders on the bottom margin, widest line edge to edge), no touching letters (set headlines with
    `inkSafe`), natural line breaks, subline

@@ -104,16 +104,7 @@ window.POSTER = async () => {
   //   the stock and the scan
   const printType = (gg) => { printHead(gg, headInk, C.type, C.finish, { bg: C.paper, seed: 8204 }); printHead(gg, headFlip, C.flip, C.finish, { bg: C.tones[0], seed: 8205 }); };
   inkTrials(out, (gg, k) => { printAll(gg, C, { seed: 8208, bg: C.paper, boxes: [b], wear: 0.3 * k, spread: Math.min(0.85, 0.5 * k) }); printType(gg); });
-  // Where two plates meet, both pull back and the paper shows as a white fringe. Keep the wear inside each colour, and lay
-  //   the drawing's own edges (2 px either side of every colour change) back over the seams
-  const before = canvas(); draw(before.g, out);
-  printAll(g, C, { seed: 8208, bg: C.paper, boxes: [b], wear: 0.18, spread: 0.45 });
-  const seam = (() => { const w = out.width, h = out.height, d = before.g.getImageData(0, 0, w, h).data, c = canvas(), id = c.g.createImageData(w, h), o = id.data, r = 2 * K;
-    const df = (p, q) => Math.abs(d[p] - d[q]) + Math.abs(d[p + 1] - d[q + 1]) + Math.abs(d[p + 2] - d[q + 2]) > 24;
-    for (let y = r; y < h - r; y++) for (let x = r; x < w - r; x++) { const p = (y * w + x) * 4; if (df(p, p - r * 4) || df(p, p + r * 4) || df(p, p - r * w * 4) || df(p, p + r * w * 4)) o[p] = o[p + 1] = o[p + 2] = o[p + 3] = 255; }
-    c.g.putImageData(id, 0, 0); return c; })();
-  draw(g, before, 'source-over', C.calm);   // the ink patches at part strength, so the dark foot still holds the headline
-  draw(g, inter(before, seam));
+  printSheet(g, C, { seed: 8208, bg: C.paper, boxes: [b], calm: C.calm });
   printType(g);
   snap('printed', out);
   stock(g, C.stock, 8206);

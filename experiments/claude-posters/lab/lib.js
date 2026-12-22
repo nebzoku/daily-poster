@@ -978,6 +978,21 @@ function printAll(g, C, o = {}) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'source-over'; g.drawImage(outC, 0, 0); g.restore();
 }
 
+// printSheet(g, C, o): printAll for a detailed drawing or photocopy (Ben, 22 Dec 2026, STYLE Round 107). Where two plates meet, both
+// pull back and the paper shows as a white fringe, so the drawing's own edges (2 px either side of every colour change) are laid
+// back over the seams. o.calm (0 to 1): how much of the unprinted sheet is laid back over the ink patches, so a dark area still
+// holds a headline. Everything else as printAll. Call it where printAll would go: before printHead and stock().
+function printSheet(g, C, o = {}) {
+  const { calm = 0.6, ...rest } = o, before = canvas(); draw(before.g, g.canvas);
+  printAll(g, C, { wear: 0.18, spread: 0.45, ...rest });
+  const w = before.width, h = before.height, d = before.g.getImageData(0, 0, w, h).data, c = canvas(), id = c.g.createImageData(w, h), out = id.data, r = 2 * K;
+  const df = (p, q) => Math.abs(d[p] - d[q]) + Math.abs(d[p + 1] - d[q + 1]) + Math.abs(d[p + 2] - d[q + 2]) > 24;
+  for (let y = r; y < h - r; y++) for (let x = r; x < w - r; x++) { const p = (y * w + x) * 4; if (df(p, p - r * 4) || df(p, p + r * 4) || df(p, p - r * w * 4) || df(p, p + r * w * 4)) out[p] = out[p + 1] = out[p + 2] = out[p + 3] = 255; }
+  c.g.putImageData(id, 0, 0);
+  if (calm) draw(g, before, 'source-over', calm);
+  draw(g, inter(before, c));
+}
+
 // ---------- round 14: words in the corners ----------
 // Ben, 24 Nov 2026: when a headline sits in blocks pinned to both margins and a line of two or more words falls a
 // little short of the measure (CATCH MERCURY / BEFORE SUNRISE), fake it: open the WORD spaces (never the letters)

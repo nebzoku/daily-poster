@@ -29,6 +29,26 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 107 (22 Dec 2026): the whole sheet is inked, every day; illustrations stay as drawn
+- **Full-sheet inking is the default** (Ben, 22 Dec, on No. 081: "the printing processes aren't as good as they were a few days
+  ago"; he approved this rule the same day). Everything is printed as in Round 14: draw the sheet, `printAll`, then `printHead`, then
+  `stock()` (and `scan()` where it's a scanned sheet). 13 of the 14 templates checked from 074 to 079 did this; none of 080 or 081 did, because the
+  crisp route made for 080 (Rounds 102 to 104: `typePrint` and `paperTexture`, nothing inked) had become the habit, and the
+  posters came out flat and digital. This overrides any wider wording in Rounds 102 to 104 or in the daily task.
+- **The crisp route is only for flat graphic posters where type crosses shapes** (080's 7 to 10: solid shapes, type as the picture).
+  Never for an illustration, a photocopy, a photo, a mosaic or an ordinary layout, even if the headline flips colour over it. A
+  template that takes the crisp route says so in its note with a line starting `// crisp route:` and the reason; `make.py` warns
+  about any template with neither that line nor full-sheet inking.
+- **A detailed drawing or photocopy goes through `printSheet()`** (`lib.js`): `printAll` with the drawing's own edges laid back over
+  the seams, so no white fringes show round figures, and the ink patches held back (`calm`, 0.6 on 081 2A) so a dark area
+  still carries the headline. Snap the drawing to flat tones first, with no added noise: grain breaks the plates up.
+- **Illustrations stay as drawn, never turned into grain** (Ben, on 081 3, the statue as pink dots: "might have worked if the
+  illustration was kept in its original format and didn't get turned into a weird grainy image"). Keep the line work and flat
+  colour. The combined moves he has picked (a photocopy that keeps the lines, a band of cells) are still fine; stippling is not.
+- **Look at the letter gaps after printing, even when the headline isn't set by `inkSafe()`**: 081 2A went out with letters
+  touching (Beneath, classroom).
+- Ben's verdict on 081: 2A the only one he liked of the first four concepts; he preferred the 5.5 set to the 5.6 one.
+
 ### Round 106 (21 Dec 2026): pixel blocks are the grid; S and A tucked; the archive names the faces a poster sets
 - **Pixel or mosaic blocks sit on the poster grid** (Ben, 21 Dec, on 080 8A: "remake the pixelated one but instead using
   the grid? We can use a 64x64 if you need"). Cells run between the margins, 32 across by 64 down (or 64 x 64 for a finer

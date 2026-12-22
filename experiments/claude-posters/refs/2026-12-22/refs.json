@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-22",
+  "queries": [
+    "archaeologist brushing mosaic kneeling",
+    "aerial view archaeological dig site",
+    "top down Roman mosaic tiles",
+    "low angle marble column ruins",
+    "greek amphora hands holding",
+    "laurel crown worn profile",
+    "worm's eye ancient columns sky",
+    "teacher pointing gesture students outdoors"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "the ruins of the ancient city of pompei",
+      "credit": "Emir Aydın",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/the-ruins-of-the-ancient-city-of-pompei-BPE1mtPSrsQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "Ancient ruins with columns under a cloudy sky",
+      "credit": "BEN ELLIOTT",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ancient-ruins-with-columns-under-a-cloudy-sky--lrcTzeNUIQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "Ancient stone doorway overlooking the sea at sunset",
+      "credit": "Sebastiano Corti",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ancient-stone-doorway-overlooking-the-sea-at-sunset-dGD7R9R4ZiI?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "a circular light fixture mounted on a pink wall",
+      "credit": "Colin Watts",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-circular-light-fixture-mounted-on-a-pink-wall-z9uSN7J85fg?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "A group of men kneeling down next to each other",
+      "credit": "Aleksander Stypczynski",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-group-of-men-kneeling-down-next-to-each-other-s-y8QSmpyNI?utm_source=daily_poster&utm_medium=referral",
+      "query": "archaeologist brushing mosaic kneeling"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "man in gray jacket and brown pants sitting on brown rock during daytime",
+      "credit": "JR Harris",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/man-in-gray-jacket-and-brown-pants-sitting-on-brown-rock-during-daytime-zvW35IoUDqI?utm_source=daily_poster&utm_medium=referral",
+      "query": "archaeologist brushing mosaic kneeling"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "man in black crew neck t-shirt and brown pants sitting on gray concrete bench during",
+      "credit": "Evgenii Pliusnin",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/man-in-black-crew-neck-t-shirt-and-brown-pants-sitting-on-gray-concrete-bench-during-AGW-Ed6lzyY?utm_source=daily_poster&utm_medium=referral",
+      "query": "archaeologist brushing mosaic kneeling"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "Archaeologists excavating a field with tools and trenches",
+      "credit": "Regös Környei",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/archaeologists-excavating-a-field-with-tools-and-trenches-RogalLzvKk8?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view archaeological dig site"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "Ancient stone ruins' foundations on dry, grassy terrain",
+      "credit": "Iain",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ancient-stone-ruins-foundations-on-dry-grassy-terrain-qDlfkwzOaL0?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view archaeological dig site"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "Ancient stone ruins with two small white cubes marked with black icons",
+      "credit": "Andreas Andreas Conrad",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ancient-stone-ruins-with-marked-cubes-Qw65FLt1bdA?utm_source=daily_poster&utm_medium=referral",
+      "query": "aerial view archaeological dig site"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "yellow and white concrete wall",
+      "credit": "Maria Lupan",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/yellow-and-white-concrete-wall-zvNg9cKe4Gk?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down Roman mosaic tiles"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "brown brick block wallpaper",
+      "credit": "Edouard Dognin",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-brick-block-wallpaper-H6PaJwYMfUU?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down Roman mosaic tiles"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "brown and white brick wall",
+      "credit": "Martin Woortman",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/brown-and-white-brick-wall-6r131NMPolU?utm_source=daily_poster&utm_medium=referral",
+      "query": "top down Roman mosaic tiles"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "Interior view of the pantheon with its dome",
+      "credit": "Darien Attridge",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/interior-view-of-the-pantheon-with-its-dome-ugDmsonwGOo?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle marble column ruins"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "a tall stone structure with a sky in the background",
+      "credit": "Chris J Walker",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-tall-stone-structure-with-a-sky-in-the-background-nbUuWDdGuwc?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle marble column ruins"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "a stone pillar sitting on top of a lush green hillside",
+      "credit": "Chad Little",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-stone-pillar-sitting-on-top-of-a-lush-green-hillside-a2XT-KQK3CE?utm_source=daily_poster&utm_medium=referral",
+      "query": "low angle marble column ruins"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "Decorated ceramic amphora with handles against a green bokeh background",
+      "credit": "Igor Pavlović",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/decorated-ceramic-amphora-with-handles-against-a-green-bokeh-background-dMg9Q9qp6Yg?utm_source=daily_poster&utm_medium=referral",
+      "query": "greek amphora hands holding"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "Ancient greek black-figure amphora depicting a combat scene",
+      "credit": "Mario Gogh",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/ancient-greek-black-figure-amphora-depicting-a-combat-scene-uL4ued6xtT8?utm_source=daily_poster&utm_medium=referral",
+      "query": "greek amphora hands holding"
+    }
+  ]
+}

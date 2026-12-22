@@ -3101,7 +3101,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-22T10:13:52.129Z",
+  "updated": "2026-12-22T11:14:52.502Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -9870,6 +9870,19 @@
         },
         "2026-12-22": {
           "likes": 3,
+          "comments": 0
+        }
+      }
+    },
+    "18493310971119320": {
+      "id": "18493310971119320",
+      "permalink": "https://www.instagram.com/p/DhP6uqpoCy4/",
+      "posted": "2026-12-22T11:12:37+0000",
+      "title": "Harbours Full of Sail",
+      "issue": "080",
+      "history": {
+        "2026-12-22": {
+          "likes": 0,
           "comments": 0
         }
       }

@@ -874,6 +874,29 @@
       "slot": "2026-12-22 08:00",
       "at": "2026-12-22T08:11:42.966Z",
       "id": "18126733315945001,17986510716130118,18103305929392885,17873893497661782,17894546607620341,18101764883690160,18121352498126205,18150194080608482,18104297954459286"
+    },
+    "poster:showcase/080-harbours-full-of-sail.jpg": {
+      "slot": "2026-12-22 10:30",
+      "at": "2026-12-22T11:12:42.965Z",
+      "id": "18493310971119320"
+    },
+    "poster:showcase/080-before-the-traffic-came.jpg": {
+      "slot": "2026-12-22 10:30",
+      "at": "2026-12-22T11:12:42.965Z",
+      "id": "18493310971119320",
+      "in": "poster:showcase/080-harbours-full-of-sail.jpg"
+    },
+    "poster:showcase/080-first-seaside-visitors.jpg": {
+      "slot": "2026-12-22 10:30",
+      "at": "2026-12-22T11:12:42.965Z",
+      "id": "18493310971119320",
+      "in": "poster:showcase/080-harbours-full-of-sail.jpg"
+    },
+    "poster:showcase/080-once-upon-a-townscape.jpg": {
+      "slot": "2026-12-22 10:30",
+      "at": "2026-12-22T11:12:42.965Z",
+      "id": "18493310971119320",
+      "in": "poster:showcase/080-harbours-full-of-sail.jpg"
     }
   },
   "slots": {
@@ -904,7 +927,8 @@
     "2026-12-20 08:00": "stories:2026-12-20",
     "2026-12-20 10:30": "poster:showcase/078-ice-age-survivor-underfoot.jpg",
     "2026-12-21 08:00": "stories:2026-12-21",
-    "2026-12-22 08:00": "stories:2026-12-22"
+    "2026-12-22 08:00": "stories:2026-12-22",
+    "2026-12-22 10:30": "poster:showcase/080-harbours-full-of-sail.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

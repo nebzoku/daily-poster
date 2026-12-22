@@ -38,6 +38,11 @@ coat=box(1080,2050,1500,2720)&np.isin(F,[0,1,2,17])&~skin&~box(1480,2050,1500,23
 coat&=~box(1140,1920,1300,2110)&~((yy>2600)&(F==2))
 loc=nd.uniform_filter(l,25); chk=l<loc-4
 P[coat&~line]=np.where(chk,N('#F33496'),N('#F79ABE'))[coat&~line]
+# the man's neck: every drawn region it falls in, filled whole to the line in his skin's grey
+lb,n=nd.label(~line)
+for x,y in ((1763,2000),(1747,2003),(1770,1973),(1735,1996)):
+  k=lb[y,x]; m=lb==k
+  if k and m.sum()<20000: P[m&~((P==N(G))|(P==N('#FFFFFF')))]=N('#9B9697'); print('neck region',m.sum())
 rgb=np.array([[int(c[i:i+2],16) for i in (1,3,5)] for c in pal],'uint8')[P]
 rgb[line]=(0,0,0); rgb[green]=(0x4B,0xF7,0x61)
 Image.fromarray(rgb).save('concepts/081t-scamp-03b.png')

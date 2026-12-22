@@ -21,8 +21,8 @@
 //   the specimens set it, the normal-width Bold, a Roman book face for a classical find; small type in Right Sans Medium
 //   from its pairing list. (Neue World Semi Condensed Ultrabold was tried first: its hairlines vanished in the print and
 //   broke the letters up; Right Serif Medium needed a gappy word space to reach the margins.)
-// Finish and paper: the headline stamped, on newsprint, the whole sheet scanned with its folds (a copy on cheap paper);
-//   the type crosses the toner, so it is printed with typePrint and the sheet finished with paperTexture (Round 103).
+// Finish and paper: the headline stamped, on newsprint; the whole sheet inked with printSheet (the established process, Round
+//   107, after Ben found the crisp route flat), the ink patches held back so the dark foot carries the headline; scanned, folded.
 // Mood check: quiet, a little secretive; the pink floor glows out of the grey like a find.
 window.POSTER = async () => {
   const C = __CW__;
@@ -72,10 +72,10 @@ window.POSTER = async () => {
   // the headline: one centred block on the bottom margin, Beneath Alexander's edge to edge
   // tight tracking kept; the long line is brought to the margins by opening its one word space (Round 14), never the letters
   const wid = (oo) => setOptical(C.lines[0], oo).box.w;
-  let size = 200; { let a = 40, b = 400; for (let k = 0; k < 20; k++) { const m = (a + b) / 2; if (wid({ font: D, weight: 400, size: m, gap: C.gap, minGap: 4, word: 0.26 }) > W - 2 * M) b = m; else a = m; } size = snap8(a); if (wid({ font: D, weight: 400, size: size + 8, gap: 4, minGap: 2, word: 0.26 }) <= W - 2 * M) size += 8; }
-  const o = { font: D, weight: 400, size, gap: C.gap, minGap: 4, word: 0.26 };
+  let size = 200; { let a = 40, b = 400; for (let k = 0; k < 20; k++) { const m = (a + b) / 2; if (wid({ font: D, weight: 400, size: m, gap: C.gap, minGap: 15, word: 0.26 }) > W - 2 * M) b = m; else a = m; } size = snap8(a); if (wid({ font: D, weight: 400, size: size + 8, gap: 15, minGap: 15, word: 0.26 }) <= W - 2 * M) size += 8; }
+  const o = { font: D, weight: 400, size, gap: C.gap, minGap: 15, word: 0.26 };
   // first open the tracking a touch (at most 14 units), then the word space for what is left
-  { let a = 4, b = C.gap + 10; if (wid({ ...o, gap: b, word: 0.3 }) <= W - 2 * M) a = b; else for (let k = 0; k < 20; k++) { const m = (a + b) / 2; if (wid({ ...o, gap: m, word: 0.3 }) > W - 2 * M) b = m; else a = m; } o.gap = a; }
+  { let a = 15, b = C.gap + 14; if (wid({ ...o, gap: b, word: 0.3 }) <= W - 2 * M) a = b; else for (let k = 0; k < 20; k++) { const m = (a + b) / 2; if (wid({ ...o, gap: m, word: 0.3 }) > W - 2 * M) b = m; else a = m; } o.gap = a; }
   let lo = 0.15, hi = 1.6;
   for (let k = 0; k < 24; k++) { const mid = (lo + hi) / 2; if (wid({ ...o, word: mid }) > W - 2 * M) hi = mid; else lo = mid; }
   const L = [setOptical(C.lines[0], { ...o, word: lo }), setOptical(C.lines[1], o)], head = canvas(), HS = { size, gap: o.gap };
@@ -100,11 +100,14 @@ window.POSTER = async () => {
   snap('step-shadow-1', out);
 
   snapLines(union(tint(headInk, C.type), tint(headFlip, C.flip)), R);
-  inkTrials(out, (gg, k) => { const c = canvas(); printHead(c.g, inkEdge(headInk, 0.55 * k, 8204), C.type, C.finish, { bg: C.paper, seed: 8204 }); printHead(c.g, inkEdge(headFlip, 0.55 * k, 8205), C.flip, C.finish, { bg: C.tones[0], seed: 8205 }); draw(gg, c); });
-  draw(g, typePrint(headInk, HS.size, C.type, { finish: C.finish, bg: C.paper, seed: 8204 }));
-  draw(g, typePrint(headFlip, HS.size, C.flip, { finish: C.finish, bg: C.tones[0], seed: 8205 }));
+  // the established process (Rounds 14 and 103): the whole sheet through printAll, the headline through printHead, then
+  //   the stock and the scan
+  const printType = (gg) => { printHead(gg, headInk, C.type, C.finish, { bg: C.paper, seed: 8204 }); printHead(gg, headFlip, C.flip, C.finish, { bg: C.tones[0], seed: 8205 }); };
+  inkTrials(out, (gg, k) => { printAll(gg, C, { seed: 8208, bg: C.paper, boxes: [b], wear: 0.3 * k, spread: Math.min(0.85, 0.5 * k) }); printType(gg); });
+  printSheet(g, C, { seed: 8208, bg: C.paper, boxes: [b], calm: C.calm });
+  printType(g);
   snap('printed', out);
-  paperTexture(g, C.stock, 8206, { ink: 0.08 });
+  stock(g, C.stock, 8206);
   scan(g, 8207, { amount: 0.6 });
   snap('final', out);
   return out;

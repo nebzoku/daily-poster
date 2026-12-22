@@ -304,6 +304,11 @@
       "texture": {
         "title": "Roof Tiles",
         "url": "https://polyhaven.com/a/roof_tiles"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-22/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -322,6 +327,11 @@
       "texture": {
         "title": "Concrete Wall 003",
         "url": "https://polyhaven.com/a/concrete_wall_003"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-22/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -340,6 +350,11 @@
       "texture": {
         "title": "Blue Plaster Weathered",
         "url": "https://polyhaven.com/a/blue_plaster_weathered"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-22/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

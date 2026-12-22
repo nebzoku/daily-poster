@@ -65,7 +65,7 @@
    "gap": 40
   },
   "b": {
-   "scamp": "/experiments/claude-posters/lab/concepts/081t-scamp-03.png",
+   "scamp": "/experiments/claude-posters/lab/concepts/081t-scamp-03b.png",
    "font": "Tenor Sans",
    "weight": 400,
    "text_font": "Spectral",
@@ -85,35 +85,24 @@
    "split": 4,
    "layout": "stretch",
    "cols": [
-    "#F33496",
-    "#B3236D",
-    "#D62D83",
-    "#F79ABE",
-    "#FACDDD",
-    "#FFD9E6",
-    "#BC9FA9",
-    "#E1BFCA",
-    "#FFE5EE",
-    "#FFF1F5",
-    "#7C6D72",
-    "#594E52",
-    "#6C5F64",
-    "#B1ABAD",
     "#D7D4D5",
-    "#370E21",
-    "#260715",
-    "#2F0B1C",
+    "#7C6D72",
     "#9B9697",
-    "#CECCCC",
-    "#000000",
+    "#B1ABAD",
+    "#B3236D",
+    "#BC9FA9",
+    "#F33496",
+    "#F79ABE",
+    "#FFF1F5",
     "#FFFFFF",
+    "#000000",
     "#4BF761"
    ],
    "palette": [
     "#F33496",
-    "#FFD9E6",
+    "#FFF1F5",
     "#7C6D72",
-    "#370E21"
+    "#000000"
    ],
    "furniture": [
     "(Daily Poster)",
@@ -124,20 +113,11 @@
    "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
    "finish": "letterpress",
    "stock": "uncoated",
-   "remap": {
-    "#F33496": "#7C6D72",
-    "#B3236D": "#594E52",
-    "#D62D83": "#6C5F64",
-    "#F79ABE": "#B1ABAD",
-    "#FACDDD": "#D7D4D5",
-    "#7C6D72": "#F33496",
-    "#594E52": "#B3236D",
-    "#6C5F64": "#D62D83",
-    "#B1ABAD": "#F79ABE",
-    "#D7D4D5": "#FACDDD"
-   },
+   "remap": {},
    "maxW": 437,
-   "gap": 40
+   "gap": 40,
+   "folds": true,
+   "calm": 0.5
   },
   "c": {
    "scamp": "/experiments/claude-posters/lab/concepts/081t-scamp-03.png",

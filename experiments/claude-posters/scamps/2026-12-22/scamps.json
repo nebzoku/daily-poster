@@ -1,0 +1,783 @@
+{
+  "date": "2026-12-22",
+  "style": "a",
+  "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Green",
+    "hex": "#4BF761",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Lessons Set in Stone",
+      "angle": "very high looking down, straight onto the floor",
+      "headlineZone": "top",
+      "highlightElement": "a single small mosaic tessera tile held in a conservator's fingers",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with tiny breaks, one cel-shadow tone per surface, risograph print feel with paper grain. Very high angle looking straight down at an excavation pit in Greece. The top 30% of the picture is plain flat pale pink (#FFD9E6) ground with no detail. Below it a large Classical mosaic fills the pit: concentric borders, a meander key pattern and a central wreath with a stylised lion, built of tiny tiles in #F33496, #370E21, #7C6D72 and #FFD9E6, with thin-line hatching on the dusty soil edges and hard shadow shapes from wooden planks. Three small archaeologists seen from above and behind kneel at the edges with brushes. One is an older woman with skin #7C6D72, grey topknot, round glasses, wearing a boxy cropped twill chore jacket open over a flared dark denim midi skirt, loosely tied dark scarf, moccasin lace-ups over slouchy ribbed socks. One is a heavy-set man with skin #FFD9E6 in a long light slubby duster open over an untucked tee, straight jeans, penny loafers, round wire glasses. One is a young man with skin #370E21 shade-brown in a washed oversized tee, wide pleated shorts, chunky loafers, low panel cap. Faces tiny, few-line, absorbed. Correct anatomy, five fingers, full-length thumbs. The small tile held in the older woman's fingers is solid green (#4BF761), the only green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Older woman kneeling on the left (grey bun, tan jacket), hand 1: The fingers can't be counted cleanly. Only one thick extended finger and one small curled knuckle-like finger show above the thumb, so there should be about three more fingers.; The top finger looks like the middle, ring and little fingers fused into one wide digit, with no separation lines.; The curled finger in the loop is ambiguous. It reads more like a knuckle or fist than a finger, so the pinch grip on the gem is anatomically confusing.; The gem sits on the very tip of the lower digit, and the way the digits meet is unclear. The hand is a large, blobby shape, and the wrist-to-palm transition is slightly awkward.",
+          "Older woman kneeling on the left (grey bun, tan jacket), hand 2: Only four digits are visible: a thumb and three fingers. A finger is missing, so the hand doesn't read as a normal five-digit hand.; The three fingers on the right are crowded together with unclear divisions. They look partly fused, and their lengths and knuckle marks don't match a normal index, middle, ring and little finger.; The leftmost digit is long and thin, and it comes off the side of the hand far down the palm. It looks more like a finger than a thumb. The anatomy is unconvincing.",
+          "Man in beige jacket kneeling at top right, hand 1: The hand is a mitten-like blob. Only one fingertip is visible, so the fingers can't be counted one by one as thumb, index, middle, ring and little.; The only visible digit is at the lower right of the hand. For a right hand seen from the back with the fingers pointing down, the thumb should be on the viewer's left. The thumb placement is therefore wrong or ambiguous.; The brush handle's raised end sits over the palm and doesn't read as being gripped. The fingers don't wrap around it convincingly.; The wrist and cuff look stiff and oddly joined to the bulky hand. The anatomy is unclear."
+        ],
+        "people": [
+          {
+            "who": "Older woman kneeling on the left (grey bun, tan jacket)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.4,
+                0.49,
+                0.49,
+                0.54
+              ],
+              [
+                0.25,
+                0.55,
+                0.32,
+                0.6
+              ]
+            ],
+            "feetBox": [
+              0.06,
+              0.5,
+              0.38,
+              0.65
+            ]
+          },
+          {
+            "who": "Man in beige jacket kneeling at top right",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.58,
+                0.4,
+                0.65,
+                0.51
+              ],
+              [
+                0.76,
+                0.47,
+                0.86,
+                0.53
+              ]
+            ],
+            "feetBox": [
+              0.66,
+              0.35,
+              0.95,
+              0.47
+            ]
+          },
+          {
+            "who": "Person in cap kneeling at bottom with trowel",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.69,
+                0.62,
+                0.78,
+                0.69
+              ],
+              [
+                0.42,
+                0.82,
+                0.52,
+                0.89
+              ]
+            ],
+            "feetBox": [
+              0.53,
+              0.78,
+              0.84,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older woman kneeling on the left (grey bun, tan jacket)",
+            "part": "hand 1",
+            "arm": "The older woman kneeling on the left (grey bun, tan jacket). She faces us three-quarters on, and the boxed arm runs from her shoulder out to the viewer's right. That makes it her LEFT arm and LEFT hand. We see the back of the hand, with the fingers pointing right. The thumb should be on the lower side, toward the viewer's bottom edge.",
+            "fingers": [
+              "thumb: the lower digit, with its tip holding the green gem",
+              "index: seems to be the small curled finger inside the loop above the thumb, but it is unclear",
+              "middle/ring/little: one thick extended finger pointing right at the top, with no visible separation between them"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers can't be counted cleanly. Only one thick extended finger and one small curled knuckle-like finger show above the thumb, so there should be about three more fingers.",
+              "The top finger looks like the middle, ring and little fingers fused into one wide digit, with no separation lines.",
+              "The curled finger in the loop is ambiguous. It reads more like a knuckle or fist than a finger, so the pinch grip on the gem is anatomically confusing.",
+              "The gem sits on the very tip of the lower digit, and the way the digits meet is unclear. The hand is a large, blobby shape, and the wrist-to-palm transition is slightly awkward."
+            ]
+          },
+          {
+            "who": "Older woman kneeling on the left (grey bun, tan jacket)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the older woman kneeling on the left. Her sleeve runs from her shoulder on the viewer's left, bends at the elbow, and ends at the hand resting on her thigh. She faces us, so this is her RIGHT arm. We see the back of the hand, with the fingers pointing down and away. For a right hand seen from the back with the fingers down, the thumb should be on the viewer's left. In the close-up the separated digit is on the left, which is the correct side.",
+            "fingers": [
+              "thumb (leftmost, separated by a gap, long and thin)",
+              "finger 2 (nail at lower middle)",
+              "finger 3 (nail just right of it)",
+              "finger 4 (rightmost, shorter, nail at upper right)"
+            ],
+            "pass": false,
+            "problems": [
+              "Only four digits are visible: a thumb and three fingers. A finger is missing, so the hand doesn't read as a normal five-digit hand.",
+              "The three fingers on the right are crowded together with unclear divisions. They look partly fused, and their lengths and knuckle marks don't match a normal index, middle, ring and little finger.",
+              "The leftmost digit is long and thin, and it comes off the side of the hand far down the palm. It looks more like a finger than a thumb. The anatomy is unconvincing."
+            ]
+          },
+          {
+            "who": "Older woman kneeling on the left (grey bun, tan jacket)",
+            "part": "feet",
+            "legs": "She kneels sitting back on her heels, facing right. The lower leg, nearer the viewer, is her RIGHT. The upper leg, farther away, is her LEFT. The lower legs fold back to the left of the picture. The inner side of the right leg faces up toward the left leg. The inner side of the left leg faces down toward the right leg.",
+            "feet": [
+              {
+                "leg": "right (lower, sock showing)",
+                "insideSide": "top of picture (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (upper, behind)",
+                "insideSide": "bottom of picture (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in beige jacket kneeling at top right",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the man in the beige jacket, kneeling at top right and facing us. Its sleeve runs up and to the viewer's left to his shoulder on the viewer's left, so it is his RIGHT arm. His other hand, his left, is flat on the ground at the right. In the close-up, the right hand grips a scrub brush with its fingers pointing down. The back of the hand seems to face us, so the thumb should be on the viewer's LEFT. That is not what is drawn.",
+            "fingers": [
+              "One rounded fingertip with a nail line at the lower right, pressed on the brush handle. It could be the thumb or a curled finger.",
+              "No other fingers are drawn separately. The rest of the hand is one smooth pink mass with no knuckles or finger divisions.",
+              "The index, middle, ring and little fingers can't be told apart."
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is a mitten-like blob. Only one fingertip is visible, so the fingers can't be counted one by one as thumb, index, middle, ring and little.",
+              "The only visible digit is at the lower right of the hand. For a right hand seen from the back with the fingers pointing down, the thumb should be on the viewer's left. The thumb placement is therefore wrong or ambiguous.",
+              "The brush handle's raised end sits over the palm and doesn't read as being gripped. The fingers don't wrap around it convincingly.",
+              "The wrist and cuff look stiff and oddly joined to the bulky hand. The anatomy is unclear."
+            ]
+          },
+          {
+            "who": "Man in beige jacket kneeling at top right",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the man in the beige jacket, kneeling at top right and facing us. The arm runs from his shoulder down the sleeve at the viewer's right of his body, so it is his LEFT arm. We see the BACK of the hand (knuckles and nails visible), fingers pointing down towards us. The thumb is on the viewer's left, which is towards his own body. That is correct for a left hand pressed palm-down on the ground.",
+            "fingers": [
+              "thumb (viewer's left, angled out with a nail)",
+              "index finger",
+              "middle finger",
+              "ring finger",
+              "little finger (far right, shorter, angled outwards)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in beige jacket kneeling at top right",
+            "part": "feet",
+            "legs": "The man is kneeling on all fours facing the viewer. The knee on the left of the picture is his RIGHT leg. The leg in the middle, partly hidden by the jacket sleeve, is his LEFT leg. The inner side of the right leg faces right. The inner side of the left leg faces left.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "left (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person in cap kneeling at bottom with trowel",
+            "part": "hand 1",
+            "arm": "In the whole picture the boxed hand belongs to the kneeling person in the cap at the bottom, who has their back to us. The arm runs down from the hand to the shoulder on the viewer's right, so it is their RIGHT arm. In the close-up we see the back of the right hand, held in a fist around the trowel handle. Its thumb should be on the viewer's left or tucked in, and here it is hidden.",
+            "fingers": [
+              "Index finger: curled around the handle, with the fingertip showing as a rounded knuckle at the upper left of the grip",
+              "Middle finger: curled below the index finger",
+              "Ring finger: curled below the middle finger",
+              "Little finger: curled at the bottom of the grip, the smallest of the four",
+              "Thumb: hidden behind or under the handle and the fist, not visible"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person in cap kneeling at bottom with trowel",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the kneeling person in the cap at the bottom. That person has their back to us, so their left arm is on the viewer's left. The arm runs from their left shoulder down and out to the left, so this is their LEFT arm. We see the back of the hand, which rests palm-down on the ground with the fingers pointing left. The thumb is on the top edge, pointing away from the body, toward the front of the person.",
+            "fingers": [
+              "thumb (top, short, angled up and left, away from the body)",
+              "index (first long finger below the thumb)",
+              "middle (longest, pointing left)",
+              "ring",
+              "little (bottom, angled down-left)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person in cap kneeling at bottom with trowel",
+            "part": "feet",
+            "legs": "The person is seen from behind, so their left leg is on the left of the picture and their right leg is on the right. The inner side of the left leg faces right. The inner side of the right leg faces left. Both lower legs fold back under the person, with the soles toward the viewer.",
+            "feet": [
+              {
+                "leg": "left",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Beneath Alexander's Classroom Floor",
+      "angle": "cutaway cross-section, side view of ground layers",
+      "headlineZone": "bottom",
+      "highlightElement": "a small green laurel leaf tile in the mosaic border",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped bands rather than gradients, risograph feel with paper grain. A cutaway cross-section: the top part shows a grassy Greek hillside with olive trees and a ruined colonnade of the ancient school in sunlight, drawn with short hatched grass blades and hard shadows; below, the soil is sliced open in layers (#7C6D72, #370E21, #F33496 tints) with thin-line hatching, stones, pottery shards and roots, revealing a buried mosaic floor in pinks and dark plum with a meander border. The bottom 30% of the picture is plain flat dark plum (#370E21) ground with no detail, the cutaway ending in a straight clean edge above it. Two small figures stand on the surface seen from behind, tiny faces barely drawn: a tall older man with skin #FFD9E6, white beard, wearing a long dark oversized overcoat open over wide trousers with a pale knit knotted over the shoulders, suede sneakers; and a woman with skin #7C6D72, high topknot, round glasses, bright cropped cable-knit with balloon sleeves over a long striped shirt, wide pleated trousers, lug-sole loafers, metallic shoulder bag. Anatomy correct, five fingers, full thumbs. The small laurel leaf tile in the mosaic border is solid green (#4BF761), the only green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Older bald bearded man in long dark coat with cream scarf (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.46,
+                0.3,
+                0.51,
+                0.35
+              ]
+            ],
+            "feetBox": [
+              0.34,
+              0.38,
+              0.5,
+              0.47
+            ]
+          },
+          {
+            "who": "Woman in pink sweater with hair bun and shoulder bag (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 1,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.55,
+                0.32,
+                0.6,
+                0.36
+              ]
+            ],
+            "feetBox": [
+              0.55,
+              0.33,
+              0.71,
+              0.48
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Older bald bearded man in long dark coat with cream scarf (left)",
+            "part": "hand 1",
+            "arm": "The bald bearded man's RIGHT arm. His back is mostly to us and he looks over his shoulder toward the woman, so his right arm is on the viewer's right. It comes down from his shoulder inside the long dark coat sleeve. The hand hangs relaxed at his side, and we see it from behind and the side, with the back of the hand turned outward to the viewer's right. The thumb is on the viewer's left, tucked forward and in toward the coat.",
+            "fingers": [
+              "thumb (small rounded bump at lower left, tucked against the palm and the coat)",
+              "index (curled, first long finger line)",
+              "middle (curled)",
+              "ring (curled)",
+              "little (curled, at the right edge)"
+            ],
+            "pass": true,
+            "problems": [
+              "Minor: the fingers are loosely curled and drawn with only three dark divider lines, so the index and middle fingers are slightly ambiguous. No extra or fused fingers, only one thumb, and the wrist emerges cleanly from the sleeve cuff."
+            ]
+          },
+          {
+            "who": "Older bald bearded man in long dark coat with cream scarf (left)",
+            "part": "feet",
+            "legs": "The man is seen from behind, turned slightly toward the right. His left leg is on the left of the picture and his right leg is on the right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in pink sweater with hair bun and shoulder bag (right)",
+            "part": "hand 1",
+            "arm": "The woman in the pink sweater with the hair bun and shoulder bag. The arm hangs down on the viewer's left side of her body, from the shoulder on that side. She is turned away from us, so this is her LEFT arm. We see the back of the hand and the outer side of the fist. The thumb is on the front or inner side, tucked against the palm and hidden from view. It is not on the outer, viewer's-left edge.",
+            "fingers": [
+              "index finger (curled, shown by the first line)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, at the lower right edge)",
+              "thumb (hidden against the palm or the front of the hand)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in pink sweater with hair bun and shoulder bag (right)",
+            "part": "feet",
+            "legs": "The woman is seen from behind, so her LEFT leg is on the picture-left and her RIGHT leg is on the picture-right. The inner sides are the picture-right side of the left leg and the picture-left side of the right leg. The two trouser legs are side by side and touch in the middle.",
+            "feet": [
+              {
+                "leg": "left (picture-left)",
+                "insideSide": "right side of the picture (toward the other leg). The shoe is a chunky lug-sole loafer with a strap, seen mostly in side view with the toe to the left. The outer side shows to the viewer and the instep side faces the other foot.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture-right)",
+                "insideSide": "left side of the picture (toward the other leg). The shoe is a chunky lug-sole loafer seen mostly from behind and the side, and its fuller outer curve is on the picture-right.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Stones That Remember Aristotle",
+      "angle": "very low worm's-eye looking up at a marble statue and columns",
+      "headlineZone": "column-left",
+      "highlightElement": "a small green olive sprig held in the statue's hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band sky, risograph print feel with paper grain. The left 45% of the picture, top to bottom, is plain flat pale pink (#FFD9E6) ground with no detail. The subject fills the right side: a dramatic worm's-eye view looking steeply up at a weathered marble bust-on-plinth statue of a bearded philosopher and a pair of fluted ancient columns converging toward a stepped-band pink (#F33496 tints) sky, with thin-line hatching on stone, cracks and hard shadow shapes. At the base, small in scale, two excavation workers seen from behind and in profile look up: a stocky woman with skin #370E21 shade-brown, headscarf tied at the back, wearing a long boxy small-check wool coat over a long dark drapey skirt, chunky olive trail sneakers; and a lanky older man with skin #7C6D72, heavy brow, moustache, wearing a cropped suede blouson over a charcoal turtleneck, cream corduroy trousers, thin round wire glasses, hands in pockets. Faces tiny and simple with dot eyes. Correct anatomy, five fingers where visible. The small olive sprig in the statue's hand is solid green (#4BF761), the only green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Giant statue (bearded bust, raised arm holding olive sprig)",
+            "arms": 2,
+            "legs": 0,
+            "hands": 2,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.76,
+                0.06,
+                0.9,
+                0.18
+              ]
+            ],
+            "feetBox": []
+          },
+          {
+            "who": "Woman in checked coat and headscarf",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.65,
+                0.79,
+                0.7,
+                0.84
+              ]
+            ],
+            "feetBox": [
+              0.49,
+              0.86,
+              0.7,
+              0.98
+            ]
+          },
+          {
+            "who": "Older man in brown jacket",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.77,
+                0.76,
+                0.82,
+                0.8
+              ]
+            ],
+            "feetBox": [
+              0.75,
+              0.77,
+              0.92,
+              0.98
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Giant statue (bearded bust, raised arm holding olive sprig)",
+            "part": "hand 1",
+            "arm": "The boxed arm is the giant statue's. It runs from the raised hand down to the shoulder on the right side of the picture. The statue faces us, so this is its LEFT arm. We see the back of the left hand, and the thumb is on the viewer's left.",
+            "fingers": [
+              "thumb (on the viewer's left, pinching the olive stem)",
+              "index (extended on top, its tip meeting the thumb on the stem)",
+              "middle (curled down, nail visible)",
+              "ring (curled down, nail visible)",
+              "little (curled down, nail visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in checked coat and headscarf",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the woman in the checked coat and headscarf. We see her from behind, with her head turned in profile to look up at the statue. Her arm hangs at her side and runs up into the coat sleeve to her shoulder. Her back is toward us, so the arm on the viewer's right is her RIGHT arm. The hand is her right hand, hanging relaxed. We see the back or outer edge of it, with the fingers curled loosely downward. The thumb is on the viewer's left, on the side nearer her body, tucked in at the bottom left.",
+            "fingers": [
+              "thumb (short, rounded, on the viewer's left, next to the coat)",
+              "index finger (curled, first of the finger lines)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, on the viewer's right outer edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in checked coat and headscarf",
+            "part": "feet",
+            "legs": "The woman is seen from behind, turned to the right. Her left leg is on the left of the picture and her right leg is on the right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left. Both are hidden under a long skirt. The lower legs are straight and look normal.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in brown jacket",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the older man in the brown jacket. His back is towards us, so the arm on the viewer's left is his LEFT arm. I traced it up from the cuff, through the jacket sleeve, to his left shoulder. We see the jacket sleeve and cuff, and no part of the hand shows. The hand is tucked into the trouser pocket, so no palm or back of the hand and no thumb side can be judged.",
+            "fingers": [
+              "No fingers visible: the hand is entirely inside the trouser pocket, behind the dark brown jacket cuff"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Older man in brown jacket",
+            "part": "feet",
+            "legs": "The man is seen from behind (back pockets visible). The leg on the left of the picture is his RIGHT leg, and its inner side faces the picture's right. The leg on the right of the picture is his LEFT leg, and its inner side faces the picture's left.",
+            "feet": [
+              {
+                "leg": "his right leg (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "his left leg (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Lessons Set in Stone",
+      "angle": "one-point interior perspective down a long covered excavation hall",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small green sunhat-ribbon-free green trowel lying on the mosaic",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band light, risograph print feel with paper grain. One-point perspective looking down the length of a covered archaeological shelter. The subject stands in a central column 40% wide, top to bottom; the left 30% and right 30% strips are plain flat dark plum (#370E21) ground, no detail, the whole height. Inside the central column: a long mosaic floor of #F33496, #FFD9E6, #7C6D72 and black tiles with a meander border runs to a vanishing point, wooden walkway planks with thin-line grain on each side, pale light from a window making a hard-edged pool of light on the tiles, a simple roof truss overhead. Mid-distance, three small figures seen in profile or from behind: a young woman with skin #FFD9E6 in a cropped fuzzy half-zip fleece, very wide balloon-leg trousers, chunky sneakers, snug light beanie, kneeling with a brush; an elderly man with skin #7C6D72, white beard, in a long checked wool overcoat closed at chest, light cropped jeans, suede hiking boots, dad cap, pointing; a boy with skin #370E21 shade in an oversized oxford shirt open over baggy denim shorts, bright runners with white socks, dark cap. Few-line faces, distinct. Correct anatomy, five fingers, full thumbs. The small trowel lying on the mosaic is solid green (#4BF761), the only green thing in the whole image; it is the focal point. No text, letters or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Kneeling person in pink with beanie (left), hand 2: The thumb cannot be found. It should sit on the viewer's left for a right hand seen from the back with the fingers down. Instead, the long extended finger on the far side looks like it could be either a thumb or an index finger.; The fingers are small curled bumps bunched together at the shoe. They read as merged, and it is hard to count them reliably as separate fingers.; The grip on the brush is anatomically unclear. The brush handle appears behind the hand and the finger runs along it, without any believable fingers wrapped around it.; The hand is oddly shaped and blobby where it meets the cuff, so the wrist and palm look slightly deformed.",
+          "Old man in plaid coat and cap (standing back), hand 1: The finger count is unclear. After the index finger, the pointed second finger and the lumpy curled mass below it run together, so I can't count them one by one.; No thumb can be picked out. For a right hand seen from the back and pointing down-left, I'd expect a thumb on the upper or far side, and I don't see one there. The pointed shape under the index finger may be a misplaced thumb or an extra finger.; The pointed second finger looks forked or fused against the index finger at its base.; The curled fingers at the bottom are a muddled blob with ambiguous knuckles. The anatomy doesn't read as a believable right hand.",
+          "Boy in lilac shirt, cap and grey shorts (right), feet: Both sneakers point toward picture-left and show the same side. The same side of the sole and the same strap and lace layout are visible on each, so they look like copies of one shoe. They are not mirror images, so they aren't a left/right pair.; On the picture-right leg (his left), the sole's fuller outer curve and the strap face the other foot. The inside faces away from the other leg, so it is the wrong shoe for that leg.; swap: draw the left shoe on the left leg. The picture-right foot currently has a right shoe, and it should be mirrored."
+        ],
+        "people": [
+          {
+            "who": "Kneeling person in pink with beanie (left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.43,
+                0.92,
+                0.5,
+                0.67
+              ],
+              [
+                0.41,
+                0.6,
+                0.49,
+                0.66
+              ]
+            ],
+            "feetBox": [
+              0.3,
+              0.55,
+              0.5,
+              0.68
+            ]
+          },
+          {
+            "who": "Old man in plaid coat and cap (standing back)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.53,
+                0.425,
+                0.6,
+                0.45
+              ],
+              [
+                0.63,
+                0.445,
+                0.67,
+                0.47
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.46,
+              0.67,
+              0.56
+            ]
+          },
+          {
+            "who": "Boy in lilac shirt, cap and grey shorts (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.66,
+                0.53,
+                0.7,
+                0.56
+              ]
+            ],
+            "feetBox": [
+              0.65,
+              0.55,
+              0.74,
+              0.66
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Kneeling person in pink with beanie (left)",
+            "part": "hand 2",
+            "arm": "In the whole picture, the boxed hand belongs to the kneeling person in the pink beanie and fluffy pink jacket. She is crouched in profile, facing right. The arm runs from the sleeve over her raised knee to the shoe, so it is her RIGHT arm, the one nearer us. We see the back of the hand with the fingers pointing down. The thumb should be on the viewer's left, on the side toward her body, but no clear thumb shows there.",
+            "fingers": [
+              "index finger: long and straight, running down along the brush handle",
+              "middle finger: short curled tip at the shoe",
+              "ring finger: short curled tip at the shoe",
+              "little finger: short curled tip at the shoe",
+              "thumb: not clearly visible, and may be hidden behind the hand or the brush handle"
+            ],
+            "pass": false,
+            "problems": [
+              "The thumb cannot be found. It should sit on the viewer's left for a right hand seen from the back with the fingers down. Instead, the long extended finger on the far side looks like it could be either a thumb or an index finger.",
+              "The fingers are small curled bumps bunched together at the shoe. They read as merged, and it is hard to count them reliably as separate fingers.",
+              "The grip on the brush is anatomically unclear. The brush handle appears behind the hand and the finger runs along it, without any believable fingers wrapped around it.",
+              "The hand is oddly shaped and blobby where it meets the cuff, so the wrist and palm look slightly deformed."
+            ]
+          },
+          {
+            "who": "Kneeling person in pink with beanie (left)",
+            "part": "feet",
+            "legs": "The person kneels in side view facing right, so the viewer sees her right side. The near leg is her RIGHT. Its knee is on the floor and the shin runs back to the left. The far leg is her LEFT. Its knee is raised at the upper right and its foot is planted near the brush. The legs overlap in this side view, so the inner side of each leg faces into the picture, away from the viewer.",
+            "feet": [
+              {
+                "leg": "right (near, kneeling)",
+                "insideSide": "Faces into the picture, away from the viewer toward the other leg. The outer side, with the fuller sole, faces the viewer on the left of the picture.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (far, raised knee)",
+                "insideSide": "Faces the viewer, toward the near right leg. It is seen from the arch side, with the toe pointing right and the heel on the left.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Old man in plaid coat and cap (standing back)",
+            "part": "hand 1",
+            "arm": "The old man in the plaid coat and cap is facing us, and the boxed hand is on the viewer's left of his body. The plaid sleeve runs from that hand back to his shoulder, so it is his RIGHT arm. The hand points down and to the viewer's left. We see the back of the hand, and the thumb should be on the far side, away from the viewer's left edge.",
+            "fingers": [
+              "index finger: long, extended, pointing down-left",
+              "second finger (middle?): a short pointed shape beside the index finger, which could be a half-curled finger or a fused one",
+              "curled fingers (ring and little?): a clumped mass under the palm with no clear separation",
+              "thumb: not clearly identifiable"
+            ],
+            "pass": false,
+            "problems": [
+              "The finger count is unclear. After the index finger, the pointed second finger and the lumpy curled mass below it run together, so I can't count them one by one.",
+              "No thumb can be picked out. For a right hand seen from the back and pointing down-left, I'd expect a thumb on the upper or far side, and I don't see one there. The pointed shape under the index finger may be a misplaced thumb or an extra finger.",
+              "The pointed second finger looks forked or fused against the index finger at its base.",
+              "The curled fingers at the bottom are a muddled blob with ambiguous knuckles. The anatomy doesn't read as a believable right hand."
+            ]
+          },
+          {
+            "who": "Old man in plaid coat and cap (standing back)",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the old man in the plaid coat and cap. Its arm runs up the plaid sleeve to his shoulder on the viewer's right. His body is turned towards us, so this is his LEFT arm, hanging down at his side. We see the back of the hand, with the thumb on the viewer's left (the front side of the body).",
+            "fingers": [
+              "thumb (short, on the viewer's left, pointing down)",
+              "index (long, next to the thumb)",
+              "middle (outlined by a curved line)",
+              "ring (outlined by a curved line)",
+              "little (outlined at the far right edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Old man in plaid coat and cap (standing back)",
+            "part": "feet",
+            "legs": "Man faces the viewer. The leg on the left of the picture is his RIGHT leg, and its inner side faces picture-right. The leg on the right of the picture is his LEFT leg, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right leg (picture left)",
+                "insideSide": "right side of picture (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture right)",
+                "insideSide": "left side of picture (toward the other leg)",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Boy in lilac shirt, cap and grey shorts (right)",
+            "part": "hand 1",
+            "arm": "The boy's arm. It runs up from the boxed hand into the lilac sleeve at his shoulder. He faces viewer's left in three-quarter view, with the shirt and shorts showing, so this is his left arm, the near one. It hangs at his side. We see the back of the hand, with the fingers pointing down and the thumb on the viewer's left, toward the front of his body.",
+            "fingers": [
+              "index finger (curled, down)",
+              "middle finger (curled)",
+              "ring finger (curled)",
+              "little finger (curled, at the edge)",
+              "thumb (not clearly visible, tucked or hidden at the front edge of the hand)"
+            ],
+            "pass": true,
+            "problems": [
+              "The thumb is hidden or merged into the hand's outline, which is allowed.",
+              "The finger lines are soft and the hand looks a little mitten-like, but there are no more than five fingers.",
+              "There are no extra or forked fingers, and no second thumb.",
+              "The wrist is continuous with the forearm and is not broken."
+            ]
+          },
+          {
+            "who": "Boy in lilac shirt, cap and grey shorts (right)",
+            "part": "feet",
+            "legs": "The boy faces the viewer. His RIGHT leg is on the picture-left, and its inner side faces picture-right. His LEFT leg is on the picture-right, and its inner side faces picture-left.",
+            "feet": [
+              {
+                "leg": "right leg (picture-left)",
+                "insideSide": "picture-right (toward the other leg)",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left leg (picture-right)",
+                "insideSide": "picture-right (away from the other leg)",
+                "facesOtherLeg": false
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "Both sneakers point toward picture-left and show the same side. The same side of the sole and the same strap and lace layout are visible on each, so they look like copies of one shoe. They are not mirror images, so they aren't a left/right pair.",
+              "On the picture-right leg (his left), the sole's fuller outer curve and the strap face the other foot. The inside faces away from the other leg, so it is the wrong shoe for that leg.",
+              "swap: draw the left shoe on the left leg. The picture-right foot currently has a right shoe, and it should be mirrored."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

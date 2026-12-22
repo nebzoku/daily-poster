@@ -214,7 +214,8 @@ window.POSTER = async () => {
     const fBox = spot(mw(C.furniture), 'L'), sBox = spot(sub2.w, 'R');
     if (fBox) block(sm.g, C.furniture, M, fBox.y, { ...t, anchor: 'top' });
     // in the plain column under THAT, never over the drawing (it ran across the sprig)
-    block(sm.g, sub2.lines, M, M + Math.ceil((R[1].y + R[1].h + 24 - M) / ROW2) * ROW2, { ...t, anchor: 'top' });
+if (C.folds) { const q = block(sm.g, sub2.lines, M, 764 - M, { ...t, anchor: 'bottom' }); console.log('subline', q.y, q.y + q.h); }   // Ben, 22 Dec: its last baseline one margin (16 px) above the middle fold
+    else block(sm.g, sub2.lines, M, M + Math.ceil((R[1].y + R[1].h + 24 - M) / ROW2) * ROW2, { ...t, anchor: 'top' });
   } else if (bottomFree) {
     // Ben, 3 Dec: the bottom of these drawings is often empty and can hold the small type: furniture bottom left, subline
     // bottom right, last baselines on the bottom margin

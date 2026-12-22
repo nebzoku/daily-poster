@@ -1,0 +1,297 @@
+{
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/lab/concepts/081t-scamp-03.png",
+   "font": "Tenor Sans",
+   "weight": 400,
+   "text_font": "Spectral",
+   "caps": true,
+   "lines": [
+    "STONES",
+    "THAT",
+    "REMEMBER",
+    "ARISTOTLE"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "cols": [
+    "#F33496",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#FFD9E6",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#7C6D72",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#370E21",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761"
+   ],
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "remap": {},
+   "maxW": 437,
+   "gap": 40
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/lab/concepts/081t-scamp-03.png",
+   "font": "Tenor Sans",
+   "weight": 400,
+   "text_font": "Spectral",
+   "caps": true,
+   "lines": [
+    "STONES",
+    "THAT",
+    "REMEMBER",
+    "ARISTOTLE"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "cols": [
+    "#F33496",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#FFD9E6",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#7C6D72",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#370E21",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761"
+   ],
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "remap": {
+    "#F33496": "#7C6D72",
+    "#B3236D": "#594E52",
+    "#D62D83": "#6C5F64",
+    "#F79ABE": "#B1ABAD",
+    "#FACDDD": "#D7D4D5",
+    "#7C6D72": "#F33496",
+    "#594E52": "#B3236D",
+    "#6C5F64": "#D62D83",
+    "#B1ABAD": "#F79ABE",
+    "#D7D4D5": "#FACDDD"
+   },
+   "maxW": 437,
+   "gap": 40
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/lab/concepts/081t-scamp-03.png",
+   "font": "Tenor Sans",
+   "weight": 400,
+   "text_font": "Spectral",
+   "caps": true,
+   "lines": [
+    "STONES",
+    "THAT",
+    "REMEMBER",
+    "ARISTOTLE"
+   ],
+   "sides": [
+    "L",
+    "L",
+    "L",
+    "L"
+   ],
+   "split": 4,
+   "layout": "stretch",
+   "cols": [
+    "#F33496",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#FFD9E6",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#7C6D72",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#370E21",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761"
+   ],
+   "palette": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "remap": {
+    "#F33496": "#FFD9E6",
+    "#B3236D": "#BC9FA9",
+    "#D62D83": "#E1BFCA",
+    "#F79ABE": "#FFE5EE",
+    "#FACDDD": "#FFF1F5",
+    "#FFD9E6": "#F33496",
+    "#BC9FA9": "#B3236D",
+    "#E1BFCA": "#D62D83",
+    "#FFE5EE": "#F79ABE",
+    "#FFF1F5": "#FACDDD"
+   },
+   "maxW": 437,
+   "gap": 40
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-22/scamp-02.png",
+   "fy": 0.5,
+   "paper": "#F4F1EC",
+   "tones": [
+    "#370E21",
+    "#7C6D72",
+    "#CECCCC",
+    "#F4F1EC"
+   ],
+   "gamma": 1.0,
+   "grit": 0,
+   "snap": [
+    "#F33496",
+    "#FFD9E6",
+    "#7C6D72",
+    "#370E21",
+    "#B3236D",
+    "#D62D83",
+    "#F79ABE",
+    "#FACDDD",
+    "#BC9FA9",
+    "#E1BFCA",
+    "#FFE5EE",
+    "#FFF1F5",
+    "#594E52",
+    "#6C5F64",
+    "#B1ABAD",
+    "#D7D4D5",
+    "#260715",
+    "#2F0B1C",
+    "#9B9697",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#4BF761",
+    "#B5C77A",
+    "#B8D3E0",
+    "#C87A5A",
+    "#8C5A40"
+   ],
+   "map": {
+    "#B5C77A": "#E1BFCA",
+    "#B8D3E0": "#FFE5EE",
+    "#C87A5A": "#F79ABE",
+    "#8C5A40": "#B3236D"
+   },
+   "hl": "#4BF761",
+   "win": [
+    6,
+    18,
+    20,
+    7
+   ],
+   "lines": [
+    "Beneath Alexander\u2019s",
+    "classroom floor"
+   ],
+   "gap": 30,
+   "lineGap": 6,
+   "type": "#370E21",
+   "flip": "#F4F1EC",
+   "text": "#370E21",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 081)",
+    "(Tuesday 22 December)",
+    "(BBC News)"
+   ],
+   "subline": "A large mosaic has been unearthed at the ancient school where Aristotle taught the young Alexander the Great.",
+   "size": 128,
+   "font": "PPRightSerif-Bold",
+   "small": "PPRightSans-Medium",
+   "calm": 0.6
+  }
+ }
+}

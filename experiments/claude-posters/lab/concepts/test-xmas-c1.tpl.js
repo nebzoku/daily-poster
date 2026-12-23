@@ -39,7 +39,7 @@ const SETUP = async (C) => {
     if (C.toned) {   // the photo itself, toned through the palette inside the band (its glow kept), a real picture of lights
       const b = canvas(); clip(b.g, r, () => cover(b.g, photo, r, { fy: C.fy ?? 0.5, zoom: C.zoom ?? 1 }));
       lights = tone(levels(b, C.lo ?? 0.08, C.hi ?? 0.9), C.toned); { const m = canvas(); m.g.fillStyle = '#fff'; m.g.fillRect(r.x, r.y, r.w, r.h); lights = inter(lights, m); }
-    } else lights = fairyLights(photo, C.bulbs, { rect: r, share: C.share ?? 0.03, glow: C.glow ?? 10, min: C.min ?? 6, max: 1400 });
+    } else lights = fairyLights(photo, C.bulbs, { rect: r, share: C.share ?? 0.03, glow: C.glow ?? 10, min: C.min ?? 6, max: 1400, avoid: C.avoid ? alphaThr(blurred(union(head, sm), C.avoid), 0.02) : null });
     lights = cut(lights, sm);
   }
 

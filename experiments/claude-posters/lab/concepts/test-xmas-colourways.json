@@ -49,8 +49,9 @@
    "share": 0.05,
    "finish": "screen",
    "stock": "rough",
-   "min": 40,
-   "glow": 16
+   "min": 120,
+   "glow": 16,
+   "avoid": 6
   }
  }
 }

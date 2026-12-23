@@ -213,3 +213,22 @@ Teixinha, National Museum in Gdańsk, Gaspard Premier; the in-use pages not fetc
   than the word space. Medium needed a very wide word space at the same size; Compact Black reads close to Altera Carve.
 - Neue World Semi Condensed Ultrabold was tried for the same line and dropped: its hairlines vanish under an ink edge
   and the letters break apart (A, x) on newsprint.
+
+## Gatwick (Pangram Pangram), 23 Dec 2026
+- Valerio Monopoli. Gatwick 2.0 is one family on an optical axis of three sub-families named after aircraft: Jumbo (low
+  contrast, "for body text and subtitles"), Jet (the middle, a hybrid) and Glider (high contrast and delicate). 24
+  styles plus variable cuts, Extralight to Bold. Calligraphy is the main influence (sharp terminals, tapered stems
+  that show more character the bigger it is set). Specimen cards in sentence case ("Few black taxis drive up major
+  roads on quiet hazy nights."); no caps sample. In use: Sooki, WITCH Zango, Lavish Pizza (branding, print).
+- Pairs well with: Neue Montreal, Editorial New, Eiko, Pangram Sans. Small type: Gatwick Jumbo.
+- Used 082 c1 (Both / halves / come / home): Jet Bold, sentence case, one word per line in a column; small type Jumbo
+  Bold on board (Round 100). At display size Jet Bold reads as a wide, firm grotesque with a slight flare.
+
+## Writer (Pangram Pangram), 23 Dec 2026 (from the journal post; the product page could not be fetched)
+- Fred Wiltshire, with Connor Campbell and Mat Desjardins. A flamboyant serif from 16th-century French Renaissance type
+  (the Aldine model only as a start for proportions and axis); a sharp right-angled r. Nine weights, Thin to Black,
+  each with a Display cut (sharper strokes) and a Text cut (named "...Text"), plus italics, alternates and ornaments.
+  No sample case or pairings on the post: set it as a serif headline in sentence case, tight (Round 11), Text cut for
+  small type.
+- Used 082 c2 (all three headlines, editorial): Writer Bold, sentence case, 112 px, the lines interlocked; small type
+  Writer Regular Text at 16 px on tight strips.

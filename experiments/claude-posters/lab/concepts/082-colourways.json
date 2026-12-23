@@ -1,0 +1,279 @@
+{
+ "c1": {
+  "a": {
+   "bg": "#E6E3E5",
+   "shape": "#F43BEC",
+   "type": "#31102F",
+   "text": "#31102F",
+   "hl": "#F1CF43",
+   "finish": "letterpress",
+   "shapeFinish": "foil-colour",
+   "stock": "board",
+   "headCol": 18,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "Both stages of the rocket have now been recovered, a milestone on the road to fully reusable spaceflight."
+   ],
+   "overlap": 5
+  },
+  "b": {
+   "bg": "#FCD7F8",
+   "shape": "#31102F",
+   "type": "#F43BEC",
+   "text": "#31102F",
+   "hl": "#F1CF43",
+   "finish": "letterpress",
+   "shapeFinish": "foil-colour",
+   "stock": "board",
+   "headCol": 18,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "Both stages of the rocket have now been recovered, a milestone on the road to fully reusable spaceflight."
+   ],
+   "overlap": 5
+  },
+  "c": {
+   "bg": "#31102F",
+   "shape": "#F43BEC",
+   "type": "#FCD7F8",
+   "text": "#FCD7F8",
+   "hl": "#F1CF43",
+   "finish": "letterpress",
+   "shapeFinish": "foil-colour",
+   "stock": "board",
+   "headCol": 18,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "Both stages of the rocket have now been recovered, a milestone on the road to fully reusable spaceflight."
+   ],
+   "overlap": 5
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "shape": "#26241F",
+   "type": "#282824",
+   "text": "#282824",
+   "hl": "#F1CF43",
+   "finish": "letterpress",
+   "shapeFinish": "inked-deboss",
+   "stock": "board",
+   "headCol": 18,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "Both stages of the rocket have now been recovered, a milestone on the road to fully reusable spaceflight."
+   ],
+   "overlap": 5,
+   "mono": true
+  }
+ },
+ "c2": {
+  "a": {
+   "sky": "#F43BEC",
+   "strut": "#31102F",
+   "ours": "#31102F",
+   "ghost": "#F79CF2",
+   "text": "#31102F",
+   "fill": "#FBCEF8",
+   "hl": "#F1CF43",
+   "finish": "riso",
+   "stock": "smooth",
+   "thr": 0.5,
+   "zoom": 1.0,
+   "dy": 120,
+   "blockGap": 0.12,
+   "subCols": [
+    2,
+    5
+   ],
+   "node": [
+    620,
+    784
+   ],
+   "nodeR": 9,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "The booster and the spacecraft were both grabbed from the air by the launch pad's mechanical arms."
+   ]
+  },
+  "b": {
+   "sky": "#31102F",
+   "strut": "#F43BEC",
+   "ours": "#FCD7F8",
+   "ghost": "#6A6068",
+   "text": "#FCD7F8",
+   "fill": "#31102F",
+   "hl": "#F1CF43",
+   "finish": "riso",
+   "stock": "smooth",
+   "thr": 0.5,
+   "zoom": 1.0,
+   "dy": 120,
+   "blockGap": 0.12,
+   "subCols": [
+    2,
+    5
+   ],
+   "node": [
+    620,
+    784
+   ],
+   "nodeR": 9,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "The booster and the spacecraft were both grabbed from the air by the launch pad's mechanical arms."
+   ]
+  },
+  "c": {
+   "sky": "#FCD7F8",
+   "strut": "#796E77",
+   "ours": "#F43BEC",
+   "ghost": "#DEBDDA",
+   "text": "#31102F",
+   "fill": "#FEF0FC",
+   "hl": "#F1CF43",
+   "finish": "riso",
+   "stock": "smooth",
+   "thr": 0.5,
+   "zoom": 1.0,
+   "dy": 120,
+   "blockGap": 0.12,
+   "subCols": [
+    2,
+    5
+   ],
+   "node": [
+    620,
+    784
+   ],
+   "nodeR": 9,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "The booster and the spacecraft were both grabbed from the air by the launch pad's mechanical arms."
+   ]
+  },
+  "d": {
+   "sky": "#EEECE6",
+   "strut": "#1C1C18",
+   "ours": "#1C1C18",
+   "ghost": "#BDBBB5",
+   "text": "#1C1C18",
+   "fill": "#DCDAD4",
+   "hl": "#F1CF43",
+   "finish": "riso",
+   "stock": "smooth",
+   "thr": 0.5,
+   "zoom": 1.0,
+   "dy": 120,
+   "blockGap": 0.12,
+   "subCols": [
+    2,
+    5
+   ],
+   "node": [
+    620,
+    784
+   ],
+   "nodeR": 9,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "The booster and the spacecraft were both grabbed from the air by the launch pad's mechanical arms."
+   ],
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "bg": "#F4F2EE",
+   "type": "#141012",
+   "text": "#141012",
+   "vivid": "#F43BEC",
+   "hl": "#F1CF43",
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 1.14,
+   "gapW": 4,
+   "bowl": 0.62,
+   "subCol": 12,
+   "card": "#F43BEC",
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets."
+   ],
+   "weight": 800,
+   "bandPad": 40
+  },
+  "b": {
+   "bg": "#FCD7F8",
+   "type": "#31102F",
+   "text": "#31102F",
+   "vivid": "#F43BEC",
+   "hl": "#F1CF43",
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 1.14,
+   "gapW": 4,
+   "bowl": 0.62,
+   "subCol": 12,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets."
+   ],
+   "weight": 800,
+   "bandPad": 40
+  },
+  "c": {
+   "bg": "#E6E3E5",
+   "type": "#F43BEC",
+   "text": "#31102F",
+   "vivid": "#31102F",
+   "hl": "#F1CF43",
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 1.14,
+   "gapW": 4,
+   "bowl": 0.62,
+   "subCol": 12,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets."
+   ],
+   "weight": 800,
+   "bandPad": 40
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "type": "#21211D",
+   "text": "#21211D",
+   "vivid": "#71716D",
+   "hl": "#F1CF43",
+   "finish": "screen",
+   "stock": "newsprint",
+   "lead": 1.14,
+   "gapW": 4,
+   "bowl": 0.62,
+   "subCol": 12,
+   "card": "#71716D",
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets."
+   ],
+   "weight": 800,
+   "bandPad": 40,
+   "mono": true
+  },
+  "e": {
+   "bg": "#F43BEC",
+   "type": "#000000",
+   "text": "#000000",
+   "vivid": "#71716D",
+   "hl": "#F1CF43",
+   "finish": "screen",
+   "stock": "board",
+   "lead": 1.14,
+   "gapW": 4,
+   "bowl": 0.62,
+   "subCol": 12,
+   "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets."
+   ],
+   "weight": 800,
+   "bandPad": 40
+  }
+ }
+}

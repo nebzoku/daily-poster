@@ -67,6 +67,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 079 Closest Moon in Eight Years, making-of reel of 3C (Ben, 20 Dec: the reel goes to concept 3, not the moving poster; artboard-first, 23.1 s; site/media/ig/079-closest-moon-in-eight-years-making-of.mp4) | 20 Dec | 22 Dec | Tue 22 Dec, 17:00 | sent to Ben 20 Dec |
 | 080 First Seaside Visitors, making-of reel of 8C (Ben, 21 Dec: in place of 9B's, "more interesting to see"; 7A leads the carousel, Round 86; artboard-first, 29.1 s, with the texture close-up; site/media/ig/080-first-seaside-visitors-making-of.mp4; 9B's reel is out of date: the poster is now 9E; remake it, with the texture close-up, before using it) | 21 Dec | 23 Dec | Wed 23 Dec, 17:00 | sent to Ben 21 Dec |
 | 081 Beneath Alexander's Classroom Floor, making-of reel of 2A (3B leads the carousel, Round 86; artboard-first, 26.5 s, with the node graph by the trial; site/media/ig/081-beneath-alexanders-classroom-floor-making-of.mp4) | 22 Dec | 24 Dec | Thu 24 Dec, 17:00 | sent to Ben 22 Dec |
+| 082 Both Halves Come Home, making-of reel of 1C (3E leads the carousel, Round 86; artboard-first, 22.6 s, with the texture close-up; site/media/ig/082-both-halves-come-home-making-of.mp4) | 23 Dec | 25 Dec | Fri 25 Dec, 17:00 | sent to Ben 23 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

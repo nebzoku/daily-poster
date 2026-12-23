@@ -6,7 +6,7 @@ the one hint of colour. A colourway on a dark ground is turned over first (its l
 mono colourway sits on paper. Foils go to screen (a grey foil reads as silver, Round 12).
 
 make.py adds it as colourway D to every concept that doesn't have its own (set "noD": true in colourway A to skip it),
-and in greyscale January (6 to 31 January 2027) maps every colourway through it, each on its own paper.
+(Greyscale January, which would have made every colourway mono, was cancelled on 23 Dec 2026: STYLE.md Round 108.)
 """
 import re
 
@@ -52,7 +52,8 @@ def mono(cw, paper=PAPER, hint=True):
 
 
 def greyscale_january(date):
-    return isinstance(date, str) and '2027-01-06' <= date <= '2027-01-31'
+    # cancelled (Ben, 23 Dec 2026, STYLE.md Round 108: "feels off brand"); kept so make.py's call still works
+    return False
 
 
 def poster_js(tpl, cw):

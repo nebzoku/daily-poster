@@ -29,6 +29,18 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 108 (23 Dec 2026): greyscale January is cancelled; the fairy lights wait for Ben's look
+- **No greyscale January** (Ben, 23 Dec: "feels off brand"). From 6 January 2027 the days go back to their own colours
+  as usual: A to C in the brief's palette, D black and white with the hint as every day. This cancels the greyscale
+  January part of Round 83 (`greyscale_january()` in `mono.py` now always says no).
+- **Fairy lights on every festive poster are to be confirmed** (Ben, same day: "TBC if we put fairy lights in every
+  poster, we will need to see"). A test poster was made the same day to align the festive styling
+  (`concepts/test-xmas-c1.tpl.js`, a day-1 Holly sheet with and without lights). Until Ben decides, Round 49's lights
+  rule stands, but on festive mornings offer each concept with and without its lights where it fits (one colourway
+  without), so he can judge them on real posters.
+- The festive Met card museum-06 (a racist caricature, "Santa Claus has to Furnish the Stockings") was deleted from
+  `festive/` and `assets.json`: it had slipped through the 1 Dec curation when the files were renumbered.
+
 ### Round 107 (22 Dec 2026): the whole sheet is inked, every day; illustrations stay as drawn
 - **Full-sheet inking is the default** (Ben, 22 Dec, on No. 081: "the printing processes aren't as good as they were a few days
   ago"; he approved this rule the same day). Everything is printed as in Round 14: draw the sheet, `printAll`, then `printHead`, then

@@ -1,0 +1,56 @@
+{
+ "c1": {
+  "a": {
+   "mode": "band",
+   "photo": "lights-13.jpg",
+   "bg": "#F4EFE6",
+   "type": "#0F3B2C",
+   "text": "#0F3B2C",
+   "hl": "#5FD0FF",
+   "bulbs": [
+    "#D7263D",
+    "#0F3B2C",
+    "#D7263D",
+    "#7A8C7E"
+   ],
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "toned": [
+    "#0F3B2C",
+    "#0F3B2C",
+    "#D7263D",
+    "#F4EFE6"
+   ],
+   "lo": 0.05,
+   "hi": 0.85,
+   "fy": 0.35
+  },
+  "b": {
+   "mode": "none",
+   "bg": "#F4EFE6",
+   "type": "#0F3B2C",
+   "text": "#0F3B2C",
+   "hl": "#5FD0FF",
+   "finish": "letterpress",
+   "stock": "uncoated"
+  },
+  "c": {
+   "mode": "field",
+   "photo": "lights-01.jpg",
+   "bg": "#0F3B2C",
+   "type": "#F4EFE6",
+   "text": "#F4EFE6",
+   "hl": "#5FD0FF",
+   "bulbs": [
+    "#D7263D",
+    "#F4EFE6",
+    "#7A8C7E"
+   ],
+   "share": 0.05,
+   "finish": "screen",
+   "stock": "rough",
+   "min": 40,
+   "glow": 16
+  }
+ }
+}

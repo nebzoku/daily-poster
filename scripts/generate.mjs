@@ -405,7 +405,7 @@ async function main() {
 
   const wheel = wheelFor(date);
   const recent = await recentBriefs();
-  const fest = festiveFor(date);   // the Twelve Posters of Christmas, 25 Dec to 5 Jan
+  const fest = festiveFor(date);   // the Twelve Posters of Christmas: briefs 24 Dec to 4 Jan, posted 25 Dec to 5 Jan
   const pairsOk = availablePairs(recent, date, daysBetween, fest ? FESTIVE_PAIRS : FONT_PAIRS);
   console.log(`${pairsOk.length} of ${FONT_PAIRS.length} typeface pairings available today.`);
   let prompt = briefPrompt(stories, recent, fest ? `${fest.name} (a Christmas red and green)` : wheel.name, pairsOk);

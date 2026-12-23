@@ -1,13 +1,15 @@
-// The Twelve Posters of Christmas (Ben, 1 Dec 2026): the traditional twelve days, Christmas Day to 5 January.
+// The Twelve Posters of Christmas (Ben, 1 Dec 2026): the traditional twelve days. The BRIEFS run a day early, 24 December
+// to 4 January (Ben, 23 Dec 2026), because each brief's posters go out the next day: so the posts on Instagram run
+// Christmas Day to 5 January, the twelve days themselves.
 // On those days the brief must be a Christmas story (from New Year's Day, New Year and winter festivities count too),
 // every day has its own red-and-green palette with tints and shades, the typefaces come from a small festive set, and
 // the brief carries photos of fairy lights for the light pattern every poster uses. No gold anywhere (STYLE.md).
 // The ordinary colour wheel keeps turning underneath (colour.name, profile pictures, issue numbers carry on).
 
-// Day 1 is 25 December; day 12 is 5 January.
+// Day 1 is the brief of 24 December (posted on Christmas Day); day 12 is the brief of 4 January (posted on 5 January).
 export function festiveDay(date) {
   const y = +date.slice(0, 4), md = date.slice(5);
-  const start = md >= "12-25" ? `${y}-12-25` : md <= "01-05" ? `${y - 1}-12-25` : null;
+  const start = md >= "12-24" ? `${y}-12-24` : md <= "01-04" ? `${y - 1}-12-24` : null;
   if (!start) return 0;
   const t = (s) => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
   const n = Math.round((t(date) - t(start)) / 86400000) + 1;
@@ -46,8 +48,8 @@ export function festiveFor(date) {
 
 // What the story has to be, added to the brief's prompt.
 export function festivePrompt(day) {
-  const late = day >= 8;   // 1 to 5 January
-  return `TODAY IS DAY ${day} OF THE TWELVE DAYS OF CHRISTMAS. For the twelve days the brief is "The Twelve Posters of Christmas": the story MUST be about Christmas or the festive season${late ? " (it's now the New Year, so New Year and winter festivities, Twelfth Night and the end of the season count too)" : ""}: lights and decorations, food and baking, markets, winter weather and nature, traditions old and odd from around the world, gifts and toys, music, the science or history of something festive, a remarkable seasonal human story. Treat Christmas as a cultural season everyone can enjoy: avoid stories about religious doctrine or disputes, and everything else on the avoid list still applies. A run of festive briefs is the point, so a festive theme repeating is fine, but make each day's subject different (not two days about the same tradition, food or place). Headlines should feel festive without being twee.`;
+  const late = day >= 8;   // the briefs of 31 December to 4 January (posted 1 to 5 January)
+  return `TODAY IS DAY ${day} OF THE TWELVE DAYS OF CHRISTMAS. For the twelve days the brief is "The Twelve Posters of Christmas": the story MUST be about Christmas or the festive season${late ? " (these posters go out from New Year's Day, so New Year and winter festivities, Twelfth Night and the end of the season count too)" : ""}: lights and decorations, food and baking, markets, winter weather and nature, traditions old and odd from around the world, gifts and toys, music, the science or history of something festive, a remarkable seasonal human story. Treat Christmas as a cultural season everyone can enjoy: avoid stories about religious doctrine or disputes, and everything else on the avoid list still applies. A run of festive briefs is the point, so a festive theme repeating is fine, but make each day's subject different (not two days about the same tradition, food or place). Headlines should feel festive without being twee.`;
 }
 
 // Photos of fairy lights added to every festive brief (as images with role "fairy-lights"): the light pattern each

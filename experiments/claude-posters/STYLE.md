@@ -45,6 +45,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   lights on paper concepts. Fixes from C: keep bulbs off the type (`fairyLights(..., { avoid: <headline and small type
   mask> })` drops any bulb that touches it, whole), and set `min` high enough that the broken rings of out-of-focus
   bulbs at the photo's edge are dropped.
+- **The festive briefs start a day early** (Ben, 23 Dec: "move it a day earlier"): briefs run 24 December to 4 January
+  (`festiveDay()` in `scripts/lib/festive.mjs`), so their posters, which go out the day after, run on Instagram from
+  Christmas Day to 5 January, the twelve days themselves. Day 1 is No. 083 (Christmas Eve, a mix day, Holly); day 12
+  is No. 094 (4 January). The site and the 08:00 brief stories show "Day N of 12" a day ahead; that's fine. The
+  furniture's date is the brief's, as always.
 - The festive Met card museum-06 (a racist caricature, "Santa Claus has to Furnish the Stockings") was deleted from
   `festive/` and `assets.json`: it had slipped through the 1 Dec curation when the files were renumbered.
 
@@ -1021,7 +1026,7 @@ correction (Seen From Orbit, Cities Settle; Beneath the Chalk, a Current), or a 
   neighbouring image colour (teal letters beside the teal ring lost their edges). Field stars or specks that touch a
   letter outside the masked area are dropped whole, never cut round the type. `C.multi` in `062-c1.tpl.js`.
 
-### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January
+### Round 49 (1 Dec 2026): The Twelve Posters of Christmas, 25 December to 5 January (briefs 24 Dec to 4 Jan, Round 108)
 Ben's idea: a run of twelve festive posters across the traditional twelve days. The brief switches itself on
 (`scripts/lib/festive.mjs`, `brief.festive`: day N of 12) and off again after 5 January.
 - **The story is always Christmas** (from 1 January, New Year and winter festivities count too), treated as a cultural

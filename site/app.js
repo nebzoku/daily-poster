@@ -187,7 +187,7 @@
   // The wheel runs in day order, past to future, with today in the middle at triple width.
   // The wheel steps backwards one place a day, so yesterday is the next colour along.
   function renderColour() {
-    // The Twelve Posters of Christmas (25 Dec to 5 Jan): the wheel shows the twelve festive colours, today's day in the middle
+    // The Twelve Posters of Christmas (briefs 24 Dec to 4 Jan): the wheel shows the twelve festive colours, today's day in the middle
     const fw = brief.festive?.wheel, wheel = fw || WHEEL;
     const t = fw ? brief.festive.day - 1 : WHEEL.findIndex(([n]) => n === brief.colour.name);
     const at = fw ? (k) => wheel[((t - k) % 12 + 12) % 12] : (k) => WHEEL[((t + k) % 12 + 12) % 12];

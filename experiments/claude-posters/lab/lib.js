@@ -1487,12 +1487,15 @@ function fairyLights(photo, cols, o = {}) {
   thr = Math.max(thr, 150);
   // label the bulbs (4-connected), then colour each one in turn
   const lab = new Int32Array(WK * HK).fill(-1), rgb = cols.map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
+  // o.avoid: a mask (the headline, the small type); any bulb that touches it is dropped whole, never cut round the letters
+  // (Ben, 23 Dec 2026, on the festive test: the bulbs crowded the type)
+  const av = o.avoid ? o.avoid.getContext('2d').getImageData(0, 0, WK, HK).data : null;
   const out = canvas(), id = out.g.createImageData(WK, HK), d = id.data; let blob = 0;
   for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
     const q0 = y * WK + x; if (L[q0] < thr || lab[q0] >= 0) continue;
     const st = [q0], px = []; lab[q0] = blob;
     while (st.length) { const q = st.pop(); px.push(q); const qx = q % WK; for (const t of [q - 1, q + 1, q - WK, q + WK]) { if (t < 0 || t >= WK * HK || lab[t] >= 0 || L[t] < thr) continue; if ((t === q - 1 && qx === 0) || (t === q + 1 && qx === WK - 1)) continue; lab[t] = blob; st.push(t); } }
-    if (px.length >= min * K * K && px.length <= max * K * K) { const c = rgb[blob % rgb.length]; for (const q of px) { const p = q * 4; d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2]; d[p + 3] = 255; } }
+    if (px.length >= min * K * K && px.length <= max * K * K && !(av && px.some((q) => av[q * 4 + 3] > 40))) { const c = rgb[blob % rgb.length]; for (const q of px) { const p = q * 4; d[p] = c[0]; d[p + 1] = c[1]; d[p + 2] = c[2]; d[p + 3] = 255; } }
     blob++;
   }
   out.g.putImageData(id, 0, 0);

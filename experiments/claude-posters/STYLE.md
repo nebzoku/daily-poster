@@ -29,15 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 108 (23 Dec 2026): greyscale January is cancelled; the fairy lights wait for Ben's look
+### Round 108 (23 Dec 2026): greyscale January is cancelled; fairy lights only where they help
 - **No greyscale January** (Ben, 23 Dec: "feels off brand"). From 6 January 2027 the days go back to their own colours
   as usual: A to C in the brief's palette, D black and white with the hint as every day. This cancels the greyscale
   January part of Round 83 (`greyscale_january()` in `mono.py` now always says no).
-- **Fairy lights on every festive poster are to be confirmed** (Ben, same day: "TBC if we put fairy lights in every
-  poster, we will need to see"). A test poster was made the same day to align the festive styling
-  (`concepts/test-xmas-c1.tpl.js`, a day-1 Holly sheet with and without lights). Until Ben decides, Round 49's lights
-  rule stands, but on festive mornings offer each concept with and without its lights where it fits (one colourway
-  without), so he can judge them on real posters.
+- **Fairy lights only where they help, not on every festive poster** (Ben, 23 Dec, after the test sheet
+  `concepts/test-xmas-c1.tpl.js`: "only where they help"). This replaces Round 49's "fairy lights on every poster"; the
+  festive asset rule (a 3D decoration, a Met print or a festive texture) still stands. His order on the three tests:
+  1. **C, best:** a field of real bulbs (lights-01, picked out by `fairyLights()`) recoloured red, sage and pale on the
+     holly-green ground, behind a centred pale headline. Bulbs read as lights on a dark ground.
+  2. **B:** the same paper sheet with no lights at all: plain is better than lights that don't help.
+  3. **A, last:** the lights photo toned into the palette in a band across a paper sheet.
+  And the bulbs picked out and recoloured on bare paper (the first try at A) looked like paint flecks: never do that.
+  So: lights as a bulb field on a dark or colour ground where the story is about light, a night or a celebration; no
+  lights on paper concepts. Fixes from C: keep bulbs off the type (`fairyLights(..., { avoid: <headline and small type
+  mask> })` drops any bulb that touches it, whole), and set `min` high enough that the broken rings of out-of-focus
+  bulbs at the photo's edge are dropped.
 - The festive Met card museum-06 (a racist caricature, "Santa Claus has to Furnish the Stockings") was deleted from
   `festive/` and `assets.json`: it had slipped through the 1 Dec curation when the files were renumbered.
 
@@ -1026,7 +1033,7 @@ Ben's idea: a run of twelve festive posters across the traditional twelve days. 
 - **Festive typefaces** (`FESTIVE_PAIRS`: blackletter, engraved and carol-book faces, no novelty Christmas fonts).
   Blackletter is caps-and-lowercase by nature: never all caps (unreadable). Serifs are fine as the headline these
   days, a welcome exception to Rule 3.
-- **Fairy lights on every poster**, from the brief's real fairy-light photos (`images` with `role: "fairy-lights"`,
+- **Fairy lights where they help (Round 108: no longer on every poster)**, from the brief's real fairy-light photos (`images` with `role: "fairy-lights"`,
   two a day) through `fairyLights(photo, cols, o)` in `lib.js`: the photo's brightest points are the bulbs, each
   keeping its photographed shape, recoloured in turn in the day's reds, greens and pale, with a soft glow. Never
   drawn in code. Where they go is part of each concept (strung along a grid line, round the headline, through the

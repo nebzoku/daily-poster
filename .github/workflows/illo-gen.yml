@@ -7,7 +7,8 @@ name: Illustration machine
 on:
   # Started by the brief itself: as soon as the Daily brief workflow finishes, so it never depends on GitHub firing a
   # scheduled slot (on 27 Nov GitHub skipped every early-morning schedule except the brief's). The schedules are
-  # back-ups, like the brief's own; a day that already has scamps is skipped, so extra runs cost nothing.
+  # back-ups, like the brief's own; a day that already has scamps is skipped, so extra runs cost nothing, and so is a day
+  # whose style doesn't use scamps (only illustrated, combined and mix days do; Ben, 23 Dec 2026, to cut the API spend).
   workflow_run:
     workflows: ["Daily brief"]
     types: [completed]
@@ -106,7 +107,15 @@ jobs:
             exit 0
           fi
           d=$(node -e "console.log(JSON.parse(require('fs').readFileSync('site/data/latest.json','utf8')).date)")
-          dates="$(echo "${{ github.event.inputs.dates }}" | tr ',;' '  ')"; [ -z "$(echo $dates)" ] && dates="$d"   # commas or spaces
+          dates="$(echo "${{ github.event.inputs.dates }}" | tr ',;' '  ')"
+          if [ -z "$(echo $dates)" ]; then
+            # cost (Ben, 23 Dec 2026: the API's spending limit was reached): today's scamps are only drawn on the days whose
+            # style uses them (STYLE.md Round 69: style = ORDER[(issue - 68) % 8]; 2 illustrated, 5 combined, 7 mix). Other
+            # days skip, so no scene prompts or limb checks are paid for drawings nobody uses. Give dates by hand to force it.
+            s=$(node -e "const i=JSON.parse(require('fs').readFileSync('site/data/latest.json','utf8')).issue; console.log(((i-68)%8+8)%8)")
+            case "$s" in 2|5|7) ;; *) echo "No scamps today: style $s of the rotation doesn't use them (only illustrated, combined and mix days do)."; exit 0 ;; esac
+            dates="$d"
+          fi
           for x in $dates; do
             if [ "${{ github.event_name }}" != "workflow_dispatch" ] && [ -f "experiments/claude-posters/scamps/$x/scamps.json" ]; then continue; fi
             node scripts/illo-gen.mjs "$x" "${{ github.event.inputs.count || 4 }}" || echo "::warning::No scamps for $x"

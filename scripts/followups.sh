@@ -21,6 +21,8 @@ start() {   # start <workflow file> <file that means today's is done>
 }
 start handwriting.yml "site/media/$d/hand.json"
 start illo-refs.yml "experiments/claude-posters/refs/$d/refs.json"
-start illo-gen.yml "experiments/claude-posters/scamps/$d/scamps.json"
-# style 6 (described posters): today's read of @grapharchive's captions
-if [ "$(cat experiments/claude-posters/inspiration/described/last-run.txt 2>/dev/null)" = "$today" ]; then echo "Follow-ups: described.yml done."; else start described.yml "/nonexistent"; fi
+# the illustration machine only on the days whose style uses scamps (Ben, 23 Dec 2026, to cut the API spend; STYLE.md
+# Round 69: style = ORDER[(issue - 68) % 8], 2 illustrated, 5 combined, 7 mix)
+s=$(node -p "((require('./site/data/latest.json').issue - 68) % 8 + 8) % 8")
+case "$s" in 2|5|7) start illo-gen.yml "experiments/claude-posters/scamps/$d/scamps.json" ;; *) echo "Follow-ups: no scamps needed today (style $s)." ;; esac
+# described posters: retired (STYLE.md Round 105, 21 Dec 2026: moodboard days replaced described days), no longer started

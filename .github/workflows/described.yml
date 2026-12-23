@@ -4,9 +4,9 @@ name: Described posters
 # business discovery and saves our own paraphrase of each layout to
 # experiments/claude-posters/inspiration/described/descriptions.json for the morning run on style day 6.
 # No captions or images are committed. Started each morning by scripts/followups.sh after the brief, or by hand.
+# Retired (STYLE.md Round 105, 21 Dec 2026: moodboard days replaced described days); the daily schedule was removed on
+# 23 Dec 2026 to stop paying for reads nobody uses. It can still be started by hand.
 on:
-  schedule:
-    - cron: "17 4 * * *"
   workflow_dispatch:
     inputs:
       days:

@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-23",
+  "queries": [
+    "rocket close up",
+    "robotic claw close up",
+    "launch tower close up",
+    "rocket aerial view",
+    "engineering aerial view",
+    "people street low angle"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "urban photo of a white building by a lake",
+      "credit": "Bill Jelen",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/urban-photo-of-a-white-building-by-a-lake-rQIjfxG2W8A?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "calm body of water during daytime",
+      "credit": "Clark Van Der Beken",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/calm-body-of-water-during-daytime-tk9A6sV1sec?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "white and red metal satellite tower during nighttime",
+      "credit": "Joshua Slate",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/white-and-red-metal-satellite-tower-during-nighttime-q1bPJfULENA?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "flying birds during sunset",
+      "credit": "Diego PH",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/flying-birds-during-sunset-PtVN9fACsWU?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "a metal structure with a blue sky in the background",
+      "credit": "Noppon Meenuch",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-metal-structure-with-a-blue-sky-in-the-background-t-qZt_1CNlc?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "time lapse photography of transmission tower",
+      "credit": "Rodolfo Marques",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/time-lapse-photography-of-transmission-tower-Is18vRGAZj0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "low-angle photography of red space shuttle",
+      "credit": "Kurt Cotoaga",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/low-angle-photography-of-red-space-shuttle-0b5g9_pnMqc?utm_source=daily_poster&utm_medium=referral",
+      "query": "rocket close up"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "a jet flying in the sky leaving a trail of smoke",
+      "credit": "nader saremi",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-jet-flying-in-the-sky-leaving-a-trail-of-smoke-E4XBVXnALI0?utm_source=daily_poster&utm_medium=referral",
+      "query": "rocket close up"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "A statue of a rocket sitting on top of a rock",
+      "credit": "Dominic Kurniawan Suryaputra",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-statue-of-a-rocket-sitting-on-top-of-a-rock-Y3uFSzzw7Wk?utm_source=daily_poster&utm_medium=referral",
+      "query": "rocket close up"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "white and black game controller",
+      "credit": "Jason Leung",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/white-and-black-game-controller-RNn6WKtQOUM?utm_source=daily_poster&utm_medium=referral",
+      "query": "robotic claw close up"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "a close up of a skateboard with a camera attached to it",
+      "credit": "Alex Gallegos",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-skateboard-with-a-camera-attached-to-it-BXX3swUgIcc?utm_source=daily_poster&utm_medium=referral",
+      "query": "robotic claw close up"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "a bunch of bracelets are hanging on a rack",
+      "credit": "Sardar Faizan",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-bunch-of-bracelets-are-hanging-on-a-rack-dCVl5PD6leA?utm_source=daily_poster&utm_medium=referral",
+      "query": "robotic claw close up"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "a red and white tower against a blue sky",
+      "credit": "ZENG YILI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-red-and-white-tower-against-a-blue-sky-glyIKz1kf70?utm_source=daily_poster&utm_medium=referral",
+      "query": "launch tower close up"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "a tall tower with a person on top of it",
+      "credit": "Jackson H",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-tall-tower-with-a-person-on-top-of-it-TA9bo6IElok?utm_source=daily_poster&utm_medium=referral",
+      "query": "launch tower close up"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "A tall tower sitting next to the ocean at night",
+      "credit": "Aidan Tottori",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-tall-tower-sitting-next-to-the-ocean-at-night-aSJse1cD5gk?utm_source=daily_poster&utm_medium=referral",
+      "query": "launch tower close up"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "flying rocket on air at daytime",
+      "credit": "SpaceX",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/flying-rocket-on-air-at-daytime-t3HVjP4xNsg?utm_source=daily_poster&utm_medium=referral",
+      "query": "rocket aerial view"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "Aerial view of an industrial complex in a desert landscape",
+      "credit": "Jay Wedgeworth",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/aerial-view-of-an-industrial-complex-in-a-desert-landscape-msnJ_taOmCA?utm_source=daily_poster&utm_medium=referral",
+      "query": "rocket aerial view"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "Rocket assembly at a launch facility with cranes and vehicles",
+      "credit": "Jay Wedgeworth",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/rocket-assembly-at-a-launch-facility-with-cranes-and-vehicles-8I4yy4jgfxo?utm_source=daily_poster&utm_medium=referral",
+      "query": "rocket aerial view"
+    }
+  ]
+}

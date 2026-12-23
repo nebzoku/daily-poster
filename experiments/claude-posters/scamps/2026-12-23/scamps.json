@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-23",
+  "style": "a",
+  "palette": [
+    "#F43BEC",
+    "#FCD7F8",
+    "#796E77",
+    "#31102F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Catch a Falling Starship",
+      "angle": "very low worm's-eye looking up at a lone rocket in a big sky",
+      "headlineZone": "column-left",
+      "highlightElement": "small flame at the base of the descending Starship",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band sky gradient, thin-line hatching texture, risograph print feel with paper grain. The left 45% of the picture, top to bottom, is plain flat pale pink (#FCD7F8) ground with no detail at all. In the right 55%, seen from very low looking steeply up, a tall lattice launch tower in dark plum (#31102F) and grey (#796E77) rises at the right edge, its two huge steel catch arms swung open and reaching toward the centre. Between them a stainless Starship upper stage, drawn in white and grey with hard-edged shadow shapes on one side, descends tail-first, small flaps spread, hatched lines of exhaust shimmer beneath. Sky behind is stepped bands of magenta (#F43BEC) fading to pale pink, with a few thin streaks of cloud. Strong one-point perspective converging overhead, big simple space against small precise detail: bolts, cross-bracing, hatched shadows. The small flame at the base of the Starship is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Both Halves Come Home",
+      "angle": "two stacked vignettes, one looking up from below, one at eye level from behind a crowd",
+      "headlineZone": "middle",
+      "highlightElement": "the hard hat on the central watcher",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small breaks, flat colour, one cel-shadow tone per surface, stepped-band skies, thin-line hatching on ground and metal, risograph feel, paper grain. A plain flat dark plum (#31102F) band fills the middle third edge to edge, with nothing crossing it. Above the band, in the top third: seen from below, the two steel catch arms of a launch tower hold the nose and upper body of a Starship against a stepped magenta (#F43BEC) to pale pink (#FCD7F8) sky, cut off by the band. Below the band, in the bottom third: viewed from behind at a distance, three people stand on a grassy berm looking out toward a tall stainless booster standing on its pad. Left: an older man, skin #796E77, heavy brow, wearing a long herringbone overcoat open over a black hoodie, loose near-white side-stripe trousers, chunky grey sneakers, a bright magenta ribbed beanie. Centre: a woman, skin #FCD7F8, round glasses, in an untucked funnel-neck track pullover, pleated tartan midi skirt, buckled loafers with short white socks. Right: a young person, skin #31102F lightened to a deep plum-brown, high topknot, in a cropped cable-knit over a long striped shirt with hem out, wide pleated trousers over lug-sole loafers. Faces tiny and simple: dot eyes, one-line nose, no smiles. Correct hands with five fingers. The hard hat held in the central woman's hand is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The three standing figures cross into the plain band for the headline. The beanie of the left person starts at about 44% down the picture, and the bun of the right person starts at about 46%. The dark plain band runs from about 33% to 50%, so the heads cut into it. That leaves only about 11% of clear space above the heads, which is too small for a headline. Move or shrink the figures, or lower the horizon and the figure group, so that no head or object enters a clean middle band of roughly a quarter of the picture or more.",
+          "Anatomy itself is fine. Each person has two arms, two legs and two feet, and every limb connects to the right body. One hand on each person is hidden at the side. The skin tones are consistent."
+        ],
+        "people": [
+          {
+            "who": "Left person (beanie, herringbone coat, seen from behind)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.3,
+                0.7,
+                0.37,
+                0.755
+              ]
+            ],
+            "feetBox": [
+              0.13,
+              0.81,
+              0.36,
+              0.96
+            ]
+          },
+          {
+            "who": "Middle person (pink sweater, plaid skirt, holding yellow hard hat)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.56,
+                0.71,
+                0.62,
+                0.765
+              ]
+            ],
+            "feetBox": [
+              0.44,
+              0.85,
+              0.62,
+              0.955
+            ]
+          },
+          {
+            "who": "Right person (cable-knit sweater, striped shirt, grey trousers)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.72,
+                0.7,
+                0.78,
+                0.76
+              ]
+            ],
+            "feetBox": [
+              0.7,
+              0.72,
+              0.92,
+              0.96
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Two Hands Catch the Sky",
+      "angle": "fish-eye worm's-eye straight up the tower",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "small engine glow ring at the Starship's tail",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped-band glow, thin-line hatching, risograph print feel with paper grain. The left 30% and right 30% strips are plain flat white-pink (#FCD7F8) ground for the whole height, with no detail. The subject stays in a central column 40% wide, top to bottom: a dramatic slight fish-eye view looking straight up the lattice tower in dark plum (#31102F) and grey (#796E77), the cross-bracing converging toward the top. Near the top two enormous steel catch arms reach in from either side of the column and close like hands around a Starship upper stage in white and grey with hard-edged shadow shapes, its tail pointing down toward us with a ring of nozzles. Behind it is a narrow stepped-band sky of magenta (#F43BEC) shading to pale pink. Hatched shadows along the tower legs, bolts and rails drawn precisely. Calm, observant mood. The small engine glow ring at the Starship's tail is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Catch a Falling Starship",
+      "angle": "very high looking straight down, aerial one-point view",
+      "headlineZone": "top-and-bottom",
+      "highlightElement": "small service truck beside the tower",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small breaks, flat colour, one cel-shadow tone per surface, thin-line hatching and ripples, risograph feel, paper grain. The top 22% and bottom 22% of the picture are plain flat dark plum (#31102F) ground with no detail. The middle band holds the subject, seen from very high looking down: a launch tower in grey (#796E77) and white casting a long hard-edged black shadow across pale pink (#FCD7F8) concrete pad, its two steel arms closed around a Starship that is seen from above as a white circular nose with a long cylinder and fins foreshortened toward the ground. Concentric hatched rings of scorched ground, painted pad lines, pipes and cables run across the pad in strong perspective, with magenta (#F43BEC) shallow tidal pools and ripples at the edges, and tiny hatched grass tufts. Big simple space against tiny precise detail. The small service truck parked beside the tower is solid yellow (#F1CF43), the only yellow thing in the whole image; it is the focal point. No people, no text, letters or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

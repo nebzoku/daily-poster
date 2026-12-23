@@ -902,6 +902,17 @@
       "slot": "2026-12-23 08:00",
       "at": "2026-12-23T08:12:03.441Z",
       "id": "18114573101262853,18278462986306018,18133972369889520,17897152029619559,18127955623918421,17931143946202667,17954728368127195,18101026046253466,18137950282813352"
+    },
+    "poster:showcase/081-stones-that-remember-aristotle.jpg": {
+      "slot": "2026-12-23 10:30",
+      "at": "2026-12-23T11:12:21.623Z",
+      "id": "18088337492402214"
+    },
+    "poster:showcase/081-beneath-alexanders-classroom-floor.jpg": {
+      "slot": "2026-12-23 10:30",
+      "at": "2026-12-23T11:12:21.623Z",
+      "id": "18088337492402214",
+      "in": "poster:showcase/081-stones-that-remember-aristotle.jpg"
     }
   },
   "slots": {
@@ -932,7 +943,8 @@
     "2026-12-21 08:00": "stories:2026-12-21",
     "2026-12-22 08:00": "stories:2026-12-22",
     "2026-12-22 10:30": "poster:showcase/080-harbours-full-of-sail.jpg",
-    "2026-12-23 08:00": "stories:2026-12-23"
+    "2026-12-23 08:00": "stories:2026-12-23",
+    "2026-12-23 10:30": "poster:showcase/081-stones-that-remember-aristotle.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

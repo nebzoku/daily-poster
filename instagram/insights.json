@@ -3279,7 +3279,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-23T10:12:48.929Z",
+  "updated": "2026-12-23T11:14:52.740Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -10349,6 +10349,19 @@
         },
         "2026-12-23": {
           "likes": 1,
+          "comments": 0
+        }
+      }
+    },
+    "18088337492402214": {
+      "id": "18088337492402214",
+      "permalink": "https://www.instagram.com/p/DhSfe1vmWIc/",
+      "posted": "2026-12-23T11:12:15+0000",
+      "title": "Stones That Remember Aristotle",
+      "issue": "081",
+      "history": {
+        "2026-12-23": {
+          "likes": 0,
           "comments": 0
         }
       }

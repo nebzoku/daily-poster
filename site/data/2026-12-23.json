@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-23",
+  "issue": 82,
+  "generatedAt": "2026-12-23T05:15:14.994Z",
+  "colour": {
+    "name": "Magenta",
+    "yesterday": "Rose",
+    "tomorrow": "Violet"
+  },
+  "story": {
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "summary": "SpaceX's Starship returned from orbit on Flight 16, and the steel arms of its launch tower caught the upper stage after they had caught the booster. It is the first time both stages of an orbital rocket have been recovered.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-22T20:13:34.000Z",
+    "theme": "rocket engineering and spaceflight",
+    "mentions": [
+      "SpaceX"
+    ]
+  },
+  "headlines": [
+    "Catch a Falling Starship",
+    "Both Halves Come Home",
+    "Two Hands Catch the Sky"
+  ],
+  "sublines": [
+    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
+    "Both stages of the rocket have now been recovered, a milestone on the road to fully reusable spaceflight.",
+    "The booster and the spacecraft were both grabbed from the air by the launch pad's mechanical arms."
+  ],
+  "palette": {
+    "name": "Vivid",
+    "colours": [
+      "#F43BEC",
+      "#FCD7F8",
+      "#796E77",
+      "#31102F"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Yellow",
+    "hex": "#F1CF43",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#F43BEC",
+      "steps": [
+        "#B329AD",
+        "#D733D0",
+        "#F79CF2",
+        "#FBCEF8"
+      ]
+    },
+    {
+      "colour": "#FCD7F8",
+      "steps": [
+        "#B99EB6",
+        "#DEBDDA",
+        "#FDE4FA",
+        "#FEF0FC"
+      ]
+    },
+    {
+      "colour": "#796E77",
+      "steps": [
+        "#574F56",
+        "#6A6068",
+        "#B0ABAF",
+        "#D7D5D6"
+      ]
+    },
+    {
+      "colour": "#31102F",
+      "steps": [
+        "#210920",
+        "#2A0D28",
+        "#9A9699",
+        "#CDCCCD"
+      ]
+    }
+  ],
+  "type": {
+    "id": "unbounded",
+    "display": "Unbounded",
+    "text": "Geist Mono",
+    "reason": "Unbounded's wide, rounded geometry feels engineered and futuristic, like a rocket's silhouette set huge on a wall.",
+    "css": "https://fonts.googleapis.com/css2?family=Unbounded&family=Geist+Mono&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Unbounded",
+    "textUrl": "https://fonts.google.com/specimen/Geist+Mono"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "met:702759",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Design of fireworks: two views of a rocket, 1650–1750",
+      "credit": "Anonymous, Italian, 17th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/702759",
+      "page": "https://www.metmuseum.org/art/collection/search/702759",
+      "alt": "Design of fireworks: two views of a rocket",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP880011.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP880011.jpg",
+      "local": "media/2026-12-23/image-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:rQIjfxG2W8A",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "urban photo of a white building by a lake",
+      "credit": "Bill Jelen",
+      "creditUrl": "https://unsplash.com/@billjelen?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/urban-photo-of-a-white-building-by-a-lake-rQIjfxG2W8A?utm_source=daily_poster&utm_medium=referral",
+      "alt": "urban photo of a white building by a lake",
+      "thumb": "https://images.unsplash.com/photo-1559301011-32201d61ba29?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1559301011-32201d61ba29?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-23/design-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:tk9A6sV1sec",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "calm body of water during daytime",
+      "credit": "Clark Van Der Beken",
+      "creditUrl": "https://unsplash.com/@snapsbyclark?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/calm-body-of-water-during-daytime-tk9A6sV1sec?utm_source=daily_poster&utm_medium=referral",
+      "alt": "calm body of water during daytime",
+      "thumb": "https://images.unsplash.com/photo-1560543332-e8e4ed182865?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1560543332-e8e4ed182865?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-23/design-03-2160.jpg"
+    },
+    {
+      "id": "met:702821",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Design of fireworks: the rocket in its propelling capsule, 1650–1750",
+      "credit": "Anonymous, Italian, 17th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/702821",
+      "page": "https://www.metmuseum.org/art/collection/search/702821",
+      "alt": "Design of fireworks: the rocket in its propelling capsule",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP880010.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP880010.jpg",
+      "local": "media/2026-12-23/image-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:q1bPJfULENA",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white and red metal satellite tower during nighttime",
+      "credit": "Joshua Slate",
+      "creditUrl": "https://unsplash.com/@jslate01?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-red-metal-satellite-tower-during-nighttime-q1bPJfULENA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and red metal satellite tower during nighttime",
+      "thumb": "https://images.unsplash.com/photo-1544955448-6346fb3cadc9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1544955448-6346fb3cadc9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-23/design-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:PtVN9fACsWU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "flying birds during sunset",
+      "credit": "Diego PH",
+      "creditUrl": "https://unsplash.com/@jdiegoph?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/flying-birds-during-sunset-PtVN9fACsWU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "flying birds during sunset",
+      "thumb": "https://images.unsplash.com/photo-1489344190946-65cc38a7b531?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1489344190946-65cc38a7b531?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-23/design-06-2160.jpg"
+    },
+    {
+      "id": "met:356804",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Fireworks at Hemissem, ca. 1650",
+      "credit": "Wenceslaus Hollar",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/356804",
+      "page": "https://www.metmuseum.org/art/collection/search/356804",
+      "alt": "Fireworks at Hemissem",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP824093.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP824093.jpg",
+      "local": "media/2026-12-23/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:t-qZt_1CNlc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a metal structure with a blue sky in the background",
+      "credit": "Noppon Meenuch",
+      "creditUrl": "https://unsplash.com/@noppon_me?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-metal-structure-with-a-blue-sky-in-the-background-t-qZt_1CNlc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a metal structure with a blue sky in the background",
+      "thumb": "https://images.unsplash.com/photo-1679430786992-8bb54d023e2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3RlZWwlMjBzdHJ1Y3R1cmUlMjBzdW5zZXR8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1679430786992-8bb54d023e2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3RlZWwlMjBzdHJ1Y3R1cmUlMjBzdW5zZXR8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-23/design-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:Is18vRGAZj0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "time lapse photography of transmission tower",
+      "credit": "Rodolfo Marques",
+      "creditUrl": "https://unsplash.com/@rodolfomarques?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/time-lapse-photography-of-transmission-tower-Is18vRGAZj0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "time lapse photography of transmission tower",
+      "thumb": "https://images.unsplash.com/photo-1501722774607-350d98706b01?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1501722774607-350d98706b01?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-23/design-09-2160.jpg"
+    },
+    {
+      "id": "met:271707",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Eiffel Tower, 1890s",
+      "credit": "Unknown",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/271707",
+      "page": "https://www.metmuseum.org/art/collection/search/271707",
+      "alt": "Eiffel Tower",
+      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP149537.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP149537.jpg",
+      "local": "media/2026-12-23/image-10-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:UuBR5kbvt4Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of a concrete wall",
+      "credit": "Yan Ots",
+      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of a concrete wall",
+      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:rusty_metal_04",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Rusty Metal 04",
+      "credit": "Amal Kumar",
+      "creditUrl": "https://polyhaven.com/a/rusty_metal_04",
+      "page": "https://polyhaven.com/a/rusty_metal_04",
+      "alt": "Rusty Metal 04 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/rusty_metal_04.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
+      "local": "media/2026-12-23/texture-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:dGaj_GxBVfI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A repeating pattern of small vertical oval indentations on a textured metallic surface",
+      "credit": "Viktor Forgacs",
+      "creditUrl": "https://unsplash.com/@sonance?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/textured-metallic-surface-with-oval-pattern-dGaj_GxBVfI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A repeating pattern of small vertical oval indentations on a textured metallic surface",
+      "thumb": "https://images.unsplash.com/photo-1794319453292-7530ec121d14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMHN0ZWVsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1794319453292-7530ec121d14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMHN0ZWVsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "rocket",
+      "material": "brushed stainless steel",
+      "image": "media/2026-12-23/object-1.png",
+      "thumb": "media/2026-12-23/object-1-thumb.png",
+      "model": {
+        "title": "Rocket",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-7ac80b6d4701415a85e492ec24185a21",
+        "licence": "CC Attribution",
+        "creator": "Mehdi Shahsavan",
+        "creatorUrl": "https://sketchfab.com/ahmagh2e"
+      },
+      "texture": {
+        "title": "Corrugated Iron",
+        "url": "https://polyhaven.com/a/corrugated_iron"
+      }
+    },
+    {
+      "name": "robotic claw",
+      "material": "weathered steel",
+      "image": "media/2026-12-23/object-2.png",
+      "thumb": "media/2026-12-23/object-2-thumb.png",
+      "model": {
+        "title": "Mechanical Arm",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-8dedf904689e45bf84f487c450565c89",
+        "licence": "CC Attribution",
+        "creator": "Eveston - Elite Big Speakerman - Hugo",
+        "creatorUrl": "https://sketchfab.com/EvesStudio2008"
+      },
+      "texture": {
+        "title": "Metal Plate 02",
+        "url": "https://polyhaven.com/a/metal_plate_02"
+      }
+    },
+    {
+      "name": "launch tower",
+      "material": "rusted iron",
+      "image": "media/2026-12-23/object-3.png",
+      "thumb": "media/2026-12-23/object-3-thumb.png",
+      "model": {
+        "title": "Watch tower",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-042f327a0f4c4fc9bf458903666bb257",
+        "licence": "CC Attribution",
+        "creator": "_SeF_",
+        "creatorUrl": "https://sketchfab.com/_SeF_"
+      },
+      "texture": {
+        "title": "Rusty Metal 04",
+        "url": "https://polyhaven.com/a/rusty_metal_04"
+      }
+    }
+  ]
+}

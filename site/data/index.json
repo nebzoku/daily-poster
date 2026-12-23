@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-23",
+    "issue": 82,
+    "colour": "Magenta",
+    "headline": "Catch a Falling Starship",
+    "bg": "#F43BEC",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP880011.jpg",
+    "display": "Unbounded",
+    "text": "Geist Mono",
+    "css": "https://fonts.googleapis.com/css2?family=Unbounded&family=Geist+Mono&display=swap"
+  },
+  {
     "date": "2026-12-22",
     "issue": 81,
     "colour": "Rose",

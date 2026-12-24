@@ -389,6 +389,11 @@
       "texture": {
         "title": "Rusty Metal 05",
         "url": "https://polyhaven.com/a/rusty_metal_05"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-24/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -407,6 +412,11 @@
       "texture": {
         "title": "Corrugated Iron 03",
         "url": "https://polyhaven.com/a/corrugated_iron_03"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-24/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -425,6 +435,11 @@
       "texture": {
         "title": "Floor Tiles 02",
         "url": "https://polyhaven.com/a/floor_tiles_02"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-24/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

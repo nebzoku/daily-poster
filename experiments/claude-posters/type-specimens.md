@@ -60,6 +60,10 @@ BEYA, Melbourne Student Design Festival; the fontsinuse page wouldn't load)
 ## Supply (Pangram Pangram), 14 Dec 2026
 - Supply Sans and Supply Mono, Thin to Black (library has Ultralight to Bold). Samples sentence case; "looks tight".
 - Pairs well with: Migra, Neue Montreal, Hatton, Gatwick.
+- Used 083 c3 (Ninety-four / billion letters // of mistletoe): Supply Sans Bold, sentence case, two lines interlocked on
+  the top margin, billion letters edge to edge, with the last word swapped to UnifrakturMaguntia at the same size on the
+  same baseline (digest w52, the last word in another voice); Supply Mono Medium 24 px as a field of A/C/G/T letters and
+  Supply Mono Regular for the small type. The plain, slightly squared Bold sits well beside blackletter.
 
 ## Neue World (Pangram Pangram), 14 Dec 2026
 - 8 weights x 6 widths; a high-contrast display grotesque with serif flavour. Samples sentence case.
@@ -96,6 +100,9 @@ give no setting details)
 - Pairs well with: Right Grotesk, Right Serif, Neue Montreal, Right Gothic.
 - Test (074 Notes of a feather): Medium, sentence case, two lines interlocked at about 300 px; Neue Montreal Text
   Book for the small type. The engraved, banknote voice of a Didone without Bodoni's stiffness.
+- Used 083 c2 (Kiss me under / 94 billion letters): Medium, sentence case, two lines interlocked and centred on the
+  bottom margin in cream on holly green; Right Grotesk Text Regular (pairing list) for the small type. machine-screen
+  broke its hairlines into stencil gaps: use a calm portfolio ink (screen, letterpress) with this face.
 
 ## Fraktion (Pangram Pangram), 15 Dec 2026
 Page: https://pangrampangram.com/products/fraktion (in use: Omega, Kotcha, 14 SECS TO EARTH, KATA KITA; no setting
@@ -107,6 +114,9 @@ details on the in-use pages)
 - Pairs well with: Editorial New, Migra, Eiko, Monument Extended.
 - Test (074 A river runs through money): Mono Bold all caps as the headline of a technical sheet, Mono Regular for
   every other piece of text (one face for everything).
+- Used 083 c1 (MISTLETOE / AND GENOME): Fraktion Sans Bold all caps (the copy's "industrial and all caps"), two lines
+  centred on the top margin over an illustration, MISTLETOE edge to edge; Fraktion Mono Regular for the small type. Its
+  squared rounds hold up under the stamp finish on rough.
 
 ## Neue Corp (Pangram Pangram), 15 Dec 2026
 Page: https://pangrampangram.com/products/neue-corp (in-use list has no Neue Corp project with details)

@@ -1,0 +1,565 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-24/scamp-01.png",
+   "font": "PPFraktionSans-Bold",
+   "weight": 400,
+   "text_font": "PPFraktionMono-Regular",
+   "caps": true,
+   "lines": [
+    "MISTLETOE",
+    "AND GENOME"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#D7263D",
+    "#9E192A",
+    "#BD2035",
+    "#E4989C",
+    "#F0CDCE",
+    "#F4EFE6",
+    "#B3B0A9",
+    "#D7D2CA",
+    "#F7F4EE",
+    "#FBF9F5",
+    "#7A8C7E",
+    "#58655B",
+    "#6B7B6E",
+    "#B0B9B2",
+    "#D7DBD8",
+    "#0F3B2C",
+    "#08291D",
+    "#0C3325",
+    "#969C99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "palette": [
+    "#D7263D",
+    "#F4EFE6",
+    "#7A8C7E",
+    "#0F3B2C"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 083)",
+    "(Thursday 24 December)",
+    "(The Guardian)",
+    "(Day 1 of 12)"
+   ],
+   "subline": "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+   "finish": "stamp",
+   "stock": "rough",
+   "remap": {},
+   "inset": true,
+   "calm": 0.6,
+   "folds": true,
+   "hand": {
+    "src": "media/2026-12-24/hand-01.jpg",
+    "crop": [
+     0.13,
+     0.434,
+     0.7,
+     0.057
+    ],
+    "at": {
+     "x": 256,
+     "y": 374,
+     "w": 568,
+     "h": 58
+    }
+   },
+   "gap": 60
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-24/scamp-01.png",
+   "font": "PPFraktionSans-Bold",
+   "weight": 400,
+   "text_font": "PPFraktionMono-Regular",
+   "caps": true,
+   "lines": [
+    "MISTLETOE",
+    "AND GENOME"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#D7263D",
+    "#9E192A",
+    "#BD2035",
+    "#E4989C",
+    "#F0CDCE",
+    "#F4EFE6",
+    "#B3B0A9",
+    "#D7D2CA",
+    "#F7F4EE",
+    "#FBF9F5",
+    "#7A8C7E",
+    "#58655B",
+    "#6B7B6E",
+    "#B0B9B2",
+    "#D7DBD8",
+    "#0F3B2C",
+    "#08291D",
+    "#0C3325",
+    "#969C99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "palette": [
+    "#D7263D",
+    "#F4EFE6",
+    "#7A8C7E",
+    "#0F3B2C"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 083)",
+    "(Thursday 24 December)",
+    "(The Guardian)",
+    "(Day 1 of 12)"
+   ],
+   "subline": "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+   "finish": "stamp",
+   "stock": "rough",
+   "remap": {
+    "#D7263D": "#7A8C7E",
+    "#9E192A": "#58655B",
+    "#BD2035": "#6B7B6E",
+    "#E4989C": "#B0B9B2",
+    "#F0CDCE": "#D7DBD8",
+    "#7A8C7E": "#D7263D",
+    "#58655B": "#9E192A",
+    "#6B7B6E": "#BD2035",
+    "#B0B9B2": "#E4989C",
+    "#D7DBD8": "#F0CDCE"
+   },
+   "inset": true,
+   "calm": 0.6,
+   "folds": true,
+   "hand": {
+    "src": "media/2026-12-24/hand-01.jpg",
+    "crop": [
+     0.13,
+     0.434,
+     0.7,
+     0.057
+    ],
+    "at": {
+     "x": 256,
+     "y": 374,
+     "w": 568,
+     "h": 58
+    }
+   },
+   "gap": 60
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-24/scamp-01.png",
+   "font": "PPFraktionSans-Bold",
+   "weight": 400,
+   "text_font": "PPFraktionMono-Regular",
+   "caps": true,
+   "lines": [
+    "MISTLETOE",
+    "AND GENOME"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#D7263D",
+    "#9E192A",
+    "#BD2035",
+    "#E4989C",
+    "#F0CDCE",
+    "#F4EFE6",
+    "#B3B0A9",
+    "#D7D2CA",
+    "#F7F4EE",
+    "#FBF9F5",
+    "#7A8C7E",
+    "#58655B",
+    "#6B7B6E",
+    "#B0B9B2",
+    "#D7DBD8",
+    "#0F3B2C",
+    "#08291D",
+    "#0C3325",
+    "#969C99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "palette": [
+    "#D7263D",
+    "#F4EFE6",
+    "#7A8C7E",
+    "#0F3B2C"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 083)",
+    "(Thursday 24 December)",
+    "(The Guardian)",
+    "(Day 1 of 12)"
+   ],
+   "subline": "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+   "finish": "stamp",
+   "stock": "rough",
+   "remap": {
+    "#7A8C7E": "#0F3B2C",
+    "#58655B": "#08291D",
+    "#6B7B6E": "#0C3325",
+    "#B0B9B2": "#969C99",
+    "#D7DBD8": "#CCCECD",
+    "#0F3B2C": "#7A8C7E",
+    "#08291D": "#58655B",
+    "#0C3325": "#6B7B6E",
+    "#969C99": "#B0B9B2",
+    "#CCCECD": "#D7DBD8"
+   },
+   "inset": true,
+   "calm": 0.6,
+   "folds": true,
+   "hand": {
+    "src": "media/2026-12-24/hand-01.jpg",
+    "crop": [
+     0.13,
+     0.434,
+     0.7,
+     0.057
+    ],
+    "at": {
+     "x": 256,
+     "y": 374,
+     "w": 568,
+     "h": 58
+    }
+   },
+   "gap": 60
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-24/scamp-01.png",
+   "font": "PPFraktionSans-Bold",
+   "weight": 400,
+   "text_font": "PPFraktionMono-Regular",
+   "caps": true,
+   "lines": [
+    "MISTLETOE",
+    "AND GENOME"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "block",
+   "cols": [
+    "#545450",
+    "#41413D",
+    "#4B4B47",
+    "#A2A29E",
+    "#C8C8C4",
+    "#DFDFDB",
+    "#A9A9A5",
+    "#C6C6C2",
+    "#E3E3DF",
+    "#E7E7E3",
+    "#868682",
+    "#656561",
+    "#777773",
+    "#AEAEAA",
+    "#CCCCC8",
+    "#3C3C38",
+    "#2E2E2A",
+    "#363632",
+    "#969692",
+    "#C2C2BE",
+    "#12120E",
+    "#ECECE8",
+    "#5FD0FF"
+   ],
+   "palette": [
+    "#545450",
+    "#DFDFDB",
+    "#868682",
+    "#3C3C38"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 083)",
+    "(Thursday 24 December)",
+    "(The Guardian)",
+    "(Day 1 of 12)"
+   ],
+   "subline": "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+   "finish": "stamp",
+   "stock": "rough",
+   "remap": {},
+   "inset": true,
+   "calm": 0.6,
+   "folds": true,
+   "hand": {
+    "src": "media/2026-12-24/hand-01.jpg",
+    "crop": [
+     0.13,
+     0.434,
+     0.7,
+     0.057
+    ],
+    "at": {
+     "x": 256,
+     "y": 374,
+     "w": 568,
+     "h": 58
+    }
+   },
+   "mono": true,
+   "gap": 60,
+   "hl": "#5FD0FF"
+  }
+ },
+ "c2": {
+  "a": {
+   "scale": 1.0,
+   "stemX": 434,
+   "stemTop": -130,
+   "restBottom": 1173,
+   "thr": 0.3,
+   "frostThr": 0.7,
+   "swing": 0.07,
+   "knock": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#0F3B2C",
+   "tex": "#0C3325",
+   "ink": "#F4EFE6",
+   "type": "#F4EFE6",
+   "text": "#F4EFE6"
+  },
+  "b": {
+   "scale": 1.0,
+   "stemX": 434,
+   "stemTop": -130,
+   "restBottom": 1173,
+   "thr": 0.3,
+   "frostThr": 0.7,
+   "swing": 0.07,
+   "knock": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#D7263D",
+   "tex": "#BD2035",
+   "ink": "#F4EFE6",
+   "type": "#F4EFE6",
+   "text": "#F4EFE6"
+  },
+  "c": {
+   "scale": 1.0,
+   "stemX": 434,
+   "stemTop": -130,
+   "restBottom": 1173,
+   "thr": 0.3,
+   "frostThr": 0.7,
+   "swing": 0.07,
+   "knock": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#7A8C7E",
+   "tex": "#6B7B6E",
+   "ink": "#0F3B2C",
+   "type": "#0F3B2C",
+   "text": "#0F3B2C"
+  },
+  "d": {
+   "scale": 1.0,
+   "stemX": 434,
+   "stemTop": -130,
+   "restBottom": 1173,
+   "thr": 0.3,
+   "frostThr": 0.7,
+   "swing": 0.07,
+   "knock": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#EEECE6",
+   "tex": "#E2E0DA",
+   "ink": "#1F1F1B",
+   "type": "#1F1F1B",
+   "text": "#1F1F1B",
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "blur": 8,
+   "thr": 0.42,
+   "branch": 0.3,
+   "lsize": 24,
+   "bgap": 10,
+   "smallRow": 32,
+   "s1Col": 0,
+   "s2Col": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#F7F4EE",
+   "ink": "#D7263D",
+   "type": "#000000",
+   "text": "#000000",
+   "cropX": 0.24,
+   "cropW": 0.6,
+   "photoBottom": 1376,
+   "card": "#D7263D"
+  },
+  "b": {
+   "blur": 8,
+   "thr": 0.42,
+   "branch": 0.3,
+   "lsize": 24,
+   "bgap": 10,
+   "smallRow": 32,
+   "s1Col": 0,
+   "s2Col": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#F4EFE6",
+   "ink": "#7A8C7E",
+   "type": "#0F3B2C",
+   "text": "#0F3B2C",
+   "cropX": 0.24,
+   "cropW": 0.6,
+   "photoBottom": 1376
+  },
+  "c": {
+   "blur": 8,
+   "thr": 0.42,
+   "branch": 0.3,
+   "lsize": 24,
+   "bgap": 10,
+   "smallRow": 32,
+   "s1Col": 0,
+   "s2Col": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#D7DBD8",
+   "ink": "#0F3B2C",
+   "type": "#D7263D",
+   "text": "#0F3B2C",
+   "cropX": 0.24,
+   "cropW": 0.6,
+   "photoBottom": 1376
+  },
+  "d": {
+   "blur": 8,
+   "thr": 0.42,
+   "branch": 0.3,
+   "lsize": 24,
+   "bgap": 10,
+   "smallRow": 32,
+   "s1Col": 0,
+   "s2Col": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "letterpress",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#EEECE6",
+   "ink": "#545450",
+   "type": "#12120E",
+   "text": "#12120E",
+   "cropX": 0.24,
+   "cropW": 0.6,
+   "photoBottom": 1376,
+   "card": "#545450",
+   "mono": true
+  },
+  "e": {
+   "blur": 8,
+   "thr": 0.42,
+   "branch": 0.3,
+   "lsize": 24,
+   "bgap": 10,
+   "smallRow": 32,
+   "s1Col": 0,
+   "s2Col": 7,
+   "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+   ],
+   "finish": "letterpress",
+   "stock": "board",
+   "hl": "#5FD0FF",
+   "bg": "#D7263D",
+   "ink": "#000000",
+   "type": "#000000",
+   "text": "#000000",
+   "cropX": 0.24,
+   "cropW": 0.6,
+   "photoBottom": 1376
+  }
+ }
+}

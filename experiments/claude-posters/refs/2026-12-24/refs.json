@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-24",
+  "queries": [
+    "mistletoe sprig top down",
+    "mistletoe hanging low angle",
+    "DNA helix model close up",
+    "scientist hands holding petri dish",
+    "open book macro pages",
+    "mistletoe growing in tree aerial view",
+    "researcher pipetting laboratory hands",
+    "geneticist looking at computer screen"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "Mistletoe growing on a bare tree branches",
+      "credit": "James Wainscoat",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/mistletoe-growing-on-a-bare-tree-branches-CFl_z1nU5uE?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "a holly branch with red berries and green leaves",
+      "credit": "Anne Drotleff",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-holly-branch-with-red-berries-and-green-leaves-tKjAPP-vi5I?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "red fruit closeup photography",
+      "credit": "Annie Spratt",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-fruit-closeup-photography-_OI3aPBGfQU?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "red round fruits on green leaves",
+      "credit": "Alistair MacRobert",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-vjdu7KWzKM0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "red round fruits on green leaves",
+      "credit": "Ashley Winkler",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-TINyccTiKh0?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "red round fruits on green leaf",
+      "credit": "Morgane Le Breton",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaf-WtrhkOToffg?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "green-leafed plant",
+      "credit": "Debby Hudson",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-leafed-plant-P3g-vHRy-FY?utm_source=daily_poster&utm_medium=referral",
+      "query": "mistletoe sprig top down"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "green leaves",
+      "credit": "Paul Zoetemeijer",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-leaves-_-7VBOQoEDM?utm_source=daily_poster&utm_medium=referral",
+      "query": "mistletoe sprig top down"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "green and red round fruit",
+      "credit": "Veronika Diegel",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/green-and-red-round-fruit--NFXpxz4EEU?utm_source=daily_poster&utm_medium=referral",
+      "query": "mistletoe sprig top down"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "Looking up at a tree with green leaves",
+      "credit": "Ritam Baishya",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/looking-up-at-a-tree-with-green-leaves-d4BdbuGZGQo?utm_source=daily_poster&utm_medium=referral",
+      "query": "mistletoe hanging low angle"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "black and white tree branch",
+      "credit": "Akash Chaudhary",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/black-and-white-tree-branch-7K2SCKa7tsQ?utm_source=daily_poster&utm_medium=referral",
+      "query": "mistletoe hanging low angle"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "A glowing golden DNA double helix structure composed of tiny particles against dark space",
+      "credit": "Anirudh",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/glowing-golden-dna-helix-structure-YQYacLW8o2U?utm_source=daily_poster&utm_medium=referral",
+      "query": "DNA helix model close up"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "A white and blue DNA double helix structure against a dark background",
+      "credit": "Warren Umoh",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/dna-double-helix-structure--qycBqByWIY?utm_source=daily_poster&utm_medium=referral",
+      "query": "DNA helix model close up"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "A glowing white DNA double helix structure floating against a dark background",
+      "credit": "Sangharsh Lohakare",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/glowing-dna-double-helix-structure-Iy7QyzOs1bo?utm_source=daily_poster&utm_medium=referral",
+      "query": "DNA helix model close up"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "person holding round clear container",
+      "credit": "Drew",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-round-clear-container-tGYrlchfObE?utm_source=daily_poster&utm_medium=referral",
+      "query": "scientist hands holding petri dish"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "woman holding laboratory appratus",
+      "credit": "CDC",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/woman-holding-laboratory-appratus-LiNIONbajm4?utm_source=daily_poster&utm_medium=referral",
+      "query": "scientist hands holding petri dish"
+    }
+  ]
+}

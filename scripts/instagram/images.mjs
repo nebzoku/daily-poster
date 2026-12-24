@@ -97,9 +97,11 @@ export function briefStrip(brief, pictures, L = CAROUSEL) {
   <div class="m url" style="color:${esc(pal[1])}">dailyposter.design</div>
 </section>`;
   const frames = L.pairs ? 9 : 3;
+  // During the Twelve Posters of Christmas the first story frame says which day it is (Ben, 24 Dec 2026).
+  const first = L.pairs && brief.festive ? `Day ${brief.festive.day} of 12 · The Twelve Posters of Christmas` : "Today's headlines";
   const cards = brief.headlines.slice(0, 3).map((h, i) => `
 <section style="left:${(L.pairs ? 2 * i : i) * W}px">
-  <div class="m k"><i class="dot"></i>Today's headlines</div>
+  <div class="m k"><i class="dot"></i>${esc(i === 0 ? first : "Today's headlines")}</div>
   <div class="m meta">No. ${pad(brief.issue)} · ${esc(d)} · ${esc(brief.story.source)}</div>
   <h1 class="fit">${esc(h)}</h1>
   <div class="m count">${[1, 2, 3].map((n) => `<span${n === i + 1 ? ' class="on"' : ""}>0${n}</span>`).join("")}</div>

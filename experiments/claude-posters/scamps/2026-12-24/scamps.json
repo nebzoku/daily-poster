@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-24",
+  "style": "a",
+  "palette": [
+    "#D7263D",
+    "#F4EFE6",
+    "#7A8C7E",
+    "#0F3B2C",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Frost",
+    "hex": "#5FD0FF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Mistletoe and Genome",
+      "angle": "very low worm's-eye looking up into an oak crown",
+      "headlineZone": "top",
+      "highlightElement": "a single small berry-like droplet bead hanging at the centre of the mistletoe clump",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine slightly worn black contour lines with tiny breaks, one cel-shadow tone per surface, risograph print feel with paper grain. The top 30% of the picture is plain flat cream (#F4EFE6) ground with no detail at all. Below it, a dramatic very low worm's-eye view looks up the trunk and bare branches of an old oak, bark grooves drawn in thin hatching, a huge round ball of European mistletoe clinging in the fork of the branches, its paired leaves in sage (#7A8C7E) and deep green (#0F3B2C) with shadow shapes, branches bleeding off the bottom and sides. Behind the tree a stepped-band sky in tints of sage and cream. Tiny pale berries on the mistletoe are cream (#F4EFE6) with black line; a few red (#D7263D) ribbons of lichen-like accents on the bark. No people. The single bead is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. Palette only: #D7263D, #F4EFE6, #7A8C7E, #0F3B2C, black, white and their tints and shades. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Ninety-Four Billion Letters of Mistletoe",
+      "angle": "very high looking down on a long laboratory bench, one-point perspective",
+      "headlineZone": "column-left",
+      "highlightElement": "a single small glass sample vial in the scientist's hand",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, thin-line texture, risograph feel with paper grain. The left 45% of the picture, top to bottom, is plain flat deep green (#0F3B2C) ground with no detail. The subject fills the right side and bleeds off the right edge: a steep high-angle view down onto a laboratory bench in one-point perspective, with a sprig of mistletoe laid on white paper, a microscope, racks of tubes, and a long unspooling ribbon of paper strip with tiny abstract tick marks (no letters) curling across the bench and off the edge. A researcher, a middle-aged woman with skin #B9A48C-like mid tone chosen as the palette shade #7A8C7E tinted lighter, seen from behind and in profile, with a high topknot, round glasses, and chunky heathered cream knit drop-shoulder over crinkled olive parachute pants gathered at ankles, glossy slim loafers; a second researcher, an older man with skin shade #0F3B2C lightened to deep tone, white moustache, heavy brow, wearing a long dark open overcoat over a pale roll-neck, cuffed trousers, desert shoes. Faces tiny, simple dot eyes, single-line nose, absorbed. Hands with five fingers, natural thumbs. Red (#D7263D) used for a stool and a scarf. The sample vial is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "Man in dark long coat (foreground left)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.54,
+                0.67,
+                0.62,
+                0.75
+              ]
+            ],
+            "feetBox": [
+              0.4,
+              0.76,
+              0.64,
+              0.96
+            ]
+          },
+          {
+            "who": "Woman in cream sweater and red scarf (right)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.74,
+                0.5,
+                0.81,
+                0.55
+              ]
+            ],
+            "feetBox": [
+              0.75,
+              0.44,
+              0.96,
+              0.76
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Man in dark long coat (foreground left)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the bald man in the dark long coat (foreground left). His sleeve runs up to his shoulder on the viewer's right side of his body. He is seen mostly from behind and turned to face the viewer's right, so this is his RIGHT arm. The hand hangs down by his side, and we see the back of it. His thumb is on the viewer's right, toward the front of his body, which is correct for a right hand hanging with the back of the hand towards us.",
+            "fingers": [
+              "little finger (leftmost, angled outward, with a nail)",
+              "ring finger (with a nail)",
+              "middle finger (with a nail)",
+              "index finger (with a nail)",
+              "thumb (short stub on the far right, partly tucked behind the hand and the coat edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Man in dark long coat (foreground left)",
+            "part": "feet",
+            "legs": "The man faces right, toward the woman, and we see his right side. The leg that is lower and nearer in the picture, with the front boot, is his RIGHT leg. The leg that is higher and further back at the left is his LEFT leg. The legs are offset in depth, so each leg's inner side faces the other leg. Each inner side is the side facing away from the viewer and toward the upper-left or lower-right.",
+            "feet": [
+              {
+                "leg": "left (back leg, picture-left)",
+                "insideSide": "toward the viewer/lower-right, facing the other leg. The heel and the medial side of the boot show.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (front leg, picture-right)",
+                "insideSide": "away from the viewer/upper-left, toward the other leg. The outer side of the boot shows, with the toe pointing right.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in cream sweater and red scarf (right)",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the woman in the cream sweater and red scarf. Her arm runs up from the cuff to her shoulder on the viewer's left side of her body. She faces left, so we see her left side, and this is her LEFT arm. It hangs down at her side. We see the back of the hand, and the thumb is on the viewer's left, toward the front of her body.",
+            "fingers": [
+              "thumb (leftmost, shaded, along the front edge of the hand)",
+              "index finger",
+              "middle finger",
+              "ring finger (the little finger is hidden behind it, against the trouser leg)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Woman in cream sweater and red scarf (right)",
+            "part": "feet",
+            "legs": "The woman faces left in profile, so we see her left side. The near leg, on the left of the box, is her LEFT leg. The far leg, partly hidden behind it on the right, is her RIGHT leg. The legs overlap in depth, so the inner sides face each other along the viewing direction, not left or right across the picture.",
+            "feet": [
+              {
+                "leg": "left (near)",
+                "insideSide": "Faces away from the viewer, toward the other leg. The outer side of the loafer is the one we see.",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (far)",
+                "insideSide": "Faces the viewer, toward the near leg. This is the inner side of the loafer, and the heel sits on the right.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "Kiss Me Under 94 Billion Letters",
+      "angle": "fish-eye interior of a cosy hallway doorway, wide distortion at the edges",
+      "headlineZone": "bottom",
+      "highlightElement": "a small ornament bauble hanging from the mistletoe bunch",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. The bottom 30% of the picture is plain flat red (#D7263D) ground with no detail. The subject fills the top: a slight fish-eye view of a warm doorway in a house at Christmas, a bunch of mistletoe tied with a red ribbon hanging from the lintel, the door frame and floorboards curved at the edges, stepped light bands from a hall lamp falling in hard-edged pools on cream walls (#F4EFE6) and sage (#7A8C7E) panelling. Two small figures seen from behind and in profile under the mistletoe, far from the viewer: a tall Black grandmother with skin #0F3B2C lightened mid-deep shade, grey hair wrap, round glasses, a long boxy small-check wool coat over a deep dark skirt, chunky olive trail sneakers; and a short man with pale skin #F4EFE6 tint, heavy brow, moustache, wearing a cropped suede blouson in deep green over a charcoal turtleneck, cream corduroy trousers, hands in pockets, leaning in wryly. Faces simple dashes and dots, no smiles. Hands correct, five fingers. The bauble is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Both figures' shoes stand well down inside the plain red carpet area, at about 80% of the picture height. That leaves only about 19% clean space under them, which is less than the roughly 25–30% needed for the headline. Move both figures up, or make them smaller, so their feet end above about 72–75% of the picture height. Alternatively, extend the carpet so that a clean band of at least a quarter of the picture is left below the shoes.",
+          "Anatomy is otherwise fine. Each person has two arms, two legs and two feet. The man's hands are in his pockets, so they are hidden. The woman's skin is one consistent green."
+        ],
+        "people": [
+          {
+            "who": "Woman in headwrap and checked coat (green skin, seen from behind)",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.46,
+                0.41,
+                0.54,
+                0.47
+              ],
+              [
+                0.23,
+                0.575,
+                0.28,
+                0.63
+              ]
+            ],
+            "feetBox": [
+              0.28,
+              0.72,
+              0.48,
+              0.81
+            ]
+          },
+          {
+            "who": "Man in green jacket and cream trousers",
+            "arms": 2,
+            "legs": 2,
+            "hands": 0,
+            "feet": 2,
+            "handBoxes": [],
+            "feetBox": [
+              0.57,
+              0.56,
+              0.76,
+              0.81
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Mistletoe and Genome",
+      "angle": "lone object in a big sky, tiny mistletoe-laden tree on a hill seen from far below",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a small glowing frost-coloured berry cluster in the middle of the mistletoe ball",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines, one cel-shadow tone per surface, stepped-band sky, thin hatching, risograph print feel with paper grain. The left 30% and right 30% strips are plain flat cream (#F4EFE6) ground the whole height with no detail. The subject stands in a central column 40% wide, top to bottom: a tall vertical composition with a lone leafless poplar tree rising from a small grassy hill at the bottom with short hatched grass blades, its high branches carrying one large round ball of mistletoe in deep green (#0F3B2C) and sage (#7A8C7E), long double-helix-like twisting vine ribbons in red (#D7263D) spiralling up the trunk and into the sky in a stepped-band sky of sage tints and white. A tiny farmer in profile at the foot of the hill, far away, wearing a long open herringbone overcoat over a black hoodie, loose near-white track trousers, grey sneakers, bright red beanie, with skin #7A8C7E mid shade, looking up, small dot eyes and a single nose line, five-fingered hand holding folded papers. The berry cluster is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Standing man in red beanie and tweed coat, bottom left, looking up, hand 1: The fingers are fused into one blunt, mitten-like slab. Only three short engraved lines suggest separate fingers, and they never form distinct fingertips.; The finger count can't be read reliably. It is somewhere around four fingers plus a thumb, and the little finger is ambiguous.; The thumb is a thin, sharp spike. It has no joint or base, and it isn't clearly separate from the palm.; The wrist is cut off by a hard, straight cuff line, and the hand looks pasted onto the sleeve. This reads as a stiff, kinked wrist.; The thumb is on the inner side, towards the torso. That is only plausible if this is the back of the right hand, and the drawing doesn't make that clear.",
+          "Standing man in red beanie and tweed coat, bottom left, looking up, hand 2: The hand is an undefined mitten-like blob. I can't count or name the fingers one by one.; The single visible lobe can't be called the thumb or any other finger. It sits on the inner side, next to the body, and points straight down. That is the wrong place for a thumb on a left hand holding papers.; The grip is unclear. The papers overlap the hand, and no fingers wrap round them or press on the front. The papers look stuck onto the hand, not held by it.; The wrist and hand shapes merge into one flat green shape that runs into the shadow along the leg. The join between the cuff, wrist and hand looks awkward.",
+          "Standing man in red beanie and tweed coat, bottom left, looking up, feet: The two shoes are not mirror images. Both point to the picture right with the same shape and lacing, so they look like the same shoe copied.; The shoe on the person's right leg (picture left) is a left-foot shoe. Its fuller outer sole curve faces the other foot, and its inside faces away from the other leg.; swap: draw the right shoe on the right leg. It should be a mirror of the left shoe, with the toe angled to the picture left or pointing forward, and its inside facing the other leg."
+        ],
+        "people": [
+          {
+            "who": "Standing man in red beanie and tweed coat, bottom left, looking up",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.355,
+                0.82,
+                0.395,
+                0.865
+              ],
+              [
+                0.425,
+                0.825,
+                0.465,
+                0.87
+              ]
+            ],
+            "feetBox": [
+              0.35,
+              0.81,
+              0.465,
+              0.94
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Standing man in red beanie and tweed coat, bottom left, looking up",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the standing man in the red beanie and tweed coat. His arm hangs down at his side, and I traced it up to his shoulder on the viewer's left. His body faces us, so this is his RIGHT arm. The hand hangs with the fingers pointing down. It looks like the back of the hand is towards us, because knuckle-style lines are drawn on it. The thumb is on the viewer's right, the side nearest his torso.",
+            "fingers": [
+              "thumb: a small pointed flap on the viewer's right, towards the body",
+              "index: a partly drawn section, separated by an engraved line",
+              "middle: a partly drawn section, separated by an engraved line",
+              "ring: a partly drawn section, separated by an engraved line",
+              "little: it is unclear whether this is a separate finger or just the left edge of the blob"
+            ],
+            "pass": false,
+            "problems": [
+              "The fingers are fused into one blunt, mitten-like slab. Only three short engraved lines suggest separate fingers, and they never form distinct fingertips.",
+              "The finger count can't be read reliably. It is somewhere around four fingers plus a thumb, and the little finger is ambiguous.",
+              "The thumb is a thin, sharp spike. It has no joint or base, and it isn't clearly separate from the palm.",
+              "The wrist is cut off by a hard, straight cuff line, and the hand looks pasted onto the sleeve. This reads as a stiff, kinked wrist.",
+              "The thumb is on the inner side, towards the torso. That is only plausible if this is the back of the right hand, and the drawing doesn't make that clear."
+            ]
+          },
+          {
+            "who": "Standing man in red beanie and tweed coat, bottom left, looking up",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the standing man in the red beanie and tweed coat. He faces us, so the arm on the viewer's right is his LEFT arm. It runs from his left shoulder down the coat sleeve to a cuff at the boxed hand. We see the hand at his side, holding a folded booklet or papers. The side of the hand toward us is most likely the back of the hand. Its thumb should be on the viewer's left, next to his thigh, or pointing forward.",
+            "fingers": [
+              "One rounded lobe pointing down on the viewer's left side of the papers. It could be the thumb or a finger, and I can't tell which.",
+              "No other fingers can be told apart. The rest of the hand is a plain green-grey blob, and the papers hide any fingers."
+            ],
+            "pass": false,
+            "problems": [
+              "The hand is an undefined mitten-like blob. I can't count or name the fingers one by one.",
+              "The single visible lobe can't be called the thumb or any other finger. It sits on the inner side, next to the body, and points straight down. That is the wrong place for a thumb on a left hand holding papers.",
+              "The grip is unclear. The papers overlap the hand, and no fingers wrap round them or press on the front. The papers look stuck onto the hand, not held by it.",
+              "The wrist and hand shapes merge into one flat green shape that runs into the shadow along the leg. The join between the cuff, wrist and hand looks awkward."
+            ]
+          },
+          {
+            "who": "Standing man in red beanie and tweed coat, bottom left, looking up",
+            "part": "feet",
+            "legs": "The man faces the viewer, so his RIGHT leg is on the left of the picture and his LEFT leg is on the right. The inner side of the right leg faces picture-right. The inner side of the left leg faces picture-left. Both legs bend normally.",
+            "feet": [
+              {
+                "leg": "person's right leg (picture left)",
+                "insideSide": "picture left. The toe points down and to the right, and the fuller sole curve is on the picture-right side, facing the other foot.",
+                "facesOtherLeg": false
+              },
+              {
+                "leg": "person's left leg (picture right)",
+                "insideSide": "picture left. The toe points right, and the arch and inner side face the viewer and the other leg's side.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": false,
+            "problems": [
+              "The two shoes are not mirror images. Both point to the picture right with the same shape and lacing, so they look like the same shoe copied.",
+              "The shoe on the person's right leg (picture left) is a left-foot shoe. Its fuller outer sole curve faces the other foot, and its inside faces away from the other leg.",
+              "swap: draw the right shoe on the right leg. It should be a mirror of the left shoe, with the toe angled to the picture left or pointing forward, and its inside facing the other leg."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

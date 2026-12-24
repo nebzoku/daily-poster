@@ -3461,7 +3461,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-24T10:13:58.740Z",
+  "updated": "2026-12-24T11:16:45.705Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -10836,6 +10836,19 @@
         },
         "2026-12-24": {
           "likes": 2,
+          "comments": 0
+        }
+      }
+    },
+    "18145753267626915": {
+      "id": "18145753267626915",
+      "permalink": "https://www.instagram.com/p/DhVETQFGuzT/",
+      "posted": "2026-12-24T11:12:25+0000",
+      "title": "Catch a Falling Starship",
+      "issue": "082",
+      "history": {
+        "2026-12-24": {
+          "likes": 0,
           "comments": 0
         }
       }

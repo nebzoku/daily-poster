@@ -918,6 +918,17 @@
       "slot": "2026-12-24 08:00",
       "at": "2026-12-24T08:13:14.260Z",
       "id": "18355572385253718,17992789253882278,18128944282901151,18119861230850100,18123995684148247,18049100108842061,18102005345690894,17984516406132358,18045392012853044"
+    },
+    "poster:showcase/082-catch-a-falling-starship.jpg": {
+      "slot": "2026-12-24 10:30",
+      "at": "2026-12-24T11:12:29.617Z",
+      "id": "18145753267626915"
+    },
+    "poster:showcase/082-both-halves-come-home.jpg": {
+      "slot": "2026-12-24 10:30",
+      "at": "2026-12-24T11:12:29.617Z",
+      "id": "18145753267626915",
+      "in": "poster:showcase/082-catch-a-falling-starship.jpg"
     }
   },
   "slots": {
@@ -948,7 +959,8 @@
     "2026-12-22 10:30": "poster:showcase/080-harbours-full-of-sail.jpg",
     "2026-12-23 08:00": "stories:2026-12-23",
     "2026-12-23 10:30": "poster:showcase/081-stones-that-remember-aristotle.jpg",
-    "2026-12-24 08:00": "stories:2026-12-24"
+    "2026-12-24 08:00": "stories:2026-12-24",
+    "2026-12-24 10:30": "poster:showcase/082-catch-a-falling-starship.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

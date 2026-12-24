@@ -71,12 +71,13 @@ export function briefStrip(brief, pictures, L = CAROUSEL) {
   <div class="m url">dailyposter.design</div>
 </section>`;
   // Stories end with the rest of the brief: the palette, then the typefaces.
+  // During the Twelve Posters of Christmas the palette frame names the festive palette (Holly…), as the site does, not the wheel colour.
   const pal = brief.palette.colours, ty = brief.type || {};
   const extra = !L.pairs ? "" : `
 <section class="subf" style="left:${6 * W}px">
   <div class="m k"><i class="dot"></i>Today's palette</div>
   <div class="m meta">No. ${pad(brief.issue)} · ${esc(d)}</div>
-  <p class="big">${esc(brief.colour.name)}</p>
+  <p class="big">${esc(brief.festive?.name || brief.colour.name)}</p>
   <div class="sw">${pal.map((c) => `<figure><i style="background:${esc(c)}"></i><figcaption class="m">${esc(c)}</figcaption></figure>`).join("")}</div>
   <div class="m url">dailyposter.design</div>
 </section>

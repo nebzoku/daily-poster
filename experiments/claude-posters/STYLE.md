@@ -29,6 +29,17 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 109 (24 Dec 2026): a second face in a headline is matched by x-height, not point size
+- **When a headline switches face mid-line, size the new face by eye-height, not by its number** (Ben, 24 Dec, on 083 3,
+  "of mistletoe" with mistletoe in UnifrakturMaguntia beside Supply Sans Bold: "you can't just keep things the same size
+  because everything's got a different cap height or X height"). Measure the x-height of the letter next to the switch
+  (the o of "of") and set the second face at whatever size makes its own o the same height, so the two read as one size.
+  In caps, match cap heights instead. One headline size (Round 1) means one size to the eye; this overrides the
+  multiple-of-8 rule for the switched word only. How: `083-c3.tpl.js` (`oH()`: the o's ink height in each face at the
+  headline size, then size x ratio). Keep the shared baseline.
+- Also on 083 (Ben): small type beside a hanging object can be pinned to the top corners (2B: furniture top left, subline
+  top right) rather than centred either side of it.
+
 ### Round 108 (23 Dec 2026): greyscale January is cancelled; fairy lights only where they help
 - **No greyscale January** (Ben, 23 Dec: "feels off brand"). From 6 January 2027 the days go back to their own colours
   as usual: A to C in the brief's palette, D black and white with the hint as every day. This cancels the greyscale

@@ -5,7 +5,7 @@
 //   render: the lit faces of the leaves and berries cream, the shaded faces left as the green, a two-colour threshold.
 //   One berry is frost blue. Under it, with a band of open green between, the headline runs as one centred, interlocked
 //   block on the bottom margin in Right Didone Medium, 94 billion letters edge to edge, in the same cream. The furniture
-//   and the first subline sit either side of the stem on the top margin, two small centred blocks.
+//   is pinned to the top left corner and the first subline to the top right corner (Ben, 24 Dec).
 // Story in one line: European mistletoe, the Christmas doorway plant, has the largest genome ever assembled: about 94
 //   billion DNA letters, thirty times a human's.
 // Everyday thing: a sprig of mistletoe hung from a doorway at Christmas, and the kiss underneath it.
@@ -59,13 +59,13 @@ const SETUP = async (C) => {
   const R0s = pinInterlock(canvas(), HS.lines, ['C', 'C'], 0, 8);
   const headAt = (dy) => { const h = canvas(); const R = HS.lines.map((q, i) => place(h, q, { left: R0s[i].x, top: R0s[i].y + dy[i] })); return { h, R }; };
 
-  // small type on the top margin either side of the stem: the furniture centred on columns 0-3, subline 1 (it reads
-  // cold: what happened) centred on columns 4-7; five lines each
+  // small type pinned to the top corners (Ben, 24 Dec): the furniture ranged left in the top left corner, subline 1
+  // (it reads cold: what happened) ranged right in the top right corner, first caps on the top margin, five lines each
   const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
   const furn = ['(Daily Poster)', '(No. 083)', '(Thursday 24 December)', '(The Guardian)', '(Day 1 of 12)'];
   const sub = balance(C.sublines[0], { ...tx, minW: 140, maxW: 300, lines: [5, 5], strict: true });
   const sm = canvas();
-  const fb = block(sm.g, furn, M + COL * 2, M, { ...tx, align: 'center' }), sb = block(sm.g, sub.lines, M + COL * 6, M, { ...tx, align: 'center' });
+  const fb = block(sm.g, furn, M, M, tx), sb = block(sm.g, sub.lines, W - M, M, { ...tx, align: 'right' });
 
   // the timeline (4 s): rest; dip and pull up off the top; a beat; lowered back, a damped swing; rest
   const up = -(C.restBottom + 60);   // far enough up that nothing of the sprig is left on the sheet but the stem

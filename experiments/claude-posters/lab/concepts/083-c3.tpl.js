@@ -6,7 +6,8 @@
 //   so the clumps of mistletoe in the tree come back as dense red masses of letters, and wherever a pale branch crosses
 //   them the letters stop, so the tree is drawn by the gaps. One letter is frost blue. The headline runs over it in
 //   black: Ninety-four / billion letters on the top margin, ranged left, billion letters edge to edge, and of mistletoe on
-//   the bottom margin, ranged right, where mistletoe alone is set in blackletter at the same size on the same baseline.
+//   the bottom margin, ranged right, where mistletoe alone is set in blackletter on the same baseline, sized so its
+//   x-height matches the o of 'of' (Ben, 24 Dec: match faces by x-height, not point size).
 //   The furniture and the two sublines sit on clean paper at the bottom left on 32-grid lines. About a third of the
 //   sheet stays bare paper round the mass.
 // Story in one line: European mistletoe holds the record for the largest genome ever assembled: about 94 billion DNA
@@ -77,7 +78,18 @@ window.POSTER = async () => {
   const size = HS.size, head = canvas();
   const Rt = pinInterlock(head, HS.lines, ['L', 'L'], 2, 6);
   const of = setOptical('of', { font: D, size, weight: 400, gap: HS.o.gap, minGap: HS.o.minGap ?? 7 });
-  const mi = setOptical('mistletoe', { font: B, size, weight: 400, gap: C.bgap, minGap: 4, word: 0.24 });
+  // Ben, 24 Dec: a word in another face is matched by x-height, not point size: measure the o of 'of' in Supply and
+  // the o of the blackletter, and size mistletoe so its o is the same height, so both words read as one size
+  // (the blackletter's o sits lower than its other letters, so its x-height is read from the m, whose diamond tops are
+  // what the eye lines up with Supply's o; checked on the print: both 149 px at 1:1)
+  const oH = (f, ch) => {   // the glyph's body height in ink: rows at least a third as full as its fullest row (no spurs)
+    const c = document.createElement('canvas'); c.width = 600; c.height = 600; const t = c.getContext('2d');
+    t.font = f; t.fillStyle = '#000'; t.fillText(ch, 100, 450); const d = t.getImageData(0, 0, 600, 600).data, n = [];
+    for (let y = 0; y < 600; y++) { let k = 0; for (let x = 0; x < 600; x++) if (d[(y * 600 + x) * 4 + 3] > 128) k++; n.push(k); }
+    const mx = Math.max(...n), ys = n.map((k, y) => (k >= mx / 3 ? y : -1)).filter((y) => y >= 0); return ys[ys.length - 1] - ys[0] + 1; };
+  const bsize = Math.round(size * oH(`400 200px "${D}"`, 'o') / oH(`400 200px "${B}"`, 'n'));
+  const mi = setOptical('mistletoe', { font: B, size: bsize, weight: 400, gap: C.bgap, minGap: 4, word: 0.24 });
+  console.log(`x-height match: Supply ${size}px, blackletter ${bsize}px`);
   const desc = Math.max(of.box.h - (of.base - of.box.y), mi.box.h - (mi.base - mi.box.y));
   const bl = H - M - desc;   // the shared baseline: the lower ink of either word on the bottom margin
   const Rm = place(head, mi, { right: W - M, top: bl - (mi.base - mi.box.y) });
@@ -104,8 +116,8 @@ window.POSTER = async () => {
   draw(g, tint(hlm, C.hl));
   snap('place-letters', out);
 
-  // small type: sublines 1 and 2 (2 opens "Its", so 1 goes beside it, Round 85) on clean paper at the bottom left,
-  // last baselines on the bottom margin with the headline's, ink edges on 32-grid column lines
+  // small type: subline 1 (it says what happened, so it reads cold) on clean paper at the bottom left, last baseline on
+  // the bottom margin with the headline's, ink edge on the margin
   const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
   const furn = ['(Daily Poster)', '(No. 083)', '(Thursday 24 December)', '(The Guardian)', '(Day 1 of 12)'];
   const s1 = balance(C.sublines[0], { ...tx, minW: 150, maxW: 214, lines: [5, 5], strict: true });
@@ -114,7 +126,9 @@ window.POSTER = async () => {
   // the furniture top right, in the space Ninety-four leaves, ranged right, first cap on the top margin
   const fb = block(sm.g, furn, W - M, M, { ...tx, align: 'right' });
   const b1 = block(sm.g, s1.lines, M + GX32 * C.s1Col, yb, { ...tx, anchor: 'bottom' });
-  const b2 = block(sm.g, s2.lines, M + GX32 * C.s2Col, yb, { ...tx, anchor: 'bottom' });
+  // subline 2 dropped (24 Dec): with mistletoe sized up to match the x-height, it ended 17 px from 'of'; subline 1
+  // reads cold on its own
+  const b2 = null;
   draw(g, tint(sm, C.text));
   snap('text-small', out);
   snapLines(tint(head, C.type), R);

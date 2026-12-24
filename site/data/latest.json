@@ -1,40 +1,38 @@
 {
-  "date": "2026-12-23",
-  "issue": 82,
-  "generatedAt": "2026-12-23T05:15:14.994Z",
+  "date": "2026-12-24",
+  "issue": 83,
+  "generatedAt": "2026-12-24T05:14:01.079Z",
   "colour": {
-    "name": "Magenta",
-    "yesterday": "Rose",
-    "tomorrow": "Violet"
+    "name": "Violet",
+    "yesterday": "Magenta",
+    "tomorrow": "Indigo"
   },
   "story": {
-    "title": "SpaceX makes historic double catch of Starship rocket",
-    "summary": "SpaceX's Starship returned from orbit on Flight 16, and the steel arms of its launch tower caught the upper stage after they had caught the booster. It is the first time both stages of an orbital rocket have been recovered.",
-    "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-12-22T20:13:34.000Z",
-    "theme": "rocket engineering and spaceflight",
-    "mentions": [
-      "SpaceX"
-    ]
+    "title": "Mistletoe claims world record for largest genome ever assembled",
+    "summary": "Scientists have assembled the genome of European mistletoe, the parasitic Christmas plant, and found it holds about 94 billion DNA base pairs. That makes it the largest genome of any organism sequenced and put in order so far, roughly 30 times the size of the human genome.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+    "published": "2026-12-23T13:20:10.000Z",
+    "theme": "mistletoe and plant genetics",
+    "mentions": []
   },
   "headlines": [
-    "Catch a Falling Starship",
-    "Both Halves Come Home",
-    "Two Hands Catch the Sky"
+    "Mistletoe and Genome",
+    "Ninety-Four Billion Letters of Mistletoe",
+    "Kiss Me Under 94 Billion Letters"
   ],
   "sublines": [
-    "On Starship Flight 16, the launch tower's steel arms caught the returning upper stage, completing a first for orbital rockets.",
-    "Both stages of the rocket have now been recovered, a milestone on the road to fully reusable spaceflight.",
-    "The booster and the spacecraft were both grabbed from the air by the launch pad's mechanical arms."
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
   ],
   "palette": {
-    "name": "Vivid",
+    "name": "Christmas · Holly",
     "colours": [
-      "#F43BEC",
-      "#FCD7F8",
-      "#796E77",
-      "#31102F"
+      "#D7263D",
+      "#F4EFE6",
+      "#7A8C7E",
+      "#0F3B2C"
     ]
   },
   "always": [
@@ -42,56 +40,112 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Yellow",
-    "hex": "#F1CF43",
+    "name": "Frost",
+    "hex": "#5FD0FF",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#F43BEC",
+      "colour": "#D7263D",
       "steps": [
-        "#B329AD",
-        "#D733D0",
-        "#F79CF2",
-        "#FBCEF8"
+        "#9E192A",
+        "#BD2035",
+        "#E4989C",
+        "#F0CDCE"
       ]
     },
     {
-      "colour": "#FCD7F8",
+      "colour": "#F4EFE6",
       "steps": [
-        "#B99EB6",
-        "#DEBDDA",
-        "#FDE4FA",
-        "#FEF0FC"
+        "#B3B0A9",
+        "#D7D2CA",
+        "#F7F4EE",
+        "#FBF9F5"
       ]
     },
     {
-      "colour": "#796E77",
+      "colour": "#7A8C7E",
       "steps": [
-        "#574F56",
-        "#6A6068",
-        "#B0ABAF",
-        "#D7D5D6"
+        "#58655B",
+        "#6B7B6E",
+        "#B0B9B2",
+        "#D7DBD8"
       ]
     },
     {
-      "colour": "#31102F",
+      "colour": "#0F3B2C",
       "steps": [
-        "#210920",
-        "#2A0D28",
-        "#9A9699",
-        "#CDCCCD"
+        "#08291D",
+        "#0C3325",
+        "#969C99",
+        "#CCCECD"
       ]
     }
   ],
+  "festive": {
+    "day": 1,
+    "of": 12,
+    "title": "The Twelve Posters of Christmas",
+    "name": "Holly",
+    "wheel": [
+      [
+        "Holly",
+        "#D7263D"
+      ],
+      [
+        "Spruce",
+        "#1E9E5A"
+      ],
+      [
+        "Cranberry",
+        "#B3123E"
+      ],
+      [
+        "Ivy",
+        "#3FAE49"
+      ],
+      [
+        "Poinsettia",
+        "#E8323C"
+      ],
+      [
+        "Mistletoe",
+        "#8CC63F"
+      ],
+      [
+        "Robin",
+        "#E04A2F"
+      ],
+      [
+        "Fir",
+        "#13A05F"
+      ],
+      [
+        "Ruby",
+        "#C21E56"
+      ],
+      [
+        "Mint",
+        "#3DDC97"
+      ],
+      [
+        "Scarlet",
+        "#F0302A"
+      ],
+      [
+        "Laurel",
+        "#4C9A2A"
+      ]
+    ]
+  },
   "type": {
-    "id": "unbounded",
-    "display": "Unbounded",
-    "text": "Geist Mono",
-    "reason": "Unbounded's wide, rounded geometry feels engineered and futuristic, like a rocket's silhouette set huge on a wall.",
-    "css": "https://fonts.googleapis.com/css2?family=Unbounded&family=Geist+Mono&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Unbounded",
-    "textUrl": "https://fonts.google.com/specimen/Geist+Mono"
+    "id": "unifraktur",
+    "display": "UnifrakturMaguntia",
+    "text": "IM Fell English",
+    "reason": "Blackletter and the old-book feel of IM Fell echo ancient herbals and winter folklore, a fitting frame for a plant of Christmas legend now read letter by letter.",
+    "css": "https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/UnifrakturMaguntia",
+    "textUrl": "https://fonts.google.com/specimen/IM+Fell+English"
   },
   "grid": {
     "format": "A-size",
@@ -109,149 +163,165 @@
   },
   "images": [
     {
-      "id": "met:702759",
+      "id": "unsplash:CFl_z1nU5uE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Mistletoe growing on a bare tree branches",
+      "credit": "James Wainscoat",
+      "creditUrl": "https://unsplash.com/@tumbao1949?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/mistletoe-growing-on-a-bare-tree-branches-CFl_z1nU5uE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Mistletoe growing on a bare tree branches",
+      "thumb": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:tKjAPP-vi5I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a holly branch with red berries and green leaves",
+      "credit": "Anne Drotleff",
+      "creditUrl": "https://unsplash.com/@annedrotleff?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-holly-branch-with-red-berries-and-green-leaves-tKjAPP-vi5I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a holly branch with red berries and green leaves",
+      "thumb": "https://images.unsplash.com/photo-1638958293669-6e3702329520?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1638958293669-6e3702329520?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-02-2160.jpg"
+    },
+    {
+      "id": "met:726843",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Design of fireworks: two views of a rocket, 1650–1750",
-      "credit": "Anonymous, Italian, 17th century",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/702759",
-      "page": "https://www.metmuseum.org/art/collection/search/702759",
-      "alt": "Design of fireworks: two views of a rocket",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP880011.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP880011.jpg",
-      "local": "media/2026-12-23/image-01-2160.jpg"
+      "title": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros., 1889–90",
+      "credit": "Kinney Brothers Tobacco Company",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/726843",
+      "page": "https://www.metmuseum.org/art/collection/search/726843",
+      "alt": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros.",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB874619.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DPB874619.jpg",
+      "local": "media/2026-12-24/image-03-2160.jpg"
     },
     {
-      "id": "unsplash:rQIjfxG2W8A",
+      "id": "unsplash:_OI3aPBGfQU",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "urban photo of a white building by a lake",
-      "credit": "Bill Jelen",
-      "creditUrl": "https://unsplash.com/@billjelen?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/urban-photo-of-a-white-building-by-a-lake-rQIjfxG2W8A?utm_source=daily_poster&utm_medium=referral",
-      "alt": "urban photo of a white building by a lake",
-      "thumb": "https://images.unsplash.com/photo-1559301011-32201d61ba29?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1559301011-32201d61ba29?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-23/design-02-2160.jpg"
+      "title": "red fruit closeup photography",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-fruit-closeup-photography-_OI3aPBGfQU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red fruit closeup photography",
+      "thumb": "https://images.unsplash.com/photo-1510922753221-64406e8d8e0c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1510922753221-64406e8d8e0c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-04-2160.jpg"
     },
     {
-      "id": "unsplash:tk9A6sV1sec",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "calm body of water during daytime",
-      "credit": "Clark Van Der Beken",
-      "creditUrl": "https://unsplash.com/@snapsbyclark?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/calm-body-of-water-during-daytime-tk9A6sV1sec?utm_source=daily_poster&utm_medium=referral",
-      "alt": "calm body of water during daytime",
-      "thumb": "https://images.unsplash.com/photo-1560543332-e8e4ed182865?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1560543332-e8e4ed182865?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-23/design-03-2160.jpg"
-    },
-    {
-      "id": "met:702821",
+      "id": "met:451825",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Design of fireworks: the rocket in its propelling capsule, 1650–1750",
-      "credit": "Anonymous, Italian, 17th century",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/702821",
-      "page": "https://www.metmuseum.org/art/collection/search/702821",
-      "alt": "Design of fireworks: the rocket in its propelling capsule",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP880010.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP880010.jpg",
-      "local": "media/2026-12-23/image-04-2160.jpg"
+      "title": "Folio from the De Materia Medica of Dioscorides, 13th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/451825",
+      "page": "https://www.metmuseum.org/art/collection/search/451825",
+      "alt": "Folio from the De Materia Medica of Dioscorides",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/sf65-271-1v.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/sf65-271-1v.jpg",
+      "local": "media/2026-12-24/image-05-2160.jpg"
     },
     {
-      "id": "unsplash:q1bPJfULENA",
+      "id": "unsplash:vjdu7KWzKM0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "white and red metal satellite tower during nighttime",
-      "credit": "Joshua Slate",
-      "creditUrl": "https://unsplash.com/@jslate01?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-and-red-metal-satellite-tower-during-nighttime-q1bPJfULENA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white and red metal satellite tower during nighttime",
-      "thumb": "https://images.unsplash.com/photo-1544955448-6346fb3cadc9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1544955448-6346fb3cadc9?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-23/design-05-2160.jpg"
+      "title": "red round fruits on green leaves",
+      "credit": "Alistair MacRobert",
+      "creditUrl": "https://unsplash.com/@alistairmacrobert?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-vjdu7KWzKM0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red round fruits on green leaves",
+      "thumb": "https://images.unsplash.com/photo-1601827008690-4b4e716fd556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601827008690-4b4e716fd556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-06-2160.jpg"
     },
     {
-      "id": "unsplash:PtVN9fACsWU",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "flying birds during sunset",
-      "credit": "Diego PH",
-      "creditUrl": "https://unsplash.com/@jdiegoph?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/flying-birds-during-sunset-PtVN9fACsWU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "flying birds during sunset",
-      "thumb": "https://images.unsplash.com/photo-1489344190946-65cc38a7b531?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1489344190946-65cc38a7b531?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8bWFnZW50YSUyMHNreSUyMGR1c2t8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-23/design-06-2160.jpg"
-    },
-    {
-      "id": "met:356804",
+      "id": "met:423161",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Fireworks at Hemissem, ca. 1650",
-      "credit": "Wenceslaus Hollar",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/356804",
-      "page": "https://www.metmuseum.org/art/collection/search/356804",
-      "alt": "Fireworks at Hemissem",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP824093.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP824093.jpg",
-      "local": "media/2026-12-23/image-07-2160.jpg"
+      "title": "Design for a Gilt Leather Panel, ca. 1660–70",
+      "credit": "Anonymous, Dutch, 17th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/423161",
+      "page": "https://www.metmuseum.org/art/collection/search/423161",
+      "alt": "Design for a Gilt Leather Panel",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP856894.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP856894.jpg",
+      "local": "media/2026-12-24/image-07-2160.jpg"
     },
     {
-      "id": "unsplash:t-qZt_1CNlc",
+      "id": "unsplash:TINyccTiKh0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a metal structure with a blue sky in the background",
-      "credit": "Noppon Meenuch",
-      "creditUrl": "https://unsplash.com/@noppon_me?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-metal-structure-with-a-blue-sky-in-the-background-t-qZt_1CNlc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a metal structure with a blue sky in the background",
-      "thumb": "https://images.unsplash.com/photo-1679430786992-8bb54d023e2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3RlZWwlMjBzdHJ1Y3R1cmUlMjBzdW5zZXR8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1679430786992-8bb54d023e2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c3RlZWwlMjBzdHJ1Y3R1cmUlMjBzdW5zZXR8ZW58MXx8fHwxNzk4MDAyOTE1fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-23/design-08-2160.jpg"
+      "title": "red round fruits on green leaves",
+      "credit": "Ashley Winkler",
+      "creditUrl": "https://unsplash.com/@firlefanzski?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-TINyccTiKh0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red round fruits on green leaves",
+      "thumb": "https://images.unsplash.com/photo-1612535904527-13800e68abf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1612535904527-13800e68abf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-08-2160.jpg"
     },
     {
-      "id": "unsplash:Is18vRGAZj0",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "time lapse photography of transmission tower",
-      "credit": "Rodolfo Marques",
-      "creditUrl": "https://unsplash.com/@rodolfomarques?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/time-lapse-photography-of-transmission-tower-Is18vRGAZj0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "time lapse photography of transmission tower",
-      "thumb": "https://images.unsplash.com/photo-1501722774607-350d98706b01?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1501722774607-350d98706b01?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bGF1bmNoJTIwdG93ZXIlMjBuaWdodHxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-23/design-09-2160.jpg"
-    },
-    {
-      "id": "met:271707",
+      "id": "met:822568",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Eiffel Tower, 1890s",
-      "credit": "Unknown",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/271707",
-      "page": "https://www.metmuseum.org/art/collection/search/271707",
-      "alt": "Eiffel Tower",
-      "thumb": "https://images.metmuseum.org/CRDImages/ph/web-large/DP149537.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ph/original/DP149537.jpg",
-      "local": "media/2026-12-23/image-10-2160.jpg"
+      "title": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880), originally published 1880",
+      "credit": "Thomas Nast",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/822568",
+      "page": "https://www.metmuseum.org/art/collection/search/822568",
+      "alt": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880)",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884633.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP884633.jpg",
+      "local": "media/2026-12-24/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:WtrhkOToffg",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red round fruits on green leaf",
+      "credit": "Morgane Le Breton",
+      "creditUrl": "https://unsplash.com/@morgane_lb?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaf-WtrhkOToffg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red round fruits on green leaf",
+      "thumb": "https://images.unsplash.com/photo-1612979683703-c182e79ab788?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1612979683703-c182e79ab788?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:FXfUYwQi9lc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fairy lights",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-24/design-11-2160.jpg"
+    },
+    {
+      "id": "unsplash:nk6vQ7Ma-Kw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "turned on string light",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-24/design-12-2160.jpg"
     }
   ],
   "textures": [
-    {
-      "id": "unsplash:UuBR5kbvt4Y",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a black and white photo of a concrete wall",
-      "credit": "Yan Ots",
-      "creditUrl": "https://unsplash.com/@yanots?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-concrete-wall-UuBR5kbvt4Y?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a black and white photo of a concrete wall",
-      "thumb": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1521459467264-802e2ef3141f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29uY3JldGUlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
     {
       "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
@@ -261,103 +331,100 @@
       "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODAwMjkxNXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODA4OTI0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODA4OTI0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "polyhaven:rusty_metal_04",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Rusty Metal 04",
-      "credit": "Amal Kumar",
-      "creditUrl": "https://polyhaven.com/a/rusty_metal_04",
-      "page": "https://polyhaven.com/a/rusty_metal_04",
-      "alt": "Rusty Metal 04 texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/rusty_metal_04.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal_04/rusty_metal_04_diff_2k.jpg",
-      "local": "media/2026-12-23/texture-03-2160.jpg"
-    },
-    {
-      "id": "unsplash:dGaj_GxBVfI",
+      "id": "unsplash:Qq0TR0D0OHE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "A repeating pattern of small vertical oval indentations on a textured metallic surface",
-      "credit": "Viktor Forgacs",
-      "creditUrl": "https://unsplash.com/@sonance?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/textured-metallic-surface-with-oval-pattern-dGaj_GxBVfI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "A repeating pattern of small vertical oval indentations on a textured metallic surface",
-      "thumb": "https://images.unsplash.com/photo-1794319453292-7530ec121d14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMHN0ZWVsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1794319453292-7530ec121d14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8YnJ1c2hlZCUyMHN0ZWVsJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwMDI5MTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "green textile in close up photography",
+      "credit": "Ivette Peña",
+      "creditUrl": "https://unsplash.com/@hotkeystudio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-textile-in-close-up-photography-Qq0TR0D0OHE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green textile in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1624585131222-dd65366b41bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1624585131222-dd65366b41bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:K0wseIXrs3I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green textile in close up image",
+      "credit": "Kseniya Lapteva",
+      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-textile-in-close-up-image-K0wseIXrs3I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green textile in close up image",
+      "thumb": "https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:painted_plaster_wall",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Painted Plaster Wall",
+      "credit": "Amal Kumar",
+      "creditUrl": "https://polyhaven.com/a/painted_plaster_wall",
+      "page": "https://polyhaven.com/a/painted_plaster_wall",
+      "alt": "Painted Plaster Wall texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_plaster_wall.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+      "local": "media/2026-12-24/texture-04-2160.jpg"
     }
   ],
   "objects": [
     {
-      "name": "rocket",
-      "material": "brushed stainless steel",
-      "image": "media/2026-12-23/object-1.png",
-      "thumb": "media/2026-12-23/object-1-thumb.png",
+      "name": "mistletoe sprig",
+      "material": "patinated bronze",
+      "image": "media/2026-12-24/object-1.png",
+      "thumb": "media/2026-12-24/object-1-thumb.png",
       "model": {
-        "title": "Rocket",
+        "title": "3December2020 - 15 Plant",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-7ac80b6d4701415a85e492ec24185a21",
+        "url": "https://sketchfab.com/3d-models/none-f88d00ad2e9140778c352ebd68da96e1",
         "licence": "CC Attribution",
-        "creator": "Mehdi Shahsavan",
-        "creatorUrl": "https://sketchfab.com/ahmagh2e"
+        "creator": "P3TroV",
+        "creatorUrl": "https://sketchfab.com/P3TroV"
       },
       "texture": {
-        "title": "Corrugated Iron",
-        "url": "https://polyhaven.com/a/corrugated_iron"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-23/object-1-spin/",
-        "ext": "webp"
+        "title": "Rusty Metal 05",
+        "url": "https://polyhaven.com/a/rusty_metal_05"
       }
     },
     {
-      "name": "robotic claw",
-      "material": "weathered steel",
-      "image": "media/2026-12-23/object-2.png",
-      "thumb": "media/2026-12-23/object-2-thumb.png",
+      "name": "DNA helix",
+      "material": "brushed steel",
+      "image": "media/2026-12-24/object-2.png",
+      "thumb": "media/2026-12-24/object-2-thumb.png",
       "model": {
-        "title": "Mechanical Arm",
+        "title": "DNA",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-8dedf904689e45bf84f487c450565c89",
+        "url": "https://sketchfab.com/3d-models/none-5420aa8096b24259be368438b7537925",
         "licence": "CC Attribution",
-        "creator": "Eveston - Elite Big Speakerman - Hugo",
-        "creatorUrl": "https://sketchfab.com/EvesStudio2008"
+        "creator": "YMLF",
+        "creatorUrl": "https://sketchfab.com/ymlaudaf2802"
       },
       "texture": {
-        "title": "Metal Plate 02",
-        "url": "https://polyhaven.com/a/metal_plate_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-23/object-2-spin/",
-        "ext": "webp"
+        "title": "Corrugated Iron 03",
+        "url": "https://polyhaven.com/a/corrugated_iron_03"
       }
     },
     {
-      "name": "launch tower",
-      "material": "rusted iron",
-      "image": "media/2026-12-23/object-3.png",
-      "thumb": "media/2026-12-23/object-3-thumb.png",
+      "name": "book",
+      "material": "worn marble",
+      "image": "media/2026-12-24/object-3.png",
+      "thumb": "media/2026-12-24/object-3-thumb.png",
       "model": {
-        "title": "Watch tower",
+        "title": "Old Hardcover Book",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-042f327a0f4c4fc9bf458903666bb257",
+        "url": "https://sketchfab.com/3d-models/none-2c80b3cb53684d9abc46d7ce5a3833c4",
         "licence": "CC Attribution",
-        "creator": "_SeF_",
-        "creatorUrl": "https://sketchfab.com/_SeF_"
+        "creator": "Suricacto",
+        "creatorUrl": "https://sketchfab.com/suricacto"
       },
       "texture": {
-        "title": "Rusty Metal 04",
-        "url": "https://polyhaven.com/a/rusty_metal_04"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-23/object-3-spin/",
-        "ext": "webp"
+        "title": "Floor Tiles 02",
+        "url": "https://polyhaven.com/a/floor_tiles_02"
       }
     }
   ]

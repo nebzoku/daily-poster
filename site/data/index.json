@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-24",
+    "issue": 83,
+    "colour": "Violet",
+    "headline": "Mistletoe and Genome",
+    "bg": "#D7263D",
+    "thumb": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "UnifrakturMaguntia",
+    "text": "IM Fell English",
+    "css": "https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English&display=swap"
+  },
+  {
     "date": "2026-12-23",
     "issue": 82,
     "colour": "Magenta",

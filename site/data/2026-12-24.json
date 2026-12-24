@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-24",
+  "issue": 83,
+  "generatedAt": "2026-12-24T05:14:01.079Z",
+  "colour": {
+    "name": "Violet",
+    "yesterday": "Magenta",
+    "tomorrow": "Indigo"
+  },
+  "story": {
+    "title": "Mistletoe claims world record for largest genome ever assembled",
+    "summary": "Scientists have assembled the genome of European mistletoe, the parasitic Christmas plant, and found it holds about 94 billion DNA base pairs. That makes it the largest genome of any organism sequenced and put in order so far, roughly 30 times the size of the human genome.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+    "published": "2026-12-23T13:20:10.000Z",
+    "theme": "mistletoe and plant genetics",
+    "mentions": []
+  },
+  "headlines": [
+    "Mistletoe and Genome",
+    "Ninety-Four Billion Letters of Mistletoe",
+    "Kiss Me Under 94 Billion Letters"
+  ],
+  "sublines": [
+    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
+    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
+    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+  ],
+  "palette": {
+    "name": "Christmas · Holly",
+    "colours": [
+      "#D7263D",
+      "#F4EFE6",
+      "#7A8C7E",
+      "#0F3B2C"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Frost",
+    "hex": "#5FD0FF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#D7263D",
+      "steps": [
+        "#9E192A",
+        "#BD2035",
+        "#E4989C",
+        "#F0CDCE"
+      ]
+    },
+    {
+      "colour": "#F4EFE6",
+      "steps": [
+        "#B3B0A9",
+        "#D7D2CA",
+        "#F7F4EE",
+        "#FBF9F5"
+      ]
+    },
+    {
+      "colour": "#7A8C7E",
+      "steps": [
+        "#58655B",
+        "#6B7B6E",
+        "#B0B9B2",
+        "#D7DBD8"
+      ]
+    },
+    {
+      "colour": "#0F3B2C",
+      "steps": [
+        "#08291D",
+        "#0C3325",
+        "#969C99",
+        "#CCCECD"
+      ]
+    }
+  ],
+  "festive": {
+    "day": 1,
+    "of": 12,
+    "title": "The Twelve Posters of Christmas",
+    "name": "Holly",
+    "wheel": [
+      [
+        "Holly",
+        "#D7263D"
+      ],
+      [
+        "Spruce",
+        "#1E9E5A"
+      ],
+      [
+        "Cranberry",
+        "#B3123E"
+      ],
+      [
+        "Ivy",
+        "#3FAE49"
+      ],
+      [
+        "Poinsettia",
+        "#E8323C"
+      ],
+      [
+        "Mistletoe",
+        "#8CC63F"
+      ],
+      [
+        "Robin",
+        "#E04A2F"
+      ],
+      [
+        "Fir",
+        "#13A05F"
+      ],
+      [
+        "Ruby",
+        "#C21E56"
+      ],
+      [
+        "Mint",
+        "#3DDC97"
+      ],
+      [
+        "Scarlet",
+        "#F0302A"
+      ],
+      [
+        "Laurel",
+        "#4C9A2A"
+      ]
+    ]
+  },
+  "type": {
+    "id": "unifraktur",
+    "display": "UnifrakturMaguntia",
+    "text": "IM Fell English",
+    "reason": "Blackletter and the old-book feel of IM Fell echo ancient herbals and winter folklore, a fitting frame for a plant of Christmas legend now read letter by letter.",
+    "css": "https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/UnifrakturMaguntia",
+    "textUrl": "https://fonts.google.com/specimen/IM+Fell+English"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:CFl_z1nU5uE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Mistletoe growing on a bare tree branches",
+      "credit": "James Wainscoat",
+      "creditUrl": "https://unsplash.com/@tumbao1949?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/mistletoe-growing-on-a-bare-tree-branches-CFl_z1nU5uE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Mistletoe growing on a bare tree branches",
+      "thumb": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:tKjAPP-vi5I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a holly branch with red berries and green leaves",
+      "credit": "Anne Drotleff",
+      "creditUrl": "https://unsplash.com/@annedrotleff?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-holly-branch-with-red-berries-and-green-leaves-tKjAPP-vi5I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a holly branch with red berries and green leaves",
+      "thumb": "https://images.unsplash.com/photo-1638958293669-6e3702329520?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1638958293669-6e3702329520?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-02-2160.jpg"
+    },
+    {
+      "id": "met:726843",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros., 1889–90",
+      "credit": "Kinney Brothers Tobacco Company",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/726843",
+      "page": "https://www.metmuseum.org/art/collection/search/726843",
+      "alt": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros.",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB874619.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DPB874619.jpg",
+      "local": "media/2026-12-24/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:_OI3aPBGfQU",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red fruit closeup photography",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-fruit-closeup-photography-_OI3aPBGfQU?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red fruit closeup photography",
+      "thumb": "https://images.unsplash.com/photo-1510922753221-64406e8d8e0c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1510922753221-64406e8d8e0c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-04-2160.jpg"
+    },
+    {
+      "id": "met:451825",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Folio from the De Materia Medica of Dioscorides, 13th century",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/451825",
+      "page": "https://www.metmuseum.org/art/collection/search/451825",
+      "alt": "Folio from the De Materia Medica of Dioscorides",
+      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/sf65-271-1v.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/is/original/sf65-271-1v.jpg",
+      "local": "media/2026-12-24/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:vjdu7KWzKM0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red round fruits on green leaves",
+      "credit": "Alistair MacRobert",
+      "creditUrl": "https://unsplash.com/@alistairmacrobert?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-vjdu7KWzKM0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red round fruits on green leaves",
+      "thumb": "https://images.unsplash.com/photo-1601827008690-4b4e716fd556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601827008690-4b4e716fd556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-06-2160.jpg"
+    },
+    {
+      "id": "met:423161",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Design for a Gilt Leather Panel, ca. 1660–70",
+      "credit": "Anonymous, Dutch, 17th century",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/423161",
+      "page": "https://www.metmuseum.org/art/collection/search/423161",
+      "alt": "Design for a Gilt Leather Panel",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP856894.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP856894.jpg",
+      "local": "media/2026-12-24/image-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:TINyccTiKh0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red round fruits on green leaves",
+      "credit": "Ashley Winkler",
+      "creditUrl": "https://unsplash.com/@firlefanzski?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-TINyccTiKh0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red round fruits on green leaves",
+      "thumb": "https://images.unsplash.com/photo-1612535904527-13800e68abf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1612535904527-13800e68abf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-08-2160.jpg"
+    },
+    {
+      "id": "met:822568",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880), originally published 1880",
+      "credit": "Thomas Nast",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/822568",
+      "page": "https://www.metmuseum.org/art/collection/search/822568",
+      "alt": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880)",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884633.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP884633.jpg",
+      "local": "media/2026-12-24/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:WtrhkOToffg",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red round fruits on green leaf",
+      "credit": "Morgane Le Breton",
+      "creditUrl": "https://unsplash.com/@morgane_lb?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaf-WtrhkOToffg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red round fruits on green leaf",
+      "thumb": "https://images.unsplash.com/photo-1612979683703-c182e79ab788?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1612979683703-c182e79ab788?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-24/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:FXfUYwQi9lc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fairy lights",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-24/design-11-2160.jpg"
+    },
+    {
+      "id": "unsplash:nk6vQ7Ma-Kw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "turned on string light",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-24/design-12-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODA4OTI0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODA4OTI0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:Qq0TR0D0OHE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green textile in close up photography",
+      "credit": "Ivette Peña",
+      "creditUrl": "https://unsplash.com/@hotkeystudio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-textile-in-close-up-photography-Qq0TR0D0OHE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green textile in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1624585131222-dd65366b41bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1624585131222-dd65366b41bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:K0wseIXrs3I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green textile in close up image",
+      "credit": "Kseniya Lapteva",
+      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-textile-in-close-up-image-K0wseIXrs3I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green textile in close up image",
+      "thumb": "https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:painted_plaster_wall",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Painted Plaster Wall",
+      "credit": "Amal Kumar",
+      "creditUrl": "https://polyhaven.com/a/painted_plaster_wall",
+      "page": "https://polyhaven.com/a/painted_plaster_wall",
+      "alt": "Painted Plaster Wall texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_plaster_wall.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+      "local": "media/2026-12-24/texture-04-2160.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "mistletoe sprig",
+      "material": "patinated bronze",
+      "image": "media/2026-12-24/object-1.png",
+      "thumb": "media/2026-12-24/object-1-thumb.png",
+      "model": {
+        "title": "3December2020 - 15 Plant",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-f88d00ad2e9140778c352ebd68da96e1",
+        "licence": "CC Attribution",
+        "creator": "P3TroV",
+        "creatorUrl": "https://sketchfab.com/P3TroV"
+      },
+      "texture": {
+        "title": "Rusty Metal 05",
+        "url": "https://polyhaven.com/a/rusty_metal_05"
+      }
+    },
+    {
+      "name": "DNA helix",
+      "material": "brushed steel",
+      "image": "media/2026-12-24/object-2.png",
+      "thumb": "media/2026-12-24/object-2-thumb.png",
+      "model": {
+        "title": "DNA",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-5420aa8096b24259be368438b7537925",
+        "licence": "CC Attribution",
+        "creator": "YMLF",
+        "creatorUrl": "https://sketchfab.com/ymlaudaf2802"
+      },
+      "texture": {
+        "title": "Corrugated Iron 03",
+        "url": "https://polyhaven.com/a/corrugated_iron_03"
+      }
+    },
+    {
+      "name": "book",
+      "material": "worn marble",
+      "image": "media/2026-12-24/object-3.png",
+      "thumb": "media/2026-12-24/object-3-thumb.png",
+      "model": {
+        "title": "Old Hardcover Book",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-2c80b3cb53684d9abc46d7ce5a3833c4",
+        "licence": "CC Attribution",
+        "creator": "Suricacto",
+        "creatorUrl": "https://sketchfab.com/suricacto"
+      },
+      "texture": {
+        "title": "Floor Tiles 02",
+        "url": "https://polyhaven.com/a/floor_tiles_02"
+      }
+    }
+  ]
+}

@@ -4,7 +4,10 @@
 // On those days the brief must be a Christmas story (from New Year's Day, New Year and winter festivities count too),
 // every day has its own red-and-green palette with tints and shades, the typefaces come from a small festive set, and
 // the brief carries photos of fairy lights for the light pattern every poster uses. No gold anywhere (STYLE.md).
-// The ordinary colour wheel keeps turning underneath (colour.name, profile pictures, issue numbers carry on).
+// The ordinary colour wheel keeps turning underneath (colour.name and issue numbers carry on).
+// Profile pictures follow the festive palettes instead (Ben, 24 Dec 2026): instagram/profile/dp-holly.png and so on,
+// one per palette below in its lead colour, matched to the day the posts go out (Holly on Christmas Day, Laurel on
+// 5 January), so festiveDay(yesterday's London date) picks the picture. The wheel pictures come back on 6 January.
 
 // Day 1 is the brief of 24 December (posted on Christmas Day); day 12 is the brief of 4 January (posted on 5 January).
 export function festiveDay(date) {

@@ -389,6 +389,11 @@
       "texture": {
         "title": "Blue Plaster Weathered",
         "url": "https://polyhaven.com/a/blue_plaster_weathered"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-25/object-1-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -407,6 +412,11 @@
       "texture": {
         "title": "Rusty Painted Metal",
         "url": "https://polyhaven.com/a/rusty_painted_metal"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-25/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -425,6 +435,11 @@
       "texture": {
         "title": "Rusty Painted Metal",
         "url": "https://polyhaven.com/a/rusty_painted_metal"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-25/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

@@ -1,0 +1,538 @@
+{
+ "c1": {
+  "a": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "gap": 16,
+   "rows": [
+    9.5,
+    15,
+    23
+   ],
+   "sides": [
+    "L",
+    18,
+    "R",
+    3,
+    "L"
+   ],
+   "crab": {
+    "w": 7,
+    "aspect": 1.449,
+    "col": 0,
+    "dy": -8
+   },
+   "furnRow": 0,
+   "subRow": 22.5,
+   "tapeCol": 24,
+   "handAt": {
+    "x": 16,
+    "row": 6.5,
+    "w": 440
+   },
+   "handAspect": 0.131,
+   "handCrop": [
+    0.33,
+    0.519,
+    0.43,
+    0.046
+   ],
+   "handThr": 0.3,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#F1F7F3",
+   "ink": "#4A0E17",
+   "hand": "#34070E",
+   "tape": "#CED7D2",
+   "card": "#1E9E5A",
+   "handRot": 0.035
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "gap": 16,
+   "rows": [
+    9.5,
+    15,
+    23
+   ],
+   "sides": [
+    "L",
+    18,
+    "R",
+    3,
+    "L"
+   ],
+   "crab": {
+    "w": 7,
+    "aspect": 1.449,
+    "col": 0,
+    "dy": -8
+   },
+   "furnRow": 0,
+   "subRow": 22.5,
+   "tapeCol": 24,
+   "handAt": {
+    "x": 16,
+    "row": 6.5,
+    "w": 440
+   },
+   "handAspect": 0.131,
+   "handCrop": [
+    0.33,
+    0.519,
+    0.43,
+    0.046
+   ],
+   "handThr": 0.3,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#DBD5D5",
+   "ink": "#137340",
+   "hand": "#34070E",
+   "tape": "#F1F7F3",
+   "handRot": 0.035
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "gap": 16,
+   "rows": [
+    9.5,
+    15,
+    23
+   ],
+   "sides": [
+    "L",
+    18,
+    "R",
+    3,
+    "L"
+   ],
+   "crab": {
+    "w": 7,
+    "aspect": 1.449,
+    "col": 0,
+    "dy": -8
+   },
+   "furnRow": 0,
+   "subRow": 22.5,
+   "tapeCol": 24,
+   "handAt": {
+    "x": 16,
+    "row": 6.5,
+    "w": 440
+   },
+   "handAspect": 0.131,
+   "handCrop": [
+    0.33,
+    0.519,
+    0.43,
+    0.046
+   ],
+   "handThr": 0.3,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#CCDFD1",
+   "ink": "#674F4F",
+   "hand": "#34070E",
+   "tape": "#F7FBF8",
+   "handRot": 0.035
+  },
+  "d": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "gap": 16,
+   "rows": [
+    9.5,
+    15,
+    23
+   ],
+   "sides": [
+    "L",
+    18,
+    "R",
+    3,
+    "L"
+   ],
+   "crab": {
+    "w": 7,
+    "aspect": 1.449,
+    "col": 0,
+    "dy": -8
+   },
+   "furnRow": 0,
+   "subRow": 22.5,
+   "tapeCol": 24,
+   "handAt": {
+    "x": 16,
+    "row": 6.5,
+    "w": 440
+   },
+   "handAspect": 0.131,
+   "handCrop": [
+    0.33,
+    0.519,
+    0.43,
+    0.046
+   ],
+   "handThr": 0.3,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#EEECE6",
+   "ink": "#292925",
+   "hand": "#21211D",
+   "tape": "#C8C8C4",
+   "card": "#7E7E7A",
+   "handRot": 0.035,
+   "mono": true
+  },
+  "e": {
+   "finish": "riso",
+   "stock": "board",
+   "gap": 16,
+   "rows": [
+    9.5,
+    15,
+    23
+   ],
+   "sides": [
+    "L",
+    18,
+    "R",
+    3,
+    "L"
+   ],
+   "crab": {
+    "w": 7,
+    "aspect": 1.449,
+    "col": 0,
+    "dy": -8
+   },
+   "furnRow": 0,
+   "subRow": 22.5,
+   "tapeCol": 24,
+   "handAt": {
+    "x": 16,
+    "row": 6.5,
+    "w": 440
+   },
+   "handAspect": 0.131,
+   "handCrop": [
+    0.33,
+    0.519,
+    0.43,
+    0.046
+   ],
+   "handThr": 0.3,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#1E9E5A",
+   "ink": "#000000",
+   "hand": "#000000",
+   "tape": "#C8C8C4",
+   "handRot": 0.035
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "rough",
+   "gap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "bg": "#1E9E5A",
+   "ink": "#4A0E17",
+   "type": "#EAF4EE",
+   "text": "#EAF4EE",
+   "hlAt": [
+    2,
+    7
+   ],
+   "rep": {
+    "w": 4.5,
+    "aspect": 1.449,
+    "dx": 6,
+    "dy": 3
+   }
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "rough",
+   "gap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "bg": "#4A0E17",
+   "ink": "#198B4E",
+   "type": "#EAF4EE",
+   "text": "#EAF4EE",
+   "hlAt": [
+    2,
+    7
+   ],
+   "rep": {
+    "w": 4.5,
+    "aspect": 1.449,
+    "dx": 6,
+    "dy": 3
+   }
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "rough",
+   "gap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "bg": "#EAF4EE",
+   "ink": "#4A0E17",
+   "type": "#137340",
+   "text": "#137340",
+   "hlAt": [
+    2,
+    7
+   ],
+   "rep": {
+    "w": 4.5,
+    "aspect": 1.449,
+    "dx": 6,
+    "dy": 3
+   }
+  },
+  "d": {
+   "finish": "letterpress",
+   "stock": "rough",
+   "gap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "bg": "#EEECE6",
+   "ink": "#A9A9A3",
+   "type": "#1C1C18",
+   "text": "#1C1C18",
+   "hlAt": [
+    2,
+    7
+   ],
+   "rep": {
+    "w": 4.5,
+    "aspect": 1.449,
+    "dx": 6,
+    "dy": 3
+   },
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "gap": 26,
+   "topRow": 11,
+   "ruleGap": 14,
+   "rule": 1.4,
+   "stamp": {
+    "col": 25,
+    "w": 7,
+    "h": 6,
+    "perf": 5,
+    "frame": 10,
+    "gap": 6,
+    "crop": [
+     0.266,
+     0.255,
+     0.5,
+     0.469
+    ],
+    "thr": 0.22,
+    "zoom": 1.45,
+    "cx": 0.5,
+    "cy": 0.52
+   },
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#F7FBF8",
+   "ink": "#137340"
+  },
+  "b": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "gap": 26,
+   "topRow": 11,
+   "ruleGap": 14,
+   "rule": 1.4,
+   "stamp": {
+    "col": 25,
+    "w": 7,
+    "h": 6,
+    "perf": 5,
+    "frame": 10,
+    "gap": 6,
+    "crop": [
+     0.266,
+     0.255,
+     0.5,
+     0.469
+    ],
+    "thr": 0.22,
+    "zoom": 1.45,
+    "cx": 0.5,
+    "cy": 0.52
+   },
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#F1F7F3",
+   "ink": "#4A0E17"
+  },
+  "c": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "gap": 26,
+   "topRow": 11,
+   "ruleGap": 14,
+   "rule": 1.4,
+   "stamp": {
+    "col": 25,
+    "w": 7,
+    "h": 6,
+    "perf": 5,
+    "frame": 10,
+    "gap": 6,
+    "crop": [
+     0.266,
+     0.255,
+     0.5,
+     0.469
+    ],
+    "thr": 0.22,
+    "zoom": 1.45,
+    "cx": 0.5,
+    "cy": 0.52
+   },
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#DBD5D5",
+   "ink": "#34070E"
+  },
+  "d": {
+   "finish": "inked-deboss",
+   "stock": "smooth",
+   "gap": 26,
+   "topRow": 11,
+   "ruleGap": 14,
+   "rule": 1.4,
+   "stamp": {
+    "col": 25,
+    "w": 7,
+    "h": 6,
+    "perf": 5,
+    "frame": 10,
+    "gap": 6,
+    "crop": [
+     0.266,
+     0.255,
+     0.5,
+     0.469
+    ],
+    "thr": 0.22,
+    "zoom": 1.45,
+    "cx": 0.5,
+    "cy": 0.52
+   },
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 084)",
+    "(Friday 25 December)",
+    "(BBC News)",
+    "(Day 2 of 12)"
+   ],
+   "subline": "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+   "hl": "#D45CFF",
+   "paper": "#EEECE6",
+   "ink": "#1C1C18",
+   "mono": true
+  }
+ }
+}

@@ -242,3 +242,28 @@ Teixinha, National Museum in Gdańsk, Gaspard Premier; the in-use pages not fetc
   small type.
 - Used 082 c2 (all three headlines, editorial): Writer Bold, sentence case, 112 px, the lines interlocked; small type
   Writer Regular Text at 16 px on tight strips.
+
+## Woodland (Pangram Pangram), 25 Dec 2026
+Page: https://pangrampangram.com/products/woodland (designer Mat Desjardins; fonts in use: Room Price Genie, Cuisine
+Poirier)
+- An "organic" serif in six weights, Ultralight to Heavy, no widths and no Text cut (library: Ultralight, Regular,
+  Bold, Heavy). The specimen panels mark Heavy, Ultralight, Bold and Regular.
+- Samples sentence case ("Designed with care. Built to charm."; "Elegant, expressive, and just a little bit wild.").
+- Pairs well with: Neue Montreal, Telegraf, Pangram Sans, Formula.
+- Used 084 c1 (When / the / crabs / come / marching): Heavy, sentence case, 216 px, five words scattered down the
+  sheet in a zigzag; its soft, slightly lumpy serifs and tall ascenders (taller than the caps: the h of When reaches
+  above the cap line) suit a comic march. Small type Neue Montreal Medium (from the pairing list).
+
+## Talisman (Pangram Pangram), 25 Dec 2026
+Page: https://pangrampangram.com/products/talisman (designer Valerio Monopoli; fonts in use: Festival d'ete de
+Quebec, Papi Ranch, Matchi, Foundre, no caff, GROTTO)
+- A variable humanist display sans in five widths (Compressed, Condensed, Narrow, Compact, Normal), 18 styles each.
+- Every width's sample is sentence case, so it is NOT a caps face despite the condensed widths.
+- Pairs well with: Editorial Old, Eiko, Fragment, Air.
+- Tried 084 c2 (Deck / the / island / in / red): too narrow even at Normal Bold to fit five stretched one-word lines
+  with the longest (island) edge to edge; the lines overlapped. Keep it for two- or three-line headlines.
+
+## Neue Corp, used 084 c2 (25 Dec 2026)
+- Wide Black, sentence case (the specimen's case), 264 px, Deck / the / island / in / red as the centred stretch: a
+  wide face lets five one-word lines fit the height with island edge to edge where Talisman could not. Normal Medium
+  for small type.

@@ -934,6 +934,23 @@
       "slot": "2026-12-25 08:00",
       "at": "2026-12-25T08:12:00.237Z",
       "id": "17923222239498853,18139349515664862,18125520454973259,18112113871983982,18119846690184789,18505760089111313,18080543378770826,18115915982576900,18170177713495694"
+    },
+    "poster:showcase/083-mistletoe-and-genome.jpg": {
+      "slot": "2026-12-25 10:30",
+      "at": "2026-12-25T11:12:08.203Z",
+      "id": "18103682663272412"
+    },
+    "poster:showcase/083-kiss-me-under-94-billion-letters.jpg": {
+      "slot": "2026-12-25 10:30",
+      "at": "2026-12-25T11:12:08.203Z",
+      "id": "18103682663272412",
+      "in": "poster:showcase/083-mistletoe-and-genome.jpg"
+    },
+    "poster:showcase/083-ninety-four-billion-letters-of-mistletoe.jpg": {
+      "slot": "2026-12-25 10:30",
+      "at": "2026-12-25T11:12:08.203Z",
+      "id": "18103682663272412",
+      "in": "poster:showcase/083-mistletoe-and-genome.jpg"
     }
   },
   "slots": {
@@ -964,7 +981,8 @@
     "2026-12-23 10:30": "poster:showcase/081-stones-that-remember-aristotle.jpg",
     "2026-12-24 08:00": "stories:2026-12-24",
     "2026-12-24 10:30": "poster:showcase/082-catch-a-falling-starship.jpg",
-    "2026-12-25 08:00": "stories:2026-12-25"
+    "2026-12-25 08:00": "stories:2026-12-25",
+    "2026-12-25 10:30": "poster:showcase/083-mistletoe-and-genome.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

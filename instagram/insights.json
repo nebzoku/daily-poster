@@ -3647,7 +3647,7 @@
       "trial": null
     }
   },
-  "updated": "2026-12-25T10:13:43.203Z",
+  "updated": "2026-12-25T11:14:15.768Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -11330,7 +11330,20 @@
           "comments": 0
         },
         "2026-12-25": {
-          "likes": 1,
+          "likes": 2,
+          "comments": 0
+        }
+      }
+    },
+    "18103682663272412": {
+      "id": "18103682663272412",
+      "permalink": "https://www.instagram.com/p/DhXpDoQDeQh/",
+      "posted": "2026-12-25T11:12:03+0000",
+      "title": "Mistletoe and Genome",
+      "issue": "083",
+      "history": {
+        "2026-12-25": {
+          "likes": 0,
           "comments": 0
         }
       }

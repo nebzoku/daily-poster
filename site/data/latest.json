@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-24",
-  "issue": 83,
-  "generatedAt": "2026-12-24T05:14:01.079Z",
+  "date": "2026-12-25",
+  "issue": 84,
+  "generatedAt": "2026-12-25T05:14:25.700Z",
   "colour": {
-    "name": "Violet",
-    "yesterday": "Magenta",
-    "tomorrow": "Indigo"
+    "name": "Indigo",
+    "yesterday": "Violet",
+    "tomorrow": "Blue"
   },
   "story": {
-    "title": "Mistletoe claims world record for largest genome ever assembled",
-    "summary": "Scientists have assembled the genome of European mistletoe, the parasitic Christmas plant, and found it holds about 94 billion DNA base pairs. That makes it the largest genome of any organism sequenced and put in order so far, roughly 30 times the size of the human genome.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
-    "published": "2026-12-23T13:20:10.000Z",
-    "theme": "mistletoe and plant genetics",
+    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+    "summary": "A Scotland-based scientist is spending Christmas Day working on Christmas Island, a remote Indian Ocean territory that is home to around 100 million crabs. The island's wildlife, famous for its crab population, makes for an unusual festive posting.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-24T22:02:12.000Z",
+    "theme": "island wildlife at Christmas",
     "mentions": []
   },
   "headlines": [
-    "Mistletoe and Genome",
-    "Ninety-Four Billion Letters of Mistletoe",
-    "Kiss Me Under 94 Billion Letters"
+    "When the Crabs Come Marching",
+    "Island of a Hundred Million Crabs",
+    "Deck the Island in Red"
   ],
   "sublines": [
-    "European mistletoe now holds the record for the largest genome of any organism sequenced and assembled.",
-    "Its 94 billion DNA base pairs are about thirty times the length of the human genome.",
-    "The semi-parasitic shrub of Christmas doorways has hidden a vast, tangled code inside its pale berries."
+    "A Scots-based scientist is spending Christmas Day on Christmas Island, surrounded by an estimated 100 million crabs.",
+    "The remote Indian Ocean island takes its name from the day it was first sighted, in 1643.",
+    "Its forest floor is alive with crabs, and the island's wildlife is studied year-round by researchers."
   ],
   "palette": {
-    "name": "Christmas · Holly",
+    "name": "Christmas · Spruce",
     "colours": [
-      "#D7263D",
-      "#F4EFE6",
-      "#7A8C7E",
-      "#0F3B2C"
+      "#1E9E5A",
+      "#EAF4EE",
+      "#8E6E6E",
+      "#4A0E17"
     ]
   },
   "always": [
@@ -40,53 +40,53 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Frost",
-    "hex": "#5FD0FF",
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#D7263D",
+      "colour": "#1E9E5A",
       "steps": [
-        "#9E192A",
-        "#BD2035",
-        "#E4989C",
-        "#F0CDCE"
+        "#137340",
+        "#198B4E",
+        "#97C2A4",
+        "#CCDFD1"
       ]
     },
     {
-      "colour": "#F4EFE6",
+      "colour": "#EAF4EE",
       "steps": [
-        "#B3B0A9",
-        "#D7D2CA",
-        "#F7F4EE",
-        "#FBF9F5"
+        "#ACB3AF",
+        "#CED7D2",
+        "#F1F7F3",
+        "#F7FBF8"
       ]
     },
     {
-      "colour": "#7A8C7E",
+      "colour": "#8E6E6E",
       "steps": [
-        "#58655B",
-        "#6B7B6E",
-        "#B0B9B2",
-        "#D7DBD8"
+        "#674F4F",
+        "#7C6060",
+        "#BAABAB",
+        "#DBD5D5"
       ]
     },
     {
-      "colour": "#0F3B2C",
+      "colour": "#4A0E17",
       "steps": [
-        "#08291D",
-        "#0C3325",
-        "#969C99",
-        "#CCCECD"
+        "#34070E",
+        "#400B13",
+        "#9F9696",
+        "#D0CCCC"
       ]
     }
   ],
   "festive": {
-    "day": 1,
+    "day": 2,
     "of": 12,
     "title": "The Twelve Posters of Christmas",
-    "name": "Holly",
+    "name": "Spruce",
     "wheel": [
       [
         "Holly",
@@ -139,13 +139,13 @@
     ]
   },
   "type": {
-    "id": "unifraktur",
-    "display": "UnifrakturMaguntia",
-    "text": "IM Fell English",
-    "reason": "Blackletter and the old-book feel of IM Fell echo ancient herbals and winter folklore, a fitting frame for a plant of Christmas legend now read letter by letter.",
-    "css": "https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/UnifrakturMaguntia",
-    "textUrl": "https://fonts.google.com/specimen/IM+Fell+English"
+    "id": "bodoni-moda",
+    "display": "Bodoni Moda",
+    "text": "Jost",
+    "reason": "Bodoni's high-contrast elegance gives the festive red-and-green crab story a graceful, slightly theatrical poster voice, with Jost keeping the facts clean.",
+    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Bodoni+Moda",
+    "textUrl": "https://fonts.google.com/specimen/Jost"
   },
   "grid": {
     "format": "A-size",
@@ -163,134 +163,134 @@
   },
   "images": [
     {
-      "id": "unsplash:CFl_z1nU5uE",
+      "id": "unsplash:gm5iCSYrLpQ",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Mistletoe growing on a bare tree branches",
-      "credit": "James Wainscoat",
-      "creditUrl": "https://unsplash.com/@tumbao1949?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/mistletoe-growing-on-a-bare-tree-branches-CFl_z1nU5uE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Mistletoe growing on a bare tree branches",
-      "thumb": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1772290504994-bc3e49c4ed2f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-24/design-01-2160.jpg"
+      "title": "crabs near seashore",
+      "credit": "Raphael Bick",
+      "creditUrl": "https://unsplash.com/@picturejourneys?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/crabs-near-seashore-gm5iCSYrLpQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "crabs near seashore",
+      "thumb": "https://images.unsplash.com/photo-1516420114325-97684b59e4da?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1516420114325-97684b59e4da?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-01-2160.jpg"
     },
     {
-      "id": "unsplash:tKjAPP-vi5I",
+      "id": "unsplash:9G1kXjqOq4U",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a holly branch with red berries and green leaves",
-      "credit": "Anne Drotleff",
-      "creditUrl": "https://unsplash.com/@annedrotleff?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-holly-branch-with-red-berries-and-green-leaves-tKjAPP-vi5I?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a holly branch with red berries and green leaves",
-      "thumb": "https://images.unsplash.com/photo-1638958293669-6e3702329520?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1638958293669-6e3702329520?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-24/design-02-2160.jpg"
+      "title": "Dense green palm fronds with orange stems in a tropical rainforest",
+      "credit": "CHUTTERSNAP",
+      "creditUrl": "https://unsplash.com/@chuttersnap?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/palm-fronds-in-tropical-rainforest-9G1kXjqOq4U?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Dense green palm fronds with orange stems in a tropical rainforest",
+      "thumb": "https://images.unsplash.com/photo-1521706862577-47b053587f91?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dHJvcGljYWwlMjByYWluZm9yZXN0fGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1521706862577-47b053587f91?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8dHJvcGljYWwlMjByYWluZm9yZXN0fGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-02-2160.jpg"
     },
     {
-      "id": "met:726843",
+      "id": "met:314483",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros., 1889–90",
-      "credit": "Kinney Brothers Tobacco Company",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/726843",
-      "page": "https://www.metmuseum.org/art/collection/search/726843",
-      "alt": "Happy New Year, Mr. Holly and Miss Mistletoe, from the New Years 1890 series (N227) issued by Kinney Bros.",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DPB874619.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DPB874619.jpg",
-      "local": "media/2026-12-24/image-03-2160.jpg"
+      "title": "Crab, 6th–7th century",
+      "credit": "Moche",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/314483",
+      "page": "https://www.metmuseum.org/art/collection/search/314483",
+      "alt": "Crab",
+      "thumb": "https://images.metmuseum.org/CRDImages/ao/web-large/1981.459.22.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ao/original/1981.459.22.jpg",
+      "local": "media/2026-12-25/image-03-2160.jpg"
     },
     {
-      "id": "unsplash:_OI3aPBGfQU",
+      "id": "unsplash:i5fwOk8mLSc",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "red fruit closeup photography",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-fruit-closeup-photography-_OI3aPBGfQU?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red fruit closeup photography",
-      "thumb": "https://images.unsplash.com/photo-1510922753221-64406e8d8e0c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1510922753221-64406e8d8e0c?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-24/design-04-2160.jpg"
+      "title": "red and brown crab on black rock",
+      "credit": "Pauline",
+      "creditUrl": "https://unsplash.com/@pauline10?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-and-brown-crab-on-black-rock-i5fwOk8mLSc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red and brown crab on black rock",
+      "thumb": "https://images.unsplash.com/photo-1599132093118-552acdd4ff0a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1599132093118-552acdd4ff0a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-04-2160.jpg"
     },
     {
-      "id": "met:451825",
+      "id": "unsplash:_qZ0us4az20",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A small waterfall cascading over mossy rocks into a pool in a lush garden",
+      "credit": "Mandy Choi",
+      "creditUrl": "https://unsplash.com/@mandddysweettt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/waterfall-in-lush-mossy-garden-_qZ0us4az20?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A small waterfall cascading over mossy rocks into a pool in a lush garden",
+      "thumb": "https://images.unsplash.com/photo-1560851691-ebb64b584d3d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dHJvcGljYWwlMjByYWluZm9yZXN0fGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1560851691-ebb64b584d3d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dHJvcGljYWwlMjByYWluZm9yZXN0fGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-05-2160.jpg"
+    },
+    {
+      "id": "met:256125",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Folio from the De Materia Medica of Dioscorides, 13th century",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/451825",
-      "page": "https://www.metmuseum.org/art/collection/search/451825",
-      "alt": "Folio from the De Materia Medica of Dioscorides",
-      "thumb": "https://images.metmuseum.org/CRDImages/is/web-large/sf65-271-1v.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/is/original/sf65-271-1v.jpg",
-      "local": "media/2026-12-24/image-05-2160.jpg"
+      "title": "Bronze crab, 3rd–1st century BCE",
+      "credit": "Greek",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/256125",
+      "page": "https://www.metmuseum.org/art/collection/search/256125",
+      "alt": "Bronze crab",
+      "thumb": "https://images.metmuseum.org/CRDImages/gr/web-large/DP20970.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/gr/original/DP20970.jpg",
+      "local": "media/2026-12-25/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:vjdu7KWzKM0",
+      "id": "unsplash:59HeBUNdIAE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "red round fruits on green leaves",
-      "credit": "Alistair MacRobert",
-      "creditUrl": "https://unsplash.com/@alistairmacrobert?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-vjdu7KWzKM0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red round fruits on green leaves",
-      "thumb": "https://images.unsplash.com/photo-1601827008690-4b4e716fd556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601827008690-4b4e716fd556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-24/design-06-2160.jpg"
+      "title": "a small red crab sitting on a rock",
+      "credit": "Bjarn Bronsveld",
+      "creditUrl": "https://unsplash.com/@bjarn?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-small-red-crab-sitting-on-a-rock-59HeBUNdIAE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a small red crab sitting on a rock",
+      "thumb": "https://images.unsplash.com/photo-1676910914217-5921ead9a392?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1676910914217-5921ead9a392?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-07-2160.jpg"
     },
     {
-      "id": "met:423161",
+      "id": "unsplash:jRp60R7ogNQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green palm tree during daytime",
+      "credit": "Krystal Ng",
+      "creditUrl": "https://unsplash.com/@bykrystal?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-palm-tree-during-daytime-jRp60R7ogNQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green palm tree during daytime",
+      "thumb": "https://images.unsplash.com/photo-1621849400072-f554417f7051?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8dHJvcGljYWwlMjByYWluZm9yZXN0fGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1621849400072-f554417f7051?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8dHJvcGljYWwlMjByYWluZm9yZXN0fGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-08-2160.jpg"
+    },
+    {
+      "id": "met:314482",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Design for a Gilt Leather Panel, ca. 1660–70",
-      "credit": "Anonymous, Dutch, 17th century",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/423161",
-      "page": "https://www.metmuseum.org/art/collection/search/423161",
-      "alt": "Design for a Gilt Leather Panel",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP856894.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP856894.jpg",
-      "local": "media/2026-12-24/image-07-2160.jpg"
+      "title": "Crab, 6th–7th century",
+      "credit": "Moche",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/314482",
+      "page": "https://www.metmuseum.org/art/collection/search/314482",
+      "alt": "Crab",
+      "thumb": "https://images.metmuseum.org/CRDImages/ao/web-large/1981.459.21.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ao/original/1981.459.21.jpg",
+      "local": "media/2026-12-25/image-09-2160.jpg"
     },
     {
-      "id": "unsplash:TINyccTiKh0",
+      "id": "unsplash:7IyRFcMHtlc",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "red round fruits on green leaves",
-      "credit": "Ashley Winkler",
-      "creditUrl": "https://unsplash.com/@firlefanzski?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaves-TINyccTiKh0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red round fruits on green leaves",
-      "thumb": "https://images.unsplash.com/photo-1612535904527-13800e68abf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1612535904527-13800e68abf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bWlzdGxldG9lJTIwYmVycmllc3xlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-24/design-08-2160.jpg"
-    },
-    {
-      "id": "met:822568",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880), originally published 1880",
-      "credit": "Thomas Nast",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/822568",
-      "page": "https://www.metmuseum.org/art/collection/search/822568",
-      "alt": "A Merry Christmas (published in \"Harper's Weekly,\" January 3, 1880)",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP884633.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP884633.jpg",
-      "local": "media/2026-12-24/image-09-2160.jpg"
-    },
-    {
-      "id": "unsplash:WtrhkOToffg",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "red round fruits on green leaf",
-      "credit": "Morgane Le Breton",
-      "creditUrl": "https://unsplash.com/@morgane_lb?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-round-fruits-on-green-leaf-WtrhkOToffg?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red round fruits on green leaf",
-      "thumb": "https://images.unsplash.com/photo-1612979683703-c182e79ab788?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1612979683703-c182e79ab788?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8aG9sbHklMjBsZWF2ZXMlMjByZWR8ZW58MXx8fHwxNzk4MDg5MjQxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-24/design-10-2160.jpg"
+      "title": "a crab sitting on a rock near the ocean",
+      "credit": "Bjarn Bronsveld",
+      "creditUrl": "https://unsplash.com/@bjarn?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-crab-sitting-on-a-rock-near-the-ocean-7IyRFcMHtlc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a crab sitting on a rock near the ocean",
+      "thumb": "https://images.unsplash.com/photo-1676910914101-d21c9673efc4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1676910914101-d21c9673efc4?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cmVkJTIwY3JhYnxlbnwxfHx8fDE3OTgxNzU2NjZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-25/design-10-2160.jpg"
     },
     {
       "id": "unsplash:FXfUYwQi9lc",
@@ -301,10 +301,10 @@
       "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
       "alt": "fairy lights",
-      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgxNzU2NzF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgxNzU2NzF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2026-12-24/design-11-2160.jpg"
+      "design": "media/2026-12-25/design-11-2160.jpg"
     },
     {
       "id": "unsplash:nk6vQ7Ma-Kw",
@@ -315,13 +315,25 @@
       "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
       "alt": "turned on string light",
-      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgwODkyNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgxNzU2NzF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgxNzU2NzF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2026-12-24/design-12-2160.jpg"
+      "design": "media/2026-12-25/design-12-2160.jpg"
     }
   ],
   "textures": [
+    {
+      "id": "unsplash:yiewnrfOg_A",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "brown sand with green grass",
+      "credit": "Kit Ishimatsu",
+      "creditUrl": "https://unsplash.com/@papaishi2?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/brown-sand-with-green-grass-yiewnrfOg_A?utm_source=daily_poster&utm_medium=referral",
+      "alt": "brown sand with green grass",
+      "thumb": "https://images.unsplash.com/photo-1621047294283-4550161f17d5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwc2FuZCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MTc1NjY2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1621047294283-4550161f17d5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwc2FuZCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MTc1NjY2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
     {
       "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
@@ -331,115 +343,88 @@
       "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODA4OTI0MXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8b2xkJTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODA4OTI0MXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODE3NTY2Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:Qq0TR0D0OHE",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "green textile in close up photography",
-      "credit": "Ivette Peña",
-      "creditUrl": "https://unsplash.com/@hotkeystudio?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-textile-in-close-up-photography-Qq0TR0D0OHE?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green textile in close up photography",
-      "thumb": "https://images.unsplash.com/photo-1624585131222-dd65366b41bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1624585131222-dd65366b41bd?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "unsplash:K0wseIXrs3I",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "green textile in close up image",
-      "credit": "Kseniya Lapteva",
-      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-textile-in-close-up-image-K0wseIXrs3I?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green textile in close up image",
-      "thumb": "https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1629197520635-16570fbd0bb3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZGFyayUyMGdyZWVuJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgwODkyNDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "polyhaven:painted_plaster_wall",
+      "id": "polyhaven:coral_fort_wall_01",
       "source": "Poly Haven",
       "licence": "CC0",
-      "title": "Painted Plaster Wall",
-      "credit": "Amal Kumar",
-      "creditUrl": "https://polyhaven.com/a/painted_plaster_wall",
-      "page": "https://polyhaven.com/a/painted_plaster_wall",
-      "alt": "Painted Plaster Wall texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_plaster_wall.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
-      "local": "media/2026-12-24/texture-04-2160.jpg"
+      "title": "Coral Fort Wall 01",
+      "credit": "Dimitrios Savva, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/coral_fort_wall_01",
+      "page": "https://polyhaven.com/a/coral_fort_wall_01",
+      "alt": "Coral Fort Wall 01 texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/coral_fort_wall_01.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_fort_wall_01/coral_fort_wall_01_diff_2k.jpg",
+      "local": "media/2026-12-25/texture-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:NhIEeoj_h-Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "an aerial view of a red and white substance",
+      "credit": "Olivier Mesnage",
+      "creditUrl": "https://unsplash.com/@omesnage?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/an-aerial-view-of-a-red-and-white-substance-NhIEeoj_h-Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "an aerial view of a red and white substance",
+      "thumb": "https://images.unsplash.com/photo-1542737275-3b30c2f64877?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwc2FuZCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MTc1NjY2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1542737275-3b30c2f64877?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwc2FuZCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MTc1NjY2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "mistletoe sprig",
-      "material": "patinated bronze",
-      "image": "media/2026-12-24/object-1.png",
-      "thumb": "media/2026-12-24/object-1-thumb.png",
+      "name": "coconut palm",
+      "material": "weathered bronze",
+      "image": "media/2026-12-25/object-1.png",
+      "thumb": "media/2026-12-25/object-1-thumb.png",
       "model": {
-        "title": "3December2020 - 15 Plant",
+        "title": "Stylized Palm Tree",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-f88d00ad2e9140778c352ebd68da96e1",
+        "url": "https://sketchfab.com/3d-models/none-22c3a3d3fb7146cfa22850fa31390e5d",
         "licence": "CC Attribution",
-        "creator": "P3TroV",
-        "creatorUrl": "https://sketchfab.com/P3TroV"
+        "creator": "KrazzyElf",
+        "creatorUrl": "https://sketchfab.com/KrazzyElf"
       },
       "texture": {
-        "title": "Rusty Metal 05",
-        "url": "https://polyhaven.com/a/rusty_metal_05"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-24/object-1-spin/",
-        "ext": "webp"
+        "title": "Blue Plaster Weathered",
+        "url": "https://polyhaven.com/a/blue_plaster_weathered"
       }
     },
     {
-      "name": "DNA helix",
-      "material": "brushed steel",
-      "image": "media/2026-12-24/object-2.png",
-      "thumb": "media/2026-12-24/object-2-thumb.png",
+      "name": "lighthouse",
+      "material": "red painted steel",
+      "image": "media/2026-12-25/object-2.png",
+      "thumb": "media/2026-12-25/object-2-thumb.png",
       "model": {
-        "title": "DNA",
+        "title": "Lighthouse",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-5420aa8096b24259be368438b7537925",
+        "url": "https://sketchfab.com/3d-models/none-017e775cb72349b99e08cfe93ae7ad29",
         "licence": "CC Attribution",
-        "creator": "YMLF",
-        "creatorUrl": "https://sketchfab.com/ymlaudaf2802"
+        "creator": "dylanheyes",
+        "creatorUrl": "https://sketchfab.com/dylanheyes"
       },
       "texture": {
-        "title": "Corrugated Iron 03",
-        "url": "https://polyhaven.com/a/corrugated_iron_03"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-24/object-2-spin/",
-        "ext": "webp"
+        "title": "Rusty Painted Metal",
+        "url": "https://polyhaven.com/a/rusty_painted_metal"
       }
     },
     {
-      "name": "book",
-      "material": "worn marble",
-      "image": "media/2026-12-24/object-3.png",
-      "thumb": "media/2026-12-24/object-3-thumb.png",
+      "name": "shipping buoy",
+      "material": "rusted red iron",
+      "image": "media/2026-12-25/object-3.png",
+      "thumb": "media/2026-12-25/object-3-thumb.png",
       "model": {
-        "title": "Old Hardcover Book",
+        "title": "Red Marine Navigation Buoy (Game Ready)",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-2c80b3cb53684d9abc46d7ce5a3833c4",
+        "url": "https://sketchfab.com/3d-models/none-519c88ea6d464e29988515af989a96e6",
         "licence": "CC Attribution",
-        "creator": "Suricacto",
-        "creatorUrl": "https://sketchfab.com/suricacto"
+        "creator": "Muyaya Concept",
+        "creatorUrl": "https://sketchfab.com/muyayaconcept"
       },
       "texture": {
-        "title": "Floor Tiles 02",
-        "url": "https://polyhaven.com/a/floor_tiles_02"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-24/object-3-spin/",
-        "ext": "webp"
+        "title": "Rusty Painted Metal",
+        "url": "https://polyhaven.com/a/rusty_painted_metal"
       }
     }
   ]

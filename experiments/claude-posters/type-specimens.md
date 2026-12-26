@@ -267,3 +267,18 @@ Quebec, Papi Ranch, Matchi, Foundre, no caff, GROTTO)
 - Wide Black, sentence case (the specimen's case), 264 px, Deck / the / island / in / red as the centred stretch: a
   wide face lets five one-word lines fit the height with island edge to edge where Talisman could not. Normal Medium
   for small type.
+
+## Kyoto (Pangram Pangram), 26 Dec 2026
+Page: https://pangrampangram.com/products/kyoto (fonts in use: Matchi, Innovation Endeavours, ARKETYPE)
+- A slab serif "shaped by language, legacy, and time" (Caio Kondo, Mat Desjardins, Francesca Bolognini): Thin to Heavy
+  with italics (18 styles, variable); the library has Thin, Light, Regular, Medium, Extrabold, Heavy and italics.
+- Specimen marks Regular, Semibold, Extralight Italic and Extrabold; samples in sentence case ("Tradition meets
+  precision."). No separate Text cut; marketed for headlines, branding and editorial.
+- Pairs well with: Nikkei, Museum, Neue Corp, Editorial Sans. ARKETYPE uses it as the warm, editorial counterpoint to a
+  bold grotesk.
+- Used 085 c3 (Dreaming of a / white summer): Extrabold, sentence case, 160 px, two interlocked lines on the top margin
+  in the paper colour over a dark sky; Kyoto Regular at 16 px for the small type on board.
+
+## Neue Machina, used 085 c1 (26 Dec 2026)
+- Plain Ultrabold (the heaviest cut in the library), sentence case as the specimens set it, 232 px, one word per line
+  stretched alternating L/R; the flat engineered tops take the snow cells well. Plain Regular at 16 px for small type.

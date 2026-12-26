@@ -1,0 +1,1100 @@
+{
+ "c1": {
+  "a": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 14,
+   "maxDepth": 3,
+   "mound": 3,
+   "flakes": 0.03,
+   "hlAt": [
+    44,
+    12
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "bg": "#12352A",
+   "type": "#B3123E",
+   "snow": "#FFFFFF",
+   "text": "#F6E9EC",
+   "hl": "#5FD0FF"
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 14,
+   "maxDepth": 3,
+   "mound": 3,
+   "flakes": 0.03,
+   "hlAt": [
+    44,
+    12
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "bg": "#B3123E",
+   "type": "#12352A",
+   "snow": "#FFFFFF",
+   "text": "#F6E9EC",
+   "hl": "#5FD0FF"
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 14,
+   "maxDepth": 3,
+   "mound": 3,
+   "flakes": 0.03,
+   "hlAt": [
+    44,
+    12
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "bg": "#0A241C",
+   "type": "#6F8F7B",
+   "snow": "#F6E9EC",
+   "text": "#F6E9EC",
+   "hl": "#5FD0FF"
+  },
+  "d": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 14,
+   "maxDepth": 3,
+   "mound": 3,
+   "flakes": 0.03,
+   "hlAt": [
+    44,
+    12
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "bg": "#1C1C18",
+   "type": "#959591",
+   "snow": "#FFFFFF",
+   "text": "#EEECE6",
+   "hl": "#5FD0FF",
+   "mono": true
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "machine-riso",
+   "stock": "photocopy",
+   "gap": 10,
+   "crop": [
+    0.22,
+    0,
+    0.78,
+    1
+   ],
+   "sheetRows": 23,
+   "cells": [
+    [
+     0,
+     0,
+     8,
+     7
+    ],
+    [
+     9,
+     0,
+     11,
+     7
+    ],
+    [
+     21,
+     0,
+     11,
+     7
+    ],
+    [
+     0,
+     8,
+     14,
+     8
+    ],
+    [
+     15,
+     8,
+     6,
+     8
+    ],
+    [
+     22,
+     8,
+     10,
+     8
+    ],
+    [
+     0,
+     17,
+     5,
+     6
+    ],
+    [
+     6,
+     17,
+     9,
+     6
+    ],
+    [
+     16,
+     17,
+     8,
+     6
+    ]
+   ],
+   "hlCell": 3,
+   "t1": 0.32,
+   "t2": 0.62,
+   "foldT": 0.62,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#FFFFFF",
+   "g1": "#CCCECD",
+   "g2": "#969A98",
+   "g3": "#0E2D24",
+   "scarf": "#B3123E",
+   "fold": "#830A2B",
+   "type": "#12352A",
+   "text": "#12352A",
+   "furnAt": [
+    25,
+    17
+   ]
+  },
+  "b": {
+   "finish": "machine-riso",
+   "stock": "photocopy",
+   "gap": 10,
+   "crop": [
+    0.22,
+    0,
+    0.78,
+    1
+   ],
+   "sheetRows": 23,
+   "cells": [
+    [
+     0,
+     0,
+     8,
+     7
+    ],
+    [
+     9,
+     0,
+     11,
+     7
+    ],
+    [
+     21,
+     0,
+     11,
+     7
+    ],
+    [
+     0,
+     8,
+     14,
+     8
+    ],
+    [
+     15,
+     8,
+     6,
+     8
+    ],
+    [
+     22,
+     8,
+     10,
+     8
+    ],
+    [
+     0,
+     17,
+     5,
+     6
+    ],
+    [
+     6,
+     17,
+     9,
+     6
+    ],
+    [
+     16,
+     17,
+     8,
+     6
+    ]
+   ],
+   "hlCell": 3,
+   "t1": 0.32,
+   "t2": 0.62,
+   "foldT": 0.62,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#F6E9EC",
+   "g1": "#D5DBD7",
+   "g2": "#ACBAB1",
+   "g3": "#506859",
+   "scarf": "#B3123E",
+   "fold": "#830A2B",
+   "type": "#12352A",
+   "text": "#12352A",
+   "furnAt": [
+    25,
+    17
+   ]
+  },
+  "c": {
+   "finish": "machine-riso",
+   "stock": "photocopy",
+   "gap": 10,
+   "crop": [
+    0.22,
+    0,
+    0.78,
+    1
+   ],
+   "sheetRows": 23,
+   "cells": [
+    [
+     0,
+     0,
+     8,
+     7
+    ],
+    [
+     9,
+     0,
+     11,
+     7
+    ],
+    [
+     21,
+     0,
+     11,
+     7
+    ],
+    [
+     0,
+     8,
+     14,
+     8
+    ],
+    [
+     15,
+     8,
+     6,
+     8
+    ],
+    [
+     22,
+     8,
+     10,
+     8
+    ],
+    [
+     0,
+     17,
+     5,
+     6
+    ],
+    [
+     6,
+     17,
+     9,
+     6
+    ],
+    [
+     16,
+     17,
+     8,
+     6
+    ]
+   ],
+   "hlCell": 3,
+   "t1": 0.32,
+   "t2": 0.62,
+   "foldT": 0.62,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#FFFFFF",
+   "g1": "#D9CDD0",
+   "g2": "#B5ABAD",
+   "g3": "#12352A",
+   "scarf": "#B3123E",
+   "fold": "#830A2B",
+   "type": "#B3123E",
+   "text": "#12352A",
+   "furnAt": [
+    25,
+    17
+   ]
+  },
+  "d": {
+   "finish": "machine-riso",
+   "stock": "photocopy",
+   "gap": 10,
+   "crop": [
+    0.22,
+    0,
+    0.78,
+    1
+   ],
+   "sheetRows": 23,
+   "cells": [
+    [
+     0,
+     0,
+     8,
+     7
+    ],
+    [
+     9,
+     0,
+     11,
+     7
+    ],
+    [
+     21,
+     0,
+     11,
+     7
+    ],
+    [
+     0,
+     8,
+     14,
+     8
+    ],
+    [
+     15,
+     8,
+     6,
+     8
+    ],
+    [
+     22,
+     8,
+     10,
+     8
+    ],
+    [
+     0,
+     17,
+     5,
+     6
+    ],
+    [
+     6,
+     17,
+     9,
+     6
+    ],
+    [
+     16,
+     17,
+     8,
+     6
+    ]
+   ],
+   "hlCell": 3,
+   "t1": 0.32,
+   "t2": 0.62,
+   "foldT": 0.62,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#EEECE6",
+   "g1": "#C2C2BE",
+   "g2": "#959591",
+   "g3": "#32322E",
+   "scarf": "#5FD0FF",
+   "fold": "#5FD0FF",
+   "type": "#1C1C18",
+   "text": "#1C1C18",
+   "furnAt": [
+    25,
+    17
+   ],
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "stamp",
+   "stock": "board",
+   "gap": 12,
+   "crop": [
+    0.04,
+    0,
+    0.38,
+    0.8
+   ],
+   "t": 0.56,
+   "lines": [
+    "Dreaming of a",
+    "white summer"
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      6,
+      2
+     ],
+     [
+      4,
+      12,
+      2
+     ]
+    ]
+   ],
+   "ops": [
+    [
+     1,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     4,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     6,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     12,
+     4,
+     2,
+     "rot180"
+    ],
+    [
+     2,
+     8,
+     2,
+     "rot180"
+    ]
+   ],
+   "gapTile": [
+    14,
+    10,
+    2
+   ],
+   "blank": [
+    [
+     0,
+     14,
+     2
+    ],
+    [
+     2,
+     14,
+     2
+    ],
+    [
+     4,
+     14,
+     2
+    ],
+    [
+     6,
+     14,
+     2
+    ]
+   ],
+   "inset": 0,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#FBF7F8",
+   "ink": "#12352A",
+   "type": "#B3123E",
+   "edgeOnInk": "#6F8F7B",
+   "edgeOnPaper": "#ACBAB1",
+   "text": "#12352A",
+   "card": "#6F8F7B",
+   "split": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "b": {
+   "finish": "stamp",
+   "stock": "board",
+   "gap": 12,
+   "crop": [
+    0.04,
+    0,
+    0.38,
+    0.8
+   ],
+   "t": 0.56,
+   "lines": [
+    "Dreaming of a",
+    "white summer"
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      6,
+      2
+     ],
+     [
+      4,
+      12,
+      2
+     ]
+    ]
+   ],
+   "ops": [
+    [
+     1,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     4,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     6,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     12,
+     4,
+     2,
+     "rot180"
+    ],
+    [
+     2,
+     8,
+     2,
+     "rot180"
+    ]
+   ],
+   "gapTile": [
+    14,
+    10,
+    2
+   ],
+   "blank": [
+    [
+     0,
+     14,
+     2
+    ],
+    [
+     2,
+     14,
+     2
+    ],
+    [
+     4,
+     14,
+     2
+    ],
+    [
+     6,
+     14,
+     2
+    ]
+   ],
+   "inset": 0,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#F6E9EC",
+   "ink": "#830A2B",
+   "type": "#B3123E",
+   "edgeOnInk": "#CE969C",
+   "edgeOnPaper": "#CE969C",
+   "text": "#830A2B",
+   "split": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "c": {
+   "finish": "stamp",
+   "stock": "board",
+   "gap": 12,
+   "crop": [
+    0.04,
+    0,
+    0.38,
+    0.8
+   ],
+   "t": 0.56,
+   "lines": [
+    "Dreaming of a",
+    "white summer"
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      6,
+      2
+     ],
+     [
+      4,
+      12,
+      2
+     ]
+    ]
+   ],
+   "ops": [
+    [
+     1,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     4,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     6,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     12,
+     4,
+     2,
+     "rot180"
+    ],
+    [
+     2,
+     8,
+     2,
+     "rot180"
+    ]
+   ],
+   "gapTile": [
+    14,
+    10,
+    2
+   ],
+   "blank": [
+    [
+     0,
+     14,
+     2
+    ],
+    [
+     2,
+     14,
+     2
+    ],
+    [
+     4,
+     14,
+     2
+    ],
+    [
+     6,
+     14,
+     2
+    ]
+   ],
+   "inset": 0,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#FFFFFF",
+   "ink": "#B3123E",
+   "type": "#12352A",
+   "edgeOnInk": "#E5CCCE",
+   "edgeOnPaper": "#CE969C",
+   "text": "#12352A",
+   "split": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "d": {
+   "finish": "stamp",
+   "stock": "uncoated",
+   "gap": 12,
+   "crop": [
+    0.04,
+    0,
+    0.38,
+    0.8
+   ],
+   "t": 0.56,
+   "lines": [
+    "Dreaming of a",
+    "white summer"
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      6,
+      2
+     ],
+     [
+      4,
+      12,
+      2
+     ]
+    ]
+   ],
+   "ops": [
+    [
+     1,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     4,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     6,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     12,
+     4,
+     2,
+     "rot180"
+    ],
+    [
+     2,
+     8,
+     2,
+     "rot180"
+    ]
+   ],
+   "gapTile": [
+    14,
+    10,
+    2
+   ],
+   "blank": [
+    [
+     0,
+     14,
+     2
+    ],
+    [
+     2,
+     14,
+     2
+    ],
+    [
+     4,
+     14,
+     2
+    ],
+    [
+     6,
+     14,
+     2
+    ]
+   ],
+   "inset": 0,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#EEECE6",
+   "ink": "#383834",
+   "type": "#41413D",
+   "edgeOnInk": "#858581",
+   "edgeOnPaper": "#AEAEAA",
+   "text": "#383834",
+   "card": "#858581",
+   "split": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "mono": true
+  },
+  "e": {
+   "finish": "stamp",
+   "stock": "board",
+   "gap": 12,
+   "crop": [
+    0.04,
+    0,
+    0.38,
+    0.8
+   ],
+   "t": 0.56,
+   "lines": [
+    "Dreaming of a",
+    "white summer"
+   ],
+   "swaps": [
+    [
+     [
+      8,
+      6,
+      2
+     ],
+     [
+      4,
+      12,
+      2
+     ]
+    ]
+   ],
+   "ops": [
+    [
+     1,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     4,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     6,
+     3,
+     1,
+     "rot180"
+    ],
+    [
+     12,
+     4,
+     2,
+     "rot180"
+    ],
+    [
+     2,
+     8,
+     2,
+     "rot180"
+    ]
+   ],
+   "gapTile": [
+    14,
+    10,
+    2
+   ],
+   "blank": [
+    [
+     0,
+     14,
+     2
+    ],
+    [
+     2,
+     14,
+     2
+    ],
+    [
+     4,
+     14,
+     2
+    ],
+    [
+     6,
+     14,
+     2
+    ]
+   ],
+   "inset": 0,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 085)",
+    "(Saturday 26 December)",
+    "(The Guardian)",
+    "(Day 3 of 12)"
+   ],
+   "subline": "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+   "hl": "#5FD0FF",
+   "paper": "#6F8F7B",
+   "ink": "#000000",
+   "type": "#000000",
+   "edgeOnInk": "#858581",
+   "edgeOnPaper": "#AEAEAA",
+   "text": "#000000",
+   "split": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  }
+ }
+}

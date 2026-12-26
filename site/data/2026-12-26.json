@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-26",
+  "issue": 85,
+  "generatedAt": "2026-12-26T05:14:09.892Z",
+  "colour": {
+    "name": "Blue",
+    "yesterday": "Indigo",
+    "tomorrow": "Teal"
+  },
+  "story": {
+    "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+    "summary": "Cold Antarctic air swept across south-eastern Australia on Christmas Day and turned rain to snow on the high ground of New South Wales, in the middle of summer. It gave the Australian mainland a rare white Christmas, while north-west Europe had one of its warmest.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+    "published": "2026-12-25T08:50:57.000Z",
+    "theme": "winter weather and snow",
+    "mentions": [
+      "Snowy Mountains"
+    ]
+  },
+  "headlines": [
+    "Dreaming of a White Summer",
+    "Summer Wears White",
+    "Snow Falls on the Southern Summer"
+  ],
+  "sublines": [
+    "A sweep of cold Antarctic air turned rain to snow on high ground in New South Wales on Christmas Day.",
+    "Mainland Australia has not had a white Christmas for about twenty years, and this one followed a heatwave.",
+    "While north-west Europe had one of its mildest Christmases on record, the Snowy Mountains saw summer flurries."
+  ],
+  "palette": {
+    "name": "Christmas · Cranberry",
+    "colours": [
+      "#B3123E",
+      "#F6E9EC",
+      "#6F8F7B",
+      "#12352A"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Frost",
+    "hex": "#5FD0FF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#B3123E",
+      "steps": [
+        "#830A2B",
+        "#9D0E35",
+        "#CE969C",
+        "#E5CCCE"
+      ]
+    },
+    {
+      "colour": "#F6E9EC",
+      "steps": [
+        "#B5ABAD",
+        "#D9CDD0",
+        "#F9F0F2",
+        "#FBF7F8"
+      ]
+    },
+    {
+      "colour": "#6F8F7B",
+      "steps": [
+        "#506859",
+        "#617D6C",
+        "#ACBAB1",
+        "#D5DBD7"
+      ]
+    },
+    {
+      "colour": "#12352A",
+      "steps": [
+        "#0A241C",
+        "#0E2D24",
+        "#969A98",
+        "#CCCECD"
+      ]
+    }
+  ],
+  "festive": {
+    "day": 3,
+    "of": 12,
+    "title": "The Twelve Posters of Christmas",
+    "name": "Cranberry",
+    "wheel": [
+      [
+        "Holly",
+        "#D7263D"
+      ],
+      [
+        "Spruce",
+        "#1E9E5A"
+      ],
+      [
+        "Cranberry",
+        "#B3123E"
+      ],
+      [
+        "Ivy",
+        "#3FAE49"
+      ],
+      [
+        "Poinsettia",
+        "#E8323C"
+      ],
+      [
+        "Mistletoe",
+        "#8CC63F"
+      ],
+      [
+        "Robin",
+        "#E04A2F"
+      ],
+      [
+        "Fir",
+        "#13A05F"
+      ],
+      [
+        "Ruby",
+        "#C21E56"
+      ],
+      [
+        "Mint",
+        "#3DDC97"
+      ],
+      [
+        "Scarlet",
+        "#F0302A"
+      ],
+      [
+        "Laurel",
+        "#4C9A2A"
+      ]
+    ]
+  },
+  "type": {
+    "id": "cinzel-decorative",
+    "display": "Cinzel Decorative",
+    "text": "Cormorant Garamond",
+    "reason": "Cinzel Decorative's ornamental, classical capitals give the festive snowfall a stately glow, while Cormorant Garamond keeps the facts calm and elegant.",
+    "css": "https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Cormorant+Garamond&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Cinzel+Decorative",
+    "textUrl": "https://fonts.google.com/specimen/Cormorant+Garamond"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:nxojHKgVHto",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white tree covered with snow under blue sky during daytime",
+      "credit": "Conservation Commons",
+      "creditUrl": "https://unsplash.com/@conservationcommons?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-tree-covered-with-snow-under-blue-sky-during-daytime-nxojHKgVHto?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white tree covered with snow under blue sky during daytime",
+      "thumb": "https://images.unsplash.com/photo-1624929302989-9bc40642be09?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c25vdyUyMGd1bSUyMGZvcmVzdHxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1624929302989-9bc40642be09?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8c25vdyUyMGd1bSUyMGZvcmVzdHxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-26/design-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:lZPWO9qjlHw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Snow-covered branches against a misty mountain background",
+      "credit": "Matt Johnson",
+      "creditUrl": "https://unsplash.com/@mrjoh3?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/snow-covered-branches-against-a-misty-mountain-background-lZPWO9qjlHw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Snow-covered branches against a misty mountain background",
+      "thumb": "https://images.unsplash.com/photo-1761559737449-a54cad110a65?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c25vdyUyMGd1bSUyMGZvcmVzdHxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761559737449-a54cad110a65?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8c25vdyUyMGd1bSUyMGZvcmVzdHxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-26/design-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:rLBD0hsqyB4",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Snow-covered landscape with mountains and branches",
+      "credit": "Matt Johnson",
+      "creditUrl": "https://unsplash.com/@mrjoh3?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/snow-covered-landscape-with-mountains-and-branches-rLBD0hsqyB4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Snow-covered landscape with mountains and branches",
+      "thumb": "https://images.unsplash.com/photo-1761559737524-2432497530f6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c25vdyUyMGd1bSUyMGZvcmVzdHxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1761559737524-2432497530f6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8c25vdyUyMGd1bSUyMGZvcmVzdHxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-26/design-03-2160.jpg"
+    },
+    {
+      "id": "met:56683",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Snowy Gorge",
+      "credit": "Utagawa Hiroshige",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/56683",
+      "page": "https://www.metmuseum.org/art/collection/search/56683",
+      "alt": "Snowy Gorge",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP146846.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP146846.jpg",
+      "local": "media/2026-12-26/image-04-2160.jpg"
+    },
+    {
+      "id": "met:55862",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Geisha Walking through the Snow at Night, ca. 1797",
+      "credit": "Kitagawa Utamaro",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/55862",
+      "page": "https://www.metmuseum.org/art/collection/search/55862",
+      "alt": "Geisha Walking through the Snow at Night",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP141281.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP141281.jpg",
+      "local": "media/2026-12-26/image-05-2160.jpg"
+    },
+    {
+      "id": "met:10805",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Red School House (Country Scene), 1858",
+      "credit": "George Henry Durrie",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/10805",
+      "page": "https://www.metmuseum.org/art/collection/search/10805",
+      "alt": "Red School House (Country Scene)",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DP277399.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/DP277399.jpg",
+      "local": "media/2026-12-26/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:gzTZyi0NmDc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A bright red scarf lies in the snow",
+      "credit": "Eugene Chystiakov",
+      "creditUrl": "https://unsplash.com/@eugenechystiakov?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-bright-red-scarf-lies-in-the-snow-gzTZyi0NmDc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A bright red scarf lies in the snow",
+      "thumb": "https://images.unsplash.com/photo-1768580859786-83aedd5a3ac3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwc2NhcmYlMjBzbm93fGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1768580859786-83aedd5a3ac3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwc2NhcmYlMjBzbm93fGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-26/design-07-2160.jpg"
+    },
+    {
+      "id": "met:37005",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Winter Landscape",
+      "credit": "Keisai Eisen",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/37005",
+      "page": "https://www.metmuseum.org/art/collection/search/37005",
+      "alt": "Winter Landscape",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP141354.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP141354.jpg",
+      "local": "media/2026-12-26/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:AJeUdbPRIoI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of some snow",
+      "credit": "Pavlo Pavliuk",
+      "creditUrl": "https://unsplash.com/@ppavliuk?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-some-snow-AJeUdbPRIoI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of some snow",
+      "thumb": "https://images.unsplash.com/photo-1656695243919-7117daacd638?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluZSUyMGJyYW5jaGVzJTIwZnJvc3R8ZW58MXx8fHwxNzk4MjYyMDUwfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1656695243919-7117daacd638?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluZSUyMGJyYW5jaGVzJTIwZnJvc3R8ZW58MXx8fHwxNzk4MjYyMDUwfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-26/design-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:3ixwYGVnLso",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Young woman in hooded coat walks by snowy waterfront",
+      "credit": "Ksenia Obukhova",
+      "creditUrl": "https://unsplash.com/@fez_wee?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/young-woman-in-hooded-coat-walks-by-snowy-waterfront-3ixwYGVnLso?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Young woman in hooded coat walks by snowy waterfront",
+      "thumb": "https://images.unsplash.com/photo-1771873082649-b8fb1cfdf556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cmVkJTIwc2NhcmYlMjBzbm93fGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1771873082649-b8fb1cfdf556?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cmVkJTIwc2NhcmYlMjBzbm93fGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-26/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:FXfUYwQi9lc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fairy lights",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgyNjIwNTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgyNjIwNTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-26/design-11-2160.jpg"
+    },
+    {
+      "id": "unsplash:nk6vQ7Ma-Kw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "turned on string light",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgyNjIwNTV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgyNjIwNTV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-26/design-12-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:im8y4BO2hso",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a red book cover",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-red-book-cover-im8y4BO2hso?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a red book cover",
+      "thumb": "https://images.unsplash.com/photo-1528459105426-b9548367069b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MjYyMDUwfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1528459105426-b9548367069b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MjYyMDUwfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29sZCUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Y29sZCUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTgyNjIwNTB8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:fcZIyU-nbFE",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a black and white photo of snow on the ground",
+      "credit": "Nathan Anderson",
+      "creditUrl": "https://unsplash.com/@nathananderson?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-black-and-white-photo-of-snow-on-the-ground-fcZIyU-nbFE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a black and white photo of snow on the ground",
+      "thumb": "https://images.unsplash.com/photo-1515387784663-e2e29a23f69e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1515387784663-e2e29a23f69e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:7MXCrBV6y0A",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white and blue abstract painting",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-and-blue-abstract-painting-7MXCrBV6y0A?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white and blue abstract painting",
+      "thumb": "https://images.unsplash.com/photo-1613387275674-cb92af1c29d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1613387275674-cb92af1c29d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODI2MjA1MHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "snowflake",
+      "material": "frosted brushed steel",
+      "image": "media/2026-12-26/object-1.png",
+      "thumb": "media/2026-12-26/object-1-thumb.png",
+      "model": {
+        "title": "Snowflake",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-5cb68fa2bd1a43eca4f0fc7f5c676a8d",
+        "licence": "CC Attribution",
+        "creator": "DoomShroom19",
+        "creatorUrl": "https://sketchfab.com/DoomShroom19"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "surfboard",
+      "material": "weathered white painted metal",
+      "image": "media/2026-12-26/object-2.png",
+      "thumb": "media/2026-12-26/object-2-thumb.png",
+      "model": {
+        "title": "Surfboard",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-6e73934ce4b64129824a6b6dd5851e8a",
+        "licence": "CC Attribution",
+        "creator": "Verdant",
+        "creatorUrl": "https://sketchfab.com/verdant.stu"
+      },
+      "texture": {
+        "title": "Painted Metal Shutter",
+        "url": "https://polyhaven.com/a/painted_metal_shutter"
+      }
+    },
+    {
+      "name": "sun umbrella",
+      "material": "polished steel",
+      "image": "media/2026-12-26/object-3.png",
+      "thumb": "media/2026-12-26/object-3-thumb.png",
+      "model": {
+        "title": "Beach umbrella",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-bc2b553cf87142ada6a721e73d3d96b8",
+        "licence": "CC Attribution",
+        "creator": "damien59492",
+        "creatorUrl": "https://sketchfab.com/damien59492"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    }
+  ]
+}

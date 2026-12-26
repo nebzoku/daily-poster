@@ -29,17 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 110 (26 Dec 2026): in the reel, show how an image is masked into a grid of rectangles, step by step
-- **The masking is the interesting part, so the reel shows it being done** (Ben, 26 Dec, on the 085 3A reel, Dreaming of a
-  White Summer: "you need to actually show how you've masked the image into all the different rectangles within the 32
-  by 32 grid ... rather than just dragging the pre-masked image on"). The first reel snapped the photo already cut into
-  tiles, turned and swapped, so the tiling arrived in one drop. Now a tiled, puzzled or masked composition is built the
-  way a designer builds it: the whole image placed and treated, dimmed to a ghost, then each rectangle drawn as a mask in
-  turn with the image full strength inside it (`shape-mask-NN`: the first row tile by tile, then a row at a time, quicker
-  and quicker), the unmasked ghost deleted, and only then the pieces turned (`step-turn-n`), swapped (`place-swap-n`) or
-  removed. How: the `if (CAPTURE)` block in `concepts/085-c3.tpl.js` (`sheetOf()`); it doesn't change the poster.
-- Applies to any concept whose idea is the cutting: sliding tiles, contact sheets cut from one photo, masks on a grid.
-  If the build runs past about 29 s, render the reel with `REEL_SPEED` lower (085 3A: 0.72, 28.1 s).
+### Round 110 (26 Dec 2026): in the reel, show how an image is cut into a grid: the lines, the dots, the changed pieces
+- **The cutting is the interesting part, so the reel shows it being done** (Ben, 26 Dec, on the 085 3A reel, Dreaming of a
+  White Summer: "you need to actually show how you've masked the image into all the different rectangles ... rather than
+  just dragging the pre-masked image on"). The first reel snapped the photo already cut, turned and swapped, in one drop.
+- **But only the rectangles that change** (Ben, the same day, on the second try, which masked all 64 tiles one by one over
+  a ghost of the photo: "feels incessant as in most instances the background image is just the image ... only drawing the
+  rectangles where the image is cropped, repeated or zoomed in on").
+- **And the grid lines and dots going in** (Ben: "show the grid lines and little circles going in").
+- So a tiled, puzzled or masked composition is built like this: the whole image placed and treated, uncut; its hairlines
+  ruled in one by one (`pencil-NN`, top to bottom then left to right) and the corner dots dropped in row by row
+  (`place-dots-NN`); then one rectangle per CHANGED piece (`shape-mask-NN`: the piece masked and turned, cropped,
+  repeated or zoomed), the swaps dragged (`place-swap-n`), the blank and gap tiles drawn. Untouched tiles are never
+  drawn. How: the two `if (CAPTURE)` blocks in `concepts/085-c3.tpl.js` (`sheetOf()`); they don't change the poster.
+  Keep one canvas for the accumulated lines and reuse the sheet under them: rebuilding full-size layers for every snap ran
+  the capture out of memory.
+- If the build runs past about 29 s, render the reel with `REEL_SPEED` lower (085 3A: 0.72, 29.4 s).
 
 ### Round 109 (24 Dec 2026): a second face in a headline is matched by x-height, not point size
 - **When a headline switches face mid-line, size the new face by eye-height, not by its number** (Ben, 24 Dec, on 083 3,

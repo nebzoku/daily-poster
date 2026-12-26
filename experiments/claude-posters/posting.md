@@ -69,7 +69,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 081 Beneath Alexander's Classroom Floor, making-of reel of 2A (3B leads the carousel, Round 86; artboard-first, 26.5 s, with the node graph by the trial; site/media/ig/081-beneath-alexanders-classroom-floor-making-of.mp4) | 22 Dec | 24 Dec | Thu 24 Dec, 17:00 | sent to Ben 22 Dec |
 | 082 Both Halves Come Home, making-of reel of 1C (3E leads the carousel, Round 86; artboard-first, 22.6 s, with the texture close-up; site/media/ig/082-both-halves-come-home-making-of.mp4) | 23 Dec | 25 Dec | Fri 25 Dec, 17:00 | sent to Ben 23 Dec |
 | 084 When the Crabs Come Marching, making-of reel of 1B (2B leads the carousel, Round 86; artboard-first, 23.3 s, with the ink close-up; site/media/ig/084-when-the-crabs-come-marching-making-of.mp4) | 25 Dec | 27 Dec | Sun 27 Dec, 17:00 | sent to Ben 25 Dec |
-| 085 Dreaming of a White Summer, making-of reel of 3A (Ben, 26 Dec: concept 3 gets the reel; 1B leads the carousel, Round 86; artboard-first, remade 26 Dec (Ben: show the masking step by step, STYLE Round 110), 28.1 s, with the ink close-up; site/media/ig/085-dreaming-of-a-white-summer-making-of.mp4) | 26 Dec | 28 Dec | Mon 28 Dec, 17:00 | sent to Ben 26 Dec (remade version) |
+| 085 Dreaming of a White Summer, making-of reel of 3A (Ben, 26 Dec: concept 3 gets the reel; 1B leads the carousel, Round 86; artboard-first, remade 26 Dec (Ben: the grid lines and dots going in, then only the changed rectangles, STYLE Round 110), 29.4 s, with the ink close-up; site/media/ig/085-dreaming-of-a-white-summer-making-of.mp4) | 26 Dec | 28 Dec | Mon 28 Dec, 17:00 | sent to Ben 26 Dec (remade version) |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

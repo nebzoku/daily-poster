@@ -80,10 +80,9 @@ window.POSTER = async () => {
     return o;
   };
   const picT = cutTiles(pic), onT = cutTiles(headOn), offT = cutTiles(headOff);
-  // The making-of (Ben, 26 Dec: "show how you've masked the image into all the different rectangles ... step by step",
-  // not the pre-masked image dragged on): the whole cut photo, dimmed to a ghost, then each rectangle drawn as a mask in
-  // turn with the image full strength inside it (the first row tile by tile, the quarters along the ridge, then a row at
-  // a time), the unmasked ghost deleted (the blank tiles), the wrong pieces turned over, the swap, the gap.
+  // The making-of (Ben, 26 Dec): the whole cut photo first; later only the rectangles where the picture is actually
+  // changed are drawn (STYLE Round 110, revised: drawing every tile over an unchanged picture felt incessant)
+  let sheetOf = null;
   if (CAPTURE) {
     const piece = (o, layer, t, s, ang) => {
       const D0 = rectB(t), S0 = rectB(s), w = Math.min(D0.w, S0.w), h = Math.min(D0.h, S0.h);
@@ -92,36 +91,22 @@ window.POSTER = async () => {
       o.g.fillStyle = C.paper; o.g.fillRect(D0.x, D0.y, D0.w, D0.h);
       o.g.translate(dx + w / 2, dy + h / 2); o.g.rotate(ang); o.g.drawImage(layer, sx * K, sy * K, w * K, h * K, -w / 2, -h / 2, w, h); o.g.restore();
     };
-    const ghost = canvas(); ghost.g.fillStyle = C.paper; ghost.g.fillRect(0, 0, W, H); draw(ghost.g, pic, 'source-over', 0.22);
-    const sheetOf = (set, { withGhost = true, turn = 0, swapped = 0 } = {}) => {
-      const o = canvas(); o.g.fillStyle = C.paper; o.g.fillRect(0, 0, W, H); if (withGhost) draw(o.g, ghost);
+    // turned: keys of the pieces turned so far; swapped: 0, 1 or 2; blank / gap: whether those tiles are cut out yet
+    sheetOf = ({ turned = new Set(), swapped = 0, blank = false, gap = false } = {}) => {
+      const o = canvas(); o.g.fillStyle = C.paper; o.g.fillRect(0, 0, W, H); draw(o.g, pic);
       for (const t of tiles) {
-        const key = k(t); if (!set.has(key)) continue;
-        let s = t; const sw = C.swaps.findIndex((pr) => k(pr[0]) === key || k(pr[1]) === key);
-        if (sw >= 0 && swapped >= 1) { const pr = C.swaps[sw]; if (k(pr[0]) === key) s = pr[1]; else if (swapped >= 2) s = pr[0]; }
-        piece(o, pic, t, s, ops.get(key) === 'rot180' ? Math.PI * turn : 0);
+        const key = k(t), sw = C.swaps.findIndex((pr) => k(pr[0]) === key || k(pr[1]) === key);
+        let s = t; if (sw >= 0 && swapped >= 1) { const pr = C.swaps[sw]; if (k(pr[0]) === key) s = pr[1]; else if (swapped >= 2) s = pr[0]; }
+        if (turned.has(key) || s !== t) piece(o, pic, t, s, turned.has(key) ? Math.PI : 0);
+        if ((blank && C.blank.some((q) => k(q) === key)) || (gap && k(C.gapTile) === key)) { const q = rectB(t); o.g.fillStyle = gap && k(C.gapTile) === key ? C.hl : C.paper; o.g.fillRect(q.x, q.y, q.w, q.h); }
       }
       return o;
     };
     snap('step-thr-2', (() => { const p = canvas(); draw(p.g, out); draw(p.g, pic); return p; })());
-    snap('step-ghost-1', ghost);
-    const order = [...tiles].filter((t) => !skip.has(k(t))).sort((a, b) => (Math.floor(a[1] / 2) - Math.floor(b[1] / 2)) || (a[1] % 2 - b[1] % 2) * 0 || (a[0] - b[0]) || (a[1] - b[1]));
-    const done = new Set(); let n = 0;
-    const step = (ts) => { ts.forEach((t) => done.add(k(t))); snap(`shape-mask-${String(++n).padStart(2, '0')}`, sheetOf(done)); };
-    for (const t of order.filter((t) => t[1] < 2)) step([t]);                   // row 1: tile by tile
-    for (const t of order.filter((t) => t[1] >= 2 && t[1] < 4)) step([t]);      // row 2: the quarters along the ridge, then the rest
-    for (let r = 4; r < 16; r += 2) step(order.filter((t) => t[1] >= r && t[1] < r + 2));   // then a row at a time
-    const all = new Set(order.map(k));
-    snap('step-clear-1', sheetOf(all, { withGhost: false }));
-    snap('step-turn-1', sheetOf(all, { withGhost: false, turn: 0.5 }));
-    snap('step-turn-2', sheetOf(all, { withGhost: false, turn: 1 }));
-    snap('place-swap-1', sheetOf(all, { withGhost: false, turn: 1, swapped: 1 }));
-    snap('place-swap-2', sheetOf(all, { withGhost: false, turn: 1, swapped: 2 }));
   }
   draw(g, picT);
   if (!CAPTURE) snap('step-thr-2', out);
   const gp = rectB(C.gapTile); g.fillStyle = C.hl; g.fillRect(gp.x, gp.y, gp.w, gp.h);
-  snap('shape-gap', out);
   // hairline tile edges and the corner dots
   const edges = canvas(), eg = edges.g; eg.fillStyle = '#fff';
   const dots = canvas(); dots.g.fillStyle = '#fff';
@@ -131,8 +116,30 @@ window.POSTER = async () => {
   eg.clearRect(bx0 + 1, by0 + 1, bx1 - bx0 - 2, H); dots.g.clearRect(bx0 + 4, by0 + 4, bx1 - bx0 - 8, H);
   // light over the sky, dark over the snow (measured on the tiled sheet)
   const inkT = cutTiles(tint(inkM, '#fff'));
-  draw(g, tint(inter(union(edges, dots), inkT), C.edgeOnInk)); draw(g, tint(cut(union(edges, dots), inkT), C.edgeOnPaper));
-  snap('shape-tiles', out);
+  const inkEdges = (m) => { const o = canvas(); draw(o.g, tint(inter(m, inkT), C.edgeOnInk)); draw(o.g, tint(cut(m, inkT), C.edgeOnPaper)); return o; };
+  // the making-of (Ben, 26 Dec: "show the grid lines and little circles going in"): each hairline ruled in, top to
+  // bottom then left to right, then the corner dots dropped in row by row
+  if (CAPTURE) {
+    const xs = [...new Set(tiles.filter((t) => t[0]).map((t) => rect(t).x))].sort((a, b) => a - b);
+    const ys = [...new Set(tiles.filter((t) => t[1]).map((t) => rect(t).y))].sort((a, b) => a - b);
+    // one canvas for the lines so far, one for the sheet under them (memory: the capture keeps every snap)
+    const acc = canvas(); let n = 0, st = {}, base = sheetOf(st);
+    const shot = (name, fresh) => { if (fresh) base = sheetOf(st); const p = canvas(); draw(p.g, base); draw(p.g, acc); snap(name, p); };
+    const put = (m, name) => { draw(acc.g, inkEdges(m)); shot(name); };
+    // the grid's hairlines ruled in over the whole picture, then the corner dots row by row
+    for (const y of ys) put(inter(edges, rectMask({ x: 0, y: y - 2, w: W, h: 4 })), `pencil-${String(++n).padStart(2, '0')}`);
+    for (const x of xs) put(inter(edges, rectMask({ x: x - 2, y: 0, w: 4, h: H })), `pencil-${String(++n).padStart(2, '0')}`);
+    n = 0;
+    for (const y of ys) put(inter(dots, rectMask({ x: 0, y: y - 4, w: W, h: 8 })), `place-dots-${String(++n).padStart(2, '0')}`);
+    // only the rectangles that change: each piece masked and turned upside down, the two tiles swapped, the blank tiles
+    // for the small type, the frost gap
+    st = { turned: new Set() }; n = 0;   // (base is rebuilt from here on)
+    for (const [c, r, w] of C.ops) { st.turned.add(k([c, r, w])); shot(`shape-mask-${String(++n).padStart(2, '0')}`, true); }
+    st.swapped = 1; shot('place-swap-1', true); st.swapped = 2; shot('place-swap-2', true);
+    st.blank = true; shot('shape-blank', true); st.gap = true; shot('shape-gap', true);
+  }
+  draw(g, inkEdges(union(edges, dots)));
+  if (!CAPTURE) snap('shape-tiles', out);
 
   // small type in the two blank tiles at the foot: furniture in the left one, subline 1 in the right, last baselines
   // on the bottom margin

@@ -42,7 +42,10 @@ window.POSTER = async () => {
   const pic = tint(inkM, C.ink);
 
   // the headline, top block, ranged left; paper over the sky's ink, cranberry over snow
-  const HS = inkSafe(C.lines, { font: D, weight: 400, size: C.size ?? 160, gap: C.gap, minGap: 5, word: 0.25 }, W - 2 * M, { finish: C.finish });
+  // inkSafe's merge test gave 160 px on one run and 152 px on the next (the reel's capture), so the 160 px setting, checked at
+  // 1:1 on the print with every pair clear, is pinned here: sameOptical8 alone is deterministic
+  const HSo = { font: D, weight: 400, size: C.size ?? 160, gap: C.gap, minGap: 5, word: 0.25 };
+  const HS = { ...sameOptical8(C.lines, HSo, W - 2 * M), o: HSo, ink: { finish: C.finish } };
   const head = canvas(), R = pinInterlock(head, HS.lines, ['L', 'L'], 2, 6);
   const headOn = inter(head, inkM), headOff = cut(head, inkM);
   console.log('head', HS.size, Math.round(HS.gap), JSON.stringify(R.map((r) => [r.x, r.y, r.w, r.h].map(Math.round))), 'on ink', JSON.stringify(HS.ink));

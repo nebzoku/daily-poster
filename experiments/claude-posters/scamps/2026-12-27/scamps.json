@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-27",
+  "style": "a",
+  "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "Deck the Glass with Brine",
+      "angle": "very low worm's-eye view looking up",
+      "headlineZone": "top",
+      "highlightElement": "the star on top of the jar tree",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean, fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, no soft gradients, thin-line hatching texture, risograph print feel with paper grain. Very low worm's-eye view looking up at a towering Christmas tree built from stacked glass jars of pickles and green fizzy drink bottles, tiered like a pine, strung with simple bulbs, in a shop corner; strong one-point perspective, hard-edged shadow shapes. The top 30% of the picture is plain flat dark maroon (#3B0D12) ground with no detail at all. At the foot of the tree, a small woman seen from behind, absorbed in choosing a bottle: skin #9A7070, round thin glasses, long glossy quilted coat in pale #EEF6E9 worn open over a relaxed blazer in maroon, a loosely knotted patterned neck scarf, full grey checked midi skirt, chunky rain boots, a chunky green (#3FAE49) beanie. Hands anatomically right, five fingers. Palette only: #3FAE49, #EEF6E9, #9A7070, #3B0D12, black, white and their tints and shades. The star on top of the jar tree is solid sugarplum (#D45CFF), the only sugarplum thing in the whole image; it is the focal point. No text, letters or logos anywhere.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The top of the pickle tower and the purple star reach up to about 17% of the picture height. The string lights and the ceiling beams also cross the upper area. The plain dark area at the top is therefore under 20% of the picture, which is less than the quarter or so a headline needs, and it is not clean. To fix it, lower or shrink the tower and star, and remove or shorten the lights and beams, so the top 25–30% is plain.",
+          "Anatomy of the woman is otherwise acceptable. She has two arms, two legs and two boots, all attached to her body. Her far hand is hidden behind her body, which is fine."
+        ],
+        "people": [
+          {
+            "who": "Woman in white puffer coat and green beanie, seen from behind and the side",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.45,
+                0.57,
+                0.54,
+                0.63
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.85,
+              0.88,
+              1
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Pass the Brine",
+      "angle": "very high angle looking straight down at a table",
+      "headlineZone": "column-right",
+      "highlightElement": "the ribbon bow tied around the neck of the bottle being passed",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with tiny breaks, flat colour areas, a single cel-shadow tone per surface, thin hatching texture, risograph feel with paper grain, calm, warm and quietly humorous. Very high overhead view down onto a Christmas dinner table, drawn in dramatic perspective, bleeding off the left, top and bottom edges. The right 45% of the picture, top to bottom, is plain flat pale #EEF6E9 ground with no detail. In the left 55%: a long table with dishes, sprigs of holly, glasses of pale green fizzy drink with pickle slices, and a tall bottle of pickle soda being handed across. Three diners seen from above and in profile, faces drawn with a few lines, no smiles: an elderly man with a heavy moustache, skin #5E3F3F, in an open cropped mohair cardigan in green over a bandana at the throat, wide olive trousers, chunky loafers; a middle-aged woman with a high topknot and round glasses, skin #D9C3C3, in a cropped cable-knit with balloon sleeves over a long striped shirt, hem out, wide pleated trousers; a young man, skin #9A7070, in a chunky roll-neck in maroon with raw hem, wide cuffed trousers, desert shoes. Five fingers on each hand, natural thumbs. Palette: #3FAE49, #EEF6E9, #9A7070, #3B0D12, black, white and their tints and shades. The ribbon bow tied around the neck of the bottle being passed is solid sugarplum (#D45CFF), the only sugarplum thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "Top man in maroon sweater, hand 1: The cork is drawn on top of the hand, so it looks fused or embedded in it instead of being gripped.; No believable thumb on the viewer's left. The thumb is missing or merged into the cork and hand.; Only about two fingertips can be seen, and the knuckles and fingers are not separated. The finger count and finger order cannot be read.; The fingers do not wrap around the bottle neck. The bottle neck seems to push into the palm, so the grip is anatomically impossible.; The hand is a flat, blocky shape that joins the wrist awkwardly at the cuff.",
+          "Middle woman in cable-knit sweater, hand 1: Only a thumb and one long pointed finger-shape can be seen. The other three fingers are merged into a single tapering blade, so the fingers are fused.; The finger count can't be read as four separate fingers plus a thumb.; The hand is a wedge shape with a very wide gap between the thumb and the fused fingers. This looks unnatural.; The thumb is on the plausible side for a left palm-up hand, but the overall hand structure is malformed.",
+          "Middle woman in cable-knit sweater, hand 2: The four fingers are squashed into one tapering wedge. Only two fingertips with nails show at the end, but the body of the hand has three or four long lines. So the number of fingers can't be counted, and some look fused.; The finger lines don't match the fingertips. There are more finger lines than tips, and the fingers run into each other with no clear gaps.; The thumb is on the correct side for a right hand seen from the back, but it is a short stub. It is poorly joined to the palm, with an odd notch where it meets the hand.; The hand overall looks like a mitten with fused fingers, not four distinct fingers plus a thumb.",
+          "Person at left edge (arm only, cropped), hand 1: I can see only one finger, and I can't tell whether it is a thumb or an index finger.; The other fingers are missing. The one finger lies in front of the bottle, so the others should show in front of it or wrap round its edge, but they don't.; The hand is a mitten-like wedge of back-of-hand with one stub on it. It doesn't read as a real hand gripping the bottle.; The wrist is wide and swollen where it meets the sleeve cuff, and the join looks awkward.; The arm is cropped at the left edge, so I can't confirm whose arm it is or which side the thumb should be on."
+        ],
+        "people": [
+          {
+            "who": "Top man in maroon sweater",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 1,
+            "handBoxes": [
+              [
+                0.26,
+                0.23,
+                0.36,
+                0.31
+              ],
+              [
+                0.4,
+                0.24,
+                0.52,
+                0.3
+              ]
+            ],
+            "feetBox": [
+              0.41,
+              0.22,
+              0.55,
+              0.43
+            ]
+          },
+          {
+            "who": "Middle woman in cable-knit sweater",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 1,
+            "handBoxes": [
+              [
+                0.23,
+                0.43,
+                0.35,
+                0.5
+              ],
+              [
+                0.35,
+                0.42,
+                0.46,
+                0.46
+              ]
+            ],
+            "feetBox": [
+              0.36,
+              0.56,
+              0.6,
+              0.72
+            ]
+          },
+          {
+            "who": "Bottom man in green cardigan",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.25,
+                0.625,
+                0.36,
+                0.68
+              ],
+              [
+                0.37,
+                0.915,
+                0.49,
+                0.97
+              ]
+            ],
+            "feetBox": [
+              0.33,
+              0.76,
+              0.62,
+              0.99
+            ]
+          },
+          {
+            "who": "Person at left edge (arm only, cropped)",
+            "arms": 1,
+            "legs": 0,
+            "hands": 1,
+            "feet": 0,
+            "handBoxes": [
+              [
+                0.12,
+                0.355,
+                0.25,
+                0.43
+              ]
+            ],
+            "feetBox": []
+          }
+        ],
+        "closeups": [
+          {
+            "who": "Top man in maroon sweater",
+            "part": "hand 1",
+            "arm": "The boxed arm belongs to the top man in the maroon sweater. He faces us, and the arm comes from his shoulder on the viewer's left, so it is his RIGHT arm. We see the back of the hand, with the fingers pointing down toward the bottle. For a right hand seen like this, the thumb should be on the viewer's LEFT.",
+            "fingers": [
+              "Thumb: not clearly visible. Only a small sliver at the far left edge of the hand could be it, and the cork covers the rest.",
+              "Index: not distinguishable",
+              "Middle: not distinguishable",
+              "Ring: one fingertip with a nail on the right side, next to the cork",
+              "Little: a small fingertip below the ring finger, partly hidden by the bottle neck"
+            ],
+            "pass": false,
+            "problems": [
+              "The cork is drawn on top of the hand, so it looks fused or embedded in it instead of being gripped.",
+              "No believable thumb on the viewer's left. The thumb is missing or merged into the cork and hand.",
+              "Only about two fingertips can be seen, and the knuckles and fingers are not separated. The finger count and finger order cannot be read.",
+              "The fingers do not wrap around the bottle neck. The bottle neck seems to push into the palm, so the grip is anatomically impossible.",
+              "The hand is a flat, blocky shape that joins the wrist awkwardly at the cuff."
+            ]
+          },
+          {
+            "who": "Top man in maroon sweater",
+            "part": "hand 2",
+            "arm": "In the whole picture the boxed hand belongs to the top man in the maroon sweater. He faces us, and the arm comes from his shoulder on the viewer's right, so it is his LEFT arm. It runs down the sleeve to the ribbed cuff, and the hand rests near his lap. We see the BACK of the hand: knuckle marks and fingernails show, and the fingers point to the viewer's left. For a left hand seen from the back with the fingers pointing left, the thumb should be on the top edge, and it is.",
+            "fingers": [
+              "thumb (top edge, short and tucked, no nail drawn)",
+              "index finger (nail visible)",
+              "middle finger (nail visible)",
+              "ring finger (nail visible)",
+              "little finger (bottom, nail visible)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Top man in maroon sweater",
+            "part": "feet",
+            "legs": "The man faces down toward the viewer. His right leg is on the left of the picture, and only that leg shows. His left leg is hidden behind or to the right. The inner side of the visible leg faces right, toward the hidden leg.",
+            "feet": [
+              {
+                "leg": "right",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Middle woman in cable-knit sweater",
+            "part": "hand 1",
+            "arm": "The boxed hand belongs to the middle woman in the cable-knit sweater. Her sleeve runs back to her shoulder on the lower side of her body as she faces left toward the table, so it is her LEFT arm. Her other hand rests on the table higher up. We seem to see the palm side, with the thumb pointing up (viewer's top) and the fingers pointing left toward the bottle.",
+            "fingers": [
+              "thumb: points up, separate and clearly drawn",
+              "index finger: seems to be the single long finger pointing left",
+              "middle finger: not separate, fused into the same tapering shape as the index",
+              "ring finger: not visible as a separate finger, fused into the blade",
+              "little finger: not visible as a separate finger, fused into the blade"
+            ],
+            "pass": false,
+            "problems": [
+              "Only a thumb and one long pointed finger-shape can be seen. The other three fingers are merged into a single tapering blade, so the fingers are fused.",
+              "The finger count can't be read as four separate fingers plus a thumb.",
+              "The hand is a wedge shape with a very wide gap between the thumb and the fused fingers. This looks unnatural.",
+              "The thumb is on the plausible side for a left palm-up hand, but the overall hand structure is malformed."
+            ]
+          },
+          {
+            "who": "Middle woman in cable-knit sweater",
+            "part": "hand 2",
+            "arm": "The middle woman in the cable-knit sweater. The arm comes from her shoulder on the far side of her body as she faces left, so it is her RIGHT arm. We see the back of the hand. The fingers point left, towards the table, and the thumb is on the lower side, which is her left side and the viewer's bottom.",
+            "fingers": [
+              "thumb (lower edge, with a nail, pointing left)",
+              "index (long finger on top, no clear separate tip)",
+              "middle (merged with the neighbouring finger, only a faint line between them)",
+              "ring (merged, tip unclear)",
+              "little (not clearly visible, or fused into the group)"
+            ],
+            "pass": false,
+            "problems": [
+              "The four fingers are squashed into one tapering wedge. Only two fingertips with nails show at the end, but the body of the hand has three or four long lines. So the number of fingers can't be counted, and some look fused.",
+              "The finger lines don't match the fingertips. There are more finger lines than tips, and the fingers run into each other with no clear gaps.",
+              "The thumb is on the correct side for a right hand seen from the back, but it is a short stub. It is poorly joined to the palm, with an odd notch where it meets the hand.",
+              "The hand overall looks like a mitten with fused fingers, not four distinct fingers plus a thumb."
+            ]
+          },
+          {
+            "who": "Middle woman in cable-knit sweater",
+            "part": "feet",
+            "legs": "The woman sits sideways on the chair and faces left toward the table. Her right side is toward the top of the picture and her left side is toward the bottom. The visible pinstriped leg is her left leg, and it hangs down on the lower side. Her right leg is mostly hidden behind it and the sweater, so the inner side of the left leg faces up toward the hidden leg.",
+            "feet": [
+              {
+                "leg": "left (visible, lower leg)",
+                "insideSide": "upper side of the picture (toward the hidden right leg). Only a small sliver of sole shows, mostly hidden behind the green sleeve, so this is hard to read.",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Bottom man in green cardigan",
+            "part": "hand 1",
+            "arm": "In the whole picture, the boxed hand belongs to the bottom man in the green cardigan. His green sleeve runs from the hand back to his shoulder. He faces left toward the table, so this is his RIGHT arm. The close-up shows the back of his right hand, palm down on the table, with the fingers pointing to the viewer's left. The thumb is on the viewer's lower side, which is the side of his own left. That is correct for a right hand seen from the back.",
+            "fingers": [
+              "thumb (lower edge, nail visible, pointing left and slightly down)",
+              "index finger (top-left, fingertip with nail)",
+              "middle finger (next to the index, tucked beside it, fingertip with nail)",
+              "ring finger (mostly hidden behind the middle finger, only implied by a knuckle line)",
+              "little finger (hidden behind the others, at the far edge)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Bottom man in green cardigan",
+            "part": "hand 2",
+            "arm": "In the whole picture, the boxed hand belongs to the bottom man in the green cardigan. He faces us, and the green sleeve comes from his shoulder on the viewer's right. That makes it his LEFT arm. The close-up shows the BACK of his left hand, resting on his knee and shin with the fingers pointing down and to the viewer's left. The thumb is on the upper side, the side nearer his body.",
+            "fingers": [
+              "thumb: short, upper edge of the hand, nail visible, lying on the trouser leg",
+              "index finger: the long finger at the lower left, nail visible",
+              "middle finger: just below the index, nail visible",
+              "ring finger: the shorter fingertip nearest the shoe",
+              "little finger: hidden behind the other fingers and the shoe"
+            ],
+            "pass": true,
+            "problems": [
+              "No clear anatomical fault. There are four digits plus a hidden little finger, which is never more than five.",
+              "The thumb is a bit short and stubby. A few stray strokes run across the trousers beside it.",
+              "The fingertips overlap the shoe, so the lower edge of the hand is a little muddy, but it still reads as one hand.",
+              "The wrist joins the green sleeve cleanly and does not look broken."
+            ]
+          },
+          {
+            "who": "Bottom man in green cardigan",
+            "part": "feet",
+            "legs": "The man faces the viewer, so his RIGHT leg is on the picture's left (near the table edge) and his LEFT leg is on the picture's right, mostly hidden by his arm and sweater. The inner side of the right leg faces picture-right. The inner side of the left leg faces picture-left. The knees are bent and angled toward the lower left.",
+            "feet": [
+              {
+                "leg": "right (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "left (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "Person at left edge (arm only, cropped)",
+            "part": "hand 1",
+            "arm": "The arm enters from the left edge of the picture in a white sleeve and reaches across to the bottle. The shoulder and body are cut off, so I can't tell whose arm it is. The person seems to face right, across the table, which would make this their left arm. We see the back of the hand, and the thumb should be on the upper side, nearest the bottle's neck. This is only a best guess.",
+            "fingers": [
+              "One thick digit with a nail, pointing right and lying across the bottle. It could be the thumb or the index finger.",
+              "No other fingers are drawn: no middle, ring or little finger. They aren't wrapped around the bottle or visible behind it."
+            ],
+            "pass": false,
+            "problems": [
+              "I can see only one finger, and I can't tell whether it is a thumb or an index finger.",
+              "The other fingers are missing. The one finger lies in front of the bottle, so the others should show in front of it or wrap round its edge, but they don't.",
+              "The hand is a mitten-like wedge of back-of-hand with one stub on it. It doesn't read as a real hand gripping the bottle.",
+              "The wrist is wide and swollen where it meets the sleeve cuff, and the join looks awkward.",
+              "The arm is cropped at the left edge, so I can't confirm whose arm it is or which side the thumb should be on."
+            ]
+          }
+        ],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "A Sharper Kind of Sparkle",
+      "angle": "one-point interior looking into an open fridge",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "the cap on the single open bottle",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour, one cel-shadow tone per surface, stepped bands for glows, thin hatched texture, risograph print feel with paper grain. Strict one-point interior perspective down a tall narrow central column, 40% of the width, running top to bottom: the inside of an open fridge at night, glowing in stepped bands of pale #EEF6E9 light, shelves stacked with green (#3FAE49) bottles of pickle soda, jars of gherkins, a small string of Christmas lights tucked along the top shelf, droplets of condensation drawn as short lines, one bottle standing slightly forward with bubbles rising in tiny circles. The left 30% and right 30% strips are plain flat dark maroon (#3B0D12) ground the whole height, with no detail, line or texture. No people. Hard-edged shadows on shelf undersides in a darker green shade. Palette only: #3FAE49, #EEF6E9, #9A7070, #3B0D12, black, white and their tints and shades. The cap on the single open bottle is solid sugarplum (#D45CFF), the only sugarplum thing in the whole image; it is the focal point. No text, letters, labels or logos anywhere.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Pass the Brine",
+      "angle": "slight fish-eye view of a deli interior",
+      "headlineZone": "middle",
+      "highlightElement": "the lid of one pickle jar on the counter",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small breaks, flat colour, one cel-shadow tone per surface, thin hatching texture, risograph print feel with paper grain, calm and observant. Slight fish-eye view of a corner deli at Christmas, edges curving. A plain flat pale #EEF6E9 band across the middle third, edge to edge, has no detail and nothing crosses it. Above the band: tall shelves curving at the edges, packed with jars of pickles and green fizzy bottles, a garland of tiny lights, and a small shopper seen from behind in profile-turned pose, skin #5E3F3F, hoop earring, snug pale beanie, cropped fuzzy half-zip fleece in green with kangaroo pocket, very wide balloon-leg trousers pooling over chunky trail sneakers, small crossbody pouch; five-fingered hand reaching to a jar. Below the band: the wooden counter in sharp perspective with a crate of bottles, a stack of jars, a paper bag and a pair of glasses, wood grain drawn in thin lines, maroon (#3B0D12) shadows. Palette: #3FAE49, #EEF6E9, #9A7070, #3B0D12, black, white and tints and shades. The lid of one pickle jar on the counter is solid sugarplum (#D45CFF), the only sugarplum thing in the whole image; it is the focal point. No text or logos.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [
+          {
+            "who": "person in green jacket and pale baggy pants, seen from behind, reaching to shelf",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.415,
+                0.105,
+                0.66,
+                0.2
+              ],
+              [
+                0.42,
+                0.255,
+                0.47,
+                0.3
+              ]
+            ],
+            "feetBox": [
+              0.43,
+              0.31,
+              0.6,
+              0.39
+            ]
+          }
+        ],
+        "closeups": [
+          {
+            "who": "person in green jacket and pale baggy pants, seen from behind, reaching to shelf",
+            "part": "hand 1",
+            "arm": "Boxed hand: the arm of the person in the green jacket, who is seen from behind. Tracing the raised arm back, it comes from the shoulder on the viewer's right. Because the person faces away from us, that is their RIGHT arm. We see the BACK of the right hand, with the fingers pointing up and toward the shelf. The thumb is on the viewer's left, on the side nearest the person's head.",
+            "fingers": [
+              "thumb (viewer's left, short, angled out from the palm edge)",
+              "index finger",
+              "middle finger (longest)",
+              "ring finger",
+              "little finger (viewer's right edge, partly tucked against the jar)"
+            ],
+            "pass": true,
+            "problems": []
+          },
+          {
+            "who": "person in green jacket and pale baggy pants, seen from behind, reaching to shelf",
+            "part": "hand 2",
+            "arm": "The boxed hand belongs to the person in the green jacket, seen from behind. The arm hangs down at the viewer's left, and it traces up to the left shoulder. The raised arm on the viewer's right is their right arm, so this is their LEFT arm. We see the back of the left hand, and the thumb should be on the viewer's right, towards the body.",
+            "fingers": [
+              "thumb (mostly hidden, tucked on the inner side towards the body, at the viewer's right)",
+              "index (curled, only a short line visible)",
+              "middle (curled, only a short line visible)",
+              "ring (curled, hidden behind the others)",
+              "little (curled, hidden at the outer edge)"
+            ],
+            "pass": true,
+            "problems": [
+              "The hand is simplified and mitten-like. The curled fingers are only hinted at by 2-3 short lines at the lower right.",
+              "No more than five fingers are visible, and there is no second thumb.",
+              "The wrist and cuff join cleanly, so the wrist doesn't look broken.",
+              "The fingers and thumb are not fused or forked in a way that breaks the hand, so I accept it as a relaxed, hanging left hand."
+            ]
+          },
+          {
+            "who": "person in green jacket and pale baggy pants, seen from behind, reaching to shelf",
+            "part": "feet",
+            "legs": "Seen from behind: the person's LEFT leg is on the picture's left and their RIGHT leg is on the picture's right. The inner side of the left leg faces picture-right. The inner side of the right leg faces picture-left. The legs are close together and overlap slightly.",
+            "feet": [
+              {
+                "leg": "left (picture left)",
+                "insideSide": "right",
+                "facesOtherLeg": true
+              },
+              {
+                "leg": "right (picture right)",
+                "insideSide": "left",
+                "facesOtherLeg": true
+              }
+            ],
+            "pass": true,
+            "problems": []
+          }
+        ],
+        "draws": 2
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

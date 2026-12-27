@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-27",
+    "issue": 86,
+    "colour": "Teal",
+    "headline": "Deck the Glass with Brine",
+    "bg": "#3FAE49",
+    "thumb": "https://images.unsplash.com/photo-1627861446476-42fd9925e151?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+    "display": "DM Serif Display",
+    "text": "Courier Prime",
+    "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Courier+Prime&display=swap"
+  },
+  {
     "date": "2026-12-26",
     "issue": 85,
     "colour": "Blue",

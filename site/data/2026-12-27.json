@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-27",
+  "issue": 86,
+  "generatedAt": "2026-12-27T05:18:20.696Z",
+  "colour": {
+    "name": "Teal",
+    "yesterday": "Blue",
+    "tomorrow": "Jade"
+  },
+  "story": {
+    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+    "summary": "Pickle-flavoured soft drinks are selling well this Christmas as adults look for alcohol-free options that are less sweet. Drinks with briny, complex flavours are being offered as a grown-up alternative to sugary fizz.",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+    "published": "2026-12-26T12:00:20.000Z",
+    "theme": "festive food and drink",
+    "mentions": []
+  },
+  "headlines": [
+    "Deck the Glass with Brine",
+    "Pass the Brine",
+    "A Sharper Kind of Sparkle"
+  ],
+  "sublines": [
+    "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+    "Sellers say savoury, briny flavours feel more grown-up than sugary fizz at the festive table.",
+    "From deli jars to the drinks shelf, the sour taste of the pickle has found a new role."
+  ],
+  "palette": {
+    "name": "Christmas · Ivy",
+    "colours": [
+      "#3FAE49",
+      "#EEF6E9",
+      "#9A7070",
+      "#3B0D12"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#3FAE49",
+      "steps": [
+        "#2C7F33",
+        "#36993F",
+        "#9CCB9F",
+        "#CEE3CF"
+      ]
+    },
+    {
+      "colour": "#EEF6E9",
+      "steps": [
+        "#AFB5AB",
+        "#D2D9CD",
+        "#F3F9F0",
+        "#F8FBF7"
+      ]
+    },
+    {
+      "colour": "#9A7070",
+      "steps": [
+        "#705050",
+        "#876262",
+        "#C0ACAC",
+        "#DED5D5"
+      ]
+    },
+    {
+      "colour": "#3B0D12",
+      "steps": [
+        "#29070A",
+        "#330A0E",
+        "#9C9696",
+        "#CECCCC"
+      ]
+    }
+  ],
+  "festive": {
+    "day": 4,
+    "of": 12,
+    "title": "The Twelve Posters of Christmas",
+    "name": "Ivy",
+    "wheel": [
+      [
+        "Holly",
+        "#D7263D"
+      ],
+      [
+        "Spruce",
+        "#1E9E5A"
+      ],
+      [
+        "Cranberry",
+        "#B3123E"
+      ],
+      [
+        "Ivy",
+        "#3FAE49"
+      ],
+      [
+        "Poinsettia",
+        "#E8323C"
+      ],
+      [
+        "Mistletoe",
+        "#8CC63F"
+      ],
+      [
+        "Robin",
+        "#E04A2F"
+      ],
+      [
+        "Fir",
+        "#13A05F"
+      ],
+      [
+        "Ruby",
+        "#C21E56"
+      ],
+      [
+        "Mint",
+        "#3DDC97"
+      ],
+      [
+        "Scarlet",
+        "#F0302A"
+      ],
+      [
+        "Laurel",
+        "#4C9A2A"
+      ]
+    ]
+  },
+  "type": {
+    "id": "dm-serif",
+    "display": "DM Serif Display",
+    "text": "Courier Prime",
+    "reason": "DM Serif Display gives a bold, appetising, deli-sign confidence, while Courier Prime adds a dry, label-like note for the facts.",
+    "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Courier+Prime&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/DM+Serif+Display",
+    "textUrl": "https://fonts.google.com/specimen/Courier+Prime"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:Cac5P_x4jaI",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white garlic and green vegetable in clear glass jar",
+      "credit": "Townsend Walton",
+      "creditUrl": "https://unsplash.com/@twalton?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-garlic-and-green-vegetable-in-clear-glass-jar-Cac5P_x4jaI?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white garlic and green vegetable in clear glass jar",
+      "thumb": "https://images.unsplash.com/photo-1627861446476-42fd9925e151?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1627861446476-42fd9925e151?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-27/design-01-2160.jpg"
+    },
+    {
+      "id": "met:436305",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Still Life, probably ca. 1625–30",
+      "credit": "Georg Flegel",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/436305",
+      "page": "https://www.metmuseum.org/art/collection/search/436305",
+      "alt": "Still Life",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25893-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-25893-001.jpg",
+      "local": "media/2026-12-27/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:TZw891-oMio",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "clear glass jars with candies",
+      "credit": "little plant",
+      "creditUrl": "https://unsplash.com/@little_plant?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/clear-glass-jars-with-candies-TZw891-oMio?utm_source=daily_poster&utm_medium=referral",
+      "alt": "clear glass jars with candies",
+      "thumb": "https://images.unsplash.com/photo-1610602925036-1d81bb50065a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1610602925036-1d81bb50065a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-27/design-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:sof4ZmR007I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a close up of a green glass vase",
+      "credit": "Michael Hamments",
+      "creditUrl": "https://unsplash.com/@35mmtodgt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-green-glass-vase-sof4ZmR007I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close up of a green glass vase",
+      "thumb": "https://images.unsplash.com/photo-1698768180145-1c9ef11fa938?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1698768180145-1c9ef11fa938?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-27/design-04-2160.jpg"
+    },
+    {
+      "id": "met:436052",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Madonna and Child, ca. 1480",
+      "credit": "Carlo Crivelli",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/436052",
+      "page": "https://www.metmuseum.org/art/collection/search/436052",
+      "alt": "Madonna and Child",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19298-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-19298-001.jpg",
+      "local": "media/2026-12-27/image-05-2160.jpg"
+    },
+    {
+      "id": "met:329827",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Small High-shouldered Jar with Lugs, ca. 3100–2650 B.C.",
+      "credit": "Unknown artist",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/329827",
+      "page": "https://www.metmuseum.org/art/collection/search/329827",
+      "alt": "Small High-shouldered Jar with Lugs",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-2021_41_59_EGDP032107.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-2021_41_59_EGDP032107.jpg",
+      "local": "media/2026-12-27/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:BDED1b89WVw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Row of vintage green bottles illuminated in dim light",
+      "credit": "Heng Chiu",
+      "creditUrl": "https://unsplash.com/@chiuchuuu?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/row-of-vintage-green-bottles-illuminated-in-dim-light-BDED1b89WVw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Row of vintage green bottles illuminated in dim light",
+      "thumb": "https://images.unsplash.com/photo-1785167011580-daf4b7db7929?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1785167011580-daf4b7db7929?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-27/design-07-2160.jpg"
+    },
+    {
+      "id": "unsplash:ZkSdV-Z7x98",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "green chili peppers in can",
+      "credit": "SuckerPunch Gourmet",
+      "creditUrl": "https://unsplash.com/@suckerpunchgourmet?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/green-chili-peppers-in-can-ZkSdV-Z7x98?utm_source=daily_poster&utm_medium=referral",
+      "alt": "green chili peppers in can",
+      "thumb": "https://images.unsplash.com/photo-1621378581627-4600ab002f84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1621378581627-4600ab002f84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-27/design-08-2160.jpg"
+    },
+    {
+      "id": "met:59126",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Kappa with a cucumber, 19th century",
+      "credit": "Japan",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/59126",
+      "page": "https://www.metmuseum.org/art/collection/search/59126",
+      "alt": "Kappa with a cucumber",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-10_211_1961-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-10_211_1961-001.jpg",
+      "local": "media/2026-12-27/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:IKGYHwbWhPQ",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Festive table setting with christmas lights and decorations",
+      "credit": "Dragon White Munthe",
+      "creditUrl": "https://unsplash.com/@fotomagi?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/festive-table-setting-with-christmas-lights-and-decorations-IKGYHwbWhPQ?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Festive table setting with christmas lights and decorations",
+      "thumb": "https://images.unsplash.com/photo-1763463608554-1a1d7ec7147b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVzdGl2ZSUyMHRhYmxlJTIwZ3JlZW58ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1763463608554-1a1d7ec7147b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVzdGl2ZSUyMHRhYmxlJTIwZ3JlZW58ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-27/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:FXfUYwQi9lc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fairy lights",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-27/design-11-2160.jpg"
+    },
+    {
+      "id": "unsplash:nk6vQ7Ma-Kw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "turned on string light",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-27/design-12-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:Jo2keEVcwJw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Small air bubbles suspended in a dark green liquid",
+      "credit": "James Lee",
+      "creditUrl": "https://unsplash.com/@picsbyjameslee?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/air-bubbles-in-green-liquid-Jo2keEVcwJw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Small air bubbles suspended in a dark green liquid",
+      "thumb": "https://images.unsplash.com/photo-1593900154763-1db4833d1784?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBnbGFzcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1593900154763-1db4833d1784?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBnbGFzcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:k4Lt0CjUnb0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "João Vítor Duarte",
+      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODM0ODcwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODM0ODcwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:book_pattern",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Book Pattern",
+      "credit": "Rob Tuytel",
+      "creditUrl": "https://polyhaven.com/a/book_pattern",
+      "page": "https://polyhaven.com/a/book_pattern",
+      "alt": "Book Pattern texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/book_pattern.png?width=480&height=480",
+      "src": "https://cdn.polyhaven.com/asset_img/thumbs/book_pattern.png?width=480&height=480",
+      "local": "media/2026-12-27/texture-03-2160.jpg"
+    },
+    {
+      "id": "polyhaven:painted_concrete",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Painted Concrete",
+      "credit": "Dario Barresi, Dimitrios Savva",
+      "creditUrl": "https://polyhaven.com/a/painted_concrete",
+      "page": "https://polyhaven.com/a/painted_concrete",
+      "alt": "Painted Concrete texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_concrete.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_concrete/painted_concrete_diff_2k.jpg",
+      "local": "media/2026-12-27/texture-04-2160.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "pickle jar",
+      "material": "green tinted glass with polished steel lid",
+      "image": "media/2026-12-27/object-1.png",
+      "thumb": "media/2026-12-27/object-1-thumb.png",
+      "model": {
+        "title": "Mason Jar",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-0334d2d16bdb4310b84a973b9a696b13",
+        "licence": "CC Attribution",
+        "creator": "GlowKitty",
+        "creatorUrl": "https://sketchfab.com/GlowKitty"
+      },
+      "texture": null
+    },
+    {
+      "name": "cucumber",
+      "material": "weathered green stone",
+      "image": "media/2026-12-27/object-2.png",
+      "thumb": "media/2026-12-27/object-2-thumb.png",
+      "model": {
+        "title": "Cucumber",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-9231e77e152d4e54b1673eae6686ba0d",
+        "licence": "CC Attribution",
+        "creator": "ruda5",
+        "creatorUrl": "https://sketchfab.com/ruda5"
+      },
+      "texture": {
+        "title": "Lichen Rock",
+        "url": "https://polyhaven.com/a/lichen_rock"
+      }
+    },
+    {
+      "name": "christmas bauble",
+      "material": "polished brass",
+      "image": "media/2026-12-27/object-3.png",
+      "thumb": "media/2026-12-27/object-3-thumb.png",
+      "model": {
+        "title": "Christmas Ornament",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-4e4cb72e1acc4f538f37f46bfe1a2905",
+        "licence": "CC Attribution",
+        "creator": "saltyshiro",
+        "creatorUrl": "https://sketchfab.com/saltyshiro"
+      },
+      "texture": {
+        "title": "Crepe Satin",
+        "url": "https://polyhaven.com/a/crepe_satin"
+      }
+    }
+  ]
+}

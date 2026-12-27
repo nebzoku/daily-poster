@@ -387,7 +387,12 @@
         "creator": "GlowKitty",
         "creatorUrl": "https://sketchfab.com/GlowKitty"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-27/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "cucumber",
@@ -405,6 +410,11 @@
       "texture": {
         "title": "Lichen Rock",
         "url": "https://polyhaven.com/a/lichen_rock"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-27/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -423,6 +433,11 @@
       "texture": {
         "title": "Crepe Satin",
         "url": "https://polyhaven.com/a/crepe_satin"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-27/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

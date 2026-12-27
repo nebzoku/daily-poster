@@ -71,6 +71,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 083 Ninety-Four Billion Letters of Mistletoe, making-of reel of 3C (Ben, 24 Dec: the reel is 3C's; made 26 Dec when he asked for today's reel; artboard-first, 23.9 s, with the ink close-up; site/media/ig/083-ninety-four-billion-letters-of-mistletoe-making-of.mp4) | 24 Dec | 26 Dec | Sat 26 Dec, evening | sent to Ben 26 Dec |
 | 084 When the Crabs Come Marching, making-of reel of 1B (2B leads the carousel, Round 86; artboard-first, 23.3 s, with the ink close-up; site/media/ig/084-when-the-crabs-come-marching-making-of.mp4) | 25 Dec | 27 Dec | Sun 27 Dec, 17:00 | sent to Ben 25 Dec |
 | 085 Dreaming of a White Summer, making-of reel of 3A (Ben, 26 Dec: concept 3 gets the reel; 1B leads the carousel, Round 86; artboard-first, remade 26 Dec (Ben: the grid lines and dots going in, then only the changed rectangles, STYLE Round 110), 29.4 s, with the ink close-up; site/media/ig/085-dreaming-of-a-white-summer-making-of.mp4) | 26 Dec | 28 Dec | Mon 28 Dec, 17:00 | sent to Ben 26 Dec (remade version) |
+| 086 Deck the Glass with Brine, making-of reel of 1B (3C leads the carousel, Round 86; artboard-first, 17.1 s, the no-graph arm of the node-graph trial; site/media/ig/086-deck-the-glass-with-brine-making-of.mp4) | 27 Dec | 29 Dec | Tue 29 Dec, 17:00 | sent to Ben 27 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

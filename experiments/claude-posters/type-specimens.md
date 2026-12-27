@@ -282,3 +282,14 @@ Page: https://pangrampangram.com/products/kyoto (fonts in use: Matchi, Innovatio
 ## Neue Machina, used 085 c1 (26 Dec 2026)
 - Plain Ultrabold (the heaviest cut in the library), sentence case as the specimens set it, 232 px, one word per line
   stretched alternating L/R; the flat engineered tops take the snow cells well. Plain Regular at 16 px for small type.
+
+## Formula, used 086 c1 (27 Dec 2026)
+- Condensed Black, sentence case (the specimen's case), the whole headline "Deck the glass with brine" on ONE line at
+  display size, edge to edge (word spaces opened a little with spreadWords): the Condensed width is what lets a
+  five-word headline sit in a thin band above an illustration. Holds tight under riso on uncoated. Small type in
+  Neue Montreal Text Book from its pairing list.
+
+## Eiko, used 086 c2 (27 Dec 2026)
+- Heavy, sentence case, 2 lines split top and bottom over an illustration, letters flipping pale/dark by what they
+  cross. Letterpress on smooth keeps the hairlines; varnish-ink (tried first) greyed the pale letters on a dark ground
+  into a translucent mauve: avoid varnish-ink for pale type on dark. Small type in Agrandir Regular (from the pairing list).

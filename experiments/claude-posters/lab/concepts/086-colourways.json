@@ -1,0 +1,815 @@
+{
+ "c1": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-01.png",
+   "font": "PPFormula-CondensedBlack",
+   "weight": 400,
+   "text_font": "PPNeueMontrealText-Book",
+   "caps": false,
+   "lines": [
+    "Deck the glass with brine"
+   ],
+   "sides": [
+    "L"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#3B0D12": "#F8FBF7",
+    "#330A0E": "#F8FBF7",
+    "#29070A": "#F3F9F0"
+   },
+   "typeCol": "#3B0D12",
+   "ground": "#F8FBF7",
+   "highlight": "#D45CFF"
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-01.png",
+   "font": "PPFormula-CondensedBlack",
+   "weight": 400,
+   "text_font": "PPNeueMontrealText-Book",
+   "caps": false,
+   "lines": [
+    "Deck the glass with brine"
+   ],
+   "sides": [
+    "L"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {},
+   "typeCol": "#EEF6E9",
+   "ground": "#3B0D12",
+   "highlight": "#D45CFF"
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-01.png",
+   "font": "PPFormula-CondensedBlack",
+   "weight": 400,
+   "text_font": "PPNeueMontrealText-Book",
+   "caps": false,
+   "lines": [
+    "Deck the glass with brine"
+   ],
+   "sides": [
+    "L"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#3B0D12": "#9A7070",
+    "#9A7070": "#3B0D12",
+    "#29070A": "#705050",
+    "#705050": "#29070A",
+    "#330A0E": "#876262",
+    "#876262": "#330A0E",
+    "#9C9696": "#C0ACAC",
+    "#C0ACAC": "#9C9696",
+    "#CECCCC": "#DED5D5",
+    "#DED5D5": "#CECCCC"
+   },
+   "typeCol": "#3B0D12",
+   "ground": "#9A7070",
+   "highlight": "#D45CFF"
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-01.png",
+   "font": "PPFormula-CondensedBlack",
+   "weight": 400,
+   "text_font": "PPNeueMontrealText-Book",
+   "caps": false,
+   "lines": [
+    "Deck the glass with brine"
+   ],
+   "sides": [
+    "L"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#8C8C88",
+    "#6B6B67",
+    "#7D7D79",
+    "#B4B4B0",
+    "#CFCFCB",
+    "#E2E2DE",
+    "#ABABA7",
+    "#CACAC6",
+    "#E5E5E1",
+    "#E8E8E4",
+    "#797975",
+    "#5C5C58",
+    "#6D6D69",
+    "#A9A9A5",
+    "#CACAC6",
+    "#262622",
+    "#1E1E1A",
+    "#22221E",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#8C8C88",
+    "#E2E2DE",
+    "#797975",
+    "#262622"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "riso",
+   "stock": "uncoated",
+   "remap": {
+    "#262622": "#E8E8E4",
+    "#22221E": "#E8E8E4",
+    "#1E1E1A": "#E5E5E1"
+   },
+   "typeCol": "#262622",
+   "ground": "#EEECE6",
+   "mono": true,
+   "highlight": "#D45CFF"
+  }
+ },
+ "c2": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-03.png",
+   "font": "PPEiko-Heavy",
+   "weight": 400,
+   "text_font": "PPAgrandir-Regular",
+   "caps": false,
+   "lines": [
+    "A sharper kind",
+    "of sparkle"
+   ],
+   "sides": [
+    "L",
+    "R"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {},
+   "subline2": "Sellers say savoury, briny flavours feel more grown-up than sugary fizz at the festive table.",
+   "ground": "#3B0D12",
+   "highlight": "#D45CFF"
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-03.png",
+   "font": "PPEiko-Heavy",
+   "weight": 400,
+   "text_font": "PPAgrandir-Regular",
+   "caps": false,
+   "lines": [
+    "A sharper kind",
+    "of sparkle"
+   ],
+   "sides": [
+    "L",
+    "R"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#3B0D12": "#9A7070",
+    "#9A7070": "#3B0D12",
+    "#29070A": "#705050",
+    "#705050": "#29070A",
+    "#330A0E": "#876262",
+    "#876262": "#330A0E",
+    "#9C9696": "#C0ACAC",
+    "#C0ACAC": "#9C9696",
+    "#CECCCC": "#DED5D5",
+    "#DED5D5": "#CECCCC"
+   },
+   "subline2": "Sellers say savoury, briny flavours feel more grown-up than sugary fizz at the festive table.",
+   "ground": "#9A7070",
+   "dark": "#3B0D12",
+   "highlight": "#D45CFF"
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-03.png",
+   "font": "PPEiko-Heavy",
+   "weight": 400,
+   "text_font": "PPAgrandir-Regular",
+   "caps": false,
+   "lines": [
+    "A sharper kind",
+    "of sparkle"
+   ],
+   "sides": [
+    "L",
+    "R"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {
+    "#3B0D12": "#F8FBF7",
+    "#330A0E": "#F8FBF7",
+    "#29070A": "#F3F9F0"
+   },
+   "subline2": "Sellers say savoury, briny flavours feel more grown-up than sugary fizz at the festive table.",
+   "ground": "#F8FBF7",
+   "highlight": "#D45CFF"
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-03.png",
+   "font": "PPEiko-Heavy",
+   "weight": 400,
+   "text_font": "PPAgrandir-Regular",
+   "caps": false,
+   "lines": [
+    "A sharper kind",
+    "of sparkle"
+   ],
+   "sides": [
+    "L",
+    "R"
+   ],
+   "split": 1,
+   "layout": "block",
+   "cols": [
+    "#8C8C88",
+    "#6B6B67",
+    "#7D7D79",
+    "#B4B4B0",
+    "#CFCFCB",
+    "#E2E2DE",
+    "#ABABA7",
+    "#CACAC6",
+    "#E5E5E1",
+    "#E8E8E4",
+    "#797975",
+    "#5C5C58",
+    "#6D6D69",
+    "#A9A9A5",
+    "#CACAC6",
+    "#262622",
+    "#1E1E1A",
+    "#22221E",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#8C8C88",
+    "#E2E2DE",
+    "#797975",
+    "#262622"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "remap": {},
+   "subline2": "Sellers say savoury, briny flavours feel more grown-up than sugary fizz at the festive table.",
+   "ground": "#262622",
+   "highlight": "#D45CFF",
+   "mono": true,
+   "dark": "#262622",
+   "pale": "#ECECE8"
+  }
+ },
+ "c3": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-04.png",
+   "font": "DM Serif Display",
+   "weight": 400,
+   "text_font": "Courier Prime",
+   "caps": false,
+   "lines": [
+    "Pass",
+    "the brine"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "bleed",
+   "stock": "newsprint",
+   "remap": {},
+   "zoom": 1.16,
+   "typeCol": "#3B0D12",
+   "ground": "#EEF6E9",
+   "highlight": "#D45CFF",
+   "headW": 550
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-04.png",
+   "font": "DM Serif Display",
+   "weight": 400,
+   "text_font": "Courier Prime",
+   "caps": false,
+   "lines": [
+    "Pass",
+    "the brine"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "bleed",
+   "stock": "newsprint",
+   "remap": {
+    "#EEF6E9": "#3B0D12",
+    "#3B0D12": "#EEF6E9",
+    "#AFB5AB": "#29070A",
+    "#29070A": "#AFB5AB",
+    "#D2D9CD": "#330A0E",
+    "#330A0E": "#D2D9CD",
+    "#F3F9F0": "#9C9696",
+    "#9C9696": "#F3F9F0",
+    "#F8FBF7": "#CECCCC",
+    "#CECCCC": "#F8FBF7"
+   },
+   "zoom": 1.16,
+   "typeCol": "#EEF6E9",
+   "ground": "#3B0D12",
+   "highlight": "#D45CFF",
+   "bandDark": true,
+   "headW": 550
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-04.png",
+   "font": "DM Serif Display",
+   "weight": 400,
+   "text_font": "Courier Prime",
+   "caps": false,
+   "lines": [
+    "Pass",
+    "the brine"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#3FAE49",
+    "#2C7F33",
+    "#36993F",
+    "#9CCB9F",
+    "#CEE3CF",
+    "#EEF6E9",
+    "#AFB5AB",
+    "#D2D9CD",
+    "#F3F9F0",
+    "#F8FBF7",
+    "#9A7070",
+    "#705050",
+    "#876262",
+    "#C0ACAC",
+    "#DED5D5",
+    "#3B0D12",
+    "#29070A",
+    "#330A0E",
+    "#9C9696",
+    "#CECCCC",
+    "#000000",
+    "#FFFFFF",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#3FAE49",
+    "#EEF6E9",
+    "#9A7070",
+    "#3B0D12"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "bleed",
+   "stock": "newsprint",
+   "remap": {
+    "#9A7070": "#3B0D12",
+    "#3B0D12": "#9A7070",
+    "#705050": "#29070A",
+    "#29070A": "#705050",
+    "#876262": "#330A0E",
+    "#330A0E": "#876262",
+    "#C0ACAC": "#9C9696",
+    "#9C9696": "#C0ACAC",
+    "#DED5D5": "#CECCCC",
+    "#CECCCC": "#DED5D5"
+   },
+   "zoom": 1.16,
+   "typeCol": "#3B0D12",
+   "ground": "#EEF6E9",
+   "highlight": "#D45CFF",
+   "headW": 550
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-27/scamp-04.png",
+   "font": "DM Serif Display",
+   "weight": 400,
+   "text_font": "Courier Prime",
+   "caps": false,
+   "lines": [
+    "Pass",
+    "the brine"
+   ],
+   "sides": [
+    "C",
+    "C"
+   ],
+   "split": 2,
+   "layout": "middle",
+   "cols": [
+    "#8C8C88",
+    "#6B6B67",
+    "#7D7D79",
+    "#B4B4B0",
+    "#CFCFCB",
+    "#E2E2DE",
+    "#ABABA7",
+    "#CACAC6",
+    "#E5E5E1",
+    "#E8E8E4",
+    "#797975",
+    "#5C5C58",
+    "#6D6D69",
+    "#A9A9A5",
+    "#CACAC6",
+    "#262622",
+    "#1E1E1A",
+    "#22221E",
+    "#93938F",
+    "#C1C1BD",
+    "#12120E",
+    "#ECECE8",
+    "#D45CFF"
+   ],
+   "palette": [
+    "#8C8C88",
+    "#E2E2DE",
+    "#797975",
+    "#262622"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 086)",
+    "(Sunday 27 December)",
+    "(The Guardian)",
+    "(Day 4 of 12)"
+   ],
+   "subline": "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
+   "finish": "bleed",
+   "stock": "newsprint",
+   "remap": {},
+   "zoom": 1.16,
+   "typeCol": "#262622",
+   "ground": "#EEECE6",
+   "mono": true,
+   "highlight": "#D45CFF",
+   "headW": 550
+  }
+ }
+}

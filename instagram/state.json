@@ -972,6 +972,17 @@
       "slot": "2026-12-27 08:00",
       "at": "2026-12-27T08:12:07.394Z",
       "id": "18122902777792253,17921601177492201,18116867822270157,17967090465000575,17916589914669892,18123528155072991,17892094065627147,18355304596258904,17983837646946802"
+    },
+    "poster:showcase/085-snow-falls-on-the-southern-summer.jpg": {
+      "slot": "2026-12-27 10:30",
+      "at": "2026-12-27T11:11:46.606Z",
+      "id": "18077359151633174"
+    },
+    "poster:showcase/085-dreaming-of-a-white-summer.jpg": {
+      "slot": "2026-12-27 10:30",
+      "at": "2026-12-27T11:11:46.606Z",
+      "id": "18077359151633174",
+      "in": "poster:showcase/085-snow-falls-on-the-southern-summer.jpg"
     }
   },
   "slots": {
@@ -1002,7 +1013,8 @@
     "2026-12-25 10:30": "poster:showcase/083-mistletoe-and-genome.jpg",
     "2026-12-26 08:00": "stories:2026-12-26",
     "2026-12-26 10:30": "poster:showcase/084-deck-the-island-in-red.jpg",
-    "2026-12-27 08:00": "stories:2026-12-27"
+    "2026-12-27 08:00": "stories:2026-12-27",
+    "2026-12-27 10:30": "poster:showcase/085-snow-falls-on-the-southern-summer.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

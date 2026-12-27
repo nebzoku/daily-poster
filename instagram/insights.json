@@ -4024,14 +4024,14 @@
           "comments": 0
         },
         "2026-12-27": {
-          "likes": 80,
+          "likes": 81,
           "comments": 0
         }
       },
       "trial": null
     }
   },
-  "updated": "2026-12-27T10:13:12.425Z",
+  "updated": "2026-12-27T11:13:55.762Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -12345,6 +12345,19 @@
         },
         "2026-12-27": {
           "likes": 3,
+          "comments": 0
+        }
+      }
+    },
+    "18077359151633174": {
+      "id": "18077359151633174",
+      "permalink": "https://www.instagram.com/p/DhcymqOjjLc/",
+      "posted": "2026-12-27T11:11:41+0000",
+      "title": "Snow Falls on the Southern Summer",
+      "issue": "085",
+      "history": {
+        "2026-12-27": {
+          "likes": 0,
           "comments": 0
         }
       }

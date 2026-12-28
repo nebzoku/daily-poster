@@ -385,7 +385,12 @@
         "creator": "Mehdi Shahsavan",
         "creatorUrl": "https://sketchfab.com/ahmagh2e"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-28/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "disco ball",
@@ -400,7 +405,12 @@
         "creator": "tsutomu.saito",
         "creatorUrl": "https://sketchfab.com/tsutomu.saito"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-28/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "trumpet",
@@ -415,7 +425,12 @@
         "creator": "Kagelok",
         "creatorUrl": "https://sketchfab.com/Kagelok"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-28/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

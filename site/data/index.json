@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-28",
+    "issue": 87,
+    "colour": "Jade",
+    "headline": "Party Like It's December",
+    "bg": "#E8323C",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820730.jpg",
+    "display": "Bodoni Moda",
+    "text": "Jost",
+    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap"
+  },
+  {
     "date": "2026-12-27",
     "issue": 86,
     "colour": "Teal",

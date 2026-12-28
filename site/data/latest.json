@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-27",
-  "issue": 86,
-  "generatedAt": "2026-12-27T05:18:20.696Z",
+  "date": "2026-12-28",
+  "issue": 87,
+  "generatedAt": "2026-12-28T05:14:46.369Z",
   "colour": {
-    "name": "Teal",
-    "yesterday": "Blue",
-    "tomorrow": "Jade"
+    "name": "Jade",
+    "yesterday": "Teal",
+    "tomorrow": "Green"
   },
   "story": {
-    "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
-    "summary": "Pickle-flavoured soft drinks are selling well this Christmas as adults look for alcohol-free options that are less sweet. Drinks with briny, complex flavours are being offered as a grown-up alternative to sugary fizz.",
-    "source": "The Guardian",
-    "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
-    "published": "2026-12-26T12:00:20.000Z",
-    "theme": "festive food and drink",
+    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "summary": "In Nigeria, December has become 'Detty December', a month-long season of parties, concerts and gatherings. With money tight, people are finding inventive, low-cost ways to join in the celebrations.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-27T00:03:03.000Z",
+    "theme": "festive season parties and music",
     "mentions": []
   },
   "headlines": [
-    "Deck the Glass with Brine",
-    "Pass the Brine",
-    "A Sharper Kind of Sparkle"
+    "Party Like It's December",
+    "The Month That Never Sleeps",
+    "Thirty-One Nights of Music"
   ],
   "sublines": [
-    "Pickle-flavoured drinks are in demand this Christmas as adults look for alcohol-free alternatives to sweet soft drinks.",
-    "Sellers say savoury, briny flavours feel more grown-up than sugary fizz at the festive table.",
-    "From deli jars to the drinks shelf, the sour taste of the pickle has found a new role."
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
+    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
+    "Friends share costs, gather at home and make the most of free events when the music starts."
   ],
   "palette": {
-    "name": "Christmas · Ivy",
+    "name": "Christmas · Poinsettia",
     "colours": [
-      "#3FAE49",
-      "#EEF6E9",
-      "#9A7070",
-      "#3B0D12"
+      "#E8323C",
+      "#FBEFE6",
+      "#5F7F6C",
+      "#0B2E24"
     ]
   },
   "always": [
@@ -40,53 +40,53 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Sugarplum",
-    "hex": "#D45CFF",
+    "name": "Frost",
+    "hex": "#5FD0FF",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#3FAE49",
+      "colour": "#E8323C",
       "steps": [
-        "#2C7F33",
-        "#36993F",
-        "#9CCB9F",
-        "#CEE3CF"
+        "#AA2229",
+        "#CC2B34",
+        "#EF9A9C",
+        "#F6CDCE"
       ]
     },
     {
-      "colour": "#EEF6E9",
+      "colour": "#FBEFE6",
       "steps": [
-        "#AFB5AB",
-        "#D2D9CD",
-        "#F3F9F0",
-        "#F8FBF7"
+        "#B9B0A9",
+        "#DDD2CA",
+        "#FCF4EE",
+        "#FDF9F5"
       ]
     },
     {
-      "colour": "#9A7070",
+      "colour": "#5F7F6C",
       "steps": [
-        "#705050",
-        "#876262",
-        "#C0ACAC",
-        "#DED5D5"
+        "#445C4D",
+        "#536F5E",
+        "#A6B3AB",
+        "#D2D8D4"
       ]
     },
     {
-      "colour": "#3B0D12",
+      "colour": "#0B2E24",
       "steps": [
-        "#29070A",
-        "#330A0E",
-        "#9C9696",
-        "#CECCCC"
+        "#061F17",
+        "#08271E",
+        "#959998",
+        "#CCCDCC"
       ]
     }
   ],
   "festive": {
-    "day": 4,
+    "day": 5,
     "of": 12,
     "title": "The Twelve Posters of Christmas",
-    "name": "Ivy",
+    "name": "Poinsettia",
     "wheel": [
       [
         "Holly",
@@ -139,13 +139,13 @@
     ]
   },
   "type": {
-    "id": "dm-serif",
-    "display": "DM Serif Display",
-    "text": "Courier Prime",
-    "reason": "DM Serif Display gives a bold, appetising, deli-sign confidence, while Courier Prime adds a dry, label-like note for the facts.",
-    "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Courier+Prime&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/DM+Serif+Display",
-    "textUrl": "https://fonts.google.com/specimen/Courier+Prime"
+    "id": "bodoni-moda",
+    "display": "Bodoni Moda",
+    "text": "Jost",
+    "reason": "Bodoni's high-contrast glamour gives the headlines a party-night sparkle, while Jost keeps the facts clean and modern.",
+    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Bodoni+Moda",
+    "textUrl": "https://fonts.google.com/specimen/Jost"
   },
   "grid": {
     "format": "A-size",
@@ -163,134 +163,134 @@
   },
   "images": [
     {
-      "id": "unsplash:Cac5P_x4jaI",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "white garlic and green vegetable in clear glass jar",
-      "credit": "Townsend Walton",
-      "creditUrl": "https://unsplash.com/@twalton?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-garlic-and-green-vegetable-in-clear-glass-jar-Cac5P_x4jaI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white garlic and green vegetable in clear glass jar",
-      "thumb": "https://images.unsplash.com/photo-1627861446476-42fd9925e151?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1627861446476-42fd9925e151?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-27/design-01-2160.jpg"
-    },
-    {
-      "id": "met:436305",
+      "id": "met:335373",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Still Life, probably ca. 1625–30",
-      "credit": "Georg Flegel",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/436305",
-      "page": "https://www.metmuseum.org/art/collection/search/436305",
-      "alt": "Still Life",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-25893-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-25893-001.jpg",
-      "local": "media/2026-12-27/image-02-2160.jpg"
+      "title": "Masquerade, 1868",
+      "credit": "Mariano Fortuny Marsal",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/335373",
+      "page": "https://www.metmuseum.org/art/collection/search/335373",
+      "alt": "Masquerade",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820730.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP820730.jpg",
+      "local": "media/2026-12-28/image-01-2160.jpg"
     },
     {
-      "id": "unsplash:TZw891-oMio",
+      "id": "unsplash:W1FvES4U07I",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "clear glass jars with candies",
-      "credit": "little plant",
-      "creditUrl": "https://unsplash.com/@little_plant?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/clear-glass-jars-with-candies-TZw891-oMio?utm_source=daily_poster&utm_medium=referral",
-      "alt": "clear glass jars with candies",
-      "thumb": "https://images.unsplash.com/photo-1610602925036-1d81bb50065a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1610602925036-1d81bb50065a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-27/design-03-2160.jpg"
+      "title": "selective photo of red bulb lights",
+      "credit": "Jenn",
+      "creditUrl": "https://unsplash.com/@studiostarling?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/selective-photo-of-red-bulb-lights-W1FvES4U07I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "selective photo of red bulb lights",
+      "thumb": "https://images.unsplash.com/photo-1536972795217-00f0b4587844?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1536972795217-00f0b4587844?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-28/design-02-2160.jpg"
     },
     {
-      "id": "unsplash:sof4ZmR007I",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a close up of a green glass vase",
-      "credit": "Michael Hamments",
-      "creditUrl": "https://unsplash.com/@35mmtodgt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-green-glass-vase-sof4ZmR007I?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a green glass vase",
-      "thumb": "https://images.unsplash.com/photo-1698768180145-1c9ef11fa938?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1698768180145-1c9ef11fa938?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-27/design-04-2160.jpg"
-    },
-    {
-      "id": "met:436052",
+      "id": "met:436927",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Madonna and Child, ca. 1480",
-      "credit": "Carlo Crivelli",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/436052",
-      "page": "https://www.metmuseum.org/art/collection/search/436052",
-      "alt": "Madonna and Child",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-19298-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-19298-001.jpg",
-      "local": "media/2026-12-27/image-05-2160.jpg"
+      "title": "Masquerade Ball, 1909",
+      "credit": "Raimundo de Madrazo y Garreta",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/436927",
+      "page": "https://www.metmuseum.org/art/collection/search/436927",
+      "alt": "Masquerade Ball",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-31957-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-31957-001.jpg",
+      "local": "media/2026-12-28/image-03-2160.jpg"
     },
     {
-      "id": "met:329827",
+      "id": "unsplash:t3ofrCzqtes",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red and orange pendant lamps",
+      "credit": "Leandro Mazzuquini",
+      "creditUrl": "https://unsplash.com/@leanmazzuquini?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-and-orange-pendant-lamps-t3ofrCzqtes?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red and orange pendant lamps",
+      "thumb": "https://images.unsplash.com/photo-1580510971906-065bd3ed9ac1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1580510971906-065bd3ed9ac1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-28/design-04-2160.jpg"
+    },
+    {
+      "id": "unsplash:m41k1lTzjVM",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "people partying inside room",
+      "credit": "Pim Myten",
+      "creditUrl": "https://unsplash.com/@pimmyten?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/people-partying-inside-room-m41k1lTzjVM?utm_source=daily_poster&utm_medium=referral",
+      "alt": "people partying inside room",
+      "thumb": "https://images.unsplash.com/photo-1545128485-c400e7702796?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1545128485-c400e7702796?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-28/design-05-2160.jpg"
+    },
+    {
+      "id": "met:340517",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Small High-shouldered Jar with Lugs, ca. 3100–2650 B.C.",
-      "credit": "Unknown artist",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/329827",
-      "page": "https://www.metmuseum.org/art/collection/search/329827",
-      "alt": "Small High-shouldered Jar with Lugs",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-2021_41_59_EGDP032107.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-2021_41_59_EGDP032107.jpg",
-      "local": "media/2026-12-27/image-06-2160.jpg"
+      "title": "Festival Procession, 1499–1543",
+      "credit": "Polidoro da Caravaggio",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/340517",
+      "page": "https://www.metmuseum.org/art/collection/search/340517",
+      "alt": "Festival Procession",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811241.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP811241.jpg",
+      "local": "media/2026-12-28/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:BDED1b89WVw",
+      "id": "unsplash:eXVd7gDPO9A",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Row of vintage green bottles illuminated in dim light",
-      "credit": "Heng Chiu",
-      "creditUrl": "https://unsplash.com/@chiuchuuu?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/row-of-vintage-green-bottles-illuminated-in-dim-light-BDED1b89WVw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Row of vintage green bottles illuminated in dim light",
-      "thumb": "https://images.unsplash.com/photo-1785167011580-daf4b7db7929?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1785167011580-daf4b7db7929?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8Z3JlZW4lMjBnbGFzcyUyMGJvdHRsZXN8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-27/design-07-2160.jpg"
+      "title": "crowd facing lighted stage",
+      "credit": "ActionVance",
+      "creditUrl": "https://unsplash.com/@actionvance?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/crowd-facing-lighted-stage-eXVd7gDPO9A?utm_source=daily_poster&utm_medium=referral",
+      "alt": "crowd facing lighted stage",
+      "thumb": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-28/design-07-2160.jpg"
     },
     {
-      "id": "unsplash:ZkSdV-Z7x98",
+      "id": "unsplash:6Woj_wozqmA",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "green chili peppers in can",
-      "credit": "SuckerPunch Gourmet",
-      "creditUrl": "https://unsplash.com/@suckerpunchgourmet?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/green-chili-peppers-in-can-ZkSdV-Z7x98?utm_source=daily_poster&utm_medium=referral",
-      "alt": "green chili peppers in can",
-      "thumb": "https://images.unsplash.com/photo-1621378581627-4600ab002f84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1621378581627-4600ab002f84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8cGlja2xlJTIwamFyc3xlbnwxfHx8fDE3OTgzNDg3MDF8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-27/design-08-2160.jpg"
+      "title": "group of people dancing",
+      "credit": "Ardian Lumi",
+      "creditUrl": "https://unsplash.com/@ardianlumi?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/group-of-people-dancing-6Woj_wozqmA?utm_source=daily_poster&utm_medium=referral",
+      "alt": "group of people dancing",
+      "thumb": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-28/design-08-2160.jpg"
     },
     {
-      "id": "met:59126",
+      "id": "met:557815",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Kappa with a cucumber, 19th century",
-      "credit": "Japan",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/59126",
-      "page": "https://www.metmuseum.org/art/collection/search/59126",
-      "alt": "Kappa with a cucumber",
-      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-10_211_1961-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-10_211_1961-001.jpg",
-      "local": "media/2026-12-27/image-09-2160.jpg"
+      "title": "Procession from the Temple of Amun, 1923–1924; original ca. 1290–1224 BCE",
+      "credit": "Charles K. Wilkinson",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/557815",
+      "page": "https://www.metmuseum.org/art/collection/search/557815",
+      "alt": "Procession from the Temple of Amun",
+      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-30_4_6_EGDP028226.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-30_4_6_EGDP028226.jpg",
+      "local": "media/2026-12-28/image-09-2160.jpg"
     },
     {
-      "id": "unsplash:IKGYHwbWhPQ",
+      "id": "unsplash:tIr-PWgSYB4",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Festive table setting with christmas lights and decorations",
-      "credit": "Dragon White Munthe",
-      "creditUrl": "https://unsplash.com/@fotomagi?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/festive-table-setting-with-christmas-lights-and-decorations-IKGYHwbWhPQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Festive table setting with christmas lights and decorations",
-      "thumb": "https://images.unsplash.com/photo-1763463608554-1a1d7ec7147b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVzdGl2ZSUyMHRhYmxlJTIwZ3JlZW58ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1763463608554-1a1d7ec7147b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmVzdGl2ZSUyMHRhYmxlJTIwZ3JlZW58ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-27/design-10-2160.jpg"
+      "title": "group of people celebrating occassion",
+      "credit": "Jordon Conner",
+      "creditUrl": "https://unsplash.com/@jordonsconner?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/group-of-people-celebrating-occassion-tIr-PWgSYB4?utm_source=daily_poster&utm_medium=referral",
+      "alt": "group of people celebrating occassion",
+      "thumb": "https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-28/design-10-2160.jpg"
     },
     {
       "id": "unsplash:FXfUYwQi9lc",
@@ -301,10 +301,10 @@
       "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
       "alt": "fairy lights",
-      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2026-12-27/design-11-2160.jpg"
+      "design": "media/2026-12-28/design-11-2160.jpg"
     },
     {
       "id": "unsplash:nk6vQ7Ma-Kw",
@@ -315,24 +315,24 @@
       "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
       "alt": "turned on string light",
-      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTgzNDg3MDZ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2026-12-27/design-12-2160.jpg"
+      "design": "media/2026-12-28/design-12-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:Jo2keEVcwJw",
+      "id": "unsplash:HyBXy5PHQR8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Small air bubbles suspended in a dark green liquid",
-      "credit": "James Lee",
-      "creditUrl": "https://unsplash.com/@picsbyjameslee?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/air-bubbles-in-green-liquid-Jo2keEVcwJw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Small air bubbles suspended in a dark green liquid",
-      "thumb": "https://images.unsplash.com/photo-1593900154763-1db4833d1784?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBnbGFzcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1593900154763-1db4833d1784?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Z3JlZW4lMjBnbGFzcyUyMHRleHR1cmV8ZW58MXx8fHwxNzk4MzQ4NzAxfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "red textile",
+      "credit": "MontyLov",
+      "creditUrl": "https://unsplash.com/@montylov?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-textile-HyBXy5PHQR8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red textile",
+      "thumb": "https://images.unsplash.com/photo-1518893063132-36e46dbe2428?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg0MzQ4ODd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1518893063132-36e46dbe2428?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg0MzQ4ODd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
       "id": "unsplash:k4Lt0CjUnb0",
@@ -343,102 +343,79 @@
       "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
       "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODM0ODcwMXww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODM0ODcwMXww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODQzNDg4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODQzNDg4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "polyhaven:book_pattern",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Book Pattern",
-      "credit": "Rob Tuytel",
-      "creditUrl": "https://polyhaven.com/a/book_pattern",
-      "page": "https://polyhaven.com/a/book_pattern",
-      "alt": "Book Pattern texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/book_pattern.png?width=480&height=480",
-      "src": "https://cdn.polyhaven.com/asset_img/thumbs/book_pattern.png?width=480&height=480",
-      "local": "media/2026-12-27/texture-03-2160.jpg"
+      "id": "unsplash:Em96eDRJPD8",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "gold metallic foil texture background",
+      "credit": "Katie Harp",
+      "creditUrl": "https://unsplash.com/@kharp?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/gold-metallic-foil-texture-background-Em96eDRJPD8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "gold metallic foil texture background",
+      "thumb": "https://images.unsplash.com/photo-1545873509-33e944ca7655?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1545873509-33e944ca7655?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "polyhaven:painted_concrete",
-      "source": "Poly Haven",
-      "licence": "CC0",
-      "title": "Painted Concrete",
-      "credit": "Dario Barresi, Dimitrios Savva",
-      "creditUrl": "https://polyhaven.com/a/painted_concrete",
-      "page": "https://polyhaven.com/a/painted_concrete",
-      "alt": "Painted Concrete texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/painted_concrete.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_concrete/painted_concrete_diff_2k.jpg",
-      "local": "media/2026-12-27/texture-04-2160.jpg"
+      "id": "unsplash:yI3weKNBRTc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "gray concrete painted wall",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/gray-concrete-painted-wall-yI3weKNBRTc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "gray concrete painted wall",
+      "thumb": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "pickle jar",
-      "material": "green tinted glass with polished steel lid",
-      "image": "media/2026-12-27/object-1.png",
-      "thumb": "media/2026-12-27/object-1-thumb.png",
+      "name": "loudspeaker",
+      "material": "brushed steel",
+      "image": "media/2026-12-28/object-1.png",
+      "thumb": "media/2026-12-28/object-1-thumb.png",
       "model": {
-        "title": "Mason Jar",
+        "title": "Loudspeakers_ Horn_ Speaker_9_MB",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-0334d2d16bdb4310b84a973b9a696b13",
+        "url": "https://sketchfab.com/3d-models/none-261430ce49fb43369c6e3d599f972ad9",
         "licence": "CC Attribution",
-        "creator": "GlowKitty",
-        "creatorUrl": "https://sketchfab.com/GlowKitty"
+        "creator": "Mehdi Shahsavan",
+        "creatorUrl": "https://sketchfab.com/ahmagh2e"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-27/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "cucumber",
-      "material": "weathered green stone",
-      "image": "media/2026-12-27/object-2.png",
-      "thumb": "media/2026-12-27/object-2-thumb.png",
+      "name": "disco ball",
+      "material": "polished chrome",
+      "image": "media/2026-12-28/object-2.png",
+      "thumb": "media/2026-12-28/object-2-thumb.png",
       "model": {
-        "title": "Cucumber",
+        "title": "Mirror Ball",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-9231e77e152d4e54b1673eae6686ba0d",
+        "url": "https://sketchfab.com/3d-models/none-a300063432b340a19563c6a6eb9b78cd",
         "licence": "CC Attribution",
-        "creator": "ruda5",
-        "creatorUrl": "https://sketchfab.com/ruda5"
+        "creator": "tsutomu.saito",
+        "creatorUrl": "https://sketchfab.com/tsutomu.saito"
       },
-      "texture": {
-        "title": "Lichen Rock",
-        "url": "https://polyhaven.com/a/lichen_rock"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-27/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "christmas bauble",
+      "name": "trumpet",
       "material": "polished brass",
-      "image": "media/2026-12-27/object-3.png",
-      "thumb": "media/2026-12-27/object-3-thumb.png",
+      "image": "media/2026-12-28/object-3.png",
+      "thumb": "media/2026-12-28/object-3-thumb.png",
       "model": {
-        "title": "Christmas Ornament",
+        "title": "Trumpet",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-4e4cb72e1acc4f538f37f46bfe1a2905",
+        "url": "https://sketchfab.com/3d-models/none-1dc9efd37bf14d1b9d1e3de0ca90435c",
         "licence": "CC Attribution",
-        "creator": "saltyshiro",
-        "creatorUrl": "https://sketchfab.com/saltyshiro"
+        "creator": "Kagelok",
+        "creatorUrl": "https://sketchfab.com/Kagelok"
       },
-      "texture": {
-        "title": "Crepe Satin",
-        "url": "https://polyhaven.com/a/crepe_satin"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-27/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

@@ -293,3 +293,24 @@ Page: https://pangrampangram.com/products/kyoto (fonts in use: Matchi, Innovatio
 - Heavy, sentence case, 2 lines split top and bottom over an illustration, letters flipping pale/dark by what they
   cross. Letterpress on smooth keeps the hairlines; varnish-ink (tried first) greyed the pale letters on a dark ground
   into a translucent mauve: avoid varnish-ink for pale type on dark. Small type in Agrandir Regular (from the pairing list).
+
+## Bulb (Off Type), 28 Dec 2026
+Page: Pangram Pangram journal, "OT Bulb font pairings" (https://pangrampangram.com/blogs/journal/ot-bulb-font-pairings);
+the product page could not be fetched from here.
+- A dot-matrix face of "overlapping dots" on a "Watt axis, ranging from 100 (dim) to 900 (bright)": at 100 every dot is
+  separate, by 500 they merge into stems. The library has three cuts, Classic, Monoline and Reverse, at 100, 200, 500,
+  700, 900. Measured (Classic): a capital is seven dots wide and eleven tall, the advance nine dots; stems are two dots
+  wide in Classic, one in Monoline. Monospaced.
+- The journal shows no setting of its own; it is presented as a bright, playful display face. Set as a sign board would:
+  caps, one-dot letter gaps.
+- Pairs well with: Editorial Sans, Neue Montreal, Editorial New, Hatton, Playground.
+- Used 087 c1 (PARTY / LIKE / IT'S / DECEMBER): Classic 100 read dot by dot and each dot relit as one lamp on the 64
+  grid; Editorial Sans Medium for the small type.
+
+## Hatton, used 087 c2 (28 Dec 2026)
+- Medium, sentence case, The month / that never sleeps centred round the disco ball; Jost (the brief's text face) for the
+  small type.
+
+## Monument Extended, used 087 c3 (28 Dec 2026)
+- Black, sentence case (the specimen's case), three lines ranged left on the top margin, Thirty-one edge to edge at
+  display size; Neue Montreal Medium small type from the pairing list.

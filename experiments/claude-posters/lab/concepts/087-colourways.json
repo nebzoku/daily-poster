@@ -1,0 +1,211 @@
+{
+ "c1": {
+  "a": {
+   "bg": "#0B2E24",
+   "unlit": "#445C4D",
+   "lit": "#E8323C",
+   "dim": "#AA2229",
+   "text": "#FBEFE6",
+   "hl": "#5FD0FF",
+   "finish": "screen",
+   "stock": "rough",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ]
+  },
+  "b": {
+   "bg": "#E8323C",
+   "unlit": "#CC2B34",
+   "lit": "#FBEFE6",
+   "dim": "#F6CDCE",
+   "text": "#0B2E24",
+   "hl": "#5FD0FF",
+   "finish": "screen",
+   "stock": "rough",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ]
+  },
+  "c": {
+   "bg": "#0B2E24",
+   "unlit": "#445C4D",
+   "lit": "#FBEFE6",
+   "dim": "#B9B0A9",
+   "text": "#FBEFE6",
+   "hl": "#5FD0FF",
+   "finish": "screen",
+   "stock": "rough",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ]
+  },
+  "d": {
+   "bg": "#F2F0EC",
+   "unlit": "#D6D4D0",
+   "lit": "#111111",
+   "dim": "#8A8A8A",
+   "text": "#111111",
+   "hl": "#5FD0FF",
+   "finish": "screen",
+   "stock": "rough",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ],
+   "mono": true
+  }
+ },
+ "c2": {
+  "a": {
+   "bg": "#FBEFE6",
+   "ball": "#0B2E24",
+   "type": "#0B2E24",
+   "text": "#0B2E24",
+   "spot": "#E8323C",
+   "hl": "#5FD0FF",
+   "thr": 0.8,
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ]
+  },
+  "b": {
+   "bg": "#FDF9F5",
+   "ball": "#E8323C",
+   "type": "#0B2E24",
+   "text": "#0B2E24",
+   "spot": "#E8323C",
+   "hl": "#5FD0FF",
+   "thr": 0.8,
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ]
+  },
+  "c": {
+   "bg": "#D2D8D4",
+   "ball": "#0B2E24",
+   "type": "#E8323C",
+   "text": "#0B2E24",
+   "spot": "#FBEFE6",
+   "hl": "#5FD0FF",
+   "thr": 0.8,
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ]
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "ball": "#32322E",
+   "type": "#32322E",
+   "text": "#32322E",
+   "spot": "#E8323C",
+   "hl": "#5FD0FF",
+   "thr": 0.8,
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions."
+   ],
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "bg": "#FDF9F5",
+   "horn": "#E8323C",
+   "type": "#0B2E24",
+   "text": "#0B2E24",
+   "hl": "#5FD0FF",
+   "thr": 0.32,
+   "finish": "copy",
+   "stock": "photocopy",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
+    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
+    "Friends share costs, gather at home and make the most of free events when the music starts."
+   ],
+   "card": "#E8323C",
+   "tw": 1.32,
+   "tx": 0.03,
+   "ty": -70
+  },
+  "b": {
+   "bg": "#FFFFFF",
+   "horn": "#0B2E24",
+   "type": "#E8323C",
+   "text": "#0B2E24",
+   "hl": "#5FD0FF",
+   "thr": 0.32,
+   "finish": "copy",
+   "stock": "photocopy",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
+    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
+    "Friends share costs, gather at home and make the most of free events when the music starts."
+   ],
+   "tw": 1.32,
+   "tx": 0.03,
+   "ty": -70
+  },
+  "c": {
+   "bg": "#D2D8D4",
+   "horn": "#0B2E24",
+   "type": "#0B2E24",
+   "text": "#0B2E24",
+   "hl": "#5FD0FF",
+   "thr": 0.32,
+   "finish": "copy",
+   "stock": "photocopy",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
+    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
+    "Friends share costs, gather at home and make the most of free events when the music starts."
+   ],
+   "tw": 1.32,
+   "tx": 0.03,
+   "ty": -70
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "horn": "#5E5E5A",
+   "type": "#32322E",
+   "text": "#32322E",
+   "hl": "#5FD0FF",
+   "thr": 0.32,
+   "finish": "copy",
+   "stock": "photocopy",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
+    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
+    "Friends share costs, gather at home and make the most of free events when the music starts."
+   ],
+   "card": "#5E5E5A",
+   "tw": 1.32,
+   "tx": 0.03,
+   "ty": -70,
+   "mono": true
+  },
+  "e": {
+   "bg": "#E8323C",
+   "horn": "#5E5E5A",
+   "type": "#000000",
+   "text": "#000000",
+   "hl": "#5FD0FF",
+   "thr": 0.32,
+   "finish": "copy",
+   "stock": "board",
+   "sublines": [
+    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
+    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
+    "Friends share costs, gather at home and make the most of free events when the music starts."
+   ],
+   "tw": 1.32,
+   "tx": 0.03,
+   "ty": -70
+  }
+ }
+}

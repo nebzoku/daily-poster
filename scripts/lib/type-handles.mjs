@@ -10,6 +10,7 @@ export const TYPE_HANDLES = {
   "Collletttivo": "collletttivo",   // Ben, 7 Dec 2026
   "Pangram Pangram": "pangram.pangram",   // Ben, 19 Dec 2026 (instagram.com/pangram.pangram)
   "Off Type": "off____type",   // Ben, 19 Dec 2026 (instagram.com/off____type)
+  "Colophon Foundry": "colophonfoundry",   // Ben, 28 Dec 2026 (instagram.com/colophonfoundry)
   // "Velvetyne": "",
   "Tunera Type Foundry": "tunera.xyz",   // Ben, 7 Dec 2026
   // "The League of Moveable Type": "",

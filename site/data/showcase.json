@@ -1,5 +1,32 @@
 [
   {
+    "issue": 87,
+    "date": "2026-12-28",
+    "title": "Party Like It's December",
+    "designer": "Daily Poster",
+    "image": "showcase/087-party-like-its-december.jpg",
+    "postManually": true,
+    "typeUsed": "Bulb, from Off Type, and Editorial Sans, from Pangram Pangram"
+  },
+  {
+    "issue": 87,
+    "date": "2026-12-28",
+    "title": "Thirty-One Nights of Music",
+    "designer": "Daily Poster",
+    "image": "showcase/087-thirty-one-nights-of-music.jpg",
+    "archiveOnly": true,
+    "typeUsed": "Monument Extended and Neue Montreal, from Pangram Pangram"
+  },
+  {
+    "issue": 87,
+    "date": "2026-12-28",
+    "title": "The Month That Never Sleeps",
+    "designer": "Daily Poster",
+    "image": "showcase/087-the-month-that-never-sleeps.jpg",
+    "archiveOnly": true,
+    "typeUsed": "Hatton, from Pangram Pangram, and Jost (Owen Earl), from Google Fonts"
+  },
+  {
     "issue": 86,
     "date": "2026-12-27",
     "title": "Pass the Brine",

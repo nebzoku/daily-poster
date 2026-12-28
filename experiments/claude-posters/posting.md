@@ -72,6 +72,8 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 084 When the Crabs Come Marching, making-of reel of 1B (2B leads the carousel, Round 86; artboard-first, 23.3 s, with the ink close-up; site/media/ig/084-when-the-crabs-come-marching-making-of.mp4) | 25 Dec | 27 Dec | Sun 27 Dec, 17:00 | sent to Ben 25 Dec |
 | 085 Dreaming of a White Summer, making-of reel of 3A (Ben, 26 Dec: concept 3 gets the reel; 1B leads the carousel, Round 86; artboard-first, remade 26 Dec (Ben: the grid lines and dots going in, then only the changed rectangles, STYLE Round 110), 29.4 s, with the ink close-up; site/media/ig/085-dreaming-of-a-white-summer-making-of.mp4) | 26 Dec | 28 Dec | Mon 28 Dec, 17:00 | sent to Ben 26 Dec (remade version) |
 | 086 Deck the Glass with Brine, making-of reel of 1B (3C leads the carousel, Round 86; artboard-first, 17.1 s, the no-graph arm of the node-graph trial; site/media/ig/086-deck-the-glass-with-brine-making-of.mp4) | 27 Dec | 29 Dec | Tue 29 Dec, 17:00 | sent to Ben 27 Dec |
+| 087 Party Like It's December, moving poster as a Reel (1B, the lamps going out and on again row by row; 9:16 in lab/deliver/motion/ once made; no carousel on a moving day, Round 61) | 28 Dec | 29 Dec | Tue 29 Dec, 13:00 | waiting for Ben's yes to make it |
+| 087 Thirty-One Nights of Music, making-of reel of 3A (Round 86: the reel goes to another pick than the moving poster) | 28 Dec | 30 Dec | Wed 30 Dec, 17:00 | waiting for Ben's yes to make it |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 
@@ -111,3 +113,4 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 - Sat 26 Dec, 13:00: 084's picks as one carousel: 2B Deck the Island in Red as the cover (Round 86: the making-of reel is 1B's), then 1B When the Crabs Come Marching, each with all four close-ups.
 - Sun 27 Dec, 13:00: 085's picks as one carousel: 1B Snow Falls on the Southern Summer as the cover (Ben, 26 Dec: concept 3 gets the making-of reel, so 1B leads, Round 86), then 3A Dreaming of a White Summer, each with all four close-ups.
 - Mon 28 Dec, 13:00: 086's picks as one carousel: 3C Pass the Brine as the cover (Round 86: the making-of reel is 1B's), then 1B Deck the Glass with Brine, each with all four close-ups.
+- Tue 29 Dec: 087 posts nothing automatically (a moving day, Round 61). Ben posts 1B Party Like It's December by hand as a Reel at 13:00; 3A Thirty-One Nights of Music and 2C The Month That Never Sleeps stay in the archive (archiveOnly), 3A seen through its making-of reel on Wed 30 Dec.

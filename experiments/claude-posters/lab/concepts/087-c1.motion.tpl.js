@@ -29,10 +29,10 @@
 // Headline arrangement: one word per line, stretched top margin to bottom margin, alternating left and right (Round 46),
 //   DECEMBER full width on the bottom margin.
 // Ground: the one colour ground this morning (the day's dark green); the other two are on paper.
-// Motion (.motion.tpl.js): rest on the lit sign; the lamps go out row by row from the top, each glowing a beat in a dim
-//   red as its filament cools; a dark beat where only a few stray bulbs flicker on the board; then the lamps come on
-//   again row by row from the top (dim, then full), PARTY first and DECEMBER last; the frost apostrophe catches last,
-//   with a flicker; a long rest on the lit sign.
+// Motion (.motion.tpl.js; Ben, 28 Dec: LED lamps flicking on and off, more party): the lamps glow like LEDs (a halo and a
+//   hot pale core). Rest on the lit sign; a strobe, the whole sign a frame off, a frame on; dark, then the words announced
+//   one by one, PARTY, LIKE, IT'S, DECEMBER, with stray lamps blinking on the board; a bright band chases diagonally
+//   through the letters while single lamps twinkle off; all on, the frost apostrophe flicks off and on twice; rest.
 // Mood check: festive and loud but warm, a party sign, not a warning light; the dark green keeps it night-time and rich.
 const SETUP = async (C) => {
   const DOT = 'OTBulbClassic-100', T = 'PPEditorialSans-Medium', N = 8711;
@@ -92,11 +92,18 @@ const SETUP = async (C) => {
 
   // the timeline (4 s): rest lit; out row by row (a dim beat as each cools); dark; on row by row (dim, then full); the
   // frost apostrophe last with a flicker; rest
-  const OFF0 = 0.56, OFF1 = 0.66, ON0 = 0.72, ON1 = 0.86, COOL = 0.03;
-  const stateOf = (d, t) => {
-    if (d.frost) { if (t < OFF0 + (OFF1 - OFF0) * d.j / NY) return 2; if (t < 0.88) return 0; if (t < 0.9) return 2; if (t < 0.915) return 0; return 2; }
-    const tOff = OFF0 + (OFF1 - OFF0) * d.j / NY, tOn = ON0 + (ON1 - ON0) * d.j / NY;
-    if (t < tOff) return 2; if (t < tOff + COOL) return 1; if (t < tOn) return 0; if (t < tOn + 0.02) return 1; return 2;
+  // Ben, 28 Dec: "illuminate more like they are LED lights flicking on and off ... more party-esque". LEDs snap on and off
+  // (no cooling filament), each lamp glows with a hot pale core; the sign runs a party sequence: a strobe, the words
+  // announced one by one, a bright chase through the letters with lamps twinkling, the frost apostrophe flicking last
+  const WORD_ON = [0.50, 0.54, 0.58, 0.62], F = 1 / 48;
+  const twinkle = (d, t) => { const h = Math.sin((d.i * 12.9898 + d.j * 78.233 + Math.floor(t * 48) * 37.719)) * 43758.5453; return h - Math.floor(h); };
+  const stateOf = (d, t) => {   // 0 off, 1 on, 2 hot (the chase's bright band)
+    if (t < 0.40 || t >= 0.90) return 1;                                   // rest: the lit sign
+    if (t < 0.48) return Math.floor((t - 0.40) / F + 1e-6) % 2 === 0 ? 0 : 1;  // strobe, a frame off, a frame on
+    if (t < 0.66) return t >= WORD_ON[d.line] ? 1 : 0;                      // the words announced in turn
+    if (d.frost) return t < 0.86 ? 1 : t < 0.87 ? 0 : t < 0.88 ? 1 : t < 0.89 ? 0 : 1;
+    if (t < 0.84) { const ph = (t - 0.66) / 0.18, x = (d.i + d.j * 0.6) / (NX + NY * 0.6); if (Math.abs(x - ph) < 0.07) return 2; return twinkle(d, t) < 0.08 ? 0 : 1; }
+    return 1;
   };
 
   return async (t) => {
@@ -104,10 +111,9 @@ const SETUP = async (C) => {
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
-    const full = [], dim = [], frost = [], unlit = [];
-    lit.forEach((d) => { const s = stateOf(d, t); if (s === 2) (d.frost ? frost : full).push(d); else if (s === 1) dim.push(d); else unlit.push(d); });
-    const dark = t > OFF1 && t < ON0 + 0.04;
-    strays.forEach((d, k) => { if (dark && Math.floor(t * 60 + k * 2.3) % 3 === 0) dim.push(d); });
+    const full = [], hot = [], frost = [], unlit = [], dim = [];
+    lit.forEach((d) => { const st = stateOf(d, t); if (!st) unlit.push(d); else if (d.frost) frost.push(d); else { full.push(d); if (st === 2) hot.push(d); } });
+    if (t >= 0.48 && t < 0.66) strays.forEach((d, k) => { if (Math.floor(t * 48 + k * 1.7) % 3 === 0) dim.push(d); });   // stray lamps blinking on the board
     draw(g, tint(boardMask, C.unlit));
     if (unlit.length) draw(g, tint(dotsMask(unlit, ru), C.unlit));
     snap('place-board', out);
@@ -124,6 +130,16 @@ const SETUP = async (C) => {
     };
     inkTrials(out, pr);
     pr(g, 1);
+    // the LED glow: a soft halo of each lit lamp's own colour round it and a hot pale core in its middle; the chase's
+    // lamps burn brighter. Light, so it is laid on after the print (screen), never on a paper colourway (C.glow 0)
+    if (C.glow && full.length + frost.length) {
+      const halo = (m, k) => { const c = canvas(); c.g.filter = `blur(${rr * K * k}px)`; draw(c.g, m); c.g.filter = 'none'; return c; };
+      draw(g, halo(union(tint(head, C.lit), tint(fr, C.hl)), 1.1), 'screen', C.glow);
+      if (hot.length) draw(g, halo(tint(dotsMask(hot), C.core), 1.6), 'screen', C.glow);
+      draw(g, tint(dotsMask(full, rr * 0.45), C.core), 'source-over', 0.8);
+      if (hot.length) draw(g, tint(dotsMask(hot, rr * 0.8), C.core));
+      if (frost.length) draw(g, tint(dotsMask(frost, rr * 0.45), '#FFFFFF'), 'source-over', 0.7);
+    }
     snap('printed', out);
     stock(g, C.stock, 8715);
     snap('final', out);

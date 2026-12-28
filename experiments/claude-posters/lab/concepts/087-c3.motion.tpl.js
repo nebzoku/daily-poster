@@ -25,7 +25,8 @@
 // Ground: paper.
 // Motion (.motion.tpl.js): rest; the headline breathes in, each line's letters drawing together, top line first, as the
 //   trumpet dips a touch (the breath before the note); then the blast: the trumpet swings up on its mouthpiece and the
-//   letters spring back out to the margins line by line; it holds the note, then the horn lowers slowly home; a long rest.
+//   letters spring back out to the margins line by line, the frost middle valve pressed down as it rises (Ben, 28 Dec);
+//   it holds the note, then the horn lowers slowly home; a long rest.
 // Mood check: brassy and joyful, a band in full voice; red and green on pale paper keeps it festive, not tinny.
 const SETUP = async (C) => {
   const D = 'PPMonumentExtended-Black', T = 'PPNeueMontreal-Medium', N = 8731;
@@ -53,25 +54,31 @@ const SETUP = async (C) => {
   const top = Math.max(...pitchOf.map((r) => r.y + r.h)), bot = Math.min(...blocks.map((b) => b.y));
   const T0 = { x: -W * (C.tx ?? 0.02), y: (top + bot) / 2 - THt / 2 + (C.ty ?? 0) };
   const piv = { x: T0.x, y: T0.y + THt * 0.68 };
-  const hornAt = (deg) => {
+  const hornAt = (deg, press = 0) => {
     const c = canvas(), g = c.g; g.imageSmoothingQuality = 'high'; g.save(); g.translate(piv.x, piv.y); g.rotate(-deg * Math.PI / 180); g.translate(-piv.x, -piv.y);
     g.drawImage(tr, T0.x, T0.y, TWd, THt); g.restore();
     const sil = alphaThr(c, 0.5), ink = alphaThr(inter(lumMask(c, C.thr, { invert: true, blur: 0.6 }), sil), 0.5);
     // the middle valve button (in the trimmed render: centre 595, 243, about 60 x 44)
     const b = canvas(); b.g.save(); b.g.translate(piv.x, piv.y); b.g.rotate(-deg * Math.PI / 180); b.g.translate(-piv.x, -piv.y);
     const s = TWd / tr.width; b.g.fillStyle = '#fff'; b.g.beginPath(); b.g.ellipse(T0.x + 595 * s, T0.y + 243 * s, 34 * s, 24 * s, 0, 0, Math.PI * 2); b.g.fill(); b.g.restore();
-    return { raw: c, ink: cut(ink, b), btn: inter(sil, b) };
+    // Ben, 28 Dec: the middle valve is pressed down as the trumpet rises. The cap slides down its stem (along the horn's own
+    // down, so it follows the tilt) by up to C.press px and sits over the casing; the space it leaves is paper
+    const cap = inter(sil, b); let btn = cap;
+    if (press > 0) { const dd = press * (C.press ?? 24), a = deg * Math.PI / 180, m = canvas(); m.g.save(); m.g.translate(dd * Math.sin(a), dd * Math.cos(a)); draw(m.g, cap); m.g.restore(); btn = alphaThr(m, 0.5); }
+    return { raw: c, ink: cut(cut(ink, b), btn), btn };
   };
   const tex = paper ? (() => { const c = canvas(); c.g.drawImage(paper, 0, 0, W, H); return c; })() : null;
 
   // the timeline (4 s): rest; breath in (lines tighten in turn, horn dips); blast (horn swings up, lines spring out in
   // turn); hold the note; lower home; rest
   const inhale = (t, i) => stagger(t, i, 0.1, 0.26, 0.03, ease.inOutCubic) * (1 - stagger(t, i, 0.3, 0.42, 0.035, ease.outExpo));
+  // the valve goes down with the blast and comes up as the horn lowers
+  const pressOf = (t) => seg(t, 0.28, 0.36, ease.outExpo) * (1 - seg(t, 0.62, 0.74, ease.inOutCubic));
   const angle = (t) => -1.6 * seg(t, 0.1, 0.28, ease.inOutCubic) * (1 - seg(t, 0.28, 0.34, ease.inOutCubic)) + (C.lift ?? 5) * seg(t, 0.28, 0.42, ease.outBack) * (1 - seg(t, 0.6, 0.84, ease.inOutCubic));
 
   return async (t) => {
     seed(N);
-    const hn = hornAt(angle(t));
+    const hn = hornAt(angle(t), pressOf(t));
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);

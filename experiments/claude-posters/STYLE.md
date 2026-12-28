@@ -29,6 +29,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 111 (28 Dec 2026): lamps behave like LEDs; a moving object's parts act out the move
+- **Lit dots and bulbs read as LEDs, and party, not as a slow filament** (Ben, 28 Dec, on 087 1B, Party Like It's
+  December: "illuminate more like they are LED lights flicking on and off ... this feels more party esque"). The first loop
+  turned the lamps off and on row by row with a dim cooling beat: too gentle. Now each lit lamp has a soft halo in its own
+  colour and a hot pale core (laid on after the print, screen; never on a paper colourway), and the loop runs a party
+  sequence: a strobe (the sign a frame off, a frame on), the words announced one by one, a bright band chasing through the
+  letters while single lamps twinkle off, the highlight lamp flicking last, then the rest. How: `concepts/087-c1.tpl.js`
+  (`stateOf`, `C.glow`, `C.core`). Switch hard, no fades: that is what makes it read as LEDs.
+- **When a 3D object moves, let its own working parts move with it** (Ben, same day, on 087 3A's trumpet: "the middle blue
+  button be pressed down as the trumpet rises"). The horn swinging up for the note now presses its frost valve down its
+  stem at the same moment, and lets it back up as the horn lowers. Move only a self-contained part, along the object's own
+  axis, over flat colour (Round 96), and keep it in the highlight if it is the focal element. How: `concepts/087-c3.tpl.js`
+  (`hornAt(deg, press)`, `pressOf`).
+
 ### Round 110 (26 Dec 2026): in the reel, show how an image is cut into a grid: the lines, the dots, the changed pieces
 - **The cutting is the interesting part, so the reel shows it being done** (Ben, 26 Dec, on the 085 3A reel, Dreaming of a
   White Summer: "you need to actually show how you've masked the image into all the different rectangles ... rather than

@@ -4222,14 +4222,14 @@
           "comments": 2
         },
         "2026-12-28": {
-          "likes": 35,
+          "likes": 36,
           "comments": 2
         }
       },
       "trial": null
     }
   },
-  "updated": "2026-12-28T10:11:04.593Z",
+  "updated": "2026-12-28T11:16:11.185Z",
   "posts": {
     "18155965936556595": {
       "id": "18155965936556595",
@@ -12864,6 +12864,19 @@
         },
         "2026-12-28": {
           "likes": 1,
+          "comments": 0
+        }
+      }
+    },
+    "17917653600578468": {
+      "id": "17917653600578468",
+      "permalink": "https://www.instagram.com/p/DhfXkTGDa-I/",
+      "posted": "2026-12-28T11:13:10+0000",
+      "title": "Pass the Brine",
+      "issue": "086",
+      "history": {
+        "2026-12-28": {
+          "likes": 0,
           "comments": 0
         }
       }

@@ -6,7 +6,9 @@
     "designer": "Daily Poster",
     "image": "showcase/087-party-like-its-december.jpg",
     "postManually": true,
-    "typeUsed": "Bulb, from Off Type, and Editorial Sans, from Pangram Pangram"
+    "typeUsed": "Bulb, from Off Type, and Editorial Sans, from Pangram Pangram",
+    "video": "showcase/087-party-like-its-december.mp4",
+    "loops": 3
   },
   {
     "issue": 87,
@@ -15,7 +17,9 @@
     "designer": "Daily Poster",
     "image": "showcase/087-thirty-one-nights-of-music.jpg",
     "archiveOnly": true,
-    "typeUsed": "Monument Extended and Neue Montreal, from Pangram Pangram"
+    "typeUsed": "Monument Extended and Neue Montreal, from Pangram Pangram",
+    "video": "showcase/087-thirty-one-nights-of-music.mp4",
+    "loops": 3
   },
   {
     "issue": 87,
@@ -24,7 +28,9 @@
     "designer": "Daily Poster",
     "image": "showcase/087-the-month-that-never-sleeps.jpg",
     "archiveOnly": true,
-    "typeUsed": "Hatton, from Pangram Pangram, and Jost (Owen Earl), from Google Fonts"
+    "typeUsed": "Hatton, from Pangram Pangram, and Jost (Owen Earl), from Google Fonts",
+    "video": "showcase/087-the-month-that-never-sleeps.mp4",
+    "loops": 3
   },
   {
     "issue": 86,

@@ -376,7 +376,9 @@ async function writeIndex() {
     const b = JSON.parse(await readFile(join(DATA, f), "utf8"));
     const pal = b.palette || (b.palettes || []).find((p) => p.name === "Vivid") || {};
     index.push({
-      date: b.date, issue: b.issue, colour: b.colour.name, headline: b.headlines[0],
+      // the Twelve Posters of Christmas: the archive's colour is the day's festive colour (Poinsettia, ...), not the
+      // ordinary wheel colour turning underneath (Ben, 28 Dec 2026)
+      date: b.date, issue: b.issue, colour: b.festive?.name || b.colour.name, headline: b.headlines[0],
       bg: pal.colours ? pal.colours[0] : null,
       thumb: b.images && b.images[0] ? b.images[0].thumb : null,
       display: b.type.display, text: b.type.text, css: b.type.css,

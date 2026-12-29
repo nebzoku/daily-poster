@@ -37,9 +37,9 @@ const SETUP = async (C) => {
 
   // the headline: one block on the top margin, ranged left, Thirty-one edge to edge, interlocked
   const texts = ['Thirty-one', 'nights', 'of music'];
-  const HS = inkSafe(texts, { font: D, weight: 400, size: 128, gap: C.gap ?? 16, minGap: 6, word: 0.24 }, W - 2 * M, { finish: C.finish });
+  const HS = inkSafe(texts, { font: D, weight: 400, size: 128, gap: C.gap ?? 16, minGap: C.minGap ?? 11, word: 0.24 }, W - 2 * M, { finish: C.finish });
   const pitchOf = (() => { const h = canvas(); const R = pinInterlock(h, HS.lines, ['L', 'L', 'L'], 3, 10); return R; })();
-  const lineAt = (i, dg) => (dg ? setOptical(texts[i], { ...HS.o, size: HS.size, gap: HS.o.gap + dg, minGap: 1 }) : HS.lines[i]);
+  const lineAt = (i, dg) => (dg ? setOptical(texts[i], { ...HS.o, size: HS.size, gap: HS.o.gap + dg, minGap: C.squeezeMin ?? 9 }) : HS.lines[i]);
   const headAt = (dgs) => { const h = canvas(); const R = HS.lines.map((t0, i) => { const t = lineAt(i, dgs[i]); const base = t0.base - t0.box.y; return place(h, t, { left: M, top: pitchOf[i].y + base - (t.base - t.box.y) }); }); return { h, R }; };
 
   // the trumpet: wider than the sheet, mouthpiece off the left edge, bell off the right, centred in the space between the
@@ -95,7 +95,8 @@ const SETUP = async (C) => {
     snapLines(tint(head, C.type), R);
     const pr = (gg, k) => {
       printAll(gg, C, { seed: 8732, wear: 0.3 * k, spread: Math.min(0.85, 0.35 * k) });
-      printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 8733, wear: (HS.ink.wear || 0.45) * k, spread: Math.min(0.85, (HS.ink.spread || 0.4) * k) });
+      const tn = C.typeNoise ?? 0.6;   // Ben, 29 Dec: the headline's toner noise down 40% (it was touching and looked overdone)
+      printHead(gg, head, C.type, C.finish, { bg: C.bg, seed: 8733, wear: (HS.ink.wear || 0.45) * k * tn, spread: Math.min(0.85, (HS.ink.spread || 0.4) * k * tn) });
     };
     inkTrials(out, pr);
     pr(g, 1);

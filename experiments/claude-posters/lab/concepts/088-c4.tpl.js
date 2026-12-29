@@ -32,6 +32,7 @@
 // Headline arrangement: the headline block repeated three times down the sheet (Round 68), ranged right like the reference.
 // Sublines: 2 doesn't name the shower read cold, so 1 is set beside it (Round 85).
 // Ground: paper.
+// Burn holes: a few small holes burnt through the tracing paper (C.holes), the sheet sharp through them, charred rims.
 // Mood check: a line-up of nights, the main act on top; layered and tactile, not cold.
 window.POSTER = async () => {
   const C = __CW__; seed(8841);
@@ -105,6 +106,13 @@ window.POSTER = async () => {
   // the tracing paper: what's under it softened and frosted, a faint fibre, its edge and a shadow; the grid printed on it
   const [fx, fy] = C.focus ?? [0.42, 0.5], lift = canvas(); { const q = lift.g, gr = q.createRadialGradient(fx * W, fy * H, H * (C.focusR0 ?? 0.12), fx * W, fy * H, H * (C.focusR1 ?? 0.78));
     gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(0.55, 'rgba(255,255,255,0.55)'); gr.addColorStop(1, 'rgba(255,255,255,1)'); q.fillStyle = gr; q.fillRect(0, 0, W, H); }
+  // burn holes (Ben, 29 Dec: "simulate some burn holes in the tracing paper to link the visual to the headline ... subtle"):
+  // where the paper has burnt away the sheet under it shows sharp, unfrosted; each hole has a thin charred rim and a soft scorch
+  // round it in the palette's deep maroon, never over the peak entry on top. C.holes: [x, y, r] in design px
+  const HO = C.holes ?? [[150, 1190, 44], [880, 300, 28], [620, 1418, 15], [70, 520, 9], [990, 960, 12]];
+  const holeM = canvas(); seed(8890); HO.forEach(([hx, hy, hr]) => { const q = holeM.g, ph = [0, 1, 2, 3].map(() => rand() * 6.28), am = [0.16, 0.1, 0.07, 0.05]; q.fillStyle = '#fff'; q.beginPath();
+    for (let a = 0; a <= 360; a += 3) { const t = a * Math.PI / 180; let rr = 1; [2, 3, 5, 9].forEach((f, i) => { rr += am[i] * Math.sin(f * t + ph[i]); }); rr += (rand() - 0.5) * 0.06; q.lineTo(hx + hr * rr * Math.cos(t), hy + hr * rr * Math.sin(t)); } q.closePath(); q.fill(); });
+  const rimM = cut(alphaThr(blurred(holeM, C.rim ?? 5), 0.12), holeM), scorchM = blurred(alphaThr(blurred(holeM, 16), 0.05), 22);
   const trace = (q) => {
     const src = canvas(); draw(src.g, q.canvas);
     q.save(); q.beginPath(); q.rect(0, 0, W, trY); q.clip();
@@ -117,6 +125,9 @@ window.POSTER = async () => {
     seed(8849); const f = noise(3, W, H), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data;
     for (let p = 0; p < f.length; p++) { const v = 128 + (f[p] - 0.5) * 60; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
     c.g.putImageData(id, 0, 0); draw(q, c, 'soft-light', 0.35); q.restore();
+    draw(q, tint(scorchM, C.scorch ?? '#8E5A5A'), 'multiply', C.scorchA ?? 0.32);              // the scorch on the paper round each hole
+    const see = canvas(); draw(see.g, src); draw(see.g, holeM, 'destination-in'); draw(q, see);   // through the hole: the sheet, sharp
+    draw(q, tint(inkEdge(rimM, 0.8, 8891), C.char ?? '#400810'));                                 // the charred rim
   };
   const grid = canvas(), gg = grid.g; gg.fillStyle = '#fff';
   for (let i = 0; i <= 32; i++) { gg.fillRect(Math.round((M + i * GX32) * 2) / 2 - 0.5, 0, 1, trY); const y = M + i * GY32; if (y < trY - 1) gg.fillRect(0, Math.round(y * 2) / 2 - 0.5, W, 1); }
@@ -124,9 +135,9 @@ window.POSTER = async () => {
   // the layer on top of the paper: the peak entry, its label and the hot digits
   const top = (q, k) => {
     { // the grid printed on the tracing paper: crisp and thin where the sheet lies flat, softer and heavier where it lifts
-      const near = canvas(); draw(near.g, tint(grid, C.grid)); draw(near.g, tint(grid, C.grid)); draw(near.g, lift, 'destination-out'); draw(q, near);
+      const near = canvas(); draw(near.g, tint(grid, C.grid)); draw(near.g, tint(grid, C.grid)); draw(near.g, lift, 'destination-out'); draw(near.g, alphaThr(blurred(holeM, 5), 0.12), 'destination-out'); draw(q, near);
       const soft = canvas(); soft.g.filter = `blur(${(C.gridSoft ?? 2.2) * K}px)`; draw(soft.g, tint(grid, C.grid)); draw(soft.g, tint(grid, C.grid)); soft.g.filter = 'none';
-      const thick = canvas(); for (let i = 0; i < 3; i++) draw(thick.g, soft); draw(thick.g, lift, 'destination-in'); draw(q, thick, 'source-over', 0.85); }
+      const thick = canvas(); for (let i = 0; i < 3; i++) draw(thick.g, soft); draw(thick.g, lift, 'destination-in'); draw(thick.g, alphaThr(blurred(holeM, 5), 0.12), 'destination-out'); draw(q, thick, 'source-over', 0.85); }
     // the label printed with the headline's own finish (Ben, 29 Dec: Sunday looked too noisy beside the black of ring)
     printHead(q, boxT, C.box, C.finish, { bg: C.trace, seed: 8845, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
     printHead(q, labT, C.boxText, C.finish, { bg: C.box, seed: 8846, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });

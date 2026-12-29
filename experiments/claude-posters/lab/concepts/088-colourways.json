@@ -395,7 +395,9 @@
     "#2D2D29",
     "#D45CFF"
    ],
-   "mono": true
+   "mono": true,
+   "scorch": "#8A8A8A",
+   "char": "#1C1C1C"
   }
  },
  "c5": {
@@ -508,35 +510,6 @@
    "overlapP": 0.7,
    "bite": 0.4,
    "align": "cap"
-  },
-  "g": {
-   "finish": "screen",
-   "stock": "uncoated",
-   "bg": "#5A0F1A",
-   "pills": [
-    "#F2F7E8",
-    "#8CC63F",
-    "#BAA4A4"
-   ],
-   "dots": [
-    "#8CC63F",
-    "#F2F7E8",
-    "#BAA4A4",
-    "#8E5A5A",
-    "#B9D99C"
-   ],
-   "text": "#5A0F1A",
-   "hl": "#D45CFF",
-   "shapes": [
-    "circle",
-    "square",
-    "star",
-    "triangle"
-   ],
-   "overlap": "#000000",
-   "overlapP": 0.7,
-   "bite": 0.4,
-   "align": "x"
   }
  },
  "c6": {

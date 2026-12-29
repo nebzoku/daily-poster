@@ -69,6 +69,8 @@ Ben on the first moodboard day's concepts (088), each reworked the same morning 
   bright overprinted headline that gets lost over a picture is made legible by knocking the base out under its letters only
   (a hair of trap, no halo or box: `C.knock` in 088-c6).
 
+- **Text in a pill or box is centred on its cap height, every line the same way** (Ben, 29 Dec, on 088 5: x-height and cap height compared; cap height chosen, descenders ignored). Never mix rules line by line.
+
 ### Round 111 (28 Dec 2026): lamps behave like LEDs; a moving object's parts act out the move
 - **Lit dots and bulbs read as LEDs, and party, not as a slow filament** (Ben, 28 Dec, on 087 1B, Party Like It's
   December: "illuminate more like they are LED lights flicking on and off ... this feels more party esque"). The first loop

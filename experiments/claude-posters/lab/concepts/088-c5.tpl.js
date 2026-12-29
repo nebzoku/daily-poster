@@ -1,4 +1,4 @@
-// grid: 32
+// grid: 64 (Ben, 29 Dec: the doubled grid in the reel, so the pills, 1.5 rows of the 32 grid, sit on lines)
 // No. 088 · Concept 5 (concept 2 reworked, Ben, 29 Dec: closer to the original example: one type size across the whole
 //   thing, about a fifth of Let it glow's, the lines repeated down the grid, each in its pill; one size of circle; Let it
 //   glow, then the date, then the labels, then the subline split out; every circle crisp, the grain altered, and a

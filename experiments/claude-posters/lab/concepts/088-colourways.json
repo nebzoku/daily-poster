@@ -447,6 +447,94 @@
     1,
     0.85
    ]
+  },
+  "f": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter."
+   ],
+   "paper": "#F2F7E8",
+   "trace": "#FAFCF6",
+   "edge": "#D5DACC",
+   "grid": "#C9CEC0",
+   "type": "#000000",
+   "text": "#000000",
+   "date": "#000000",
+   "box": "#D45CFF",
+   "boxText": "#F2F7E8",
+   "dc": [
+    "#BAA4A4",
+    "#BAA4A4",
+    "#7BAE36",
+    "#7BAE36",
+    "#65912C",
+    "#65912C",
+    "#D45CFF",
+    "#D45CFF",
+    "#D45CFF"
+   ],
+   "burn": [
+    "#D45CFF",
+    "#8CC63F",
+    "#B9D99C"
+   ],
+   "burnOp": "source-over",
+   "burnR": [
+    14,
+    40,
+    80
+   ],
+   "burnA": [
+    1,
+    1,
+    0.85
+   ]
+  },
+  "g": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter."
+   ],
+   "paper": "#F2F7E8",
+   "trace": "#FAFCF6",
+   "edge": "#D5DACC",
+   "grid": "#C9CEC0",
+   "type": "#000000",
+   "text": "#000000",
+   "date": "#000000",
+   "box": "#5A0F1A",
+   "boxText": "#F2F7E8",
+   "dc": [
+    "#BAA4A4",
+    "#BAA4A4",
+    "#7BAE36",
+    "#7BAE36",
+    "#65912C",
+    "#65912C",
+    "#5A0F1A",
+    "#5A0F1A",
+    "#D45CFF"
+   ],
+   "burn": [
+    "#5A0F1A",
+    "#8CC63F",
+    "#B9D99C"
+   ],
+   "burnOp": "source-over",
+   "burnR": [
+    14,
+    40,
+    80
+   ],
+   "burnA": [
+    1,
+    1,
+    0.85
+   ]
   }
  },
  "c5": {

@@ -413,7 +413,8 @@ def dup_step(n, state):
     base = lambda t: rgb(pn); fin = lambda t: rgb(n)
     off = (src[0] - pb[0], src[1] - pb[1])
     mid = ((src[0] + pb[2]) / 2, (src[1] + pb[3]) / 2); span = max(abs(off[0]) + w, abs(off[1]) + h)
-    cam = CAM_OVR[0] or (mid[0], mid[1], max(0.85, min(1.6, SW * 0.7 / (span + 160), SH * 0.55 / (span + 160))))
+    z = max(0.85, min(1.6, SW * 0.7 / (span + 160), SH * 0.55 / (span + 160))); hw, hh = SW / 2 / z, SH / 2 / z
+    cam = CAM_OVR[0] or (min(DW - hw + 60, max(hw - 60, mid[0])), min(DH - hh + 60, max(hh - 60, mid[1])), z)   # keep the artboard filling the frame
     grab = (src[0] + min(ws, src[2] - src[0]) / 2, (src[1] + src[3]) / 2)
     move(grab, cam, base, lambda t: [('box', *src, True)])
     hold(0.05, cam, base, lambda t: [('box', *src, True)], press=True)
@@ -802,7 +803,7 @@ def spots(img_a, img_b, n=3):
         g[max(0, yy - 9):yy + 10, max(0, xx - 9):xx + 10] = 0
     return out
 P = spots(state, rgb('ink-heavy' if 'ink-heavy' in S else 'printed'))
-if NF == 64:   # a mosaic is the same grain all over: look at it round three of the labels, spread through the list
+if NF == 64 and 'shape-marks' in S:   # a mosaic is the same grain all over: look at it round three of the labels, spread through the list
     _lb = [n for n, _ in snaps if n.startswith('text-label-')]; _i = [int(round((len(_lb) - 1) * q)) for q in (0.3, 0.72, 0.07)]
     _bx = [diffbox(rgb(_lb[j - 1]) if j else rgb('shape-marks'), rgb(_lb[j])) for j in _i]; P = [((b[0] + b[2]) / 2, (b[1] + b[3]) / 2 + 24) for b in _bx]
 if 'ink-heavy' not in S: print('warning: no ink-light / ink-heavy / ink-mid snaps, so no close-up of the texture going on (Ben wants that beat in every reel: STYLE Round 106)', file=sys.stderr)

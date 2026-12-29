@@ -1,0 +1,124 @@
+// grid: 32
+// No. 088 · Concept 4 (concept 1 reworked, Ben, 29 Dec: "try it in sentence case like the original example and maybe repeat
+//   the headline a few times ... explore layers, a tracing paper effect with some of the type and numbers appearing under the
+//   paper and others printed on top") · "Fireballs ring / in the year", three times · MOODBOARD day
+// From Ben's screenshot moodboard/088/04 (the club line-up on a translucent grid sheet: entries of big tight black grotesque
+//   names in mixed case, ranged right and cropped by the left edge, each with a red day label in a box at its top right, rows of
+//   small coloured numbers in the grid's cells between them; the grid printed on a translucent sheet with print showing
+//   through it).
+// Taken: the line-up of entries (the headline repeated three times as three entries, each with its day label), sentence case
+//   like the reference's names, the entries cropped by the edge, digits in the cells between them, and the translucent sheet.
+// Changed: the digits are the shower's calendar (as concept 1: sixteen nights from 28 December to 12 January, quarter hours
+//   from 18:00 to 08:00, a modelled meteor rate 1 to 9 in each cell, coloured by value, the one 9 sugarplum). The day labels
+//   are the shower's three dates: Monday 28th (it began), Sunday 3rd (the peak night) and Tuesday 12th (it ends). The tracing
+//   paper does the story's work: a sheet of it lies over everything down to row 30, the grid printed on it. Underneath, seen
+//   frosted through it, are the first and last entries, their labels, the dates and the quiet digits; printed on top of it,
+//   sharp, are only the peak: the middle entry, its Sunday 3rd label and the hot digits of 5 and over, so the burst of the
+//   shower lifts off the page. Palette, words and data are today's.
+// Composition: pale paper with a sheet of tracing paper laid over it from the top edge to a straight edge above the last three
+//   rows, its grid of hairlines printed on it, a faint shadow under its edge. Three entries of the headline in PP Radio
+//   Grotesk Black sentence case, two lines each, Fireballs ring and in the year ranged right, stacked down the sheet. The first
+//   and third sit under the tracing paper, frosted pale and soft, pushed right so their ends run off the edge; the middle one
+//   is printed on top, black and sharp, edge to edge. A maroon box with a day label sits at the top right of each entry. Small
+//   digits fill the cells round the entries, most frosted under the paper, a hot stripe of maroon and green ones on top. Below
+//   the paper's edge, on the bare sheet, the furniture and the brief's first two sublines.
+// Story in one line: the Quadrantids, known for bright fireballs, run from 28 December to 12 January, best on 3 and 4 January.
+// Everyday thing: a gig line-up poster, a timetable on a sheet of tracing paper pinned over a calendar.
+// Type: PP Radio Grotesk (type-specimens.md: no sample sentences, so the case is free): Black in sentence case, as the
+//   reference's names; Bold for the digits and labels; Regular for the small type.
+// Finish and paper: letterpress on smooth for the sheet under the tracing paper (printAll); the layer on top printed after it
+//   (printHead for the peak entry, typePrint for its digits and label), then the paper over all.
+// Headline arrangement: the headline block repeated three times down the sheet (Round 68), ranged right like the reference.
+// Sublines: 2 doesn't name the shower read cold, so 1 is set beside it (Round 85).
+// Ground: paper.
+// Mood check: a line-up of nights, the main act on top; layered and tactile, not cold.
+window.POSTER = async () => {
+  const C = __CW__; seed(8841);
+  const D = 'PPRadioGrotesk-Black', B = 'PPRadioGrotesk-Bold', T = 'PPRadioGrotesk-Regular';
+  await fonts([`400 100px "${D}"`, `400 24px "${B}"`, `400 16px "${B}"`, `400 16px "${T}"`]);
+  const out = canvas(), g = out.g;
+  g.fillStyle = C.paper; g.fillRect(0, 0, W, H); snap('bg', out);
+  const trY = M + (C.traceRow ?? 30) * GY32;   // the tracing paper's bottom edge
+
+  // the headline block: Fireballs ring / in the year, Fireballs ring edge to edge, ranged right, interlocked
+  const texts = ['Fireballs ring', 'in the year'];
+  const HS = inkSafe(texts, { font: D, weight: 400, size: 176, gap: C.gap ?? 14, minGap: 6, word: 0.24 }, W - 2 * M, { finish: C.finish });
+  const pitch = interlockPitch(HS.lines[0], 'R', HS.lines[1], 'R', C.lgap ?? 8);
+  const base = (t) => t.base - t.box.y, rows = C.rows ?? [2.5, 12.5, 22.5], shift = C.shift ?? [5, 0, 3];
+  const heads = [canvas(), canvas(), canvas()], R = [], RB = [];
+  rows.forEach((r, k) => { const b0 = M + r * GY32 + base(HS.lines[0]), dx = shift[k] * GX32;
+    const a = place(heads[k], HS.lines[0], { right: W - M + dx, top: b0 - base(HS.lines[0]) }), b = place(heads[k], HS.lines[1], { right: W - M + dx, top: b0 + pitch - base(HS.lines[1]) }); R.push(a, b); RB.push([a, b]); });
+  console.log('head', HS.size, Math.round(pitch), R.map((r) => Math.round(r.y)).join(' '), 'end', Math.round(R[5].y + R[5].h));
+  const cl = C.clear ?? 10, hits = (x, y, w, h) => RB[1].some((r) => x < r.x + r.w + cl && x + w > r.x - cl && y < r.y + r.h + cl && y + h > r.y - cl);
+
+  // the model (as concept 1)
+  const tp = 7 + 3.5 / 24, lat = 52 * Math.PI / 180, dec = 49.5 * Math.PI / 180, ra = 15.33;
+  const rate = (n, s) => { const hr = 18 + s / 4, t = n + hr / 24, z = 1.5 + 110 * Math.exp(-0.5 * ((t - tp) / 0.3) ** 2) + 14 * Math.exp(-0.5 * ((t - tp) / 1.6) ** 2);
+    const lst = (6.43 + 0.0657 * n + 1.0027 * hr) % 24, Ha = (lst - ra) * Math.PI / 12, alt = Math.sin(lat) * Math.sin(dec) + Math.cos(lat) * Math.cos(dec) * Math.cos(Ha); return z * Math.max(0.05, alt); };
+  let mx = 0, arg = null; const val = []; for (let n = 0; n < 16; n++) { val.push([]); for (let s = 0; s < 56; s++) { const r = rate(n, s); val[n].push(r); if (r > mx) { mx = r; arg = [n, s]; } } }
+  const digit = (n, s) => (n === arg[0] && s === arg[1] ? 9 : Math.min(8, Math.max(1, Math.ceil(9 * Math.pow(val[n][s] / mx, C.gamma ?? 0.5)))));
+
+  // the dates along the top row (under the paper)
+  const dates = ['28', '29', '30', '31', '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'];
+  const dateM = canvas(); dates.forEach((d, n) => { const r = g32(2 * n, 0, 2, 1), q = dateM.g; q.font = `400 16px "${B}"`; q.letterSpacing = '-0.32px'; q.fillStyle = '#fff'; q.textAlign = 'center'; const m = q.measureText('0'); q.fillText(d, r.x + r.w / 2, r.y + r.h / 2 + m.actualBoundingBoxAscent / 2); });
+  draw(g, tint(dateM, C.date)); snap('text-dates', out);
+
+  // the digits: under the paper below 5, on top of it from 5 up; they clear only the entry on top. The frosted entries under
+  // the paper print over the quiet digits, and the hot digits on top cross them, so the sheet reads in layers
+  const digU = Array.from({ length: 10 }, () => canvas()), digT = Array.from({ length: 10 }, () => canvas());
+  for (let n = 0; n < 16; n++) for (let s = 0; s < 56; s++) { const r = g32(2 * n + (s % 2), 1 + (s >> 1), 1, 1); if (r.y + r.h > trY - 2 || hits(r.x + r.w / 2 - 9, r.y + 8, 18, r.h - 16)) continue;
+    const v = digit(n, s), q = (v >= (C.topFrom ?? 5) ? digT : digU)[v].g; q.font = `400 24px "${B}"`; q.fillStyle = '#fff'; q.textAlign = 'center'; const m = q.measureText(String(v)); q.fillText(String(v), r.x + r.w / 2, r.y + r.h / 2 + m.actualBoundingBoxAscent / 2); }
+  for (let v = 1; v <= 9; v++) draw(g, tint(digU[v], C.dc[v - 1]));
+  snap('text-digits', out);
+
+  // the day labels: a maroon box at the top right of each entry, one 32-grid row tall, right edge on the margin
+  const labels = C.labels ?? ['Monday 28th', 'Sunday 3rd', 'Tuesday 12th'], boxU = canvas(), boxT = canvas(), labU = canvas(), labT = canvas();
+  rows.forEach((r, k) => { const q0 = canvas(10, 10).g; q0.font = `400 24px "${B}"`; q0.letterSpacing = '-0.48px'; const w = q0.measureText(labels[k]).width, cols = Math.ceil((w + 24) / GX32);
+    const bx = g32(32 - cols, r - 1, cols, 1), on = k === 1; (on ? boxT : boxU).g.fillStyle = '#fff'; (on ? boxT : boxU).g.fillRect(bx.x, bx.y, W - bx.x, bx.h);
+    const q = (on ? labT : labU).g; q.font = q0.font; q.letterSpacing = '-0.48px'; q.fillStyle = '#fff'; const cap = q.measureText('H').actualBoundingBoxAscent; q.fillText(labels[k], W - M - 10 - w, bx.y + bx.h / 2 + cap / 2); });
+  draw(g, tint(boxU, C.box)); draw(g, tint(labU, C.boxText)); snap('shape-labels', out);
+
+  // small type below the paper's edge, on the bare sheet: furniture and sublines 1 and 2, three lines each, last baselines on
+  // the bottom margin
+  const tx = { font: T, size: 16, weight: 400, lead: 1.15 };
+  const furn = ['(Daily Poster)', '(No. 088, Day 6 of 12, BBC News)', '(Tuesday 29 December)'];
+  const subs = C.sublines.map((s) => balance(s, { ...tx, minW: 150, maxW: 340, lines: [3, 3], strict: true }));
+  const sm = canvas(); [[furn, 0], [subs[0].lines, 12], [subs[1].lines, 22]].forEach(([ls, c]) => block(sm.g, ls, M + c * GX32, H - M, { ...tx, anchor: 'bottom' }));
+  draw(g, tint(sm, C.text)); snap('text-small', out);
+
+  // the entries under the paper
+  const under = canvas(); draw(under.g, heads[0]); draw(under.g, heads[2]);
+  snapLines(tint(union(heads[0], heads[1], heads[2]), C.type), R);
+  // the sheet under the tracing paper is printed first, as one inked sheet
+  const prU = (q, k) => { printAll(q, C, { seed: 8842, wear: 0.2 * k, spread: Math.min(0.85, 0.25 * k) }); printHead(q, under, C.type, C.finish, { bg: C.paper, seed: 8843, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) }); };
+
+  // the tracing paper: what's under it softened and frosted, a faint fibre, its edge and a shadow; the grid printed on it
+  const trace = (q) => {
+    const src = canvas(); draw(src.g, q.canvas);
+    q.save(); q.beginPath(); q.rect(0, 0, W, trY); q.clip();
+    q.filter = `blur(${(C.soft ?? 1.3) * K}px)`; draw(q, src); q.filter = 'none';
+    q.fillStyle = C.trace; q.globalAlpha = C.frost ?? 0.6; q.fillRect(0, 0, W, trY); q.globalAlpha = 1;
+    seed(8849); const f = noise(3, W, H), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data;
+    for (let p = 0; p < f.length; p++) { const v = 128 + (f[p] - 0.5) * 60; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
+    c.g.putImageData(id, 0, 0); draw(q, c, 'soft-light', 0.35); q.restore();
+    const sh = q.createLinearGradient(0, trY, 0, trY + 10); sh.addColorStop(0, 'rgba(0,0,0,0.13)'); sh.addColorStop(1, 'rgba(0,0,0,0)'); q.fillStyle = sh; q.fillRect(0, trY, W, 10);
+    q.fillStyle = C.edge; q.fillRect(0, trY - 1, W, 1);
+  };
+  const grid = canvas(), gg = grid.g; gg.fillStyle = '#fff';
+  for (let i = 0; i <= 32; i++) { gg.fillRect(Math.round((M + i * GX32) * 2) / 2 - 0.5, 0, 1, trY); const y = M + i * GY32; if (y < trY - 1) gg.fillRect(0, Math.round(y * 2) / 2 - 0.5, W, 1); }
+
+  // the layer on top of the paper: the peak entry, its label and the hot digits
+  const top = (q, k) => {
+    draw(q, tint(grid, C.grid));
+    draw(q, tint(inkEdge(boxT, 0.3, 8845), C.box)); draw(q, typePrint(labT, 24, C.boxText, { seed: 8846 }));
+    for (let v = 1; v <= 9; v++) draw(q, typePrint(digT[v], 24, C.dc[v - 1], { seed: 8847 + v }));
+    printHead(q, heads[1], C.type, C.finish, { bg: C.trace, seed: 8844, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
+  };
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(under, C.type)); prU(p.g, 1); snap('step-under-1', p); trace(p.g); snap('place-tracing', p); draw(p.g, tint(grid, C.grid)); snap('place-grid', p); }
+  const full = (q, k) => { prU(q, k); trace(q); top(q, k); };
+  inkTrials(out, full);
+  full(g, 1); snap('printed', out);
+  stock(g, C.stock, 8851); snap('final', out);
+  window.__info = { size: HS.size, R };
+  return out;
+};

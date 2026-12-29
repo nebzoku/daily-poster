@@ -29,6 +29,32 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 112 (29 Dec 2026): on moodboard days, follow the screenshot's system closely; layers you can see through
+Ben on the first moodboard day's concepts (088), each reworked the same morning as a new concept (088 4 to 6):
+- **Keep the reference's case and its repetition** (on 088 1, from the line-up on a grid sheet: "try it in sentence case like
+  the original example and maybe repeat the headline a few times"). When a screenshot sets its big type in mixed case and in
+  repeated entries, do the same with the headline (a library face's specimen permitting): the block repeated as entries, each
+  with its own label, ranged and cropped the way the reference's are.
+- **Layers: tracing paper over the sheet, some things under it and some printed on top** (same poster). A translucent sheet laid
+  over the printed page frosts and softens what is under it (blur about 1.3 px, a pale wash, a faint fibre, a visible edge
+  with a little shadow), and the grid can be printed on it. What goes on top carries the story (088 4: the peak night's entry,
+  its label and the hot digits on top; the other entries and the quiet digits under). How: `concepts/088-c4.tpl.js`
+  (`trace()`, `top()`): the under-sheet is printed with printAll first, the top layer after it.
+- **Match the reference's type system, not just its mood** (on 088 2, from the release-party flyer: "one type size across the
+  whole thing ... one kind of circle particle size ... let it glow, then the date, then the labels, then the subline split
+  out"). If every line in the screenshot is one small size in its own pill, set every line that way, the headline included,
+  and set it apart only by colour and space. One size of dot.
+- **Trails, not blur on some shapes** (same poster: "I wouldn't have some of the circles really crisp and some really blurred,
+  but all of them crisp ... alter the grain and apply a directional blur left and right underneath ... like trails"). Every
+  shape crisp; under them, the same shapes smeared sideways (`concepts/088-c5.tpl.js`, the trail layer), grain over both.
+- **Two layers, as two print runs** (on 088 3, from the Space Settlements poster: "the pink typography looks like it's been
+  stamped or printed as a separate screen print layer over the top of all the editorial stuff"). The base is a real editorial
+  page in one ink: pictures and several columns of body copy (the day's real text, repeated as a page runs on) at tight
+  leading (about 1.04; loose leading makes it feel less polished). The bright layer is printed separately and overprinted
+  (multiply): the headline large and tightly leaded, plus the date, the poster number and the day of Christmas at the same big
+  size, each in a thick outlined button whose width follows its words, like a UI button, stacked and touching
+  (`concepts/088-c6.tpl.js`, `C.shape` 'pill' or 'oval').
+
 ### Round 111 (28 Dec 2026): lamps behave like LEDs; a moving object's parts act out the move
 - **Lit dots and bulbs read as LEDs, and party, not as a slow filament** (Ben, 28 Dec, on 087 1B, Party Like It's
   December: "illuminate more like they are LED lights flicking on and off ... this feels more party esque"). The first loop

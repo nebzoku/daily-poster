@@ -386,7 +386,12 @@
         "creator": "Virtual Museums of Małopolska",
         "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-29/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "telescope",
@@ -401,7 +406,12 @@
         "creator": "Virtual Museums of Małopolska",
         "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-29/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "hourglass",
@@ -416,7 +426,12 @@
         "creator": "noitamina_",
         "creatorUrl": "https://sketchfab.com/noitamina_"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-29/object-3-spin/",
+        "ext": "webp"
+      }
     }
   ]
 }

@@ -86,6 +86,9 @@ Ben reworked all three 088 concepts over the day (picked: 4F, 5E, 6B). What his 
   for each copy; `reel.py` (`dup_step`) animates the copy and keeps the camera on the artboard.
 - **Check the reel's frame order and memory with long builds:** snaps are read in numeric order (from 088, which had 125;
   before, 100- sorted after 10- and the reel jumped to the finished poster). Check the contact sheet for any jump.
+- **In a moving poster, linked moves share one curve** (Ben, 29 Dec, on 087 3A: the valve pressing and the letters squeezing
+  felt mismatched). When one thing causes another (a valve pressed, a note sounding), drive both from the same timing
+  function, in and out together, rather than two eased moves that only roughly overlap.
 - **Keep it under 30 s with REEL_SPEED,** not by cutting steps.
 - **Every piece of a line arrives with its own line** (Ben, 29 Dec: on tightly leaded headlines an i's dot that reaches into
   the line above was typed with that line, "something that would never happen if you were designing in real life"). Dots,

@@ -23,9 +23,9 @@
 // Headline arrangement: one block on the top margin, ranged left, interlocked; the trumpet below; the editorial columns on
 //   the bottom margin, ranged left like the type (Round 59).
 // Ground: paper.
-// Motion (.motion.tpl.js): rest; the headline breathes in, each line's letters drawing together, top line first, as the
-//   trumpet dips a touch (the breath before the note); then the blast: the trumpet swings up on its mouthpiece and the
-//   letters spring back out to the margins line by line, the frost middle valve pressed down as it rises (Ben, 28 Dec);
+// Motion (.motion.tpl.js; reworked 29 Dec, Ben): rest; the trumpet dips a touch (the breath before the note); then the blast: it
+//   swings up on its mouthpiece, the frost valve goes down and every line's letters squeeze in with it, held while the valve
+//   is held, springing back out as it is released (one curve for both), the frost middle valve pressed down as it rises (Ben, 28 Dec);
 //   it holds the note, then the horn lowers slowly home; a long rest.
 // Mood check: brassy and joyful, a band in full voice; red and green on pale paper keeps it festive, not tinny.
 const SETUP = async (C) => {
@@ -89,7 +89,9 @@ const SETUP = async (C) => {
     snap('place-valve', out);
     draw(g, tint(sm, C.text));
     snap('text-small', out);
-    const { h: head, R } = headAt([0, 1, 2].map((i) => -(C.breath ?? 14) * inhale(t, i)));
+    // Ben, 29 Dec: the letters squeeze in as the valve goes down and spring back out as it comes up, on the valve's own curve,
+    // like the note sounding while it's held (the earlier breath-in before the blast felt out of step)
+    const { h: head, R } = headAt([0, 1, 2].map(() => -(C.squeeze ?? 18) * pressOf(t)));
     snapLines(tint(head, C.type), R);
     const pr = (gg, k) => {
       printAll(gg, C, { seed: 8732, wear: 0.3 * k, spread: Math.min(0.85, 0.35 * k) });

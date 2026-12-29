@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-28",
-  "issue": 87,
-  "generatedAt": "2026-12-28T05:14:46.369Z",
+  "date": "2026-12-29",
+  "issue": 88,
+  "generatedAt": "2026-12-29T05:13:52.930Z",
   "colour": {
-    "name": "Jade",
-    "yesterday": "Teal",
-    "tomorrow": "Green"
+    "name": "Green",
+    "yesterday": "Jade",
+    "tomorrow": "Lime"
   },
   "story": {
-    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-    "summary": "In Nigeria, December has become 'Detty December', a month-long season of parties, concerts and gatherings. With money tight, people are finding inventive, low-cost ways to join in the celebrations.",
+    "title": "'Fireball' meteor shower to end the year and start 2027",
+    "summary": "The Quadrantid meteor shower, known for bright fireball meteors, will carry the sky from the end of 2026 into the new year. It is active until 12 January 2027, with the best viewing expected on the nights of 3 and 4 January.",
     "source": "BBC News",
-    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&amp;at_campaign=rss",
-    "published": "2026-12-27T00:03:03.000Z",
-    "theme": "festive season parties and music",
+    "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-28T14:16:14.000Z",
+    "theme": "winter night sky",
     "mentions": []
   },
   "headlines": [
-    "Party Like It's December",
-    "The Month That Never Sleeps",
-    "Thirty-One Nights of Music"
+    "Fireballs Ring In The Year",
+    "Let It Glow",
+    "The Year Ends In Fire"
   ],
   "sublines": [
-    "Nigeria's 'Detty December' stretches the festive season into a month of parties, music and reunions.",
-    "With living costs high, many revellers are finding ways to celebrate without spending beyond their means.",
-    "Friends share costs, gather at home and make the most of free events when the music starts."
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter.",
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
   ],
   "palette": {
-    "name": "Christmas · Poinsettia",
+    "name": "Christmas · Mistletoe",
     "colours": [
-      "#E8323C",
-      "#FBEFE6",
-      "#5F7F6C",
-      "#0B2E24"
+      "#8CC63F",
+      "#F2F7E8",
+      "#8E5A5A",
+      "#5A0F1A"
     ]
   },
   "always": [
@@ -40,53 +40,53 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Frost",
-    "hex": "#5FD0FF",
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#E8323C",
+      "colour": "#8CC63F",
       "steps": [
-        "#AA2229",
-        "#CC2B34",
-        "#EF9A9C",
-        "#F6CDCE"
+        "#65912C",
+        "#7BAE36",
+        "#B9D99C",
+        "#DBEACE"
       ]
     },
     {
-      "colour": "#FBEFE6",
+      "colour": "#F2F7E8",
       "steps": [
-        "#B9B0A9",
-        "#DDD2CA",
-        "#FCF4EE",
-        "#FDF9F5"
+        "#B2B6AA",
+        "#D5DACC",
+        "#F6F9EF",
+        "#FAFCF6"
       ]
     },
     {
-      "colour": "#5F7F6C",
+      "colour": "#8E5A5A",
       "steps": [
-        "#445C4D",
-        "#536F5E",
-        "#A6B3AB",
-        "#D2D8D4"
+        "#674040",
+        "#7C4E4E",
+        "#BAA4A4",
+        "#DBD1D1"
       ]
     },
     {
-      "colour": "#0B2E24",
+      "colour": "#5A0F1A",
       "steps": [
-        "#061F17",
-        "#08271E",
-        "#959998",
-        "#CCCDCC"
+        "#400810",
+        "#4E0C15",
+        "#A49697",
+        "#D1CCCC"
       ]
     }
   ],
   "festive": {
-    "day": 5,
+    "day": 6,
     "of": 12,
     "title": "The Twelve Posters of Christmas",
-    "name": "Poinsettia",
+    "name": "Mistletoe",
     "wheel": [
       [
         "Holly",
@@ -139,13 +139,13 @@
     ]
   },
   "type": {
-    "id": "bodoni-moda",
-    "display": "Bodoni Moda",
-    "text": "Jost",
-    "reason": "Bodoni's high-contrast glamour gives the headlines a party-night sparkle, while Jost keeps the facts clean and modern.",
-    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/Bodoni+Moda",
-    "textUrl": "https://fonts.google.com/specimen/Jost"
+    "id": "grenze-gotisch",
+    "display": "Grenze Gotisch",
+    "text": "Grenze",
+    "reason": "Grenze Gotisch's blackletter-tinged strokes feel like an old almanac of winter skies, fitting a midwinter spectacle in the dark.",
+    "css": "https://fonts.googleapis.com/css2?family=Grenze+Gotisch&family=Grenze&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Grenze+Gotisch",
+    "textUrl": "https://fonts.google.com/specimen/Grenze"
   },
   "grid": {
     "format": "A-size",
@@ -163,274 +163,260 @@
   },
   "images": [
     {
-      "id": "met:335373",
+      "id": "met:371126",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Masquerade, 1868",
-      "credit": "Mariano Fortuny Marsal",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/335373",
-      "page": "https://www.metmuseum.org/art/collection/search/335373",
-      "alt": "Masquerade",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP820730.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP820730.jpg",
-      "local": "media/2026-12-28/image-01-2160.jpg"
+      "title": "A Comet Above Strasbourg at Night, n.d.",
+      "credit": "Johann Adam Seupel",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/371126",
+      "page": "https://www.metmuseum.org/art/collection/search/371126",
+      "alt": "A Comet Above Strasbourg at Night",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-46363-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP-46363-001.jpg",
+      "local": "media/2026-12-29/image-01-2160.jpg"
     },
     {
-      "id": "unsplash:W1FvES4U07I",
+      "id": "unsplash:Jztmx9yqjBw",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "selective photo of red bulb lights",
-      "credit": "Jenn",
-      "creditUrl": "https://unsplash.com/@studiostarling?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/selective-photo-of-red-bulb-lights-W1FvES4U07I?utm_source=daily_poster&utm_medium=referral",
-      "alt": "selective photo of red bulb lights",
-      "thumb": "https://images.unsplash.com/photo-1536972795217-00f0b4587844?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1536972795217-00f0b4587844?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-28/design-02-2160.jpg"
+      "title": "worm's eye view of trees during night time",
+      "credit": "Ryan Hutton",
+      "creditUrl": "https://unsplash.com/@ryan_hutton_?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/worms-eye-view-of-trees-during-night-time-Jztmx9yqjBw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "worm's eye view of trees during night time",
+      "thumb": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-29/design-02-2160.jpg"
     },
     {
-      "id": "met:436927",
+      "id": "unsplash:bvRya0lyX6Y",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "the night sky is full of stars and trees",
+      "credit": "Troy Olson",
+      "creditUrl": "https://unsplash.com/@city2forest?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/the-night-sky-is-full-of-stars-and-trees-bvRya0lyX6Y?utm_source=daily_poster&utm_medium=referral",
+      "alt": "the night sky is full of stars and trees",
+      "thumb": "https://images.unsplash.com/photo-1718376282542-18ce413f9f37?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGluZSUyMGZvcmVzdCUyMG5pZ2h0fGVufDF8fHx8MTc5ODUyMTIzM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1718376282542-18ce413f9f37?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cGluZSUyMGZvcmVzdCUyMG5pZ2h0fGVufDF8fHx8MTc5ODUyMTIzM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-29/design-03-2160.jpg"
+    },
+    {
+      "id": "met:487067",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Masquerade Ball, 1909",
-      "credit": "Raimundo de Madrazo y Garreta",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/436927",
-      "page": "https://www.metmuseum.org/art/collection/search/436927",
-      "alt": "Masquerade Ball",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-31957-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-31957-001.jpg",
-      "local": "media/2026-12-28/image-03-2160.jpg"
+      "title": "Brooch, ca. 1912–13",
+      "credit": "Ferdinand Hauser",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/487067",
+      "page": "https://www.metmuseum.org/art/collection/search/487067",
+      "alt": "Brooch",
+      "thumb": "https://images.metmuseum.org/CRDImages/ma/web-large/DT4329.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ma/original/DT4329.jpg",
+      "local": "media/2026-12-29/image-04-2160.jpg"
     },
     {
-      "id": "unsplash:t3ofrCzqtes",
+      "id": "unsplash:gd3t5Dtbwkw",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "red and orange pendant lamps",
-      "credit": "Leandro Mazzuquini",
-      "creditUrl": "https://unsplash.com/@leanmazzuquini?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-and-orange-pendant-lamps-t3ofrCzqtes?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red and orange pendant lamps",
-      "thumb": "https://images.unsplash.com/photo-1580510971906-065bd3ed9ac1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1580510971906-065bd3ed9ac1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8fHx8MTc5ODQzNDg4Nnww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-28/design-04-2160.jpg"
+      "title": "snowy mountain peak under starry sky",
+      "credit": "Manuel Will",
+      "creditUrl": "https://unsplash.com/@manufactured?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/snowy-mountain-peak-under-starry-sky-gd3t5Dtbwkw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "snowy mountain peak under starry sky",
+      "thumb": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1477840539360-4a1d23071046?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBza3klMjBzdGFyc3xlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-29/design-05-2160.jpg"
     },
     {
-      "id": "unsplash:m41k1lTzjVM",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "people partying inside room",
-      "credit": "Pim Myten",
-      "creditUrl": "https://unsplash.com/@pimmyten?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/people-partying-inside-room-m41k1lTzjVM?utm_source=daily_poster&utm_medium=referral",
-      "alt": "people partying inside room",
-      "thumb": "https://images.unsplash.com/photo-1545128485-c400e7702796?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1545128485-c400e7702796?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-28/design-05-2160.jpg"
-    },
-    {
-      "id": "met:340517",
+      "id": "met:76559",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Festival Procession, 1499–1543",
-      "credit": "Polidoro da Caravaggio",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/340517",
-      "page": "https://www.metmuseum.org/art/collection/search/340517",
-      "alt": "Festival Procession",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP811241.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP811241.jpg",
-      "local": "media/2026-12-28/image-06-2160.jpg"
+      "title": "“Enjoying the Evening Cool near Lord Nabeshima’s Warehouses” (Fūryū Nabeshima yūsuzumi), ca. 1825",
+      "credit": "Jukakudō Masakuni 壽鶴堂政国",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/76559",
+      "page": "https://www.metmuseum.org/art/collection/search/76559",
+      "alt": "“Enjoying the Evening Cool near Lord Nabeshima’s Warehouses” (Fūryū Nabeshima yūsuzumi)",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/LC-2011_129a_001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/LC-2011_129a_001.jpg",
+      "local": "media/2026-12-29/image-06-2160.jpg"
     },
     {
-      "id": "unsplash:eXVd7gDPO9A",
+      "id": "unsplash:wbFE_DWVdCg",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "crowd facing lighted stage",
-      "credit": "ActionVance",
-      "creditUrl": "https://unsplash.com/@actionvance?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/crowd-facing-lighted-stage-eXVd7gDPO9A?utm_source=daily_poster&utm_medium=referral",
-      "alt": "crowd facing lighted stage",
-      "thumb": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-28/design-07-2160.jpg"
+      "title": "the night sky is filled with stars and trees",
+      "credit": "Troy Olson",
+      "creditUrl": "https://unsplash.com/@city2forest?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/the-night-sky-is-filled-with-stars-and-trees-wbFE_DWVdCg?utm_source=daily_poster&utm_medium=referral",
+      "alt": "the night sky is filled with stars and trees",
+      "thumb": "https://images.unsplash.com/photo-1718376284035-7d09e370cced?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGluZSUyMGZvcmVzdCUyMG5pZ2h0fGVufDF8fHx8MTc5ODUyMTIzM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1718376284035-7d09e370cced?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cGluZSUyMGZvcmVzdCUyMG5pZ2h0fGVufDF8fHx8MTc5ODUyMTIzM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-29/design-07-2160.jpg"
     },
     {
-      "id": "unsplash:6Woj_wozqmA",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "group of people dancing",
-      "credit": "Ardian Lumi",
-      "creditUrl": "https://unsplash.com/@ardianlumi?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/group-of-people-dancing-6Woj_wozqmA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "group of people dancing",
-      "thumb": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-28/design-08-2160.jpg"
-    },
-    {
-      "id": "met:557815",
+      "id": "met:893331",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Procession from the Temple of Amun, 1923–1924; original ca. 1290–1224 BCE",
-      "credit": "Charles K. Wilkinson",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/557815",
-      "page": "https://www.metmuseum.org/art/collection/search/557815",
-      "alt": "Procession from the Temple of Amun",
-      "thumb": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-30_4_6_EGDP028226.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/eg/original/LC-30_4_6_EGDP028226.jpg",
-      "local": "media/2026-12-28/image-09-2160.jpg"
+      "title": "The Battle of Tsukushi, from the Earlier Chronicle of Grand Pacification (Zen Taiheiki), 1848",
+      "credit": "Utagawa Sadahide",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/893331",
+      "page": "https://www.metmuseum.org/art/collection/search/893331",
+      "alt": "The Battle of Tsukushi, from the Earlier Chronicle of Grand Pacification (Zen Taiheiki)",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP149171.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP149171.jpg",
+      "local": "media/2026-12-29/image-08-2160.jpg"
     },
     {
-      "id": "unsplash:tIr-PWgSYB4",
+      "id": "unsplash:Zu6wtAvLWgE",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "group of people celebrating occassion",
-      "credit": "Jordon Conner",
-      "creditUrl": "https://unsplash.com/@jordonsconner?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/group-of-people-celebrating-occassion-tIr-PWgSYB4?utm_source=daily_poster&utm_medium=referral",
-      "alt": "group of people celebrating occassion",
-      "thumb": "https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8bmlnaHQlMjBjcm93ZCUyMGRhbmNpbmd8ZW58MXx8fHwxNzk4NDM0ODg2fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2026-12-28/design-10-2160.jpg"
+      "title": "asphalt road",
+      "credit": "Jake Weirick",
+      "creditUrl": "https://unsplash.com/@weirick?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/asphalt-road-Zu6wtAvLWgE?utm_source=daily_poster&utm_medium=referral",
+      "alt": "asphalt road",
+      "thumb": "https://images.unsplash.com/photo-1556767223-80843e91e7d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluZSUyMGZvcmVzdCUyMG5pZ2h0fGVufDF8fHx8MTc5ODUyMTIzM3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1556767223-80843e91e7d1?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluZSUyMGZvcmVzdCUyMG5pZ2h0fGVufDF8fHx8MTc5ODUyMTIzM3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-29/design-09-2160.jpg"
     },
     {
-      "id": "unsplash:FXfUYwQi9lc",
+      "id": "unsplash:vRH__teNKBM",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "fairy lights",
-      "credit": "Bruno Figueiredo",
-      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "fairy lights",
-      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "title": "red lit candle",
+      "credit": "David Monje",
+      "creditUrl": "https://unsplash.com/@davidmonje?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-lit-candle-vRH__teNKBM?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red lit candle",
+      "thumb": "https://images.unsplash.com/photo-1489101960932-eb71762e6bc8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwY2FuZGxlJTIwZ2xvd3xlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1489101960932-eb71762e6bc8?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwY2FuZGxlJTIwZ2xvd3xlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-29/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:VOoo-QFL7Uo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Golden circular bokeh lights scattered against a dark background",
+      "credit": "Karine Germain",
+      "creditUrl": "https://unsplash.com/@lillooette?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/golden-bokeh-lights-festive-VOoo-QFL7Uo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Golden circular bokeh lights scattered against a dark background",
+      "thumb": "https://images.unsplash.com/photo-1519580930435-fbfc9e7ecf26?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg1MjEyMzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1519580930435-fbfc9e7ecf26?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg1MjEyMzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2026-12-28/design-11-2160.jpg"
+      "design": "media/2026-12-29/design-11-2160.jpg"
     },
     {
-      "id": "unsplash:nk6vQ7Ma-Kw",
+      "id": "unsplash:NkQD-RHhbvY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "turned on string light",
-      "credit": "Kevin Fitzgerald",
-      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
-      "alt": "turned on string light",
-      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg0MzQ4OTN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "title": "soft pink bokeh lights against gray background",
+      "credit": "Alexander Grey",
+      "creditUrl": "https://unsplash.com/@sharonmccutcheon?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/soft-pink-bokeh-lights-against-gray-background-NkQD-RHhbvY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "soft pink bokeh lights against gray background",
+      "thumb": "https://images.unsplash.com/photo-1519750783826-e2420f4d687f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg1MjEyMzl8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1519750783826-e2420f4d687f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg1MjEyMzl8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2026-12-28/design-12-2160.jpg"
+      "design": "media/2026-12-29/design-12-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:HyBXy5PHQR8",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "red textile",
-      "credit": "MontyLov",
-      "creditUrl": "https://unsplash.com/@montylov?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/red-textile-HyBXy5PHQR8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "red textile",
-      "thumb": "https://images.unsplash.com/photo-1518893063132-36e46dbe2428?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg0MzQ4ODd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1518893063132-36e46dbe2428?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cmVkJTIwdmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg0MzQ4ODd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "id": "polyhaven:ribbed_corduroy",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Ribbed Corduroy",
+      "credit": "colormass, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/ribbed_corduroy",
+      "page": "https://polyhaven.com/a/ribbed_corduroy",
+      "alt": "Ribbed Corduroy texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/ribbed_corduroy.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/ribbed_corduroy/ribbed_corduroy_diff_2k.jpg",
+      "local": "media/2026-12-29/texture-01-2160.jpg"
     },
     {
-      "id": "unsplash:k4Lt0CjUnb0",
+      "id": "unsplash:dwy2meBFqW8",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "white textured paper or plaster surface",
-      "credit": "João Vítor Duarte",
-      "creditUrl": "https://unsplash.com/@joaovtrduarte?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-k4Lt0CjUnb0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "white textured paper or plaster surface",
-      "thumb": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODQzNDg4N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1637325258040-d2f09636ecf6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODQzNDg4N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "a close-up of a black surface",
+      "credit": "Valeria Reverdo",
+      "creditUrl": "https://unsplash.com/@lereverdo?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-close-up-of-a-black-surface-dwy2meBFqW8?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a close-up of a black surface",
+      "thumb": "https://images.unsplash.com/photo-1650804068570-7fb2e3dbf888?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZGFyayUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1650804068570-7fb2e3dbf888?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZGFyayUyMHBhcGVyJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:Em96eDRJPD8",
+      "id": "unsplash:A4rqd2g-eLo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "gold metallic foil texture background",
-      "credit": "Katie Harp",
-      "creditUrl": "https://unsplash.com/@kharp?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/gold-metallic-foil-texture-background-Em96eDRJPD8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "gold metallic foil texture background",
-      "thumb": "https://images.unsplash.com/photo-1545873509-33e944ca7655?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1545873509-33e944ca7655?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "blue textile in close up photography",
+      "credit": "Kseniya Lapteva",
+      "creditUrl": "https://unsplash.com/@ksushlapush?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-textile-in-close-up-photography-A4rqd2g-eLo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "blue textile in close up photography",
+      "thumb": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629197521865-4946b4acd2b0?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8dmVsdmV0JTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:yI3weKNBRTc",
+      "id": "unsplash:tiros7-WV7E",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "gray concrete painted wall",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/gray-concrete-painted-wall-yI3weKNBRTc?utm_source=daily_poster&utm_medium=referral",
-      "alt": "gray concrete painted wall",
-      "thumb": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1533035353720-f1c6a75cd8ab?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8Zm9pbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NDM0ODg3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "blue and white abstract painting",
+      "credit": "Markus Spiske",
+      "creditUrl": "https://unsplash.com/@markusspiske?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/blue-and-white-abstract-painting-tiros7-WV7E?utm_source=daily_poster&utm_medium=referral",
+      "alt": "blue and white abstract painting",
+      "thumb": "https://images.unsplash.com/photo-1631435628939-467169ba6e08?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZnJvc3RlZCUyMGdsYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1631435628939-467169ba6e08?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZnJvc3RlZCUyMGdsYXNzJTIwdGV4dHVyZXxlbnwxfHx8fDE3OTg1MjEyMzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     }
   ],
   "objects": [
     {
-      "name": "loudspeaker",
-      "material": "brushed steel",
-      "image": "media/2026-12-28/object-1.png",
-      "thumb": "media/2026-12-28/object-1-thumb.png",
+      "name": "meteorite",
+      "material": "charred iron-nickel metal",
+      "image": "media/2026-12-29/object-1.png",
+      "thumb": "media/2026-12-29/object-1-thumb.png",
       "model": {
-        "title": "Loudspeakers_ Horn_ Speaker_9_MB",
+        "title": "“Morasko” iron meteorite",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-261430ce49fb43369c6e3d599f972ad9",
-        "licence": "CC Attribution",
-        "creator": "Mehdi Shahsavan",
-        "creatorUrl": "https://sketchfab.com/ahmagh2e"
+        "url": "https://sketchfab.com/3d-models/none-37fd0d100a3246f2892ece5f8d178c06",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-28/object-1-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "disco ball",
-      "material": "polished chrome",
-      "image": "media/2026-12-28/object-2.png",
-      "thumb": "media/2026-12-28/object-2-thumb.png",
+      "name": "telescope",
+      "material": "brushed brass",
+      "image": "media/2026-12-29/object-2.png",
+      "thumb": "media/2026-12-29/object-2-thumb.png",
       "model": {
-        "title": "Mirror Ball",
+        "title": "Gregorian reflecting telescope (1700s)",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-a300063432b340a19563c6a6eb9b78cd",
-        "licence": "CC Attribution",
-        "creator": "tsutomu.saito",
-        "creatorUrl": "https://sketchfab.com/tsutomu.saito"
+        "url": "https://sketchfab.com/3d-models/none-385fa9f09a064c8b8d81e5085e2d76f4",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-28/object-2-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     },
     {
-      "name": "trumpet",
+      "name": "hourglass",
       "material": "polished brass",
-      "image": "media/2026-12-28/object-3.png",
-      "thumb": "media/2026-12-28/object-3-thumb.png",
+      "image": "media/2026-12-29/object-3.png",
+      "thumb": "media/2026-12-29/object-3-thumb.png",
       "model": {
-        "title": "Trumpet",
+        "title": "Hourglass",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-1dc9efd37bf14d1b9d1e3de0ca90435c",
+        "url": "https://sketchfab.com/3d-models/none-45347868524748a1bcdeba3b579a2e3c",
         "licence": "CC Attribution",
-        "creator": "Kagelok",
-        "creatorUrl": "https://sketchfab.com/Kagelok"
+        "creator": "noitamina_",
+        "creatorUrl": "https://sketchfab.com/noitamina_"
       },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2026-12-28/object-3-spin/",
-        "ext": "webp"
-      }
+      "texture": null
     }
   ]
 }

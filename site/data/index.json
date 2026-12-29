@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "issue": 88,
+    "colour": "Mistletoe",
+    "headline": "Fireballs Ring In The Year",
+    "bg": "#8CC63F",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-46363-001.jpg",
+    "display": "Grenze Gotisch",
+    "text": "Grenze",
+    "css": "https://fonts.googleapis.com/css2?family=Grenze+Gotisch&family=Grenze&display=swap"
+  },
+  {
     "date": "2026-12-28",
     "issue": 87,
     "colour": "Poinsettia",

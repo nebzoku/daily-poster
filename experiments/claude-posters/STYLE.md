@@ -55,6 +55,13 @@ Ben on the first moodboard day's concepts (088), each reworked the same morning 
   size, each in a thick outlined button whose width follows its words, like a UI button, stacked and touching
   (`concepts/088-c6.tpl.js`, `C.shape` 'pill' or 'oval').
 
+- **A label's fill is set by the cap height, not drawn as a box** (Ben, 29 Dec, on 088 4 with a close crop of the line-up
+  reference): the label type large, the fill from just above the cap height to just under the baseline, tight at the sides;
+  numbers in a grid's cells pin to each cell's top right corner; a tracing-paper layer bleeds off the sheet with no edge or
+  shadow (the shadow didn't feel real).
+- **Pill text: x-height centred; a line that is mostly figures centres its cap height** (Ben, on 088 5). Particles can
+  alternate shapes (circle and square) so the move doesn't copy the reference.
+
 ### Round 111 (28 Dec 2026): lamps behave like LEDs; a moving object's parts act out the move
 - **Lit dots and bulbs read as LEDs, and party, not as a slow filament** (Ben, 28 Dec, on 087 1B, Party Like It's
   December: "illuminate more like they are LED lights flicking on and off ... this feels more party esque"). The first loop

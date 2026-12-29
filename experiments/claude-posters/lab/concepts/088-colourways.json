@@ -475,6 +475,31 @@
    "text": "#F4F2EE",
    "hl": "#D45CFF",
    "mono": true
+  },
+  "e": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "bg": "#5A0F1A",
+   "pills": [
+    "#F2F7E8",
+    "#8CC63F",
+    "#BAA4A4"
+   ],
+   "dots": [
+    "#8CC63F",
+    "#F2F7E8",
+    "#BAA4A4",
+    "#8E5A5A",
+    "#B9D99C"
+   ],
+   "text": "#5A0F1A",
+   "hl": "#D45CFF",
+   "shapes": [
+    "circle",
+    "square",
+    "star",
+    "triangle"
+   ]
   }
  },
  "c6": {
@@ -538,6 +563,36 @@
    "hl": "#D45CFF",
    "shape": "pill",
    "mono": true
+  },
+  "e": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.7,
+   "paper": "#F6F9EF",
+   "ink": "#5A0F1A",
+   "ring": "#D45CFF",
+   "type": "#D45CFF",
+   "hl": "#8CC63F",
+   "shape": "oval"
+  },
+  "f": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.7,
+   "paper": "#F6F9EF",
+   "ink": "#5A0F1A",
+   "ring": "#D45CFF",
+   "type": "#D45CFF",
+   "hl": "#8CC63F",
+   "shape": "pill"
   }
  }
 }

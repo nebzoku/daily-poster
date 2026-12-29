@@ -18,6 +18,7 @@
 //   Another open band. Bottom cluster down to the bottom margin: the dates of the shower, then the two sublines broken into
 //   phrases, a pill to a phrase, stepped left and right across the grid, ending on Day 6 of 12. Every pill and dot crisp, with
 //   a soft sideways trail under it.
+// Particles: C.shapes, alternating (circle and square in A to D; circle, square, star and triangle in E, the trial).
 // Type: PP Mori Regular (type-specimens.md: Regular among the weights the specimen marks; sentence case), 56 px for everything.
 // crisp route: a flat graphic poster where every line of type sits on a shape (Round 107): drawn sharp, type printed whole with
 //   typePrint at its size, then paperTexture; the trails are a layer under the crisp shapes. Screen on uncoated.
@@ -45,11 +46,23 @@ window.POSTER = async () => {
   L.forEach(([t, r, c, ci]) => { const m = mq.measureText(t), w = m.actualBoundingBoxRight + m.actualBoundingBoxLeft + 2 * padX, y = M + r * GY32;
     let x = c === 'R' ? W - M - w : M + c * GX32; if (x + w > W - M) x = W - M - w;
     const q = pillC[ci].g; q.fillStyle = '#fff'; q.beginPath(); q.roundRect(x, y, w, ph, ph / 2); q.fill();
-    const base = y + (ph + xh) / 2;   // x-height top gap = baseline gap (Round 95)
+    // x-height top gap = baseline gap (Round 95); a line that is mostly figures has no x-height to speak of, so it centres
+    // its cap height instead (otherwise the figures ride high, Ben, 29 Dec)
+    const figs = (t.match(/[0-9A-Z]/g) || []).length > (t.match(/[a-z]/g) || []).length, capH = mq.measureText('H').actualBoundingBoxAscent;
+    const base = y + (ph + (figs ? capH : xh)) / 2;
     txt.g.font = mq.font; txt.g.letterSpacing = mq.letterSpacing; txt.g.fillStyle = '#fff'; txt.g.fillText(t, x + padX + m.actualBoundingBoxLeft, base); P.push({ x, y, w, ci }); });
 
   // one size of dot: runs off each pill's ends on its centre line, and rows above and below over its ends
-  const dotC = {}, dot = (x, y, col) => { if (!dotC[col]) dotC[col] = canvas(); const q = dotC[col].g; q.fillStyle = '#fff'; q.beginPath(); q.arc(x, y, d / 2, 0, Math.PI * 2); q.fill(); };
+  // one size of particle, its shape alternating through C.shapes (Ben, 29 Dec: squares and circles in turn, so it copies the
+  // reference less; stars and triangles tried as well), each with about the same area as the circle
+  const SH = C.shapes ?? ['circle', 'square']; let nth = 0;
+  const shapeAt = (q, x, y, kind) => { q.beginPath(); const r = d / 2;
+    if (kind === 'square') { const a = r * 0.89; q.rect(x - a, y - a, 2 * a, 2 * a); }
+    else if (kind === 'triangle') { const a = r * 1.25; q.moveTo(x + a, y); q.lineTo(x - a * 0.6, y - a * 0.9); q.lineTo(x - a * 0.6, y + a * 0.9); q.closePath(); }
+    else if (kind === 'star') { for (let i = 0; i < 10; i++) { const rr = i % 2 ? r * 0.55 : r * 1.18, an = -Math.PI / 2 + i * Math.PI / 5; q.lineTo(x + rr * Math.cos(an), y + rr * Math.sin(an)); } q.closePath(); }
+    else q.arc(x, y, r, 0, Math.PI * 2);
+    q.fill(); };
+  const dotC = {}, dot = (x, y, col) => { if (!dotC[col]) dotC[col] = canvas(); const q = dotC[col].g; q.fillStyle = '#fff'; shapeAt(q, x, y, SH[nth++ % SH.length]); };
   const pick = () => C.dots[Math.floor(rand() * C.dots.length)], step = d * (C.pitch ?? 1.08), taken = [];
   const free = (x, y) => x > -d && x < W + d && !P.some((p) => x > p.x - d * 0.6 && x < p.x + p.w + d * 0.6 && y > p.y - d * 0.45 && y < p.y + ph + d * 0.45) && !taken.some(([a, b]) => Math.hypot(a - x, b - y) < d * 0.98);
   const put = (x, y) => { if (free(x, y)) { taken.push([x, y]); dot(x, y, pick()); } };
@@ -59,7 +72,7 @@ window.POSTER = async () => {
   });
   // the one sugarplum dot: the dot nearest the end of glow
   const gp = P[4], hd = taken.reduce((b, t) => (Math.hypot(t[0] - (gp.x + gp.w), t[1] - (gp.y + ph / 2)) < Math.hypot(b[0] - (gp.x + gp.w), b[1] - (gp.y + ph / 2)) ? t : b), taken[0]);
-  const hl = canvas(); hl.g.fillStyle = '#fff'; hl.g.beginPath(); hl.g.arc(hd[0], hd[1], d / 2 + 0.5, 0, Math.PI * 2); hl.g.fill();
+  const hl = canvas(); hl.g.fillStyle = '#fff'; shapeAt(hl.g, hd[0], hd[1], 'circle');
 
   // the shapes, crisp; the trails: the same shapes smeared left and right, laid under them
   const shapes = canvas(); pillC.forEach((m, i) => draw(shapes.g, tint(m, C.pills[i]))); Object.entries(dotC).forEach(([col, m]) => draw(shapes.g, tint(m, col))); draw(shapes.g, tint(hl, C.hl));

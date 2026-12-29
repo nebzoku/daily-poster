@@ -92,7 +92,8 @@ function place(dst, t, a) {
   if (a.rot) { const px = x + b.x + b.w / 2, py = y + b.y + b.h / 2; g.translate(px, py); g.rotate(a.rot); g.translate(-px, -py); }
   g.globalCompositeOperation = a.op || 'source-over';
   g.drawImage(t.c, x, y, t.c.width / K, t.c.height / K); g.restore();
-  return { x: x + b.x, y: y + b.y, w: b.w, h: b.h };
+  // the set line and where it was drawn ride along, so snapLines can tell which line every piece of ink belongs to
+  return { x: x + b.x, y: y + b.y, w: b.w, h: b.h, _t: t, _o: [x, y], _rot: a.rot || 0 };
 }
 // Paragraph in the text face; returns height. align: left/right/center/justify.
 function para(g, text, x, y, w, o) {
@@ -1029,14 +1030,21 @@ function snapLines(layer, R) {
   const w = layer.width, h = layer.height, d = layer.getContext('2d').getImageData(0, 0, w, h).data;
   const own = new Int8Array(w * h).fill(-1), seen = new Uint8Array(w * h);
   const box = R.map((r) => [(r.x - 4) * K, (r.y - 4) * K, (r.x + r.w + 4) * K, (r.y + r.h + 4) * K]);
+  // Ben, 29 Dec 2026 (STYLE Round 112): a piece of ink belongs to the line that drew it, never to the line whose box it
+  // happens to sit in. On interlocked lines an i's dot (or an accent, or an ascender) reaches into the line above's box,
+  // and the box test gave it to the line above, so the reel typed the second line's dots with the first line. When every
+  // rect comes from place() (it carries the set line), each line's own glyphs are redrawn as a mask and decide; otherwise
+  // the boxes do, as before.
+  const lm = R.every((r) => r._t && !r._rot) ? R.map((r) => { const c = canvas(w / K, h / K); c.g.drawImage(r._t.c, r._o[0], r._o[1], r._t.c.width / K, r._t.c.height / K); return c.g.getImageData(0, 0, w, h).data; }) : null;
   for (let i = 0; i < w * h; i++) {
     if (seen[i] || d[i * 4 + 3] < 8) continue;
     const st = [i], comp = []; seen[i] = 1; const cnt = new Float64Array(R.length);
     while (st.length) {
       const q = st.pop(); comp.push(q); const x = q % w, y = (q / w) | 0;
-      box.forEach((b, k) => { if (x >= b[0] && x < b[2] && y >= b[1] && y < b[3]) cnt[k]++; });
+      if (lm) lm.forEach((m, k) => { if (m[q * 4 + 3] > 8) cnt[k]++; }); else box.forEach((b, k) => { if (x >= b[0] && x < b[2] && y >= b[1] && y < b[3]) cnt[k]++; });
       for (const r of [q - 1, q + 1, q - w, q + w]) { if (r < 0 || r >= w * h || seen[r] || d[r * 4 + 3] < 8) continue; if ((r === q - 1 && x === 0) || (r === q + 1 && x === w - 1)) continue; seen[r] = 1; st.push(r); }
     }
+    if (lm && !cnt.some((v) => v > 0)) for (const q of comp) { const x = q % w, y = (q / w) | 0; box.forEach((b, k) => { if (x >= b[0] && x < b[2] && y >= b[1] && y < b[3]) cnt[k]++; }); }   // ink no line drew (moved or added after setting): the boxes decide
     let best = 0; for (let k = 1; k < R.length; k++) if (cnt[k] > cnt[best]) best = k;
     if (cnt[best] > 0) for (const q of comp) own[q] = best;
   }

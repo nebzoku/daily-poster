@@ -87,6 +87,11 @@ Ben reworked all three 088 concepts over the day (picked: 4F, 5E, 6B). What his 
 - **Check the reel's frame order and memory with long builds:** snaps are read in numeric order (from 088, which had 125;
   before, 100- sorted after 10- and the reel jumped to the finished poster). Check the contact sheet for any jump.
 - **Keep it under 30 s with REEL_SPEED,** not by cutting steps.
+- **Every piece of a line arrives with its own line** (Ben, 29 Dec: on tightly leaded headlines an i's dot that reaches into
+  the line above was typed with that line, "something that would never happen if you were designing in real life"). Dots,
+  accents, ascenders and descenders belong to the line that set them. `snapLines` now decides by which line drew each piece
+  of ink (place() returns the set line with its rect), falling back to the boxes only for ink no line drew. Set headline lines
+  with place() so the reel knows, and look at the line snaps' order on any interlocked headline.
 
 **Process**
 - **Rework a concept as a new concept** (088 4 to 6 beside 1 to 3) so Ben can compare, and offer the riskier take as an extra

@@ -416,7 +416,8 @@
     "#8E5A5A"
    ],
    "text": "#F2F7E8",
-   "hl": "#D45CFF"
+   "hl": "#D45CFF",
+   "overlap": "#400810"
   },
   "b": {
    "finish": "screen",
@@ -435,7 +436,8 @@
     "#B9D99C"
    ],
    "text": "#5A0F1A",
-   "hl": "#D45CFF"
+   "hl": "#D45CFF",
+   "overlap": "#000000"
   },
   "c": {
    "finish": "screen",
@@ -454,7 +456,8 @@
     "#000000"
    ],
    "text": "#F2F7E8",
-   "hl": "#D45CFF"
+   "hl": "#D45CFF",
+   "overlap": "#000000"
   },
   "d": {
    "finish": "screen",
@@ -474,7 +477,8 @@
    ],
    "text": "#F4F2EE",
    "hl": "#D45CFF",
-   "mono": true
+   "mono": true,
+   "overlap": "#000000"
   },
   "e": {
    "finish": "screen",
@@ -499,7 +503,8 @@
     "square",
     "star",
     "triangle"
-   ]
+   ],
+   "overlap": "#000000"
   }
  },
  "c6": {

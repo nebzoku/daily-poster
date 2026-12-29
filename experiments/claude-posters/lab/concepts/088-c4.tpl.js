@@ -16,7 +16,8 @@
 //   sharp, are only the peak: the middle entry, its Sunday 3rd label and the hot digits of 5 and over, so the burst of the
 //   shower lifts off the page. Palette, words and data are today's.
 // Composition: pale paper with a sheet of tracing paper laid over all of it, bleeding off every edge, its grid of hairlines
-//   printed on it. Three entries of the headline in PP Radio
+//   printed on it; the paper lies flat near the middle and lifts towards the edges, so the grid and everything under it go
+//   from crisp to soft across the sheet. Three entries of the headline in PP Radio
 //   Grotesk Black sentence case, two lines each, Fireballs ring and in the year ranged right, stacked down the sheet. The first
 //   and third sit under the tracing paper, frosted pale and soft, pushed right so their ends run off the edge; the middle one
 //   is printed on top, black and sharp, edge to edge. A maroon box with a day label sits at the top right of each entry. Small
@@ -102,10 +103,16 @@ window.POSTER = async () => {
     for (let v = 1; v <= 9; v++) draw(q, tint(blurred(digU[v], C.halo ?? 5), C.dc[v - 1]), 'source-over', 0.3); };   // each digit's soft riso halo, after the print so it isn't snapped to a plate
 
   // the tracing paper: what's under it softened and frosted, a faint fibre, its edge and a shadow; the grid printed on it
+  const [fx, fy] = C.focus ?? [0.42, 0.5], lift = canvas(); { const q = lift.g, gr = q.createRadialGradient(fx * W, fy * H, H * (C.focusR0 ?? 0.12), fx * W, fy * H, H * (C.focusR1 ?? 0.78));
+    gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(0.55, 'rgba(255,255,255,0.55)'); gr.addColorStop(1, 'rgba(255,255,255,1)'); q.fillStyle = gr; q.fillRect(0, 0, W, H); }
   const trace = (q) => {
     const src = canvas(); draw(src.g, q.canvas);
     q.save(); q.beginPath(); q.rect(0, 0, W, trY); q.clip();
-    q.filter = `blur(${(C.soft ?? 1.3) * K}px)`; draw(q, src); q.filter = 'none';
+    // the blur varies across the sheet (Ben, 29 Dec, from the reference: the tracing paper lies close to the page in one place
+    // and lifts away elsewhere, so what's under it is nearly sharp there and softer towards the edges): a lightly blurred copy,
+    // and a heavily blurred one shown through a radial gradient that is clear at C.focus and full at the sheet's corners
+    const bl = (r) => { const c = canvas(); c.g.filter = `blur(${r * K}px)`; draw(c.g, src); c.g.filter = 'none'; return c; };
+    draw(q, bl(C.softIn ?? 0.6)); const far = bl(C.softOut ?? 3.4); draw(far.g, lift, 'destination-in'); draw(q, far);
     q.fillStyle = C.trace; q.globalAlpha = C.frost ?? 0.6; q.fillRect(0, 0, W, trY); q.globalAlpha = 1;
     seed(8849); const f = noise(3, W, H), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data;
     for (let p = 0; p < f.length; p++) { const v = 128 + (f[p] - 0.5) * 60; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
@@ -116,7 +123,10 @@ window.POSTER = async () => {
 
   // the layer on top of the paper: the peak entry, its label and the hot digits
   const top = (q, k) => {
-    draw(q, tint(grid, C.grid));
+    { // the grid printed on the tracing paper: crisp and thin where the sheet lies flat, softer and heavier where it lifts
+      const near = canvas(); draw(near.g, tint(grid, C.grid)); draw(near.g, tint(grid, C.grid)); draw(near.g, lift, 'destination-out'); draw(q, near);
+      const soft = canvas(); soft.g.filter = `blur(${(C.gridSoft ?? 2.2) * K}px)`; draw(soft.g, tint(grid, C.grid)); draw(soft.g, tint(grid, C.grid)); soft.g.filter = 'none';
+      const thick = canvas(); for (let i = 0; i < 3; i++) draw(thick.g, soft); draw(thick.g, lift, 'destination-in'); draw(q, thick, 'source-over', 0.85); }
     draw(q, tint(inkEdge(boxT, 0.3, 8845), C.box)); draw(q, typePrint(labT, LS, C.boxText, { seed: 8846 }));
     for (let v = 1; v <= 9; v++) { draw(q, tint(blurred(digT[v], C.halo ?? 5), C.dc[v - 1]), 'source-over', 0.35); draw(q, typePrint(digT[v], 24, C.dc[v - 1], { seed: 8847 + v })); }
     draw(q, typePrint(sm, 16, C.text, { seed: 8850 }));

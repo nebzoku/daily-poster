@@ -17,6 +17,7 @@
 // Shape: C.shape 'pill' (outlined buttons, the reference's) or 'oval' (the ellipses of concept 3), one per colourway, to compare.
 // Type: Grenze Gotisch Bold (the brief's display; blackletter never all caps, Round 49), one size for the whole green layer,
 //   tight leading; Grenze Medium for the copy, 16 px at 1.04 leading, the lead paragraph 24 px at 1.04.
+// Legibility: the base knocked out under the big type's own letter shapes (C.knock), so the letters print clean.
 // Finish and paper: the base riso on newsprint (printAll); the green layer printed separately in screen and laid on as an
 //   overprint (multiply), so the copy and pictures show through it, as in the reference.
 // Headline arrangement: a stack of outlined buttons from the top margin down the left two thirds, the headline in the first.
@@ -96,6 +97,10 @@ window.POSTER = async () => {
 
   const prt = (q, k) => {
     printAll(q, C, { seed: 8872, wear: 0.25 * k, spread: Math.min(0.85, 0.3 * k) });
+    // legibility (Ben, 29 Dec: "what can we do to make the headline more legible over the image"): the base is knocked out
+    // under the big type, as a screen printer would, so every letter prints clean in the bright ink on bare paper. Only the
+    // letters' own shapes plus a hair of trap (C.trap px), no halo or box; the buttons still overprint
+    if (C.knock !== false) { const ko = alphaThr(blurred(green, (C.trap ?? 1.5) * 2), 0.02); draw(q, tint(ko, C.paper)); }
     const layer = canvas(); layer.g.fillStyle = '#fff'; layer.g.fillRect(0, 0, W, H);
     draw(layer.g, tint(inkEdge(outl, 0.6, 8873), C.ring));
     printHead(layer.g, green, C.type, C.finish2 ?? 'screen', { bg: '#FFFFFF', seed: 8874, wear: 0.3 * k, spread: Math.min(0.85, 0.2 * k) });

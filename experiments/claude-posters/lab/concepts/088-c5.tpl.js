@@ -32,7 +32,7 @@ window.POSTER = async () => {
   await fonts([`400 ${S}px "${T}"`]);
   const out = canvas(), g = out.g;
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H); snap('bg', out);
-  const ph = 1.5 * GY32, d = C.dot ?? Math.round(ph * 0.62), mq = canvas(10, 10).g; mq.font = `400 ${S}px "${T}"`; mq.letterSpacing = `${-0.02 * S}px`;
+  const ph = 1.5 * GY32, d = C.dot ?? Math.round(ph * 0.78), mq = canvas(10, 10).g; mq.font = `400 ${S}px "${T}"`; mq.letterSpacing = `${-0.02 * S}px`;
   const xh = mq.measureText('x').actualBoundingBoxAscent, padX = 22;
   // the lines: [text, 32-grid row of the pill's top, 32-grid column of its left edge (or 'R' for the right margin), pill colour index]
   const L = C.lines ?? [
@@ -40,7 +40,7 @@ window.POSTER = async () => {
     ['Let it', 10.5, 7, 0], ['glow', 12, 16, 0], ['Tuesday 29 December', 13.5, 'R', 1],
     ['28.12.26 to 12.01.27', 19.5, 0, 2], ['The Quadrantid meteor shower', 21, 'R', 0], ['is active now and runs', 22.5, 2, 1],
     ['until 12 January 2027.', 24, 'R', 2], ['Peak viewing is expected', 25.5, 0, 0], ['between 3 and 4 January,', 27, 'R', 1],
-    ['in the dark hours of winter.', 28.5, 3, 2], ['Day 6 of 12', 30.5, 'R', 0],
+    ['in the dark hours of winter.', 28.5, 3, 2], ['Day 6 of 12', 30, 'R', 0],
   ];
   const pills = canvas(), txt = canvas(), pillC = C.pills.map(() => canvas()), P = [];
   L.forEach(([t, r, c, ci]) => { const m = mq.measureText(t), w = m.actualBoundingBoxRight + m.actualBoundingBoxLeft + 2 * padX, y = M + r * GY32;
@@ -54,28 +54,39 @@ window.POSTER = async () => {
 
   // one size of dot: runs off each pill's ends on its centre line, and rows above and below over its ends
   // one size of particle, its shape alternating through C.shapes (Ben, 29 Dec: squares and circles in turn, so it copies the
-  // reference less; stars and triangles tried as well), each with about the same area as the circle
+  // reference less; stars and triangles tried in E). Then, from his closer crop of the reference: particles overlap each other
+  // (they only touch the pills: overlaps against a pill read as brackets beside the words), and where two overlap the overlap prints in a third colour (C.overlap), cutting crescents and lenses;
+  // some particles are stretched into longer capsules and bars. Every particle sits on a row: its pill's centre line or the
+  // centre line of the band above or below (one pill height away), so nothing rises or falls.
   const SH = C.shapes ?? ['circle', 'square']; let nth = 0;
-  const shapeAt = (q, x, y, kind) => { q.beginPath(); const r = d / 2;
-    if (kind === 'square') { const a = r * 0.89; q.rect(x - a, y - a, 2 * a, 2 * a); }
-    else if (kind === 'triangle') { const a = r * 1.25; q.moveTo(x + a, y); q.lineTo(x - a * 0.6, y - a * 0.9); q.lineTo(x - a * 0.6, y + a * 0.9); q.closePath(); }
-    else if (kind === 'star') { for (let i = 0; i < 10; i++) { const rr = i % 2 ? r * 0.55 : r * 1.18, an = -Math.PI / 2 + i * Math.PI / 5; q.lineTo(x + rr * Math.cos(an), y + rr * Math.sin(an)); } q.closePath(); }
-    else q.arc(x, y, r, 0, Math.PI * 2);
+  const shapeAt = (q, x, y, kind, len = d) => { q.beginPath(); const r = d / 2;
+    if (kind === 'square') { const a = r * 0.89; q.rect(x - a, y - a, len - d + 2 * a, 2 * a); }
+    else if (kind === 'triangle') { const a = r * 1.1; q.moveTo(x + a, y); q.lineTo(x - a * 0.7, y - a); q.lineTo(x - a * 0.7, y + a); q.closePath(); }   // the box is centred on the row
+    else if (kind === 'star') { for (let i = 0; i < 10; i++) { const rr = i % 2 ? r * 0.55 : r * 1.12, an = -Math.PI / 2 + i * Math.PI / 5; q.lineTo(x + rr * Math.cos(an), y + 0.06 * r + rr * Math.sin(an)); } q.closePath(); }   // nudged so its ink is centred on the row
+    else if (len > d) q.roundRect(x - r, y - r, len, d, r); else q.arc(x, y, r, 0, Math.PI * 2);
     q.fill(); };
-  const dotC = {}, dot = (x, y, col) => { if (!dotC[col]) dotC[col] = canvas(); const q = dotC[col].g; q.fillStyle = '#fff'; shapeAt(q, x, y, SH[nth++ % SH.length]); };
-  const pick = () => C.dots[Math.floor(rand() * C.dots.length)], step = d * (C.pitch ?? 1.08), taken = [];
-  const free = (x, y) => x > -d && x < W + d && !P.some((p) => x > p.x - d * 0.6 && x < p.x + p.w + d * 0.6 && y > p.y - d * 0.45 && y < p.y + ph + d * 0.45) && !taken.some(([a, b]) => Math.hypot(a - x, b - y) < d * 0.98);
-  const put = (x, y) => { if (free(x, y)) { taken.push([x, y]); dot(x, y, pick()); } };
-  P.forEach((p, i) => { const cy = p.y + ph / 2;
-    [-1, 1].forEach((sd) => { const n = 1 + Math.floor(rand() * 5); for (let k = 0; k < n; k++) { if (rand() < 0.2) continue; put(sd < 0 ? p.x - step * (k + 0.6) : p.x + p.w + step * (k + 0.6), cy); } });
-    [-1, 1].forEach((sd) => { if (rand() < 0.45) return; const yy = cy + sd * (ph / 2 + d * 0.62), from = rand() < 0.5 ? p.x - step * 2 : p.x + p.w - step * 4, n = 3 + Math.floor(rand() * 6); for (let k = 0; k < n; k++) if (rand() > 0.25) put(from + k * step, yy); });
+  const dotC = {}, acc = canvas(); acc.g.globalCompositeOperation = 'lighter'; acc.g.fillStyle = 'rgba(255,255,255,0.25)';
+  const pick = () => C.dots[Math.floor(rand() * C.dots.length)], taken = [];
+  const clash = (x0, x1, y) => x1 < -d || x0 > W + d || y < M + d / 2 || y > H - M - d / 2 || P.some((p) => x1 > p.x - 3 && x0 < p.x + p.w + 3 && Math.abs(y - (p.y + ph / 2)) < ph * 0.9) || taken.some((t) => t.y === y && x1 > t.x0 + d * 0.35 && x0 < t.x1 - d * 0.35);
+  const put = (x, y, len, kind) => { const x0 = x - d / 2, x1 = x0 + len; if (clash(x0, x1, y)) return false; taken.push({ x0, x1, y, x });
+    const col = pick(); if (!dotC[col]) dotC[col] = canvas(); dotC[col].g.fillStyle = '#fff'; shapeAt(dotC[col].g, x, y, kind, len); shapeAt(acc.g, x, y, kind, len); return true; };
+  // a run of particles along a row, from x0 going in direction sd: each one circle-sized or stretched, overlapping its
+  // neighbour or with a small gap
+  const run = (x0, y, sd, n) => { let x = x0; for (let k = 0; k < n; k++) { const kind = SH[nth++ % SH.length], stretch = (kind === 'circle' || kind === 'square') && rand() < (C.stretch ?? 0.14), len = stretch ? Math.round(d * (1.6 + rand() * 1.2)) : d;
+      const cx = sd > 0 ? x + d / 2 : x - len + d / 2; if (rand() > 0.18) put(cx, y, len, kind); x += sd * (len + d * (rand() < (C.overlapP ?? 0.55) ? -(C.bite ?? 0.42) : 0.08)); } };
+  P.forEach((p) => { const cy = p.y + ph / 2;
+    run(p.x - 4, cy, -1, 1 + Math.floor(rand() * 5)); run(p.x + p.w + 4, cy, 1, 1 + Math.floor(rand() * 4));
+    [-1, 1].forEach((sd) => { if (rand() < 0.4) return; const yy = cy + sd * ph, from = rand() < 0.5 ? p.x - d * 3 : p.x + p.w - d * 5; run(from, yy, 1, 3 + Math.floor(rand() * 5)); });
   });
-  // the one sugarplum dot: the dot nearest the end of glow
-  const gp = P[4], hd = taken.reduce((b, t) => (Math.hypot(t[0] - (gp.x + gp.w), t[1] - (gp.y + ph / 2)) < Math.hypot(b[0] - (gp.x + gp.w), b[1] - (gp.y + ph / 2)) ? t : b), taken[0]);
-  const hl = canvas(); hl.g.fillStyle = '#fff'; shapeAt(hl.g, hd[0], hd[1], 'circle');
+  const overM = alphaThr(acc, 0.45);   // where two shapes overlap
+  // the one sugarplum particle: the one nearest the end of glow
+  const gp = P[4], gx = gp.x + gp.w, gy = gp.y + ph / 2, hd = taken.reduce((bb, t) => (Math.hypot(t.x - gx, t.y - gy) < Math.hypot(bb.x - gx, bb.y - gy) ? t : bb), taken[0]);
+  const hl = canvas(); hl.g.fillStyle = '#fff'; shapeAt(hl.g, hd.x, hd.y, 'circle');
+  console.log('particles', taken.length, 'off-row', taken.filter((t) => !P.some((p) => [0, -ph, ph].some((o) => Math.abs(t.y - (p.y + ph / 2 + o)) < 0.01))).length);
 
+  const txtGuard = alphaThr(blurred(txt, 6), 0.02);   // overlaps never print over a letter
   // the shapes, crisp; the trails: the same shapes smeared left and right, laid under them
-  const shapes = canvas(); pillC.forEach((m, i) => draw(shapes.g, tint(m, C.pills[i]))); Object.entries(dotC).forEach(([col, m]) => draw(shapes.g, tint(m, col))); draw(shapes.g, tint(hl, C.hl));
+  const shapes = canvas(); pillC.forEach((m, i) => draw(shapes.g, tint(m, C.pills[i]))); Object.entries(dotC).forEach(([col, m]) => draw(shapes.g, tint(m, col))); draw(shapes.g, tint(cut(overM, txtGuard), C.overlap ?? C.bg)); draw(shapes.g, tint(hl, C.hl));
   const trail = canvas(), n = C.smearN ?? 28, reach = C.reach ?? 70;
   for (let k = 0; k < n; k++) { const dx = (k / (n - 1) - 0.5) * 2 * reach; trail.g.globalAlpha = (C.trailA ?? 1.7) / n * (1 - Math.abs(dx) / reach * 0.6); trail.g.drawImage(shapes, dx, 0, W, H); }
   trail.g.globalAlpha = 1;

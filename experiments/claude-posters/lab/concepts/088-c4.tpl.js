@@ -32,7 +32,7 @@
 // Headline arrangement: the headline block repeated three times down the sheet (Round 68), ranged right like the reference.
 // Sublines: 2 doesn't name the shower read cold, so 1 is set beside it (Round 85).
 // Ground: paper.
-// Burn holes: a few small holes burnt through the tracing paper (C.holes), the sheet sharp through them, charred rims.
+// Burn holes: three holes burnt through the tracing paper (C.holes), the sheet sharp through them, charred rims.
 // Mood check: a line-up of nights, the main act on top; layered and tactile, not cold.
 window.POSTER = async () => {
   const C = __CW__; seed(8841);
@@ -100,7 +100,8 @@ window.POSTER = async () => {
   const under = canvas(); draw(under.g, heads[0]); draw(under.g, heads[2]);
   snapLines(tint(union(heads[0], heads[1], heads[2]), C.type), R);
   // the sheet under the tracing paper is printed first, as one inked sheet
-  const prU = (q, k) => { printAll(q, C, { seed: 8842, wear: 0.2 * k, spread: Math.min(0.85, 0.25 * k) }); printHead(q, under, C.type, C.finish, { bg: C.paper, seed: 8843, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) })
+  const prU = (q, k) => { // the grid lies under the tracing paper with the rest (Ben, 29 Dec), so the paper's varying frost softens it
+    draw(q, tint(grid, C.grid)); draw(q, tint(grid, C.grid)); draw(q, tint(grid, C.grid), 'source-over', 0.5); printAll(q, C, { seed: 8842, wear: 0.2 * k, spread: Math.min(0.85, 0.25 * k) }); printHead(q, under, C.type, C.finish, { bg: C.paper, seed: 8843, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) })
     for (let v = 1; v <= 9; v++) draw(q, tint(blurred(digU[v], C.halo ?? 5), C.dc[v - 1]), 'source-over', 0.3); };   // each digit's soft riso halo, after the print so it isn't snapped to a plate
 
   // the tracing paper: what's under it softened and frosted, a faint fibre, its edge and a shadow; the grid printed on it
@@ -109,10 +110,25 @@ window.POSTER = async () => {
   // burn holes (Ben, 29 Dec: "simulate some burn holes in the tracing paper to link the visual to the headline ... subtle"):
   // where the paper has burnt away the sheet under it shows sharp, unfrosted; each hole has a thin charred rim and a soft scorch
   // round it in the palette's deep maroon, never over the peak entry on top. C.holes: [x, y, r] in design px
-  const HO = C.holes ?? [[150, 1190, 44], [880, 300, 28], [620, 1418, 15], [70, 520, 9], [990, 960, 12]];
-  const holeM = canvas(); seed(8890); HO.forEach(([hx, hy, hr]) => { const q = holeM.g, ph = [0, 1, 2, 3].map(() => rand() * 6.28), am = [0.16, 0.1, 0.07, 0.05]; q.fillStyle = '#fff'; q.beginPath();
-    for (let a = 0; a <= 360; a += 3) { const t = a * Math.PI / 180; let rr = 1; [2, 3, 5, 9].forEach((f, i) => { rr += am[i] * Math.sin(f * t + ph[i]); }); rr += (rand() - 0.5) * 0.06; q.lineTo(hx + hr * rr * Math.cos(t), hy + hr * rr * Math.sin(t)); } q.closePath(); q.fill(); });
-  const rimM = cut(alphaThr(blurred(holeM, C.rim ?? 5), 0.12), holeM), scorchM = blurred(alphaThr(blurred(holeM, 16), 0.05), 22);
+  // three larger holes where Ben marked them (29 Dec): top left over the evening rows, under the peak entry round the hot
+  // digits, and bottom right on the last entry. [cx, cy, rx, ry] in design px; the outline wobbles at several scales so it reads
+  // as burnt, with a scalloped small-scale edge
+  const HO = C.holes ?? [[168, 400, 158, 172], [488, 948, 124, 106], [916, 1356, 98, 58]];
+  // edges as a real burn leaves them (Ben, 29 Dec, with a photo): an uneven outline of straight chips and sharp points at
+  // irregular steps, a few deeper bites and spikes; a thick uneven char band; a wide scorch, darker near the edge, patchy
+  const holeM = canvas(); seed(8890); HO.forEach(([hx, hy, rx, ry]) => { const q = holeM.g, fs = [2, 3, 5], am = [0.12, 0.08, 0.04], ph = fs.map(() => rand() * 6.28); q.fillStyle = '#fff'; q.beginPath();
+    for (let a = 0; a < 360;) { const t = a * Math.PI / 180; let rr = 1; fs.forEach((f, i) => { rr += am[i] * Math.sin(f * t + ph[i]); }); rr += (rand() - 0.5) * 0.05; const u = rand(); if (u < 0.035) rr += 0.08 + rand() * 0.06; else if (u < 0.08) rr -= 0.06 + rand() * 0.05;
+      q.lineTo(hx + rx * rr * Math.cos(t), hy + ry * rr * Math.sin(t)); a += 2.5 + rand() * (rand() < 0.35 ? 9 : 4); } q.closePath(); q.fill(); });
+  seed(8893); const patch = (() => { const f = noise(28), c = canvas(), id = c.g.createImageData(c.width, c.height), dd = id.data; for (let p = 0; p < f.length; p++) { dd[p * 4] = dd[p * 4 + 1] = dd[p * 4 + 2] = 255; dd[p * 4 + 3] = Math.round(clamp(0.35 + f[p] * 0.9) * 255); } c.g.putImageData(id, 0, 0); return c; })();
+  // the burn as one continuous blend (Ben, 29 Dec: no visible line where a hard rim stops and a shadow starts): three soft
+  // falloffs from the hole's edge outward, tight and dark, middle, wide and patchy, each full strength right at the edge.
+  // C.burn: their colours, inner to outer (maroon browns by default; E runs magenta through green into the paper)
+  const fall = (r, boost) => { const c = canvas(); const b0 = blurred(holeM, r); for (let i = 0; i < boost; i++) draw(c.g, b0); draw(c.g, holeM, 'destination-out'); return c; };
+  const BURN = C.burn ?? ['#400810', '#674040', '#8E5A5A'];
+  const BR = C.burnR ?? [5, 18, 46], BA = C.burnA ?? [1, 0.9, 0.5];
+  const burnL = [fall(BR[0], 3), fall(BR[1], 3), (() => { const c = fall(BR[2], 2); draw(c.g, patch, 'destination-in'); return c; })()];
+  const rimM = burnL[0];
+  const lastSee = [null];
   const trace = (q) => {
     const src = canvas(); draw(src.g, q.canvas);
     q.save(); q.beginPath(); q.rect(0, 0, W, trY); q.clip();
@@ -125,19 +141,15 @@ window.POSTER = async () => {
     seed(8849); const f = noise(3, W, H), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data;
     for (let p = 0; p < f.length; p++) { const v = 128 + (f[p] - 0.5) * 60; d[p * 4] = d[p * 4 + 1] = d[p * 4 + 2] = v; d[p * 4 + 3] = 255; }
     c.g.putImageData(id, 0, 0); draw(q, c, 'soft-light', 0.35); q.restore();
-    draw(q, tint(scorchM, C.scorch ?? '#8E5A5A'), 'multiply', C.scorchA ?? 0.32);              // the scorch on the paper round each hole
-    const see = canvas(); draw(see.g, src); draw(see.g, holeM, 'destination-in'); draw(q, see);   // through the hole: the sheet, sharp
-    draw(q, tint(inkEdge(rimM, 0.8, 8891), C.char ?? '#400810'));                                 // the charred rim
+    [2, 1].forEach((i) => draw(q, tint(burnL[i], BURN[i]), C.burnOp ?? 'multiply', BA[i]));   // the scorch, outer then middle
+    const see = canvas(); draw(see.g, src); draw(see.g, holeM, 'destination-in'); draw(q, see); lastSee[0] = see;   // through the hole: the sheet, sharp
+    draw(q, tint(burnL[0], BURN[0]), 'source-over', BA[0]);                                                         // the char, soft into the scorch
   };
   const grid = canvas(), gg = grid.g; gg.fillStyle = '#fff';
   for (let i = 0; i <= 32; i++) { gg.fillRect(Math.round((M + i * GX32) * 2) / 2 - 0.5, 0, 1, trY); const y = M + i * GY32; if (y < trY - 1) gg.fillRect(0, Math.round(y * 2) / 2 - 0.5, W, 1); }
 
   // the layer on top of the paper: the peak entry, its label and the hot digits
   const top = (q, k) => {
-    { // the grid printed on the tracing paper: crisp and thin where the sheet lies flat, softer and heavier where it lifts
-      const near = canvas(); draw(near.g, tint(grid, C.grid)); draw(near.g, tint(grid, C.grid)); draw(near.g, lift, 'destination-out'); draw(near.g, alphaThr(blurred(holeM, 5), 0.12), 'destination-out'); draw(q, near);
-      const soft = canvas(); soft.g.filter = `blur(${(C.gridSoft ?? 2.2) * K}px)`; draw(soft.g, tint(grid, C.grid)); draw(soft.g, tint(grid, C.grid)); soft.g.filter = 'none';
-      const thick = canvas(); for (let i = 0; i < 3; i++) draw(thick.g, soft); draw(thick.g, lift, 'destination-in'); draw(thick.g, alphaThr(blurred(holeM, 5), 0.12), 'destination-out'); draw(q, thick, 'source-over', 0.85); }
     // the label printed with the headline's own finish (Ben, 29 Dec: Sunday looked too noisy beside the black of ring)
     printHead(q, boxT, C.box, C.finish, { bg: C.trace, seed: 8845, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
     printHead(q, labT, C.boxText, C.finish, { bg: C.box, seed: 8846, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
@@ -145,8 +157,10 @@ window.POSTER = async () => {
     draw(q, typePrint(sm, 16, C.text, { seed: 8850 }));
     printHead(q, heads[1], C.type, C.finish, { bg: C.trace, seed: 8844, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
   };
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(under, C.type)); prU(p.g, 1); snap('step-under-1', p); trace(p.g); snap('place-tracing', p); draw(p.g, tint(grid, C.grid)); snap('place-grid', p); }
-  const full = (q, k) => { prU(q, k); trace(q); top(q, k); };
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(under, C.type)); prU(p.g, 1); snap('step-under-1', p); trace(p.g); snap('place-tracing', p); }
+  // the holes burn through everything printed on the tracing paper too (Ben, 29 Dec: "it would effectively burn away that piece
+  // of paper"): after the top layer, the sheet under each hole is laid back in and the charred rim over the cut type
+  const full = (q, k) => { prU(q, k); trace(q); top(q, k); draw(q, lastSee[0]); [2, 1].forEach((i) => draw(q, tint(burnL[i], BURN[i]), C.burnOp ?? 'multiply', BA[i])); draw(q, tint(burnL[0], BURN[0]), 'source-over', BA[0]); };
   inkTrials(out, full);
   full(g, 1); snap('printed', out);
   stock(g, C.stock, 8851); snap('final', out);

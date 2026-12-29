@@ -51,7 +51,8 @@ window.POSTER = async () => {
     // one rule for every line (Ben, 29 Dec: the mix bugged him): C.align 'cap' centres the cap height, 'x' the x-height;
     // descenders are ignored either way
     const capH = mq.measureText('H').actualBoundingBoxAscent, base = y + (ph + ((C.align ?? 'cap') === 'x' ? xh : capH)) / 2;
-    txt.g.font = mq.font; txt.g.letterSpacing = mq.letterSpacing; txt.g.fillStyle = '#fff'; txt.g.fillText(t, x + padX + m.actualBoundingBoxLeft, base); P.push({ x, y, w, ci }); });
+    txt.g.font = mq.font; txt.g.letterSpacing = mq.letterSpacing; txt.g.fillStyle = '#fff'; txt.g.fillText(t, x + padX + m.actualBoundingBoxLeft, base); P.push({ x, y, w, ci });
+    if (CAPTURE) { const tl = canvas(); tl.g.font = mq.font; tl.g.letterSpacing = mq.letterSpacing; tl.g.fillStyle = '#fff'; tl.g.fillText(t, x + padX + m.actualBoundingBoxLeft, base); P[P.length - 1].tl = tl; } });
 
   // one size of dot: runs off each pill's ends on its centre line, and rows above and below over its ends
   // one size of particle, its shape alternating through C.shapes (Ben, 29 Dec: squares and circles in turn, so it copies the
@@ -69,8 +70,7 @@ window.POSTER = async () => {
   const dotC = {}, acc = canvas(); acc.g.globalCompositeOperation = 'lighter'; acc.g.fillStyle = 'rgba(255,255,255,0.25)';
   const pick = () => C.dots[Math.floor(rand() * C.dots.length)], taken = [];
   const clash = (x0, x1, y) => x1 < -d || x0 > W + d || y < M + d / 2 || y > H - M - d / 2 || P.some((p) => x1 > p.x - 3 && x0 < p.x + p.w + 3 && Math.abs(y - (p.y + ph / 2)) < ph * 0.9) || taken.some((t) => t.y === y && x1 > t.x0 + d * (C.allow ?? 0.62) && x0 < t.x1 - d * (C.allow ?? 0.62))   // neighbours may overlap by up to C.allow of a particle;
-  const put = (x, y, len, kind) => { const x0 = x - d / 2, x1 = x0 + len; if (clash(x0, x1, y)) return false; taken.push({ x0, x1, y, x, kind, len });
-    const col = pick(); if (!dotC[col]) dotC[col] = canvas(); dotC[col].g.fillStyle = '#fff'; shapeAt(dotC[col].g, x, y, kind, len); shapeAt(acc.g, x, y, kind, len); return true; };
+  const put = (x, y, len, kind) => { const x0 = x - d / 2, x1 = x0 + len; if (clash(x0, x1, y)) return false; const col = pick(); taken.push({ x0, x1, y, x, kind, len, col }); if (!dotC[col]) dotC[col] = canvas(); dotC[col].g.fillStyle = '#fff'; shapeAt(dotC[col].g, x, y, kind, len); shapeAt(acc.g, x, y, kind, len); return true; };
   // a run of particles along a row, from x0 going in direction sd: each one circle-sized or stretched, overlapping its
   // neighbour or with a small gap
   const run = (x0, y, sd, n) => { let x = x0; for (let k = 0; k < n; k++) { const kind = SH[nth % SH.length], next = SH[++nth % SH.length], stretch = (kind === 'circle' || kind === 'square') && rand() < (C.stretch ?? 0.14), len = stretch ? Math.round(d * (1.6 + rand() * 1.2)) : d;
@@ -93,15 +93,28 @@ window.POSTER = async () => {
   const trail = canvas(), n = C.smearN ?? 28, reach = C.reach ?? 70;
   for (let k = 0; k < n; k++) { const dx = (k / (n - 1) - 0.5) * 2 * reach; trail.g.globalAlpha = (C.trailA ?? 1.7) / n * (1 - Math.abs(dx) / reach * 0.6); trail.g.drawImage(shapes, dx, 0, W, H); }
   trail.g.globalAlpha = 1;
-  if (CAPTURE) { pillC.forEach((m, i) => { const p = canvas(); draw(p.g, out); pillC.slice(0, i + 1).forEach((mm, j) => draw(p.g, tint(mm, C.pills[j]))); snap(`shape-pills-${i + 1}`, p); }); }
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, shapes); snap('place-dots', p); }
-  draw(g, trail); draw(g, shapes, 'source-over'); snap('step-trail-1', out);
+  // the build for the making-of reel (Ben, 29 Dec: one element at a time, then duplicated, never the composition dragged in
+  // pre-made): the first pill drawn and its words set, each next pill a copy of the one before with its own words; then the
+  // first particle of each shape drawn, every other particle a copy of the one before, stretched ones pulled out, the
+  // overlaps going black as they land. The snaps don't change the poster.
+  const pillsAcc = canvas(), textAcc = canvas(), partAcc = canvas(), cnt = canvas(), pad2 = (i) => String(i).padStart(2, '0');
+  const sheetNow = (withOver) => { const p = canvas(); draw(p.g, out); draw(p.g, pillsAcc); draw(p.g, partAcc); if (withOver) draw(p.g, tint(cut(alphaThr(cnt, 0.45), txtGuard), C.overlap ?? C.bg)); draw(p.g, tint(textAcc, C.text)); return p; };
+  if (CAPTURE) {
+    P.forEach((pp, i) => { const m = canvas(); m.g.fillStyle = '#fff'; m.g.beginPath(); m.g.roundRect(pp.x, pp.y, pp.w, ph, ph / 2); m.g.fill(); draw(pillsAcc.g, tint(m, C.pills[pp.ci]));
+      snap(i ? `dup-pill-${pad2(i)}` : 'shape-pill', sheetNow(false)); draw(textAcc.g, pp.tl); snap(`text-pill-${pad2(i)}`, sheetNow(false)); });
+    const seen = new Set(); let nd = 0;
+    taken.forEach((t) => { const m = canvas(); m.g.fillStyle = '#fff'; shapeAt(m.g, t.x, t.y, t.kind, t.len); draw(partAcc.g, tint(m, t === hd ? C.hl : t.col));
+      cnt.g.globalCompositeOperation = 'lighter'; cnt.g.globalAlpha = 0.25; cnt.g.drawImage(m, 0, 0, W, H); cnt.g.globalAlpha = 1;
+      const first = !seen.has(t.kind); seen.add(t.kind); snap(first ? `shape-${t.kind}` : `dup-part-${pad2(++nd)}`, sheetNow(true)); });
+  }
+  draw(g, trail); draw(g, shapes, 'source-over');
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(txt, C.text)); snap('step-trail-1', p); } else snap('step-trail-1', out);
   // grain in the shapes and trails
   seed(8862); { const f = noise(0.7), c = canvas(), id = c.g.createImageData(c.width, c.height), dd = id.data; for (let p = 0; p < f.length; p++) { const v = 128 + (f[p] - 0.5) * (C.grain ?? 150); dd[p * 4] = dd[p * 4 + 1] = dd[p * 4 + 2] = v; dd[p * 4 + 3] = 255; } c.g.putImageData(id, 0, 0);
     const gr = canvas(); draw(gr.g, c); draw(gr.g, union(trail, shapes), 'destination-in'); draw(g, gr, 'soft-light', 0.5); }
-  snap('step-grain-1', out);
+  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(txt, C.text)); snap('step-grain-1', p); } else snap('step-grain-1', out);
   // the type: every line at one size, pale, printed whole for its size (Round 104)
-  draw(g, tint(txt, C.text)); snap('text-small', out);
+  draw(g, tint(txt, C.text)); if (!CAPTURE) snap('text-small', out);
   const R = P.map((p) => ({ x: p.x + padX, y: p.y + (ph - xh) / 2, w: p.w - 2 * padX, h: xh }));
   const done = canvas(); draw(done.g, out);
   const pr = (q, k) => { draw(q, done); draw(q, typePrint(txt, S, C.text, { finish: C.finish, bg: C.pills[0], seed: 8863 })); paperTexture(q, C.stock, 8864, { ink: 0.1 * k, paper: 0 }); };

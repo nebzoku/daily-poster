@@ -74,7 +74,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 086 Deck the Glass with Brine, making-of reel of 1B (3C leads the carousel, Round 86; artboard-first, 17.1 s, the no-graph arm of the node-graph trial; site/media/ig/086-deck-the-glass-with-brine-making-of.mp4) | 27 Dec | 29 Dec | Tue 29 Dec, 17:00 | sent to Ben 27 Dec |
 | 087 Party Like It's December, moving poster as a Reel (1B, the lamps going out and on again row by row; 9:16: lab/deliver/motion/087-c1-b-motion-reel.mp4, cover 087-c1-b-motion-reel-cover.jpg; no carousel on a moving day, Round 61; 3A and 2C also move in the archive, Ben 28 Dec) | 28 Dec | 29 Dec | Tue 29 Dec, 13:00 | sent to Ben 28 Dec |
 | 087 Thirty-One Nights of Music, making-of reel of 3A (Round 86: the reel goes to another pick than the moving poster; artboard-first, 28.7 s at REEL_SPEED 0.69, ending on its motion; site/media/ig/087-thirty-one-nights-of-music-making-of.mp4) | 28 Dec | 30 Dec | Wed 30 Dec, 17:00 | sent to Ben 28 Dec |
-| 088 Let It Glow, making-of reel of 5E (4A leads the carousel, Round 86; artboard-first, 16.3 s; site/media/ig/088-let-it-glow-making-of.mp4) | 29 Dec | 31 Dec | Thu 31 Dec, 17:00 | sent to Ben 29 Dec |
+| 088 Let It Glow, making-of reel of 5E (4A leads the carousel, Round 86; artboard-first, 21.7 s, built element by element; site/media/ig/088-let-it-glow-making-of.mp4) | 29 Dec | 31 Dec | Thu 31 Dec, 17:00 | sent to Ben 29 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

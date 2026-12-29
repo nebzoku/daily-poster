@@ -394,6 +394,46 @@ def shape_step(n, state):
     cur[:] = [b[2], b[3]]
     hold(0.12, cam, rgb(n), lambda t: [('box', *b, True)])
     return rgb(n)
+# Ben, 29 Dec 2026 (088 5E): repeated elements are made the way a designer makes them: the first one drawn, then each next
+# one an alt-drag copy of the one before, dropped into place, its width pulled out where it's longer, and now and then nudged
+# back and forth against its neighbour to try the overlap. Template snaps: shape-<x> for the first, dup-<series>-NN for each
+# copy (the layer it adds is the copy); LASTBOX holds where the last drawn or copied element sits.
+LASTBOX = [None]
+def dup_step(n, state):
+    full = rgb(n); L = layer_of(state, full)
+    if not (L[..., 3] > 60).any(): return full   # a copy that adds nothing visible (hidden behind another)
+    pb = bb_of(L); src = LASTBOX[0] or pb
+    x0, y0, x1, y1 = [int(round(v * K)) for v in pb]; crop = Image.fromarray(L[y0:y1, x0:x1].copy(), 'RGBA'); w, h = pb[2] - pb[0], pb[3] - pb[1]
+    ws = min(w, src[2] - src[0]) if (src[2] - src[0]) < w - 2 else w   # a copy of a shorter element is pulled out after it lands
+    def comp(wd, dx, dy):
+        im = Image.fromarray(state); c = crop.resize((max(1, round(wd * K)), y1 - y0), Image.BILINEAR) if abs(wd - w) > 0.5 else crop
+        im.paste(c, (x0 + round(dx * K), y0 + round(dy * K)), c); return np.asarray(im)
+    off = (src[0] - pb[0], src[1] - pb[1])
+    mid = ((src[0] + pb[2]) / 2, (src[1] + pb[3]) / 2); span = max(abs(off[0]) + w, abs(off[1]) + h)
+    cam = CAM_OVR[0] or (mid[0], mid[1], max(0.85, min(1.6, SW * 0.7 / (span + 160), SH * 0.55 / (span + 160))))
+    grab = (src[0] + min(ws, src[2] - src[0]) / 2, (src[1] + src[3]) / 2)
+    move(grab, cam, state, lambda t: [('box', *src, True)])
+    hold(0.05, cam, state, lambda t: [('box', *src, True)], press=True)
+    def drag(t):
+        u = path((0, 0), (1, 1), t, 0.06)[0]; dx, dy = off[0] * (1 - u), off[1] * (1 - u); b = (pb[0] + dx, pb[1] + dy, pb[0] + dx + ws, pb[3] + dy)
+        return dict(poster=comp(ws, dx, dy), cursor=(grab[0] - off[0] * u, grab[1] - off[1] * u), shape='arrow', press=True,
+                    over=[('box', *b, True)] + ([('hline', (pb[1] + pb[3]) / 2)] if t > 0.8 else []))
+    seg(0.3, drag, cam)
+    cur[:] = [grab[0] - off[0], grab[1] - off[1]]
+    if ws < w - 0.5:   # pull the right handle out to the element's own length
+        hp = (pb[0] + ws, (pb[1] + pb[3]) / 2); move(hp, cam, comp(ws, 0, 0), lambda t: [('box', pb[0], pb[1], pb[0] + ws, pb[3], True)])
+        def pull(t):
+            ww = ws + (w - ws) * path((0, 0), (1, 1), t, 0.02)[0]
+            return dict(poster=comp(ww, 0, 0), cursor=(pb[0] + ww, hp[1]), shape='arrow', press=True, over=[('box', pb[0], pb[1], pb[0] + ww, pb[3], True)])
+        seg(0.26, pull, cam); cur[:] = [pb[2], hp[1]]
+    if n.startswith('dup-part') and rng.random() < 0.16:   # try it against its neighbour: in, out, settle
+        a = (h * 0.45) * rng.choice([-1, 1]); c0 = tuple(cur)
+        for dxa in (a, -a * 0.6, 0):
+            seg(0.14, lambda t, dxa=dxa: dict(poster=comp(w, dxa, 0), cursor=(c0[0] + dxa, c0[1]), shape='arrow', press=True, over=[('box', pb[0] + dxa, pb[1], pb[2] + dxa, pb[3], True)]), cam)
+            hold(0.08, cam, comp(w, dxa, 0), lambda t, dxa=dxa: [('box', pb[0] + dxa, pb[1], pb[2] + dxa, pb[3], True)])
+    hold(0.06, cam, full, lambda t: [('box', *pb, True)])
+    LASTBOX[0] = pb
+    return full
 # Ben, 16 Dec 2026 (075 Mind Over Mould): a stepped / pixel shape never just appears in one drag ("looks fake"). It's
 # built the way a designer builds it: ONE grid cell dragged out, its edge pulled out as far as the row goes, then that
 # rectangle alt-dragged down as a copy and its edges pulled in or out to the next row, and so on, copy after copy.
@@ -566,7 +606,7 @@ state = bg
 # only the snaps taken before the headline: anything snapped after it (tape, handwriting laid on the printed sheet)
 # already carries the printed headline, so building from it would drop the type in before it's typed (Ben, 29 Nov)
 _first_line = next((i for i, (n, _) in enumerate(snaps) if n.startswith('line-') or n in ('ink-light', 'printed')), len(snaps))
-build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil')]
+build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil', 'dup')]
 k = 0
 while k < len(build):
     n = build[k]; kind = n.split('-')[0]
@@ -585,7 +625,8 @@ while k < len(build):
         cam = (min(DW - hw + 60, max(hw - 60, (b[0] + b[2]) / 2)), (b[1] + b[3]) / 2 + 30, zx)   # close in on each cell, the camera panning along the rows
         state = fit_step(n, state, cam); k += 1; PACE[0] = 1.0; continue
     if ser == 'text-label' and idx >= 1: b = diffbox(state, rgb(n)); hw = SW / 2 / 1.45; CAM_OVR[0] = (min(DW - hw + 60, max(hw - 60, (b[0] + b[2]) / 2)), (b[1] + b[3]) / 2 - 130, 1.45)
-    state = {'place': place_step, 'shape': shape_step, 'text': textbox, 'pencil': pencil_step}[kind](n, state); k += 1
+    if kind == 'shape': LASTBOX[0] = bb_of(layer_of(state, rgb(n)))
+    state = {'place': place_step, 'shape': shape_step, 'text': textbox, 'pencil': pencil_step, 'dup': dup_step}[kind](n, state); k += 1
     PACE[0] = 1.0; CAM_OVR[0] = None
 # 6. the headline: the first line typed loose, its tracking tightened, dragged onto its place (a magenta guide when it
 #    snaps); the other lines are duplicates of it, dragged into place and retyped

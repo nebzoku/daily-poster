@@ -71,6 +71,15 @@ Ben on the first moodboard day's concepts (088), each reworked the same morning 
 
 - **Text in a pill or box is centred on its cap height, every line the same way** (Ben, 29 Dec, on 088 5: x-height and cap height compared; cap height chosen, descenders ignored). Never mix rules line by line.
 
+- **In the making-of reel, repeated elements are drawn once and then duplicated** (Ben, 29 Dec, on the 088 5E reel: "you
+  wouldn't just drag in the entire composition pre-made"): the first pill drawn and its words set, each next pill an alt-drag
+  copy of the one before with its own words; the first particle of each shape drawn, every other one copied from the last,
+  stretched ones pulled out by a handle, now and then nudged against a neighbour to try the overlap. Templates snap
+  `shape-<x>` for the first and `dup-<series>-NN` for each copy; `reel.py` (`dup_step`) animates the copy.
+- **A burn hole is one continuous blend** from char at the edge through scorch into the paper, no hard rim line; its edge
+  uneven, in chips and points; it burns away whatever is printed on the sheet it cuts, and what lies under that sheet shows
+  sharp through it (088 4A; a magenta-to-green version, 4E, as a digital option).
+
 ### Round 111 (28 Dec 2026): lamps behave like LEDs; a moving object's parts act out the move
 - **Lit dots and bulbs read as LEDs, and party, not as a slow filament** (Ben, 28 Dec, on 087 1B, Party Like It's
   December: "illuminate more like they are LED lights flicking on and off ... this feels more party esque"). The first loop

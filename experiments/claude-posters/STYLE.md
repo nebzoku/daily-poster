@@ -29,56 +29,70 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 112 (29 Dec 2026): on moodboard days, follow the screenshot's system closely; layers you can see through
-Ben on the first moodboard day's concepts (088), each reworked the same morning as a new concept (088 4 to 6):
-- **Keep the reference's case and its repetition** (on 088 1, from the line-up on a grid sheet: "try it in sentence case like
-  the original example and maybe repeat the headline a few times"). When a screenshot sets its big type in mixed case and in
-  repeated entries, do the same with the headline (a library face's specimen permitting): the block repeated as entries, each
-  with its own label, ranged and cropped the way the reference's are.
-- **Layers: tracing paper over the sheet, some things under it and some printed on top** (same poster). A translucent sheet laid
-  over the printed page frosts and softens what is under it (blur about 1.3 px, a pale wash, a faint fibre, a visible edge
-  with a little shadow), and the grid can be printed on it. What goes on top carries the story (088 4: the peak night's entry,
-  its label and the hot digits on top; the other entries and the quiet digits under). How: `concepts/088-c4.tpl.js`
-  (`trace()`, `top()`): the under-sheet is printed with printAll first, the top layer after it.
-- **Match the reference's type system, not just its mood** (on 088 2, from the release-party flyer: "one type size across the
-  whole thing ... one kind of circle particle size ... let it glow, then the date, then the labels, then the subline split
-  out"). If every line in the screenshot is one small size in its own pill, set every line that way, the headline included,
-  and set it apart only by colour and space. One size of dot.
-- **Trails, not blur on some shapes** (same poster: "I wouldn't have some of the circles really crisp and some really blurred,
-  but all of them crisp ... alter the grain and apply a directional blur left and right underneath ... like trails"). Every
-  shape crisp; under them, the same shapes smeared sideways (`concepts/088-c5.tpl.js`, the trail layer), grain over both.
-- **Two layers, as two print runs** (on 088 3, from the Space Settlements poster: "the pink typography looks like it's been
-  stamped or printed as a separate screen print layer over the top of all the editorial stuff"). The base is a real editorial
-  page in one ink: pictures and several columns of body copy (the day's real text, repeated as a page runs on) at tight
-  leading (about 1.04; loose leading makes it feel less polished). The bright layer is printed separately and overprinted
-  (multiply): the headline large and tightly leaded, plus the date, the poster number and the day of Christmas at the same big
-  size, each in a thick outlined button whose width follows its words, like a UI button, stacked and touching
-  (`concepts/088-c6.tpl.js`, `C.shape` 'pill' or 'oval').
+### Round 112 (29 Dec 2026): universal rules from the first moodboard day (088, four rounds of notes)
+Ben reworked all three 088 concepts over the day (picked: 4F, 5E, 6B). What his notes add up to, for every style day:
 
-- **A label's fill is set by the cap height, not drawn as a box** (Ben, 29 Dec, on 088 4 with a close crop of the line-up
-  reference): the label type large, the fill from just above the cap height to just under the baseline, tight at the sides;
-  numbers in a grid's cells pin to each cell's top right corner; a tracing-paper layer bleeds off the sheet with no edge or
-  shadow (the shadow didn't feel real).
-- **Pill text: x-height centred; a line that is mostly figures centres its cap height** (Ben, on 088 5). Particles can
-  alternate shapes (circle and square) so the move doesn't copy the reference.
+**Working from a reference**
+- **Copy the reference's system, not just its mood.** Its type sizes (one size throughout if it has one), its case, its
+  repetition (the headline repeated as entries if the reference repeats), its element sizes (one size of dot), its order of
+  information, its layering. Then change the shapes, colours and words so it never reads as a copy (088 5: particles that
+  alternate circle, square, star and triangle instead of the reference's dots).
+- **Study the reference up close.** Ben's crops showed what the overview hid: label fills set by the cap height, numbers pinned
+  to cell corners, overlapping dots making new shapes in a third colour, a grid whose lines vary in weight and blur. Zoom into
+  every screenshot before designing, and look for how its pieces are made, not only where they sit.
+- **Several layers read as several print runs.** A bright layer overprints (multiply) a dense editorial base in one ink; a
+  translucent sheet frosts what is under it and what is printed on it stays sharp. Decide which layer every element belongs to,
+  and put the story on the top layer (088 4: the peak night on top of the tracing paper, the other nights under it).
 
-- **Overlaps and stretches, all on rows; a varying blur; a knockout for legibility** (Ben, 29 Dec, 088 fourth round):
-  particles may overlap each other, the overlap printed in a third colour (crescents, lenses), and some are stretched into
-  capsules or bars, but every one sits exactly on a row line, never rising or falling; a tracing-paper layer's grid and what it
-  covers go from crisp to soft across the sheet (it lies flat in one place and lifts away elsewhere: `lift` in 088-c4); and a
-  bright overprinted headline that gets lost over a picture is made legible by knocking the base out under its letters only
-  (a hair of trap, no halo or box: `C.knock` in 088-c6).
+**Physical logic**
+- **Every effect behaves like the material it imitates.** A burn hole burns away everything printed on the sheet it cuts,
+  type included, and what lies under that sheet shows sharp through it; a grid that is under the tracing paper stays visible
+  in the hole. Tracing paper lies flat in one place and lifts in another, so the blur of what is under it varies across the
+  sheet. It bleeds off the edges: a drawn edge or drop shadow on a sheet never looks real.
+- **No visible seams between an effect's parts.** A char, scorch or glow is one continuous blend from its edge outwards, never
+  a hard rim with a soft shadow beside it. Edges of damage are uneven (chips, points, deeper bites), never a regular wobble.
+- **Blur and trails go under crisp shapes.** Every shape stays sharp; motion (a directional smear) or glow is a separate layer
+  beneath it, with grain over both. Never some shapes sharp and some blurred.
 
-- **Text in a pill or box is centred on its cap height, every line the same way** (Ben, 29 Dec, on 088 5: x-height and cap height compared; cap height chosen, descenders ignored). Never mix rules line by line.
+**Type**
+- **One vertical rule for text in a pill, box or label: centre the cap height, ignore descenders**, on every line, figures
+  and words alike. Never mix rules line by line.
+- **A label's fill is set by the type, not drawn as a box:** from just above the cap height to just under the baseline,
+  tight at the sides; the label type large. Ordinals raised to the cap height (3rd).
+- **One print finish across every piece of type in one layer.** Labels, boxes and the headline on the same sheet share the
+  headline's finish (088 4: a noisier Sunday label next to the letterpress headline looked wrong).
+- **Numbers in grid cells pin to a corner** (the top right), never floating in the middle.
+- **Body copy in an editorial base at tight leading** (about 1.04); loose leading looks unpolished.
+- **A headline lost over a picture: knock the base out under its letters only** (a hair of trap, no halo or box).
 
-- **In the making-of reel, repeated elements are drawn once and then duplicated** (Ben, 29 Dec, on the 088 5E reel: "you
-  wouldn't just drag in the entire composition pre-made"): the first pill drawn and its words set, each next pill an alt-drag
-  copy of the one before with its own words; the first particle of each shape drawn, every other one copied from the last,
-  stretched ones pulled out by a handle, now and then nudged against a neighbour to try the overlap. Templates snap
-  `shape-<x>` for the first and `dup-<series>-NN` for each copy; `reel.py` (`dup_step`) animates the copy.
-- **A burn hole is one continuous blend** from char at the edge through scorch into the paper, no hard rim line; its edge
-  uneven, in chips and points; it burns away whatever is printed on the sheet it cuts, and what lies under that sheet shows
-  sharp through it (088 4A; a magenta-to-green version, 4E, as a digital option).
+**Geometry**
+- **Everything sits on a row or a line.** Particles, pills and labels lock to grid rows: a shape may overlap, stretch or
+  change form, but never rise or fall off its row. Shapes with an off-centre mass (stars, triangles) are centred by their ink.
+- **If the elements fall on half rows, use the doubled grid** (in the template and the reel: `// grid: 64`), so every edge
+  lands on a line.
+- **Overlaps can make the image**: where two shapes cross, a third colour (crescents, lenses) adds interest the reference
+  hinted at. Make them often enough to read as a system, but not with shapes whose overlaps leave shards (stars).
+
+**Colour**
+- **The highlight can grow when it earns it, and other colours can follow it** (088 4F: the burns in magenta, then the plum
+  day boxes and hot digits turned magenta to match; 6E: the whole overprint layer in the highlight). Offer it as a colourway
+  beside the rule-following one, never in place of it.
+- **The festive highlight shape over a plain one** where it fits (a star rather than a circle, 088 5E).
+
+**The making-of reel**
+- **Build it the way a designer would, element by element:** the first of anything drawn, every next one an alt-drag copy of
+  the one before, then resized, retyped or nudged; never a composition or a whole set dropped in pre-made, however many
+  pieces there are. Repeats speed up; they are never skipped. Templates snap `shape-<x>` for the first and `dup-<series>-NN`
+  for each copy; `reel.py` (`dup_step`) animates the copy and keeps the camera on the artboard.
+- **Check the reel's frame order and memory with long builds:** snaps are read in numeric order (from 088, which had 125;
+  before, 100- sorted after 10- and the reel jumped to the finished poster). Check the contact sheet for any jump.
+- **Keep it under 30 s with REEL_SPEED,** not by cutting steps.
+
+**Process**
+- **Rework a concept as a new concept** (088 4 to 6 beside 1 to 3) so Ben can compare, and offer the riskier take as an extra
+  colourway (E, F, G) beside the safe one.
+- **When a note comes in, check every other poster and colourway for the same problem** and fix them all ("update
+  everywhere"); then make the note a rule here.
 
 ### Round 111 (28 Dec 2026): lamps behave like LEDs; a moving object's parts act out the move
 - **Lit dots and bulbs read as LEDs, and party, not as a slow filament** (Ben, 28 Dec, on 087 1B, Party Like It's

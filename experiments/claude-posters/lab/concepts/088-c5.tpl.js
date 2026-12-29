@@ -48,8 +48,9 @@ window.POSTER = async () => {
     const q = pillC[ci].g; q.fillStyle = '#fff'; q.beginPath(); q.roundRect(x, y, w, ph, ph / 2); q.fill();
     // x-height top gap = baseline gap (Round 95); a line that is mostly figures has no x-height to speak of, so it centres
     // its cap height instead (otherwise the figures ride high, Ben, 29 Dec)
-    const figs = (t.match(/[0-9A-Z]/g) || []).length > (t.match(/[a-z]/g) || []).length, capH = mq.measureText('H').actualBoundingBoxAscent;
-    const base = y + (ph + (figs ? capH : xh)) / 2;
+    // one rule for every line (Ben, 29 Dec: the mix bugged him): C.align 'cap' centres the cap height, 'x' the x-height;
+    // descenders are ignored either way
+    const capH = mq.measureText('H').actualBoundingBoxAscent, base = y + (ph + ((C.align ?? 'cap') === 'x' ? xh : capH)) / 2;
     txt.g.font = mq.font; txt.g.letterSpacing = mq.letterSpacing; txt.g.fillStyle = '#fff'; txt.g.fillText(t, x + padX + m.actualBoundingBoxLeft, base); P.push({ x, y, w, ci }); });
 
   // one size of dot: runs off each pill's ends on its centre line, and rows above and below over its ends

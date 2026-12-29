@@ -127,7 +127,9 @@ window.POSTER = async () => {
       const near = canvas(); draw(near.g, tint(grid, C.grid)); draw(near.g, tint(grid, C.grid)); draw(near.g, lift, 'destination-out'); draw(q, near);
       const soft = canvas(); soft.g.filter = `blur(${(C.gridSoft ?? 2.2) * K}px)`; draw(soft.g, tint(grid, C.grid)); draw(soft.g, tint(grid, C.grid)); soft.g.filter = 'none';
       const thick = canvas(); for (let i = 0; i < 3; i++) draw(thick.g, soft); draw(thick.g, lift, 'destination-in'); draw(q, thick, 'source-over', 0.85); }
-    draw(q, tint(inkEdge(boxT, 0.3, 8845), C.box)); draw(q, typePrint(labT, LS, C.boxText, { seed: 8846 }));
+    // the label printed with the headline's own finish (Ben, 29 Dec: Sunday looked too noisy beside the black of ring)
+    printHead(q, boxT, C.box, C.finish, { bg: C.trace, seed: 8845, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
+    printHead(q, labT, C.boxText, C.finish, { bg: C.box, seed: 8846, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });
     for (let v = 1; v <= 9; v++) { draw(q, tint(blurred(digT[v], C.halo ?? 5), C.dc[v - 1]), 'source-over', 0.35); draw(q, typePrint(digT[v], 24, C.dc[v - 1], { seed: 8847 + v })); }
     draw(q, typePrint(sm, 16, C.text, { seed: 8850 }));
     printHead(q, heads[1], C.type, C.finish, { bg: C.trace, seed: 8844, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) });

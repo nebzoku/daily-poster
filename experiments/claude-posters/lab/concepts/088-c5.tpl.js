@@ -68,7 +68,7 @@ window.POSTER = async () => {
   const dotC = {}, acc = canvas(); acc.g.globalCompositeOperation = 'lighter'; acc.g.fillStyle = 'rgba(255,255,255,0.25)';
   const pick = () => C.dots[Math.floor(rand() * C.dots.length)], taken = [];
   const clash = (x0, x1, y) => x1 < -d || x0 > W + d || y < M + d / 2 || y > H - M - d / 2 || P.some((p) => x1 > p.x - 3 && x0 < p.x + p.w + 3 && Math.abs(y - (p.y + ph / 2)) < ph * 0.9) || taken.some((t) => t.y === y && x1 > t.x0 + d * (C.allow ?? 0.62) && x0 < t.x1 - d * (C.allow ?? 0.62))   // neighbours may overlap by up to C.allow of a particle;
-  const put = (x, y, len, kind) => { const x0 = x - d / 2, x1 = x0 + len; if (clash(x0, x1, y)) return false; taken.push({ x0, x1, y, x });
+  const put = (x, y, len, kind) => { const x0 = x - d / 2, x1 = x0 + len; if (clash(x0, x1, y)) return false; taken.push({ x0, x1, y, x, kind, len });
     const col = pick(); if (!dotC[col]) dotC[col] = canvas(); dotC[col].g.fillStyle = '#fff'; shapeAt(dotC[col].g, x, y, kind, len); shapeAt(acc.g, x, y, kind, len); return true; };
   // a run of particles along a row, from x0 going in direction sd: each one circle-sized or stretched, overlapping its
   // neighbour or with a small gap
@@ -79,9 +79,11 @@ window.POSTER = async () => {
     [-1, 1].forEach((sd) => { if (rand() < 0.4) return; const yy = cy + sd * ph, from = rand() < 0.5 ? p.x - d * 3 : p.x + p.w - d * 5; run(from, yy, 1, 3 + Math.floor(rand() * 5)); });
   });
   const overM = alphaThr(acc, 0.45);   // where two shapes overlap
-  // the one sugarplum particle: the one nearest the end of glow
-  const gp = P[4], gx = gp.x + gp.w, gy = gp.y + ph / 2, hd = taken.reduce((bb, t) => (Math.hypot(t.x - gx, t.y - gy) < Math.hypot(bb.x - gx, bb.y - gy) ? t : bb), taken[0]);
-  const hl = canvas(); hl.g.fillStyle = '#fff'; shapeAt(hl.g, hd.x, hd.y, 'circle');
+  // the one sugarplum particle
+  // (Ben, 29 Dec: a star rather than a circle, more festive): the star nearest the end of glow, else the nearest particle
+  const gp = P[4], gx = gp.x + gp.w, gy = gp.y + ph / 2, near = (arr) => arr.reduce((bb, t) => (Math.hypot(t.x - gx, t.y - gy) < Math.hypot(bb.x - gx, bb.y - gy) ? t : bb), arr[0]);
+  const stars = taken.filter((t) => t.kind === 'star'), hd = near(stars.length && C.hlKind !== 'circle' ? stars : taken);
+  const hl = canvas(); hl.g.fillStyle = '#fff'; shapeAt(hl.g, hd.x, hd.y, hd.kind, hd.len);
   console.log('particles', taken.length, 'off-row', taken.filter((t) => !P.some((p) => [0, -ph, ph].some((o) => Math.abs(t.y - (p.y + ph / 2 + o)) < 0.01))).length);
 
   const txtGuard = alphaThr(blurred(txt, 6), 0.02);   // overlaps never print over a letter

@@ -1,0 +1,286 @@
+{
+ "c1": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter."
+   ],
+   "paper": "#F2F7E8",
+   "grid": "#D5DACC",
+   "type": "#000000",
+   "text": "#000000",
+   "date": "#000000",
+   "box": "#5A0F1A",
+   "boxText": "#F2F7E8",
+   "dc": [
+    "#BAA4A4",
+    "#BAA4A4",
+    "#7BAE36",
+    "#7BAE36",
+    "#65912C",
+    "#65912C",
+    "#5A0F1A",
+    "#5A0F1A",
+    "#D45CFF"
+   ]
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter."
+   ],
+   "paper": "#FAFCF6",
+   "grid": "#DBD1D1",
+   "type": "#5A0F1A",
+   "text": "#5A0F1A",
+   "date": "#5A0F1A",
+   "box": "#65912C",
+   "boxText": "#FAFCF6",
+   "dc": [
+    "#B9D99C",
+    "#B9D99C",
+    "#8E5A5A",
+    "#8E5A5A",
+    "#7C4E4E",
+    "#7C4E4E",
+    "#65912C",
+    "#65912C",
+    "#D45CFF"
+   ]
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter."
+   ],
+   "paper": "#DBEACE",
+   "grid": "#B9D99C",
+   "type": "#000000",
+   "text": "#000000",
+   "date": "#000000",
+   "box": "#000000",
+   "boxText": "#DBEACE",
+   "dc": [
+    "#7BAE36",
+    "#7BAE36",
+    "#8E5A5A",
+    "#8E5A5A",
+    "#674040",
+    "#674040",
+    "#5A0F1A",
+    "#5A0F1A",
+    "#D45CFF"
+   ]
+  },
+  "d": {
+   "finish": "letterpress",
+   "stock": "smooth",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027.",
+    "Peak viewing is expected between 3 and 4 January, in the dark hours of winter."
+   ],
+   "paper": "#EEECE6",
+   "grid": "#CBCBC7",
+   "type": "#12120E",
+   "text": "#12120E",
+   "date": "#12120E",
+   "box": "#2D2D29",
+   "boxText": "#E3E3DF",
+   "dc": [
+    "#A2A29E",
+    "#A2A29E",
+    "#969692",
+    "#969692",
+    "#80807C",
+    "#80807C",
+    "#2D2D29",
+    "#2D2D29",
+    "#81817D"
+   ],
+   "mono": true
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027."
+   ],
+   "bg": "#5A0F1A",
+   "pill": [
+    "#8CC63F",
+    "#F2F7E8",
+    "#B9D99C"
+   ],
+   "dots": [
+    "#8CC63F",
+    "#F2F7E8",
+    "#B9D99C",
+    "#8E5A5A",
+    "#BAA4A4",
+    "#65912C"
+   ],
+   "chip": "#8E5A5A",
+   "small": "#F2F7E8",
+   "hl": "#D45CFF"
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027."
+   ],
+   "bg": "#400810",
+   "pill": [
+    "#F2F7E8",
+    "#8CC63F",
+    "#BAA4A4"
+   ],
+   "dots": [
+    "#8CC63F",
+    "#F2F7E8",
+    "#BAA4A4",
+    "#8E5A5A",
+    "#7BAE36"
+   ],
+   "chip": "#674040",
+   "small": "#F2F7E8",
+   "hl": "#D45CFF"
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027."
+   ],
+   "bg": "#65912C",
+   "pill": [
+    "#F2F7E8",
+    "#5A0F1A",
+    "#DBEACE"
+   ],
+   "dots": [
+    "#F2F7E8",
+    "#5A0F1A",
+    "#DBEACE",
+    "#8E5A5A",
+    "#B9D99C"
+   ],
+   "chip": "#5A0F1A",
+   "small": "#F2F7E8",
+   "hl": "#D45CFF"
+  },
+  "d": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "sublines": [
+    "The Quadrantid meteor shower is active now and runs until 12 January 2027."
+   ],
+   "bg": "#EEECE6",
+   "pill": [
+    "#565652",
+    "#1B1B17",
+    "#3C3C38"
+   ],
+   "dots": [
+    "#565652",
+    "#1B1B17",
+    "#3C3C38",
+    "#969692",
+    "#5C5C58",
+    "#7E7E7A"
+   ],
+   "chip": "#969692",
+   "small": "#1B1B17",
+   "hl": "#D45CFF",
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.6,
+   "paper": "#F6F9EF",
+   "ink": "#5A0F1A",
+   "ring": "#8CC63F",
+   "type": "#8CC63F",
+   "text": "#5A0F1A",
+   "hl": "#D45CFF",
+   "card": "#8CC63F"
+  },
+  "b": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.6,
+   "paper": "#F6F9EF",
+   "ink": "#65912C",
+   "ring": "#5A0F1A",
+   "type": "#5A0F1A",
+   "text": "#5A0F1A",
+   "hl": "#D45CFF"
+  },
+  "c": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.6,
+   "paper": "#DBD1D1",
+   "ink": "#000000",
+   "ring": "#8CC63F",
+   "type": "#8CC63F",
+   "text": "#000000",
+   "hl": "#D45CFF"
+  },
+  "d": {
+   "finish": "riso",
+   "stock": "newsprint",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.6,
+   "paper": "#EEECE6",
+   "ink": "#1C1C1C",
+   "ring": "#F4F2EE",
+   "type": "#F4F2EE",
+   "text": "#1C1C1C",
+   "hl": "#D45CFF",
+   "card": "#A8A8A4",
+   "mono": true
+  },
+  "e": {
+   "finish": "riso",
+   "stock": "board",
+   "sublines": [
+    "The Quadrantids are known for bright fireball meteors that streak across the sky as one year becomes the next."
+   ],
+   "thr": 0.55,
+   "thr2": 0.6,
+   "paper": "#8CC63F",
+   "ink": "#000000",
+   "ring": "#8CC63F",
+   "type": "#8CC63F",
+   "text": "#000000",
+   "hl": "#D45CFF"
+  }
+ }
+}

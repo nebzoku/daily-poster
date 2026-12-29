@@ -314,3 +314,14 @@ the product page could not be fetched from here.
 ## Monument Extended, used 087 c3 (28 Dec 2026)
 - Black, sentence case (the specimen's case), three lines ranged left on the top margin, Thirty-one edge to edge at
   display size; Neue Montreal Medium small type from the pairing list.
+
+## Radio Grotesk, used 088 c1 (29 Dec 2026)
+- FIREBALLS / RING IN / THE YEAR: Black caps (the entry's general-rule case), 224 px, gap 14, three lines staggered L/R/L
+  at one pitch of 1.1 x cap height, in the middle band of a sheet of 24 px Bold digits on the 32 grid. Bold reads cleanly
+  as small data type at 24 px; Regular for 16 px small type on smooth stock. Its narrow-ish Black lets a nine-letter line
+  run edge to edge at 224 px.
+
+## Mori, used 088 c2 (29 Dec 2026)
+- Let / it / glow: Extrabold sentence case (the specimen's case; Extrabold marked), 280 px, gap 30, one word to a rounded
+  bar, knocked out in the ground colour, ranged right; Regular at 16 px inside small pills. The round open bowls hold up
+  as knockouts at display size; the i's round tittle took the highlight.

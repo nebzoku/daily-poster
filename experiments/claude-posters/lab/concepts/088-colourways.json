@@ -504,7 +504,9 @@
     "star",
     "triangle"
    ],
-   "overlap": "#000000"
+   "overlap": "#000000",
+   "overlapP": 0.7,
+   "bite": 0.4
   }
  },
  "c6": {

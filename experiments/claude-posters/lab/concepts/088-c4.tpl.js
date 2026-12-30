@@ -102,7 +102,9 @@ window.POSTER = async () => {
   // the sheet under the tracing paper is printed first, as one inked sheet
   const prU = (q, k) => { // the grid lies under the tracing paper with the rest (Ben, 29 Dec), so the paper's varying frost softens it
     draw(q, tint(grid, C.grid)); draw(q, tint(grid, C.grid)); draw(q, tint(grid, C.grid), 'source-over', 0.5); printAll(q, C, { seed: 8842, wear: 0.2 * k, spread: Math.min(0.85, 0.25 * k) }); printHead(q, under, C.type, C.finish, { bg: C.paper, seed: 8843, wear: (HS.ink.wear || 0.35) * k, spread: Math.min(0.85, (HS.ink.spread || 0.3) * k) })
-    for (let v = 1; v <= 9; v++) draw(q, tint(blurred(digU[v], C.halo ?? 5), C.dc[v - 1]), 'source-over', 0.3); };   // each digit's soft riso halo, after the print so it isn't snapped to a plate
+    for (let v = 1; v <= 9; v++) draw(q, tint(blurred(digU[v], C.halo ?? 5), C.dc[v - 1]), 'source-over', 0.3);
+    // the base sheet is a heavier, grainier stock than the tracing paper over it (Ben, 30 Dec)
+    if (C.baseStock) stock(q, C.baseStock, 8852); };   // each digit's soft riso halo, after the print so it isn't snapped to a plate
 
   // the tracing paper: what's under it softened and frosted, a faint fibre, its edge and a shadow; the grid printed on it
   const [fx, fy] = C.focus ?? [0.42, 0.5], lift = canvas(); { const q = lift.g, gr = q.createRadialGradient(fx * W, fy * H, H * (C.focusR0 ?? 0.12), fx * W, fy * H, H * (C.focusR1 ?? 0.78));
@@ -160,11 +162,15 @@ window.POSTER = async () => {
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(under, C.type)); prU(p.g, 1); snap('step-under-1', p); trace(p.g); snap('place-tracing', p); }
   // the holes burn through everything printed on the tracing paper too (Ben, 29 Dec: "it would effectively burn away that piece
   // of paper"): after the top layer, the sheet under each hole is laid back in and the charred rim over the cut type
-  const full = (q, k) => { prU(q, k); trace(q); top(q, k); draw(q, lastSee[0]); [2, 1].forEach((i) => draw(q, tint(burnL[i], BURN[i]), C.burnOp ?? 'multiply', BA[i])); draw(q, tint(burnL[0], BURN[0]), 'source-over', BA[0]); };
+  // the tracing paper's edge casts a very soft shadow onto the base sheet inside each hole, so the hole reads as a layer above
+  // the paper (Ben, 30 Dec): the hole shifted down and right, what it leaves uncovered near the top-left rim, blurred
+  const holeShadow = (() => { const sh = canvas(); draw(sh.g, holeM); const mv = canvas(); mv.g.drawImage(holeM, (C.shDx ?? 5), (C.shDy ?? 7), W, H); draw(sh.g, mv, 'destination-out');
+    return inter(blurred(sh, C.shBlur ?? 6), holeM); })();
+  const full = (q, k) => { prU(q, k); trace(q); top(q, k); draw(q, lastSee[0]); if (C.holeShadow) draw(q, tint(holeShadow, C.holeShadow), 'multiply', C.shA ?? 0.35); [2, 1].forEach((i) => draw(q, tint(burnL[i], BURN[i]), C.burnOp ?? 'multiply', BA[i])); draw(q, tint(burnL[0], BURN[0]), 'source-over', BA[0]); };
   inkTrials(out, full);
   full(g, 1); snap('printed', out);
   stock(g, C.stock, 8851);
-  crease(g);   // the folds (Ben, 30 Dec)
+  crease(g); for (let i = 0; i < (C.foldsStrong ?? 0); i++) crease(g);   // the folds (Ben, 30 Dec: more obvious, laid on again)
   snap('final', out);
   window.__info = { size: HS.size, R };
   return out;

@@ -86,6 +86,7 @@ window.POSTER = async () => {
   rowsT.forEach((row) => { let x = M + lw / 2; const ls2 = row.map(set);
     // like a button: the side padding is the same in every button of the row, and shrinks if the row would run past the margin
     let hp = C.hpad ?? Math.round(bh * 0.3); const tot = (h) => ls2.reduce((a, l) => a + Math.max(bh, l.box.w + 2 * h), 0); while (hp > 12 && tot(hp) > W - 2 * M - lw) hp -= 2;
+    if (C.centre) x = (W - tot(hp)) / 2;   // Ben, 30 Dec: the red buttons centred on the sheet, row by row
     row.forEach((t, j) => { const l = ls2[j], w = Math.max(bh, l.box.w + 2 * hp), b = { x, y, w, h: bh }; boxes.push(b);
       R.push(place(green, l, { cx: x + w / 2, top: y + (bh + capH) / 2 - (l.base - l.box.y) })); x += w; });
     y += bh; });

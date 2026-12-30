@@ -2053,6 +2053,7 @@
    "finish": "riso",
    "stock": "newsprint",
    "lead": 1.04,
+   "centre": true,
    "paper": "#FCF8F6",
    "ink": "#183A2F",
    "ring": "#E04A2F",
@@ -2112,6 +2113,7 @@
    "finish": "riso",
    "stock": "newsprint",
    "lead": 1.04,
+   "centre": true,
    "paper": "#F9F3EF",
    "ink": "#E04A2F",
    "ring": "#183A2F",
@@ -2171,6 +2173,7 @@
    "finish": "riso",
    "stock": "newsprint",
    "lead": 1.04,
+   "centre": true,
    "paper": "#FCF8F6",
    "ink": "#000000",
    "ring": "#E04A2F",
@@ -2235,7 +2238,8 @@
    "ring": "#6B6B67",
    "type": "#1C1C18",
    "shape": "oval",
-   "mono": true
+   "mono": true,
+   "centre": true
   }
  },
  "c7": {

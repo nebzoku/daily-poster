@@ -80,11 +80,11 @@ def title(n):
     c = Image.new('RGB', (1080, 1920), (255, 255, 255)); d = ImageDraw.Draw(c)
     for iss, x, y, w in SCATTER[:n + 1]:
         im = Image.open(S + next(p[1] for p in P if p[0] == iss)).convert('RGBA'); g = Image.new('RGBA', im.size, (242, 242, 240, 255)); g.alpha_composite(im); im = g.convert('RGB'); h = round(w * im.height / im.width); c.paste(im.resize((w, h), Image.LANCZOS), (x, y))
-    kicker(c, 742, 'FROM THE ARCHIVE', accent('083')); mid(d, 782, 'NO. 062 TO NO. 089', MONO, MUTED, 0.44)
+    kicker(c, 754, 'FROM THE ARCHIVE', accent('083')); mid(d, 794, 'NO. 062 TO NO. 089', MONO, MUTED, 0.44)
     tr = -2.5; l1, l2 = 'Picture', 'to poster'
-    mid(d, 960, l1, HEAD, INK, tr)
-    if n > 1: put(d, (1080 - width(d, l2, HEAD, tr)) / 2, 1131, l2 if n > 2 else 'to', HEAD, INK, tr)
-    mid(d, 1240, 'dailyposter.design', MONO, MUTED, 0.44); return c
+    mid(d, 972, l1, HEAD, INK, tr)
+    if n > 1: put(d, (1080 - width(d, l2, HEAD, tr)) / 2, 1118, l2 if n > 2 else 'to', HEAD, INK, tr)
+    mid(d, 1227, 'dailyposter.design', MONO, MUTED, 0.44); return c
 
 def label(c, iss, word, i):
     d = ImageDraw.Draw(c); y = 250; dot(c, X0 + 6, y - 8, accent(iss)); put(d, X0 + 24, y, f'NO. {iss}', MONO, (255, 255, 255), 0.44)

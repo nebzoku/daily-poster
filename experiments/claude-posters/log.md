@@ -217,3 +217,4 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 Round-up reel, first draft (Ben, 30 Dec, from a reference reel: raw image then finished design, cut on the beat): lab/roundup.py, Picture to poster, 10.0 s at 120 bpm, silent; 064, 087, 070, 067, 068, 062, 069, 083, each raw picture laid where its template put it so the subject doesn't move on the cut. Waiting for his notes; not scheduled.
 Round-up reel, second draft (Ben, 30 Dec): restyled to match the site and the reels (STYLE Round 114). Same eight pairs, 10.0 s, silent.
 Round-up reel, third version (Ben, 30 Dec: 'love it', but he doesn't like the coin image): 067 Twelve Months of Luck swapped for 089 7G The Polar Express Arrives; the trumpet takes the coin's place on the title.
+Round-up reel: title leading tightened (Ben, 30 Dec), 171 to 146 px at 168 px type.

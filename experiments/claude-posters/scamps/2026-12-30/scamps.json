@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-30",
+  "style": "a",
+  "palette": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Frost",
+    "hex": "#5FD0FF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": "scamp-01.png",
+      "headline": "The Polar Express Arrives",
+      "angle": "very low worm's-eye looking up at a stone viaduct, train crossing high above",
+      "headlineZone": "top",
+      "highlightElement": "the single headlamp on the front of the locomotive",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with tiny pen-lift breaks, flat colour inside the contours, one cel-shadow tone per surface, risograph print feel with paper grain. Very low worm's-eye view from the snowy ground looking up at a tall curved stone railway viaduct in the Scottish Highlands, its arches sweeping in strong perspective toward the sky. A small dark steam-and-diesel train crosses the top of the viaduct, nose pointing out of the frame edge. Stone courses drawn with thin-line brick hatching, snow drifts piled on the ledges in flat #F7EEE8 with one shadow tone of #6E7F74, a few bare pines in #183A2F, short hatched blades of frosted grass in the foreground, black ink for all line. The train body is #E04A2F and #000000. Falling snow as small white (#FFFFFF) flecks, kept below the headline area. The top 30% of the picture is plain flat ground in #183A2F, with no lines, no detail, no snow, nothing crossing it. The subject fills the lower 70% and bleeds off the bottom. The locomotive headlamp is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-02.png",
+      "headline": "Frost at Midnight",
+      "angle": "one-point interior perspective looking through a cottage room toward a frosted window",
+      "headlineZone": "column-right",
+      "highlightElement": "a small paper snowflake hanging from the window latch",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with small pen-lift breaks, flat colour areas, one hard cel-shadow tone per surface, risograph feel with paper grain, calm and quietly observant mood. One-point perspective interior of a small Scottish stone cottage kitchen at midnight, floorboards drawn as thin converging lines, a deep window at the vanishing point with thick frost patterns on the glass and snow piled on the outer sill, a cast-iron stove, a wool rug, a hard pool of lamplight on the floor. An older Scottish woman stands in profile at the window, small simply drawn face: dot eye, one nose line, short mouth line, heavy brow, age lines, grey hair in a low bun, oversized square glasses, skin flat #A9B5AD. She wears a cropped rib-knit funnel-neck sweater in #E04A2F over a gingham shirt in #F7EEE8 and #6E7F74 with the tails hanging out, a full dark drawstring midi skirt in #183A2F, hands in the skirt pockets, chunky lace-up work boots, small collar brooch. Room in #183A2F, #6E7F74 and black shades. The right 45% of the picture, top to bottom, is plain flat #183A2F ground with no detail; the scene fills the left side only. The paper snowflake is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, logos or signatures.",
+      "check": {
+        "pass": false,
+        "problems": [
+          "The woman fills roughly x=0.57 to 0.82 of the picture width, from head to boots. She sits well inside the right-hand plain area that is meant to stay clear for the headline. Her body, arm and skirt cross into that area. The clean space to her right is only about 18% of the width. Move her left, or shrink her, so she stays out of the right ~45%. Alternatively, keep a clean panel of at least a quarter of the width."
+        ],
+        "people": [
+          {
+            "who": "elderly woman in red sweater and green skirt, standing at right in profile",
+            "arms": 2,
+            "legs": 2,
+            "hands": 2,
+            "feet": 2,
+            "handBoxes": [
+              [
+                0.68,
+                0.56,
+                0.77,
+                0.64
+              ]
+            ],
+            "feetBox": [
+              0.57,
+              0.8,
+              0.78,
+              0.91
+            ]
+          }
+        ],
+        "closeups": [],
+        "draws": 3
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-03.png",
+      "headline": "The Year Ends in White",
+      "angle": "very high angle looking down on a snowbound road, with a distant ridge above",
+      "headlineZone": "middle",
+      "highlightElement": "the amber beacon on the roof of the snowplough, drawn as a tiny light",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line, slightly worn with small breaks, flat colour, one cel-shadow tone per surface, stepped sky bands rather than gradients, risograph print feel with paper grain. Composition in three parts. A plain flat band of #F7EEE8 ground across the middle third of the picture, edge to edge, with no line, no detail and nothing crossing it. Above the band: a distant snowy Highland ridge in layered flat shapes of #6E7F74 and #FFFFFF with thin hatching, a few dark pines in #183A2F, and a small stepped sky in #F7EEE8 tints. Below the band: a very high bird's-eye view looking straight down on a single-track road winding through deep snow, drawn with thin ripple-lines in the drifts, fence posts casting hard shadow shapes, a heavy plough truck in #E04A2F clearing a curved path, a stalled small car in #183A2F pulled into a lay-by, tyre tracks in hatched lines. No people. Black ink contour on everything. The plough's roof beacon is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    },
+    {
+      "file": "scamp-04.png",
+      "headline": "Frost at Midnight",
+      "angle": "extreme low worm's-eye looking straight up a snow-laden Scots pine",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a single star-shaped icicle hanging from the lowest branch",
+      "prompt": "Follows the attached style guide image (style only, not its subjects): contemporary editorial illustration in clean fine black ink line with tiny pen-lift breaks, flat colour inside contours, one cel-shadow tone per surface, stepped glow bands in the sky, risograph print feel with paper grain. Extreme worm's-eye view from the snowy ground looking straight up the trunk of a tall Scots pine at night, the trunk drawn with thin bark-groove lines in #183A2F and black, the orange-brown bark scales picked out in #E04A2F shade, branches foreshortened and heavy with snow in flat #F7EEE8 and #FFFFFF with one shadow tone of #6E7F74. A red deer stag stands small at the base in profile, antlers simply drawn, absorbed in the quiet. The subject stays in a central column 40% wide running top to bottom. The left 30% and right 30% strips of the picture are plain flat #000000 night ground with no lines, no stars, no detail, for the full height. A stepped pale moon glow at the very top of the central column in #6E7F74 bands. Hatched blades of frozen grass at the bottom. A single star-shaped icicle hanging from the lowest branch is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters, logos or signatures.",
+      "check": {
+        "pass": true,
+        "problems": [],
+        "people": [],
+        "closeups": [],
+        "draws": 1
+      },
+      "model": "gemini-nano-banana-2.1",
+      "style": "refs",
+      "illoStyle": "a"
+    }
+  ]
+}

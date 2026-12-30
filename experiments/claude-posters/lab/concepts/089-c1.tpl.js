@@ -96,6 +96,8 @@ window.POSTER = async () => {
   printSheet(g, C, { seed: 8912, bg: C.paper, calm: C.calm });
   printHead(g, head, C.type, C.finish, { bg: C.paper, seed: 8913, wear: HS.ink.wear, spread: HS.ink.spread });
   snap('printed', out);
+  // one strip of masking tape over an edge, on a grid line, clear of the type (Ben, 30 Dec: tape on every concept, Rounds 23 and 24)
+  if (C.tape) { const [tx0, edge, len] = C.tape; tape(g, { x: tx0 - TAPE_W / 2, y: edge === 'top' ? -20 : H - len + 20, w: TAPE_W, h: len }, C.tapeCol, 8999); snap('place-tape', out); }
   stock(g, C.stock, 8914);
   scan(g, 8915, { amount: 0.5 });
   snap('final', out);

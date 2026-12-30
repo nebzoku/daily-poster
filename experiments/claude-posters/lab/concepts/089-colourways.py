@@ -115,5 +115,11 @@ if os.path.exists("089-colourways.json"):
         ways.setdefault(k, v)
         for kk in ("d", "e"):   # keep make.py's D and E unless set here
             if kk in v and kk not in ways[k]: ways[k][kk] = v[kk]
+        for kk, vv in v.items():   # keep keys set by hand in the json (tape, tapeCol, split, centre, D's fill)
+            if kk in ways[k] and isinstance(vv, dict):
+                for key in ("tape", "tapeCol", "fill"):
+                    if key in vv and key not in ways[k][kk]: ways[k][kk][key] = vv[key]
 json.dump(ways, open("089-colourways.json", "w"), indent=1)
 print("wrote", list(ways))
+
+# Ben, 30 Dec: folds and one strip of masking tape on every concept (set in the json by hand for c1, c2, c6, c7; c3 already had both)

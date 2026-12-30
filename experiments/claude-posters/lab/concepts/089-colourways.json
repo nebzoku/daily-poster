@@ -69,7 +69,13 @@
    "paper": "#FCF8F6",
    "type": "#183A2F",
    "text": "#183A2F",
-   "remap": {}
+   "remap": {},
+   "tape": [
+    802,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#F3D0CD"
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -151,7 +157,13 @@
     "#EA9F99": "#969B99",
     "#CCCECD": "#F3D0CD",
     "#F3D0CD": "#CCCECD"
-   }
+   },
+   "tape": [
+    802,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#D5D8D6"
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -222,7 +234,13 @@
    "paper": "#D5D8D6",
    "type": "#000000",
    "text": "#000000",
-   "remap": {}
+   "remap": {},
+   "tape": [
+    802,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#F7EEE8"
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -294,7 +312,13 @@
    "type": "#3D3D39",
    "text": "#3D3D39",
    "remap": {},
-   "mono": true
+   "mono": true,
+   "tape": [
+    802,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#CACAC6"
   }
  },
  "c2": {
@@ -363,7 +387,13 @@
    "ice": [
     "#F9F3EF"
    ],
-   "remap": {}
+   "remap": {},
+   "tape": [
+    147,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#ABB3AE"
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
@@ -441,7 +471,13 @@
     "#EA9F99": "#969B99",
     "#CCCECD": "#F3D0CD",
     "#F3D0CD": "#CCCECD"
-   }
+   },
+   "tape": [
+    147,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#F7EEE8"
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
@@ -519,7 +555,13 @@
     "#EA9F99": "#ABB3AE",
     "#D5D8D6": "#F3D0CD",
     "#F3D0CD": "#D5D8D6"
-   }
+   },
+   "tape": [
+    147,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#ABB3AE"
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
@@ -587,7 +629,13 @@
     "#F4F1EC"
    ],
    "remap": {},
-   "mono": true
+   "mono": true,
+   "tape": [
+    147,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#B2B2AE"
   }
  },
  "c3": {
@@ -2059,7 +2107,13 @@
    "ring": "#E04A2F",
    "type": "#E04A2F",
    "shape": "oval",
-   "split": true
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#D5D8D6"
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
@@ -2120,7 +2174,13 @@
    "ring": "#183A2F",
    "type": "#183A2F",
    "shape": "oval",
-   "split": true
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#D5D8D6"
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
@@ -2181,7 +2241,13 @@
    "ring": "#E04A2F",
    "type": "#E04A2F",
    "shape": "pill",
-   "split": true
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#F3D0CD"
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
@@ -2243,7 +2309,88 @@
    "shape": "oval",
    "mono": true,
    "centre": true,
-   "split": true
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#CACAC6"
+  },
+  "f": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "THE YEAR",
+    "ENDS",
+    "IN WHITE"
+   ],
+   "headPad": 60,
+   "rows": [
+    [
+     "WED.",
+     "30",
+     "12"
+    ],
+    [
+     "NO. 089"
+    ],
+    [
+     "DAY 7 OF 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "centre": true,
+   "paper": "#FCF8F6",
+   "ink": "#000000",
+   "ring": "#E04A2F",
+   "type": "#E04A2F",
+   "shape": "pill",
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#F3D0CD",
+   "fitAll": [
+    "THE YEAR",
+    "IN WHITE",
+    "NO. 089",
+    "DAY 7 OF 12"
+   ],
+   "maxStack": 1400
   }
  },
  "c7": {
@@ -2280,7 +2427,13 @@
    "redInk": "#E04A2F",
    "type": "#183A2F",
    "fill": "#5FD0FF",
-   "text": "#183A2F"
+   "text": "#183A2F",
+   "tape": [
+    540,
+    "top",
+    96
+   ],
+   "tapeCol": "#F3D0CD"
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -2315,7 +2468,13 @@
    "redInk": "#183A2F",
    "type": "#E04A2F",
    "fill": "#5FD0FF",
-   "text": "#E04A2F"
+   "text": "#E04A2F",
+   "tape": [
+    540,
+    "top",
+    96
+   ],
+   "tapeCol": "#D5D8D6"
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -2350,7 +2509,13 @@
    "redInk": "#E04A2F",
    "type": "#000000",
    "fill": "#5FD0FF",
-   "text": "#000000"
+   "text": "#000000",
+   "tape": [
+    540,
+    "top",
+    96
+   ],
+   "tapeCol": "#F7EEE8"
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -2386,7 +2551,13 @@
    "type": "#3D3D39",
    "fill": "#5FD0FF",
    "text": "#3D3D39",
-   "mono": true
+   "mono": true,
+   "tape": [
+    540,
+    "top",
+    96
+   ],
+   "tapeCol": "#CACAC6"
   }
  }
 }

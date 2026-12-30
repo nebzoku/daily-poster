@@ -68,7 +68,11 @@ window.POSTER = async () => {
   const lw = C.lw ?? 10, mq = canvas(10, 10).g;
   const sizeFor = (t, w) => { const l = setOptical(t, { font: D, weight: 400, size: 100, gap: 12, minGap: 5, word: 0.26 }); return Math.floor(100 * w / l.box.w / 8) * 8; };
   const hlines = C.hlines;
-  const S = C.size ?? Math.min(240, sizeFor(hlines[1], W - 2 * M - 2 * lw - (C.headPad ?? 150)));
+  // C.fitAll (Ben, 30 Dec, caps in three rows): the size the widest single-button row allows, then stepped down by 8 until the
+  // whole stack fits above C.maxStack
+  let S = C.size ?? Math.min(240, sizeFor(hlines[1], W - 2 * M - 2 * lw - (C.headPad ?? 150)));
+  if (C.fitAll) { S = Math.min(C.maxS ?? 320, ...C.fitAll.map((t) => sizeFor(t, W - 2 * M - 2 * lw - (C.headPad ?? 150))));
+    const nRows = hlines.length + C.rows.length; for (;;) { mq.font = `400 ${S}px "${D}"`; const ch0 = mq.measureText('H').actualBoundingBoxAscent; if (M + nRows * (ch0 + 2 * Math.round(S * 0.22)) <= C.maxStack || S <= 64) break; S -= 8; } }
   const so = { font: D, weight: 400, size: S, gap: C.gap ?? 10, minGap: 4, word: 0.24 };
   const set = (t) => setOptical(t, so); mq.font = `400 ${S}px "${D}"`;
   const xH = mq.measureText('x').actualBoundingBoxAscent, capH = mq.measureText('H').actualBoundingBoxAscent;
@@ -82,7 +86,7 @@ window.POSTER = async () => {
   // C.split (Ben, 30 Dec): The year and ends in white each in a button of their own, as the first two rows of the stack
   if (!C.split) R.push(place(green, hl[0], { cx: W / 2, top: base1 - (hl[0].base - hl[0].box.y) }), place(green, hl[1], { cx: W / 2, top: base1 + pitch - (hl[1].base - hl[1].box.y) }));
   // the rows under it: each button sized to its words, buttons in a row side by side, rows touching
-  const rowsT = C.split ? [[hlines[0]], [hlines[1]], ...C.rows] : C.rows;
+  const rowsT = C.split ? [...hlines.map((h) => [h]), ...C.rows] : C.rows;
   const bh = capH + 2 * (C.rowPad ?? Math.round(S * 0.22)); let y = C.split ? M + lw / 2 : hBox.y + hBox.h - lw / 2 + lw / 2;
   rowsT.forEach((row) => { let x = M + lw / 2; const ls2 = row.map(set);
     // like a button: the side padding is the same in every button of the row, and shrinks if the row would run past the margin
@@ -109,7 +113,11 @@ window.POSTER = async () => {
   };
   inkTrials(out, prt);
   prt(g, 1); snap('printed', out);
-  stock(g, C.stock, 8875); snap('final', out);
+  // one strip of masking tape over an edge, on a grid line, clear of the type (Ben, 30 Dec: tape on every concept, Rounds 23 and 24)
+  if (C.tape) { const [tx0, edge, len] = C.tape; tape(g, { x: tx0 - TAPE_W / 2, y: edge === 'top' ? -20 : H - len + 20, w: TAPE_W, h: len }, C.tapeCol, 8999); snap('place-tape', out); }
+  stock(g, C.stock, 8875);
+  crease(g);   // the folds (Ben, 30 Dec: on every concept, Rounds 90 and 97)
+  snap('final', out);
   window.__info = { S, R };
   return out;
 };

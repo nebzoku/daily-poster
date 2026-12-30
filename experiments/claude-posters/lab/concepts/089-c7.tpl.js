@@ -70,7 +70,11 @@ window.POSTER = async () => {
   snapLines(tint(sharpRow, C.type), [{ x: 0, y: strip.y, w: W, h: strip.h }]);
   inkTrials(out, (q, k) => { lay(q, k); paperTexture(q, C.stock, 8977, { ink: 0.1 * k }); });
   lay(g, 1); snap('printed', out);
-  paperTexture(g, C.stock, 8977, { ink: 0.09 }); snap('final', out);
+  // one strip of masking tape over an edge, on a grid line, clear of the type (Ben, 30 Dec: tape on every concept, Rounds 23 and 24)
+  if (C.tape) { const [tx0, edge, len] = C.tape; tape(g, { x: tx0 - TAPE_W / 2, y: edge === 'top' ? -20 : H - len + 20, w: TAPE_W, h: len }, C.tapeCol, 8999); snap('place-tape', out); }
+  paperTexture(g, C.stock, 8977, { ink: 0.09 });
+  crease(g);   // the folds (Ben, 30 Dec: on every concept, Rounds 90 and 97)
+  snap('final', out);
   window.__info = { rows: rows.length, sharp: C.sharp };
   return out;
 };

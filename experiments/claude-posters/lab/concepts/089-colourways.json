@@ -393,7 +393,10 @@
     "bottom",
     150
    ],
-   "tapeCol": "#ABB3AE"
+   "tapeCol": "#ABB3AE",
+   "kern0": {
+    "1": -70
+   }
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
@@ -477,7 +480,10 @@
     "bottom",
     150
    ],
-   "tapeCol": "#F7EEE8"
+   "tapeCol": "#F7EEE8",
+   "kern0": {
+    "1": -70
+   }
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
@@ -561,7 +567,10 @@
     "bottom",
     150
    ],
-   "tapeCol": "#ABB3AE"
+   "tapeCol": "#ABB3AE",
+   "kern0": {
+    "1": -70
+   }
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
@@ -635,7 +644,10 @@
     "bottom",
     150
    ],
-   "tapeCol": "#B2B2AE"
+   "tapeCol": "#B2B2AE",
+   "kern0": {
+    "1": -70
+   }
   }
  },
  "c3": {
@@ -2391,9 +2403,163 @@
     "DAY 7 OF 12"
    ],
    "maxStack": 1400,
-   "lining": "Libre Caslon Text",
-   "liningW": 400,
-   "maxS": 168
+   "maxS": 184,
+   "figMode": "scale"
+  },
+  "g": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "THE YEAR",
+    "ENDS",
+    "IN WHITE"
+   ],
+   "headPad": 60,
+   "rows": [
+    [
+     "WED.",
+     "30",
+     "12"
+    ],
+    [
+     "NO. 089"
+    ],
+    [
+     "DAY 7 OF 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "centre": true,
+   "paper": "#FCF8F6",
+   "ink": "#000000",
+   "ring": "#E04A2F",
+   "type": "#E04A2F",
+   "shape": "pill",
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#5FD0FF",
+   "fitAll": [
+    "THE YEAR",
+    "IN WHITE",
+    "NO. 089",
+    "DAY 7 OF 12"
+   ],
+   "maxStack": 1400,
+   "maxS": 184,
+   "figMode": "scale"
+  },
+  "h": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "THE YEAR",
+    "ENDS",
+    "IN WHITE"
+   ],
+   "headPad": 60,
+   "rows": [
+    [
+     "WED.",
+     "30",
+     "12"
+    ],
+    [
+     "NO. 089"
+    ],
+    [
+     "DAY 7 OF 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "centre": true,
+   "paper": "#FCF8F6",
+   "ink": "#000000",
+   "ring": "#E04A2F",
+   "type": "#E04A2F",
+   "shape": "pill",
+   "split": true,
+   "tape": [
+    409,
+    "bottom",
+    150
+   ],
+   "tapeCol": "#5FD0FF",
+   "fitAll": [
+    "THE YEAR",
+    "IN WHITE",
+    "NO. 089",
+    "DAY 7 OF 12"
+   ],
+   "maxStack": 1400,
+   "maxS": 184,
+   "figMode": "sans",
+   "figFont": "PPNeueMontreal-Medium"
   }
  },
  "c7": {

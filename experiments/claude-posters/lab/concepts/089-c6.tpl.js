@@ -23,7 +23,7 @@
 window.POSTER = async () => {
   const C = __CW__; seed(8871);
   const D = 'IM Fell English SC', T = 'Spectral';
-  await fonts([`400 100px "${D}"`, `400 16px "${T}"`]);
+  await fonts([`400 100px "${D}"`, `400 16px "${T}"`, ...(C.figFont ? [`400 100px "${C.figFont}"`] : [])]);
   const brief = await (await fetch('/site/data/latest.json')).json();
   const print = await img(C.scamp), sky = print, hok = await media('media/2026-12-30/image-02-2160.jpg');
   const out = canvas(), g = out.g;
@@ -74,15 +74,22 @@ window.POSTER = async () => {
   if (C.fitAll) { S = Math.min(C.maxS ?? 320, ...C.fitAll.map((t) => sizeFor(t, W - 2 * M - 2 * lw - (C.headPad ?? 150))));
     const nRows = hlines.length + C.rows.length; for (;;) { mq.font = `400 ${S}px "${D}"`; const ch0 = mq.measureText('H').actualBoundingBoxAscent; if (M + nRows * (ch0 + 2 * Math.round(S * 0.22)) <= C.maxStack || S <= 64) break; S -= 8; } }
   const so = { font: D, weight: 400, size: S, gap: C.gap ?? 10, minGap: 4, word: 0.24 };
-  // lining figures (Ben, 30 Dec: "get the numbers the same size as caps"): IM Fell only has old-style figures, so with C.lining every
-  // word that is all figures is set in C.lining (Libre Caslon, an English old style of the same family tree) at the size that
-  // makes its 0 exactly the height of Fell's H (Round 109: in caps, match cap heights), on the same baseline
-  const capOf = (f, w, sz, ch) => { const q = canvas(10, 10).g; q.font = `${w} ${sz}px "${f}"`; return q.measureText(ch).actualBoundingBoxAscent; };
-  let figS = S; if (C.lining) { figS = S * capOf(D, 400, 200, 'H') / capOf(C.lining, C.liningW ?? 400, 200, '0'); await fonts([`${C.liningW ?? 400} ${Math.round(figS)}px "${C.lining}"`]); }
-  const fo = { ...so, font: C.lining, weight: C.liningW ?? 400, size: figS };
-  const set = (t) => { if (!C.lining || !/\d/.test(t)) return setOptical(t, so);
-    const ws = t.split(' ').map((wd) => (/^\d+$/.test(wd) ? setOptical(wd, fo) : setOptical(wd, so)));
-    const gap = S * (so.word ?? 0.24) + (C.figGap ?? 0), base0 = Math.max(...ws.map((q) => q.base)), pad = S * 0.6;
+  // figures at the cap height (Ben, 30 Dec: IM Fell's figures are old style, so 7 and 9 hang and 0 sits at x-height; matched to
+  // the cap height of WED., NO., DAY and OF). C.figMode 'scale': Fell's own figures, each on its own layer and scaled up whole (no
+  // squash) until its ink runs from the baseline to the cap height. 'sans': the figures in C.figFont, sized so its cap height (the
+  // ink of its H) equals Fell's
+  const capInk = setOptical('H', so).box.h;
+  const figOf = (wd) => {
+    if (C.figMode === 'sans') { const f0 = { ...so, font: C.figFont, weight: 400, size: 100 }, k = capInk / setOptical('H', f0).box.h; return setOptical(wd, { ...f0, size: 100 * k, gap: C.figGap ?? 4, minGap: C.figGap ?? 4 }); }
+    const ds = [...wd].map((ch) => setOptical(ch, so)), tr = S * (C.figTrack ?? 0.04), pad = S * 0.6, hgt = capInk + pad * 2;
+    const sc = ds.map((q) => capInk / q.box.h), wTot = ds.reduce((a, q, i) => a + q.box.w * sc[i], 0) + tr * (ds.length - 1);
+    const c = canvas(wTot + pad * 2, hgt), base0 = pad + capInk; let x = pad;
+    ds.forEach((q, i) => { const k = sc[i], bw = q.box.w, bh = q.box.h; c.g.drawImage(q.c, q.box.x * K, q.box.y * K, bw * K, bh * K, x, base0 - bh * k, bw * k, bh * k); x += bw * k + tr; });
+    return { c, box: inkBox(c), base: base0, text: wd, o: so };
+  };
+  const set = (t) => { if (!C.figMode || !/\d/.test(t)) return setOptical(t, so);
+    const ws = t.split(' ').map((wd) => (/^\d+$/.test(wd) ? figOf(wd) : setOptical(wd, so)));
+    const gap = S * (so.word ?? 0.24), base0 = Math.max(...ws.map((q) => q.base)), pad = S * 0.6;
     const wTot = ws.reduce((a, q) => a + q.box.w, 0) + gap * (ws.length - 1), hMax = Math.max(...ws.map((q) => q.c.height / K + (base0 - q.base)));
     const c = canvas(wTot + pad * 2, hMax); let x = pad;
     ws.forEach((q) => { c.g.drawImage(q.c, x - q.box.x, base0 - q.base, q.c.width / K, q.c.height / K); x += q.box.w + gap; });

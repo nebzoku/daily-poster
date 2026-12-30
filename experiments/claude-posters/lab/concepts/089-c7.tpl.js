@@ -23,7 +23,7 @@
 window.POSTER = async () => {
   const C = __CW__; seed(8971);
   const D = 'PPNeueMontreal-Semibold', T = 'PPNeueMontrealText-Book', S = C.size;
-  await fonts([`400 ${S}px "${D}"`, `400 16px "${T}"`]);
+  await fonts([`400 ${S}px "${D}"`, `400 16px "${T}"`, ...(C.marker ? [`400 100px "${C.marker}"`] : [])]);
   const sc = await img(C.scamp);
   const out = canvas(), g = out.g;
   g.fillStyle = C.paper; g.fillRect(0, 0, W, H); snap('bg', out);
@@ -58,16 +58,25 @@ window.POSTER = async () => {
   const ghostC = ghost;
   // the mask: inside the stone the words print green, inside the train red, the rest stays ghost
   const gStone = inter(ghostC, stone), gRed = inter(ghostC, red), gRest = cut(cut(ghostC, stone), red);
-  g.fillStyle = C.fill; g.fillRect(strip.x, strip.y, strip.w, strip.h); snap('shape-strip', out);
+  // C.marker (Ben, 30 Dec): the strip becomes a length of frost-blue masking tape across the sheet, the headline written on it once
+  // in marker pen, laid over the rows (tape is opaque)
+  const tapeR = { x: -40, y: strip.y + strip.h / 2 - C.tapeH / 2, w: W + 80, h: C.tapeH };
+  const mark = canvas(); let mSize = 0;
+  if (C.marker) { const q = mark.g; mSize = 100; q.font = `400 ${mSize}px "${C.marker}"`; const w0 = q.measureText(C.phrase).width; mSize = Math.floor(100 * (W - 2 * M - C.markPad) / w0);
+    q.font = `400 ${mSize}px "${C.marker}"`; q.fillStyle = '#fff'; q.textAlign = 'center'; const mm = q.measureText(C.phrase), ch2 = mm.actualBoundingBoxAscent, de = mm.actualBoundingBoxDescent;
+    q.save(); q.translate(W / 2, tapeR.y + tapeR.h / 2); q.rotate(C.markRot * Math.PI / 180); q.fillText(C.phrase, 0, (ch2 - de) / 2); q.restore(); }
+  else { g.fillStyle = C.fill; g.fillRect(strip.x, strip.y, strip.w, strip.h); snap('shape-strip', out); }
   const lay = (q, k) => {
     draw(q, typePrint(gRest, S, C.ghost, { finish: C.finish, bg: C.paper, seed: 8972 }));
     draw(q, typePrint(gStone, S, C.stoneInk, { finish: C.finish, bg: C.paper, seed: 8973 }));
     draw(q, typePrint(gRed, S, C.redInk, { finish: C.finish, bg: C.paper, seed: 8974 }));
-    draw(q, typePrint(sharpRow, S, C.type, { finish: C.finish, bg: C.fill, seed: 8975 }));
+    if (C.marker) { tape(q, tapeR, C.fill, 8978); draw(q, typePrint(mark, mSize, C.type, { finish: C.markFinish ?? C.finish, bg: C.fill, seed: 8975 })); }
+    else draw(q, typePrint(sharpRow, S, C.type, { finish: C.finish, bg: C.fill, seed: 8975 }));
     draw(q, typePrint(small, 16, C.text, { seed: 8976 }));
   };
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(ghostC, C.ghost)); snap('step-mask-1', p); draw(p.g, tint(gStone, C.stoneInk)); draw(p.g, tint(gRed, C.redInk)); snap('step-mask-2', p); draw(p.g, small); snap('text-small', p); }
-  snapLines(tint(sharpRow, C.type), [{ x: 0, y: strip.y, w: W, h: strip.h }]);
+  if (C.marker && CAPTURE) { const p = canvas(); draw(p.g, out); tape(p.g, tapeR, C.fill, 8978); snap('place-tape', p); }
+  snapLines(tint(C.marker ? mark : sharpRow, C.type), [C.marker ? { x: 0, y: tapeR.y, w: W, h: tapeR.h } : { x: 0, y: strip.y, w: W, h: strip.h }]);
   inkTrials(out, (q, k) => { lay(q, k); paperTexture(q, C.stock, 8977, { ink: 0.1 * k }); });
   lay(g, 1); snap('printed', out);
   // one strip of masking tape over an edge, on a grid line, clear of the type (Ben, 30 Dec: tape on every concept, Rounds 23 and 24)

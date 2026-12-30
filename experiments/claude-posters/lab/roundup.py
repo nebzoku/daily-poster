@@ -4,12 +4,13 @@ pairs cut hard on the beat). python3 roundup.py [--sheet]   -> deliver/roundup/p
 Each raw picture is laid exactly where its poster's template put it (numbers from the concept's .tpl.js, in poster px, 1080 x 1528),
 so the subject doesn't move on the cut. The look is ours (Ben, 30 Dec: match our reels and the site): the title is a story card (images.mjs:
 white, EB Garamond, Geist Mono labels, a dot in the day's colour, pictures scattered round it); each raw picture sits on the making-of
-reels' white artboard with its guides and blue selection box on the dark pasteboard (reel.py), each poster on their black end card. 120 bpm: every shot is half a second (15 frames), the title is one bar."""
+reels' white artboard with its guides and blue selection box on the dark pasteboard (reel.py), each poster on their black end card. Every shot is one beat of the song (BPM=126 python3 roundup.py), the title is one bar, the whole loop six."""
 import json, os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-S, W, H, FPS, BEAT = '../../../site/', 1080, 1528, 30, 15
+S, W, H, FPS = '../../../site/', 1080, 1528, 30
+BPM = float(os.environ.get('BPM', 126))   # the song's tempo (Flower In A Hurricane: 126 on most sites, Ben's pick, 30 Dec)
 PW, PH = 952, 1347            # the poster at the size of the other reels (motion.py), so the profile grid matches
 X0, Y0 = (1080 - PW) // 2, (1920 - PH) // 2
 PASTE, BLUE, GUIDE = (52, 52, 52), (13, 153, 255), (60, 175, 225)   # as reel.py
@@ -113,11 +114,14 @@ if '--sheet' in sys.argv:
     s.save('/tmp/claude-0/roundup-sheet.jpg', quality=90); sys.exit()
 os.makedirs('deliver/roundup', exist_ok=True); out = 'deliver/roundup/picture-to-poster.mp4'
 ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '15', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+at_beat = lambda b: round(b * 60 / BPM * FPS)                          # the frame each beat starts on, so the cuts never drift from the song
 n = 0
-for w in (1, 2, 3, 3):
-    b = title(w).tobytes()
-    for _ in range(BEAT): ff.stdin.write(b); n += 1
+for b, w in enumerate((1, 2, 3, 3)):
+    f = title(w).tobytes()
+    while n < at_beat(b + 1): ff.stdin.write(f); n += 1
 for i, (iss, a, b, sel) in enumerate(pairs):
-    for k in range(2 * BEAT): ff.stdin.write(frame(a if k < BEAT else b, 1 + 0.03 * k / (2 * BEAT - 1), iss, i, sel if k < BEAT else None).tobytes()); n += 1
-for _ in range(2 * BEAT): ff.stdin.write(frame(pairs[-1][2], 1.03, pairs[-1][0], 0).tobytes()); n += 1   # the last poster holds, so the loop is six whole bars
+    s0, cut, end = (at_beat(4 + 2 * i + q) for q in (0, 1, 2))
+    while n < end: ff.stdin.write(frame(a if n < cut else b, 1 + 0.03 * (n - s0) / (end - s0 - 1), iss, i, sel if n < cut else None).tobytes()); n += 1
+f = frame(pairs[-1][2], 1.03, pairs[-1][0], 0).tobytes()                # the last poster holds, so the loop is six whole bars
+while n < at_beat(24): ff.stdin.write(f); n += 1
 ff.stdin.close(); ff.wait(); print(out, n / FPS, 's')

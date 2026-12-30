@@ -78,11 +78,12 @@ window.POSTER = async () => {
   const hl = hlines.map(set), pitch = interlockPitch(hl[0], 'C', hl[1], 'C', C.lgap ?? 2);
   const vpad = C.vpad ?? Math.round(S * 0.2), hBox = { x: M + lw / 2, y: M + lw / 2, w: W - 2 * M - lw };
   const b0 = hBox.y + vpad + xH + (hl[0].base - hl[0].box.y) - (hl[0].base - hl[0].box.y);   // first baseline: the x-height top vpad below the button's top
-  const base1 = hBox.y + vpad + xH; hBox.h = (base1 + pitch) - hBox.y + vpad; boxes.push(hBox);   // last baseline vpad above the bottom (Round 95)
-  R.push(place(green, hl[0], { cx: W / 2, top: base1 - (hl[0].base - hl[0].box.y) }), place(green, hl[1], { cx: W / 2, top: base1 + pitch - (hl[1].base - hl[1].box.y) }));
+  const base1 = hBox.y + vpad + xH; hBox.h = (base1 + pitch) - hBox.y + vpad; if (!C.split) boxes.push(hBox);   // last baseline vpad above the bottom (Round 95)
+  // C.split (Ben, 30 Dec): The year and ends in white each in a button of their own, as the first two rows of the stack
+  if (!C.split) R.push(place(green, hl[0], { cx: W / 2, top: base1 - (hl[0].base - hl[0].box.y) }), place(green, hl[1], { cx: W / 2, top: base1 + pitch - (hl[1].base - hl[1].box.y) }));
   // the rows under it: each button sized to its words, buttons in a row side by side, rows touching
-  const rowsT = C.rows;
-  const bh = capH + 2 * (C.rowPad ?? Math.round(S * 0.22)); let y = hBox.y + hBox.h - lw / 2 + lw / 2;
+  const rowsT = C.split ? [[hlines[0]], [hlines[1]], ...C.rows] : C.rows;
+  const bh = capH + 2 * (C.rowPad ?? Math.round(S * 0.22)); let y = C.split ? M + lw / 2 : hBox.y + hBox.h - lw / 2 + lw / 2;
   rowsT.forEach((row) => { let x = M + lw / 2; const ls2 = row.map(set);
     // like a button: the side padding is the same in every button of the row, and shrinks if the row would run past the margin
     let hp = C.hpad ?? Math.round(bh * 0.3); const tot = (h) => ls2.reduce((a, l) => a + Math.max(bh, l.box.w + 2 * h), 0); while (hp > 12 && tot(hp) > W - 2 * M - lw) hp -= 2;

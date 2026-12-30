@@ -75,7 +75,7 @@ C4 = {
 c6 = dict(scamp=SC.format(3), hl=HL, sublines=[S1], hlines=["The year", "ends in white"], headPad=40,
           rows=[["Wed.", "30", "12"], ["No. 089"], ["Day 7 of 12"]], crop=[0.03, 0.52, 0.94, 0.47], beacon=[0.703, 0.786],
           crop2=[0.3, 0.0, 0.3], crop3=[0.42, 0.22, 0.3], thr=0.3, thr2=0.32, thr3=0.42, fadeA=940, fadeB=1300, blot=0.55,
-          finish="riso", stock="newsprint", lead=1.04, centre=True)
+          finish="riso", stock="newsprint", lead=1.04, centre=True, split=True)
 C6 = {
     "a": {**c6, "paper": "#FCF8F6", "ink": DARK, "ring": RED, "type": RED, "shape": "oval"},
     "b": {**c6, "paper": "#F9F3EF", "ink": RED, "ring": DARK, "type": DARK, "shape": "oval"},

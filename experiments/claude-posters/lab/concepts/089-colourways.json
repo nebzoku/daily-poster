@@ -2058,7 +2058,8 @@
    "ink": "#183A2F",
    "ring": "#E04A2F",
    "type": "#E04A2F",
-   "shape": "oval"
+   "shape": "oval",
+   "split": true
   },
   "b": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
@@ -2118,7 +2119,8 @@
    "ink": "#E04A2F",
    "ring": "#183A2F",
    "type": "#183A2F",
-   "shape": "oval"
+   "shape": "oval",
+   "split": true
   },
   "c": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
@@ -2178,7 +2180,8 @@
    "ink": "#000000",
    "ring": "#E04A2F",
    "type": "#E04A2F",
-   "shape": "pill"
+   "shape": "pill",
+   "split": true
   },
   "d": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
@@ -2239,7 +2242,8 @@
    "type": "#1C1C18",
    "shape": "oval",
    "mono": true,
-   "centre": true
+   "centre": true,
+   "split": true
   }
  },
  "c7": {

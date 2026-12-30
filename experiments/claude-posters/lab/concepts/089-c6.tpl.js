@@ -87,8 +87,10 @@ window.POSTER = async () => {
     ds.forEach((q, i) => { const k = sc[i], bw = q.box.w, bh = q.box.h; c.g.drawImage(q.c, q.box.x * K, q.box.y * K, bw * K, bh * K, x, base0 - bh * k, bw * k, bh * k); x += bw * k + tr; });
     return { c, box: inkBox(c), base: base0, text: wd, o: so };
   };
-  const set = (t) => { if (!C.figMode || !/\d/.test(t)) return setOptical(t, so);
-    const ws = t.split(' ').map((wd) => (/^\d+$/.test(wd) ? figOf(wd) : setOptical(wd, so)));
+  // C.kernRow (Ben, 30 Dec, on 6H): pairs kerned by hand, keyed by the row or word, { index of the right letter: thousandths }
+  const kr = (t) => ({ ...so, kern: (C.kernRow || {})[t] || {} });
+  const set = (t) => { if (!C.figMode || !/\d/.test(t)) return setOptical(t, kr(t));
+    const ws = t.split(' ').map((wd) => (/^\d+$/.test(wd) ? figOf(wd) : setOptical(wd, kr(wd))));
     const gap = S * (so.word ?? 0.24), base0 = Math.max(...ws.map((q) => q.base)), pad = S * 0.6;
     const wTot = ws.reduce((a, q) => a + q.box.w, 0) + gap * (ws.length - 1), hMax = Math.max(...ws.map((q) => q.c.height / K + (base0 - q.base)));
     const c = canvas(wTot + pad * 2, hMax); let x = pad;

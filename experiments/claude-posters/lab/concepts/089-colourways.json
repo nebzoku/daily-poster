@@ -389,9 +389,9 @@
    ],
    "remap": {},
    "tape": [
-    147,
-    "bottom",
-    150
+    1138,
+    "right",
+    170
    ],
    "tapeCol": "#ABB3AE",
    "kern0": {
@@ -476,9 +476,9 @@
     "#F3D0CD": "#CCCECD"
    },
    "tape": [
-    147,
-    "bottom",
-    150
+    1138,
+    "right",
+    170
    ],
    "tapeCol": "#F7EEE8",
    "kern0": {
@@ -563,9 +563,9 @@
     "#F3D0CD": "#D5D8D6"
    },
    "tape": [
-    147,
-    "bottom",
-    150
+    1138,
+    "right",
+    170
    ],
    "tapeCol": "#ABB3AE",
    "kern0": {
@@ -640,9 +640,9 @@
    "remap": {},
    "mono": true,
    "tape": [
-    147,
-    "bottom",
-    150
+    1138,
+    "right",
+    170
    ],
    "tapeCol": "#B2B2AE",
    "kern0": {
@@ -2559,7 +2559,18 @@
    "maxStack": 1400,
    "maxS": 184,
    "figMode": "sans",
-   "figFont": "PPNeueMontreal-Medium"
+   "figFont": "PPNeueMontreal-Medium",
+   "kernRow": {
+    "IN WHITE": {
+     "4": -52
+    },
+    "WED.": {
+     "1": -80
+    },
+    "DAY": {
+     "1": -45
+    }
+   }
   }
  },
  "c7": {

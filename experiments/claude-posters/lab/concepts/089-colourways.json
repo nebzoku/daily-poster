@@ -2390,7 +2390,10 @@
     "NO. 089",
     "DAY 7 OF 12"
    ],
-   "maxStack": 1400
+   "maxStack": 1400,
+   "lining": "Libre Caslon Text",
+   "liningW": 400,
+   "maxS": 168
   }
  },
  "c7": {

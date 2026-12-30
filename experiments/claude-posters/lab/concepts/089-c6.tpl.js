@@ -74,7 +74,20 @@ window.POSTER = async () => {
   if (C.fitAll) { S = Math.min(C.maxS ?? 320, ...C.fitAll.map((t) => sizeFor(t, W - 2 * M - 2 * lw - (C.headPad ?? 150))));
     const nRows = hlines.length + C.rows.length; for (;;) { mq.font = `400 ${S}px "${D}"`; const ch0 = mq.measureText('H').actualBoundingBoxAscent; if (M + nRows * (ch0 + 2 * Math.round(S * 0.22)) <= C.maxStack || S <= 64) break; S -= 8; } }
   const so = { font: D, weight: 400, size: S, gap: C.gap ?? 10, minGap: 4, word: 0.24 };
-  const set = (t) => setOptical(t, so); mq.font = `400 ${S}px "${D}"`;
+  // lining figures (Ben, 30 Dec: "get the numbers the same size as caps"): IM Fell only has old-style figures, so with C.lining every
+  // word that is all figures is set in C.lining (Libre Caslon, an English old style of the same family tree) at the size that
+  // makes its 0 exactly the height of Fell's H (Round 109: in caps, match cap heights), on the same baseline
+  const capOf = (f, w, sz, ch) => { const q = canvas(10, 10).g; q.font = `${w} ${sz}px "${f}"`; return q.measureText(ch).actualBoundingBoxAscent; };
+  let figS = S; if (C.lining) { figS = S * capOf(D, 400, 200, 'H') / capOf(C.lining, C.liningW ?? 400, 200, '0'); await fonts([`${C.liningW ?? 400} ${Math.round(figS)}px "${C.lining}"`]); }
+  const fo = { ...so, font: C.lining, weight: C.liningW ?? 400, size: figS };
+  const set = (t) => { if (!C.lining || !/\d/.test(t)) return setOptical(t, so);
+    const ws = t.split(' ').map((wd) => (/^\d+$/.test(wd) ? setOptical(wd, fo) : setOptical(wd, so)));
+    const gap = S * (so.word ?? 0.24) + (C.figGap ?? 0), base0 = Math.max(...ws.map((q) => q.base)), pad = S * 0.6;
+    const wTot = ws.reduce((a, q) => a + q.box.w, 0) + gap * (ws.length - 1), hMax = Math.max(...ws.map((q) => q.c.height / K + (base0 - q.base)));
+    const c = canvas(wTot + pad * 2, hMax); let x = pad;
+    ws.forEach((q) => { c.g.drawImage(q.c, x - q.box.x, base0 - q.base, q.c.width / K, q.c.height / K); x += q.box.w + gap; });
+    return { c, box: inkBox(c), base: base0, text: t, o: so }; };
+  mq.font = `400 ${S}px "${D}"`;
   const xH = mq.measureText('x').actualBoundingBoxAscent, capH = mq.measureText('H').actualBoundingBoxAscent;
   const green = canvas(), outl = canvas(), R = [], boxes = [];
   const shape = (q, b) => { q.beginPath(); if ((C.shape ?? 'pill') === 'oval') q.ellipse(b.x + b.w / 2, b.y + b.h / 2, b.w / 2 * (C.ovX ?? 1.08), b.h / 2 * (C.ovY ?? 1.1), 0, 0, Math.PI * 2); else q.roundRect(b.x, b.y, b.w, b.h, Math.min(b.h, b.w) / 2); q.stroke(); };

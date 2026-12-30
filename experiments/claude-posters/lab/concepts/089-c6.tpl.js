@@ -38,7 +38,7 @@ window.POSTER = async () => {
   const bTop = M + 9.5 * GY32, bH = 7.5 * GY32, r1 = { x: px, y: bTop, w: 8 * GX32 - 10, h: bH }, r2 = { x: M + 24 * GX32, y: bTop, w: W - (M + 24 * GX32), h: bH };
   const bS = thrImg(sky, r1, C.crop2, C.thr2 ?? 0.7);
   const bR = thrImg(hok, r2, C.crop3, C.thr3 ?? 0.5);
-  [bP, bS, bR].forEach((b, i) => { if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(base, C.ink)); draw(p.g, b.raw); snap(`place-cell-0${i + 1}`, p); } draw(base.g, b.ink); });
+  [bP, bS, bR].forEach((b, i) => { if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(base, C.ink)); draw(p.g, b.raw); snap(i === 0 ? "place-illustration" : `place-cell-0${i + 1}`, p); } draw(base.g, b.ink); });
 
   // the copy: columns of the day's real text, repeated as a page runs on, 16 px at tight leading
   const mk = (sz) => { const q = canvas(10, 10).g; q.font = `400 ${sz}px "${T}"`; q.letterSpacing = `${-0.02 * sz}px`; return q; };

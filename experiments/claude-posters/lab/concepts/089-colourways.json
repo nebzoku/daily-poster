@@ -1034,5 +1034,1351 @@
    "text": "#000000",
    "tapeCol": "#CACAC6"
   }
+ },
+ "c4": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
+   "fy": 0.5,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "Frost at",
+    "midnight"
+   ],
+   "labels": [
+    [
+     "Tuesday 29",
+     "th"
+    ],
+    [
+     "Wednesday 30",
+     "th"
+    ],
+    [
+     "Thursday 31",
+     "st"
+    ]
+   ],
+   "furn3": [
+    "(Daily Poster)",
+    "(No. 089, Day 7 of 12, The Guardian)",
+    "(Wednesday 30 December)"
+   ],
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "rows": [
+    3.5,
+    16.5,
+    27
+   ],
+   "shift": [
+    3,
+    0,
+    4
+   ],
+   "maxW": 760,
+   "subCol": 11,
+   "gap": 6,
+   "lgap": 2,
+   "labS": 64,
+   "holes": [],
+   "wob": [
+    0.05,
+    0.03,
+    0.015
+   ],
+   "chip": 0,
+   "burn": [
+    "#FFFFFF",
+    "#FCF8F6",
+    "#F9F3EF"
+   ],
+   "burnOp": "source-over",
+   "burnA": [
+    0.85,
+    0.55,
+    0.3
+   ],
+   "burnR": [
+    3,
+    12,
+    30
+   ],
+   "focus": [
+    0.5,
+    0.39
+   ],
+   "frost": 0.62,
+   "focusR0": 0.06,
+   "focusR1": 0.62,
+   "softIn": 0.8,
+   "softOut": 4.2,
+   "finish": "riso",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "paper": "#F7EEE8",
+   "trace": "#FCF8F6",
+   "grid": "#ABB3AE",
+   "type": "#183A2F",
+   "typeU": "#FFFFFF",
+   "text": "#183A2F",
+   "box": "#E04A2F",
+   "boxText": "#F7EEE8",
+   "boxU": "#6E7F74",
+   "boxTextU": "#F7EEE8",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
+   "fy": 0.5,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "Frost at",
+    "midnight"
+   ],
+   "labels": [
+    [
+     "Tuesday 29",
+     "th"
+    ],
+    [
+     "Wednesday 30",
+     "th"
+    ],
+    [
+     "Thursday 31",
+     "st"
+    ]
+   ],
+   "furn3": [
+    "(Daily Poster)",
+    "(No. 089, Day 7 of 12, The Guardian)",
+    "(Wednesday 30 December)"
+   ],
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "rows": [
+    3.5,
+    16.5,
+    27
+   ],
+   "shift": [
+    3,
+    0,
+    4
+   ],
+   "maxW": 760,
+   "subCol": 11,
+   "gap": 6,
+   "lgap": 2,
+   "labS": 64,
+   "holes": [],
+   "wob": [
+    0.05,
+    0.03,
+    0.015
+   ],
+   "chip": 0,
+   "burn": [
+    "#FFFFFF",
+    "#FCF8F6",
+    "#F9F3EF"
+   ],
+   "burnOp": "source-over",
+   "burnA": [
+    0.85,
+    0.55,
+    0.3
+   ],
+   "burnR": [
+    3,
+    12,
+    30
+   ],
+   "focus": [
+    0.5,
+    0.39
+   ],
+   "frost": 0.62,
+   "focusR0": 0.06,
+   "focusR1": 0.62,
+   "softIn": 0.8,
+   "softOut": 4.2,
+   "finish": "riso",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "paper": "#F7EEE8",
+   "trace": "#FCF8F6",
+   "grid": "#ABB3AE",
+   "type": "#E04A2F",
+   "typeU": "#FFFFFF",
+   "text": "#183A2F",
+   "box": "#183A2F",
+   "boxText": "#F7EEE8",
+   "boxU": "#6E7F74",
+   "boxTextU": "#F7EEE8",
+   "remap": {
+    "#183A2F": "#E04A2F",
+    "#E04A2F": "#183A2F",
+    "#0E2820": "#A43420",
+    "#A43420": "#0E2820",
+    "#143228": "#C54028",
+    "#C54028": "#143228",
+    "#969B99": "#EA9F99",
+    "#EA9F99": "#969B99",
+    "#CCCECD": "#F3D0CD",
+    "#F3D0CD": "#CCCECD"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
+   "fy": 0.5,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "Frost at",
+    "midnight"
+   ],
+   "labels": [
+    [
+     "Tuesday 29",
+     "th"
+    ],
+    [
+     "Wednesday 30",
+     "th"
+    ],
+    [
+     "Thursday 31",
+     "st"
+    ]
+   ],
+   "furn3": [
+    "(Daily Poster)",
+    "(No. 089, Day 7 of 12, The Guardian)",
+    "(Wednesday 30 December)"
+   ],
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "rows": [
+    3.5,
+    16.5,
+    27
+   ],
+   "shift": [
+    3,
+    0,
+    4
+   ],
+   "maxW": 760,
+   "subCol": 11,
+   "gap": 6,
+   "lgap": 2,
+   "labS": 64,
+   "holes": [],
+   "wob": [
+    0.05,
+    0.03,
+    0.015
+   ],
+   "chip": 0,
+   "burn": [
+    "#FFFFFF",
+    "#FCF8F6",
+    "#F9F3EF"
+   ],
+   "burnOp": "source-over",
+   "burnA": [
+    0.85,
+    0.55,
+    0.3
+   ],
+   "burnR": [
+    3,
+    12,
+    30
+   ],
+   "focus": [
+    0.5,
+    0.39
+   ],
+   "frost": 0.62,
+   "focusR0": 0.06,
+   "focusR1": 0.62,
+   "softIn": 0.8,
+   "softOut": 4.2,
+   "finish": "riso",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "paper": "#F7EEE8",
+   "trace": "#FFFFFF",
+   "grid": "#ABB3AE",
+   "type": "#000000",
+   "typeU": "#FFFFFF",
+   "text": "#000000",
+   "box": "#5FD0FF",
+   "boxText": "#000000",
+   "boxU": "#ABB3AE",
+   "boxTextU": "#FFFFFF",
+   "remap": {}
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
+   "fy": 0.5,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#6B6B67",
+    "#DFDFDB",
+    "#7B7B77",
+    "#3D3D39",
+    "#52524E",
+    "#5F5F5B",
+    "#A7A7A3",
+    "#CACAC6",
+    "#A9A9A5",
+    "#C7C7C3",
+    "#E3E3DF",
+    "#E7E7E3",
+    "#5E5E5A",
+    "#6E6E6A",
+    "#A9A9A5",
+    "#CACAC6",
+    "#2F2F2B",
+    "#373733",
+    "#959591",
+    "#C2C2BE",
+    "#12120E",
+    "#ECECE8",
+    "#B2B2AE"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "Frost at",
+    "midnight"
+   ],
+   "labels": [
+    [
+     "Tuesday 29",
+     "th"
+    ],
+    [
+     "Wednesday 30",
+     "th"
+    ],
+    [
+     "Thursday 31",
+     "st"
+    ]
+   ],
+   "furn3": [
+    "(Daily Poster)",
+    "(No. 089, Day 7 of 12, The Guardian)",
+    "(Wednesday 30 December)"
+   ],
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "rows": [
+    3.5,
+    16.5,
+    27
+   ],
+   "shift": [
+    3,
+    0,
+    4
+   ],
+   "maxW": 760,
+   "subCol": 11,
+   "gap": 6,
+   "lgap": 2,
+   "labS": 64,
+   "holes": [],
+   "wob": [
+    0.05,
+    0.03,
+    0.015
+   ],
+   "chip": 0,
+   "burn": [
+    "#ECECE8",
+    "#E7E7E3",
+    "#E3E3DF"
+   ],
+   "burnOp": "source-over",
+   "burnA": [
+    0.85,
+    0.55,
+    0.3
+   ],
+   "burnR": [
+    3,
+    12,
+    30
+   ],
+   "focus": [
+    0.5,
+    0.39
+   ],
+   "frost": 0.62,
+   "focusR0": 0.06,
+   "focusR1": 0.62,
+   "softIn": 0.8,
+   "softOut": 4.2,
+   "finish": "riso",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "paper": "#EEECE6",
+   "trace": "#E7E7E3",
+   "grid": "#A9A9A5",
+   "type": "#3D3D39",
+   "typeU": "#ECECE8",
+   "text": "#3D3D39",
+   "box": "#6B6B67",
+   "boxText": "#DFDFDB",
+   "boxU": "#7B7B77",
+   "boxTextU": "#DFDFDB",
+   "remap": {},
+   "mono": true
+  }
+ },
+ "c5": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "THE POLAR",
+    "EXPRESS",
+    "ARRIVES"
+   ],
+   "rows": [
+    1,
+    16,
+    31
+   ],
+   "align": [
+    "L",
+    "R",
+    "R"
+   ],
+   "vy": 2,
+   "dotR": 0.42,
+   "boardRows": 64,
+   "pillSize": 24,
+   "pillRows": 2,
+   "pills": [
+    [
+     "Polar air from Canada and Greenland",
+     54,
+     0
+    ],
+    [
+     "moves south as the last",
+     56,
+     22
+    ],
+    [
+     "days of 2026 begin.",
+     58,
+     6
+    ],
+    [
+     "(Daily Poster)",
+     60,
+     0
+    ],
+    [
+     "(No. 089)",
+     60,
+     17
+    ],
+    [
+     "(Day 7 of 12)",
+     60,
+     "R"
+    ],
+    [
+     "(Wednesday 30 December)",
+     62,
+     9
+    ],
+    [
+     "(The Guardian)",
+     62,
+     "R"
+    ]
+   ],
+   "smearN": 12,
+   "reach": 34,
+   "trailA": 0.5,
+   "halo": 7,
+   "glowA": 0.6,
+   "finish": "screen",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "ground": "#183A2F",
+   "sky": [
+    "#183A2F",
+    "#0E2820",
+    "#143228"
+   ],
+   "socket": "#4F5C53",
+   "lamp": "#F7EEE8",
+   "core": "#FFFFFF",
+   "flip": "#183A2F",
+   "pill": "#183A2F",
+   "pillText": "#F7EEE8",
+   "remap": {}
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "THE POLAR",
+    "EXPRESS",
+    "ARRIVES"
+   ],
+   "rows": [
+    1,
+    16,
+    31
+   ],
+   "align": [
+    "L",
+    "R",
+    "R"
+   ],
+   "vy": 2,
+   "dotR": 0.42,
+   "boardRows": 64,
+   "pillSize": 24,
+   "pillRows": 2,
+   "pills": [
+    [
+     "Polar air from Canada and Greenland",
+     54,
+     0
+    ],
+    [
+     "moves south as the last",
+     56,
+     22
+    ],
+    [
+     "days of 2026 begin.",
+     58,
+     6
+    ],
+    [
+     "(Daily Poster)",
+     60,
+     0
+    ],
+    [
+     "(No. 089)",
+     60,
+     17
+    ],
+    [
+     "(Day 7 of 12)",
+     60,
+     "R"
+    ],
+    [
+     "(Wednesday 30 December)",
+     62,
+     9
+    ],
+    [
+     "(The Guardian)",
+     62,
+     "R"
+    ]
+   ],
+   "smearN": 12,
+   "reach": 34,
+   "trailA": 0.5,
+   "halo": 7,
+   "glowA": 0.6,
+   "finish": "screen",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "ground": "#E04A2F",
+   "sky": [
+    "#E04A2F",
+    "#A43420",
+    "#C54028"
+   ],
+   "socket": "#A43420",
+   "lamp": "#F7EEE8",
+   "core": "#FFFFFF",
+   "flip": "#E04A2F",
+   "pill": "#E04A2F",
+   "pillText": "#F7EEE8",
+   "remap": {
+    "#183A2F": "#E04A2F",
+    "#E04A2F": "#183A2F",
+    "#0E2820": "#A43420",
+    "#A43420": "#0E2820",
+    "#143228": "#C54028",
+    "#C54028": "#143228",
+    "#969B99": "#EA9F99",
+    "#EA9F99": "#969B99",
+    "#CCCECD": "#F3D0CD",
+    "#F3D0CD": "#CCCECD"
+   }
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "THE POLAR",
+    "EXPRESS",
+    "ARRIVES"
+   ],
+   "rows": [
+    1,
+    16,
+    31
+   ],
+   "align": [
+    "L",
+    "R",
+    "R"
+   ],
+   "vy": 2,
+   "dotR": 0.42,
+   "boardRows": 64,
+   "pillSize": 24,
+   "pillRows": 2,
+   "pills": [
+    [
+     "Polar air from Canada and Greenland",
+     54,
+     0
+    ],
+    [
+     "moves south as the last",
+     56,
+     22
+    ],
+    [
+     "days of 2026 begin.",
+     58,
+     6
+    ],
+    [
+     "(Daily Poster)",
+     60,
+     0
+    ],
+    [
+     "(No. 089)",
+     60,
+     17
+    ],
+    [
+     "(Day 7 of 12)",
+     60,
+     "R"
+    ],
+    [
+     "(Wednesday 30 December)",
+     62,
+     9
+    ],
+    [
+     "(The Guardian)",
+     62,
+     "R"
+    ]
+   ],
+   "smearN": 12,
+   "reach": 34,
+   "trailA": 0.5,
+   "halo": 7,
+   "glowA": 0.6,
+   "finish": "screen",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "ground": "#183A2F",
+   "sky": [
+    "#183A2F",
+    "#0E2820",
+    "#143228"
+   ],
+   "socket": "#4F5C53",
+   "lamp": "#E04A2F",
+   "core": "#F3D0CD",
+   "flip": "#E04A2F",
+   "pill": "#E04A2F",
+   "pillText": "#F7EEE8",
+   "remap": {}
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "soft": 1.2,
+   "lineLum": 40,
+   "cols": [
+    "#93938F",
+    "#1F1F1B",
+    "#83837F",
+    "#C1C1BD",
+    "#ACACA8",
+    "#9F9F9B",
+    "#575753",
+    "#343430",
+    "#555551",
+    "#373733",
+    "#1B1B17",
+    "#171713",
+    "#A0A09C",
+    "#90908C",
+    "#555551",
+    "#343430",
+    "#CFCFCB",
+    "#C7C7C3",
+    "#696965",
+    "#3C3C38",
+    "#ECECE8",
+    "#12120E",
+    "#4C4C48"
+   ],
+   "hl": "#5FD0FF",
+   "lines": [
+    "THE POLAR",
+    "EXPRESS",
+    "ARRIVES"
+   ],
+   "rows": [
+    1,
+    16,
+    31
+   ],
+   "align": [
+    "L",
+    "R",
+    "R"
+   ],
+   "vy": 2,
+   "dotR": 0.42,
+   "boardRows": 64,
+   "pillSize": 24,
+   "pillRows": 2,
+   "pills": [
+    [
+     "Polar air from Canada and Greenland",
+     54,
+     0
+    ],
+    [
+     "moves south as the last",
+     56,
+     22
+    ],
+    [
+     "days of 2026 begin.",
+     58,
+     6
+    ],
+    [
+     "(Daily Poster)",
+     60,
+     0
+    ],
+    [
+     "(No. 089)",
+     60,
+     17
+    ],
+    [
+     "(Day 7 of 12)",
+     60,
+     "R"
+    ],
+    [
+     "(Wednesday 30 December)",
+     62,
+     9
+    ],
+    [
+     "(The Guardian)",
+     62,
+     "R"
+    ]
+   ],
+   "smearN": 12,
+   "reach": 34,
+   "trailA": 0.5,
+   "halo": 7,
+   "glowA": 0.6,
+   "finish": "screen",
+   "stock": "uncoated",
+   "calm": 0.6,
+   "ground": "#EEECE6",
+   "sky": [
+    "#C1C1BD",
+    "#CFCFCB",
+    "#C7C7C3"
+   ],
+   "socket": "#A0A09C",
+   "lamp": "#1F1F1B",
+   "core": "#12120E",
+   "flip": "#C1C1BD",
+   "pill": "#C1C1BD",
+   "pillText": "#1F1F1B",
+   "remap": {},
+   "mono": true
+  }
+ },
+ "c6": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "The year",
+    "ends in white"
+   ],
+   "headPad": 40,
+   "rows": [
+    [
+     "Wed.",
+     "30",
+     "12"
+    ],
+    [
+     "No. 089"
+    ],
+    [
+     "Day 7 of 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "paper": "#FCF8F6",
+   "ink": "#183A2F",
+   "ring": "#E04A2F",
+   "type": "#E04A2F",
+   "shape": "oval"
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "The year",
+    "ends in white"
+   ],
+   "headPad": 40,
+   "rows": [
+    [
+     "Wed.",
+     "30",
+     "12"
+    ],
+    [
+     "No. 089"
+    ],
+    [
+     "Day 7 of 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "paper": "#F9F3EF",
+   "ink": "#E04A2F",
+   "ring": "#183A2F",
+   "type": "#183A2F",
+   "shape": "oval"
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "The year",
+    "ends in white"
+   ],
+   "headPad": 40,
+   "rows": [
+    [
+     "Wed.",
+     "30",
+     "12"
+    ],
+    [
+     "No. 089"
+    ],
+    [
+     "Day 7 of 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "paper": "#FCF8F6",
+   "ink": "#000000",
+   "ring": "#E04A2F",
+   "type": "#E04A2F",
+   "shape": "pill"
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-03.png",
+   "hl": "#5FD0FF",
+   "sublines": [
+    "Polar air from Canada and Greenland moves south as the last days of 2026 begin."
+   ],
+   "hlines": [
+    "The year",
+    "ends in white"
+   ],
+   "headPad": 40,
+   "rows": [
+    [
+     "Wed.",
+     "30",
+     "12"
+    ],
+    [
+     "No. 089"
+    ],
+    [
+     "Day 7 of 12"
+    ]
+   ],
+   "crop": [
+    0.03,
+    0.52,
+    0.94,
+    0.47
+   ],
+   "beacon": [
+    0.703,
+    0.786
+   ],
+   "crop2": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "crop3": [
+    0.42,
+    0.22,
+    0.3
+   ],
+   "thr": 0.3,
+   "thr2": 0.32,
+   "thr3": 0.42,
+   "fadeA": 940,
+   "fadeB": 1300,
+   "blot": 0.55,
+   "finish": "riso",
+   "stock": "newsprint",
+   "lead": 1.04,
+   "paper": "#EEECE6",
+   "ink": "#3D3D39",
+   "ring": "#6B6B67",
+   "type": "#1C1C18",
+   "shape": "oval",
+   "mono": true
+  }
+ },
+ "c7": {
+  "a": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "zoom": 1,
+   "soft": 5.0,
+   "hl": "#5FD0FF",
+   "phrase": "The Polar Express arrives",
+   "size": 64,
+   "lead": 0.9,
+   "track": -25,
+   "step": 0.37,
+   "sharp": 4,
+   "stoneThr": 0.3,
+   "maskBlur": 5,
+   "redBlur": 14,
+   "redThr": 0.06,
+   "smallGap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 089)",
+    "(Wednesday 30 December)",
+    "(The Guardian)",
+    "(Day 7 of 12)"
+   ],
+   "subline": "Polar air from Canada and Greenland moves south as the last days of 2026 begin.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "paper": "#FCF8F6",
+   "ghost": "#D5D8D6",
+   "stoneInk": "#183A2F",
+   "redInk": "#E04A2F",
+   "type": "#183A2F",
+   "fill": "#5FD0FF",
+   "text": "#183A2F"
+  },
+  "b": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "zoom": 1,
+   "soft": 5.0,
+   "hl": "#5FD0FF",
+   "phrase": "The Polar Express arrives",
+   "size": 64,
+   "lead": 0.9,
+   "track": -25,
+   "step": 0.37,
+   "sharp": 4,
+   "stoneThr": 0.3,
+   "maskBlur": 5,
+   "redBlur": 14,
+   "redThr": 0.06,
+   "smallGap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 089)",
+    "(Wednesday 30 December)",
+    "(The Guardian)",
+    "(Day 7 of 12)"
+   ],
+   "subline": "Polar air from Canada and Greenland moves south as the last days of 2026 begin.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "paper": "#FCF8F6",
+   "ghost": "#F3D0CD",
+   "stoneInk": "#E04A2F",
+   "redInk": "#183A2F",
+   "type": "#E04A2F",
+   "fill": "#5FD0FF",
+   "text": "#E04A2F"
+  },
+  "c": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "zoom": 1,
+   "soft": 5.0,
+   "hl": "#5FD0FF",
+   "phrase": "The Polar Express arrives",
+   "size": 64,
+   "lead": 0.9,
+   "track": -25,
+   "step": 0.37,
+   "sharp": 4,
+   "stoneThr": 0.3,
+   "maskBlur": 5,
+   "redBlur": 14,
+   "redThr": 0.06,
+   "smallGap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 089)",
+    "(Wednesday 30 December)",
+    "(The Guardian)",
+    "(Day 7 of 12)"
+   ],
+   "subline": "Polar air from Canada and Greenland moves south as the last days of 2026 begin.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "paper": "#D5D8D6",
+   "ghost": "#F9F3EF",
+   "stoneInk": "#000000",
+   "redInk": "#E04A2F",
+   "type": "#000000",
+   "fill": "#5FD0FF",
+   "text": "#000000"
+  },
+  "d": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
+   "fy": 0,
+   "zoom": 1,
+   "soft": 5.0,
+   "hl": "#5FD0FF",
+   "phrase": "The Polar Express arrives",
+   "size": 64,
+   "lead": 0.9,
+   "track": -25,
+   "step": 0.37,
+   "sharp": 4,
+   "stoneThr": 0.3,
+   "maskBlur": 5,
+   "redBlur": 14,
+   "redThr": 0.06,
+   "smallGap": 16,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 089)",
+    "(Wednesday 30 December)",
+    "(The Guardian)",
+    "(Day 7 of 12)"
+   ],
+   "subline": "Polar air from Canada and Greenland moves south as the last days of 2026 begin.",
+   "finish": "letterpress",
+   "stock": "smooth",
+   "paper": "#EEECE6",
+   "ghost": "#CACAC6",
+   "stoneInk": "#3D3D39",
+   "redInk": "#6B6B67",
+   "type": "#3D3D39",
+   "fill": "#5FD0FF",
+   "text": "#3D3D39",
+   "mono": true
+  }
  }
 }

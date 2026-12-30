@@ -29,6 +29,37 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 113 (30 Dec 2026): combined days are the most experimental days; everything so far informs them
+- **A combined day combines everything we have done, in new ways** (Ben, 30 Dec, on 089's first three: "on a combined day, I want
+  you to combine everything that we've done so far in new and interesting ways ... everything up to this point is informing the
+  combined ones. So it's one of the most experimental days at the moment. It doesn't really feel like it is"). The first three
+  089 concepts each changed one thing from the last combined picks (Round 31's "one thing at a time") and came out close to
+  illustrated posters. That slow steering is retired: Round 31's ingredients (spot illustration, paste-up, treated boxes) are now
+  just some of the ingredients.
+- **How to build a combined concept:** take the day's scamp (as drawn, Round 107) and cross it with two or three systems from
+  different style days and rounds, chosen for the story: the moodboard days' systems (088: line-up entries under tracing paper
+  with holes, pills and overlapping particles with trails, the editorial page with an overprinted layer of outlined buttons; 080:
+  pixels on the 64 grid, nested masks, type flipping over shapes), the grid 32 moves (sliding tiles, contact sheets, stepped
+  mosaics), moving-day devices made still (lamps lit dot by dot, 087), the type days' paper (scans, folds, tape, handwriting),
+  classic treatments (thresholds, XOR, ASCII, data type), print finishes. Re-cast each system for the story so it does work
+  (088 4's tracing paper became frost on a window, its burn holes patches wiped clear; 087's lamp letters an arrivals board
+  over the night sky; 088 6's newspaper a page whose toner runs out into white). Every concept a different crossing; none
+  repeating a crossing from an earlier combined day (log the crossings in log.md, like mix-day pairings).
+- **How it differs from mix:** a mix day borrows from two or three styles at a time with no illustration required; a combined
+  day always builds on the scamp and is allowed to stack more, as long as the poster still reads as one idea and the type reads.
+- **Every device has to come from today's story, never carried over because it worked before** (Ben, 30 Dec, on 089 c4's first
+  try, where 088's burn holes came back as patches wiped in the frost: "don't reuse the burn holes, those only worked because of the
+  subject matter ... make choices that help elevate the story or headlines, not just at random"). Burn holes belonged to fireballs.
+  Before using any borrowed system, say in the concept note what in today's story it stands for; if the answer is a stretch, drop it
+  (089 c4 lost its holes: the frost is simply thinnest where the woman is looking). Systems, not signature effects, are what carry
+  over: the line-up of entries, the layered sheet, the board of lamps, the editorial page.
+- **The register to aim for** (Ben sent two of our posts that sofarsogood.studio liked and reshared, 30 Dec): 069 2A A Room With a
+  Past (one heavy sans in caps filling the sheet edge to edge, cut by the grid's tiles with a few turned or swapped, grid dots at the
+  crossings, an engraving faint underneath, one lime tile) and 080 10C Once Upon a Townscape (the headline turned sideways and
+  stepped into pixels, a checker of grid blocks in two colours and black with the lamp posts in them, three slashes running across):
+  type as the picture, the grid visible and doing work, bold flat colour, one sharp idea.
+- First run: 089 c4 to c6 (Frost at midnight three nights; The Polar Express arrivals board; The year ends in white evening paper).
+
 ### Round 112 (29 Dec 2026): universal rules from the first moodboard day (088, four rounds of notes)
 Ben reworked all three 088 concepts over the day (picked: 4F, 5E, 6B). What his notes add up to, for every style day:
 

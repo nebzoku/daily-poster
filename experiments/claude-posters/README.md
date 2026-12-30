@@ -56,7 +56,8 @@ Picks go out on Instagram as one grid post a day (favourite as cover, other pick
    Keep 30 to 40% of every sheet clean (flat colour, low-contrast texture or one huge piece of type; big clean field =
    bigger headline over three lines), and on classic and moving days make one concept the editorial small-type layout:
    all three headlines (one size, hierarchy by colour) OR all three sublines, never both (STYLE.md Round 41).
-3c. **The fourth, combined concept** (Ben, 26 Nov 2026): every morning, as well as the three, a fourth concept
+3c. **Combined days (STYLE.md Round 113, 30 Dec 2026, overrides the rest of this step):** the most experimental day: each concept crosses the day's scamp with two or three systems from different style days and rounds (moodboard systems, grid 32 moves, lamp letters, paper, treatments), re-cast for the story; log the crossings. The older note follows.
+   **The fourth, combined concept** (Ben, 26 Nov 2026): every morning, as well as the three, a fourth concept
    (`concepts/<issue>-c4.tpl.js`, three colourways like the others) that combines the styles: a spot illustration
    cropped from the day's scamp (`spotIn`) in a frame on a taped card, among thresholded / pixelated / masked image
    boxes, on the scanned paste-up sheet, with our type. Start from the last combined concept Ben liked (log.md) and

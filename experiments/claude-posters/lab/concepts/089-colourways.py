@@ -56,7 +56,56 @@ C3 = {
           "tapeCol": "#F7EEE8"},
 }
 
-ways = {"c1": C1, "c2": C2, "c3": C3}
+FURN3 = ["(Daily Poster)", "(No. 089, Day 7 of 12, The Guardian)", "(Wednesday 30 December)"]
+c4 = dict(scamp=SC.format(2), fy=0.5, soft=1.2, lineLum=40, cols=COLS, hl=HL, lines=["Frost at", "midnight"],
+          labels=[["Tuesday 29", "th"], ["Wednesday 30", "th"], ["Thursday 31", "st"]], furn3=FURN3, sublines=[S1],
+          rows=[3.5, 16.5, 27], shift=[3, 0, 4], maxW=760, subCol=11, gap=6, lgap=2, labS=64,
+          holes=[], wob=[0.05, 0.03, 0.015], chip=0,
+          burn=["#FFFFFF", "#FCF8F6", "#F9F3EF"], burnOp="source-over", burnA=[0.85, 0.55, 0.3], burnR=[3, 12, 30],
+          focus=[0.5, 0.39], frost=0.62, focusR0=0.06, focusR1=0.62, softIn=0.8, softOut=4.2, finish="riso", stock="uncoated", calm=0.6)
+C4 = {
+    "a": {**c4, "paper": PALE, "trace": "#FCF8F6", "grid": "#ABB3AE", "type": DARK, "typeU": "#FFFFFF", "text": DARK, "box": RED, "boxText": PALE,
+          "boxU": SAGE, "boxTextU": PALE, "remap": {}},
+    "b": {**c4, "paper": PALE, "trace": "#FCF8F6", "grid": "#ABB3AE", "type": RED, "typeU": "#FFFFFF", "text": DARK, "box": DARK, "boxText": PALE,
+          "boxU": SAGE, "boxTextU": PALE, "remap": swap(DARK, RED)},
+    "c": {**c4, "paper": PALE, "trace": "#FFFFFF", "grid": "#ABB3AE", "type": "#000000", "typeU": "#FFFFFF", "text": "#000000", "box": HL, "boxText": "#000000",
+          "boxU": "#ABB3AE", "boxTextU": "#FFFFFF", "remap": {}},
+}
+
+c6 = dict(scamp=SC.format(3), hl=HL, sublines=[S1], hlines=["The year", "ends in white"], headPad=40,
+          rows=[["Wed.", "30", "12"], ["No. 089"], ["Day 7 of 12"]], crop=[0.03, 0.52, 0.94, 0.47], beacon=[0.703, 0.786],
+          crop2=[0.3, 0.0, 0.3], crop3=[0.42, 0.22, 0.3], thr=0.3, thr2=0.32, thr3=0.42, fadeA=940, fadeB=1300, blot=0.55,
+          finish="riso", stock="newsprint", lead=1.04)
+C6 = {
+    "a": {**c6, "paper": "#FCF8F6", "ink": DARK, "ring": RED, "type": RED, "shape": "oval"},
+    "b": {**c6, "paper": "#F9F3EF", "ink": RED, "ring": DARK, "type": DARK, "shape": "oval"},
+    "c": {**c6, "paper": "#FCF8F6", "ink": "#000000", "ring": RED, "type": RED, "shape": "pill"},
+}
+
+c5 = dict(scamp=SC.format(1), fy=0, soft=1.2, lineLum=40, cols=COLS, hl=HL, lines=["THE POLAR", "EXPRESS", "ARRIVES"],
+          rows=[1, 16, 31], align=["L", "R", "R"], vy=2, dotR=0.42, boardRows=64,
+          pillSize=24, pillRows=2, pills=[["Polar air from Canada and Greenland", 54, 0], ["moves south as the last", 56, 22],
+          ["days of 2026 begin.", 58, 6], ["(Daily Poster)", 60, 0], ["(No. 089)", 60, 17], ["(Day 7 of 12)", 60, "R"],
+          ["(Wednesday 30 December)", 62, 9], ["(The Guardian)", 62, "R"]],
+          smearN=12, reach=34, trailA=0.5, halo=7, glowA=0.6, finish="screen", stock="uncoated", calm=0.6)
+C5 = {
+    "a": {**c5, "ground": DARK, "sky": [DARK] + SH[DARK][:2], "socket": "#4F5C53", "lamp": PALE, "core": "#FFFFFF", "flip": DARK,
+          "pill": DARK, "pillText": PALE, "remap": {}},
+    "b": {**c5, "ground": RED, "sky": [RED] + SH[RED][:2], "socket": "#A43420", "lamp": PALE, "core": "#FFFFFF", "flip": RED,
+          "pill": RED, "pillText": PALE, "remap": swap(DARK, RED)},
+    "c": {**c5, "ground": DARK, "sky": [DARK] + SH[DARK][:2], "socket": "#4F5C53", "lamp": RED, "core": "#F3D0CD", "flip": RED,
+          "pill": RED, "pillText": PALE, "remap": {}},
+}
+
+c7 = dict(scamp=SC.format(1), fy=0, zoom=1, soft=5.0, hl=HL, phrase="The Polar Express arrives", size=64, lead=0.9, track=-25,
+          step=0.37, sharp=4, stoneThr=0.3, maskBlur=5, redBlur=14, redThr=0.06, smallGap=16, furniture=FURN, subline=S1, finish="letterpress", stock="smooth")
+C7 = {
+    "a": {**c7, "paper": "#FCF8F6", "ghost": "#D5D8D6", "stoneInk": DARK, "redInk": RED, "type": DARK, "fill": HL, "text": DARK},
+    "b": {**c7, "paper": "#FCF8F6", "ghost": "#F3D0CD", "stoneInk": RED, "redInk": DARK, "type": RED, "fill": HL, "text": RED},
+    "c": {**c7, "paper": "#D5D8D6", "ghost": "#F9F3EF", "stoneInk": "#000000", "redInk": RED, "type": "#000000", "fill": HL, "text": "#000000"},
+}
+
+ways = {"c1": C1, "c2": C2, "c3": C3, "c4": C4, "c5": C5, "c6": C6, "c7": C7}
 # D by hand for c2 (mono.py turned the dark-ground drawing over onto paper with dark type on it): the drawing in greys on
 # its own near-black wall, pale type and frost, the paper snowflake the hint
 C2["d"] = {**c2, "ground": "#2B2B28", "type": "#F4F1EC", "text": "#F4F1EC", "line": "#000000", "ice": ["#F4F1EC"], "remap": {}, "mono": True}

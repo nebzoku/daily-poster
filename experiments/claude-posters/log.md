@@ -214,3 +214,4 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 089 7G (Ben, 30 Dec): 7F with the background rows as one running paragraph of the day's words (the three headlines, the three sublines, the summary, the furniture) flowing row into row instead of the headline repeated (C.para).
 089 7G in the archive in place of 7F (Ben, 30 Dec: 'much better'); close-ups remade.
 087 3A making-of reel remade (Ben, 30 Dec: the 29 Dec reel predated the valve/letter sync and the lighter headline noise): motion frames re-rendered at K=2 from the current templates, 28.6 s at REEL_SPEED 0.69.
+Round-up reel, first draft (Ben, 30 Dec, from a reference reel: raw image then finished design, cut on the beat): lab/roundup.py, Picture to poster, 10.0 s at 120 bpm, silent; 064, 087, 070, 067, 068, 062, 069, 083, each raw picture laid where its template put it so the subject doesn't move on the cut. Waiting for his notes; not scheduled.

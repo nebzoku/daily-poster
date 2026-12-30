@@ -49,7 +49,12 @@ window.POSTER = async () => {
   for (let k = 0; k < n; k++) {
     const base = clearY + capH + k * pitch, off = -((k * C.step * pw) % pw) - pw * 0.15, dst = k === C.sharp ? sharpRow : ghost;
     dst.g.font = mq.font; dst.g.letterSpacing = mq.letterSpacing; dst.g.fillStyle = '#fff';
-    for (let x = off; x < W + pw; x += pw) dst.g.fillText(phrase, x, base);
+    if (C.para) {   // Ben, 30 Dec: the day's words as one running paragraph, row on into row, cropped by both edges
+      if (k === 0) { window.__pi = 0; }
+      const para = C.para + ' ', lead = S * 0.4; let t = '', i = window.__pi;
+      while (mq.measureText(t).width < W + lead * 2) { t += para[i % para.length]; i++; }
+      window.__pi = i; dst.g.fillText(t, -lead, base);
+    } else for (let x = off; x < W + pw; x += pw) dst.g.fillText(phrase, x, base);
     rows.push(base);
     if (CAPTURE && k < 3) { const p = canvas(); draw(p.g, out); draw(p.g, tint(ghost, C.ghost)); snap(k ? `dup-row-${String(k).padStart(2, '0')}` : 'text-row', p); }
   }

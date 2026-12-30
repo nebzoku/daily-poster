@@ -218,3 +218,4 @@ Round-up reel, first draft (Ben, 30 Dec, from a reference reel: raw image then f
 Round-up reel, second draft (Ben, 30 Dec): restyled to match the site and the reels (STYLE Round 114). Same eight pairs, 10.0 s, silent.
 Round-up reel, third version (Ben, 30 Dec: 'love it', but he doesn't like the coin image): 067 Twelve Months of Luck swapped for 089 7G The Polar Express Arrives; the trumpet takes the coin's place on the title.
 Round-up reel: title leading tightened (Ben, 30 Dec), 171 to 146 px at 168 px type.
+Round-up reel: 051 The Long Road's Quiet Pause added before 083 (Ben, 30 Dec: 1,661 views); its Hiroshige recovered from git history. The last poster holds a second longer: 12.0 s, six bars. Raw pictures kept in lab/roundup-src/.

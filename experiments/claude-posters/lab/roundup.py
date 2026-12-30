@@ -14,18 +14,19 @@ PW, PH = 952, 1347            # the poster at the size of the other reels (motio
 X0, Y0 = (1080 - PW) // 2, (1920 - PH) // 2
 PASTE, BLUE, GUIDE = (52, 52, 52), (13, 153, 255), (60, 175, 225)   # as reel.py
 INK, MUTED, FAINT = (17, 17, 17), (138, 138, 134), (196, 196, 192)      # as site/style.css
-DATES = {'064': '2026-12-05', '087': '2026-12-28', '070': '2026-12-11', '089': '2026-12-30', '068': '2026-12-09', '062': '2026-12-03', '069': '2026-12-10', '083': '2026-12-24'}
+DATES = {'051': '2026-11-22', '064': '2026-12-05', '087': '2026-12-28', '070': '2026-12-11', '089': '2026-12-30', '068': '2026-12-09', '062': '2026-12-03', '069': '2026-12-10', '083': '2026-12-24'}
 # issue, raw picture, poster, (x, y, width) of the whole picture in poster px; None = found by fit()
 h69 = 1528 / 1404 * 2160; w70 = 1080 / 0.31; w68 = 1080 / 0.94; w83 = 1048 / 0.6
 P = [
-  ('064', 'media/2026-12-05/design-05-2160.jpg', '064-pressure-made-this-star', (540 - 945 - 21.6, 286.7, 1890)),
-  ('087', 'media/2026-12-28/object-3.png', '087-thirty-one-nights-of-music', None),
-  ('070', 'media/2026-12-11/image-02-2160.jpg', '070-the-road-well-taken', (-0.28 * w70, -0.18 * w70 * 1561 / 2160, w70)),
-  ('089', '../experiments/claude-posters/scamps/2026-12-30/scamp-01.png', '089-the-polar-express-running-pattern', (0, 0, 1080)),
-  ('068', 'media/2026-12-09/image-01-2160.jpg', '068-the-chemistry-of-stamina', (-0.03 * w68, 230 - 0.02 * w68 * 3074 / 2160, w68)),
-  ('062', 'media/2026-12-03/image-01-2160.jpg', '062-a-trillion-glimpses-of-home', None),
-  ('069', 'media/2026-12-10/image-01-2160.jpg', '069-a-room-with-a-past', (540 - 0.61 * h69, 0, h69)),
-  ('083', 'media/2026-12-24/design-01-2160.jpg', '083-ninety-four-billion-letters-of-mistletoe', (16 - w83 * 0.24, 1376 - w83 * 1440 / 2160, w83)),
+  ('064', 'roundup-src/064.jpg', '064-pressure-made-this-star', (540 - 945 - 21.6, 286.7, 1890)),
+  ('087', 'roundup-src/087.png', '087-thirty-one-nights-of-music', None),
+  ('070', 'roundup-src/070.jpg', '070-the-road-well-taken', (-0.28 * w70, -0.18 * w70 * 1561 / 2160, w70)),
+  ('089', 'roundup-src/089.png', '089-the-polar-express-running-pattern', (0, 0, 1080)),
+  ('068', 'roundup-src/068.jpg', '068-the-chemistry-of-stamina', (-0.03 * w68, 230 - 0.02 * w68 * 3074 / 2160, w68)),
+  ('062', 'roundup-src/062.jpg', '062-a-trillion-glimpses-of-home', None),
+  ('069', 'roundup-src/069.jpg', '069-a-room-with-a-past', (540 - 0.61 * h69, 0, h69)),
+  ('051', 'roundup-src/051-hiroshige.jpg', '051-the-long-roads-quiet-pause', (-673.0, -396.5, 2854.1), (204, 1305)),
+  ('083', 'roundup-src/083.jpg', '083-ninety-four-billion-letters-of-mistletoe', (16 - w83 * 0.24, 1376 - w83 * 1440 / 2160, w83)),
 ]
 
 def fit(iss, poster):
@@ -37,7 +38,7 @@ def fit(iss, poster):
         s = r / 690; print('062 disc', cx, cy, r); return (cx - 815 * s, cy - 965 * s, 1631 * s)
     red = ((a[..., 0] > 190) & (a[..., 1] < 110)).astype(float)      # 087: slide the trumpet's silhouette over the red ink
     # the template trims the render to its ink, then sets that 1.32 sheets wide from x = -0.03 W; only its height is searched for
-    al = Image.open(S + P[1][1]).split()[3]; bx = al.point(lambda v: 255 if v > 20 else 0).getbbox(); k = 1080 * 1.32 / (bx[2] - bx[0]); x = -0.03 * W
+    al = Image.open(P[1][1]).split()[3]; bx = al.point(lambda v: 255 if v > 20 else 0).getbbox(); k = 1080 * 1.32 / (bx[2] - bx[0]); x = -0.03 * W
     A = np.asarray(al.crop(bx).resize((round((bx[2] - bx[0]) * k), round((bx[3] - bx[1]) * k)))) > 128; best = (-1, 0)
     for y in range(300, 1100, 2):
         c = np.zeros((H, W)); t = A[:H - y, 32:32 + W]; c[y:y + t.shape[0], :t.shape[1]] = t
@@ -45,13 +46,13 @@ def fit(iss, poster):
         if v > best[0]: best = (v, y)
     print('087 fit', best); return (x - bx[0] * k, best[1] - bx[1] * k, al.width * k)
 
-def shot(raw, at):
+def shot(raw, at, band=(0, H)):
     """The raw picture in place on the white artboard; returns it with its visible rect in poster px."""
-    k = 2; im = Image.open(S + raw).convert('RGBA'); c = Image.new('RGB', (W * k, H * k), (255, 255, 255)); x, y, w = at; h = w * im.height / im.width
-    box = (max(0, -x) / w * im.width, max(0, -y) / h * im.height, min(w, W - x) / w * im.width, min(h, H - y) / h * im.height)
-    r = [max(0, x), max(0, y), min(W, x + w), min(H, y + h)]
+    k = 2; im = Image.open(raw).convert('RGBA'); c = Image.new('RGB', (W * k, H * k), (255, 255, 255)); x, y, w = at; h = w * im.height / im.width
+    box = (max(0, -x) / w * im.width, max(0, band[0] - y) / h * im.height, min(w, W - x) / w * im.width, min(h, band[1] - y) / h * im.height)
+    r = [max(0, x), max(band[0], y), min(W, x + w), min(band[1], y + h)]
     im = im.resize((round((r[2] - r[0]) * k), round((r[3] - r[1]) * k)), Image.LANCZOS, box=box)
-    if im.getchannel('A').getextrema()[0] == 0 and 'object' in raw:                       # an object render: the selection hugs its ink
+    if im.getchannel('A').getextrema()[0] == 0 and raw.startswith('roundup-src/087'):                       # an object render: the selection hugs its ink
         q = im.getchannel('A').point(lambda v: 255 if v > 20 else 0).getbbox(); ox, oy = r[0], r[1]
         c.paste(im, (round(ox * k), round(oy * k)), im); return c, [ox + q[0] / k, oy + q[1] / k, ox + q[2] / k, oy + q[3] / k]
     c.paste(im, (round(r[0] * k), round(r[1] * k))); return c, r
@@ -79,8 +80,8 @@ SCATTER = [('068', 70, 258, 300), ('062', 690, 258, 320), ('087', 150, 1370, 290
 def title(n):
     c = Image.new('RGB', (1080, 1920), (255, 255, 255)); d = ImageDraw.Draw(c)
     for iss, x, y, w in SCATTER[:n + 1]:
-        im = Image.open(S + next(p[1] for p in P if p[0] == iss)).convert('RGBA'); g = Image.new('RGBA', im.size, (242, 242, 240, 255)); g.alpha_composite(im); im = g.convert('RGB'); h = round(w * im.height / im.width); c.paste(im.resize((w, h), Image.LANCZOS), (x, y))
-    kicker(c, 754, 'FROM THE ARCHIVE', accent('083')); mid(d, 794, 'NO. 062 TO NO. 089', MONO, MUTED, 0.44)
+        im = Image.open(next(p[1] for p in P if p[0] == iss)).convert('RGBA'); g = Image.new('RGBA', im.size, (242, 242, 240, 255)); g.alpha_composite(im); im = g.convert('RGB'); h = round(w * im.height / im.width); c.paste(im.resize((w, h), Image.LANCZOS), (x, y))
+    kicker(c, 754, 'FROM THE ARCHIVE', accent('083')); mid(d, 794, 'NO. 051 TO NO. 089', MONO, MUTED, 0.44)
     tr = -2.5; l1, l2 = 'Picture', 'to poster'
     mid(d, 972, l1, HEAD, INK, tr)
     if n > 1: put(d, (1080 - width(d, l2, HEAD, tr)) / 2, 1118, l2 if n > 2 else 'to', HEAD, INK, tr)
@@ -103,8 +104,8 @@ def frame(art, z, iss, i, sel=None):
     label(c, iss, 'PICTURE' if sel else 'POSTER', i); return c
 
 pairs = []
-for iss, raw, slug, at in P:
-    po = Image.open(f'{S}showcase/{slug}.jpg').convert('RGB'); at = at or fit(iss, po); a, sel = shot(raw, at); pairs.append((iss, a, po.resize((W * 2, H * 2), Image.LANCZOS), sel))
+for iss, raw, slug, at, *band in P:
+    po = Image.open(f'{S}showcase/{slug}.jpg').convert('RGB'); at = at or fit(iss, po); a, sel = shot(raw, at, *band); pairs.append((iss, a, po.resize((W * 2, H * 2), Image.LANCZOS), sel))
 if '--sheet' in sys.argv:
     s = Image.new('RGB', (len(pairs) * 250, 1080), '#333')
     for i, (iss, a, b, _) in enumerate(pairs):
@@ -118,4 +119,5 @@ for w in (1, 2, 3, 3):
     for _ in range(BEAT): ff.stdin.write(b); n += 1
 for i, (iss, a, b, sel) in enumerate(pairs):
     for k in range(2 * BEAT): ff.stdin.write(frame(a if k < BEAT else b, 1 + 0.03 * k / (2 * BEAT - 1), iss, i, sel if k < BEAT else None).tobytes()); n += 1
+for _ in range(2 * BEAT): ff.stdin.write(frame(pairs[-1][2], 1.03, pairs[-1][0], 0).tobytes()); n += 1   # the last poster holds, so the loop is six whole bars
 ff.stdin.close(); ff.wait(); print(out, n / FPS, 's')

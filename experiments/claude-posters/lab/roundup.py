@@ -14,14 +14,14 @@ PW, PH = 952, 1347            # the poster at the size of the other reels (motio
 X0, Y0 = (1080 - PW) // 2, (1920 - PH) // 2
 PASTE, BLUE, GUIDE = (52, 52, 52), (13, 153, 255), (60, 175, 225)   # as reel.py
 INK, MUTED, FAINT = (17, 17, 17), (138, 138, 134), (196, 196, 192)      # as site/style.css
-DATES = {'064': '2026-12-05', '087': '2026-12-28', '070': '2026-12-11', '067': '2026-12-08', '068': '2026-12-09', '062': '2026-12-03', '069': '2026-12-10', '083': '2026-12-24'}
+DATES = {'064': '2026-12-05', '087': '2026-12-28', '070': '2026-12-11', '089': '2026-12-30', '068': '2026-12-09', '062': '2026-12-03', '069': '2026-12-10', '083': '2026-12-24'}
 # issue, raw picture, poster, (x, y, width) of the whole picture in poster px; None = found by fit()
-c67 = 912 / 0.472; h69 = 1528 / 1404 * 2160; w70 = 1080 / 0.31; w68 = 1080 / 0.94; w83 = 1048 / 0.6
+h69 = 1528 / 1404 * 2160; w70 = 1080 / 0.31; w68 = 1080 / 0.94; w83 = 1048 / 0.6
 P = [
   ('064', 'media/2026-12-05/design-05-2160.jpg', '064-pressure-made-this-star', (540 - 945 - 21.6, 286.7, 1890)),
   ('087', 'media/2026-12-28/object-3.png', '087-thirty-one-nights-of-music', None),
   ('070', 'media/2026-12-11/image-02-2160.jpg', '070-the-road-well-taken', (-0.28 * w70, -0.18 * w70 * 1561 / 2160, w70)),
-  ('067', 'media/2026-12-08/image-09-2160.jpg', '067-twelve-months-of-luck', (84 - 0.243 * c67, 327 - 0.257 * c67, c67)),
+  ('089', '../experiments/claude-posters/scamps/2026-12-30/scamp-01.png', '089-the-polar-express-running-pattern', (0, 0, 1080)),
   ('068', 'media/2026-12-09/image-01-2160.jpg', '068-the-chemistry-of-stamina', (-0.03 * w68, 230 - 0.02 * w68 * 3074 / 2160, w68)),
   ('062', 'media/2026-12-03/image-01-2160.jpg', '062-a-trillion-glimpses-of-home', None),
   ('069', 'media/2026-12-10/image-01-2160.jpg', '069-a-room-with-a-past', (540 - 0.61 * h69, 0, h69)),
@@ -51,7 +51,7 @@ def shot(raw, at):
     box = (max(0, -x) / w * im.width, max(0, -y) / h * im.height, min(w, W - x) / w * im.width, min(h, H - y) / h * im.height)
     r = [max(0, x), max(0, y), min(W, x + w), min(H, y + h)]
     im = im.resize((round((r[2] - r[0]) * k), round((r[3] - r[1]) * k)), Image.LANCZOS, box=box)
-    if im.getchannel('A').getextrema()[0] == 0:                       # an object render: the selection hugs its ink
+    if im.getchannel('A').getextrema()[0] == 0 and 'object' in raw:                       # an object render: the selection hugs its ink
         q = im.getchannel('A').point(lambda v: 255 if v > 20 else 0).getbbox(); ox, oy = r[0], r[1]
         c.paste(im, (round(ox * k), round(oy * k)), im); return c, [ox + q[0] / k, oy + q[1] / k, ox + q[2] / k, oy + q[3] / k]
     c.paste(im, (round(r[0] * k), round(r[1] * k))); return c, r
@@ -75,12 +75,12 @@ def kicker(c, y, t, col):
 accent = lambda iss: tuple(int(json.load(open(f'{S}data/{DATES[iss]}.json'))['palette']['colours'][0][i:i + 2], 16) for i in (1, 3, 5))
 
 # the title: a story card; a word and a picture arrive on each beat, everything already in its final place
-SCATTER = [('068', 70, 258, 300), ('062', 690, 258, 320), ('067', 150, 1370, 290), ('083', 640, 1340, 350)]
+SCATTER = [('068', 70, 258, 300), ('062', 690, 258, 320), ('087', 150, 1370, 290), ('083', 640, 1340, 350)]
 def title(n):
     c = Image.new('RGB', (1080, 1920), (255, 255, 255)); d = ImageDraw.Draw(c)
     for iss, x, y, w in SCATTER[:n + 1]:
-        im = Image.open(S + next(p[1] for p in P if p[0] == iss)).convert('RGB'); h = round(w * im.height / im.width); c.paste(im.resize((w, h), Image.LANCZOS), (x, y))
-    kicker(c, 742, 'FROM THE ARCHIVE', accent('083')); mid(d, 782, 'NO. 062 TO NO. 087', MONO, MUTED, 0.44)
+        im = Image.open(S + next(p[1] for p in P if p[0] == iss)).convert('RGBA'); g = Image.new('RGBA', im.size, (242, 242, 240, 255)); g.alpha_composite(im); im = g.convert('RGB'); h = round(w * im.height / im.width); c.paste(im.resize((w, h), Image.LANCZOS), (x, y))
+    kicker(c, 742, 'FROM THE ARCHIVE', accent('083')); mid(d, 782, 'NO. 062 TO NO. 089', MONO, MUTED, 0.44)
     tr = -2.5; l1, l2 = 'Picture', 'to poster'
     mid(d, 960, l1, HEAD, INK, tr)
     if n > 1: put(d, (1080 - width(d, l2, HEAD, tr)) / 2, 1131, l2 if n > 2 else 'to', HEAD, INK, tr)

@@ -76,6 +76,7 @@ on 14 Dec, `node scripts/instagram/insights.mjs --report` compares the two openi
 | 087 Thirty-One Nights of Music, making-of reel of 3A (Round 86: the reel goes to another pick than the moving poster; artboard-first, 28.7 s at REEL_SPEED 0.69, ending on its motion; site/media/ig/087-thirty-one-nights-of-music-making-of.mp4) | 28 Dec | 30 Dec | Wed 30 Dec, 17:00 | sent to Ben 28 Dec |
 | 088 Let It Glow, making-of reel of 5E (4A leads the carousel, Round 86; artboard-first, 28.5 s at REEL_SPEED 0.7, built element by element on the doubled grid; site/media/ig/088-let-it-glow-making-of.mp4) | 29 Dec | 31 Dec | Thu 31 Dec, 17:00 | sent to Ben 29 Dec |
 | 089 The Year Ends in White, making-of reel of 6H (7C leads the carousel, Round 86; artboard-first, 28.8 s at REEL_SPEED 0.6, remade 30 Dec without the node graph (Ben: the pictures are minor here; not in the trial) and with the pills drawn one at a time; site/media/ig/089-the-year-ends-in-white-evening-paper-making-of.mp4) | 30 Dec | 1 Jan | Fri 1 Jan, 17:00 | sent to Ben 30 Dec |
+| Picture to poster, round-up reel (064, 087, 070, 089, 068, 062, 069, 083; 10.0 s, silent, cuts at 120 bpm; lab/roundup.py; site/media/ig/roundup-picture-to-poster.mp4) | n/a | n/a | Sat 2 Jan, 11:00 (suggested; clear of the 13:00 carousel and the 17:00 reel) | sent to Ben 30 Dec |
 
 ## Automatic (auto-poster), as queued on 25 Nov
 

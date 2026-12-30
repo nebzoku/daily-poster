@@ -22,7 +22,7 @@
 // Mood check: rhythmic, relentless, a little dizzy, like a train passing at speed in the snow.
 window.POSTER = async () => {
   const C = __CW__; seed(8971);
-  const D = 'PPNeueMontreal-Semibold', T = 'PPNeueMontrealText-Book', S = C.size;
+  const D = 'PPNeueMontreal-Semibold', T = C.small ?? 'PPNeueMontrealText-Book', S = C.size;
   await fonts([`400 ${S}px "${D}"`, `400 16px "${T}"`, ...(C.marker ? [`400 100px "${C.marker}"`] : [])]);
   const sc = await img(C.scamp);
   const out = canvas(), g = out.g;
@@ -38,7 +38,7 @@ window.POSTER = async () => {
 
   // the small type on the top margin; the pattern starts on the first row clear of it
   const tx = { font: T, size: 16, weight: 400, lead: 1.0, color: C.text };
-  const sub = balance(C.subline, { ...tx, minW: 150, maxW: 260, lines: [5, 5], strict: true });
+  const sub = balance(C.subline, { ...tx, minW: C.subMin ?? 150, maxW: 260, lines: [5, 5], strict: true });
   const small = canvas(); const r0 = block(small.g, C.furniture, M, M, tx), r1 = block(small.g, sub.lines, W - M, M, { ...tx, align: 'right' });
   const clearY = Math.max(r0.y + r0.h, r1.y + r1.h) + C.smallGap;
   // the rows: the whole headline repeated, one size, tight leading, each row stepped along by C.step of a phrase

@@ -163,7 +163,9 @@ window.POSTER = async () => {
   const full = (q, k) => { prU(q, k); trace(q); top(q, k); draw(q, lastSee[0]); [2, 1].forEach((i) => draw(q, tint(burnL[i], BURN[i]), C.burnOp ?? 'multiply', BA[i])); draw(q, tint(burnL[0], BURN[0]), 'source-over', BA[0]); };
   inkTrials(out, full);
   full(g, 1); snap('printed', out);
-  stock(g, C.stock, 8851); snap('final', out);
+  stock(g, C.stock, 8851);
+  crease(g);   // the folds (Ben, 30 Dec)
+  snap('final', out);
   window.__info = { size: HS.size, R };
   return out;
 };

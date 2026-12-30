@@ -2777,8 +2777,9 @@
    "tapeCol": "#F7EEE8",
    "marker": "Permanent Marker",
    "tapeH": 112,
-   "markPad": 120,
-   "markRot": -1.2
+   "markPad": 70,
+   "markRot": -1.2,
+   "tapeEnd": 867.5
   },
   "f": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -2818,8 +2819,9 @@
    "tapeCol": "#F3D0CD",
    "marker": "Permanent Marker",
    "tapeH": 112,
-   "markPad": 120,
-   "markRot": -1.2
+   "markPad": 70,
+   "markRot": -1.2,
+   "tapeEnd": 867.5
   }
  }
 }

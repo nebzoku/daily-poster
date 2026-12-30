@@ -60,11 +60,11 @@ window.POSTER = async () => {
   const gStone = inter(ghostC, stone), gRed = inter(ghostC, red), gRest = cut(cut(ghostC, stone), red);
   // C.marker (Ben, 30 Dec): the strip becomes a length of frost-blue masking tape across the sheet, the headline written on it once
   // in marker pen, laid over the rows (tape is opaque)
-  const tapeR = { x: -40, y: strip.y + strip.h / 2 - C.tapeH / 2, w: W + 80, h: C.tapeH };
+  const tapeEnd = C.tapeEnd ?? W + 40, tapeR = { x: -40, y: strip.y + strip.h / 2 - C.tapeH / 2, w: tapeEnd + 40, h: C.tapeH };   // from off the left edge to C.tapeEnd (Ben: about 80% across)
   const mark = canvas(); let mSize = 0;
-  if (C.marker) { const q = mark.g; mSize = 100; q.font = `400 ${mSize}px "${C.marker}"`; const w0 = q.measureText(C.phrase).width; mSize = Math.floor(100 * (W - 2 * M - C.markPad) / w0);
+  if (C.marker) { const q = mark.g; mSize = 100; q.font = `400 ${mSize}px "${C.marker}"`; const w0 = q.measureText(C.phrase).width, span = Math.min(W, tapeEnd) - M; mSize = Math.floor(100 * (span - C.markPad) / w0);
     q.font = `400 ${mSize}px "${C.marker}"`; q.fillStyle = '#fff'; q.textAlign = 'center'; const mm = q.measureText(C.phrase), ch2 = mm.actualBoundingBoxAscent, de = mm.actualBoundingBoxDescent;
-    q.save(); q.translate(W / 2, tapeR.y + tapeR.h / 2); q.rotate(C.markRot * Math.PI / 180); q.fillText(C.phrase, 0, (ch2 - de) / 2); q.restore(); }
+    q.save(); q.translate(M + span / 2, tapeR.y + tapeR.h / 2); q.rotate(C.markRot * Math.PI / 180); q.fillText(C.phrase, 0, (ch2 - de) / 2); q.restore(); }
   else { g.fillStyle = C.fill; g.fillRect(strip.x, strip.y, strip.w, strip.h); snap('shape-strip', out); }
   const lay = (q, k) => {
     draw(q, typePrint(gRest, S, C.ghost, { finish: C.finish, bg: C.paper, seed: 8972 }));

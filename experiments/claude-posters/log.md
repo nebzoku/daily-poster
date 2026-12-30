@@ -206,3 +206,4 @@ Turntables (Ben, 12 Dec): 1620 px on moving days only (scripts/objects.mjs, the 
 089 6H making-of reel (Ben said yes, 30 Dec): 28.0 s at REEL_SPEED 0.54 (36.1 s at the default), the graph arm of the trial; the first picture snap renamed place-illustration so the reel counts for the trial (Round 80).
 089 6H reel remade (Ben, 30 Dec): no node graph (the pictures are minor; place-cell snaps, removed from the graph trial), each pill drawn one at a time (shape-pill, dup-pill-NN); 28.8 s at REEL_SPEED 0.6. Rule in STYLE Round 113.
 089 7E/7F (Ben, 30 Dec): the frost strip as a length of frost-blue masking tape across the sheet, the headline written on it once in Permanent Marker (his choice, Google Fonts), tilted 1.2 degrees; the top tape dropped (one tape per poster). E on 7C's grey, F on 7A's paper.
+089 7E/7F (Ben): the tape runs in from the left edge and stops about 80% across (half column 6.5, torn end), the marker writing centred on it.

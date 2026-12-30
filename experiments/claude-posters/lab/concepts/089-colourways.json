@@ -396,6 +396,18 @@
    "tapeCol": "#ABB3AE",
    "kern0": {
     "1": -70
+   },
+   "hand": {
+    "src": "media/2026-12-30/hand-04.jpg",
+    "at": [
+     24,
+     1296,
+     300,
+     176
+    ],
+    "rot": -3,
+    "colour": "#000000",
+    "thr": 0.2
    }
   },
   "b": {
@@ -483,6 +495,18 @@
    "tapeCol": "#F7EEE8",
    "kern0": {
     "1": -70
+   },
+   "hand": {
+    "src": "media/2026-12-30/hand-04.jpg",
+    "at": [
+     24,
+     1296,
+     300,
+     176
+    ],
+    "rot": -3,
+    "colour": "#183A2F",
+    "thr": 0.2
    }
   },
   "c": {
@@ -570,6 +594,18 @@
    "tapeCol": "#ABB3AE",
    "kern0": {
     "1": -70
+   },
+   "hand": {
+    "src": "media/2026-12-30/hand-04.jpg",
+    "at": [
+     24,
+     1296,
+     300,
+     176
+    ],
+    "rot": -3,
+    "colour": "#000000",
+    "thr": 0.2
    }
   },
   "d": {
@@ -647,6 +683,18 @@
    "tapeCol": "#B2B2AE",
    "kern0": {
     "1": -70
+   },
+   "hand": {
+    "src": "media/2026-12-30/hand-04.jpg",
+    "at": [
+     24,
+     1296,
+     300,
+     176
+    ],
+    "rot": -3,
+    "colour": "#000000",
+    "thr": 0.2
    }
   }
  },
@@ -2777,9 +2825,10 @@
    "tapeCol": "#F7EEE8",
    "marker": "Permanent Marker",
    "tapeH": 112,
-   "markPad": 70,
-   "markRot": -1.2,
-   "tapeEnd": 867.5
+   "markPad": 36,
+   "markRot": -0.6,
+   "tapeEnd": 1064,
+   "markV": 10
   },
   "f": {
    "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-01.png",
@@ -2819,9 +2868,10 @@
    "tapeCol": "#F3D0CD",
    "marker": "Permanent Marker",
    "tapeH": 112,
-   "markPad": 70,
-   "markRot": -1.2,
-   "tapeEnd": 867.5
+   "markPad": 36,
+   "markRot": -0.6,
+   "tapeEnd": 1064,
+   "markV": 10
   }
  }
 }

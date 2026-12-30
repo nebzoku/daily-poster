@@ -107,6 +107,9 @@ window.POSTER = async () => {
   printSheet(g, C, { seed: 8922, bg: C.ground, calm: C.calm });
   printHead(g, head, C.type, C.finish, { bg: C.ground, seed: 8923, wear: HS.ink.wear, spread: HS.ink.spread });
   snap('printed', out);
+  // C.hand (Ben, 30 Dec): a few lines of real 1840 handwriting (Fox Talbot's letter, the Met, CC0) in pen on the frost, bottom
+  // left, laid on after the print like the tape
+  if (C.hand) { const hi = await media(C.hand.src); handwriting(g, hi, { x: C.hand.at[0], y: C.hand.at[1], w: C.hand.at[2], h: C.hand.at[3] }, { rot: C.hand.rot * Math.PI / 180, colour: C.hand.colour, thr: C.hand.thr ?? 0.14, ...(C.hand.crop ? { crop: C.hand.crop } : {}) }); }
   // one strip of masking tape over an edge, on a grid line, clear of the type (Ben, 30 Dec: tape on every concept, Rounds 23 and 24)
   if (C.tape) { const [tx0, edge, len] = C.tape; tape(g, edge === 'right' ? { x: W - len + 20, y: tx0 - TAPE_W / 2, w: len, h: TAPE_W } : { x: tx0 - TAPE_W / 2, y: edge === 'top' ? -20 : H - len + 20, w: TAPE_W, h: len }, C.tapeCol, 8999); snap('place-tape', out); }
   stock(g, C.stock, 8924);

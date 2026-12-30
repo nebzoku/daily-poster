@@ -58,6 +58,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   crossings, an engraving faint underneath, one lime tile) and 080 10C Once Upon a Townscape (the headline turned sideways and
   stepped into pixels, a checker of grid blocks in two colours and black with the lamp posts in them, three slashes running across):
   type as the picture, the grid visible and doing work, bold flat colour, one sharp idea.
+- **In the reel, the node graph only where the illustration is the poster's main thing** (Ben, 30 Dec, on the 089 6H reel: "remove
+  the node graph bit for this one because the illustrations aren't an important part of it. They can just be dragged in"). A
+  combined concept that uses a scamp as a minor picture (a cell on a page) snaps it as `place-cell-*`, not `place-illustration`,
+  so it is dragged in like any picture and stays out of the graph trial. And outlined shapes drawn round type (pills, ovals,
+  buttons) are drawn one at a time, `shape-pill` then `dup-pill-NN`, never the set at once.
 - First run: 089 c4 to c6 (Frost at midnight three nights; The Polar Express arrivals board; The year ends in white evening paper).
 
 ### Round 112 (29 Dec 2026): universal rules from the first moodboard day (088, four rounds of notes)

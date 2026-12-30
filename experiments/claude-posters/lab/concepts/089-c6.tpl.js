@@ -38,7 +38,8 @@ window.POSTER = async () => {
   const bTop = M + 9.5 * GY32, bH = 7.5 * GY32, r1 = { x: px, y: bTop, w: 8 * GX32 - 10, h: bH }, r2 = { x: M + 24 * GX32, y: bTop, w: W - (M + 24 * GX32), h: bH };
   const bS = thrImg(sky, r1, C.crop2, C.thr2 ?? 0.7);
   const bR = thrImg(hok, r2, C.crop3, C.thr3 ?? 0.5);
-  [bP, bS, bR].forEach((b, i) => { if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(base, C.ink)); draw(p.g, b.raw); snap(i === 0 ? "place-illustration" : `place-cell-0${i + 1}`, p); } draw(base.g, b.ink); });
+  // the pictures are dragged in, no node graph: they are minor here (Ben, 30 Dec)
+  [bP, bS, bR].forEach((b, i) => { if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(base, C.ink)); draw(p.g, b.raw); snap(`place-cell-0${i + 1}`, p); } draw(base.g, b.ink); });
 
   // the copy: columns of the day's real text, repeated as a page runs on, 16 px at tight leading
   const mk = (sz) => { const q = canvas(10, 10).g; q.font = `400 ${sz}px "${T}"`; q.letterSpacing = `${-0.02 * sz}px`; return q; };
@@ -119,7 +120,10 @@ window.POSTER = async () => {
     y += bh; });
   outl.g.strokeStyle = '#fff'; outl.g.lineWidth = lw; boxes.forEach((b) => shape(outl.g, b));
   console.log('green', S, Math.round(pitch), Math.round(y), boxes.length);
-  if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(outl, C.ring), 'multiply'); snap('shape-buttons', p); }
+  // in the reel (Ben, 30 Dec: one at a time, never the set dragged in pre-made): the first pill drawn, each next an alt-drag copy
+  // of the one before, resized to its words (Round 112)
+  if (CAPTURE) { const acc = canvas(); acc.g.strokeStyle = '#fff'; acc.g.lineWidth = lw;
+    boxes.forEach((b, i) => { shape(acc.g, b); const p = canvas(); draw(p.g, out); draw(p.g, tint(acc, C.ring), 'multiply'); snap(i ? `dup-pill-${String(i).padStart(2, '0')}` : 'shape-pill', p); }); }
   snapLines(tint(green, C.type), R);
 
   const prt = (q, k) => {

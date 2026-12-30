@@ -325,3 +325,14 @@ the product page could not be fetched from here.
 - Let / it / glow: Extrabold sentence case (the specimen's case; Extrabold marked), 280 px, gap 30, one word to a rounded
   bar, knocked out in the ground colour, ranged right; Regular at 16 px inside small pills. The round open bowls hold up
   as knockouts at display size; the i's round tittle took the highlight.
+
+## Right Grotesk, used 089 c1 (30 Dec 2026)
+- Compact Black, sentence case as the samples, 152 px: "The Polar Express" edge to edge on the top margin and "arrives"
+  at the same size docked on a stepped window. gap 8, minGap 6 held under the stamp finish with no letters touching.
+  Small type in Right Grotesk Text Regular (the family's text cut) at 16 px on uncoated. Not re-fetched (entry under three
+  months old; the product page asked for a permission that wasn't answered in the unattended run).
+
+## Editorial Old, used 089 c2 (30 Dec 2026)
+- Regular, sentence case, 208 px, "Frost / at midnight" interlocked on the top margin in pale ink on deep green; minGap 15
+  (its flat serifs) kept the pairs apart under inked-deboss. "at midnight" falls 19 px short of the measure; opening its word
+  space to reach it (spreadWords) left a hole, so the line stays ranged left (Round 50). Small type Neue Montreal Text Bold (from its pairing list; Bold on rough, Round 100).

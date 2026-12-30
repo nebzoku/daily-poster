@@ -385,7 +385,12 @@
         "creator": "Intee Assets",
         "creatorUrl": "https://sketchfab.com/Intee"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-30/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "street lamp",
@@ -400,7 +405,12 @@
         "creator": "Discover",
         "creatorUrl": "https://sketchfab.com/Discovered"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-30/object-2-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "padlock",
@@ -418,6 +428,11 @@
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2026-12-30/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

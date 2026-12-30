@@ -1,5 +1,29 @@
 [
   {
+    "issue": 89,
+    "date": "2026-12-30",
+    "title": "The Polar Express Arrives",
+    "designer": "Daily Poster",
+    "image": "showcase/089-the-polar-express-running-pattern.jpg",
+    "typeUsed": "Neue Montreal, from Pangram Pangram"
+  },
+  {
+    "issue": 89,
+    "date": "2026-12-30",
+    "title": "The Year Ends in White",
+    "designer": "Daily Poster",
+    "image": "showcase/089-the-year-ends-in-white-evening-paper.jpg",
+    "typeUsed": "Neue Montreal, from Pangram Pangram, and IM Fell English SC (Igino Marini) and Spectral (Production Type), from Google Fonts"
+  },
+  {
+    "issue": 89,
+    "date": "2026-12-30",
+    "title": "Frost at Midnight",
+    "designer": "Daily Poster",
+    "image": "showcase/089-frost-at-midnight.jpg",
+    "typeUsed": "Editorial Old and Neue Montreal, from Pangram Pangram"
+  },
+  {
     "issue": 88,
     "date": "2026-12-29",
     "title": "Fireballs Ring in the Year",

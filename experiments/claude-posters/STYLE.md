@@ -29,6 +29,14 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 114 (30 Dec 2026): every reel looks like Daily Poster
+- **A round-up or one-off reel uses our own look, not the reference's and not a new one** (Ben, 30 Dec, on the first Picture to poster draft,
+  a Neue Montreal title on black: it "should match the reels we have made so far ... and visually match the look and feel of the daily
+  poster design site"). Title cards are story cards (`images.mjs`, `site/style.css`): white, a centred EB Garamond headline, Geist Mono
+  capitals for labels, a dot in the day's colour, pictures scattered round it, dailyposter.design under it. Work in progress sits on the
+  making-of reels' white artboard with guides and the blue selection box on the dark pasteboard; finished posters on their black end card.
+  How: `lab/roundup.py`.
+
 ### Round 113 (30 Dec 2026): combined days are the most experimental days; everything so far informs them
 - **A combined day combines everything we have done, in new ways** (Ben, 30 Dec, on 089's first three: "on a combined day, I want
   you to combine everything that we've done so far in new and interesting ways ... everything up to this point is informing the

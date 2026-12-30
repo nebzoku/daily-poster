@@ -2,15 +2,19 @@
 """Picture to poster: a round-up reel of match cuts (Ben, 30 Dec 2026, from a reference reel he sent: a title, then raw image / design
 pairs cut hard on the beat). python3 roundup.py [--sheet]   -> deliver/roundup/picture-to-poster.mp4 (1080 x 1920, 30 fps, silent)
 Each raw picture is laid exactly where its poster's template put it (numbers from the concept's .tpl.js, in poster px, 1080 x 1528),
-so the subject doesn't move on the cut. 120 bpm: every shot is half a second (15 frames), the title is one bar."""
-import os, subprocess, sys
+so the subject doesn't move on the cut. The look is ours (Ben, 30 Dec: match our reels and the site): the title is a story card (images.mjs:
+white, EB Garamond, Geist Mono labels, a dot in the day's colour, pictures scattered round it); each raw picture sits on the making-of
+reels' white artboard with its guides and blue selection box on the dark pasteboard (reel.py), each poster on their black end card. 120 bpm: every shot is half a second (15 frames), the title is one bar."""
+import json, os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 S, W, H, FPS, BEAT = '../../../site/', 1080, 1528, 30, 15
 PW, PH = 952, 1347            # the poster at the size of the other reels (motion.py), so the profile grid matches
 X0, Y0 = (1080 - PW) // 2, (1920 - PH) // 2
-BG, PALE = (14, 14, 14), (244, 241, 236)
+PASTE, BLUE, GUIDE = (52, 52, 52), (13, 153, 255), (60, 175, 225)   # as reel.py
+INK, MUTED, FAINT = (17, 17, 17), (138, 138, 134), (196, 196, 192)      # as site/style.css
+DATES = {'064': '2026-12-05', '087': '2026-12-28', '070': '2026-12-11', '067': '2026-12-08', '068': '2026-12-09', '062': '2026-12-03', '069': '2026-12-10', '083': '2026-12-24'}
 # issue, raw picture, poster, (x, y, width) of the whole picture in poster px; None = found by fit()
 c67 = 912 / 0.472; h69 = 1528 / 1404 * 2160; w70 = 1080 / 0.31; w68 = 1080 / 0.94; w83 = 1048 / 0.6
 P = [
@@ -41,42 +45,69 @@ def fit(iss, poster):
         if v > best[0]: best = (v, y)
     print('087 fit', best); return (x - bx[0] * k, best[1] - bx[1] * k, al.width * k)
 
-def shot(raw, poster, at, paper=(232, 232, 226)):
-    """The raw picture in place, clipped to the poster's rect, on the reel's black (an object render gets a plain pale sheet)."""
-    k = 2; im = Image.open(S + raw); obj = im.mode == 'RGBA'
-    c = Image.new('RGB', (W * k, H * k), paper if obj else BG); x, y, w = at; h = w * im.height / im.width
-    im = im.convert('RGBA')
-    sx0, sy0 = max(0, -x) / w * im.width, max(0, -y) / h * im.height; sx1, sy1 = min(w, W - x) / w * im.width, min(h, H - y) / h * im.height
-    dx, dy = max(0, x), max(0, y); dw, dh = min(W, x + w) - dx, min(H, y + h) - dy
-    im = im.resize((round(dw * k), round(dh * k)), Image.LANCZOS, box=(sx0, sy0, sx1, sy1)); c.paste(im, (round(dx * k), round(dy * k)), im)
-    return c
+def shot(raw, at):
+    """The raw picture in place on the white artboard; returns it with its visible rect in poster px."""
+    k = 2; im = Image.open(S + raw).convert('RGBA'); c = Image.new('RGB', (W * k, H * k), (255, 255, 255)); x, y, w = at; h = w * im.height / im.width
+    box = (max(0, -x) / w * im.width, max(0, -y) / h * im.height, min(w, W - x) / w * im.width, min(h, H - y) / h * im.height)
+    r = [max(0, x), max(0, y), min(W, x + w), min(H, y + h)]
+    im = im.resize((round((r[2] - r[0]) * k), round((r[3] - r[1]) * k)), Image.LANCZOS, box=box)
+    if im.getchannel('A').getextrema()[0] == 0:                       # an object render: the selection hugs its ink
+        q = im.getchannel('A').point(lambda v: 255 if v > 20 else 0).getbbox(); ox, oy = r[0], r[1]
+        c.paste(im, (round(ox * k), round(oy * k)), im); return c, [ox + q[0] / k, oy + q[1] / k, ox + q[2] / k, oy + q[3] / k]
+    c.paste(im, (round(r[0] * k), round(r[1] * k))); return c, r
 
-def ttf(name):
+def face(slug, w, size):
     from fontTools.ttLib import TTFont
-    import glob
-    out = f'/tmp/{name}.ttf'
-    if not os.path.exists(out): f = TTFont(glob.glob(f'fonts-private/*/{name}.woff2')[0]); f.flavor = None; f.save(out)
-    return out
-
-BIG, SMALL = ImageFont.truetype(ttf('PPNeueMontreal-Medium'), 300), ImageFont.truetype(ttf('PPNeueMontreal-Medium'), 30)
-def tracked(d, x, y, t, f, fill, tr):
+    out = f'/tmp/{slug}-{w}.ttf'
+    if not os.path.exists(out): f = TTFont(f'node_modules/@fontsource/{slug}/files/{slug}-latin-{w}-normal.woff2'); f.flavor = None; f.save(out)
+    return ImageFont.truetype(out, size)
+MONO, HEAD = face('geist-mono', 500, 22), face('eb-garamond', 400, 168)
+def width(d, t, f, tr): return d.textlength(t, font=f) + tr * (len(t) - 1)
+def put(d, x, y, t, f, fill, tr):                                     # baseline y, tracked, the pair kerning kept
     for i, ch in enumerate(t):
-        d.text((x, y), ch, font=f, fill=fill, anchor='ls'); x += d.textlength(t[i:i + 2], font=f) - (d.textlength(t[i + 1], font=f) if i + 1 < len(t) else 0) + tr
+        d.text((x, y), ch, font=f, fill=fill, anchor='ls')
+        if i + 1 < len(t): x += d.textlength(t[i:i + 2], font=f) - d.textlength(t[i + 1], font=f) + tr
+def mid(d, y, t, f, fill, tr): put(d, (1080 - width(d, t, f, tr)) / 2, y, t, f, fill, tr)
+def dot(c, x, y, col, r=6):                                           # smooth at any size
+    m = Image.new('L', (r * 16, r * 16)); ImageDraw.Draw(m).ellipse((0, 0, r * 16 - 1, r * 16 - 1), fill=255); m = m.resize((r * 2, r * 2), Image.LANCZOS); c.paste(col, (round(x - r), round(y - r)), m)
+def kicker(c, y, t, col):
+    d = ImageDraw.Draw(c); w = width(d, t, MONO, 0.44); x = (1080 - w - 24) / 2; dot(c, x + 6, y - 8, col); put(d, x + 24, y, t, MONO, INK, 0.44)
+accent = lambda iss: tuple(int(json.load(open(f'{S}data/{DATES[iss]}.json'))['palette']['colours'][0][i:i + 2], 16) for i in (1, 3, 5))
+
+# the title: a story card; a word and a picture arrive on each beat, everything already in its final place
+SCATTER = [('068', 70, 258, 300), ('062', 690, 258, 320), ('067', 150, 1370, 290), ('083', 640, 1340, 350)]
 def title(n):
-    c = Image.new('RGB', (1080, 1920), BG); d = ImageDraw.Draw(c)
-    for i, t in enumerate(['Picture', 'to', 'poster'][:n]): tracked(d, X0 - 14, 820 + i * 262, t, BIG, PALE, -11)
-    return c
-def frame(art, z, iss):
-    c = Image.new('RGB', (1080, 1920), BG); w, h = round(PW * z), round(PH * z)
-    c.paste(art.resize((w, h), Image.LANCZOS), ((1080 - w) // 2, (1920 - h) // 2))
-    tracked(ImageDraw.Draw(c), X0, 250, f'(No. {iss})', SMALL, PALE, -0.6); return c
+    c = Image.new('RGB', (1080, 1920), (255, 255, 255)); d = ImageDraw.Draw(c)
+    for iss, x, y, w in SCATTER[:n + 1]:
+        im = Image.open(S + next(p[1] for p in P if p[0] == iss)).convert('RGB'); h = round(w * im.height / im.width); c.paste(im.resize((w, h), Image.LANCZOS), (x, y))
+    kicker(c, 742, 'FROM THE ARCHIVE', accent('083')); mid(d, 782, 'NO. 062 TO NO. 087', MONO, MUTED, 0.44)
+    tr = -2.5; l1, l2 = 'Picture', 'to poster'
+    mid(d, 960, l1, HEAD, INK, tr)
+    if n > 1: put(d, (1080 - width(d, l2, HEAD, tr)) / 2, 1131, l2 if n > 2 else 'to', HEAD, INK, tr)
+    mid(d, 1240, 'dailyposter.design', MONO, MUTED, 0.44); return c
+
+def label(c, iss, word, i):
+    d = ImageDraw.Draw(c); y = 250; dot(c, X0 + 6, y - 8, accent(iss)); put(d, X0 + 24, y, f'NO. {iss}', MONO, (255, 255, 255), 0.44)
+    put(d, X0 + PW - width(d, word, MONO, 0.44), y, word, MONO, (255, 255, 255), 0.44)
+def frame(art, z, iss, i, sel=None):
+    c = Image.new('RGB', (1080, 1920), PASTE if sel else (0, 0, 0)); w, h = PW * z, PH * z; x0, y0 = (1080 - w) / 2, (1920 - h) / 2
+    c.paste(art.resize((round(w), round(h)), Image.LANCZOS), (round(x0), round(y0)))
+    if sel:
+        g = c.copy(); d = ImageDraw.Draw(g); X, Y = (lambda v: x0 + v * w / W), (lambda v: y0 + v * h / H)
+        for q in range(9): d.line([(X(16 + 131 * q), y0), (X(16 + 131 * q), y0 + h - 1)], fill=GUIDE); d.line([(x0, Y(16 + 187 * q)), (x0 + w - 1, Y(16 + 187 * q))], fill=GUIDE)
+        c = Image.blend(c, g, 0.45); d = ImageDraw.Draw(c); a, b, e, f = X(sel[0]), Y(sel[1]), X(sel[2]) - 1, Y(sel[3]) - 1
+        d.rectangle((a, b, e, f), outline=BLUE, width=3)
+        for hx in (a, (a + e) / 2, e):
+            for hy in (b, (b + f) / 2, f):
+                if (hx, hy) != ((a + e) / 2, (b + f) / 2): d.rectangle((hx - 7, hy - 7, hx + 7, hy + 7), fill=(255, 255, 255), outline=BLUE, width=3)
+    label(c, iss, 'PICTURE' if sel else 'POSTER', i); return c
 
 pairs = []
 for iss, raw, slug, at in P:
-    po = Image.open(f'{S}showcase/{slug}.jpg').convert('RGB'); at = at or fit(iss, po); pairs.append((iss, shot(raw, po, at), po.resize((W * 2, H * 2), Image.LANCZOS)))
+    po = Image.open(f'{S}showcase/{slug}.jpg').convert('RGB'); at = at or fit(iss, po); a, sel = shot(raw, at); pairs.append((iss, a, po.resize((W * 2, H * 2), Image.LANCZOS), sel))
 if '--sheet' in sys.argv:
     s = Image.new('RGB', (len(pairs) * 250, 1080), '#333')
-    for i, (iss, a, b) in enumerate(pairs):
+    for i, (iss, a, b, _) in enumerate(pairs):
         for j, im in enumerate((a, b, Image.blend(a, b, 0.5))): s.paste(im.resize((245, 347)), (i * 250, j * 357))
     s.save('/tmp/claude-0/roundup-sheet.jpg', quality=90); sys.exit()
 os.makedirs('deliver/roundup', exist_ok=True); out = 'deliver/roundup/picture-to-poster.mp4'
@@ -85,6 +116,6 @@ n = 0
 for w in (1, 2, 3, 3):
     b = title(w).tobytes()
     for _ in range(BEAT): ff.stdin.write(b); n += 1
-for iss, a, b in pairs:
-    for k in range(2 * BEAT): ff.stdin.write(frame(a if k < BEAT else b, 1 + 0.03 * k / (2 * BEAT - 1), iss).tobytes()); n += 1
+for i, (iss, a, b, sel) in enumerate(pairs):
+    for k in range(2 * BEAT): ff.stdin.write(frame(a if k < BEAT else b, 1 + 0.03 * k / (2 * BEAT - 1), iss, i, sel if k < BEAT else None).tobytes()); n += 1
 ff.stdin.close(); ff.wait(); print(out, n / FPS, 's')

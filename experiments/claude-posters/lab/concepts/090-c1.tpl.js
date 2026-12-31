@@ -1,4 +1,4 @@
-// No. 090 · Concept 1 · "Twinkle / twinkle / little drone" · CLASSIC · Bodoni Moda (the brief's display), sentence case
+// No. 090 · Concept 1 · "Twinkle / twinkle / little drone" · CLASSIC · Bodoni Moda Black Italic (the brief's display), sentence case
 // grid: 32
 // Composition: Off-white paper. On the bottom margin, the headline as one tight interlocked block in a high-contrast
 //   serif in sentence case, ranged left, in three lines (the rhyme's own beats), "little drone" edge to edge, standing
@@ -15,8 +15,8 @@
 //   five thousand): the field is the canvas the subline talks about; the one drone twinkles as the star of the rhyme.
 // Image: object-1, the brief's 3D quadcopter, cut out by its own alpha as one flat sugarplum silhouette, small (the
 //   highlight on its one focal element).
-// Type: Bodoni Moda, the brief's display face (Round 11's serif in sentence case, tight leading and tracking): Medium,
-//   so the hairlines hold under foil; small type in Jost, the brief's text face, SemiBold on board (Round 100).
+// Type: Bodoni Moda, the brief's display face (Round 11's serif in sentence case, tight leading and tracking): Black
+//   Italic (Ben, 31 Dec, in place of the first set's Medium roman), the heavy slanted strokes like a lullaby sung out; small type in Jost, the brief's text face, SemiBold on board (Round 100).
 // MOODBOARD: digest 2026-w53, Try this week 2, "One empty field" (Tjaša's pin): a big flat field on 32-grid lines, the
 //   headline one tight block above it, the small type below on paper, a thin strip down the left margin carrying the
 //   day. Changed: the field holds one small whole shape from the story, the drone, which the move allows as a shape
@@ -28,14 +28,14 @@
 //   margin so it doesn't repeat 089's Frost at Midnight).
 // Mood check: quiet and charming, a lullaby before the fireworks; one small thing to find.
 const SETUP = async (C) => {
-  const D = C.headFont ?? 'Bodoni Moda', DW = C.headWeight ?? 500, T = 'Jost', TW = 600, N = 9011;
-  await fonts([`${DW} 100px "${D}"`, `${TW} 16px "${T}"`]);
+  const D = C.headFont ?? 'Bodoni Moda', DW = C.headWeight ?? 900, DS = C.headStyle ?? 'italic', T = 'Jost', TW = 600, N = 9011;
+  await fonts([`${DS} ${DW} 100px "${D}"`, `${TW} 16px "${T}"`]);
   const drone = trim(await media('media/2026-12-31/object-1.png'));
   seed(N);
 
   // headline: three lines interlocked, one leading, the last line's ink on the bottom margin (Round 8)
   const L0 = ['Twinkle', 'twinkle', 'little drone'];
-  const HS = inkSafe(L0, { font: D, weight: DW, size: 160, gap: C.gap ?? 16, minGap: C.minGap ?? 9, word: 0.24 }, W - 2 * M, { finish: C.finish });
+  const HS = inkSafe(L0, { font: D, weight: DW, style: DS, size: 160, gap: C.gap ?? 16, minGap: C.minGap ?? 9, word: 0.24 }, W - 2 * M, { finish: C.finish });
   const L = HS.lines, base = (t) => t.base - t.box.y;
   // one leading for the stack (Round 62): the largest pitch any pair needs not to touch
   const pitch = Math.max(...L.slice(1).map((t, i) => interlockPitch(L[i], 'L', t, 'L', C.lineGap ?? 6)));
@@ -47,7 +47,7 @@ const SETUP = async (C) => {
   // small type: four columns of four lines, first caps on the top margin (the 32 grid's row 0)
   const tx = { font: T, size: 16, weight: TW, lead: 1.15 };
   const furn = ['(Daily Poster)', '(No. 090)', '(Thursday 31 December)', '(Al Jazeera)'];
-  const colX = [1, 9, 17, 25].map((c) => g32(c, 0).x), colW = GX32 * 7;
+  const colX = [0, 8, 16, 24].map((c) => g32(c, 0).x), colW = GX32 * 7;   // on the left margin and the quarter lines (Ben, 31 Dec: no indent)
   const subs = C.sublines.map((s) => balance(s, { ...tx, minW: 150, maxW: colW, lines: [4, 4], strict: true }));
   const sm = canvas();
   const pitchT = 16 * 1.15, blockH = 3 * pitchT + 12;

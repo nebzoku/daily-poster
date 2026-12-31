@@ -79,7 +79,7 @@ window.POSTER = async () => {
   snap(`step-frost-4`, out);
 
   // the headline: one block on the top margin, ranged left, "at midnight" edge to edge, interlocked
-  const HS = inkSafe(C.lines, { font: D, weight: 400, size: 200, gap: C.gap, minGap: C.minGap, word: 0.24 }, W - 2 * M, { preset: 'letterpress', wear: 0.08, spread: 0.16, finish: C.finish });
+  const HS = inkSafe(C.lines, { font: D, weight: 400, size: 200, gap: C.gap, minGap: C.minGap, word: 0.24, space: C.space }, W - 2 * M, { preset: 'letterpress', wear: 0.08, spread: 0.16, finish: C.finish });
   const L = HS.lines.slice(), base = (t) => t.base - t.box.y;
   // Ben, 30 Dec: F and r in Frost kerned together by hand (the F's arm leaves a hole over the r's shoulder)
   if (C.kern0) L[0] = setOptical(L[0].text, { ...L[0].o, kern: C.kern0 });

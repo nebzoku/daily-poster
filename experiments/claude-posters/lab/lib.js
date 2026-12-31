@@ -318,7 +318,7 @@ function setOptical(text, o) {
     const ch = text[i];
     if (ch === ' ') { pendingSpace += size * word; continue; }
     const p = glyphProfile(ch, f, size);
-    if (!prev) { xs.push(-p.x0); prev = { p, x: -p.x0 }; continue; }
+    if (!prev) { xs.push(-p.x0); prev = { p, x: -p.x0, ch }; continue; }
     // c(y): distance from prev's right edge to this glyph's left edge if this glyph sat at origin 0
     const cs = [];
     for (let y = 0; y < p.rows; y++) {
@@ -335,9 +335,12 @@ function setOptical(text, o) {
       // only up to `depth` of the band's height from the letter's outermost point; the pair is placed so the MEAN gap
       // (the white area / band height) is the same for every pair. Stems may touch to get there (minGap defaults to 0).
       const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.22);
+      // a capital before lowercase (T, F, P, Y, V, W over x-height letters): the open space under its arm reads as part
+      // of the word's white, so it counts far deeper and the lowercase tucks in (Ben, 31 Dec: "Tw" still too loose)
+      const Dp = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.9) : D;
       let sum = 0;
       for (const y of band.rows) {
-        const rr = isNaN(prev.p.R[y]) ? prev.p.x1 - D : Math.max(prev.p.R[y], prev.p.x1 - D);
+        const rr = isNaN(prev.p.R[y]) ? prev.p.x1 - Dp : Math.max(prev.p.R[y], prev.p.x1 - Dp);
         const ll = isNaN(p.L[y]) ? p.x0 + D : Math.min(p.L[y], p.x0 + D);
         sum += ll - (prev.x + rr);
       }
@@ -351,7 +354,7 @@ function setOptical(text, o) {
       x = Math.max(x, size * minGap / 1000 - cs[0]);                     // never touch
     }
     x += pendingSpace + (kern[i] || 0) * size / 1000; pendingSpace = 0;
-    xs.push(x); prev = { p, x };
+    xs.push(x); prev = { p, x, ch };
   }
   const chars = text.replace(/ /g, '');
   const last = glyphProfile(chars[chars.length - 1], f, size);

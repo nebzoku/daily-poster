@@ -696,6 +696,92 @@
     "colour": "#000000",
     "thr": 0.2
    }
+  },
+  "a2": {
+   "scamp": "/experiments/claude-posters/scamps/2026-12-30/scamp-02.png",
+   "fy": 0.5,
+   "soft": 1.2,
+   "lineLum": 40,
+   "line": "#000000",
+   "cols": [
+    "#E04A2F",
+    "#F7EEE8",
+    "#6E7F74",
+    "#183A2F",
+    "#A43420",
+    "#C54028",
+    "#EA9F99",
+    "#F3D0CD",
+    "#B6AFAA",
+    "#DAD2CC",
+    "#F9F3EF",
+    "#FCF8F6",
+    "#4F5C53",
+    "#606F65",
+    "#ABB3AE",
+    "#D5D8D6",
+    "#0E2820",
+    "#143228",
+    "#969B99",
+    "#CCCECD",
+    "#000000",
+    "#FFFFFF",
+    "#5FD0FF"
+   ],
+   "hl": "#5FD0FF",
+   "font": "PPEditorialOld-Regular",
+   "small": "PPNeueMontrealText-Bold",
+   "gap": 115,
+   "minGap": 0,
+   "lineGap": 10,
+   "lines": [
+    "Frost",
+    "at midnight"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 089)",
+    "(Wednesday 30 December)",
+    "(The Guardian)",
+    "(Day 7 of 12)"
+   ],
+   "subline": "Heavy snow and ice are forecast across much of Scotland, with colder, windier weather behind them.",
+   "noiseScale": 90,
+   "fy2": 1.0,
+   "fx2": 0.45,
+   "wob": 0.35,
+   "fz": 0.29,
+   "px": 0.43,
+   "smallCol": 4,
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "calm": 0.6,
+   "ground": "#183A2F",
+   "type": "#F7EEE8",
+   "text": "#F7EEE8",
+   "ice": [
+    "#F9F3EF"
+   ],
+   "remap": {},
+   "tape": [
+    1138,
+    "right",
+    170
+   ],
+   "tapeCol": "#ABB3AE",
+   "hand": {
+    "src": "media/2026-12-30/hand-04.jpg",
+    "at": [
+     24,
+     1243,
+     390,
+     229
+    ],
+    "rot": -3,
+    "colour": "#000000",
+    "thr": 0.2
+   },
+   "space": "area"
   }
  },
  "c3": {

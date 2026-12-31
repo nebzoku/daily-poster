@@ -74,7 +74,7 @@ const SETUP = async (C) => {
   draw(g, tint(body, C.ink));
   snap('step-thr-2', out);
   draw(g, tint(bands, C.ink));
-  snap('step-stretch-1', out);
+  snap(`stretch-at-${Math.round(ys)}`, out);   // reel: a thin strip marqueed at the slice, copied, pulled down (Ben, 31 Dec)
   draw(g, tint(lamp, C.hl));
   snap('place-lamp', out);
   draw(g, tint(sm, C.text));

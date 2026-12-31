@@ -29,6 +29,14 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
+- **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle
+  of the drone and then stretch it downwards to create the lines"). The first reel dropped the bands in as one finished step.
+  Now: the picture placed and treated, then a thin strip marqueed across it at the slice, copied in place, and its bottom
+  handle pulled down to the margin (or out to the side for a sideways stretch) so the strip becomes the long lines.
+- How: the template snaps `stretch-at-<y>` (y the slice row in design px; its layer is the stretched strip) and `reel.py`
+  (`stretch_step`) animates the marquee, the copy and the pull. Use it for every image stretch / slit-scan from now on.
+
 ### Round 115 (31 Dec 2026): small type starts on the margin and on grid lines, never indented
 - **Columns and blocks of small type sit on the margin or a grid line, not one fine-grid step in** (Ben, 31 Dec, on 090 1A,
   where the furniture and three subline columns started at 32-grid column 1 to line up with the field: "move the labels to

@@ -437,6 +437,35 @@ def dup_step(n, state):
     hold(0.06, cam, fin, lambda t: [('box', *pb, True)])
     LASTBOX[0] = pb
     return rgb(n)
+# Ben, 31 Dec 2026 (090 3A): an image stretch is made the way a designer makes it: a thin strip of the picture marqueed
+# across it at the slice, copied in place, then its bottom handle pulled down so the strip stretches into the long lines.
+# Template snap: stretch-<x>, whose new layer is the stretched strip (its top row is the slice).
+def stretch_step(n, state):
+    L = layer_of(state, rgb(n)); pb = bb_of(L); sh = 8.0
+    _m = re.search(r'at-(\d+)', n)   # the slice row, from the snap's name (the strip starts inside the picture, where the layer adds nothing new)
+    x0, x1, ys, ye = pb[0] - 24, pb[2] + 24, (float(_m[1]) if _m else pb[1]), pb[3]
+    cam = ((pb[0] + pb[2]) / 2, ys + 40, max(0.9, min(1.6, SW * 0.75 / (x1 - x0 + 120))))
+    def strip(h):
+        m = L.copy(); m[int(round((ys + h) * K)):, :, 3] = 0; return over(state, m)
+    move((x0, ys - sh / 2), cam, state, shape='cross')
+    def marq(t):
+        x, y = path((x0, ys - sh / 2), (x1, ys + sh / 2), t, 0.02)
+        return dict(poster=state, cursor=(x, y), shape='cross', press=True, over=[('box', x0, ys - sh / 2, x, y, False)])
+    seg(0.4, marq, cam)
+    cur[:] = [x1, ys + sh / 2]
+    hold(0.12, cam, state, lambda t: [('box', x0, ys - sh / 2, x1, ys + sh / 2, True)], press=True)   # copy
+    hold(0.14, cam, strip(sh), lambda t: [('box', pb[0], ys, pb[2], ys + sh, True)])                  # paste in place
+    hp = ((pb[0] + pb[2]) / 2, ys + sh)
+    move(hp, cam, strip(sh), lambda t: [('box', pb[0], ys, pb[2], ys + sh, True)])
+    cam2 = ((pb[0] + pb[2]) / 2, (ys + ye) / 2, max(0.55, min(1.1, SH * 0.85 / (ye - ys + 160))))
+    def pull(t):
+        u = path((0, 0), (1, 1), t, 0.02)[0]; y = ys + sh + (ye - ys - sh) * u
+        return dict(poster=strip(y - ys), cursor=(hp[0], y), shape='arrow', press=True,
+                    over=[('box', pb[0], ys, pb[2], y, True)] + ([('hline', ye)] if t > 0.85 else []))
+    seg(0.9, pull, cam2)
+    cur[:] = [hp[0], ye]
+    hold(0.15, cam2, rgb(n), lambda t: [('box', *pb, True)])
+    return rgb(n)
 # Ben, 16 Dec 2026 (075 Mind Over Mould): a stepped / pixel shape never just appears in one drag ("looks fake"). It's
 # built the way a designer builds it: ONE grid cell dragged out, its edge pulled out as far as the row goes, then that
 # rectangle alt-dragged down as a copy and its edges pulled in or out to the next row, and so on, copy after copy.
@@ -609,7 +638,7 @@ state = bg
 # only the snaps taken before the headline: anything snapped after it (tape, handwriting laid on the printed sheet)
 # already carries the printed headline, so building from it would drop the type in before it's typed (Ben, 29 Nov)
 _first_line = next((i for i, (n, _) in enumerate(snaps) if n.startswith('line-') or n in ('ink-light', 'printed')), len(snaps))
-build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil', 'dup')]
+build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil', 'dup', 'stretch')]
 k = 0
 while k < len(build):
     n = build[k]; kind = n.split('-')[0]
@@ -630,7 +659,7 @@ while k < len(build):
     if ser == 'text-label' and idx >= 1: b = diffbox(state, rgb(n)); hw = SW / 2 / 1.45; CAM_OVR[0] = (min(DW - hw + 60, max(hw - 60, (b[0] + b[2]) / 2)), (b[1] + b[3]) / 2 - 130, 1.45)
     if kind == 'shape': LASTBOX[0] = bb_of(layer_of(state, rgb(n)))
     PREVN[0] = build[k - 1] if k else 'bg'
-    state = {'place': place_step, 'shape': shape_step, 'text': textbox, 'pencil': pencil_step, 'dup': dup_step}[kind](n, state); k += 1
+    state = {'place': place_step, 'shape': shape_step, 'text': textbox, 'pencil': pencil_step, 'dup': dup_step, 'stretch': stretch_step}[kind](n, state); k += 1
     PACE[0] = 1.0; CAM_OVR[0] = None
 # 6. the headline: the first line typed loose, its tracking tightened, dragged onto its place (a magenta guide when it
 #    snaps); the other lines are duplicates of it, dragged into place and retyped

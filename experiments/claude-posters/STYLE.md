@@ -37,7 +37,8 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **What works** (Ben, 31 Dec: "this approach defo better", chose G): keep the FONT'S OWN spacing and kerning (the type
   designer has already balanced that liquid, letter by letter) and tighten it evenly: tracking -40 thousandths of an em.
   After a capital whose arm overhangs (T, F, P, V, W, Y) the next lowercase tucks in 30 more (Ben: "Tw of Twinkle still a
-  little loose"). The widest line reaches the margins by opening its word space (spreadWords), never the letters.
+  little loose"). Word spaces as the font sets them; on 090 1E Ben preferred "little drone" spaced normally and a little
+  short of the right margin to a spread word space.
 - **How:** `inkSafe` / `setOptical` with `space: 'font', gap: -40` (`setFont` in `lib.js`; `capTuck` -30 by default,
   `kern` for any pair Ben points out). The tracking stays fixed; the width solver changes only the size.
 - **What failed first (don't repeat):** rebuilding every gap from geometry (`space: 'area'`, `pairLiquid`, still in

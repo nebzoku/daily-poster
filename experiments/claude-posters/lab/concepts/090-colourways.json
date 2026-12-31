@@ -65,7 +65,7 @@
   "e": {
    "bg": "#13A05F",
    "field": "#000000",
-   "strip": "#9A9A96",
+   "strip": "#D45CFF",
    "type": "#000000",
    "text": "#000000",
    "hl": "#D45CFF",
@@ -75,7 +75,8 @@
     "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
     "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
     "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
-   ]
+   ],
+   "stripText": "#000000"
   }
  },
  "c2": {

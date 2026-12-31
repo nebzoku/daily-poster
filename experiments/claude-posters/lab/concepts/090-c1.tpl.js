@@ -80,7 +80,7 @@ const SETUP = async (C) => {
   if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, dr); snap('place-drone', p); }
   draw(g, tint(dm, C.hl));
   snap('step-drone-1', out);
-  draw(g, tint(stp, C.bg));
+  draw(g, tint(stp, C.stripText ?? C.bg));
   draw(g, tint(sm, C.text));
   snap('text-small', out);
   snapLines(tint(head, C.type), R);

@@ -1,5 +1,28 @@
 [
   {
+    "issue": 90,
+    "date": "2026-12-31",
+    "title": "A Harbour Full of Stars",
+    "designer": "Daily Poster",
+    "image": "showcase/090-a-harbour-full-of-stars.jpg",
+    "typeUsed": "Object Sans, from Pangram Pangram"
+  },
+  {
+    "issue": 90,
+    "date": "2026-12-31",
+    "title": "Twinkle Twinkle Little Drone",
+    "designer": "Daily Poster",
+    "image": "showcase/090-twinkle-twinkle-little-drone.jpg"
+  },
+  {
+    "issue": 90,
+    "date": "2026-12-31",
+    "title": "Five Thousand Lights Rewrite the Sky",
+    "designer": "Daily Poster",
+    "image": "showcase/090-five-thousand-lights-rewrite-the-sky.jpg",
+    "typeUsed": "Mondwest and Neue Montreal, from Pangram Pangram"
+  },
+  {
     "issue": 89,
     "date": "2026-12-30",
     "title": "The Polar Express Arrives",

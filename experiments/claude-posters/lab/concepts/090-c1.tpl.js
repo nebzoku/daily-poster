@@ -35,7 +35,7 @@ const SETUP = async (C) => {
 
   // headline: three lines interlocked, one leading, the last line's ink on the bottom margin (Round 8)
   const L0 = ['Twinkle', 'twinkle', 'little drone'];
-  const HS = inkSafe(L0, { font: D, weight: DW, style: DS, size: 160, gap: C.gap ?? 115, minGap: C.minGap ?? 0, space: 'area', word: 0.24 }, W - 2 * M, { finish: C.finish });   // Round 117: serif in sentence case, spaced by the white between letters
+  const HS = inkSafe(L0, { font: D, weight: DW, style: DS, size: 160, gap: C.gap ?? 20, minGap: C.minGap ?? -50, space: 'area', word: 0.24 }, W - 2 * M, { finish: C.finish });   // Round 117: serif in sentence case, spaced by the white between letters
   const L = HS.lines, base = (t) => t.base - t.box.y;
   // one leading for the stack (Round 62): the largest pitch any pair needs not to touch
   const pitch = Math.max(...L.slice(1).map((t, i) => interlockPitch(L[i], 'L', t, 'L', C.lineGap ?? 6)));

@@ -731,8 +731,8 @@
    "hl": "#5FD0FF",
    "font": "PPEditorialOld-Regular",
    "small": "PPNeueMontrealText-Bold",
-   "gap": 115,
-   "minGap": 0,
+   "gap": 20,
+   "minGap": -50,
    "lineGap": 10,
    "lines": [
     "Frost",

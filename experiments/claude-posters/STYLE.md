@@ -29,25 +29,27 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 117 (31 Dec 2026): serif headlines in sentence case are spaced by the white between the letters
+### Round 117 (31 Dec 2026): serif headlines in sentence case are spaced by the white between the letters, and tight
 - **Balance the negative space between whole letters, not the gaps between stems** (Ben, 31 Dec, on 089 2A Frost at Midnight:
   "the i and d of midnight are much closer together than i and m if you look at the negative space between the letters ...
   it's ok for stems to touch to achieve a balanced harmony"; and "we tend to give letter combos like Tr or Fr or Tw too much
-  space because of the additional negative space the capital T or F brings"). The setter matched the nearest points of each
-  pair, so straight serifed pairs sat serif tip to serif tip while a bowl (the d) came in close, and a lowercase letter could
-  never tuck under a T or F arm.
+  space because of the additional negative space the capital T or F brings"). Then, on the first re-set: the gap between
+  i and d must match m and i, and the same as the gaps in Frost and at; "basically it all needs to be much tighter".
 - **Only for serif headlines set in sentence case** (Ben: "that's where I'm noticing it the most"). Sans, caps and small type
   keep the usual setting.
-- **How:** `setOptical` / `inkSafe` with `space: 'area'` (`lib.js`): every pair gets the same mean white across the x-height
-  band, each opening counted only up to `depth` (0.22 of the x-height) from the letter's outer edge, so a T or F arm, a bowl
-  or a diagonal adds only a little; letters may touch (minGap 0, the contact check is exact, and `inkSafe` doesn't pry
-  touching letters apart). Start at `gap: 115` (the width solver re-tunes it to fit the measure) and judge at 1:1 and from a
-  distance: Fr, Tr, Tw tucked under the arm, i-d as open as i-m. `pairGaps(t)` still logs each pair.
-- **A capital before lowercase tucks in further** (Ben, same day: "the gap is still too big between Tw"): when the left letter
-  is a capital and the right one lowercase, the capital's opening counts `capDepth` (0.9 of the x-height) instead of 0.22,
-  so the lowercase slides under a T, F, P, Y, V or W arm until it nearly touches. Check Tw, Tr, Fr, Ty at 1:1.
-- First used on 090 1 (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set before it posted; 089 2A re-set to
-  compare (colourway a2, not reposted).
+- **What was wrong:** the setter matched each pair's nearest points, so straight serifed pairs (m-i, d-n) sat serif tip to
+  serif tip with a wide white between their stems, while a bowl (the d) came in close; and nothing could tuck under a T or F.
+- **How:** `setOptical` / `inkSafe` with `space: 'area'` (`lib.js`). Every pair gets the same mean white, measured only in
+  the middle of the x-height (`bandTrim` 0.35 off top and bottom, so the serif zones don't count: the eye compares stem to
+  stem), each opening counted only up to `depth` (0.14 of the x-height) from the letter's outer edge, so a bowl or a
+  diagonal adds little. In that middle band letters may touch but never overlap (an r into an F's arm); in the serif zones
+  serif tips may run into each other by up to `minGap` (-50), so stems can come close. A capital before lowercase counts its
+  opening `capDepth` (0.6) deep, so the w tucks under the T without crowding it (0.9 was too close, Ben). Start at
+  `gap: 20, minGap: -50` (the width solver re-tunes the gap to fit the measure). `inkSafe` doesn't pry touching letters apart.
+- **Check at 1:1 and from a distance:** m-i, i-d, d-n, n-i the same white; a-t and the letters of a capitalised first word
+  (Frost) the same again; Tw, Tr, Fr tucked but clear.
+- First used on 090 1 (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set three times before it posted; 089 2A
+  re-set to compare (colourway a2, not reposted).
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

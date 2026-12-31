@@ -334,18 +334,30 @@ function setOptical(text, o) {
       // letter's right edge to the next one's left edge, every opening (under a T or F arm, a bowl, a diagonal) counted
       // only up to `depth` of the band's height from the letter's outermost point; the pair is placed so the MEAN gap
       // (the white area / band height) is the same for every pair. Stems may touch to get there (minGap defaults to 0).
-      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.22);
+      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.14);
       // a capital before lowercase (T, F, P, Y, V, W over x-height letters): the open space under its arm reads as part
       // of the word's white, so it counts far deeper and the lowercase tucks in (Ben, 31 Dec: "Tw" still too loose)
-      const Dp = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.9) : D;
+      const Dp = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.6) : D;
       let sum = 0;
-      for (const y of band.rows) {
+      // the serif zones at the baseline and x-height are left out: the eye compares stem to stem (Ben, 31 Dec: m-i sat serif
+      // tip to serif tip and still read looser than i-d)
+      const tr = Math.round(band.rows.length * (o.bandTrim ?? 0.35)), rows = band.rows.slice(tr, band.rows.length - tr);
+      for (const y of rows) {
         const rr = isNaN(prev.p.R[y]) ? prev.p.x1 - Dp : Math.max(prev.p.R[y], prev.p.x1 - Dp);
         const ll = isNaN(p.L[y]) ? p.x0 + D : Math.min(p.L[y], p.x0 + D);
         sum += ll - (prev.x + rr);
       }
-      x = size * gap / 1000 - sum / band.rows.length;
-      x = Math.max(x, size * (o.minGap ?? 0) / 1000 - Math.min(...cs));   // no overlap past minGap (0: touching allowed)
+      x = size * gap / 1000 - sum / rows.length;
+      // contact: in the measured middle band letters may touch but never overlap (an r into an F's arm); above and below
+      // it (the serif zones) serif tips may run into each other by up to minGap (negative), so stems can come close
+      const inBand = new Set(rows), csIn = [], csOut = [];
+      for (let y = 0; y < p.rows; y++) {
+        if (isNaN(p.L[y])) continue;
+        let r = -1e9; for (let k = Math.max(0, y - win); k <= Math.min(p.rows - 1, y + win); k++) if (!isNaN(prev.p.R[k])) r = Math.max(r, prev.p.R[k]);
+        if (r > -1e9) (inBand.has(y) ? csIn : csOut).push(p.L[y] - (prev.x + r));
+      }
+      if (csIn.length) x = Math.max(x, -Math.min(...csIn));
+      if (csOut.length) x = Math.max(x, size * Math.min(0, o.minGap ?? -50) / 1000 - Math.min(...csOut));
     } else {
       cs.sort((a, b) => a - b);
       const near = cs.slice(0, Math.max(1, Math.ceil(cs.length * 0.2)));

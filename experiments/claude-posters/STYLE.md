@@ -29,27 +29,23 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 117 (31 Dec 2026): serif headlines in sentence case are spaced by the white between the letters, and tight
+### Round 117 (31 Dec 2026, in progress): serif headlines in sentence case are spaced by the white between whole letters
 - **Balance the negative space between whole letters, not the gaps between stems** (Ben, 31 Dec, on 089 2A Frost at Midnight:
   "the i and d of midnight are much closer together than i and m if you look at the negative space between the letters ...
   it's ok for stems to touch to achieve a balanced harmony"; and "we tend to give letter combos like Tr or Fr or Tw too much
-  space because of the additional negative space the capital T or F brings"). Then, on the first re-set: the gap between
-  i and d must match m and i, and the same as the gaps in Frost and at; "basically it all needs to be much tighter".
-- **Only for serif headlines set in sentence case** (Ben: "that's where I'm noticing it the most"). Sans, caps and small type
-  keep the usual setting.
-- **What was wrong:** the setter matched each pair's nearest points, so straight serifed pairs (m-i, d-n) sat serif tip to
-  serif tip with a wide white between their stems, while a bowl (the d) came in close; and nothing could tuck under a T or F.
-- **How:** `setOptical` / `inkSafe` with `space: 'area'` (`lib.js`). Every pair gets the same mean white, measured only in
-  the middle of the x-height (`bandTrim` 0.35 off top and bottom, so the serif zones don't count: the eye compares stem to
-  stem), each opening counted only up to `depth` (0.14 of the x-height) from the letter's outer edge, so a bowl or a
-  diagonal adds little. In that middle band letters may touch but never overlap (an r into an F's arm); in the serif zones
-  serif tips may run into each other by up to `minGap` (-50), so stems can come close. A capital before lowercase counts its
-  opening `capDepth` (0.6) deep, so the w tucks under the T without crowding it (0.9 was too close, Ben). Start at
-  `gap: 20, minGap: -50` (the width solver re-tunes the gap to fit the measure). `inkSafe` doesn't pry touching letters apart.
-- **Check at 1:1 and from a distance:** m-i, i-d, d-n, n-i the same white; a-t and the letters of a capitalised first word
-  (Frost) the same again; Tw, Tr, Fr tucked but clear.
-- First used on 090 1 (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set three times before it posted; 089 2A
-  re-set to compare (colourway a2, not reposted).
+  space because of the additional negative space the capital T or F brings"). Only for serif headlines set in sentence case
+  (Ben: "that's where I'm noticing it the most").
+- **Think of liquid poured into the gaps** (Ben, pointing to a video on spacing): each gap between two letters should hold the
+  same volume as the others, and as the inside of the n (Gunnar Briem's version: "the same volume of water that filled the
+  counters should also fill the gaps between the letters"). Proximity still matters: where two serifs meet, that is as close
+  as a straight pair goes.
+- **What went wrong on the way (don't repeat):** an invented overall tightness pushed into every pair, serif tips forced into
+  each other, and measuring only the middle of the x-height. Ben: "getting worse than where we started".
+- **The tool:** `setOptical` / `inkSafe` with `space: 'area', liquid: k` (`lib.js`, `counterOfN`): the liquid from the
+  baseline to the x-height between each pair, every opening counted up to 0.22 of the x-height from the letter's edge (a
+  capital before lowercase 0.6, so a w can sit under a T), equal to k times the n's counter; letters may touch, never overlap.
+  Ben is choosing k from a sheet (B 0.7, C 0.85, D 1.0 against A, the old setting). Until he does, headlines keep the old
+  setting; when he picks, set `C.space: 'area', C.liquid: k` and write k here.
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

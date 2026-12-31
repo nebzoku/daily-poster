@@ -336,3 +336,17 @@ the product page could not be fetched from here.
 - Regular, sentence case, 208 px, "Frost / at midnight" interlocked on the top margin in pale ink on deep green; minGap 15
   (its flat serifs) kept the pairs apart under inked-deboss. "at midnight" falls 19 px short of the measure; opening its word
   space to reach it (spreadWords) left a hole, so the line stays ranged left (Round 50). Small type Neue Montreal Text Bold (from its pairing list; Bold on rough, Round 100).
+
+## Object Sans (Pangram Pangram), 31 Dec 2026
+Page: https://pangrampangram.com/products/object-sans (in use: WERTWÜRDIG*, print)
+- Alex Slobzheninov's geometric sans ("Swiss discipline. Geometric charm."), Thin to Black with slanted partners; variable cut, no separate Text cut.
+- Samples sentence case; the specimens toggle Black, Thin, Regular and Light Slanted.
+- Pairs well with: Neue Montreal, Editorial New, Migra, Right Sans.
+- Poster use (090 c2): Heavy (the heaviest in the library's files) in sentence case, tight; Bold for small type on rough stock (Round 100).
+
+## Mondwest (Pangram Pangram), 31 Dec 2026
+Page: https://pangrampangram.com/products/mondwest (in use: Catalyst, Re:Label, One Daydream, Breaking, AR C; part of the Bitmap Font Pack)
+- Steve Marchal's pixel-born serif: Regular and Bold only, 600 glyphs; no Text cut. Sister of NeueBit.
+- Samples mixed / sentence case; the fonts-in-use pages treat it as plain information carrier, reduced, not decoration.
+- Pairs well with: Editorial New, Neue Montreal, Object Sans, Pangram Sans.
+- Poster use (090 c3): Bold, sentence case, its stepped pixel edges kept (never smoothed); Neue Montreal Text for small type.

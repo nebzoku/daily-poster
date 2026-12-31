@@ -1,0 +1,197 @@
+{
+ "c1": {
+  "a": {
+   "bg": "#F5FAF7",
+   "field": "#13A05F",
+   "strip": "#A07D7D",
+   "type": "#3D0A12",
+   "text": "#3D0A12",
+   "hl": "#D45CFF",
+   "finish": "foil-flat",
+   "stock": "board",
+   "sublines": [
+    "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+    "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
+    "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
+   ],
+   "card": "#13A05F"
+  },
+  "b": {
+   "bg": "#F5FAF7",
+   "field": "#3D0A12",
+   "strip": "#13A05F",
+   "type": "#3D0A12",
+   "text": "#3D0A12",
+   "hl": "#D45CFF",
+   "finish": "foil-flat",
+   "stock": "board",
+   "sublines": [
+    "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+    "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
+    "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
+   ]
+  },
+  "c": {
+   "bg": "#E4F1EA",
+   "field": "#A07D7D",
+   "strip": "#3D0A12",
+   "type": "#3D0A12",
+   "text": "#3D0A12",
+   "hl": "#D45CFF",
+   "finish": "foil-flat",
+   "stock": "board",
+   "sublines": [
+    "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+    "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
+    "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
+   ]
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "field": "#1E1E1C",
+   "strip": "#9A9A96",
+   "type": "#1E1E1C",
+   "text": "#1E1E1C",
+   "hl": "#D45CFF",
+   "finish": "letterpress",
+   "stock": "uncoated",
+   "sublines": [
+    "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+    "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
+    "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
+   ],
+   "mono": true
+  },
+  "e": {
+   "bg": "#13A05F",
+   "field": "#000000",
+   "strip": "#9A9A96",
+   "type": "#000000",
+   "text": "#000000",
+   "hl": "#D45CFF",
+   "finish": "letterpress",
+   "stock": "board",
+   "sublines": [
+    "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+    "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
+    "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
+   ]
+  }
+ },
+ "c2": {
+  "a": {
+   "bg": "#3D0A12",
+   "mid": "#13A05F",
+   "dot": "#E4F1EA",
+   "type": "#E4F1EA",
+   "text": "#E4F1EA",
+   "hl": "#D45CFF",
+   "finish": "letterpress",
+   "stock": "rough",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+   "frame": 8
+  },
+  "b": {
+   "bg": "#13A05F",
+   "mid": "#3D0A12",
+   "dot": "#E4F1EA",
+   "type": "#E4F1EA",
+   "text": "#E4F1EA",
+   "hl": "#D45CFF",
+   "finish": "letterpress",
+   "stock": "rough",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour."
+  },
+  "c": {
+   "bg": "#3D0A12",
+   "mid": "#A07D7D",
+   "dot": "#13A05F",
+   "type": "#13A05F",
+   "text": "#E4F1EA",
+   "hl": "#D45CFF",
+   "finish": "letterpress",
+   "stock": "rough",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour."
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "mid": "#81817D",
+   "dot": "#21211D",
+   "type": "#21211D",
+   "text": "#21211D",
+   "hl": "#D45CFF",
+   "finish": "letterpress",
+   "stock": "rough",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+   "frame": 8,
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "bg": "#F5FAF7",
+   "ink": "#13A05F",
+   "type": "#3D0A12",
+   "text": "#3D0A12",
+   "fill": "#E4F1EA",
+   "hl": "#D45CFF",
+   "finish": "riso",
+   "stock": "smooth",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+   "droneCols": 5,
+   "droneRow": 3,
+   "slice": 0.5,
+   "minRun": 6,
+   "thr": 0.12
+  },
+  "b": {
+   "bg": "#F5FAF7",
+   "ink": "#3D0A12",
+   "type": "#13A05F",
+   "text": "#3D0A12",
+   "fill": "#E4F1EA",
+   "hl": "#D45CFF",
+   "finish": "riso",
+   "stock": "smooth",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+   "droneCols": 5,
+   "droneRow": 3,
+   "slice": 0.5,
+   "minRun": 6,
+   "thr": 0.12
+  },
+  "c": {
+   "bg": "#E4F1EA",
+   "ink": "#A07D7D",
+   "type": "#3D0A12",
+   "text": "#3D0A12",
+   "fill": "#F5FAF7",
+   "hl": "#D45CFF",
+   "finish": "riso",
+   "stock": "smooth",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+   "droneCols": 5,
+   "droneRow": 3,
+   "slice": 0.5,
+   "minRun": 6,
+   "thr": 0.12
+  },
+  "d": {
+   "bg": "#EEECE6",
+   "ink": "#7D7D79",
+   "type": "#242420",
+   "text": "#242420",
+   "fill": "#DDDDD9",
+   "hl": "#D45CFF",
+   "finish": "riso",
+   "stock": "smooth",
+   "subline": "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+   "droneCols": 5,
+   "droneRow": 3,
+   "slice": 0.5,
+   "minRun": 6,
+   "thr": 0.12,
+   "mono": true
+  }
+ }
+}

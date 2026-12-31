@@ -316,6 +316,46 @@ function counterOfN(f, size) {
   ws.sort((a, b) => a - b);
   return (_nCache[f] = ws.length ? ws[Math.floor(ws.length / 2)] : size * 0.2);
 }
+// Round 117 (Ben, 31 Dec: "you still aren't filling the s fully"): the liquid between two letters is a FLOOD FILL, not a
+// row-by-row distance: poured into the gap, it runs round serifs and spurs into every bay it can reach (behind the s's
+// terminals, under the r's arm, the g's bay), between the baseline and the x-height, never past the left letter's leftmost
+// point or the right letter's rightmost (nor further than capD under a capital's arm). Measured once per pair with the two
+// letters just touching; moving them apart by dx adds dx to every row, so volume(x) = Vc + dx.
+const _pairCache = {};
+function pairLiquid(f, size, ca, cb, capD) {
+  const key = f + '|' + ca + cb + '|' + capD; if (_pairCache[key]) return _pairCache[key];
+  const a = glyphProfile(ca, f, size), b = glyphProfile(cb, f, size), band = areaBand(ca + cb, f, size);
+  const win = Math.max(1, Math.round(size * 0.004 * K));
+  let off = -1e9;   // b's origin minus a's origin when the two just touch
+  for (let y = 0; y < b.rows; y++) { if (isNaN(b.L[y])) continue; for (let k = Math.max(0, y - win); k <= Math.min(a.rows - 1, y + win); k++) if (!isNaN(a.R[k])) off = Math.max(off, a.R[k] - b.L[y]); }
+  if (off < -1e8) off = a.x1 - b.x0;
+  const gpad = Math.ceil(size * 0.6), ox = 10 - a.x0, w = Math.ceil(ox + off + b.x1 + 10), h = Math.ceil(size * 1.9);
+  const c = document.createElement('canvas'); c.width = w * K; c.height = h * K; const g = c.getContext('2d'); g.scale(K, K);
+  g.font = f; g.fillStyle = '#fff'; g.fillText(ca, ox - 0 + 0 + (gpad - gpad), gpad + size * 1.1); // a's origin at ox - gpad + gpad
+  g.fillText(cb, ox + off, gpad + size * 1.1);
+  const d = g.getImageData(0, 0, c.width, c.height).data, CW = c.width;
+  // ink thickened by a pixel or two for the flood only, so a hairline (the join of a bowl and stem) seals its counter
+  const R2 = Math.max(1, Math.round(K)), M8 = new Uint8Array(CW * c.height);
+  for (let y = 0; y < c.height; y++) for (let x = 0; x < CW; x++) if (d[(y * CW + x) * 4 + 3] > 40)
+    for (let dy = -R2; dy <= R2; dy++) for (let dx = -R2; dx <= R2; dx++) { const yy = y + dy, xx = x + dx; if (yy >= 0 && yy < c.height && xx >= 0 && xx < CW) M8[yy * CW + xx] = 1; }
+  const ink = (x, y) => M8[y * CW + x] === 1;
+  // a few rows in from the x-height and baseline, so the liquid can't seep into a closed counter through the faint
+  // anti-aliased edge of a stroke
+  const tr = Math.max(2, Math.round(band.rows.length * 0.05)), rows = band.rows.slice(tr, band.rows.length - tr), r0 = rows[0], r1 = rows[rows.length - 1];
+  const xmin = Math.round((ox + Math.max(a.x0, a.x1 - capD)) * K), xmax = Math.round((ox + off + b.x1) * K);
+  // seed: the row with the widest gap
+  let seed = null, best = -1;
+  for (const y of rows) { const ae = isNaN(a.R[y]) ? ox + a.x0 : ox + a.R[y], bs = isNaN(b.L[y]) ? ox + off + b.x1 : ox + off + b.L[y]; if (bs - ae > best) { best = bs - ae; seed = [Math.round(((ae + bs) / 2) * K), y]; } }
+  let n = 0;
+  if (seed && !ink(seed[0], seed[1])) {
+    const seen = new Uint8Array(CW * c.height), st = [seed]; seen[seed[1] * CW + seed[0]] = 1;
+    while (st.length) { const [x, y] = st.pop(); n++;
+      for (const [nx, ny] of [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]]) {
+        if (nx < xmin || nx > xmax || ny < r0 || ny > r1) continue; const id = ny * CW + nx;
+        if (seen[id] || ink(nx, ny)) continue; seen[id] = 1; st.push([nx, ny]); } }
+  }
+  return (_pairCache[key] = { off, Vc: n / rows.length / K });
+}
 // The band area spacing reads: rows from the x-height to the baseline when the line has lowercase, else cap height.
 const _bandCache = {};
 function areaBand(text, f, size) {
@@ -355,20 +395,12 @@ function setOptical(text, o) {
       // from the baseline to the x-height, following each letter's outline (the pink shapes). Every pair holds the same
       // volume. An opening is filled only up to `depth` of the x-height from the letter's outer edge (a capital before
       // lowercase `capDepth`), so liquid doesn't run all the way into a c or under a long T bar.
-      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 10);   // Ben, 31 Dec: right up to the letter (the inside of the s, under the r, the g's bay)
-      const Dp = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.6) : D;
-      const rows = band.rows; let sum = 0;
-      for (const y of rows) {
-        const rr = isNaN(prev.p.R[y]) ? prev.p.x1 - Dp : Math.max(prev.p.R[y], prev.p.x1 - Dp);
-        const ll = isNaN(p.L[y]) ? p.x0 + D : Math.min(p.L[y], p.x0 + D);
-        sum += ll - (prev.x + rr);
-      }
-      const A0 = sum / rows.length, xc = -Math.min(...cs);        // xc: the two letters just touching
-      if (/[a-z]/.test(prev.ch) && /[a-z]/.test(ch)) contacts.push(xc + A0);   // the most liquid any lowercase pair holds when it can go no closer (a capital's arm, which can't be tucked under, doesn't set it)
-      // the volume every pair holds: the headline's own tightest-possible volume (areaR, found by areaFit) plus `gap`
-      // thousandths; straight serifed pairs, which can't come closer than their serifs, set it
-      const target = o.liquid != null ? counterOfN(f, size) * o.liquid : size * ((o.areaR ?? 0) + gap / 1000);
-      x = Math.max(target - A0, xc);                             // letters may touch, never overlap
+      const band = areaBand(text, f, size);
+      const capD = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.6) : 1e6;
+      const P = pairLiquid(f, size, prev.ch, ch, capD), xc = prev.x + P.off;
+      if (!pendingSpace && /[a-z]/.test(prev.ch) && /[a-z]/.test(ch)) contacts.push(P.Vc);
+      const target = size * ((o.areaR ?? 0) + gap / 1000);
+      x = pendingSpace ? xc : xc + Math.max(0, target - P.Vc);   // touching when the pair already holds more; across a word space the space alone, from touching
     } else {
       cs.sort((a, b) => a - b);
       const near = cs.slice(0, Math.max(1, Math.ceil(cs.length * 0.2)));

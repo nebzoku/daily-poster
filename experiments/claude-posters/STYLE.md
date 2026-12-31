@@ -41,16 +41,20 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   as a straight pair goes.
 - **What went wrong on the way (don't repeat):** an invented overall tightness pushed into every pair, serif tips forced into
   each other, and measuring only the middle of the x-height. Ben: "getting worse than where we started".
-- **What the liquid is** (Ben's screenshot from the video, pink shapes between the letters of "Kerning"; then "you need to go
-  right up to the letter when you measure the negative space": the inside of the s, under the r's arm, the g's bay): in each
-  gap, ALL the white between the two letters from the baseline to the x-height, right up to each letter's outline. Only a
-  capital before lowercase is limited (0.6 of the x-height under its arm), so the w sits under a T without crowding it.
-- **How tight:** an open letter (r, s, g) holds a lot of liquid even when it touches its neighbour, so the volume is chosen
-  from the lowercase pairs' volumes at touching: `fitQ` 1 = the most any pair holds (every pair matches exactly, the line
-  looser), lower = a quantile of them (tighter, and the pairs that can't get down to it touch). Plus `gap` thousandths.
-- **The tool:** `setOptical` / `inkSafe` with `space: 'area', fitQ` (`lib.js`: `areaFit`, `setOptical`). Ben is choosing from
-  a sheet with the pink drawn in (B fitQ 1, C 0.75, D 0.5, against A, the old setting). Until he does, headlines keep the old
-  setting; when he picks, set `C.space: 'area'`, `C.fitQ` and write it here.
+- **What the liquid is** (Ben's screenshot from the video, pink shapes between the letters of "Kerning"; then "go right up to
+  the letter": the inside of the s, under the r's arm, the g's bay; then "you still aren't filling the s fully"): a FLOOD
+  FILL poured into the gap between the baseline and the x-height. It runs round serifs and spurs into every bay it can reach
+  (behind the s's terminals), never past the left letter's leftmost point or the right letter's rightmost, and is stopped
+  by real strokes: the ink is thickened by a pixel for the fill so a hairline seals its counter, and the band is trimmed a
+  few rows in from the x-height and baseline (it leaked into the o, the d and the n through faint edge pixels). Under a
+  capital's arm it runs only 0.6 of the x-height, so the w sits under a T without crowding it. Not a row-by-row distance:
+  that stopped at the s's spurs and left the s too far from its neighbours.
+- **How tight:** an open letter holds a lot of liquid even when touching, so the volume is chosen from the lowercase pairs'
+  volumes at touching: `fitQ` 1 = the most any pair holds (every pair matches exactly), lower = a quantile (tighter; the
+  pairs that can't get down to it touch). Plus `gap` thousandths. Across a word space, the word space from touching.
+- **The tool:** `setOptical` / `inkSafe` with `space: 'area', fitQ` (`lib.js`: `pairLiquid` measures each pair once,
+  touching; `areaFit`, `setOptical`). Ben is choosing from a sheet with the pink drawn in (B fitQ 1, C 0.75, D 0.5, against
+  A). Until he does, headlines keep the old setting; when he picks, set `C.space: 'area'`, `C.fitQ` and write it here.
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

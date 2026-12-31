@@ -5,6 +5,7 @@
 // for source-handles.mjs and type-handles.mjs): a plain name adds nothing to the caption, so until then it is left out
 // and the morning message lists it under "Handles to find".
 export const MENTION_HANDLES = {
+  "Hong Kong": "discoverhongkong",   // Ben, 31 Dec 2026 (Hong Kong Tourism Board; linked from discoverhongkong.com/eng/hktb.html)
 };
 const tag = (name) => `@${MENTION_HANDLES[name].replace(/^@/, "")}`;
 const list = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);

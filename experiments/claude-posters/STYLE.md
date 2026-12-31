@@ -29,6 +29,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 115 (31 Dec 2026): small type starts on the margin and on grid lines, never indented
+- **Columns and blocks of small type sit on the margin or a grid line, not one fine-grid step in** (Ben, 31 Dec, on 090 1A,
+  where the furniture and three subline columns started at 32-grid column 1 to line up with the field: "move the labels to
+  align with margins rather than indent as you have"). The first column's ink edge sits exactly on the left margin; the
+  others start on the brief grid's quarter lines (32-grid columns 8, 16, 24) or another whole column line, even when a
+  shape nearby starts somewhere else. Check every small-type block's left edge against the margin before sending.
+- Also on 090 1: Bodoni Moda in its Black Italic (the brief's display face, sentence case) in place of the roman; italic cuts
+  are now registered in `lab/index.html` (`ITAL`) for faces that need them.
+
 ### Round 114 (30 Dec 2026): every reel looks like Daily Poster
 - **A round-up or one-off reel uses our own look, not the reference's and not a new one** (Ben, 30 Dec, on the first Picture to poster draft,
   a Neue Montreal title on black: it "should match the reels we have made so far ... and visually match the look and feel of the daily

@@ -23,6 +23,7 @@ export const TYPE_HANDLES = {
   "Maksym Kobuzan": "mkobuzan",   // Ben, 7 Dec 2026
   // "Luigi Gorlero": "",
   // "Nunzio Mazzaferro": "",
+  "Production Type": "productiontype",   // Ben, 31 Dec 2026 (checked: linked from productiontype.com/about)
 };
 
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

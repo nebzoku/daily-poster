@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-31",
+  "issue": 90,
+  "generatedAt": "2026-12-31T05:12:46.702Z",
+  "colour": {
+    "name": "Yellow",
+    "yesterday": "Lime",
+    "tomorrow": "Orange"
+  },
+  "story": {
+    "title": "Hong Kong lights up skies with its largest-ever drone show",
+    "summary": "Hong Kong marked the turn of the year with its largest drone show to date, sending 5,000 drones over the Victoria Harbour waterfront. The record display turned the night sky above the water into a canvas of moving light.",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+    "published": "2026-12-31T00:00:45.000Z",
+    "theme": "New Year lights and drones",
+    "mentions": [
+      "Victoria Harbour",
+      "Hong Kong"
+    ]
+  },
+  "headlines": [
+    "Twinkle Twinkle Little Drone",
+    "A Harbour Full of Stars",
+    "Five Thousand Lights Rewrite the Sky"
+  ],
+  "sublines": [
+    "Hong Kong staged its largest-ever drone show, with a record 5,000 aircraft flying over Victoria Harbour.",
+    "Choreographed swarms of lights painted the night sky above the waterfront as the old year turned.",
+    "Where fireworks once ruled the skyline, a new festive tradition of programmed light now draws the crowds."
+  ],
+  "palette": {
+    "name": "Christmas · Fir",
+    "colours": [
+      "#13A05F",
+      "#E4F1EA",
+      "#A07D7D",
+      "#3D0A12"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#13A05F",
+      "steps": [
+        "#0B7444",
+        "#0F8C53",
+        "#96C3A6",
+        "#CCDFD2"
+      ]
+    },
+    {
+      "colour": "#E4F1EA",
+      "steps": [
+        "#A7B1AC",
+        "#C9D4CE",
+        "#EDF5F1",
+        "#F5FAF7"
+      ]
+    },
+    {
+      "colour": "#A07D7D",
+      "steps": [
+        "#745A5A",
+        "#8C6D6D",
+        "#C3B2B2",
+        "#DFD7D7"
+      ]
+    },
+    {
+      "colour": "#3D0A12",
+      "steps": [
+        "#2A050A",
+        "#35080E",
+        "#9C9596",
+        "#CECCCC"
+      ]
+    }
+  ],
+  "festive": {
+    "day": 8,
+    "of": 12,
+    "title": "The Twelve Posters of Christmas",
+    "name": "Fir",
+    "wheel": [
+      [
+        "Holly",
+        "#D7263D"
+      ],
+      [
+        "Spruce",
+        "#1E9E5A"
+      ],
+      [
+        "Cranberry",
+        "#B3123E"
+      ],
+      [
+        "Ivy",
+        "#3FAE49"
+      ],
+      [
+        "Poinsettia",
+        "#E8323C"
+      ],
+      [
+        "Mistletoe",
+        "#8CC63F"
+      ],
+      [
+        "Robin",
+        "#E04A2F"
+      ],
+      [
+        "Fir",
+        "#13A05F"
+      ],
+      [
+        "Ruby",
+        "#C21E56"
+      ],
+      [
+        "Mint",
+        "#3DDC97"
+      ],
+      [
+        "Scarlet",
+        "#F0302A"
+      ],
+      [
+        "Laurel",
+        "#4C9A2A"
+      ]
+    ]
+  },
+  "type": {
+    "id": "bodoni-moda",
+    "display": "Bodoni Moda",
+    "text": "Jost",
+    "reason": "Bodoni's sharp high-contrast strokes echo points of light against a dark sky, while Jost adds a clean, modern note for the technology.",
+    "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda&family=Jost&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Bodoni+Moda",
+    "textUrl": "https://fonts.google.com/specimen/Jost"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "unsplash:4e0LMA9VBK0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "gray concrete bridge over river near buildings with lights",
+      "credit": "Maximalfocus",
+      "creditUrl": "https://unsplash.com/@maximalfocus?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/gray-concrete-bridge-over-river-near-buildings-with-lights-4e0LMA9VBK0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "gray concrete bridge over river near buildings with lights",
+      "thumb": "https://images.unsplash.com/photo-1579182298681-5d4e1e15e595?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmlnaHQlMjBoYXJib3VyJTIwbGlnaHRzfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1579182298681-5d4e1e15e595?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8bmlnaHQlMjBoYXJib3VyJTIwbGlnaHRzfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-31/design-01-2160.jpg"
+    },
+    {
+      "id": "met:681648",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Fireworks display, Nuremberg, 1659, 1659",
+      "credit": "Anonymous",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/681648",
+      "page": "https://www.metmuseum.org/art/collection/search/681648",
+      "alt": "Fireworks display, Nuremberg, 1659",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP855437.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP855437.jpg",
+      "local": "media/2026-12-31/image-02-2160.jpg"
+    },
+    {
+      "id": "unsplash:MU8bb2XiXhk",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Red lanterns floating in the dark night sky",
+      "credit": "ren hosoya",
+      "creditUrl": "https://unsplash.com/@hosoya_08?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-lanterns-floating-in-the-dark-night-sky-MU8bb2XiXhk?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Red lanterns floating in the dark night sky",
+      "thumb": "https://images.unsplash.com/photo-1762996568654-469f10915e84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwbGFudGVybnMlMjBuaWdodHxlbnwxfHx8fDE3OTg2OTM5Njd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1762996568654-469f10915e84?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwbGFudGVybnMlMjBuaWdodHxlbnwxfHx8fDE3OTg2OTM5Njd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-31/design-03-2160.jpg"
+    },
+    {
+      "id": "met:439343",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Copenhagen Harbor by Moonlight, 1846",
+      "credit": "Johan Christian Dahl",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/439343",
+      "page": "https://www.metmuseum.org/art/collection/search/439343",
+      "alt": "Copenhagen Harbor by Moonlight",
+      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-17567-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-17567-001.jpg",
+      "local": "media/2026-12-31/image-04-2160.jpg"
+    },
+    {
+      "id": "met:338824",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "City Square with Fireworks, ca. 1796",
+      "credit": "Dirk Langendijk",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/338824",
+      "page": "https://www.metmuseum.org/art/collection/search/338824",
+      "alt": "City Square with Fireworks",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP800456.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP800456.jpg",
+      "local": "media/2026-12-31/image-05-2160.jpg"
+    },
+    {
+      "id": "unsplash:vCLIdtQOiyY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Many glowing red paper lanterns hanging against a dark night sky",
+      "credit": "Tyler Zhang",
+      "creditUrl": "https://unsplash.com/@tylerzhang?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glowing-red-paper-lanterns-at-night-vCLIdtQOiyY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Many glowing red paper lanterns hanging against a dark night sky",
+      "thumb": "https://images.unsplash.com/photo-1792729708551-49831ef1363a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cmVkJTIwbGFudGVybnMlMjBuaWdodHxlbnwxfHx8fDE3OTg2OTM5Njd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1792729708551-49831ef1363a?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8cmVkJTIwbGFudGVybnMlMjBuaWdodHxlbnwxfHx8fDE3OTg2OTM5Njd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-31/design-06-2160.jpg"
+    },
+    {
+      "id": "met:356804",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Fireworks at Hemissem, ca. 1650",
+      "credit": "Wenceslaus Hollar",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/356804",
+      "page": "https://www.metmuseum.org/art/collection/search/356804",
+      "alt": "Fireworks at Hemissem",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP824093.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP824093.jpg",
+      "local": "media/2026-12-31/image-07-2160.jpg"
+    },
+    {
+      "id": "met:11136",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Searchlight on Harbor Entrance, Santiago de Cuba, 1902",
+      "credit": "Winslow Homer",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/11136",
+      "page": "https://www.metmuseum.org/art/collection/search/11136",
+      "alt": "Searchlight on Harbor Entrance, Santiago de Cuba",
+      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-21455-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/ad/original/DP-21455-001.jpg",
+      "local": "media/2026-12-31/image-08-2160.jpg"
+    },
+    {
+      "id": "unsplash:NQu4TOc1bic",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Boats docked in a harbor at night with city lights",
+      "credit": "Marcel Zeidler",
+      "creditUrl": "https://unsplash.com/@marcel_z0211?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/boats-docked-in-a-harbor-at-night-with-city-lights-NQu4TOc1bic?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Boats docked in a harbor at night with city lights",
+      "thumb": "https://images.unsplash.com/photo-1771864618452-0acd1ac75d64?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBoYXJib3VyJTIwbGlnaHRzfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1771864618452-0acd1ac75d64?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8bmlnaHQlMjBoYXJib3VyJTIwbGlnaHRzfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-31/design-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:tqk8_K4N-2Q",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "Many glowing red paper lanterns with black Chinese calligraphy hanging in a dark space",
+      "credit": "Tove Liv",
+      "creditUrl": "https://unsplash.com/@toveliv?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/glowing-red-paper-lanterns-with-calligraphy-tqk8_K4N-2Q?utm_source=daily_poster&utm_medium=referral",
+      "alt": "Many glowing red paper lanterns with black Chinese calligraphy hanging in a dark space",
+      "thumb": "https://images.unsplash.com/photo-1794199842382-e6ee9821e15d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwbGFudGVybnMlMjBuaWdodHxlbnwxfHx8fDE3OTg2OTM5Njd8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1794199842382-e6ee9821e15d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwbGFudGVybnMlMjBuaWdodHxlbnwxfHx8fDE3OTg2OTM5Njd8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2026-12-31/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:FXfUYwQi9lc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fairy lights",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2OTM5NzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2OTM5NzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-31/design-11-2160.jpg"
+    },
+    {
+      "id": "unsplash:nk6vQ7Ma-Kw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "turned on string light",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2OTM5NzN8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2OTM5NzN8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2026-12-31/design-12-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:lyS_arBjx8s",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "a bird perched on top of a pine tree",
+      "credit": "Toru Wa",
+      "creditUrl": "https://unsplash.com/@toruwa?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-bird-perched-on-top-of-a-pine-tree-lyS_arBjx8s?utm_source=daily_poster&utm_medium=referral",
+      "alt": "a bird perched on top of a pine tree",
+      "thumb": "https://images.unsplash.com/photo-1682627029529-8941a5481528?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluZSUyMG5lZWRsZXMlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1682627029529-8941a5481528?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8cGluZSUyMG5lZWRsZXMlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:6a3nqQ1YwBw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "dark textured plaster wall",
+      "credit": "Annie Spratt",
+      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/dark-textured-plaster-wall-6a3nqQ1YwBw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "dark textured plaster wall",
+      "thumb": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZGFyayUyMHZlbHZldCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NjkzOTY3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1585314062340-f1a5a7c9328d?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZGFyayUyMHZlbHZldCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NjkzOTY3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODY5Mzk2N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:velour_velvet",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Velour Velvet",
+      "credit": "colormass, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/velour_velvet",
+      "page": "https://polyhaven.com/a/velour_velvet",
+      "alt": "Velour Velvet texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/velour_velvet.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/velour_velvet/velour_velvet_diff_2k.jpg",
+      "local": "media/2026-12-31/texture-04-2160.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "quadcopter drone",
+      "material": "brushed aluminium",
+      "image": "media/2026-12-31/object-1.png",
+      "thumb": "media/2026-12-31/object-1-thumb.png",
+      "model": {
+        "title": "Quadcopter drone",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-ca8f0f70a1014e77a6777dc248e9bf5a",
+        "licence": "CC Attribution",
+        "creator": "Annelida",
+        "creatorUrl": "https://sketchfab.com/Annelida"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "junk boat",
+      "material": "weathered dark wood and brass",
+      "image": "media/2026-12-31/object-2.png",
+      "thumb": "media/2026-12-31/object-2-thumb.png",
+      "model": {
+        "title": "Chinese Junk Ship",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-a331d56c34ff4d958763114dc8e7c275",
+        "licence": "CC Attribution",
+        "creator": "Nisa Nurul Azizah",
+        "creatorUrl": "https://sketchfab.com/nisanurulazizah"
+      },
+      "texture": {
+        "title": "Dark Wooden Planks",
+        "url": "https://polyhaven.com/a/dark_wooden_planks"
+      }
+    },
+    {
+      "name": "lighthouse",
+      "material": "weathered concrete",
+      "image": "media/2026-12-31/object-3.png",
+      "thumb": "media/2026-12-31/object-3-thumb.png",
+      "model": {
+        "title": "Old Lighthouse",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-19e1ff049db74dc8b6173976417c1048",
+        "licence": "CC Attribution",
+        "creator": "Nirved Kamble",
+        "creatorUrl": "https://sketchfab.com/nirved"
+      },
+      "texture": {
+        "title": "Brushed Concrete ",
+        "url": "https://polyhaven.com/a/brushed_concrete"
+      }
+    }
+  ]
+}

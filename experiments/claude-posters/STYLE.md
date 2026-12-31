@@ -43,7 +43,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   or a diagonal adds only a little; letters may touch (minGap 0, the contact check is exact, and `inkSafe` doesn't pry
   touching letters apart). Start at `gap: 115` (the width solver re-tunes it to fit the measure) and judge at 1:1 and from a
   distance: Fr, Tr, Tw tucked under the arm, i-d as open as i-m. `pairGaps(t)` still logs each pair.
-- First used on 090 1 (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set before it posted.
+- **A capital before lowercase tucks in further** (Ben, same day: "the gap is still too big between Tw"): when the left letter
+  is a capital and the right one lowercase, the capital's opening counts `capDepth` (0.9 of the x-height) instead of 0.22,
+  so the lowercase slides under a T, F, P, Y, V or W arm until it nearly touches. Check Tw, Tr, Fr, Ty at 1:1.
+- First used on 090 1 (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set before it posted; 089 2A re-set to
+  compare (colourway a2, not reposted).
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

@@ -36,10 +36,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   letter. Only for serif headlines set in sentence case.
 - **What works** (Ben, 31 Dec: "this approach defo better", chose G): keep the FONT'S OWN spacing and kerning (the type
   designer has already balanced that liquid, letter by letter) and tighten it evenly: tracking -40 thousandths of an em.
-  After a capital whose arm overhangs (T, F, P, V, W, Y) the next lowercase tucks in 30 more (Ben: "Tw of Twinkle still a
-  little loose"). Word spaces as the font sets them; on 090 1E Ben preferred "little drone" spaced normally and a little
-  short of the right margin to a spread word space.
-- **How:** `inkSafe` / `setOptical` with `space: 'font', gap: -40` (`setFont` in `lib.js`; `capTuck` -30 by default,
+  After a capital whose arm overhangs (T, F, P, V, W, Y) the next lowercase tucks in 45 more (Ben: "Tw of Twinkle still a
+  little loose" at 0, then "a little closer still" at 30).
+- **Word spaces as the font sets them, always** (Ben, 31 Dec, on 090 1E's "little drone", then for every run): never open
+  the word space to push the widest line to the margin; if it falls a little short, it falls short.
+- **How:** `inkSafe` / `setOptical` with `space: 'font', gap: -40` (`setFont` in `lib.js`; `capTuck` -45 by default,
   `kern` for any pair Ben points out). The tracking stays fixed; the width solver changes only the size.
 - **What failed first (don't repeat):** rebuilding every gap from geometry (`space: 'area'`, `pairLiquid`, still in
   `lib.js` for reference): measured row by row it stopped at the s's spurs; as a flood fill it matched every gap's volume

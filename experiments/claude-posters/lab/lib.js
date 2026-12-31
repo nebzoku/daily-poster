@@ -441,7 +441,7 @@ function pairGaps(t) {
 // in thousandths of an em (Ben chose -40). After a capital whose arm overhangs (T, F, P, V, W, Y) the next lowercase letter
 // tucks in `capTuck` thousandths more (Ben: the Tw of Twinkle still a little loose at -40). `kern` still nudges letter i.
 function setFont(text, o, f) {
-  const { size, gap = -40, kern = {}, capTuck = -30 } = o;
+  const { size, gap = -40, kern = {}, capTuck = -45 } = o;   // -30 still a little loose on Tw (Ben, 31 Dec)
   const m = document.createElement('canvas').getContext('2d'); m.font = f; m.fontKerning = 'normal';
   const xs = []; let first = null, tuck = 0, k = 0, ci = 0;
   for (let i = 0; i < text.length; i++) {

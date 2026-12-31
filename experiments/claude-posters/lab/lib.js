@@ -330,7 +330,7 @@ function setOptical(text, o) {
   // rows either side a shape can reach across; area spacing (Round 117) checks real contact only, so an r or w can tuck
   // under a T or F arm
   const win = Math.max(1, Math.round(size * (o.space === 'area' ? 0.004 : 0.08) * K));
-  const xs = []; let prev = null, px = 0, pendingSpace = 0;
+  const xs = []; let prev = null, px = 0, pendingSpace = 0, contactMax = -1e9;
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
     if (ch === ' ') { pendingSpace += size * word; continue; }
@@ -351,23 +351,24 @@ function setOptical(text, o) {
       // letter's right edge to the next one's left edge, every opening (under a T or F arm, a bowl, a diagonal) counted
       // only up to `depth` of the band's height from the letter's outermost point; the pair is placed so the MEAN gap
       // (the white area / band height) is the same for every pair. Stems may touch to get there (minGap defaults to 0).
-      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.22);
-      // a capital before lowercase (T, F, P, Y, V, W over x-height letters): the open space under its arm reads as part
-      // of the word's white, so it counts deeper and the lowercase tucks in (Ben, 31 Dec: "Tw" too loose, then 0.9 too close)
+      // Ben, 31 Dec 2026 (STYLE Round 117, his screenshot of the video): the liquid is the white between the two letters
+      // from the baseline to the x-height, following each letter's outline (the pink shapes). Every pair holds the same
+      // volume. An opening is filled only up to `depth` of the x-height from the letter's outer edge (a capital before
+      // lowercase `capDepth`), so liquid doesn't run all the way into a c or under a long T bar.
+      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.15);
       const Dp = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.6) : D;
-      // liquid poured between the two letters from the baseline to the x-height: each row's white, every opening filled
-      // only up to its depth (D) from the letter's outer edge
       const rows = band.rows; let sum = 0;
       for (const y of rows) {
         const rr = isNaN(prev.p.R[y]) ? prev.p.x1 - Dp : Math.max(prev.p.R[y], prev.p.x1 - Dp);
         const ll = isNaN(p.L[y]) ? p.x0 + D : Math.min(p.L[y], p.x0 + D);
         sum += ll - (prev.x + rr);
       }
-      // the gap holds the same liquid as the n's counter, times `liquid` (a touch less outside than inside); with no
-      // liquid given, the old `gap` target (thousandths of the size) is used
-      const target = o.liquid != null ? counterOfN(f, size) * o.liquid : size * gap / 1000;
-      x = target - sum / rows.length;
-      x = Math.max(x, size * Math.max(0, o.minGap ?? 0) / 1000 - Math.min(...cs));   // letters may touch, never overlap
+      const A0 = sum / rows.length, xc = -Math.min(...cs);        // xc: the two letters just touching
+      if (/[a-z]/.test(prev.ch) && /[a-z]/.test(ch)) contactMax = Math.max(contactMax, xc + A0);   // the most liquid any lowercase pair holds when it can go no closer (a capital's arm, which can't be tucked under, doesn't set it)
+      // the volume every pair holds: the headline's own tightest-possible volume (areaR, found by areaFit) plus `gap`
+      // thousandths; straight serifed pairs, which can't come closer than their serifs, set it
+      const target = o.liquid != null ? counterOfN(f, size) * o.liquid : size * ((o.areaR ?? 0) + gap / 1000);
+      x = Math.max(target - A0, xc);                             // letters may touch, never overlap
     } else {
       cs.sort((a, b) => a - b);
       const near = cs.slice(0, Math.max(1, Math.ceil(cs.length * 0.2)));
@@ -384,7 +385,7 @@ function setOptical(text, o) {
   const pad = size * 0.6, c = canvas(inkW + pad * 2, size * 1.6 + pad * 2), g = c.g;
   const base = pad + size * 1.15; g.font = f; g.fillStyle = '#fff';
   [...chars].forEach((ch, i) => g.fillText(ch, pad + xs[i], base));
-  return { c, box: inkBox(c), base, text, o, xs, pad };
+  return { c, box: inkBox(c), base, text, o, xs, pad, contactMax };
 }
 // Per-pair spacing of a set line, for judging kerning: the nearest distance between each pair of letters (px) and the
 // mean open gap across the cap band, deep openings counted only up to 10% of the size (roughly the area the eye reads).
@@ -402,7 +403,15 @@ function pairGaps(t) {
   return out.join('  ');
 }
 // One size for every line, set optically; size found so the widest line is maxW.
+// Round 117: before setting a serif sentence-case headline with space 'area', find the volume every pair will hold: the
+// largest a pair needs when its letters just touch, over all the lines, so every pair can match it.
+function areaFit(texts, o) {
+  if (o.space !== 'area' || o.areaR != null || o.liquid != null) return o;
+  const s = o.size || 200, r = Math.max(...texts.map((t) => setOptical(t, { ...o, size: s, areaR: 10 }).contactMax)) / s;
+  return { ...o, areaR: r, gap: o.gap ?? 0, minGap: 0 };
+}
 function sameOptical(texts, o, maxW) {
+  o = areaFit(texts, o);
   let size = o.size || 200;
   for (let k = 0; k < 3; k++) { const ws = texts.map((t) => setOptical(t, { ...o, size }).box.w); size *= maxW / Math.max(...ws); }
   return { size, lines: texts.map((t) => setOptical(t, { ...o, size })) };
@@ -650,6 +659,7 @@ const snap8 = (s) => Math.max(8, Math.floor(s / 8) * 8);
 // so the tracking (gap between letters, never the glyphs) is solved to bring the widest line back to the margins.
 // Tries the multiple of 8 above first (tighter tracking), then the one below (looser).
 function sameOptical8(texts, o, maxW, { loosen = null } = {}) {
+  o = areaFit(texts, o);
   // Size on a multiple of 8. Snapping changes the width, so the tracking is re-solved to bring the widest line back to
   // maxW, but only within limits: it may TIGHTEN freely (down to minGap) and LOOSEN by at most `loosen` thousandths of
   // an em. Small type gets gappy fast, so it would rather fall a few px short of maxW than open up.
@@ -785,6 +795,7 @@ function inkSafe(texts, o, maxW, ink = { preset: 'letterpress', wear: 0.35, spre
   // Keep the tight tracking and make the INK behave: print each line and count its letters; if any have merged, first
   // thin the ink (lower spread: the ink bleeds a fixed number of pixels, which matters more the smaller the type), and
   // only if that isn't enough, raise the minimum gap a little. Returns the lines AND the ink to print them with.
+  o = areaFit(texts, o);
   const r = sameOptical8(texts, o, maxW);
   // tested with a little more ink than will be used and on two seeds, so a different seed on the poster can't close a
   // gap the test left open (053: the E and A of NEAR touched)

@@ -41,11 +41,18 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   as a straight pair goes.
 - **What went wrong on the way (don't repeat):** an invented overall tightness pushed into every pair, serif tips forced into
   each other, and measuring only the middle of the x-height. Ben: "getting worse than where we started".
-- **The tool:** `setOptical` / `inkSafe` with `space: 'area', liquid: k` (`lib.js`, `counterOfN`): the liquid from the
-  baseline to the x-height between each pair, every opening counted up to 0.22 of the x-height from the letter's edge (a
-  capital before lowercase 0.6, so a w can sit under a T), equal to k times the n's counter; letters may touch, never overlap.
-  Ben is choosing k from a sheet (B 0.7, C 0.85, D 1.0 against A, the old setting). Until he does, headlines keep the old
-  setting; when he picks, set `C.space: 'area', C.liquid: k` and write k here.
+- **What the liquid is** (Ben's screenshot from the video, pink shapes between the letters of "Kerning"): in each gap, the white
+  between the two letters from the baseline to the x-height, following each letter's outline and running only a little way
+  into an opening (0.15 of the x-height past the letter's outermost point; a capital before lowercase 0.6, so the r or w
+  can sit under an F or T arm). Every gap holds the same volume. Deep fills (0.5) let the liquid run into the s's curves and
+  under the t's bar and pushed everything apart; don't.
+- **How tight:** the volume is the tightest any lowercase pair can manage: the most liquid a lowercase pair still holds when
+  its letters just touch (straight serifed pairs, m-i, d-n, whose serifs meet first, usually set it), plus `gap` thousandths.
+  Then every other pair is placed to hold exactly that. Letters may touch, never overlap.
+- **The tool:** `setOptical` / `inkSafe` with `space: 'area'` (`lib.js`: `areaFit` finds the volume over all the lines,
+  `setOptical` places each pair). Ben is choosing the strength from a sheet with the pink drawn in (B: gap 0, C: 10, D: 20,
+  against A, the old setting). Until he does, headlines keep the old setting; when he picks, set `C.space: 'area'` and
+  `C.gap` and write it here.
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

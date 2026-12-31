@@ -49,12 +49,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   few rows in from the x-height and baseline (it leaked into the o, the d and the n through faint edge pixels). Under a
   capital's arm it runs only 0.6 of the x-height, so the w sits under a T without crowding it. Not a row-by-row distance:
   that stopped at the s's spurs and left the s too far from its neighbours.
-- **How tight:** an open letter holds a lot of liquid even when touching, so the volume is chosen from the lowercase pairs'
-  volumes at touching: `fitQ` 1 = the most any pair holds (every pair matches exactly), lower = a quantile (tighter; the
-  pairs that can't get down to it touch). Plus `gap` thousandths. Across a word space, the word space from touching.
+- **Every gap holds the same liquid, at every tightness** (Ben: "that's the whole point"). So the tightest setting is the one
+  where the pair that holds the most liquid when its letters touch is touching and every other pair is filled to match it.
+  In Editorial Old that is a straight serifed pair (m-i, n-i, d-n, g-h: about 29 px at 150 px, their serifs meeting first);
+  tighter than that is impossible without overlapping letters. Looser settings add the same amount to every gap (`gap`
+  thousandths). Never let some pairs touch below the volume (fitQ under 1 is retired).
 - **The tool:** `setOptical` / `inkSafe` with `space: 'area', fitQ` (`lib.js`: `pairLiquid` measures each pair once,
-  touching; `areaFit`, `setOptical`). Ben is choosing from a sheet with the pink drawn in (B fitQ 1, C 0.75, D 0.5, against
-  A). Until he does, headlines keep the old setting; when he picks, set `C.space: 'area'`, `C.fitQ` and write it here.
+  touching; `areaFit`, `setOptical`). Ben is choosing from B (gap 0), B+ (12), B++ (24). Until he does, headlines keep the old setting; when he picks, set `C.space: 'area'`, `C.fitQ` and write it here.
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

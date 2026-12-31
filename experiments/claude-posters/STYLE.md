@@ -57,6 +57,12 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **The tool:** `setOptical` / `inkSafe` with `space: 'area', fitQ` (`lib.js`: `pairLiquid` measures each pair once,
   touching; `areaFit`, `setOptical`). Ben is choosing from B (gap 0), B+ (12), B++ (24). Until he does, headlines keep the old setting; when he picks, set `C.space: 'area'`, `C.fitQ` and write it here.
 
+- **Ben, after the equal-liquid sheets (B, B+, B++): "still none of them"** (too loose overall, rounds too far, specific
+  pairs wrong, and the liquid still not measured the way he means). Next on trial: keep the font's OWN spacing and kerning
+  (the type designer has already balanced the white letter by letter) and tighten it evenly with tracking (canvas
+  `letterSpacing`, `fontKerning: 'normal'`), then fix only the pairs Ben points out. Sheet sent 31 Dec: E as drawn, F -20,
+  G -40, H -60 thousandths of an em. 1E posted 1 Jan with the old setting (Ben's call) while this is decided.
+
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle
   of the drone and then stretch it downwards to create the lines"). The first reel dropped the bands in as one finished step.

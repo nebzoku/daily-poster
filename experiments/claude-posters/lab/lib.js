@@ -367,6 +367,7 @@ function areaBand(text, f, size) {
 function setOptical(text, o) {
   const { font, size, weight = 400, style = 'normal', gap = 40, minGap = 18, word = 0.32, kern = {} } = o;
   const f = `${style} ${weight} ${size}px "${font}"`;
+  if (o.space === 'font') return setFont(text, o, f);
   // rows either side a shape can reach across; area spacing (Round 117) checks real contact only, so an r or w can tuck
   // under a T or F arm
   const win = Math.max(1, Math.round(size * (o.space === 'area' ? 0.004 : 0.08) * K));
@@ -435,6 +436,29 @@ function pairGaps(t) {
   return out.join('  ');
 }
 // One size for every line, set optically; size found so the widest line is maxW.
+// Ben, 31 Dec 2026 (STYLE Round 117): serif headlines in sentence case keep the FONT'S OWN spacing and kerning (the type
+// designer has already balanced the white between every pair) and are tightened evenly by tracking: `gap` is the tracking
+// in thousandths of an em (Ben chose -40). After a capital whose arm overhangs (T, F, P, V, W, Y) the next lowercase letter
+// tucks in `capTuck` thousandths more (Ben: the Tw of Twinkle still a little loose at -40). `kern` still nudges letter i.
+function setFont(text, o, f) {
+  const { size, gap = -40, kern = {}, capTuck = -30 } = o;
+  const m = document.createElement('canvas').getContext('2d'); m.font = f; m.fontKerning = 'normal';
+  const xs = []; let first = null, tuck = 0, k = 0, ci = 0;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i]; if (ch === ' ') continue;
+    if (i > 0 && /[TFPVWY]/.test(text[i - 1]) && /[a-z]/.test(ch)) tuck += capTuck * size / 1000;
+    const p = glyphProfile(ch, f, size);
+    let x = m.measureText(text.slice(0, i)).width + i * gap * size / 1000 + tuck;
+    if (first == null) first = x + p.x0;
+    x -= first; ci++; x += (kern[ci - 1] || 0) * size / 1000; xs.push(x);
+  }
+  const chars = text.replace(/ /g, ''), last = glyphProfile(chars[chars.length - 1], f, size);
+  const inkW = xs[xs.length - 1] + last.x1;
+  const pad = size * 0.6, c = canvas(inkW + pad * 2, size * 1.6 + pad * 2), g = c.g;
+  const base = pad + size * 1.15; g.font = f; g.fillStyle = '#fff';
+  [...chars].forEach((ch, i) => g.fillText(ch, pad + xs[i], base));
+  return { c, box: inkBox(c), base, text, o, xs, pad };
+}
 // Round 117: before setting a serif sentence-case headline with space 'area', find the volume every pair will hold: the
 // largest a pair needs when its letters just touch, over all the lines, so every pair can match it.
 function areaFit(texts, o) {
@@ -701,7 +725,7 @@ function sameOptical8(texts, o, maxW, { loosen = null } = {}) {
   const { size } = sameOptical(texts, o, maxW), g0 = o.gap ?? 40;
   const widest = (s, gap) => Math.max(...texts.map((t) => setOptical(t, { ...o, size: s, gap }).box.w));
   for (const s of [Math.ceil(size / 8) * 8, snap8(size)]) {
-    let lo = (o.minGap ?? 18) - 0.001, hi = g0 + (loosen ?? (s >= 120 ? 30 : 6));   // big type can take a little more
+    let lo = (o.space === 'font' ? g0 : (o.minGap ?? 18)) - 0.001, hi = o.space === 'font' ? g0 : g0 + (loosen ?? (s >= 120 ? 30 : 6));   // big type can take a little more; the font's own spacing keeps its chosen tracking
     if (widest(s, lo) > maxW + 0.5) continue;                     // too wide even at the tightest: try the smaller size
     if (widest(s, hi) < maxW - 0.5) { const lines = texts.map((t) => setOptical(t, { ...o, size: s, gap: hi })); return { size: s, gap: hi, lines }; }
     for (let k = 0; k < 18; k++) { const mid = (lo + hi) / 2; if (widest(s, mid) > maxW) hi = mid; else lo = mid; }
@@ -842,7 +866,7 @@ function inkSafe(texts, o, maxW, ink = { preset: 'letterpress', wear: 0.35, spre
   const merged = (lines, k) => lines.some((t) => [7, 55].some((sd) => blobs(t.c) > blobs(printed(t.c, k, sd))));
   let k = { ...ink };
   for (const sp of viaPF ? [ink.spread] : [ink.spread, 0.18, 0.12, 0.07, 0.03]) { k = { ...ink, spread: Math.min(ink.spread, sp) }; if (!merged(r.lines, k)) return { ...r, o, ink: k }; }
-  if (o.space === 'area') return { ...r, o, ink: k };   // Round 117: letters may touch for an even rhythm; don't pry them apart
+  if (o.space === 'area' || o.space === 'font') return { ...r, o, ink: k };   // Round 117: letters may touch for an even rhythm; don't pry them apart
   let oo = { ...o };
   for (let i = 0; i < 6; i++) { oo = { ...oo, minGap: (oo.minGap ?? 18) + 3 }; const r2 = sameOptical8(texts, oo, maxW); if (!merged(r2.lines, k)) return { ...r2, o: oo, ink: k }; }
   return { ...sameOptical8(texts, oo, maxW), o: oo, ink: k };

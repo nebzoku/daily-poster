@@ -29,39 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
-### Round 117 (31 Dec 2026, in progress): serif headlines in sentence case are spaced by the white between whole letters
-- **Balance the negative space between whole letters, not the gaps between stems** (Ben, 31 Dec, on 089 2A Frost at Midnight:
-  "the i and d of midnight are much closer together than i and m if you look at the negative space between the letters ...
-  it's ok for stems to touch to achieve a balanced harmony"; and "we tend to give letter combos like Tr or Fr or Tw too much
-  space because of the additional negative space the capital T or F brings"). Only for serif headlines set in sentence case
-  (Ben: "that's where I'm noticing it the most").
-- **Think of liquid poured into the gaps** (Ben, pointing to a video on spacing): each gap between two letters should hold the
-  same volume as the others, and as the inside of the n (Gunnar Briem's version: "the same volume of water that filled the
-  counters should also fill the gaps between the letters"). Proximity still matters: where two serifs meet, that is as close
-  as a straight pair goes.
-- **What went wrong on the way (don't repeat):** an invented overall tightness pushed into every pair, serif tips forced into
-  each other, and measuring only the middle of the x-height. Ben: "getting worse than where we started".
-- **What the liquid is** (Ben's screenshot from the video, pink shapes between the letters of "Kerning"; then "go right up to
-  the letter": the inside of the s, under the r's arm, the g's bay; then "you still aren't filling the s fully"): a FLOOD
-  FILL poured into the gap between the baseline and the x-height. It runs round serifs and spurs into every bay it can reach
-  (behind the s's terminals), never past the left letter's leftmost point or the right letter's rightmost, and is stopped
-  by real strokes: the ink is thickened by a pixel for the fill so a hairline seals its counter, and the band is trimmed a
-  few rows in from the x-height and baseline (it leaked into the o, the d and the n through faint edge pixels). Under a
-  capital's arm it runs only 0.6 of the x-height, so the w sits under a T without crowding it. Not a row-by-row distance:
-  that stopped at the s's spurs and left the s too far from its neighbours.
-- **Every gap holds the same liquid, at every tightness** (Ben: "that's the whole point"). So the tightest setting is the one
-  where the pair that holds the most liquid when its letters touch is touching and every other pair is filled to match it.
-  In Editorial Old that is a straight serifed pair (m-i, n-i, d-n, g-h: about 29 px at 150 px, their serifs meeting first);
-  tighter than that is impossible without overlapping letters. Looser settings add the same amount to every gap (`gap`
-  thousandths). Never let some pairs touch below the volume (fitQ under 1 is retired).
-- **The tool:** `setOptical` / `inkSafe` with `space: 'area', fitQ` (`lib.js`: `pairLiquid` measures each pair once,
-  touching; `areaFit`, `setOptical`). Ben is choosing from B (gap 0), B+ (12), B++ (24). Until he does, headlines keep the old setting; when he picks, set `C.space: 'area'`, `C.fitQ` and write it here.
-
-- **Ben, after the equal-liquid sheets (B, B+, B++): "still none of them"** (too loose overall, rounds too far, specific
-  pairs wrong, and the liquid still not measured the way he means). Next on trial: keep the font's OWN spacing and kerning
-  (the type designer has already balanced the white letter by letter) and tighten it evenly with tracking (canvas
-  `letterSpacing`, `fontKerning: 'normal'`), then fix only the pairs Ben points out. Sheet sent 31 Dec: E as drawn, F -20,
-  G -40, H -60 thousandths of an em. 1E posted 1 Jan with the old setting (Ben's call) while this is decided.
+### Round 117 (31 Dec 2026): serif headlines in sentence case keep the font's own spacing, tracked -40
+- **Ben's note** (on 089 2A Frost at Midnight): balance the negative space between whole letters, not the gaps between stems;
+  "the i and d of midnight are much closer together than i and m"; and Tr, Fr, Tw got too much space because of the white a
+  capital T or F brings. Think of it as liquid poured between the letters: every gap holds the same volume, right up to the
+  letter. Only for serif headlines set in sentence case.
+- **What works** (Ben, 31 Dec: "this approach defo better", chose G): keep the FONT'S OWN spacing and kerning (the type
+  designer has already balanced that liquid, letter by letter) and tighten it evenly: tracking -40 thousandths of an em.
+  After a capital whose arm overhangs (T, F, P, V, W, Y) the next lowercase tucks in 30 more (Ben: "Tw of Twinkle still a
+  little loose"). The widest line reaches the margins by opening its word space (spreadWords), never the letters.
+- **How:** `inkSafe` / `setOptical` with `space: 'font', gap: -40` (`setFont` in `lib.js`; `capTuck` -30 by default,
+  `kern` for any pair Ben points out). The tracking stays fixed; the width solver changes only the size.
+- **What failed first (don't repeat):** rebuilding every gap from geometry (`space: 'area'`, `pairLiquid`, still in
+  `lib.js` for reference): measured row by row it stopped at the s's spurs; as a flood fill it matched every gap's volume
+  but read too loose, rounds too far and pairs wrong (Ben: "still none of them"); forcing serifs to overlap or measuring
+  only the middle of the x-height made it worse. A computed volume is a rough copy of the designer's eye; start from theirs.
+- First used on 090 1E (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set before it posted on 1 Jan.
 
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle

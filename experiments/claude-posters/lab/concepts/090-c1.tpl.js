@@ -35,8 +35,9 @@ const SETUP = async (C) => {
 
   // headline: three lines interlocked, one leading, the last line's ink on the bottom margin (Round 8)
   const L0 = ['Twinkle', 'twinkle', 'little drone'];
-  const HS = inkSafe(L0, { font: D, weight: DW, style: DS, size: 160, gap: C.gap ?? 16, minGap: C.minGap ?? 9, space: C.space, liquid: C.liquid, word: 0.24 }, W - 2 * M, { finish: C.finish });   // Round 117: C.space 'area' + C.liquid once Ben picks the strength
-  const L = HS.lines, base = (t) => t.base - t.box.y;
+  const HS = inkSafe(L0, { font: D, weight: DW, style: DS, size: 160, gap: C.gap ?? -40, minGap: C.minGap ?? 9, space: C.space ?? 'font', word: 0.24 }, W - 2 * M, { finish: C.finish });   // Round 117: the font's own spacing, tracked -40, capitals' arms tucked
+  // the widest line to both margins by opening its word space, never the letters (Round 14), since the tracking is fixed
+  const L = spreadWords(HS.lines, W - 2 * M), base = (t) => t.base - t.box.y;
   // one leading for the stack (Round 62): the largest pitch any pair needs not to touch
   const pitch = Math.max(...L.slice(1).map((t, i) => interlockPitch(L[i], 'L', t, 'L', C.lineGap ?? 6)));
   const head = canvas();

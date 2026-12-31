@@ -330,7 +330,7 @@ function setOptical(text, o) {
   // rows either side a shape can reach across; area spacing (Round 117) checks real contact only, so an r or w can tuck
   // under a T or F arm
   const win = Math.max(1, Math.round(size * (o.space === 'area' ? 0.004 : 0.08) * K));
-  const xs = []; let prev = null, px = 0, pendingSpace = 0, contactMax = -1e9;
+  const xs = []; let prev = null, px = 0, pendingSpace = 0, contactMax = -1e9; const contacts = [];
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
     if (ch === ' ') { pendingSpace += size * word; continue; }
@@ -355,7 +355,7 @@ function setOptical(text, o) {
       // from the baseline to the x-height, following each letter's outline (the pink shapes). Every pair holds the same
       // volume. An opening is filled only up to `depth` of the x-height from the letter's outer edge (a capital before
       // lowercase `capDepth`), so liquid doesn't run all the way into a c or under a long T bar.
-      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.15);
+      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 10);   // Ben, 31 Dec: right up to the letter (the inside of the s, under the r, the g's bay)
       const Dp = /[A-Z]/.test(prev.ch) && /[a-z]/.test(ch) ? band.h * (o.capDepth ?? 0.6) : D;
       const rows = band.rows; let sum = 0;
       for (const y of rows) {
@@ -364,7 +364,7 @@ function setOptical(text, o) {
         sum += ll - (prev.x + rr);
       }
       const A0 = sum / rows.length, xc = -Math.min(...cs);        // xc: the two letters just touching
-      if (/[a-z]/.test(prev.ch) && /[a-z]/.test(ch)) contactMax = Math.max(contactMax, xc + A0);   // the most liquid any lowercase pair holds when it can go no closer (a capital's arm, which can't be tucked under, doesn't set it)
+      if (/[a-z]/.test(prev.ch) && /[a-z]/.test(ch)) contacts.push(xc + A0);   // the most liquid any lowercase pair holds when it can go no closer (a capital's arm, which can't be tucked under, doesn't set it)
       // the volume every pair holds: the headline's own tightest-possible volume (areaR, found by areaFit) plus `gap`
       // thousandths; straight serifed pairs, which can't come closer than their serifs, set it
       const target = o.liquid != null ? counterOfN(f, size) * o.liquid : size * ((o.areaR ?? 0) + gap / 1000);
@@ -385,7 +385,7 @@ function setOptical(text, o) {
   const pad = size * 0.6, c = canvas(inkW + pad * 2, size * 1.6 + pad * 2), g = c.g;
   const base = pad + size * 1.15; g.font = f; g.fillStyle = '#fff';
   [...chars].forEach((ch, i) => g.fillText(ch, pad + xs[i], base));
-  return { c, box: inkBox(c), base, text, o, xs, pad, contactMax };
+  return { c, box: inkBox(c), base, text, o, xs, pad, contactMax, contacts };
 }
 // Per-pair spacing of a set line, for judging kerning: the nearest distance between each pair of letters (px) and the
 // mean open gap across the cap band, deep openings counted only up to 10% of the size (roughly the area the eye reads).
@@ -407,7 +407,10 @@ function pairGaps(t) {
 // largest a pair needs when its letters just touch, over all the lines, so every pair can match it.
 function areaFit(texts, o) {
   if (o.space !== 'area' || o.areaR != null || o.liquid != null) return o;
-  const s = o.size || 200, r = Math.max(...texts.map((t) => setOptical(t, { ...o, size: s, areaR: 10 }).contactMax)) / s;
+  // the volume: `fitQ` 1 = the most any lowercase pair holds when touching (every pair can match it); lower values take
+  // that quantile, and the few pairs that can't get down to it (an r or s with a wide open side) simply touch
+  const s = o.size || 200, cs = texts.flatMap((t) => setOptical(t, { ...o, size: s, areaR: 10 }).contacts).sort((a, b) => a - b);
+  const q = o.fitQ ?? 1, r = (cs.length ? cs[Math.min(cs.length - 1, Math.round((cs.length - 1) * q))] : 0) / s;
   return { ...o, areaR: r, gap: o.gap ?? 0, minGap: 0 };
 }
 function sameOptical(texts, o, maxW) {

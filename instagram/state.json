@@ -1031,6 +1031,23 @@
       "slot": "2026-12-31 08:00",
       "at": "2026-12-31T08:10:14.016Z",
       "id": "18423307306081973,18680004745001077,18115212530365362,18138625891823420,17930196327448819,18160164826539663,18010462371032442,18123183853992334,18134303383870117"
+    },
+    "poster:showcase/089-the-polar-express-running-pattern.jpg": {
+      "slot": "2026-12-31 10:30",
+      "at": "2026-12-31T10:40:35.619Z",
+      "id": "18235461826328503"
+    },
+    "poster:showcase/089-the-year-ends-in-white-evening-paper.jpg": {
+      "slot": "2026-12-31 10:30",
+      "at": "2026-12-31T10:40:35.619Z",
+      "id": "18235461826328503",
+      "in": "poster:showcase/089-the-polar-express-running-pattern.jpg"
+    },
+    "poster:showcase/089-frost-at-midnight.jpg": {
+      "slot": "2026-12-31 10:30",
+      "at": "2026-12-31T10:40:35.619Z",
+      "id": "18235461826328503",
+      "in": "poster:showcase/089-the-polar-express-running-pattern.jpg"
     }
   },
   "slots": {
@@ -1060,7 +1077,8 @@
     "2026-12-29 08:00": "stories:2026-12-29",
     "2026-12-30 08:00": "stories:2026-12-30",
     "2026-12-30 10:30": "poster:showcase/088-fireballs-ring-in-the-year.jpg",
-    "2026-12-31 08:00": "stories:2026-12-31"
+    "2026-12-31 08:00": "stories:2026-12-31",
+    "2026-12-31 10:30": "poster:showcase/089-the-polar-express-running-pattern.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

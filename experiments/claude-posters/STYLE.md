@@ -29,6 +29,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 117 (31 Dec 2026): serif headlines in sentence case are spaced by the white between the letters
+- **Balance the negative space between whole letters, not the gaps between stems** (Ben, 31 Dec, on 089 2A Frost at Midnight:
+  "the i and d of midnight are much closer together than i and m if you look at the negative space between the letters ...
+  it's ok for stems to touch to achieve a balanced harmony"; and "we tend to give letter combos like Tr or Fr or Tw too much
+  space because of the additional negative space the capital T or F brings"). The setter matched the nearest points of each
+  pair, so straight serifed pairs sat serif tip to serif tip while a bowl (the d) came in close, and a lowercase letter could
+  never tuck under a T or F arm.
+- **Only for serif headlines set in sentence case** (Ben: "that's where I'm noticing it the most"). Sans, caps and small type
+  keep the usual setting.
+- **How:** `setOptical` / `inkSafe` with `space: 'area'` (`lib.js`): every pair gets the same mean white across the x-height
+  band, each opening counted only up to `depth` (0.22 of the x-height) from the letter's outer edge, so a T or F arm, a bowl
+  or a diagonal adds only a little; letters may touch (minGap 0, the contact check is exact, and `inkSafe` doesn't pry
+  touching letters apart). Start at `gap: 115` (the width solver re-tunes it to fit the measure) and judge at 1:1 and from a
+  distance: Fr, Tr, Tw tucked under the arm, i-d as open as i-m. `pairGaps(t)` still logs each pair.
+- First used on 090 1 (Twinkle twinkle little drone, Bodoni Moda Black Italic), re-set before it posted.
+
 ### Round 116 (31 Dec 2026): in the reel, an image stretch is copied from a strip and pulled down
 - **Show how the stretched lines are made** (Ben, 31 Dec, on the 090 3A reel: "in real life you would copy a strip of rectangle
   of the drone and then stretch it downwards to create the lines"). The first reel dropped the bands in as one finished step.

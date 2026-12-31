@@ -299,10 +299,20 @@ function glyphProfile(ch, f, size) {
   }
   return (_glyphCache[key] = { L, R, x0, x1, adv: g.measureText(ch).width, rows });
 }
+// The band area spacing reads: rows from the x-height to the baseline when the line has lowercase, else cap height.
+const _bandCache = {};
+function areaBand(text, f, size) {
+  const ref = /[a-z]/.test(text) ? 'x' : 'H', key = f + ref;
+  if (_bandCache[key]) return _bandCache[key];
+  const p = glyphProfile(ref, f, size), rows = []; for (let y = 0; y < p.rows; y++) if (!isNaN(p.L[y])) rows.push(y);
+  return (_bandCache[key] = { rows, h: rows.length / K });
+}
 function setOptical(text, o) {
   const { font, size, weight = 400, style = 'normal', gap = 40, minGap = 18, word = 0.32, kern = {} } = o;
   const f = `${style} ${weight} ${size}px "${font}"`;
-  const win = Math.max(1, Math.round(size * 0.08 * K));               // rows either side a shape can reach across
+  // rows either side a shape can reach across; area spacing (Round 117) checks real contact only, so an r or w can tuck
+  // under a T or F arm
+  const win = Math.max(1, Math.round(size * (o.space === 'area' ? 0.004 : 0.08) * K));
   const xs = []; let prev = null, px = 0, pendingSpace = 0;
   for (let i = 0; i < text.length; i++) {
     const ch = text[i];
@@ -318,7 +328,22 @@ function setOptical(text, o) {
     }
     let x;
     if (!cs.length) x = prev.x + prev.p.x1 - p.x0 + size * gap / 1000;
-    else {
+    else if (o.space === 'area') {
+      // Ben, 31 Dec 2026 (STYLE Round 117): space by the white BETWEEN the letters, not the nearest points of their stems.
+      // Over the reference band (x-height to baseline in mixed case, cap height in caps), each row's gap from one
+      // letter's right edge to the next one's left edge, every opening (under a T or F arm, a bowl, a diagonal) counted
+      // only up to `depth` of the band's height from the letter's outermost point; the pair is placed so the MEAN gap
+      // (the white area / band height) is the same for every pair. Stems may touch to get there (minGap defaults to 0).
+      const band = areaBand(text, f, size), D = band.h * (o.depth ?? 0.22);
+      let sum = 0;
+      for (const y of band.rows) {
+        const rr = isNaN(prev.p.R[y]) ? prev.p.x1 - D : Math.max(prev.p.R[y], prev.p.x1 - D);
+        const ll = isNaN(p.L[y]) ? p.x0 + D : Math.min(p.L[y], p.x0 + D);
+        sum += ll - (prev.x + rr);
+      }
+      x = size * gap / 1000 - sum / band.rows.length;
+      x = Math.max(x, size * (o.minGap ?? 0) / 1000 - Math.min(...cs));   // no overlap past minGap (0: touching allowed)
+    } else {
       cs.sort((a, b) => a - b);
       const near = cs.slice(0, Math.max(1, Math.ceil(cs.length * 0.2)));
       const metric = near.reduce((a, b) => a + b, 0) / near.length;
@@ -746,6 +771,7 @@ function inkSafe(texts, o, maxW, ink = { preset: 'letterpress', wear: 0.35, spre
   const merged = (lines, k) => lines.some((t) => [7, 55].some((sd) => blobs(t.c) > blobs(printed(t.c, k, sd))));
   let k = { ...ink };
   for (const sp of viaPF ? [ink.spread] : [ink.spread, 0.18, 0.12, 0.07, 0.03]) { k = { ...ink, spread: Math.min(ink.spread, sp) }; if (!merged(r.lines, k)) return { ...r, o, ink: k }; }
+  if (o.space === 'area') return { ...r, o, ink: k };   // Round 117: letters may touch for an even rhythm; don't pry them apart
   let oo = { ...o };
   for (let i = 0; i < 6; i++) { oo = { ...oo, minGap: (oo.minGap ?? 18) + 3 }; const r2 = sameOptical8(texts, oo, maxW); if (!merged(r2.lines, k)) return { ...r2, o: oo, ink: k }; }
   return { ...sameOptical8(texts, oo, maxW), o: oo, ink: k };

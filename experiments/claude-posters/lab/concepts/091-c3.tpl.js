@@ -160,6 +160,7 @@ const SETUP = async (C) => {
     pr(g, 1);
     snap('printed', out);
     stock(g, C.stock, N + 3);
+    if (C.creases) crease(g);   // folded in four and opened again (Ben, 1 Jan, on 3A: add fold lines; Rounds 90 and 97)
     snap('final', out);
     if (t === 0) checkCentred(P.all, 'ring', { rows: [0.2, 0.8] });
     window.__info = { size: HS.size, R, fb: S.fb, sb: S.sb, sub: sub.lines, rw, rh };

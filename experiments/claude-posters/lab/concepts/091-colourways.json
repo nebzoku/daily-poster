@@ -294,7 +294,8 @@
    "bg": "#C21E56",
    "type": "#F7E8EE",
    "dot": "#0E2C22",
-   "text": "#F7E8EE"
+   "text": "#F7E8EE",
+   "creases": true
   },
   "c": {
    "entry": "Thousands meet the winter sea",
@@ -486,7 +487,8 @@
     315
    ],
    "bandHalf": 5,
-   "band": "#D797A3"
+   "band": "#D797A3",
+   "creases": true
   },
   "b": {
    "lines": [

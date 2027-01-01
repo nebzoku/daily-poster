@@ -127,6 +127,7 @@ window.POSTER = async () => {
   inkTrials(out, pr);
   pr(g, 1);
   snap('printed', out);
+  if (C.creases) crease(g);   // folded in four and opened again (Ben, 1 Jan, on 2B: add fold lines; Rounds 90 and 97)
   snap('final', out);
   window.__info = { S, rows, footTop, fb, sb };
   return out;

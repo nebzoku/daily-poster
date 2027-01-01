@@ -54,6 +54,11 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   sublines and the furniture as one running text, row on into row, cropped by both edges, the first row starting on the left
   margin with the poster's own headline so it reads whole (`C.copy` in `concepts/091-c2.tpl.js`, after 089-c7's `C.para`).
   Set it with tighter leading than a headline wall (about 1.1, 1.5 rows of the 32 grid at 64 px; 0.9 is the Polar Express's).
+- **In the reel, a long run of copies is cut short once the idea is set** (Ben, on the 091 2I reel: the duplication of around a hundred
+  circles "gets so fast it becomes intense watching ... skip forward to a more complete visual once the idea of duplicating circles
+  has been set so it isn't as fatiguing"). Show the first of a series and about five copies, then a `jump-<name>` snap: `reel.py`
+  cuts straight to the finished set (`C.dupDots` in `concepts/091-c2.tpl.js`). This refines Round 112's "never skipped" for runs
+  of more than about a dozen.
 - **The paper texture a touch stronger on flat colour grounds** (Ben, on 091 2B): uncoated rather than smooth under
   `paperTexture`, still with no ink mottle (Round 118).
 
@@ -215,7 +220,7 @@ Ben reworked all three 088 concepts over the day (picked: 4F, 5E, 6B). What his 
 **The making-of reel**
 - **Build it the way a designer would, element by element:** the first of anything drawn, every next one an alt-drag copy of
   the one before, then resized, retyped or nudged; never a composition or a whole set dropped in pre-made, however many
-  pieces there are. Repeats speed up; they are never skipped. Templates snap `shape-<x>` for the first and `dup-<series>-NN`
+  pieces there are. Repeats speed up; they are never skipped (but see Round 119: a very long run is cut short). Templates snap `shape-<x>` for the first and `dup-<series>-NN`
   for each copy; `reel.py` (`dup_step`) animates the copy and keeps the camera on the artboard.
 - **Check the reel's frame order and memory with long builds:** snaps are read in numeric order (from 088, which had 125;
   before, 100- sorted after 10- and the reel jumped to the finished poster). Check the contact sheet for any jump.

@@ -638,7 +638,7 @@ state = bg
 # only the snaps taken before the headline: anything snapped after it (tape, handwriting laid on the printed sheet)
 # already carries the printed headline, so building from it would drop the type in before it's typed (Ben, 29 Nov)
 _first_line = next((i for i, (n, _) in enumerate(snaps) if n.startswith('line-') or n in ('ink-light', 'printed')), len(snaps))
-build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil', 'dup', 'stretch')]
+build = [n for n, _ in snaps[:_first_line] if n.split('-')[0] in ('place', 'step', 'shape', 'text', 'pencil', 'dup', 'stretch', 'jump')]
 k = 0
 while k < len(build):
     n = build[k]; kind = n.split('-')[0]
@@ -646,6 +646,8 @@ while k < len(build):
         grp = n.split('-')[1]; names = []
         while k < len(build) and build[k].startswith(f'step-{grp}-'): names.append(build[k]); k += 1
         state = step_group(names, state); continue
+    if kind == 'jump':   # Ben, 1 Jan 2027 (091 2I): once a long run of copies has set the idea, cut forward to the finished set
+        hold(0.08, FIT, state, cut=True); hold(0.45, FIT, rgb(n), cut=True); state = rgb(n); k += 1; continue
     if kind == 'shape' and diffbox(state, rgb(n)) is None: k += 1; continue   # nothing new (e.g. an old shape-grid snap after pencil-*)
     if kind == 'shape':
         _pcs = rect_strips(layer_of(state, rgb(n)))

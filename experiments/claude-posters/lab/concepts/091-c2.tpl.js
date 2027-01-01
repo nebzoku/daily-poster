@@ -108,10 +108,14 @@ window.POSTER = async () => {
     for (const q of dots) {
       if (q.y + q.r > footTop - 6) continue;
       acc.g.fillStyle = q.hl ? C.hl : C.dot; acc.g.beginPath(); acc.g.arc(q.x, q.y, q.r, 0, Math.PI * 2); acc.g.fill();
-      const p = canvas(); draw(p.g, acc); snap(n ? `dup-dot-${String(n).padStart(3, '0')}` : 'shape-dot', p); n++;
+      // the first few dots copied one at a time, then a jump cut to the whole crowd (Ben, 1 Jan: the copies speeding up
+      // became intense to watch; once the idea is set, skip forward)
+      if (n <= (C.dupDots ?? 6)) { const p = canvas(); draw(p.g, acc); snap(n ? `dup-dot-${String(n).padStart(3, '0')}` : 'shape-dot', p); }
+      n++;
     }
   }
   draw(g, tint(dotOnly, C.dot)); draw(g, tint(hlM, C.hl));
+  if (CAPTURE) snap('jump-dots', out);
   // the letters flip to the ground where a dot crosses them
   draw(g, tint(inter(wallC, allDots), C.bg));
   snap('step-flip-1', out);

@@ -7,7 +7,8 @@
 //   (added 1 Jan, Ben: it read too abstract); one pixel where the light catches the ring is frost blue.
 //   The headline in very tall, compressed caps in the dark green: A NEW YEAR edge to edge on the top margin with its
 //   three words pushed into the corners, BEGINS IN ICE edge to edge on the bottom margin; where the ring's pixels run over
-//   the letters, the letters flip to the paper. The furniture and the subline sit centred in the ring's hole.
+//   the letters, the letters flip to the paper. The furniture and the subline sit just above BEGINS IN ICE, pinned to the
+//   left and right margins (moved out of the ring's hole on 1 Jan, Ben).
 // Story in one line: thousands of Danes waded into the icy North Sea at Sondervig to begin 2027.
 // Everyday thing: the red and white life ring on its post at every beach and harbour; the ring as the 0 of a year.
 // Visual idea (the lifebuoy + the pixel grid = a new year that starts in cold water): the ring is the sea-swim's one
@@ -101,26 +102,28 @@ const SETUP = async (C) => {
   };
 
   // the grid's crossings, tiny squares; a ripple can push them outward
-  const gridDots = (ripple) => {
+  const gridDots = (ripple, avoid = []) => {
     const c = canvas(); c.g.fillStyle = '#fff';
     const cx = W / 2 + C.dx, cy = H / 2 + C.dy;
     for (let r = 0; r <= 32; r++) for (let q = 0; q <= 32; q++) {
       let x = X32(q), y = M + r * GY32;
       if (ripple) { const dd = Math.hypot(x - cx, y - cy), u = (dd - ripple.r) / 60; if (Math.abs(u) < 1) { const k = ripple.a * Math.cos(u * Math.PI / 2); x += (x - cx) / (dd || 1) * k; y += (y - cy) / (dd || 1) * k; } }
+      if (avoid.some((b) => x > b.x - 8 && x < b.x + b.w + 8 && y > b.y - 8 && y < b.y + b.h + 10)) continue;   // no dot inside the small type
       c.g.fillRect(Math.round(x) - 2, Math.round(y) - 2, 4, 4);
     }
     return c;
   };
 
-  // small type centred in the ring's hole: furniture over the subline, the pair centred on the ring's middle
+  // small type just above BEGINS IN ICE, pinned to the margins (Ben, 1 Jan: furniture ranged left on the left margin, the
+  // subline ranged right on the right margin), the last baselines on the nearest 32-grid row that leaves C.smallGap clear
+  // above the headline's caps; the same five lines each
   const tx = { font: T, size: 16, weight: 500, lead: 1.15 };
-  const sub = balance(C.subline, { ...tx, minW: 150, maxW: 230, lines: [4, 5], strict: true });
-  const pitch = 16 * 1.15, nL = C.furniture.length + 1 + sub.lines.length;
-  const blockH = (nL - 1) * pitch + 12;
+  const sub = balance(C.subline, { ...tx, minW: 150, maxW: 260, lines: [C.furniture.length, C.furniture.length], strict: true });
+  const R0 = headAt().R, smallBase = M + Math.floor((R0[1].y - C.smallGap - M) / GY32) * GY32;
   const smallAt = () => {
-    const sm = canvas(), y0 = H / 2 + C.dy + C.holeDy - blockH / 2;
-    const fb = block(sm.g, C.furniture, W / 2 + C.dx, y0, { ...tx, color: '#fff', align: 'center' });
-    const sb = block(sm.g, sub.lines, W / 2 + C.dx, y0 + (C.furniture.length + 1) * pitch, { ...tx, color: '#fff', align: 'center' });
+    const sm = canvas();
+    const fb = block(sm.g, C.furniture, M, smallBase, { ...tx, color: '#fff', anchor: 'bottom' });
+    const sb = block(sm.g, sub.lines, W - M, smallBase, { ...tx, color: '#fff', align: 'right', anchor: 'bottom' });
     return { sm, fb, sb };
   };
 
@@ -136,14 +139,14 @@ const SETUP = async (C) => {
     const out = canvas(), g = out.g;
     g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
     snap('bg', out);
-    draw(g, tint(gridDots(rippleOf(t)), C.grid));
+    const S = smallAt();
+    draw(g, tint(gridDots(rippleOf(t), [S.fb, S.sb]), C.grid));
     snap('place-dots', out);
     const ref = ringAt(spinOf(t), Math.round(dyOf(t)));
     if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, ref); snap('place-ring', p); }
     const P = pix(ref);
     draw(g, tint(P.ring, C.ink)); draw(g, tint(P.band, C.band)); draw(g, tint(P.hl, C.hl));
     snap('shape-pixels', out);
-    const S = smallAt();
     draw(g, tint(cut(S.sm, P.all), C.text)); draw(g, tint(inter(S.sm, P.all), C.bg));
     snap('text-small', out);
     const { h: head, R } = headAt([knock(t, 0), knock(t, 1)]);

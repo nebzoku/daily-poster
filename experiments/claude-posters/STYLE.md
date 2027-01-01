@@ -29,6 +29,24 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 119 (1 Jan 2027): small type beside the last line, at the margins; small marks in a repeated wall; all the copy as the wall
+- **Small type pinned to the margins just above a bottom headline line** (Ben, on 091 3A: the furniture and subline centred in
+  the ring's hole didn't sit centred; "just above BEGINS IN ICE, pinned to the margins and aligned left and right accordingly,
+  sat on the nearest grid line that leaves enough space around the headline"). Furniture ranged left on the left margin,
+  subline ranged right on the right margin, the same number of lines, last baselines on the nearest 32-grid row with at least
+  24 px clear above the headline's caps. Clear any grid dots inside the blocks, and keep the object off the letters (091 3A:
+  the ring moved up one pixel row so it no longer clipped the T of Thousands, then re-centred).
+- **Marks between repeated entries stay small** (Ben, on 091 2's wall: the life-ring marks "kind of distracting as they are so
+  large"). A separator in a repeated line is a punctuation-sized mark (a solid dot about 0.16 em at mid x-height), not a symbol
+  half the cap height.
+- **A wall of type can be all the day's copy, not the headline repeated** (Ben: "what we did with the polar express concept
+  where we use all the copy available to us in the background"): the three headlines as sentences, the story summary, the
+  sublines and the furniture as one running text, row on into row, cropped by both edges, the first row starting on the left
+  margin with the poster's own headline so it reads whole (`C.copy` in `concepts/091-c2.tpl.js`, after 089-c7's `C.para`).
+  Set it with tighter leading than a headline wall (about 1.1, 1.5 rows of the 32 grid at 64 px; 0.9 is the Polar Express's).
+- **The paper texture a touch stronger on flat colour grounds** (Ben, on 091 2B): uncoated rather than smooth under
+  `paperTexture`, still with no ink mottle (Round 118).
+
 ### Round 118 (1 Jan 2027): flat fields stay flat; the object's clearest, most symmetrical view; an object keeps its telltale marks
 - **No cloudy, blotchy mottle on flat grounds and fields** (Ben, 1 Jan, on 091 1's sea field and 2's green ground: "I'm not sure
   I really like it. I prefer just the flat paper effects we were doing before"). Where it came from: `printAll` prints every plate

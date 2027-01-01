@@ -38,22 +38,36 @@ window.POSTER = async () => {
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
   snap('bg', out);
 
-  // the wall: rows on every second 32-grid line, first cap height on the top margin, each row staggered
+  // the wall: rows C.pitch 32-grid rows apart (2 first, 1.5 tighter from 1 Jan), first cap height on the top margin, as many as
+  // fit above the foot strip
   const S = C.size, wall = canvas(), wg = wall.g;
   wg.font = `${S}px "${D}"`; wg.letterSpacing = `${C.track * S / 1000}px`; wg.fillStyle = '#fff'; wg.strokeStyle = '#fff';
   const cap = wg.measureText('H').actualBoundingBoxAscent, xh = wg.measureText('x').actualBoundingBoxAscent;
-  const entry = C.entry, ew = wg.measureText(entry).width, ring = S * 0.52, gap = S * 0.42, unit = ew + gap + ring + gap;
-  const rows = [];
-  for (let i = 0; i < C.rows; i++) {
-    const base = M + cap + i * C.pitch * GY32;
-    rows.push(base);
-    let x = -((C.stagger * i * unit) % unit) - unit * 0.15;
-    while (x < W) {
-      wg.fillText(entry, x, base);
-      const cx = x + ew + gap + ring / 2, cy = base - xh / 2;
-      wg.lineWidth = ring * 0.28; wg.beginPath(); wg.arc(cx, cy, ring / 2 - wg.lineWidth / 2, 0, Math.PI * 2); wg.stroke();
-      x += unit;
-    }
+  const rows = [], footY = M + C.footRow * GY32;
+  for (let b = M + cap; b + S * 0.24 < footY - 8; b += C.pitch * GY32) rows.push(b);
+  if (C.copy) {
+    // Ben, 1 Jan (as on 089's Polar Express): all the day's words as one running text, row on into row, cropped by both edges;
+    // the first row starts on the left margin with the headline, so it reads whole
+    const txt = C.copy + ' ', lead = S * 0.4; let i = 0;
+    rows.forEach((base, k) => {
+      let t = '', x0 = k ? -lead : M;
+      while (x0 + wg.measureText(t).width < W + lead) { t += txt[i % txt.length]; i++; }
+      wg.fillText(t, x0, base);
+    });
+  } else {
+    // the headline repeated, each entry followed by a mark: C.mark 'ring' (the first set), 'dot' (a small solid dot at the
+    // x-height's middle, Ben 1 Jan: the rings were too big and distracting)
+    const entry = C.entry, ew = wg.measureText(entry).width, mk = C.mark === 'dot' ? S * 0.16 : S * 0.52, gap = C.mark === 'dot' ? S * 0.3 : S * 0.42, unit = ew + gap + mk + gap;
+    rows.forEach((base, i) => {
+      let x = -((C.stagger * i * unit) % unit) - unit * 0.15;
+      while (x < W) {
+        wg.fillText(entry, x, base);
+        const cx = x + ew + gap + mk / 2, cy = base - xh / 2;
+        if (C.mark === 'dot') { wg.beginPath(); wg.arc(cx, cy, mk / 2, 0, Math.PI * 2); wg.fill(); }
+        else { wg.lineWidth = mk * 0.28; wg.beginPath(); wg.arc(cx, cy, mk / 2 - wg.lineWidth / 2, 0, Math.PI * 2); wg.stroke(); }
+        x += unit;
+      }
+    });
   }
   console.log('wall', S, 'cap', cap.toFixed(1), 'rows', rows.length, 'last base', rows[rows.length - 1].toFixed(1));
 

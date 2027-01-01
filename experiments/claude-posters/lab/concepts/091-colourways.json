@@ -151,7 +151,6 @@
    "size": 64,
    "track": -10,
    "pitch": 2,
-   "rows": 15,
    "stagger": 0.37,
    "footRow": 30,
    "big": [
@@ -214,7 +213,7 @@
    ],
    "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
    "finish": "screen",
-   "stock": "smooth",
+   "stock": "uncoated",
    "hl": "#5FD0FF",
    "bg": "#0E2C22",
    "type": "#F7E8EE",
@@ -226,7 +225,6 @@
    "size": 64,
    "track": -10,
    "pitch": 2,
-   "rows": 15,
    "stagger": 0.37,
    "footRow": 30,
    "big": [
@@ -289,7 +287,7 @@
    ],
    "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
    "finish": "screen",
-   "stock": "smooth",
+   "stock": "uncoated",
    "hl": "#5FD0FF",
    "bg": "#C21E56",
    "type": "#F7E8EE",
@@ -302,7 +300,6 @@
    "size": 64,
    "track": -10,
    "pitch": 2,
-   "rows": 15,
    "stagger": 0.37,
    "footRow": 30,
    "big": [
@@ -365,7 +362,7 @@
    ],
    "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
    "finish": "screen",
-   "stock": "smooth",
+   "stock": "uncoated",
    "hl": "#5FD0FF",
    "bg": "#F7E8EE",
    "type": "#0E2C22",
@@ -377,7 +374,6 @@
    "size": 64,
    "track": -10,
    "pitch": 2,
-   "rows": 15,
    "stagger": 0.37,
    "footRow": 30,
    "big": [
@@ -440,13 +436,241 @@
    ],
    "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
    "finish": "screen",
-   "stock": "smooth",
+   "stock": "uncoated",
    "hl": "#5FD0FF",
    "bg": "#EEECE6",
    "type": "#23231F",
    "dot": "#B1B1AD",
    "text": "#23231F",
    "mono": true
+  },
+  "f": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 1.5,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#C21E56",
+   "type": "#F7E8EE",
+   "dot": "#0E2C22",
+   "text": "#F7E8EE",
+   "creases": true,
+   "copy": "Thousands meet the winter sea. Take the plunge into 2027. A new year begins in ice. Thousands of people gathered at Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea. They welcomed 2027 by wading into the winter water together. Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim. Swimmers waded into the freezing North Sea to mark the turn of the year together. A bracing winter ritual on the Danish shore, where the old year ends in cold water. (Daily Poster) (No. 091) (Friday 1 January) (Al Jazeera) (Day 9 of 12)"
+  },
+  "g": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 1.25,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#C21E56",
+   "type": "#F7E8EE",
+   "dot": "#0E2C22",
+   "text": "#F7E8EE",
+   "creases": true,
+   "copy": "Thousands meet the winter sea. Take the plunge into 2027. A new year begins in ice. Thousands of people gathered at Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea. They welcomed 2027 by wading into the winter water together. Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim. Swimmers waded into the freezing North Sea to mark the turn of the year together. A bracing winter ritual on the Danish shore, where the old year ends in cold water. (Daily Poster) (No. 091) (Friday 1 January) (Al Jazeera) (Day 9 of 12)"
+  },
+  "h": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 1.5,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "uncoated",
+   "hl": "#5FD0FF",
+   "bg": "#C21E56",
+   "type": "#F7E8EE",
+   "dot": "#0E2C22",
+   "text": "#F7E8EE",
+   "creases": true,
+   "mark": "dot"
   }
  },
  "c3": {
@@ -467,8 +691,8 @@
    "stock": "rough",
    "rest": 0,
    "ringCols": 37,
-   "dx": 40,
-   "dy": 0,
+   "dx": 34,
+   "dy": -23.375,
    "holeDy": 0,
    "cover": 0.6,
    "bob": 40,
@@ -488,7 +712,8 @@
    ],
    "bandHalf": 5,
    "band": "#D797A3",
-   "creases": true
+   "creases": true,
+   "smallGap": 24
   },
   "b": {
    "lines": [
@@ -507,8 +732,8 @@
    "stock": "rough",
    "rest": 0,
    "ringCols": 37,
-   "dx": 40,
-   "dy": 0,
+   "dx": 34,
+   "dy": -23.375,
    "holeDy": 0,
    "cover": 0.6,
    "bob": 40,
@@ -527,7 +752,8 @@
     315
    ],
    "bandHalf": 5,
-   "band": "#5E7969"
+   "band": "#5E7969",
+   "smallGap": 24
   },
   "c": {
    "lines": [
@@ -546,8 +772,8 @@
    "stock": "rough",
    "rest": 0,
    "ringCols": 37,
-   "dx": 40,
-   "dy": 0,
+   "dx": 34,
+   "dy": -23.375,
    "holeDy": 0,
    "cover": 0.6,
    "bob": 40,
@@ -566,7 +792,8 @@
     315
    ],
    "bandHalf": 5,
-   "band": "#ABB8B0"
+   "band": "#ABB8B0",
+   "smallGap": 24
   },
   "d": {
    "lines": [
@@ -585,8 +812,8 @@
    "stock": "rough",
    "rest": 0,
    "ringCols": 37,
-   "dx": 40,
-   "dy": 0,
+   "dx": 34,
+   "dy": -23.375,
    "holeDy": 0,
    "cover": 0.6,
    "bob": 40,
@@ -606,7 +833,8 @@
    ],
    "bandHalf": 5,
    "band": "#9F9F9B",
-   "mono": true
+   "mono": true,
+   "smallGap": 24
   }
  }
 }

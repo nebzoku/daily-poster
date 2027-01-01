@@ -43,6 +43,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   Round 99 again: measure the object's body as it prints (a pixel mosaic's rows of four or more cells, not a thin drip or
   rope), make the gap above equal the gap below within a cell, and shrink the object a little if it crowds both lines
   (091 3A: 37 to 35 columns, 76 px above and 70 below). `C.autoCentre` in `concepts/091-c3.tpl.js` searches the offset.
+- **The highlight can be the object's own telltale part** (Ben, same day, choosing 3J over one frost glint pixel and over all four
+  bands in frost): the top reflective band in frost, the other three in the ring's tint. A highlight that is a real part of the
+  object reads as meant; a lone pixel reads as random.
 - **Marks between repeated entries stay small** (Ben, on 091 2's wall: the life-ring marks "kind of distracting as they are so
   large"). A separator in a repeated line is a punctuation-sized mark (a solid dot about 0.16 em at mid x-height), not a symbol
   half the cap height.

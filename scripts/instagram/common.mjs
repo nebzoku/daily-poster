@@ -1,7 +1,7 @@
 // Shared bits for the Instagram account: what's due, when, and what's been posted.
 //
 // The rhythm (UK time):
-//   08:00         today's brief, as nine stories (no grid post)
+//   08:00         today's brief, as stories (three from 2 Jan 2027, nine before; no grid post)
 //   13:00, 19:00  posters made from earlier briefs, oldest first
 //   10:30         a third poster, only when three or more are waiting
 //   17:00         a making-of reel (only with AUTO_MAKING_OF=1; normally Ben posts them by hand, with music)
@@ -65,7 +65,11 @@ export function posterPictureStatus(x) {
 // Today's brief is a three-picture carousel, one headline each.
 export const briefImages = (date) => [1, 2, 3].map((n) => join(IG_DIR, `brief-${date}-${n}.jpg`));
 // The morning brief also goes out as nine stories (9:16): each headline then its subline, then the palette, the typefaces and how to take part.
-export const briefStories = (date) => [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => join(IG_DIR, `brief-${date}-story-${n}.jpg`));
+// From 2 January 2027, on trial, as three instead (Ben, 1 Jan: nine a day might be fatiguing followers): the headline, what you get, make yours
+// (short-stories.mjs). To go back to nine, set SHORT_STORIES_FROM to null, or to a later date.
+const SHORT_STORIES_FROM = "2027-01-02";
+export const shortStories = (date) => !!SHORT_STORIES_FROM && date >= SHORT_STORIES_FROM;
+export const briefStories = (date) => (shortStories(date) ? [1, 2, 3] : [1, 2, 3, 4, 5, 6, 7, 8, 9]).map((n) => join(IG_DIR, `brief-${date}-story-${n}.jpg`));
 export const url = (abs) => `${SITE_URL}/${abs.slice(SITE.length + 1)}`;
 
 export async function loadState() {

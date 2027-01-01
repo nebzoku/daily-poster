@@ -223,3 +223,4 @@ Round-up reel: title leading tightened (Ben, 30 Dec), 171 to 146 px at 168 px ty
 Round-up reel: 051 The Long Road's Quiet Pause added before 083 (Ben, 30 Dec: 1,661 views); its Hiroshige recovered from git history. The last poster holds a second longer: 12.0 s, six bars. Raw pictures kept in lab/roundup-src/.
 Round-up reel recut to 126 bpm for Flower In A Hurricane (Ben, 30 Dec); tempo from track sites, not checked against the audio. BPM is a setting in roundup.py.
 Round-up reel (Ben, 1 Jan: speak to New Year's Day and the round-up of 2026): title label now Our 2026 in posters, 60 briefs, 152 posters (counted from site/data, 2 Nov to 31 Dec); caption rewritten to match.
+Morning stories: three instead of nine from 2 January 2027, on trial (Ben, 1 Jan: nine might be fatiguing followers): the headline, what you get, make yours (scripts/instagram/short-stories.mjs, SHORT_STORIES_FROM in common.mjs). Review 9 January.

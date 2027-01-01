@@ -1,4 +1,4 @@
-// Shorter versions of the morning brief's stories, to try against the nine (Ben, 1 Jan 2027: "being so many slides long might be
+// Shorter versions of the morning brief's stories, on trial in place of the nine from 2 January 2027 as three() (Ben, 1 Jan: "being so many slides long might be
 // fatiguing followers"). Same look as the nine in images.mjs. Each function returns one page of HTML per story, 1080 x 1920.
 //   one(brief, pictures, "hook")    the lead headline, its subline and four pictures
 //   one(brief, pictures, "brief")   the whole brief on one page: headline, subline, palette, typefaces
@@ -28,6 +28,8 @@ ${css}</style></head><body>${body}${pics.map(([src, x, y, w, h, obj]) => (src ? 
   [...document.images].forEach((i) => { if (!i.naturalWidth) i.remove(); });
   const lines = (h) => Math.round(h.getBoundingClientRect().height / (parseFloat(getComputedStyle(h).fontSize) * .94));
   document.querySelectorAll('h1').forEach((h) => { const most = +h.dataset.lines || 2; let px = 140; while ((lines(h) > most || h.scrollWidth > h.clientWidth) && px > 76) { px -= 2; h.style.fontSize = px + 'px'; } });
+  const hl = [...document.querySelectorAll('.hl')];   // the three headlines at one size, set by the longest
+  for (let px = 78; px > 40 && hl.some((t) => t.scrollWidth > 940); px -= 2) hl.forEach((t) => t.style.fontSize = px + 'px');
   document.querySelectorAll('[data-fit]').forEach((t) => { let px = parseFloat(getComputedStyle(t).fontSize); while (t.scrollWidth > +t.dataset.fit && px > 26) { px -= 2; t.style.fontSize = px + 'px'; } });
   document.body.dataset.ready = 1; });</script></body></html>`;
 }
@@ -55,7 +57,7 @@ export function three(b, p) {
     body: `<section>${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="sub">${esc(b.sublines[0])}</p></section>` });
   const s2 = page(b, { pics: [[pick(p, 3, 5), 70, 1330, 300, 300], [p.objects[1] || p.objects[0], 390, 1330, 300, 300, 1], [pick(p, 4, 5), 710, 1330, 300, 300]],
     body: `<div style="position:absolute;left:70px;top:250px;width:940px"><div style="text-align:center">${head(b, "What you get")}</div>
-<div class="m lab" style="margin-top:64px">Headlines</div>${b.headlines.map((h) => `<p data-fit="940" style="font:400 78px 'EB Garamond';letter-spacing:-.015em;line-height:1.08;margin:6px 0 0;white-space:nowrap">${esc(h)}</p>`).join("")}
+<div class="m lab" style="margin-top:64px">Headlines</div>${b.headlines.map((h) => `<p class="hl" style="font:400 78px 'EB Garamond';letter-spacing:-.015em;line-height:1.08;margin:6px 0 0;white-space:nowrap">${esc(h)}</p>`).join("")}
 <div class="m lab" style="margin:64px 0 18px">${esc(b.festive?.name || b.colour.name)} palette</div>${swatches(b, 200)}
 <div class="ty" style="grid-template-columns:1fr 1fr;gap:0 30px;margin-top:64px"><div><div class="m lab">Typeface 01</div><p data-fit="455" style="font:400 62px '${esc(ty.display)}'">${esc(ty.display)}</p></div><div><div class="m lab">Typeface 02</div><p data-fit="455" style="font:400 62px '${esc(ty.text)}'">${esc(ty.text)}</p></div></div>
 <div class="m lab" style="position:absolute;top:1036px;left:0">Pictures and objects</div></div>` });

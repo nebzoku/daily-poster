@@ -8,7 +8,9 @@
 import { mkdir, readdir, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
-import { DATA, IG_DIR, BACKFILL, readJSON, loadState, writeJSON, STATE, londonDate, pendingPosters, posterImage, briefImages, briefStories, SITE, posterHash, posterSrcFile, posterPictureStatus } from "./common.mjs";
+import { DATA, IG_DIR, BACKFILL, readJSON, loadState, writeJSON, STATE, londonDate, pendingPosters, posterImage, briefImages, briefStories, shortStories, SITE, posterHash, posterSrcFile, posterPictureStatus } from "./common.mjs";
+
+import { three } from "./short-stories.mjs";
 
 const W = 1080, H = 1350;
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -185,7 +187,9 @@ img{position:absolute;left:${px}px;top:44px;width:${pw}px;height:${ph}px;object-
 
 // The day's pictures for the brief card: local copies where we have them, else the thumbnails.
 export function picturesFor(brief) {
-  const images = [...new Set([...(brief.images || []), ...(brief.textures || [])].map((im) => (im.local ? "file://" + join(SITE, im.local) : im.thumb)).filter(Boolean))];
+  const images = [...new Set([...(brief.images || []), ...(brief.textures || [])].map((im) => (im.local ? "file://" + join(SITE, im.local)
+    : im.design && existsSync(join(SITE, im.design)) ? "file://" + join(SITE, im.design) : im.thumb)   // our own copy first, so a slow Unsplash can't leave a gap
+  ).filter(Boolean))];
   const objs = brief.objects || [];
   const o = objs.length ? objs[(brief.issue || 0) % objs.length] : null;
   return { images, object: o ? "file://" + join(SITE, o.thumb) : null, objects: objs.map((x) => "file://" + join(SITE, x.thumb)) };
@@ -234,6 +238,19 @@ async function main() {
     const browser = await chromium.launch();
     const page = await browser.newPage({ viewport: { width: W, height: H } });
     for (const j of jobs) {
+      // Three stories rather than nine: each is a page of its own.
+      if (j.kind === "story" && shortStories(j.brief.date)) {
+        await page.setViewportSize({ width: W, height: STORY.H });
+        for (const [n, html] of three(j.brief, picturesFor(j.brief)).entries()) {
+          const file = join("/tmp", `ig-${Date.now()}-${n}.html`);
+          await writeFile(file, html);
+          await page.goto("file://" + file);
+          await page.waitForFunction(() => document.body.dataset.ready, null, { timeout: 30000 });
+          await page.screenshot({ path: j.out[n], type: "jpeg", quality: 92 });
+          console.log(`Rendered ${j.out[n].slice(SITE.length + 1)}`);
+        }
+        continue;
+      }
       const html = j.kind === "story" ? briefStrip(j.brief, picturesFor(j.brief), STORY)
         : j.kind === "brief" ? briefStrip(j.brief, picturesFor(j.brief)) : mockup("file://" + join(SITE, j.poster.image));
       const h = j.kind === "story" ? STORY.H : H;

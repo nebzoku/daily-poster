@@ -1053,6 +1053,23 @@
       "slot": "2027-01-01 08:00",
       "at": "2027-01-01T08:09:58.288Z",
       "id": "18124951843973548,18089632025721141,18463601827123331,18125991794059263,18137511460878595,18151999294582108,18118537658520615,18098950361387931,18369804103301940"
+    },
+    "poster:showcase/090-a-harbour-full-of-stars.jpg": {
+      "slot": "2027-01-01 10:30",
+      "at": "2027-01-01T11:09:50.968Z",
+      "id": "17937135699164214"
+    },
+    "poster:showcase/090-twinkle-twinkle-little-drone.jpg": {
+      "slot": "2027-01-01 10:30",
+      "at": "2027-01-01T11:09:50.968Z",
+      "id": "17937135699164214",
+      "in": "poster:showcase/090-a-harbour-full-of-stars.jpg"
+    },
+    "poster:showcase/090-five-thousand-lights-rewrite-the-sky.jpg": {
+      "slot": "2027-01-01 10:30",
+      "at": "2027-01-01T11:09:50.968Z",
+      "id": "17937135699164214",
+      "in": "poster:showcase/090-a-harbour-full-of-stars.jpg"
     }
   },
   "slots": {
@@ -1082,7 +1099,8 @@
     "2026-12-30 10:30": "poster:showcase/088-fireballs-ring-in-the-year.jpg",
     "2026-12-31 08:00": "stories:2026-12-31",
     "2026-12-31 10:30": "poster:showcase/089-the-polar-express-running-pattern.jpg",
-    "2027-01-01 08:00": "stories:2027-01-01"
+    "2027-01-01 08:00": "stories:2027-01-01",
+    "2027-01-01 10:30": "poster:showcase/090-a-harbour-full-of-stars.jpg"
   },
   "start": "2026-11-04",
   "partial": {}

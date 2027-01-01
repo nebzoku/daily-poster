@@ -48,7 +48,9 @@ const day = (b) => new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "nu
 const kicker = (b) => (b.festive ? `Day ${b.festive.day} of 12 · The Twelve Posters of Christmas` : "Today's brief");
 const head = (b, k = kicker(b)) => `<div class="m" style="text-align:center"><i class="dot"></i>${esc(k)}<br><span class="soft">No. ${pad(b.issue)} · ${esc(day(b))} · ${esc(b.story.source)}</span></div>`;
 const label = (t) => `<div class="m soft">${esc(t)}</div>`, url = (t) => `<div class="m url">${esc(t)}</div>`;
-const palette = (b) => `<div class="g fill">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw fill">${b.palette.colours.map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${b.palette.colours.map((c) => `<span>${esc(c)}</span>`).join("")}</div></div>`;
+const palette = (b, room = true) => `<div class="g fill">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw fill">${b.palette.colours.map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${b.palette.colours.map((c) => `<span>${esc(c)}</span>`).join("")}</div>${
+  // the highlight as on the site: a slim band under the four, because it's the one to use sparingly
+  b.highlight ? `<i style="height:${room ? B : A}px;background:${esc(b.highlight.hex)}"></i>${room ? `<div class="m soft cap"><span>${esc(b.highlight.hex)}</span><span style="flex:3">Highlight · ${esc(b.highlight.name)} · sparingly</span></div>` : ""}` : ""}</div>`;
 const faces = (b) => `<div class="row">${[b.type.display, b.type.text].map((f, i) => `<div class="g">${label(`Typeface 0${i + 1}`)}<p class="ty" style="font-family:'${esc(f)}'">${esc(f)}</p></div>`).join("")}</div>`;
 // pictures spread over the set (a photo, an old print, ...), never the festive fairy lights
 const pick = (p, k, n) => p.images[Math.floor((k * Math.min(p.images.length, 9)) / n)];
@@ -57,7 +59,7 @@ const lead = (b, foot = "") => `${head(b)}<h1>${esc(b.headlines[0])}</h1><p clas
 
 export function one(b, p, kind = "hook") {
   if (kind === "hook") return page(b, { pics: corners(p, 3), body: `<div class="all mid">${lead(b, url("Make yours at dailyposter.design"))}</div>` });
-  return page(b, { pics: corners(p, 3).slice(0, 2), body: `<div class="all" style="top:${TOP + PIC + B}px;height:${END - TOP - PIC - B}px"><div class="mid" style="display:flex;flex-direction:column;gap:${B}px">${lead(b)}</div>${palette(b)}${faces(b)}<div style="text-align:center">${url("Make yours at dailyposter.design")}</div></div>` });
+  return page(b, { pics: corners(p, 3).slice(0, 2), body: `<div class="all" style="top:${TOP + PIC + B}px;height:${END - TOP - PIC - B}px"><div class="mid" style="display:flex;flex-direction:column;gap:${B}px">${lead(b)}</div>${palette(b, false)}${faces(b)}<div style="text-align:center">${url("Make yours at dailyposter.design")}</div></div>` });
 }
 
 export function three(b, p) {

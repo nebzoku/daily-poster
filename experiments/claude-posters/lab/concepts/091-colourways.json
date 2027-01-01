@@ -791,7 +791,8 @@
    "creases": true,
    "smallGap": 24,
    "subTop": true,
-   "autoCentre": true
+   "autoCentre": true,
+   "matchGaps": true
   },
   "b": {
    "lines": [
@@ -833,7 +834,8 @@
    "band": "#5E7969",
    "smallGap": 24,
    "subTop": true,
-   "autoCentre": true
+   "autoCentre": true,
+   "matchGaps": true
   },
   "c": {
    "lines": [
@@ -875,7 +877,8 @@
    "band": "#ABB8B0",
    "smallGap": 24,
    "subTop": true,
-   "autoCentre": true
+   "autoCentre": true,
+   "matchGaps": true
   },
   "d": {
    "lines": [
@@ -918,7 +921,8 @@
    "mono": true,
    "smallGap": 24,
    "subTop": true,
-   "autoCentre": true
+   "autoCentre": true,
+   "matchGaps": true
   }
  }
 }

@@ -150,9 +150,12 @@ const SETUP = async (C) => {
   const sub = balance(C.subline, { ...tx, minW: 150, maxW: 260, lines: [C.furniture.length, C.furniture.length], strict: true });
   const R0 = headAt().R, smallBase = M + Math.floor((R0[1].y - C.smallGap - M) / GY32) * GY32;
   const subTop = M + Math.ceil((R0[0].y + R0[0].h + C.smallGap - M) / GY32) * GY32;
+  // Ben, 1 Jan (marked-up 3A): the gap under the furniture to BEGINS IN ICE's caps matches the gap from A NEW YEAR's ink to the
+  // subline's caps (the subline's row sets it; the furniture follows)
+  const topGap = subTop - (R0[0].y + R0[0].h), furnBase = C.matchGaps ? R0[1].y - topGap : smallBase;
   const smallAt = () => {
     const sm = canvas();
-    const fb = block(sm.g, C.furniture, M, smallBase, { ...tx, color: '#fff', anchor: 'bottom' });
+    const fb = block(sm.g, C.furniture, M, furnBase, { ...tx, color: '#fff', anchor: 'bottom' });
     // the subline moved up to the top right, under A NEW YEAR, into the larger open space there (Ben, 1 Jan): ranged right on the
     // right margin, its first cap height on the first 32-grid row C.smallGap clear of the headline's ink
     const sb = C.subTop ? block(sm.g, sub.lines, W - M, subTop, { ...tx, color: '#fff', align: 'right' })
@@ -199,7 +202,7 @@ const SETUP = async (C) => {
     if (C.creases) crease(g);   // folded in four and opened again (Ben, 1 Jan, on 3A: add fold lines; Rounds 90 and 97)
     snap('final', out);
     if (t === 0) checkCentred(P.all, 'ring', { rows: [0.2, 0.8] });
-    window.__info = { size: HS.size, R, fb: S.fb, sb: S.sb, sub: sub.lines, rw, rh };
+    window.__info = { topGap, furnBase, size: HS.size, R, fb: S.fb, sb: S.sb, sub: sub.lines, rw, rh };
     return out;
   };
 };

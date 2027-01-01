@@ -10,60 +10,65 @@ const pad = (n) => String(n).padStart(3, "0");
 const cssUrl = (css) => (css.startsWith("/") ? "https://dailyposter.design" + css : css).replace("display=swap", "display=block");
 const FONTS = process.env.IG_FONTS_CSS || "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400&family=Geist:wght@400&family=Geist+Mono:wght@400;500&display=block";
 
-function page(brief, { body, pics = [], bg = "#fff", css = "", top = 640, bottom = 640 }) {
+// One small system for every slide (Ben, 1 Jan: one size for the capitals labels, fewer type sizes and gaps):
+//   type   XL serif (the headline), M (the list of headlines and the typeface names, one size together), S sans (sublines), XS mono (every label)
+//   gaps   A between a label and what it labels, B between groups, both measured from cap height to baseline, not from the line boxes
+//   edges  70 px margins; pictures are one square, its rows on the same two lines on every slide (clear of Instagram's own bars)
+const XL = 140, M = 64, S = 46, XS = 24, A = 24, B = 64, EDGE = 70, PIC = 300, TOP = 230, END = 1660, WIDE = 1080 - 2 * EDGE, RIGHT = 1080 - EDGE - PIC;
+
+function page(brief, { body, pics = [], bg = "#fff", css = "" }) {
   const ty = brief.type || {};
   return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${esc(FONTS)}">${ty.css ? `<link rel="stylesheet" href="${esc(cssUrl(ty.css))}">` : ""}<style>
 html,body{margin:0;width:1080px;height:1920px;background:${bg};color:#111;overflow:hidden}
-img{position:absolute;display:block;object-fit:cover}img.obj{background:#f2f2f0;object-fit:contain}
-section{position:absolute;left:0;top:${top}px;bottom:${bottom}px;width:1080px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.m{font-family:'Geist Mono',monospace;font-size:24px;font-weight:500;letter-spacing:.02em;text-transform:uppercase;line-height:1.2}
-.k{display:inline-flex;align-items:center;gap:12px}.dot{width:13px;height:13px;border-radius:50%;background:${brief.palette.colours[0]}}
-.meta{color:#8a8a86;margin-top:12px}.url{text-transform:none}
-h1{font-family:'EB Garamond',serif;font-weight:400;font-size:140px;line-height:.94;letter-spacing:-.015em;margin:38px 0 0;max-width:940px;text-wrap:balance}
-.sub{font-family:'Geist',sans-serif;font-size:46px;line-height:1.25;letter-spacing:-.015em;margin:44px 0 0;max-width:820px;text-wrap:balance}
-.sw{display:flex;width:940px}.sw i{display:block;flex:1}.sw figure{margin:0;flex:1;text-align:left}.sw figcaption{margin-top:14px;color:#8a8a86;font-size:22px}
-.ty{width:940px;display:grid;text-align:left}.ty p{margin:10px 0 0;white-space:nowrap;line-height:1.1}.lab{color:#8a8a86}
-${css}</style></head><body>${body}${pics.map(([src, x, y, w, h, obj]) => (src ? `<img class="${obj ? "obj" : ""}" src="${esc(src)}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">` : "")).join("")}
+img{display:block;object-fit:cover;width:${PIC}px;height:${PIC}px;flex:none}img.obj{background:#f2f2f0;object-fit:contain}.at{position:absolute}
+.all{position:absolute;left:${EDGE}px;width:${WIDE}px;top:${TOP}px;height:${END - TOP}px;display:flex;flex-direction:column;gap:${B}px}
+.mid{justify-content:center;align-items:center;text-align:center}.g{display:flex;flex-direction:column;gap:${A}px}.fill{flex:1;min-height:0}
+p,h1{margin:0;font-weight:400}.m{font:500 ${XS}px/1.5 'Geist Mono',monospace;letter-spacing:.02em;text-transform:uppercase}.soft{color:#8a8a86}.url{text-transform:none}
+.dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:${brief.palette.colours[0]};margin-right:12px;vertical-align:1px}
+h1{font:400 ${XL}px/.94 'EB Garamond',serif;letter-spacing:-.015em;text-wrap:balance}
+.s{font:400 ${S}px/1.25 'Geist',sans-serif;letter-spacing:-.015em;max-width:820px;text-wrap:balance}
+.hl{font:400 ${M}px/1.1 'EB Garamond',serif;letter-spacing:-.015em;white-space:nowrap}.ty{width:${WIDE / 2 - 20}px;white-space:nowrap;line-height:1.1;font-size:${M}px}
+.row{display:flex}.row>*{width:50%}.pics{display:flex;justify-content:space-between}
+.sw{display:flex}.sw i{flex:1}.cap{display:flex}.cap span{flex:1}${css}</style></head><body>
+${pics.map(([src, x, y, obj]) => (src ? `<img class="at ${obj ? "obj" : ""}" src="${esc(src)}" style="left:${x}px;top:${y}px">` : "")).join("")}${body}
 <script>Promise.all([document.fonts.ready, ...[...document.images].map((i) => i.complete ? 1 : new Promise((r) => i.onload = i.onerror = r))]).then(() => {
-  [...document.images].forEach((i) => { if (!i.naturalWidth) i.remove(); });
-  const lines = (h) => Math.round(h.getBoundingClientRect().height / (parseFloat(getComputedStyle(h).fontSize) * .94));
-  document.querySelectorAll('h1').forEach((h) => { const most = +h.dataset.lines || 2; let px = 140; while ((lines(h) > most || h.scrollWidth > h.clientWidth) && px > 76) { px -= 2; h.style.fontSize = px + 'px'; } });
-  const hl = [...document.querySelectorAll('.hl')];   // the three headlines at one size, set by the longest
-  for (let px = 78; px > 40 && hl.some((t) => t.scrollWidth > 940); px -= 2) hl.forEach((t) => t.style.fontSize = px + 'px');
-  document.querySelectorAll('[data-fit]').forEach((t) => { let px = parseFloat(getComputedStyle(t).fontSize); while (t.scrollWidth > +t.dataset.fit && px > 26) { px -= 2; t.style.fontSize = px + 'px'; } });
+  const $ = (q) => [...document.querySelectorAll(q)], size = (t) => parseFloat(getComputedStyle(t).fontSize);
+  $('img').forEach((i) => { if (!i.naturalWidth) i.style.visibility = 'hidden'; });
+  const lines = (h) => Math.round(h.getBoundingClientRect().height / (size(h) * .94));
+  $('h1').forEach((h) => { for (let px = ${XL}; (lines(h) > (+h.dataset.lines || 2) || h.scrollWidth > ${WIDE}) && px > 76; px -= 2) h.style.fontSize = px + 'px'; });
+  // the headlines and the typeface names share one size, set by whichever is longest for its space
+  const mid = $('.hl,.ty'); for (let px = ${M}; px > 34 && mid.some((t) => t.scrollWidth > t.clientWidth); px -= 1) mid.forEach((t) => t.style.fontSize = px + 'px');
+  // trim every piece of type to its cap height and baseline, so the gaps are the gaps you see
+  const c = document.createElement('canvas').getContext('2d');
+  $('.m,h1,.s,.hl,.ty').forEach((t) => { const st = getComputedStyle(t), px = size(t); c.font = st.fontWeight + ' ' + px + 'px ' + st.fontFamily; const f = c.measureText('H'), pad = (parseFloat(st.lineHeight) - f.fontBoundingBoxAscent - f.fontBoundingBoxDescent) / 2;
+    t.style.marginTop = -(pad + f.fontBoundingBoxAscent - f.actualBoundingBoxAscent) + 'px'; t.style.marginBottom = -(pad + f.fontBoundingBoxDescent) + 'px'; });
   document.body.dataset.ready = 1; });</script></body></html>`;
 }
 const day = (b) => new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(b.date + "T12:00:00Z"));
 const kicker = (b) => (b.festive ? `Day ${b.festive.day} of 12 · The Twelve Posters of Christmas` : "Today's brief");
-const head = (b, k = kicker(b)) => `<div class="m k"><i class="dot"></i>${esc(k)}</div><div class="m meta">No. ${pad(b.issue)} · ${esc(day(b))} · ${esc(b.story.source)}</div>`;
-const swatches = (b, h, caps = true) => `<div class="sw">${b.palette.colours.map((c) => `<figure><i style="height:${h}px;background:${esc(c)}"></i>${caps ? `<figcaption class="m">${esc(c)}</figcaption>` : ""}</figure>`).join("")}</div>`;
-// pictures spread over the set (a photo, an old print, ...), never the festive fairy lights first
+const head = (b, k = kicker(b)) => `<div class="m" style="text-align:center"><i class="dot"></i>${esc(k)}<br><span class="soft">No. ${pad(b.issue)} · ${esc(day(b))} · ${esc(b.story.source)}</span></div>`;
+const label = (t) => `<div class="m soft">${esc(t)}</div>`, url = (t) => `<div class="m url">${esc(t)}</div>`;
+const palette = (b) => `<div class="g fill">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw fill">${b.palette.colours.map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${b.palette.colours.map((c) => `<span>${esc(c)}</span>`).join("")}</div></div>`;
+const faces = (b) => `<div class="row">${[b.type.display, b.type.text].map((f, i) => `<div class="g">${label(`Typeface 0${i + 1}`)}<p class="ty" style="font-family:'${esc(f)}'">${esc(f)}</p></div>`).join("")}</div>`;
+// pictures spread over the set (a photo, an old print, ...), never the festive fairy lights
 const pick = (p, k, n) => p.images[Math.floor((k * Math.min(p.images.length, 9)) / n)];
+const corners = (p, n) => [[pick(p, 0, n), EDGE, TOP], [p.objects[0], RIGHT, TOP, 1], [pick(p, 1, n), EDGE, END - PIC], [pick(p, 2, n), RIGHT, END - PIC]];
+const lead = (b, foot = "") => `${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="s">${esc(b.sublines[0])}</p>${foot}`;
 
 export function one(b, p, kind = "hook") {
-  const ty = b.type, top = (h, w) => [[pick(p, 0, 3), 70, 230, w, h], [p.objects[0], 1010 - h, 230, h, h, 1]];
-  if (kind === "hook") return page(b, { pics: [...top(330, 280), [pick(p, 1, 3), 130, 1350, 300, 310], [pick(p, 2, 3), 620, 1350, 330, 260]], top: 560, bottom: 570,
-    body: `<section>${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="sub">${esc(b.sublines[0])}</p><div class="m url" style="margin-top:48px">Make yours at dailyposter.design</div></section>` });
-  return page(b, { pics: top(270, 340), top: 500, bottom: 700,
-    body: `<section>${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="sub" style="margin-top:36px;font-size:42px">${esc(b.sublines[0])}</p></section>
-<div style="position:absolute;left:70px;top:1240px">${swatches(b, 130)}
-<div class="ty" style="grid-template-columns:1fr 1fr;gap:0 30px;margin-top:44px"><div><div class="m lab">Typeface 01</div><p data-fit="455" style="font:400 62px '${esc(ty.display)}'">${esc(ty.display)}</p></div><div><div class="m lab">Typeface 02</div><p data-fit="455" style="font:400 62px '${esc(ty.text)}'">${esc(ty.text)}</p></div></div>
-<div class="m url" style="text-align:center;margin-top:44px">Make yours at dailyposter.design</div></div>` });
+  if (kind === "hook") return page(b, { pics: corners(p, 3), body: `<div class="all mid">${lead(b, url("Make yours at dailyposter.design"))}</div>` });
+  return page(b, { pics: corners(p, 3).slice(0, 2), body: `<div class="all" style="top:${TOP + PIC + B}px;height:${END - TOP - PIC - B}px"><div class="mid" style="display:flex;flex-direction:column;gap:${B}px">${lead(b)}</div>${palette(b)}${faces(b)}<div style="text-align:center">${url("Make yours at dailyposter.design")}</div></div>` });
 }
 
 export function three(b, p) {
-  const ty = b.type, c = b.palette.colours;
-  const s1 = page(b, { pics: [[pick(p, 0, 5), 70, 230, 280, 330], [p.objects[0], 680, 230, 330, 330, 1], [pick(p, 1, 5), 130, 1350, 300, 310], [pick(p, 2, 5), 620, 1350, 330, 260]], top: 560, bottom: 570,
-    body: `<section>${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="sub">${esc(b.sublines[0])}</p></section>` });
-  const s2 = page(b, { pics: [[pick(p, 3, 5), 70, 1330, 300, 300], [p.objects[1] || p.objects[0], 390, 1330, 300, 300, 1], [pick(p, 4, 5), 710, 1330, 300, 300]],
-    body: `<div style="position:absolute;left:70px;top:250px;width:940px"><div style="text-align:center">${head(b, "What you get")}</div>
-<div class="m lab" style="margin-top:64px">Headlines</div>${b.headlines.map((h) => `<p class="hl" style="font:400 78px 'EB Garamond';letter-spacing:-.015em;line-height:1.08;margin:6px 0 0;white-space:nowrap">${esc(h)}</p>`).join("")}
-<div class="m lab" style="margin:64px 0 18px">${esc(b.festive?.name || b.colour.name)} palette</div>${swatches(b, 200)}
-<div class="ty" style="grid-template-columns:1fr 1fr;gap:0 30px;margin-top:64px"><div><div class="m lab">Typeface 01</div><p data-fit="455" style="font:400 62px '${esc(ty.display)}'">${esc(ty.display)}</p></div><div><div class="m lab">Typeface 02</div><p data-fit="455" style="font:400 62px '${esc(ty.text)}'">${esc(ty.text)}</p></div></div>
-<div class="m lab" style="position:absolute;top:1036px;left:0">Pictures and objects</div></div>` });
-  const s3 = page(b, { bg: c[3], css: `section,.meta{color:${c[1]}}h1{color:${c[0]}}`,
-    body: `<section>${head(b, "Make yours")}<h1 data-lines="3">Make a poster, then tag @dailyposter.design</h1><p class="sub">Use today's brief, tag us on the photo and add #dailyposter${pad(b.issue)}. We share our favourites.</p><div class="m url" style="margin-top:56px">dailyposter.design</div></section>` });
-  return [s1, s2, s3];
+  const c = b.palette.colours;
+  return [
+    page(b, { pics: corners(p, 5), body: `<div class="all mid">${lead(b)}</div>` }),
+    page(b, { body: `<div class="all">${head(b, "What you get")}<div class="g">${label("Headlines")}<p class="hl">${b.headlines.map(esc).join("<br>")}</p></div>${palette(b)}${faces(b)}
+<div class="g">${label("Pictures and objects")}<div class="pics"><img src="${esc(pick(p, 3, 5))}"><img class="obj" src="${esc(p.objects[1] || p.objects[0] || pick(p, 2, 5))}"><img src="${esc(pick(p, 4, 5))}"></div></div></div>` }),
+    page(b, { bg: c[3], css: `.all,.soft{color:${c[1]}}h1{color:${c[0]}}`,
+      body: `<div class="all mid">${head(b, "Make yours")}<h1 data-lines="3">Make a poster, then tag @dailyposter.design</h1><p class="s">Use today's brief, tag us on the photo and add #dailyposter${pad(b.issue)}. We share our favourites.</p>${url("dailyposter.design")}</div>` }),
+  ];
 }
 
 if (process.argv[1]?.endsWith("short-stories.mjs")) {

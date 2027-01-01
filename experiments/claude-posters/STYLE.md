@@ -59,6 +59,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   has been set so it isn't as fatiguing"). Show the first of a series and about five copies, then a `jump-<name>` snap: `reel.py`
   cuts straight to the finished set (`C.dupDots` in `concepts/091-c2.tpl.js`). This refines Round 112's "never skipped" for runs
   of more than about a dozen.
+  And (same reel): **a row of display type is typed whole in one text box, then duplicated** down the page (a `text-row` snap is
+  never split at a wide word space; 091's first try typed "Thousands" in a box of its own). **The highlight element gets its own
+  step after the jump** (`shape-hat` on 091 2I): the one different piece is added by hand, not swept in with the copies.
 - **The paper texture a touch stronger on flat colour grounds** (Ben, on 091 2B): uncoated rather than smooth under
   `paperTexture`, still with no ink mottle (Round 118).
 

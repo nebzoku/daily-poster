@@ -615,7 +615,9 @@ def textbox(name, state):
     d = np.abs(state.astype(np.int16) - rgb(name).astype(np.int16)).sum(2) > 24
     cols = np.nonzero(d.any(0))[0]; groups = [[cols[0], cols[0]]]
     for x in cols[1:]:
-        if x - groups[-1][1] > (20 if G32 else 60) * K: groups.append([x, x])
+        # a whole row of display-sized type is one text box (Ben, 1 Jan 2027, the 091 2I reel: "the whole first row of copy
+        # would be typed out, then duplicated down the page"), never split at a wide word space
+        if x - groups[-1][1] > (20 if G32 else 60) * K and not name.startswith('text-row'): groups.append([x, x])
         else: groups[-1][1] = x
     for gx0, gx1 in groups:
         part = np.zeros_like(d); part[:, gx0:gx1 + 1] = d[:, gx0:gx1 + 1]; ys = np.nonzero(part.any(1))[0]

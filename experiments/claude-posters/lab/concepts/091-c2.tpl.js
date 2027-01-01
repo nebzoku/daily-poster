@@ -114,8 +114,10 @@ window.POSTER = async () => {
       n++;
     }
   }
-  draw(g, tint(dotOnly, C.dot)); draw(g, tint(hlM, C.hl));
-  if (CAPTURE) snap('jump-dots', out);
+  draw(g, tint(dotOnly, C.dot));
+  if (CAPTURE) snap('jump-dots', out);   // the crowd of green (or ruby) dots, all at once after the first few copies
+  draw(g, tint(hlM, C.hl));
+  snap('shape-hat', out);   // the frost hat drawn in by hand, the one different dot (Ben, 1 Jan)
   // the letters flip to the ground where a dot crosses them
   draw(g, tint(inter(wallC, allDots), C.bg));
   snap('step-flip-1', out);

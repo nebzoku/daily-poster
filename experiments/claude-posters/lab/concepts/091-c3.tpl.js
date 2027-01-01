@@ -1,0 +1,155 @@
+// No. 091 · Concept 3 · "A NEW YEAR / BEGINS IN ICE" · MIX: grid 32 (a stepped pixel mosaic on the grid, the grid's crossings
+//   visible) + moving (the brief's life ring turns on its turntable) · PP Pangram Sans Compressed Extrabold, all caps
+// grid: 64 (the 32 x 32 grid doubled, Round 112: the pixels fall on its half lines)
+// Composition: Pale, cool grey paper with the 32-grid's crossings marked by tiny sage dots, like a technical sheet. In the
+//   middle, margin to margin, the brief's life ring seen at three quarters, built only from pixels on the doubled grid (64
+//   across, 64 down), solid ruby, the one saturated thing on the sheet; one pixel where the light catches the ring is frost blue.
+//   The headline in very tall, compressed caps in the dark green: A NEW YEAR edge to edge on the top margin with its
+//   three words pushed into the corners, BEGINS IN ICE edge to edge on the bottom margin; where the ring's pixels run over
+//   the letters, the letters flip to the paper. The furniture and the subline sit centred in the ring's hole.
+// Story in one line: thousands of Danes waded into the icy North Sea at Sondervig to begin 2027.
+// Everyday thing: the red and white life ring on its post at every beach and harbour; the ring as the 0 of a year.
+// Visual idea (the lifebuoy + the pixel grid = a new year that starts in cold water): the ring is the sea-swim's one
+//   piece of safety kit, set like a scoreboard's lamps, and its hole holds the facts.
+// Image: object-3, the brief's 3D life ring (painted weathered metal), from its 24-frame turntable, pixelated by coverage
+//   (a cell is ruby when more than C.cover of it is ring). Round subject, so the round shape is the subject, not a crop.
+// Mix pairing: grid 32 (style7-refs: the stepped pixel mosaic; Round 106: cells between the margins, 64 x 64 as on
+//   080 8C) + moving (spinFrames). New pairing (075, 083 never paired grid 32 with moving).
+// Moodboard move (digest 2026-w53, Colour and print, "One saturated anchor, everything else neutral"): the ruby ring is the
+//   one saturated colour, everything else paper, grey dots and the dark type, a tiny hit of frost. Laid out on the 32 grid.
+// Type: PP Pangram Sans (Pangram Pangram; page fetched today: a geometric workhorse, six widths, no sample case shown), in
+//   its Compressed Extrabold, so all caps (Round 1, rule 0: compressed faces are caps). Small type in Pangram Sans Medium.
+// Finish and paper: riso on rough: one bright drum and one dark on a toothy matt sheet, like a club's swim poster.
+// Headline arrangement: split top and bottom, both lines edge to edge, the object through the middle (Round 74's full
+//   layout: the headline runs through it as a difference).
+// Motion (.motion.tpl.js): rest; the ring dips a touch, then spins one full turn on its turntable, fast and settling (its
+//   pixels re-forming cell by cell on the fixed grid, the frost glint travelling round with the light), bobbing up as it
+//   turns like a ring thrown onto the water; as it lands back at rest each headline line takes the knock in turn and a
+//   ripple runs out through the grid's dots; a long rest.
+// Mood check: bright, brisk and safe; a celebration with the lifeguard's kit, not a rescue.
+const SETUP = async (C) => {
+  const D = 'PPPangramSans-CompressedExtrabold', T = 'PPPangramSans-Medium', N = 9131;
+  await fonts([`100px "${D}"`, `16px "${T}"`]);
+  const latest = await (await fetch('/site/data/latest.json')).json();
+  const turn = await spinFrames(latest.objects[2]);
+  seed(N);
+  const X32 = (c) => M + c * GX32, X64 = (c) => M + c * GX32 / 2, Y64 = (r) => M + r * GY32 / 2;
+
+  // the headline: both lines at one size, BEGINS IN ICE edge to edge, A NEW YEAR spread to the corners
+  const HS = inkSafe(C.lines, { font: D, weight: 400, size: 240, gap: C.gap ?? 6, minGap: 4, word: 0.22 }, W - 2 * M, { finish: C.finish });
+  const Ls = spreadWords(HS.lines, W - 2 * M, { maxShort: 0.3 });
+  const base = (t) => t.base - t.box.y;
+  const headAt = (dy = [0, 0]) => {
+    const h = canvas();
+    const capH = (() => { const q = setOptical('H', { ...Ls[0].o }); return q.base - q.box.y; })();
+    const r0 = place(h, Ls[0], { left: M, top: M + capH - base(Ls[0]) + dy[0] });
+    const r1 = place(h, Ls[1], { left: M, bottom: H - M + dy[1] });
+    return { h, R: [r0, r1] };
+  };
+
+  // the ring, placed by its frame so it fills C.ringCols columns, centred on the sheet
+  const f0 = turn(C.rest), rw = C.ringCols * GX32, rh = f0.height * rw / f0.width;
+  const ringAt = (t, dy) => {
+    const im = turn(t), c = canvas(); c.g.imageSmoothingQuality = 'high';
+    c.g.drawImage(im, W / 2 - rw / 2 + C.dx, H / 2 - rh / 2 + C.dy + dy, rw, rh);
+    return c;
+  };
+  // pixelate on the doubled grid, 64 across and 64 down; the outside cells carry on to the paper's edge
+  const cols = 64, rowsN = 64;
+  const pix = (ref) => {
+    const sw = cols, sh = rowsN, s = document.createElement('canvas'); s.width = sw * 4; s.height = sh * 4;
+    const sg = s.getContext('2d'); sg.imageSmoothingQuality = 'high';
+    sg.drawImage(ref, M * K, M * K, (W - 2 * M) * K, (H - 2 * M) * K, 0, 0, s.width, s.height);
+    const d = sg.getImageData(0, 0, s.width, s.height).data;
+    const cov = (c, r) => { if (c < 0 || r < 0 || c >= sw || r >= sh) return 0; let a = 0; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) a += d[((r * 4 + j) * s.width + c * 4 + i) * 4 + 3] / 255; return a / 16; };
+    // the cells the ring covers, then only the biggest connected piece (drops the rope's stray cells)
+    const on = new Uint8Array(sw * sh), lumA = new Float32Array(sw * sh);
+    for (let r = 0; r < sh; r++) for (let c = 0; c < sw; c++) {
+      let a = 0, l = 0;
+      for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) { const q = ((r * 4 + j) * s.width + c * 4 + i) * 4, al = d[q + 3] / 255; a += al; l += al * (0.2126 * d[q] + 0.7152 * d[q + 1] + 0.0722 * d[q + 2]) / 255; }
+      if (a / 16 >= C.cover) { on[r * sw + c] = 1; lumA[r * sw + c] = l / a; }
+    }
+    const comp = new Int32Array(sw * sh).fill(-1), sizes = [];
+    for (let i = 0; i < sw * sh; i++) { if (!on[i] || comp[i] >= 0) continue; const id = sizes.length, st = [i]; comp[i] = id; let n = 0;
+      while (st.length) { const q = st.pop(); n++; const c = q % sw, r = (q / sw) | 0; for (const [u, v] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const cc = c + u, rr = r + v; if (cc < 0 || rr < 0 || cc >= sw || rr >= sh) continue; const k2 = rr * sw + cc; if (on[k2] && comp[k2] < 0) { comp[k2] = id; st.push(k2); } } }
+      sizes.push(n); }
+    const big = sizes.indexOf(Math.max(...sizes));
+    const m = canvas(), hl = canvas(); m.g.fillStyle = '#fff'; hl.g.fillStyle = '#fff';
+    let best = null;
+    for (let r = 0; r < sh; r++) for (let c = 0; c < sw; c++) {
+      const i = r * sw + c; if (!on[i] || comp[i] !== big) continue;
+      const x0 = c === 0 ? 0 : X64(c), x1 = c === sw - 1 ? W : X64(c + 1), y0 = r === 0 ? 0 : Y64(r), y1 = r === sh - 1 ? H : Y64(r + 1);
+      m.g.fillRect(x0, y0, x1 - x0, y1 - y0);
+      if (!best || lumA[i] > best.lum) best = { lum: lumA[i], x0, y0, w: x1 - x0, h: y1 - y0 };
+    }
+    if (best) hl.g.fillRect(best.x0, best.y0, best.w, best.h);
+    return { ring: cut(m, hl), hl, all: m };
+  };
+
+  // the grid's crossings, tiny squares; a ripple can push them outward
+  const gridDots = (ripple) => {
+    const c = canvas(); c.g.fillStyle = '#fff';
+    const cx = W / 2 + C.dx, cy = H / 2 + C.dy;
+    for (let r = 0; r <= 32; r++) for (let q = 0; q <= 32; q++) {
+      let x = X32(q), y = M + r * GY32;
+      if (ripple) { const dd = Math.hypot(x - cx, y - cy), u = (dd - ripple.r) / 60; if (Math.abs(u) < 1) { const k = ripple.a * Math.cos(u * Math.PI / 2); x += (x - cx) / (dd || 1) * k; y += (y - cy) / (dd || 1) * k; } }
+      c.g.fillRect(Math.round(x) - 2, Math.round(y) - 2, 4, 4);
+    }
+    return c;
+  };
+
+  // small type centred in the ring's hole: furniture over the subline, the pair centred on the ring's middle
+  const tx = { font: T, size: 16, weight: 500, lead: 1.15 };
+  const sub = balance(C.subline, { ...tx, minW: 150, maxW: 230, lines: [4, 5], strict: true });
+  const pitch = 16 * 1.15, nL = C.furniture.length + 1 + sub.lines.length;
+  const blockH = (nL - 1) * pitch + 12;
+  const smallAt = () => {
+    const sm = canvas(), y0 = H / 2 + C.dy + C.holeDy - blockH / 2;
+    const fb = block(sm.g, C.furniture, W / 2 + C.dx, y0, { ...tx, color: '#fff', align: 'center' });
+    const sb = block(sm.g, sub.lines, W / 2 + C.dx, y0 + (C.furniture.length + 1) * pitch, { ...tx, color: '#fff', align: 'center' });
+    return { sm, fb, sb };
+  };
+
+  // the timeline (4 s): rest; a dip, one fast full turn with a bob, landing with a knock and a ripple; a long rest
+  const a0 = 0.12, a1 = 0.58, land = a1;
+  const spinOf = (t) => C.rest + seg(t, a0, a1, ease.inOutCubic);
+  const dyOf = (t) => (t < a0 || t > a1 ? 0 : -C.bob * Math.sin(Math.PI * seg(t, a0, a1, (x) => x)) + C.dip * Math.sin(Math.PI * clamp((t - a0) / 0.05)) * (t < a0 + 0.05 ? 1 : 0));
+  const knock = (t, i) => { const u = (t - land - i * 0.03) / 0.08; return u > 0 && u < 1 ? C.knock * Math.sin(Math.PI * u) * (i ? 1 : -1) : 0; };
+  const rippleOf = (t) => { const u = (t - land) / 0.3; return u > 0 && u < 1 ? { r: 80 + u * 900, a: 6 * (1 - u) } : null; };
+
+  return async (t) => {
+    seed(N);
+    const out = canvas(), g = out.g;
+    g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+    snap('bg', out);
+    draw(g, tint(gridDots(rippleOf(t)), C.grid));
+    snap('place-dots', out);
+    const ref = ringAt(spinOf(t), Math.round(dyOf(t)));
+    if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, ref); snap('place-ring', p); }
+    const P = pix(ref);
+    draw(g, tint(P.ring, C.ink)); draw(g, tint(P.hl, C.hl));
+    snap('shape-pixels', out);
+    const S = smallAt();
+    draw(g, tint(cut(S.sm, P.all), C.text)); draw(g, tint(inter(S.sm, P.all), C.bg));
+    snap('text-small', out);
+    const { h: head, R } = headAt([knock(t, 0), knock(t, 1)]);
+    const on = inter(head, P.all), offH = cut(head, P.all);
+    snapLines(union(tint(offH, C.type), tint(on, C.bg)), R);
+    const pr = (gg, k) => {
+      printAll(gg, C, { seed: N + 1, wear: 0.25 * k, spread: Math.min(0.85, 0.35 * k) });
+      const ink = { wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) };
+      const A = canvas(); draw(A.g, gg.canvas); printHead(A.g, head, C.type, C.finish, { bg: C.bg, seed: N + 2, ...ink });
+      const B = canvas(); draw(B.g, gg.canvas); printHead(B.g, head, C.bg, C.finish, { bg: C.ink, seed: N + 2, ...ink });
+      gg.save(); gg.setTransform(1, 0, 0, 1, 0, 0); gg.drawImage(cut(A, P.all), 0, 0); gg.drawImage(inter(B, P.all), 0, 0); gg.restore();
+    };
+    inkTrials(out, pr);
+    pr(g, 1);
+    snap('printed', out);
+    stock(g, C.stock, N + 3);
+    snap('final', out);
+    if (t === 0) checkCentred(P.all, 'ring', { rows: [0.2, 0.8] });
+    window.__info = { size: HS.size, R, fb: S.fb, sb: S.sb, sub: sub.lines, rw, rh };
+    return out;
+  };
+};
+window.POSTER = async () => (await SETUP(__CW__))(0);

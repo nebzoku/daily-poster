@@ -350,3 +350,25 @@ Page: https://pangrampangram.com/products/mondwest (in use: Catalyst, Re:Label, 
 - Samples mixed / sentence case; the fonts-in-use pages treat it as plain information carrier, reduced, not decoration.
 - Pairs well with: Editorial New, Neue Montreal, Object Sans, Pangram Sans.
 - Poster use (090 c3): Bold, sentence case, its stepped pixel edges kept (never smoothed); Neue Montreal Text for small type.
+
+## Migra, used 091 c1 (1 Jan 2027)
+- Extrabold, sentence case, 160 px, two lines interlocked on the top margin (Take the plunge / into 2027), Take the plunge
+  edge to edge, the font's own spacing at -10 (-40 merged u-n and n-g at 1:1). Small type in Pangram Sans Medium (on its pairing list).
+
+## Pier Sans (Pangram Pangram), 1 Jan 2027
+Page: https://pangrampangram.com/products/pier-sans (no designer named; the in-use list did not load)
+- A plain, friendly grotesque: Light, Regular, Medium, Bold and Black, each with an italic (10 styles). Samples in
+  sentence case ("Everyday type, elevated.", "Clean. Confident. Just a little off, in the best way."). Meant for both
+  headlines and text blocks; no separate Text cut. No pairings listed.
+- Used 091 c2 (Thousands meet the winter sea): Medium, sentence case, 64 px, the headline repeated as a wall of rows on the
+  32 grid (tracking -10), small type in Regular.
+
+## Pangram Sans (Pangram Pangram), 1 Jan 2027
+Page: https://pangrampangram.com/products/pangram-sans (no designer, samples or pairings in the page text; fontsinuse lists no
+projects). A geometric workhorse, six widths (Compressed, Condensed, Narrow, Compact, normal, Slim) x eight weights with
+italics and Reclined (backward-slanted) cuts. With no specimen case to follow, Round 1 applies: the Compressed and Condensed
+widths are set in caps.
+- Used 091 c3 (A NEW YEAR / BEGINS IN ICE): Compressed Extrabold, caps, both lines edge to edge (A NEW YEAR spread to the
+  corners); small type in Pangram Sans Medium. Also the small type on 091 c1.
+- Right Gothic (Pangram Pangram, 98 styles, the more contrasted sister of Right Grotesk, "display cuts") was looked at for
+  c3 and passed over: Right Grotesk was used on 089.

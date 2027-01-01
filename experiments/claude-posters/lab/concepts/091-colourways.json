@@ -1,0 +1,622 @@
+{
+ "c1": {
+  "a": {
+   "lines": [
+    "Take the plunge",
+    "into 2027"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "waterRow": 19,
+   "ladRow": 7,
+   "ladRows": 23,
+   "thr": 0.3,
+   "tapeCol": 11,
+   "handAt": {
+    "col": 20,
+    "row": 12,
+    "w": 420,
+    "aspect": 0.17
+   },
+   "hl": "#5FD0FF",
+   "paper": "#F4F0EC",
+   "field": "#6C8A78",
+   "type": "#0E2C22",
+   "ink": "#0E2C22",
+   "text": "#0E2C22",
+   "tape": "#D797A3",
+   "handInk": "#0E2C22",
+   "card": "#6C8A78",
+   "handThr": 0.2,
+   "gap": -10
+  },
+  "b": {
+   "lines": [
+    "Take the plunge",
+    "into 2027"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "waterRow": 19,
+   "ladRow": 7,
+   "ladRows": 23,
+   "thr": 0.3,
+   "tapeCol": 11,
+   "handAt": {
+    "col": 20,
+    "row": 12,
+    "w": 420,
+    "aspect": 0.17
+   },
+   "hl": "#5FD0FF",
+   "paper": "#F7E8EE",
+   "field": "#0E2C22",
+   "type": "#C21E56",
+   "ink": "#C21E56",
+   "text": "#F7E8EE",
+   "tape": "#ABB8B0",
+   "handInk": "#0E2C22",
+   "handThr": 0.2,
+   "gap": -10
+  },
+  "c": {
+   "lines": [
+    "Take the plunge",
+    "into 2027"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "waterRow": 19,
+   "ladRow": 7,
+   "ladRows": 23,
+   "thr": 0.3,
+   "tapeCol": 11,
+   "handAt": {
+    "col": 20,
+    "row": 12,
+    "w": 420,
+    "aspect": 0.17
+   },
+   "hl": "#5FD0FF",
+   "paper": "#EEF0EC",
+   "field": "#ABB8B0",
+   "type": "#0E2C22",
+   "ink": "#6C8A78",
+   "text": "#0E2C22",
+   "tape": "#D797A3",
+   "handInk": "#0E2C22",
+   "handThr": 0.2,
+   "gap": -10
+  },
+  "d": {
+   "lines": [
+    "Take the plunge",
+    "into 2027"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "stamp",
+   "stock": "newsprint",
+   "waterRow": 19,
+   "ladRow": 7,
+   "ladRows": 23,
+   "thr": 0.3,
+   "tapeCol": 11,
+   "handAt": {
+    "col": 20,
+    "row": 12,
+    "w": 420,
+    "aspect": 0.17
+   },
+   "hl": "#5FD0FF",
+   "paper": "#EEECE6",
+   "field": "#81817D",
+   "type": "#32322E",
+   "ink": "#32322E",
+   "text": "#32322E",
+   "tape": "#9F9F9B",
+   "handInk": "#32322E",
+   "card": "#81817D",
+   "handThr": 0.2,
+   "mono": true,
+   "gap": -10
+  },
+  "e": {
+   "lines": [
+    "Take the plunge",
+    "into 2027"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "stamp",
+   "stock": "board",
+   "waterRow": 19,
+   "ladRow": 7,
+   "ladRows": 23,
+   "thr": 0.3,
+   "tapeCol": 11,
+   "handAt": {
+    "col": 20,
+    "row": 12,
+    "w": 420,
+    "aspect": 0.17
+   },
+   "hl": "#5FD0FF",
+   "paper": "#6C8A78",
+   "field": "#81817D",
+   "type": "#000000",
+   "ink": "#000000",
+   "text": "#000000",
+   "tape": "#9F9F9B",
+   "handInk": "#000000",
+   "handThr": 0.2,
+   "gap": -10
+  }
+ },
+ "c2": {
+  "a": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 2,
+   "rows": 15,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#0E2C22",
+   "type": "#F7E8EE",
+   "dot": "#C21E56",
+   "text": "#F7E8EE"
+  },
+  "b": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 2,
+   "rows": 15,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#C21E56",
+   "type": "#F7E8EE",
+   "dot": "#0E2C22",
+   "text": "#F7E8EE"
+  },
+  "c": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 2,
+   "rows": 15,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#F7E8EE",
+   "type": "#0E2C22",
+   "dot": "#C21E56",
+   "text": "#0E2C22"
+  },
+  "d": {
+   "entry": "Thousands meet the winter sea",
+   "size": 64,
+   "track": -10,
+   "pitch": 2,
+   "rows": 15,
+   "stagger": 0.37,
+   "footRow": 30,
+   "big": [
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     31,
+     15,
+     4
+    ],
+    [
+     0,
+     22,
+     3
+    ],
+    [
+     12,
+     8,
+     2
+    ],
+    [
+     23,
+     24,
+     3
+    ],
+    [
+     17,
+     3,
+     1.5
+    ]
+   ],
+   "crowd": 90,
+   "centre": [
+    18,
+    19
+   ],
+   "spread": [
+    9,
+    6
+   ],
+   "hat": [
+    15,
+    17,
+    1.5
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
+   "finish": "screen",
+   "stock": "smooth",
+   "hl": "#5FD0FF",
+   "bg": "#EEECE6",
+   "type": "#23231F",
+   "dot": "#B1B1AD",
+   "text": "#23231F",
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "lines": [
+    "A NEW YEAR",
+    "BEGINS IN ICE"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "riso",
+   "stock": "rough",
+   "rest": 0,
+   "ringCols": 37,
+   "dx": 40,
+   "dy": 0,
+   "holeDy": 0,
+   "cover": 0.6,
+   "bob": 40,
+   "dip": 10,
+   "knock": 8,
+   "hl": "#5FD0FF",
+   "bg": "#E8EAE7",
+   "grid": "#ABB8B0",
+   "ink": "#C21E56",
+   "type": "#0E2C22",
+   "text": "#0E2C22"
+  },
+  "b": {
+   "lines": [
+    "A NEW YEAR",
+    "BEGINS IN ICE"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "riso",
+   "stock": "rough",
+   "rest": 0,
+   "ringCols": 37,
+   "dx": 40,
+   "dy": 0,
+   "holeDy": 0,
+   "cover": 0.6,
+   "bob": 40,
+   "dip": 10,
+   "knock": 8,
+   "hl": "#5FD0FF",
+   "bg": "#F7E8EE",
+   "grid": "#D797A3",
+   "ink": "#0E2C22",
+   "type": "#C21E56",
+   "text": "#0E2C22"
+  },
+  "c": {
+   "lines": [
+    "A NEW YEAR",
+    "BEGINS IN ICE"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "riso",
+   "stock": "rough",
+   "rest": 0,
+   "ringCols": 37,
+   "dx": 40,
+   "dy": 0,
+   "holeDy": 0,
+   "cover": 0.6,
+   "bob": 40,
+   "dip": 10,
+   "knock": 8,
+   "hl": "#5FD0FF",
+   "bg": "#F4F2EE",
+   "grid": "#CCCDCC",
+   "ink": "#6C8A78",
+   "type": "#0E2C22",
+   "text": "#0E2C22"
+  },
+  "d": {
+   "lines": [
+    "A NEW YEAR",
+    "BEGINS IN ICE"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "riso",
+   "stock": "rough",
+   "rest": 0,
+   "ringCols": 37,
+   "dx": 40,
+   "dy": 0,
+   "holeDy": 0,
+   "cover": 0.6,
+   "bob": 40,
+   "dip": 10,
+   "knock": 8,
+   "hl": "#5FD0FF",
+   "bg": "#EEECE6",
+   "grid": "#ACACA8",
+   "ink": "#4D4D49",
+   "type": "#32322E",
+   "text": "#32322E",
+   "mono": true
+  }
+ }
+}

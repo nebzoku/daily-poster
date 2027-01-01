@@ -126,6 +126,22 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - Also on 090 1: Bodoni Moda in its Black Italic (the brief's display face, sentence case) in place of the roman; italic cuts
   are now registered in `lab/index.html` (`ITAL`) for faces that need them.
 
+### Round 115 (1 Jan 2027): one small type system per piece; type side by side keeps the section gap
+- **Every capitals label in a piece is one size, and there are as few type sizes and gaps as the piece needs** (Ben, 1 Jan, on the
+  three-slide stories: "ensure the all caps labels are one size ... reduce numbers of type sizes and gaps ... so things feel more uniform").
+  The stories use four type sizes and two gaps (24 px from a label to its content, 64 px between groups), measured from cap height to
+  baseline, with pictures at one size on shared lines. Name the system at the top of the file and draw everything from it.
+- **Two pieces of type side by side never come closer than the gap between groups** (Ben, same day: UnifrakturMaguntia ran to 24 px from
+  IM Fell English: "typefaces get a bit too close"). When a long name or word doesn't fit its column less that gap, the type gets smaller,
+  together with everything sharing its size; the gap never gives way. Goes for stories, title cards and a poster's small-type columns alike.
+- **Type side by side stands on one baseline, whatever the faces** (Ben, same day, with a line drawn under the two names). Two faces at one
+  size have different cap heights; line them up by the baseline, never by the top of the capitals or the boxes.
+- **Adding a colour or an item means one more in the row that's there, not a new band with its own label** (Ben, same day, on the highlight: a
+  separate strip "just makes the slide more busy").
+- **Measure it, don't eyeball it, and test with the longest real words.** `short-stories.mjs` measures every pair of pieces on a line, and the
+  baselines, after setting and warns; try a new layout on the archive's longest typeface names and headlines, not only today's.
+- How: `scripts/instagram/short-stories.mjs`.
+
 ### Round 114 (30 Dec 2026): every reel looks like Daily Poster
 - **A round-up or one-off reel uses our own look, not the reference's and not a new one** (Ben, 30 Dec, on the first Picture to poster draft,
   a Neue Montreal title on black: it "should match the reels we have made so far ... and visually match the look and feel of the daily

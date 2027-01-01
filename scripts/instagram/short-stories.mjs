@@ -13,6 +13,8 @@ const FONTS = process.env.IG_FONTS_CSS || "https://fonts.googleapis.com/css2?fam
 // One small system for every slide (Ben, 1 Jan: one size for the capitals labels, fewer type sizes and gaps):
 //   type   XL serif (the headline), M (the list of headlines and the typeface names, one size together), S sans (sublines), XS mono (every label)
 //   gaps   A between a label and what it labels, B between groups, both measured from cap height to baseline, not from the line boxes
+//   sides  two pieces of type side by side keep at least gap B between them (Ben, 1 Jan: a long typeface name ran up to the next one);
+//          the type gets smaller before the gap does; they also share one baseline. Every page is measured after it is set: data-tight lists what's off
 //   edges  70 px margins; pictures are one square, its rows on the same two lines on every slide (clear of Instagram's own bars)
 const XL = 140, M = 64, S = 46, XS = 24, A = 24, B = 64, EDGE = 70, PIC = 300, TOP = 230, END = 1660, WIDE = 1080 - 2 * EDGE, RIGHT = 1080 - EDGE - PIC;
 
@@ -27,8 +29,8 @@ p,h1{margin:0;font-weight:400}.m{font:500 ${XS}px/1.5 'Geist Mono',monospace;let
 .dot{display:inline-block;width:13px;height:13px;border-radius:50%;background:${brief.palette.colours[0]};margin-right:12px;vertical-align:1px}
 h1{font:400 ${XL}px/.94 'EB Garamond',serif;letter-spacing:-.015em;text-wrap:balance}
 .s{font:400 ${S}px/1.25 'Geist',sans-serif;letter-spacing:-.015em;max-width:820px;text-wrap:balance}
-.hl{font:400 ${M}px/1.1 'EB Garamond',serif;letter-spacing:-.015em;white-space:nowrap}.ty{width:${WIDE / 2 - 20}px;white-space:nowrap;line-height:1.1;font-size:${M}px}
-.row{display:flex}.row>*{width:50%}.pics{display:flex;justify-content:space-between}
+.hl{font:400 ${M}px/1.1 'EB Garamond',serif;letter-spacing:-.015em;white-space:nowrap}.ty{width:calc(100% - var(--gap));white-space:nowrap;line-height:1.1;font-size:${M}px}
+.row{display:flex}.row>*{width:var(--col)}.row>:last-child{width:calc(100% - var(--col))}.pics{display:flex;justify-content:space-between}
 .sw{display:flex}.sw i{flex:1}.cap{display:flex}.cap span{flex:1}${css}</style></head><body>
 ${pics.map(([src, x, y, obj]) => (src ? `<img class="at ${obj ? "obj" : ""}" src="${esc(src)}" style="left:${x}px;top:${y}px">` : "")).join("")}${body}
 <script>Promise.all([document.fonts.ready, ...[...document.images].map((i) => i.complete ? 1 : new Promise((r) => i.onload = i.onerror = r))]).then(() => {
@@ -41,17 +43,26 @@ ${pics.map(([src, x, y, obj]) => (src ? `<img class="at ${obj ? "obj" : ""}" src
   // trim every piece of type to its cap height and baseline, so the gaps are the gaps you see
   const c = document.createElement('canvas').getContext('2d');
   $('.m,h1,.s,.hl,.ty').forEach((t) => { const st = getComputedStyle(t), px = size(t); c.font = st.fontWeight + ' ' + px + 'px ' + st.fontFamily; const f = c.measureText('H'), pad = (parseFloat(st.lineHeight) - f.fontBoundingBoxAscent - f.fontBoundingBoxDescent) / 2;
-    t.style.marginTop = -(pad + f.fontBoundingBoxAscent - f.actualBoundingBoxAscent) + 'px'; t.style.marginBottom = -(pad + f.fontBoundingBoxDescent) + 'px'; });
+    t.style.marginTop = -(pad + f.fontBoundingBoxAscent - f.actualBoundingBoxAscent) + 'px'; t.style.marginBottom = -(pad + f.fontBoundingBoxDescent) + 'px'; t.cap = f.actualBoundingBoxAscent; });
+  // names side by side stand on one baseline, whatever their faces' capitals (the taller one sets the gap to the label above)
+  const base = (t) => { const m = document.createElement('i'); m.style.cssText = 'display:inline-block;width:0;height:0'; t.append(m); const y = m.getBoundingClientRect().bottom; m.remove(); return y; };
+  $('.row').forEach((r) => { const ts = [...r.querySelectorAll('.ty')], top = Math.max(...ts.map((t) => t.cap)); ts.forEach((t) => { t.style.marginTop = parseFloat(t.style.marginTop) + top - t.cap + 'px'; }); });
+  // the check: any two pieces of type on the same line closer than gap B, or names side by side off each other's baseline
+  const ink = $('.m,h1,.s,.hl,.ty,.cap span').filter((t) => !t.matches('.cap')).map((t) => { const r = document.createRange(); r.selectNodeContents(t); const q = r.getBoundingClientRect(); return { t: t.textContent.trim(), l: q.left, r: q.right, y: q.top, b: q.bottom }; }), tight = [];
+  ink.forEach((p, i) => ink.slice(i + 1).forEach((q) => { const over = Math.min(p.b, q.b) - Math.max(p.y, q.y); if (over > .6 * Math.min(p.b - p.y, q.b - q.y)) { const gap = Math.max(q.l - p.r, p.l - q.r); if (gap < ${B} - 1) tight.push(p.t + ' | ' + q.t + ': ' + Math.round(gap) + ' px'); } }));
+  $('.row').forEach((r) => { const ys = [...r.querySelectorAll('.ty')].map(base), d = Math.max(...ys) - Math.min(...ys); if (d > .6) tight.push('baselines ' + d.toFixed(1) + ' px apart'); });
+  if (tight.length) document.body.dataset.tight = tight.join('; ');
   document.body.dataset.ready = 1; });</script></body></html>`;
 }
 const day = (b) => new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(b.date + "T12:00:00Z"));
 const kicker = (b) => (b.festive ? `Day ${b.festive.day} of 12 · The Twelve Posters of Christmas` : "Today's brief");
 const head = (b, k = kicker(b)) => `<div class="m" style="text-align:center"><i class="dot"></i>${esc(k)}<br><span class="soft">No. ${pad(b.issue)} · ${esc(day(b))} · ${esc(b.story.source)}</span></div>`;
 const label = (t) => `<div class="m soft">${esc(t)}</div>`, url = (t) => `<div class="m url">${esc(t)}</div>`;
-const palette = (b, room = true) => `<div class="g fill">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw fill">${b.palette.colours.map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${b.palette.colours.map((c) => `<span>${esc(c)}</span>`).join("")}</div>${
-  // the highlight as on the site: a slim band under the four, because it's the one to use sparingly
-  b.highlight ? `<i style="height:${room ? B : A}px;background:${esc(b.highlight.hex)}"></i>${room ? `<div class="m soft cap"><span>${esc(b.highlight.hex)}</span><span style="flex:3">Highlight · ${esc(b.highlight.name)} · sparingly</span></div>` : ""}` : ""}</div>`;
-const faces = (b) => `<div class="row">${[b.type.display, b.type.text].map((f, i) => `<div class="g">${label(`Typeface 0${i + 1}`)}<p class="ty" style="font-family:'${esc(f)}'">${esc(f)}</p></div>`).join("")}</div>`;
+// the highlight is one more block in the strip, not a band of its own (Ben, 1 Jan: separating it "just makes the slide more busy")
+const strip = (b) => [...b.palette.colours, ...(b.highlight ? [b.highlight.hex] : [])];
+const palette = (b) => `<div class="g fill">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw fill">${strip(b).map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${strip(b).map((c) => `<span>${esc(c)}</span>`).join("")}</div></div>`;
+// the second typeface starts on the edge of a colour block: the third of four, the fourth of five
+const faces = (b) => `<div class="row" style="--col:${WIDE * (strip(b).length === 5 ? .6 : .5)}px">${[b.type.display, b.type.text].map((f, i) => `<div class="g" style="--gap:${i ? 0 : B}px">${label(`Typeface 0${i + 1}`)}<p class="ty" style="font-family:'${esc(f)}'">${esc(f)}</p></div>`).join("")}</div>`;
 // pictures spread over the set (a photo, an old print, ...), never the festive fairy lights
 const pick = (p, k, n) => p.images[Math.floor((k * Math.min(p.images.length, 9)) / n)];
 const corners = (p, n) => [[pick(p, 0, n), EDGE, TOP], [p.objects[0], RIGHT, TOP, 1], [pick(p, 1, n), EDGE, END - PIC], [pick(p, 2, n), RIGHT, END - PIC]];
@@ -59,7 +70,7 @@ const lead = (b, foot = "") => `${head(b)}<h1>${esc(b.headlines[0])}</h1><p clas
 
 export function one(b, p, kind = "hook") {
   if (kind === "hook") return page(b, { pics: corners(p, 3), body: `<div class="all mid">${lead(b, url("Make yours at dailyposter.design"))}</div>` });
-  return page(b, { pics: corners(p, 3).slice(0, 2), body: `<div class="all" style="top:${TOP + PIC + B}px;height:${END - TOP - PIC - B}px"><div class="mid" style="display:flex;flex-direction:column;gap:${B}px">${lead(b)}</div>${palette(b, false)}${faces(b)}<div style="text-align:center">${url("Make yours at dailyposter.design")}</div></div>` });
+  return page(b, { pics: corners(p, 3).slice(0, 2), body: `<div class="all" style="top:${TOP + PIC + B}px;height:${END - TOP - PIC - B}px"><div class="mid" style="display:flex;flex-direction:column;gap:${B}px">${lead(b)}</div>${palette(b)}${faces(b)}<div style="text-align:center">${url("Make yours at dailyposter.design")}</div></div>` });
 }
 
 export function three(b, p) {
@@ -81,6 +92,6 @@ if (process.argv[1]?.endsWith("short-stories.mjs")) {
   await mkdir(out, { recursive: true });
   const t = three(b, p);
   for (const [n, html] of [["one-hook", one(b, p, "hook")], ["one-brief", one(b, p, "brief")], ["three-1", t[0]], ["three-2", t[1]], ["three-3", t[2]]]) {
-    await writeFile(join(out, n + ".html"), html); await g.goto("file://" + join(out, n + ".html")); await g.waitForFunction(() => document.body.dataset.ready); await g.screenshot({ path: join(out, `${date}-${n}.jpg`), type: "jpeg", quality: 92 }); }
+    await writeFile(join(out, n + ".html"), html); await g.goto("file://" + join(out, n + ".html")); await g.waitForFunction(() => document.body.dataset.ready); const tight = await g.evaluate(() => document.body.dataset.tight); if (tight) console.log(`TOO CLOSE ${n}: ${tight}`); await g.screenshot({ path: join(out, `${date}-${n}.jpg`), type: "jpeg", quality: 92 }); }
   await br.close();
 }

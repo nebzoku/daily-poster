@@ -246,6 +246,8 @@ async function main() {
           await writeFile(file, html);
           await page.goto("file://" + file);
           await page.waitForFunction(() => document.body.dataset.ready, null, { timeout: 30000 });
+          const tight = await page.evaluate(() => document.body.dataset.tight);
+          if (tight) console.log(`::warning::Story ${n + 1}: type spacing: ${tight}`);
           await page.screenshot({ path: j.out[n], type: "jpeg", quality: 92 });
           console.log(`Rendered ${j.out[n].slice(SITE.length + 1)}`);
         }

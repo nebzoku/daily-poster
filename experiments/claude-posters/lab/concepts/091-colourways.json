@@ -2,7 +2,8 @@
  "c1": {
   "a": {
    "lines": [
-    "Take the plunge",
+    "Take",
+    "the plunge",
     "into 2027"
    ],
    "furniture": [
@@ -15,32 +16,23 @@
    "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
    "finish": "stamp",
    "stock": "newsprint",
-   "waterRow": 19,
-   "ladRow": 7,
-   "ladRows": 23,
+   "waterRow": 18,
    "thr": 0.3,
-   "tapeCol": 11,
-   "handAt": {
-    "col": 20,
-    "row": 12,
-    "w": 420,
-    "aspect": 0.17
-   },
    "hl": "#5FD0FF",
    "paper": "#F4F0EC",
    "field": "#6C8A78",
    "type": "#0E2C22",
    "ink": "#0E2C22",
    "text": "#0E2C22",
-   "tape": "#D797A3",
-   "handInk": "#0E2C22",
    "card": "#6C8A78",
-   "handThr": 0.2,
-   "gap": -10
+   "gap": -10,
+   "frame": 13,
+   "smallRow": 21
   },
   "b": {
    "lines": [
-    "Take the plunge",
+    "Take",
+    "the plunge",
     "into 2027"
    ],
    "furniture": [
@@ -53,31 +45,22 @@
    "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
    "finish": "stamp",
    "stock": "newsprint",
-   "waterRow": 19,
-   "ladRow": 7,
-   "ladRows": 23,
+   "waterRow": 18,
    "thr": 0.3,
-   "tapeCol": 11,
-   "handAt": {
-    "col": 20,
-    "row": 12,
-    "w": 420,
-    "aspect": 0.17
-   },
    "hl": "#5FD0FF",
    "paper": "#F7E8EE",
    "field": "#0E2C22",
    "type": "#C21E56",
    "ink": "#C21E56",
    "text": "#F7E8EE",
-   "tape": "#ABB8B0",
-   "handInk": "#0E2C22",
-   "handThr": 0.2,
-   "gap": -10
+   "gap": -10,
+   "frame": 13,
+   "smallRow": 21
   },
   "c": {
    "lines": [
-    "Take the plunge",
+    "Take",
+    "the plunge",
     "into 2027"
    ],
    "furniture": [
@@ -90,31 +73,22 @@
    "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
    "finish": "stamp",
    "stock": "newsprint",
-   "waterRow": 19,
-   "ladRow": 7,
-   "ladRows": 23,
+   "waterRow": 18,
    "thr": 0.3,
-   "tapeCol": 11,
-   "handAt": {
-    "col": 20,
-    "row": 12,
-    "w": 420,
-    "aspect": 0.17
-   },
    "hl": "#5FD0FF",
    "paper": "#EEF0EC",
-   "field": "#ABB8B0",
+   "field": "#4D6456",
    "type": "#0E2C22",
    "ink": "#6C8A78",
-   "text": "#0E2C22",
-   "tape": "#D797A3",
-   "handInk": "#0E2C22",
-   "handThr": 0.2,
-   "gap": -10
+   "text": "#EEF0EC",
+   "gap": -10,
+   "frame": 13,
+   "smallRow": 21
   },
   "d": {
    "lines": [
-    "Take the plunge",
+    "Take",
+    "the plunge",
     "into 2027"
    ],
    "furniture": [
@@ -127,33 +101,24 @@
    "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
    "finish": "stamp",
    "stock": "newsprint",
-   "waterRow": 19,
-   "ladRow": 7,
-   "ladRows": 23,
+   "waterRow": 18,
    "thr": 0.3,
-   "tapeCol": 11,
-   "handAt": {
-    "col": 20,
-    "row": 12,
-    "w": 420,
-    "aspect": 0.17
-   },
    "hl": "#5FD0FF",
    "paper": "#EEECE6",
    "field": "#81817D",
    "type": "#32322E",
    "ink": "#32322E",
    "text": "#32322E",
-   "tape": "#9F9F9B",
-   "handInk": "#32322E",
    "card": "#81817D",
-   "handThr": 0.2,
-   "mono": true,
-   "gap": -10
+   "gap": -10,
+   "frame": 13,
+   "smallRow": 21,
+   "mono": true
   },
   "e": {
    "lines": [
-    "Take the plunge",
+    "Take",
+    "the plunge",
     "into 2027"
    ],
    "furniture": [
@@ -166,27 +131,18 @@
    "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
    "finish": "stamp",
    "stock": "board",
-   "waterRow": 19,
-   "ladRow": 7,
-   "ladRows": 23,
+   "waterRow": 18,
    "thr": 0.3,
-   "tapeCol": 11,
-   "handAt": {
-    "col": 20,
-    "row": 12,
-    "w": 420,
-    "aspect": 0.17
-   },
    "hl": "#5FD0FF",
    "paper": "#6C8A78",
    "field": "#81817D",
    "type": "#000000",
    "ink": "#000000",
    "text": "#000000",
-   "tape": "#9F9F9B",
-   "handInk": "#000000",
-   "handThr": 0.2,
-   "gap": -10
+   "gap": -10,
+   "frame": 13,
+   "smallRow": 21,
+   "typeIn": "#000000"
   }
  },
  "c2": {
@@ -522,7 +478,15 @@
    "grid": "#ABB8B0",
    "ink": "#C21E56",
    "type": "#0E2C22",
-   "text": "#0E2C22"
+   "text": "#0E2C22",
+   "bands": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "bandHalf": 5,
+   "band": "#D797A3"
   },
   "b": {
    "lines": [
@@ -553,7 +517,15 @@
    "grid": "#D797A3",
    "ink": "#0E2C22",
    "type": "#C21E56",
-   "text": "#0E2C22"
+   "text": "#0E2C22",
+   "bands": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "bandHalf": 5,
+   "band": "#5E7969"
   },
   "c": {
    "lines": [
@@ -584,7 +556,15 @@
    "grid": "#CCCDCC",
    "ink": "#6C8A78",
    "type": "#0E2C22",
-   "text": "#0E2C22"
+   "text": "#0E2C22",
+   "bands": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "bandHalf": 5,
+   "band": "#ABB8B0"
   },
   "d": {
    "lines": [
@@ -616,6 +596,14 @@
    "ink": "#4D4D49",
    "type": "#32322E",
    "text": "#32322E",
+   "bands": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "bandHalf": 5,
+   "band": "#9F9F9B",
    "mono": true
   }
  }

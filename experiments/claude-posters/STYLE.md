@@ -29,6 +29,31 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 118 (1 Jan 2027): flat fields stay flat; the object's clearest, most symmetrical view; an object keeps its telltale marks
+- **No cloudy, blotchy mottle on flat grounds and fields** (Ben, 1 Jan, on 091 1's sea field and 2's green ground: "I'm not sure
+  I really like it. I prefer just the flat paper effects we were doing before"). Where it came from: `printAll` prints every plate
+  through the Ink Machine, and on a big flat field (even passed as `boxes`) its stamp and riso presets leave soft light and dark
+  clouds; `sheet()`'s fade and `paperTexture()`'s `ink` mottle do the same on a whole ground. So: a big flat field or ground is kept
+  as drawn (`printAll(..., { keep: [fieldMask] })`, or drawn after it), `paperTexture(..., { ink: 0 })` on crisp-route posters, and
+  no `sheet()` cloud on a flat paper ground; the stock's own fine surface (grain, fibre, scratches) is the only texture on it. Prints
+  still show at edges, in type and in images. Look at every big flat area at phone size before sending: it should read as one flat
+  colour of ink on paper.
+- **Use the object's clearest, most symmetrical view when it is centred** (Ben, on 091 1's ladder, a three-quarter still: "any
+  ladders that are more symmetrical or fill the space better?"). The brief's turntable has 24 views: pick the one that reads at a
+  glance and sits square on the centre line (091: frame 13, the ladder straight on, both rails and the rungs flat), and size it to
+  fill the space the layout gives it (the ladder now runs from under the top block to the bottom margin, behind the last line).
+  When the object is centred, centre everything with it (Round 59): the headline centred top and bottom, the small type in two
+  blocks each centred on its own columns, symmetrical. A turntable frame is small (540 px): use its solid silhouette, not a
+  threshold inside it, which breaks thin parts up.
+- **Bigger type when the layout allows** (same note): 091 1 went from two ranged-left lines at 152 px to three centred lines at
+  224 px by splitting the headline top and bottom (Take / the plunge ... into 2027).
+- **Abstracted objects keep the mark that names them** (Ben, on 091 3, the life ring built from pixels: "a little bit too abstract
+  ... bring back the stripes, like the reflective stripes of the buoyancy aid, subtly, so that it reads more clearly"). When an
+  object is pixelated, thresholded or flattened, keep its one identifying detail (a lifebuoy's reflective bands, a road's centre
+  line, a ball's seam), in a tint close to the object's own colour so it stays subtle. 091 3: four narrow bands measured in the ring's
+  own tilted frame (its principal axes), so they stay on the ring as it turns (`concepts/091-c3.tpl.js`, `isBand`).
+- **A pixel mosaic printed flat shows seams**: draw each cell a hair larger than its slot (0.3 px each side) so neighbours join.
+
 ### Round 117 (31 Dec 2026): serif headlines in sentence case keep the font's own spacing, tracked -40
 - **Ben's note** (on 089 2A Frost at Midnight): balance the negative space between whole letters, not the gaps between stems;
   "the i and d of midnight are much closer together than i and m"; and Tr, Fr, Tw got too much space because of the white a

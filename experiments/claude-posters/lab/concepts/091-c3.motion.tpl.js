@@ -3,7 +3,8 @@
 // grid: 64 (the 32 x 32 grid doubled, Round 112: the pixels fall on its half lines)
 // Composition: Pale, cool grey paper with the 32-grid's crossings marked by tiny sage dots, like a technical sheet. In the
 //   middle, margin to margin, the brief's life ring seen at three quarters, built only from pixels on the doubled grid (64
-//   across, 64 down), solid ruby, the one saturated thing on the sheet; one pixel where the light catches the ring is frost blue.
+//   across, 64 down), solid ruby, the one saturated thing on the sheet, crossed by four narrow reflective bands in a tint of the ring's colour as on a real lifebuoy
+//   (added 1 Jan, Ben: it read too abstract); one pixel where the light catches the ring is frost blue.
 //   The headline in very tall, compressed caps in the dark green: A NEW YEAR edge to edge on the top margin with its
 //   three words pushed into the corners, BEGINS IN ICE edge to edge on the bottom margin; where the ring's pixels run over
 //   the letters, the letters flip to the paper. The furniture and the subline sit centred in the ring's hole.
@@ -74,16 +75,29 @@ const SETUP = async (C) => {
       while (st.length) { const q = st.pop(); n++; const c = q % sw, r = (q / sw) | 0; for (const [u, v] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const cc = c + u, rr = r + v; if (cc < 0 || rr < 0 || cc >= sw || rr >= sh) continue; const k2 = rr * sw + cc; if (on[k2] && comp[k2] < 0) { comp[k2] = id; st.push(k2); } } }
       sizes.push(n); }
     const big = sizes.indexOf(Math.max(...sizes));
-    const m = canvas(), hl = canvas(); m.g.fillStyle = '#fff'; hl.g.fillStyle = '#fff';
+    // the ring's reflective bands (Ben, 1 Jan: bring them back so it reads as a lifebuoy): four narrow bands across the
+    // tube, evenly round the ring, measured in the ring's own tilted frame (its principal axes), so they stay on the same
+    // parts of the ring as it turns
+    const cells = [];
+    for (let i = 0; i < sw * sh; i++) if (on[i] && comp[i] === big) { const c = i % sw, r = (i / sw) | 0; cells.push([i, c, r, X64(c + 0.5), Y64(r + 0.5)]); }
+    let mx = 0, my = 0; cells.forEach((q) => { mx += q[3]; my += q[4]; }); mx /= cells.length; my /= cells.length;
+    let sxx = 0, syy = 0, sxy = 0; cells.forEach((q) => { const dx = q[3] - mx, dy = q[4] - my; sxx += dx * dx; syy += dy * dy; sxy += dx * dy; });
+    const th = 0.5 * Math.atan2(2 * sxy, sxx - syy), ca = Math.cos(th), sa = Math.sin(th);
+    let su = 0, sv = 0; cells.forEach((q) => { const dx = q[3] - mx, dy = q[4] - my; su += (dx * ca + dy * sa) ** 2; sv += (-dx * sa + dy * ca) ** 2; });
+    su = Math.sqrt(su / cells.length) || 1; sv = Math.sqrt(sv / cells.length) || 1;
+    const isBand = (x, y) => { const dx = x - mx, dy = y - my, a = Math.atan2((-dx * sa + dy * ca) / sv, (dx * ca + dy * sa) / su) * 180 / Math.PI;
+      return C.bands.some((b) => Math.abs(((a - b + 540) % 360) - 180) < C.bandHalf); };
+    const m = canvas(), hl = canvas(), bandM = canvas(); m.g.fillStyle = '#fff'; hl.g.fillStyle = '#fff'; bandM.g.fillStyle = '#fff';
     let best = null;
-    for (let r = 0; r < sh; r++) for (let c = 0; c < sw; c++) {
-      const i = r * sw + c; if (!on[i] || comp[i] !== big) continue;
+    for (const [i, c, r, cx, cy] of cells) {
       const x0 = c === 0 ? 0 : X64(c), x1 = c === sw - 1 ? W : X64(c + 1), y0 = r === 0 ? 0 : Y64(r), y1 = r === sh - 1 ? H : Y64(r + 1);
-      m.g.fillRect(x0, y0, x1 - x0, y1 - y0);
+      // each cell a hair larger than its slot so neighbouring cells join with no seam
+      m.g.fillRect(x0 - 0.3, y0 - 0.3, x1 - x0 + 0.6, y1 - y0 + 0.6);
+      if (isBand(cx, cy)) { bandM.g.fillRect(x0 - 0.3, y0 - 0.3, x1 - x0 + 0.6, y1 - y0 + 0.6); continue; }
       if (!best || lumA[i] > best.lum) best = { lum: lumA[i], x0, y0, w: x1 - x0, h: y1 - y0 };
     }
     if (best) hl.g.fillRect(best.x0, best.y0, best.w, best.h);
-    return { ring: cut(m, hl), hl, all: m };
+    return { ring: cut(cut(m, hl), bandM), hl, band: bandM, all: m };
   };
 
   // the grid's crossings, tiny squares; a ripple can push them outward
@@ -127,7 +141,7 @@ const SETUP = async (C) => {
     const ref = ringAt(spinOf(t), Math.round(dyOf(t)));
     if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, ref); snap('place-ring', p); }
     const P = pix(ref);
-    draw(g, tint(P.ring, C.ink)); draw(g, tint(P.hl, C.hl));
+    draw(g, tint(P.ring, C.ink)); draw(g, tint(P.band, C.band)); draw(g, tint(P.hl, C.hl));
     snap('shape-pixels', out);
     const S = smallAt();
     draw(g, tint(cut(S.sm, P.all), C.text)); draw(g, tint(inter(S.sm, P.all), C.bg));
@@ -136,7 +150,7 @@ const SETUP = async (C) => {
     const on = inter(head, P.all), offH = cut(head, P.all);
     snapLines(union(tint(offH, C.type), tint(on, C.bg)), R);
     const pr = (gg, k) => {
-      printAll(gg, C, { seed: N + 1, wear: 0.25 * k, spread: Math.min(0.85, 0.35 * k) });
+      printAll(gg, C, { seed: N + 1, wear: 0.25 * k, spread: Math.min(0.85, 0.35 * k), keep: [P.all] });   // the ring's pixels flat (Ben, 1 Jan: no cloudy mottle)
       const ink = { wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) };
       const A = canvas(); draw(A.g, gg.canvas); printHead(A.g, head, C.type, C.finish, { bg: C.bg, seed: N + 2, ...ink });
       const B = canvas(); draw(B.g, gg.canvas); printHead(B.g, head, C.bg, C.finish, { bg: C.ink, seed: N + 2, ...ink });

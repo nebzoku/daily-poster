@@ -122,7 +122,7 @@ window.POSTER = async () => {
     const B = typePrint(wallC, S, C.bg, { finish: C.finish, bg: C.dot, seed: N + 2 });
     draw(gg, cut(A, pd)); draw(gg, inter(B, pd));
     draw(gg, tint(sm, C.text));
-    paperTexture(gg, C.stock, N + 3, { ink: 0.11 * k });
+    paperTexture(gg, C.stock, N + 3, { ink: 0 });   // flat ground, the paper's own surface only (Ben, 1 Jan: no cloudy mottle)
   };
   inkTrials(out, pr);
   pr(g, 1);

@@ -352,8 +352,9 @@ Page: https://pangrampangram.com/products/mondwest (in use: Catalyst, Re:Label, 
 - Poster use (090 c3): Bold, sentence case, its stepped pixel edges kept (never smoothed); Neue Montreal Text for small type.
 
 ## Migra, used 091 c1 (1 Jan 2027)
-- Extrabold, sentence case, 160 px, two lines interlocked on the top margin (Take the plunge / into 2027), Take the plunge
-  edge to edge, the font's own spacing at -10 (-40 merged u-n and n-g at 1:1). Small type in Pangram Sans Medium (on its pairing list).
+- Extrabold, sentence case, 224 px, centred top and bottom (Take / the plunge // into 2027), the plunge edge to edge, the
+  font's own spacing at -10 (-40 merged u-n and n-g at 1:1; at -10 every pair keeps a gap). Small type in Pangram Sans Medium
+  (on its pairing list).
 
 ## Pier Sans (Pangram Pangram), 1 Jan 2027
 Page: https://pangrampangram.com/products/pier-sans (no designer named; the in-use list did not load)

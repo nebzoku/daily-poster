@@ -66,7 +66,7 @@ const faces = (b) => `<div class="row" style="--col:${WIDE * (strip(b).length ==
 // pictures spread over the set (a photo, an old print, ...), never the festive fairy lights
 const pick = (p, k, n) => p.images[Math.floor((k * Math.min(p.images.length, 9)) / n)];
 const corners = (p, n) => [[pick(p, 0, n), EDGE, TOP], [p.objects[0], RIGHT, TOP, 1], [pick(p, 1, n), EDGE, END - PIC], [pick(p, 2, n), RIGHT, END - PIC]];
-const lead = (b, foot = "") => `${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="s">${esc(b.sublines[0])}</p>${foot}`;
+const lead = (b, foot = "") => `${head(b)}<h1>${esc(b.headlines[0])}</h1><p class="s soft">${esc(b.sublines[0])}</p>${foot}`;
 
 export function one(b, p, kind = "hook") {
   if (kind === "hook") return page(b, { pics: corners(p, 3), body: `<div class="all mid">${lead(b, url("Make yours at dailyposter.design"))}</div>` });

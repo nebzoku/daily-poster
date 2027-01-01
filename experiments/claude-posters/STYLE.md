@@ -136,6 +136,8 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   together with everything sharing its size; the gap never gives way. Goes for stories, title cards and a poster's small-type columns alike.
 - **Type side by side stands on one baseline, whatever the faces** (Ben, same day, with a line drawn under the two names). Two faces at one
   size have different cap heights; line them up by the baseline, never by the top of the capitals or the boxes.
+- **On stories and title cards the headline leads in black, and its subline sits back in the label grey** (Ben, same day: "so hierarchy is
+  stronger"). #8a8a86 on white, large type only; on a colour ground the subline keeps the pale.
 - **Adding a colour or an item means one more in the row that's there, not a new band with its own label** (Ben, same day, on the highlight: a
   separate strip "just makes the slide more busy").
 - **Measure it, don't eyeball it, and test with the longest real words.** `short-stories.mjs` measures every pair of pieces on a line, and the

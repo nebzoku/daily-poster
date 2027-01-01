@@ -227,3 +227,4 @@ Morning stories: three instead of nine from 2 January 2027, on trial (Ben, 1 Jan
 Three-slide stories tidied (Ben, 1 Jan: one size for the capitals labels, fewer type sizes and gaps): four type sizes, two gaps measured from the letters, one picture size.
 Three-slide stories: the highlight added under the palette as a slim band, as on the site (Ben, 1 Jan).
 Three-slide stories (Ben, 1 Jan): the highlight is a fifth block in the strip, the two typeface names keep 64 px apart and share a baseline, both measured on every render. STYLE Round 115.
+Three-slide stories: slide 1's subline in the label grey (Ben, 1 Jan).

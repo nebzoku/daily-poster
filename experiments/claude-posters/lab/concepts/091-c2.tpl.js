@@ -114,7 +114,7 @@ window.POSTER = async () => {
   draw(g, tint(dotOnly, C.dot)); draw(g, tint(hlM, C.hl));
   // the letters flip to the ground where a dot crosses them
   draw(g, tint(inter(wallC, allDots), C.bg));
-  snap('step-flip', out);
+  snap('step-flip-1', out);
 
   // small type on the plain foot strip: furniture left, subline right, last baselines on the bottom margin
   const tt = { font: T, size: 16, weight: 400, color: '#fff', lead: 1.15 };

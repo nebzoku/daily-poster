@@ -7,8 +7,8 @@
 //   (added 1 Jan, Ben: it read too abstract); one pixel where the light catches the ring is frost blue.
 //   The headline in very tall, compressed caps in the dark green: A NEW YEAR edge to edge on the top margin with its
 //   three words pushed into the corners, BEGINS IN ICE edge to edge on the bottom margin; where the ring's pixels run over
-//   the letters, the letters flip to the paper. The furniture and the subline sit just above BEGINS IN ICE, pinned to the
-//   left and right margins (moved out of the ring's hole on 1 Jan, Ben).
+//   the letters, the letters flip to the paper. The furniture sits just above BEGINS IN ICE on the left margin; the subline
+//   top right under A NEW YEAR, ranged right on the right margin (Ben, 1 Jan: it balances the larger open space there).
 // Story in one line: thousands of Danes waded into the icy North Sea at Sondervig to begin 2027.
 // Everyday thing: the red and white life ring on its post at every beach and harbour; the ring as the 0 of a year.
 // Visual idea (the lifebuoy + the pixel grid = a new year that starts in cold water): the ring is the sea-swim's one
@@ -51,11 +51,40 @@ const SETUP = async (C) => {
 
   // the ring, placed by its frame so it fills C.ringCols columns, centred on the sheet
   const f0 = turn(C.rest), rw = C.ringCols * GX32, rh = f0.height * rw / f0.width;
+  let ox = C.dx, oy = C.dy;
   const ringAt = (t, dy) => {
     const im = turn(t), c = canvas(); c.g.imageSmoothingQuality = 'high';
-    c.g.drawImage(im, W / 2 - rw / 2 + C.dx, H / 2 - rh / 2 + C.dy + dy, rw, rh);
+    c.g.drawImage(im, W / 2 - rw / 2 + ox, H / 2 - rh / 2 + oy + dy, rw, rh);
     return c;
   };
+  // Ben, 1 Jan: the ring centred in the space between the two headline lines (the gap from A NEW YEAR's ink to the ring's
+  // top pixel equals the gap from its bottom pixel to BEGINS IN ICE's caps), and on the centre line. The mosaic snaps to the
+  // grid, so search the offset on a cheap copy of the pixelation and keep the one where both errors are smallest.
+  if (C.autoCentre) {
+    const R0h = headAt().R, top0 = R0h[0].y + R0h[0].h, bot0 = R0h[1].y;
+    const sw = 64, sh = 64, s = document.createElement('canvas'); s.width = sw * 4; s.height = sh * 4; const sg = s.getContext('2d');
+    const kx = s.width / (W - 2 * M), ky = s.height / (H - 2 * M);
+    const measure = (dx, dy) => {
+      sg.clearRect(0, 0, s.width, s.height); sg.imageSmoothingQuality = 'high';
+      sg.drawImage(f0, (W / 2 - rw / 2 + dx - M) * kx, (H / 2 - rh / 2 + dy - M) * ky, rw * kx, rh * ky);
+      const d = sg.getImageData(0, 0, s.width, s.height).data, on = new Uint8Array(sw * sh);
+      for (let r = 0; r < sh; r++) for (let c = 0; c < sw; c++) { let a = 0; for (let j = 0; j < 4; j++) for (let i = 0; i < 4; i++) a += d[((r * 4 + j) * s.width + c * 4 + i) * 4 + 3]; if (a / 16 / 255 >= C.cover) on[r * sw + c] = 1; }
+      // the biggest connected piece, as pix() keeps
+      const comp = new Int32Array(sw * sh).fill(-1), sizes = [];
+      for (let i = 0; i < sw * sh; i++) { if (!on[i] || comp[i] >= 0) continue; const id = sizes.length, st = [i]; comp[i] = id; let n = 0;
+        while (st.length) { const q = st.pop(); n++; const c = q % sw, r = (q / sw) | 0; for (const [u, v] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const cc = c + u, rr = r + v; if (cc < 0 || rr < 0 || cc >= sw || rr >= sh) continue; const k2 = rr * sw + cc; if (on[k2] && comp[k2] < 0) { comp[k2] = id; st.push(k2); } } }
+        sizes.push(n); }
+      const big = sizes.indexOf(Math.max(...sizes)); let r0 = 1e9, r1 = -1; const mids = [];
+      for (let r = 0; r < sh; r++) { let a = -1, b = -1; for (let c = 0; c < sw; c++) if (on[r * sw + c] && comp[r * sw + c] === big) { if (a < 0) a = c; b = c; } if (a >= 0) { let n = 0; for (let c = a; c <= b; c++) n += on[r * sw + c] && comp[r * sw + c] === big; if (n >= 4) { r0 = Math.min(r0, r); r1 = Math.max(r1, r); } mids.push((X64(a) + X64(b + 1)) / 2); } }   // the body only: rows of 4+ cells (not the rope's drip)
+      mids.sort((p, q) => p - q);
+      const gt = Y64(r0) - top0, gb = bot0 - Y64(r1 + 1);
+      return { dv: gt - gb, dh: mids[mids.length >> 1] - W / 2, gt, gb };
+    };
+    let best = null;
+    for (let dy = -60; dy <= 60; dy += 1) for (let dx = 20; dx <= 50; dx += 2) { const m = measure(dx, dy), sc = Math.abs(m.dv) + 2 * Math.abs(m.dh); if (!best || sc < best.sc) best = { sc, dx, dy, ...m }; }
+    ox = best.dx; oy = best.dy;
+    console.log('centre ring: dx', ox, 'dy', oy, 'gap above', best.gt.toFixed(1), 'below', best.gb.toFixed(1), 'axis off', best.dh.toFixed(1));
+  }
   // pixelate on the doubled grid, 64 across and 64 down; the outside cells carry on to the paper's edge
   const cols = 64, rowsN = 64;
   const pix = (ref) => {
@@ -104,7 +133,7 @@ const SETUP = async (C) => {
   // the grid's crossings, tiny squares; a ripple can push them outward
   const gridDots = (ripple, avoid = []) => {
     const c = canvas(); c.g.fillStyle = '#fff';
-    const cx = W / 2 + C.dx, cy = H / 2 + C.dy;
+    const cx = W / 2 + ox, cy = H / 2 + oy;
     for (let r = 0; r <= 32; r++) for (let q = 0; q <= 32; q++) {
       let x = X32(q), y = M + r * GY32;
       if (ripple) { const dd = Math.hypot(x - cx, y - cy), u = (dd - ripple.r) / 60; if (Math.abs(u) < 1) { const k = ripple.a * Math.cos(u * Math.PI / 2); x += (x - cx) / (dd || 1) * k; y += (y - cy) / (dd || 1) * k; } }
@@ -120,10 +149,14 @@ const SETUP = async (C) => {
   const tx = { font: T, size: 16, weight: 500, lead: 1.15 };
   const sub = balance(C.subline, { ...tx, minW: 150, maxW: 260, lines: [C.furniture.length, C.furniture.length], strict: true });
   const R0 = headAt().R, smallBase = M + Math.floor((R0[1].y - C.smallGap - M) / GY32) * GY32;
+  const subTop = M + Math.ceil((R0[0].y + R0[0].h + C.smallGap - M) / GY32) * GY32;
   const smallAt = () => {
     const sm = canvas();
     const fb = block(sm.g, C.furniture, M, smallBase, { ...tx, color: '#fff', anchor: 'bottom' });
-    const sb = block(sm.g, sub.lines, W - M, smallBase, { ...tx, color: '#fff', align: 'right', anchor: 'bottom' });
+    // the subline moved up to the top right, under A NEW YEAR, into the larger open space there (Ben, 1 Jan): ranged right on the
+    // right margin, its first cap height on the first 32-grid row C.smallGap clear of the headline's ink
+    const sb = C.subTop ? block(sm.g, sub.lines, W - M, subTop, { ...tx, color: '#fff', align: 'right' })
+      : block(sm.g, sub.lines, W - M, smallBase, { ...tx, color: '#fff', align: 'right', anchor: 'bottom' });
     return { sm, fb, sb };
   };
 

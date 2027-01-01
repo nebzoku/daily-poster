@@ -36,6 +36,13 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   subline ranged right on the right margin, the same number of lines, last baselines on the nearest 32-grid row with at least
   24 px clear above the headline's caps. Clear any grid dots inside the blocks, and keep the object off the letters (091 3A:
   the ring moved up one pixel row so it no longer clipped the T of Thousands, then re-centred).
+  Then (Ben, later the same day, with a marked-up 3A): the subline moved up to the top right, ranged right under the top line,
+  "it will balance the comp better as there is a larger space there"; the furniture stays bottom left. So look at where the
+  open space is before pinning both blocks to one row: split them corner to corner when that balances the sheet.
+- **An object between two headline lines is centred in the space between them** (Ben, same day: the ring "appears too high").
+  Round 99 again: measure the object's body as it prints (a pixel mosaic's rows of four or more cells, not a thin drip or
+  rope), make the gap above equal the gap below within a cell, and shrink the object a little if it crowds both lines
+  (091 3A: 37 to 35 columns, 76 px above and 70 below). `C.autoCentre` in `concepts/091-c3.tpl.js` searches the offset.
 - **Marks between repeated entries stay small** (Ben, on 091 2's wall: the life-ring marks "kind of distracting as they are so
   large"). A separator in a repeated line is a punctuation-sized mark (a solid dot about 0.16 em at mid x-height), not a symbol
   half the cap height.

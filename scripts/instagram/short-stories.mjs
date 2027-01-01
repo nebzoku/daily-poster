@@ -60,7 +60,8 @@ const head = (b, k = kicker(b)) => `<div class="m" style="text-align:center"><i 
 const label = (t) => `<div class="m soft">${esc(t)}</div>`, url = (t) => `<div class="m url">${esc(t)}</div>`;
 // the highlight is one more block in the strip, not a band of its own (Ben, 1 Jan: separating it "just makes the slide more busy")
 const strip = (b) => [...b.palette.colours, ...(b.highlight ? [b.highlight.hex] : [])];
-const palette = (b) => `<div class="g fill">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw fill">${strip(b).map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${strip(b).map((c) => `<span>${esc(c)}</span>`).join("")}</div></div>`;
+// h: the blocks' height; without one they fill what the page leaves
+const palette = (b, h) => `<div class="g ${h ? "" : "fill"}">${label(`${b.festive?.name || b.colour.name} palette`)}<div class="sw ${h ? "" : "fill"}"${h ? ` style="height:${h}px"` : ""}>${strip(b).map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</div><div class="m soft cap">${strip(b).map((c) => `<span>${esc(c)}</span>`).join("")}</div></div>`;
 // the second typeface starts on the edge of a colour block: the third of four, the fourth of five
 const faces = (b) => `<div class="row" style="--col:${WIDE * (strip(b).length === 5 ? .6 : .5)}px">${[b.type.display, b.type.text].map((f, i) => `<div class="g" style="--gap:${i ? 0 : B}px">${label(`Typeface 0${i + 1}`)}<p class="ty" style="font-family:'${esc(f)}'">${esc(f)}</p></div>`).join("")}</div>`;
 // pictures spread over the set (a photo, an old print, ...), never the festive fairy lights
@@ -77,7 +78,8 @@ export function three(b, p) {
   const c = b.palette.colours;
   return [
     page(b, { pics: corners(p, 5), body: `<div class="all mid">${lead(b)}</div>` }),
-    page(b, { body: `<div class="all">${head(b, "What you get")}<div class="g">${label("Headlines")}<p class="hl">${b.headlines.map(esc).join("<br>")}</p></div>${palette(b)}${faces(b)}
+    // the palette as tall as the pictures (Ben, 1 Jan); the room that leaves is shared equally between the groups, never less than B
+    page(b, { body: `<div class="all" style="justify-content:space-between">${head(b, "What you get")}<div class="g">${label("Headlines")}<p class="hl">${b.headlines.map(esc).join("<br>")}</p></div>${palette(b, PIC)}${faces(b)}
 <div class="g">${label("Pictures and objects")}<div class="pics"><img src="${esc(pick(p, 3, 5))}"><img class="obj" src="${esc(p.objects[1] || p.objects[0] || pick(p, 2, 5))}"><img src="${esc(pick(p, 4, 5))}"></div></div></div>` }),
     page(b, { bg: c[3], css: `.all,.soft{color:${c[1]}}h1{color:${c[0]}}`,
       body: `<div class="all mid">${head(b, "Make yours")}<h1 data-lines="3">Make a poster, then tag @dailyposter.design</h1><p class="s">Use today's brief, tag us on the photo and add #dailyposter${pad(b.issue)}. We share our favourites.</p>${url("dailyposter.design")}</div>` }),

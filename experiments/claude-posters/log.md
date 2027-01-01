@@ -228,3 +228,4 @@ Three-slide stories tidied (Ben, 1 Jan: one size for the capitals labels, fewer 
 Three-slide stories: the highlight added under the palette as a slim band, as on the site (Ben, 1 Jan).
 Three-slide stories (Ben, 1 Jan): the highlight is a fifth block in the strip, the two typeface names keep 64 px apart and share a baseline, both measured on every render. STYLE Round 115.
 Three-slide stories: slide 1's subline in the label grey (Ben, 1 Jan).
+Three-slide stories: slide 2's palette blocks are as tall as the pictures, and the room left is shared equally between the groups (Ben, 1 Jan).

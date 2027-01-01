@@ -386,7 +386,12 @@
         "creator": "Vint-Heig",
         "creatorUrl": "https://sketchfab.com/Vint-Heig"
       },
-      "texture": null
+      "texture": null,
+      "spin": {
+        "frames": 24,
+        "path": "media/2027-01-01/object-1-spin/",
+        "ext": "webp"
+      }
     },
     {
       "name": "thermometer",
@@ -404,6 +409,11 @@
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2027-01-01/object-2-spin/",
+        "ext": "webp"
       }
     },
     {
@@ -422,6 +432,11 @@
       "texture": {
         "title": "Rusty Painted Metal",
         "url": "https://polyhaven.com/a/rusty_painted_metal"
+      },
+      "spin": {
+        "frames": 24,
+        "path": "media/2027-01-01/object-3-spin/",
+        "ext": "webp"
       }
     }
   ]

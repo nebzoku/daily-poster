@@ -923,6 +923,96 @@
    "subTop": true,
    "autoCentre": true,
    "matchGaps": true
+  },
+  "j": {
+   "lines": [
+    "A NEW YEAR",
+    "BEGINS IN ICE"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "riso",
+   "stock": "rough",
+   "rest": 0,
+   "ringCols": 35,
+   "dx": 34,
+   "dy": -23.375,
+   "holeDy": 0,
+   "cover": 0.6,
+   "bob": 40,
+   "dip": 10,
+   "knock": 8,
+   "hl": "#5FD0FF",
+   "bg": "#E8EAE7",
+   "grid": "#ABB8B0",
+   "ink": "#C21E56",
+   "type": "#0E2C22",
+   "text": "#0E2C22",
+   "bands": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "bandHalf": 5,
+   "band": "#D797A3",
+   "creases": true,
+   "smallGap": 24,
+   "subTop": true,
+   "autoCentre": true,
+   "matchGaps": true,
+   "hlBands": "top"
+  },
+  "k": {
+   "lines": [
+    "A NEW YEAR",
+    "BEGINS IN ICE"
+   ],
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 091)",
+    "(Friday 1 January)",
+    "(Al Jazeera)",
+    "(Day 9 of 12)"
+   ],
+   "subline": "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
+   "finish": "riso",
+   "stock": "rough",
+   "rest": 0,
+   "ringCols": 35,
+   "dx": 34,
+   "dy": -23.375,
+   "holeDy": 0,
+   "cover": 0.6,
+   "bob": 40,
+   "dip": 10,
+   "knock": 8,
+   "hl": "#5FD0FF",
+   "bg": "#E8EAE7",
+   "grid": "#ABB8B0",
+   "ink": "#C21E56",
+   "type": "#0E2C22",
+   "text": "#0E2C22",
+   "bands": [
+    45,
+    135,
+    225,
+    315
+   ],
+   "bandHalf": 5,
+   "band": "#D797A3",
+   "creases": true,
+   "smallGap": 24,
+   "subTop": true,
+   "autoCentre": true,
+   "matchGaps": true,
+   "hlBands": "all"
   }
  }
 }

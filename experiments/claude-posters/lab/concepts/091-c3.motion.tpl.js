@@ -115,19 +115,25 @@ const SETUP = async (C) => {
     const th = 0.5 * Math.atan2(2 * sxy, sxx - syy), ca = Math.cos(th), sa = Math.sin(th);
     let su = 0, sv = 0; cells.forEach((q) => { const dx = q[3] - mx, dy = q[4] - my; su += (dx * ca + dy * sa) ** 2; sv += (-dx * sa + dy * ca) ** 2; });
     su = Math.sqrt(su / cells.length) || 1; sv = Math.sqrt(sv / cells.length) || 1;
-    const isBand = (x, y) => { const dx = x - mx, dy = y - my, a = Math.atan2((-dx * sa + dy * ca) / sv, (dx * ca + dy * sa) / su) * 180 / Math.PI;
-      return C.bands.some((b) => Math.abs(((a - b + 540) % 360) - 180) < C.bandHalf); };
+    const bandOf = (x, y) => { const dx = x - mx, dy = y - my, a = Math.atan2((-dx * sa + dy * ca) / sv, (dx * ca + dy * sa) / su) * 180 / Math.PI;
+      return C.bands.findIndex((b) => Math.abs(((a - b + 540) % 360) - 180) < C.bandHalf); };
     const m = canvas(), hl = canvas(), bandM = canvas(); m.g.fillStyle = '#fff'; hl.g.fillStyle = '#fff'; bandM.g.fillStyle = '#fff';
-    let best = null;
+    let best = null; const bandCells = C.bands.map(() => []);
     for (const [i, c, r, cx, cy] of cells) {
       const x0 = c === 0 ? 0 : X64(c), x1 = c === sw - 1 ? W : X64(c + 1), y0 = r === 0 ? 0 : Y64(r), y1 = r === sh - 1 ? H : Y64(r + 1);
       // each cell a hair larger than its slot so neighbouring cells join with no seam
       m.g.fillRect(x0 - 0.3, y0 - 0.3, x1 - x0 + 0.6, y1 - y0 + 0.6);
-      if (isBand(cx, cy)) { bandM.g.fillRect(x0 - 0.3, y0 - 0.3, x1 - x0 + 0.6, y1 - y0 + 0.6); continue; }
+      const bi = bandOf(cx, cy);
+      if (bi >= 0) { bandCells[bi].push([x0, y0, x1, y1, cy]); continue; }
       if (!best || lumA[i] > best.lum) best = { lum: lumA[i], x0, y0, w: x1 - x0, h: y1 - y0 };
     }
-    if (best) hl.g.fillRect(best.x0, best.y0, best.w, best.h);
-    return { ring: cut(cut(m, hl), bandM), hl, band: bandM, all: m };
+    // the frost: one glint pixel (the first set), or (Ben, 1 Jan) the top reflective band ('top') or all four ('all') in frost
+    const meanY = (L) => (L.length ? L.reduce((t, q) => t + q[4], 0) / L.length : 1e9);
+    const topBand = bandCells.reduce((k, L, j) => (meanY(L) < meanY(bandCells[k]) ? j : k), 0);
+    bandCells.forEach((L, j) => { const toHl = C.hlBands === 'all' || (C.hlBands === 'top' && j === topBand); const dst = toHl ? hl : bandM;
+      L.forEach(([x0, y0, x1, y1]) => dst.g.fillRect(x0 - 0.3, y0 - 0.3, x1 - x0 + 0.6, y1 - y0 + 0.6)); });
+    if (best && !C.hlBands) hl.g.fillRect(best.x0, best.y0, best.w, best.h);
+    return { ring: cut(cut(m, hl), bandM), hl, band: cut(bandM, hl), all: m };
   };
 
   // the grid's crossings, tiny squares; a ripple can push them outward

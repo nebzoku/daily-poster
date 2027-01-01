@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "style": "a",
+  "palette": [
+    "#C21E56",
+    "#F7E8EE",
+    "#6C8A78",
+    "#0E2C22",
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Frost",
+    "hex": "#5FD0FF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "scenes": [
+    {
+      "file": null,
+      "headline": "Take the Plunge Into 2027",
+      "angle": "very high looking down, bird's-eye onto the shoreline",
+      "headlineZone": "top",
+      "highlightElement": "a small swim buoy flag held by a lifeguard at the waterline",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with tiny pen-lift breaks, one cel-shadow tone per surface, risograph print feel with paper grain. The top 30% of the picture is plain flat ground in deep green #0E2C22, no detail, no line work. Below it, a very high bird's-eye view down onto a wide Danish west-coast beach at Sondervig: pale sand in #F7E8EE with hatched dune grass blades, and the North Sea in #6C8A78 with thin ripple lines and stepped white #FFFFFF foam bands. A long line of about a dozen small distant swimmers wades into the surf, seen from above and behind, faces tiny and barely drawn. Cast: an older man with a white beard in skin #F7E8EE wearing a bobble beanie in #C21E56 and a long oversized dark overcoat draped open over wide trousers; a broad woman with skin #6C8A78 in a boxy crewneck over wide trousers and clogs; a tall teen with skin #0E2C22 shade-lightened mid tone, in a big draped wool coat; a woman in a headscarf with round glasses. Coats and towels dropped in untidy heaps on the sand, hard long shadow shapes in darker green. Correct anatomy, five fingers, full-length thumbs. A lifeguard in a tonal dark parka at the waterline holds a small flag. The flag is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters or logos.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#pr"
+    },
+    {
+      "file": null,
+      "headline": "Thousands Meet the Winter Sea",
+      "angle": "fish-eye wide view from the dune top, crowd curving toward the sea",
+      "headlineZone": "column-left",
+      "highlightElement": "a swimmer's woolly hat at the water's edge",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped banded sky, thin-line hatching, risograph feel, paper grain. The left 45% of the picture, top to bottom, is plain flat ground in crimson-tinted blush #F7E8EE with no detail at all. The subject fills the right side and bleeds off the right edge: a slight fish-eye view from a sandy dune looking down to the grey-green North Sea #6C8A78 at Sondervig, with a dense crowd of thousands as small figures streaming down the beach, curved by the lens. Foreground figures seen from behind and in profile: an elderly woman with skin #F7E8EE in a long checked wool coat over a pleated skirt and rain boots with round glasses; a stocky man with skin #6C8A78 in an oversized oxford shirt, baggy shorts and a cap; a young woman with skin #0E2C22 lightened shade in a cropped fuzzy fleece, balloon trousers and trail sneakers, hair in a topknot; a bearded man in profile in a roll-neck sweater in #C21E56. Faces tiny, a few lines each, no smiles. Sea with ripple lines, dark green #0E2C22 hard shadows, stepped overcast sky bands. Five fingers, natural hands. A swimmer at the edge of the water wears a woolly hat. The woolly hat is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters or logos.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#pr"
+    },
+    {
+      "file": null,
+      "headline": "A New Year Begins in Ice",
+      "angle": "lone object in a big sky, low angle looking up at a wooden bathing jetty and ladder against the dawn",
+      "headlineZone": "middle",
+      "highlightElement": "a small ice-crusted ring buoy on the jetty",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour line with pen-lift breaks, one cel-shadow tone per surface, stepped-band sky, thin hatching, risograph print feel, paper grain. A plain flat band across the middle third, edge to edge, is solid deep magenta #C21E56 tint with no detail and nothing crossing it. Above the band: a stepped-band sky in #C21E56 and #F7E8EE tones with a low pale sun disc, and a lone gull silhouette small in black ink. Below the band: a very low camera looking up at a wooden jetty stair with weathered plank grooves and hatched texture in #0E2C22 and #6C8A78, icy sea ripples around pilings, a rope handrail. On the steps, seen from behind at a distance, two bathers in towels: a tall older man with skin #F7E8EE, a flat cap and a long dark coat draped over his shoulders; a small woman with skin #0E2C22 lightened mid shade, in a chunky knit, wide pleated trousers and chunky boots, hair in a topknot. Faces barely drawn, in profile. Correct anatomy, five fingers, full thumbs. Hard shadow shapes from the low sun. A small ice-crusted ring buoy hangs on the jetty post. The ring buoy is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters or logos.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#pr"
+    },
+    {
+      "file": null,
+      "headline": "Take the Plunge Into 2027",
+      "angle": "one-point perspective down the centre of a wooden pier, symmetrical, low eye level",
+      "headlineZone": "stretch-sides",
+      "highlightElement": "a single swimmer's towel draped on the pier's end post",
+      "prompt": "Follows the attached style guide image (style only, not its subjects). Contemporary editorial illustration in clean ink line and flat colour, fine worn black contour lines with small breaks, one cel-shadow tone per surface, stepped-band sky, thin-line plank hatching, risograph print feel, paper grain. The left 30% and right 30% strips are plain flat ground in #0E2C22 deep green, the full height, no detail. The subject stands in a central column 40% wide, top to bottom: a strict one-point perspective looking straight down a long wooden pier toward the sea, plank lines converging on a vanishing point, in #6C8A78 and #F7E8EE tones with darker shadow planks. A line of bathers in towelling robes and draped coats walks away from us toward the water, seen from behind: a tall man with skin #6C8A78 in a long overcoat over wide trousers and a beanie in #C21E56; a short older woman with skin #F7E8EE in a boxy knit, pleated skirt and round glasses; a broad bearded man with skin #0E2C22 lightened shade in a big fleece and cuffed trousers; a teen in a hoodie with the hood out. All individual builds and hair, tiny unseen faces. Hard shadows on planks, calm grey sea with ripple lines and a stepped pale dawn sky at the end. Five fingers, natural hands. The towel draped on the end post is solid frost (#5FD0FF), the only frost thing in the whole image; it is the focal point. No text, letters or logos.",
+      "error": "Gemini 402: {\"error\":{\"message\":\"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#pr"
+    }
+  ]
+}

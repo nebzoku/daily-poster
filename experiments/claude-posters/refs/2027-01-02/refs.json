@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-02",
+  "queries": [
+    "volunteer gluing flower petals float",
+    "umbrella rain parade crowd aerial view",
+    "rose bouquet wet raindrops close up",
+    "watering can roses hands",
+    "low angle flower covered parade float",
+    "worm's eye view open umbrella rain",
+    "disappointed volunteer hands on head",
+    "top down rose petals float decoration"
+  ],
+  "refs": [
+    {
+      "file": "ref-01.jpg",
+      "title": "red rose with droplets",
+      "credit": "ameenfahmy",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-rose-with-droplets-gcWd0ts4RCo?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-02.jpg",
+      "title": "red rose in bloom during daytime",
+      "credit": "Arkadiy",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/red-rose-in-bloom-during-daytime-7uSsVEbzKmY?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-03.jpg",
+      "title": "A deep red rose with water droplets on petals",
+      "credit": "Alan Aprilio",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-deep-red-rose-with-water-droplets-on-petals-I5aVEowmz6I?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-04.jpg",
+      "title": "close-up photography of green Christmas tree",
+      "credit": "P A",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/close-up-photography-of-green-christmas-tree-DR8aHdTgcLc?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-05.jpg",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-06.jpg",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "query": "brief"
+    },
+    {
+      "file": "ref-07.jpg",
+      "title": "a man laying on top of a table covered in flowers",
+      "credit": "Melanie Giordano",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-man-laying-on-top-of-a-table-covered-in-flowers-whGjjkwMLBA?utm_source=daily_poster&utm_medium=referral",
+      "query": "volunteer gluing flower petals float"
+    },
+    {
+      "file": "ref-08.jpg",
+      "title": "a person kneeling down on a patch of green grass",
+      "credit": "Melanie Giordano",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-kneeling-down-on-a-patch-of-green-grass-k6ISxgt3mZM?utm_source=daily_poster&utm_medium=referral",
+      "query": "volunteer gluing flower petals float"
+    },
+    {
+      "file": "ref-09.jpg",
+      "title": "A man sitting on a rock next to a pond filled with oysters",
+      "credit": "烧不酥在上海 老的",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-man-sitting-on-a-rock-next-to-a-pond-filled-with-oysters-xVaXH1vlKsc?utm_source=daily_poster&utm_medium=referral",
+      "query": "volunteer gluing flower petals float"
+    },
+    {
+      "file": "ref-10.jpg",
+      "title": "USA flag held by people",
+      "credit": "Joseph Chan",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/usa-flag-held-by-people-zEM8bsl0oF0?utm_source=daily_poster&utm_medium=referral",
+      "query": "umbrella rain parade crowd aerial view"
+    },
+    {
+      "file": "ref-11.jpg",
+      "title": "people using umbrella while crossing on road",
+      "credit": "Alex Block",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/people-using-umbrella-while-crossing-on-road-0FTASntRc2M?utm_source=daily_poster&utm_medium=referral",
+      "query": "umbrella rain parade crowd aerial view"
+    },
+    {
+      "file": "ref-12.jpg",
+      "title": "a group of people standing on top of a sandy beach",
+      "credit": "Luis Diego Aguilar",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-group-of-people-standing-on-top-of-a-sandy-beach-rXkvnIliIGs?utm_source=daily_poster&utm_medium=referral",
+      "query": "umbrella rain parade crowd aerial view"
+    },
+    {
+      "file": "ref-13.jpg",
+      "title": "Glistening raindrops on dark green leaves and red flowers",
+      "credit": "ser_vus_",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/glistening-raindrops-on-dark-green-leaves-and-red-flowers-I4bFV5j_4_4?utm_source=daily_poster&utm_medium=referral",
+      "query": "rose bouquet wet raindrops close up"
+    },
+    {
+      "file": "ref-14.jpg",
+      "title": "A bunch of pink flowers sitting on top of a table",
+      "credit": "Wyxina Tresse",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-bunch-of-pink-flowers-sitting-on-top-of-a-table-LoRM6b8xwD8?utm_source=daily_poster&utm_medium=referral",
+      "query": "rose bouquet wet raindrops close up"
+    },
+    {
+      "file": "ref-15.jpg",
+      "title": "Close-up of pink flowers with water droplets",
+      "credit": "Reinis Brūzītis",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/close-up-of-pink-flowers-with-water-droplets-AoVbvn91jKY?utm_source=daily_poster&utm_medium=referral",
+      "query": "rose bouquet wet raindrops close up"
+    },
+    {
+      "file": "ref-16.jpg",
+      "title": "person holding red rose during daytime",
+      "credit": "Maryam B",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-red-rose-during-daytime-aP96R-SK6cg?utm_source=daily_poster&utm_medium=referral",
+      "query": "watering can roses hands"
+    },
+    {
+      "file": "ref-17.jpg",
+      "title": "a person in a blue dress holding a bouquet of flowers",
+      "credit": "Julia Kun",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/a-person-in-a-blue-dress-holding-a-bouquet-of-flowers-t33EukmAIQI?utm_source=daily_poster&utm_medium=referral",
+      "query": "watering can roses hands"
+    },
+    {
+      "file": "ref-18.jpg",
+      "title": "A person in a camouflage shirt holding a bouquet of deep red roses",
+      "credit": "CR",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "page": "https://unsplash.com/photos/person-holding-bouquet-of-red-roses-NGP8ddp-QQU?utm_source=daily_poster&utm_medium=referral",
+      "query": "watering can roses hands"
+    }
+  ]
+}

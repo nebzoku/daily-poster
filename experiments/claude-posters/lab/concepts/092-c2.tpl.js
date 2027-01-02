@@ -48,18 +48,25 @@ window.POSTER = async () => {
   // (counter filled), a different rose in each; the petals' lit faces (red channel) in the dusty rose, the folds in the
   // ink, the raindrops pale
   const roseIms = await Promise.all(C.roses.map((r) => media(`media/2027-01-02/${r.im}`)));
-  const oShape = canvas(), petal = canvas();
+  const oShape = canvas(), petal = canvas(), roseSnaps = [];
   C.roses.forEach((rs, k) => {
     const comp = nthPiece(head, R[rs.line], rs.piece), sh = filled(comp.mask, comp.box);
     const ph = canvas(); cover(ph.g, roseIms[k], comp.box, { crop: rs.crop });
     draw(oShape.g, sh);
     draw(petal.g, inter(chanMask(ph, (r, gg, b) => (r > rs.thr * 255 && gg < r * 0.8) || Math.min(r, gg, b) > rs.drop * 255), sh));   // lit petal faces and the bright drops on them
-    if (CAPTURE) { const p = canvas(); draw(p.g, out); draw(p.g, tint(cut(body, oShape), C.ink)); draw(p.g, ph); snap(`place-rose-${k + 1}`, p); }
+    roseSnaps.push(inter(ph, sh));
   });
   // no specks: the petal shapes opened a little (a speck under the plates' opening would leave a hole), and the ink laid
   // a hair under their edges
   const soft = (m, px, t) => { const c = canvas(); c.g.filter = `blur(${px * K}px)`; draw(c.g, m); c.g.filter = 'none'; return alphaThr(c, t); };
   const petalS = inter(soft(soft(petal, 1.2, 0.62), 1.2, 0.38), oShape), petalIn = soft(petalS, 0.8, 0.8);
+  // the reel (Ben's order, Round 39: nothing shown before it's made): each rose photo dropped into where its o will go, then
+  // the three cut to two tones; the headline is typed after, round them (the o's are left out of the typed lines)
+  if (CAPTURE) {
+    const acc = canvas(); draw(acc.g, out);
+    roseSnaps.forEach((r, k) => { draw(acc.g, r); snap(`place-rose-${k + 1}`, acc); });
+    const t2 = canvas(); draw(t2.g, out); draw(t2.g, tint(cut(oShape, petalS), C.roseDark ?? C.ink)); snap('step-rose-1', t2);
+  }
   // small type: the furniture top right beside A; sublines 1 and 2 side by side to the left of "hold", their first caps
   // on the line of hold's cap height (sub 2 names no parade read cold, so sub 1 goes with it: Round 85)
   const txt = canvas(), t = { font: T, size: 16, weight: 400, color: '#fff' };
@@ -72,10 +79,10 @@ window.POSTER = async () => {
   const b1 = block(txt.g, s1.lines, M, y0, t);
   const b2 = block(txt.g, s2.lines, M + C.sub2Col * GX32, y0, t);
   console.log('sub1', JSON.stringify(s1.lines), 'sub2', JSON.stringify(s2.lines), JSON.stringify([fb, b1, b2].map((r) => [r.x, r.y, r.w, r.h].map(Math.round))), 'hold x', Math.round(R[3].x));
-  snap('text-small', (() => { const p = canvas(); draw(p.g, out); draw(p.g, tint(txt, C.small)); return p; })());
+  snap('text-small', (() => { const p = canvas(); draw(p.g, out); if (CAPTURE) draw(p.g, tint(cut(oShape, petalS), C.roseDark ?? C.ink)); draw(p.g, tint(txt, C.small)); return p; })());
   draw(g, tint(txt, C.small));
 
-  snapLines(tint(head, C.ink), R);
+  snapLines(tint(cut(head, oShape), C.ink), R);
   const tex = (m) => m;
   const pr = (gg, k) => {
     if (!C.knock) draw(gg, tint(petalS, C.petal));   // Ben, 2 Jan: the lit petals let the ground through instead of a lighter red

@@ -44,6 +44,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
 - **One piece of tape per poster still stands** (Ben, same day: two strips were tried on 092 3D and taken off: "I said one tape
   per poster for a reason as we had already tried multiple and it didn't look good"). When a request seems to go against a
   rule here, say which rule and ask before breaking it.
+- **Clarify, don't assume** (Ben, same day: "next time clarify with me rather than assuming"). When Ben's note is a question ("should
+  we try ...?"), open to more than one reading, or would mean breaking a rule here, ask him in one short question before changing
+  the poster, and wait for his answer.
 
 ### Round 119 (1 Jan 2027): small type beside the last line, at the margins; small marks in a repeated wall; all the copy as the wall
 - **Small type pinned to the margins just above a bottom headline line** (Ben, on 091 3A: the furniture and subline centred in

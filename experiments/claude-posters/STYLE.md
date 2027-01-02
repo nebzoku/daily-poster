@@ -41,9 +41,9 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   paper texture). In a screen print: the ink thinner in broad bands where the squeegee pulled unevenly, and fine voids and
   pinholes where the mesh didn't fill, the ground showing through them, inside the type only (the flat ground stays flat,
   Round 118). `C.inkVoids` in `concepts/092-c2.tpl.js`. Look for it on every big, heavy headline, whatever the finish.
-- **Masking tape can hold a picture to the sheet** (Ben, same day, asked for tapes on 3D): two short straight strips over the
-  picture's top corners, pale and quiet, in place of Round 24's single strip at the sheet's edge when the picture is the thing
-  being stuck down.
+- **One piece of tape per poster still stands** (Ben, same day: two strips were tried on 092 3D and taken off: "I said one tape
+  per poster for a reason as we had already tried multiple and it didn't look good"). When a request seems to go against a
+  rule here, say which rule and ask before breaking it.
 
 ### Round 119 (1 Jan 2027): small type beside the last line, at the margins; small marks in a repeated wall; all the copy as the wall
 - **Small type pinned to the margins just above a bottom headline line** (Ben, on 091 3A: the furniture and subline centred in

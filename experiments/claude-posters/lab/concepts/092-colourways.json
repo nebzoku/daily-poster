@@ -560,12 +560,7 @@
    "ink": "#6F6F6B",
    "hand": "#21211D",
    "hl": "#D45CFF",
-   "mono": true,
-   "tapes": {
-    "w": 112,
-    "h": 96
-   },
-   "tape": "#E2E0D8"
+   "mono": true
   }
  }
 }

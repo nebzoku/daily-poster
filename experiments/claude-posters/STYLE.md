@@ -35,7 +35,15 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   not a lighter tint of the ink: the picture's dark shapes print in the letter's ink and its light falls through to the
   ground colour, so the letter and its picture read as one cut. `C.knock` in `concepts/092-c2.tpl.js`.
 - **A stacked serif headline in capitals leads tighter than 0.86** (same day, on 092 3: "tighten the leading a little"):
-  0.78 of the size for Cormorant Garamond caps with no descenders; check the capitals still clear each other.
+  0.78 of the size (0.72 on 3D, Ben: "tighter still") for Cormorant Garamond caps with no descenders; check the capitals still clear each other.
+- **Big solid ink never prints perfectly: let the print process show through the type** (Ben, same day, on 092 2A: "I'm not
+  sure the ink would print that perfectly and there would be some of the print process showing through the type"; not more
+  paper texture). In a screen print: the ink thinner in broad bands where the squeegee pulled unevenly, and fine voids and
+  pinholes where the mesh didn't fill, the ground showing through them, inside the type only (the flat ground stays flat,
+  Round 118). `C.inkVoids` in `concepts/092-c2.tpl.js`. Look for it on every big, heavy headline, whatever the finish.
+- **Masking tape can hold a picture to the sheet** (Ben, same day, asked for tapes on 3D): two short straight strips over the
+  picture's top corners, pale and quiet, in place of Round 24's single strip at the sheet's edge when the picture is the thing
+  being stuck down.
 
 ### Round 119 (1 Jan 2027): small type beside the last line, at the margins; small marks in a repeated wall; all the copy as the wall
 - **Small type pinned to the margins just above a bottom headline line** (Ben, on 091 3A: the furniture and subline centred in

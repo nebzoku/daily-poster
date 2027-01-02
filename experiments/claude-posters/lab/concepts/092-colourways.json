@@ -1,0 +1,557 @@
+{
+ "c1": {
+  "a": {
+   "finish": "letterpress",
+   "stock": "newsprint",
+   "lead": 0.84,
+   "slice": 0.1,
+   "endRow": 28.5,
+   "minLen": 0.45,
+   "density": 0.45,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#F2F5F1",
+   "ink": "#5C0B1E",
+   "hl": "#D45CFF",
+   "card": "#3DDC97"
+  },
+  "b": {
+   "finish": "letterpress",
+   "stock": "newsprint",
+   "lead": 0.84,
+   "slice": 0.1,
+   "endRow": 28.5,
+   "minLen": 0.45,
+   "density": 0.45,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#EAFBF3",
+   "ink": "#A25E66",
+   "hl": "#D45CFF"
+  },
+  "c": {
+   "finish": "letterpress",
+   "stock": "newsprint",
+   "lead": 0.84,
+   "slice": 0.1,
+   "endRow": 28.5,
+   "minLen": 0.45,
+   "density": 0.45,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#5C0B1E",
+   "ink": "#E0D2D3",
+   "hl": "#D45CFF"
+  },
+  "d": {
+   "finish": "letterpress",
+   "stock": "newsprint",
+   "lead": 0.84,
+   "slice": 0.1,
+   "endRow": 28.5,
+   "minLen": 0.45,
+   "density": 0.45,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#EEECE6",
+   "ink": "#2B2B27",
+   "hl": "#D45CFF",
+   "card": "#ADADA9",
+   "mono": true
+  },
+  "e": {
+   "finish": "letterpress",
+   "stock": "board",
+   "lead": 0.84,
+   "slice": 0.1,
+   "endRow": 28.5,
+   "minLen": 0.45,
+   "density": 0.45,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#3DDC97",
+   "ink": "#000000",
+   "hl": "#D45CFF"
+  }
+ },
+ "c2": {
+  "a": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 16,
+   "sub2Col": 7,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "sub1": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "sub2": "Volunteers who spent weeks pressing petals, seeds and bark onto floats now wait for the skies to clear.",
+   "ground": "#3DDC97",
+   "ink": "#5C0B1E",
+   "petal": "#A25E66",
+   "drop": "#E0D2D3",
+   "small": "#410613",
+   "hl": "#D45CFF",
+   "roses": [
+    {
+     "line": 1,
+     "piece": 2,
+     "im": "design-04-2160.jpg",
+     "crop": [
+      0.27,
+      0.31,
+      0.38,
+      0.37
+     ],
+     "thr": 0.55,
+     "drop": 2
+    },
+    {
+     "line": 2,
+     "piece": 1,
+     "im": "design-07-2160.jpg",
+     "crop": [
+      0.3,
+      0.02,
+      0.42,
+      0.96
+     ],
+     "thr": 0.5,
+     "drop": 2
+    },
+    {
+     "line": 3,
+     "piece": 1,
+     "im": "design-02-2160.jpg",
+     "crop": [
+      0.29,
+      0.115,
+      0.42,
+      0.43
+     ],
+     "thr": 0.6,
+     "drop": 2
+    }
+   ],
+   "roseDark": "#5C0B1E"
+  },
+  "b": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 16,
+   "sub2Col": 7,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "sub1": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "sub2": "Volunteers who spent weeks pressing petals, seeds and bark onto floats now wait for the skies to clear.",
+   "ground": "#EAFBF3",
+   "ink": "#5C0B1E",
+   "petal": "#A25E66",
+   "drop": "#E0D2D3",
+   "small": "#5C0B1E",
+   "hl": "#D45CFF",
+   "roses": [
+    {
+     "line": 1,
+     "piece": 2,
+     "im": "design-04-2160.jpg",
+     "crop": [
+      0.27,
+      0.31,
+      0.38,
+      0.37
+     ],
+     "thr": 0.55,
+     "drop": 2
+    },
+    {
+     "line": 2,
+     "piece": 1,
+     "im": "design-07-2160.jpg",
+     "crop": [
+      0.3,
+      0.02,
+      0.42,
+      0.96
+     ],
+     "thr": 0.5,
+     "drop": 2
+    },
+    {
+     "line": 3,
+     "piece": 1,
+     "im": "design-02-2160.jpg",
+     "crop": [
+      0.29,
+      0.115,
+      0.42,
+      0.43
+     ],
+     "thr": 0.6,
+     "drop": 2
+    }
+   ],
+   "roseDark": "#5C0B1E"
+  },
+  "c": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 16,
+   "sub2Col": 7,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "sub1": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "sub2": "Volunteers who spent weeks pressing petals, seeds and bark onto floats now wait for the skies to clear.",
+   "ground": "#A25E66",
+   "ink": "#5C0B1E",
+   "petal": "#E0D2D3",
+   "drop": "#E0D2D3",
+   "small": "#F7FDFA",
+   "hl": "#D45CFF",
+   "roses": [
+    {
+     "line": 1,
+     "piece": 2,
+     "im": "design-04-2160.jpg",
+     "crop": [
+      0.27,
+      0.31,
+      0.38,
+      0.37
+     ],
+     "thr": 0.55,
+     "drop": 2
+    },
+    {
+     "line": 2,
+     "piece": 1,
+     "im": "design-07-2160.jpg",
+     "crop": [
+      0.3,
+      0.02,
+      0.42,
+      0.96
+     ],
+     "thr": 0.5,
+     "drop": 2
+    },
+    {
+     "line": 3,
+     "piece": 1,
+     "im": "design-02-2160.jpg",
+     "crop": [
+      0.29,
+      0.115,
+      0.42,
+      0.43
+     ],
+     "thr": 0.6,
+     "drop": 2
+    }
+   ],
+   "roseDark": "#410613"
+  },
+  "d": {
+   "finish": "screen",
+   "stock": "uncoated",
+   "gap": 16,
+   "sub2Col": 7,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "sub1": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "sub2": "Volunteers who spent weeks pressing petals, seeds and bark onto floats now wait for the skies to clear.",
+   "ground": "#EEECE6",
+   "ink": "#2B2B27",
+   "petal": "#6F6F6B",
+   "drop": "#C8C8C4",
+   "small": "#23231F",
+   "hl": "#D45CFF",
+   "roses": [
+    {
+     "line": 1,
+     "piece": 2,
+     "im": "design-04-2160.jpg",
+     "crop": [
+      0.27,
+      0.31,
+      0.38,
+      0.37
+     ],
+     "thr": 0.55,
+     "drop": 2
+    },
+    {
+     "line": 2,
+     "piece": 1,
+     "im": "design-07-2160.jpg",
+     "crop": [
+      0.3,
+      0.02,
+      0.42,
+      0.96
+     ],
+     "thr": 0.5,
+     "drop": 2
+    },
+    {
+     "line": 3,
+     "piece": 1,
+     "im": "design-02-2160.jpg",
+     "crop": [
+      0.29,
+      0.115,
+      0.42,
+      0.43
+     ],
+     "thr": 0.6,
+     "drop": 2
+    }
+   ],
+   "roseDark": "#2B2B27",
+   "mono": true
+  }
+ },
+ "c3": {
+  "a": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 20,
+   "lead": 0.86,
+   "pic": {
+    "col": 9,
+    "row": 9,
+    "w": 14,
+    "h": 13
+   },
+   "crop": [
+    0.0815,
+    0.075,
+    0.26,
+    0.45
+   ],
+   "thr": 0.55,
+   "rule": 3,
+   "thetis": [
+    0.42,
+    0.02,
+    0.18,
+    0.19
+   ],
+   "handGap": 32,
+   "handAspect": 0.0556,
+   "handCrop": [
+    0.115,
+    0.456,
+    0.725,
+    0.033
+   ],
+   "handRot": -0.01,
+   "handThr": 0.28,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#F4F1EC",
+   "ink": "#A25E66",
+   "hand": "#2A0A10",
+   "hl": "#D45CFF"
+  },
+  "b": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 20,
+   "lead": 0.86,
+   "pic": {
+    "col": 9,
+    "row": 9,
+    "w": 14,
+    "h": 13
+   },
+   "crop": [
+    0.0815,
+    0.075,
+    0.26,
+    0.45
+   ],
+   "thr": 0.55,
+   "rule": 3,
+   "thetis": [
+    0.42,
+    0.02,
+    0.18,
+    0.19
+   ],
+   "handGap": 32,
+   "handAspect": 0.0556,
+   "handCrop": [
+    0.115,
+    0.456,
+    0.725,
+    0.033
+   ],
+   "handRot": -0.01,
+   "handThr": 0.28,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#F1FCF7",
+   "ink": "#2AA16E",
+   "hand": "#2A0A10",
+   "hl": "#D45CFF"
+  },
+  "c": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 20,
+   "lead": 0.86,
+   "pic": {
+    "col": 9,
+    "row": 9,
+    "w": 14,
+    "h": 13
+   },
+   "crop": [
+    0.0815,
+    0.075,
+    0.26,
+    0.45
+   ],
+   "thr": 0.55,
+   "rule": 3,
+   "thetis": [
+    0.42,
+    0.02,
+    0.18,
+    0.19
+   ],
+   "handGap": 32,
+   "handAspect": 0.0556,
+   "handCrop": [
+    0.115,
+    0.456,
+    0.725,
+    0.033
+   ],
+   "handRot": -0.01,
+   "handThr": 0.28,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#E0D2D3",
+   "ink": "#5C0B1E",
+   "hand": "#2A0A10",
+   "hl": "#D45CFF"
+  },
+  "d": {
+   "finish": "inked-deboss",
+   "stock": "rough",
+   "gap": 20,
+   "lead": 0.86,
+   "pic": {
+    "col": 9,
+    "row": 9,
+    "w": 14,
+    "h": 13
+   },
+   "crop": [
+    0.0815,
+    0.075,
+    0.26,
+    0.45
+   ],
+   "thr": 0.55,
+   "rule": 3,
+   "thetis": [
+    0.42,
+    0.02,
+    0.18,
+    0.19
+   ],
+   "handGap": 32,
+   "handAspect": 0.0556,
+   "handCrop": [
+    0.115,
+    0.456,
+    0.725,
+    0.033
+   ],
+   "handRot": -0.01,
+   "handThr": 0.28,
+   "furniture": [
+    "(Daily Poster)",
+    "(No. 092)",
+    "(Saturday 2 January)",
+    "(BBC News)",
+    "(Day 10 of 12)"
+   ],
+   "subline": "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+   "paper": "#EEECE6",
+   "ink": "#6F6F6B",
+   "hand": "#21211D",
+   "hl": "#D45CFF",
+   "mono": true
+  }
+ }
+}

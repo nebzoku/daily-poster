@@ -373,3 +373,15 @@ widths are set in caps.
   corners); small type in Pangram Sans Medium. Also the small type on 091 c1.
 - Right Gothic (Pangram Pangram, 98 styles, the more contrasted sister of Right Grotesk, "display cuts") was looked at for
   c3 and passed over: Right Grotesk was used on 089.
+
+## Right Didone, used 092 c1 (2 Jan 2027)
+- Bold, sentence case, two interlocked lines on the top margin at 208 px (Rain on the / Rose Parade), set with the
+  font's own spacing tracked -40 (Round 117, `space: 'font'`). The Bold's fat stems and hairline joins made it the face
+  for a slit-scan of the letters' bottom row: every stem runs on down the sheet as rain and the hairlines leave nothing.
+  Letterpress on newsprint held the hairlines (the 083 note stands: keep to a calm portfolio ink with this face).
+  Small type in Neue Montreal Medium (on its pairing list).
+
+## Neue York, used 092 c2 (2 Jan 2027)
+- Condensed Black, sentence case, the stretched one word per line alternating L/R at 312 px (A / thousand / roses /
+  hold / their / breath), thousand edge to edge. Its tall, wide-countered o's are big enough to hold a photograph cut to
+  the letter's own shape (a rose head in each). The i's dot is square. Normal Medium for the small type, as the page says.

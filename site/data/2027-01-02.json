@@ -1,0 +1,436 @@
+{
+  "date": "2027-01-02",
+  "issue": 92,
+  "generatedAt": "2027-01-02T05:12:37.420Z",
+  "colour": {
+    "name": "Red",
+    "yesterday": "Orange",
+    "tomorrow": "Rose"
+  },
+  "story": {
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "summary": "California's Rose Parade, a New Year's Day tradition watched by millions, was postponed for the first time in its 137-year history because of a relentless winter storm. Volunteers who had spent weeks decorating floats with flowers reacted to the historic delay.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-31T19:11:20.000Z",
+    "theme": "New Year parade and flowers",
+    "mentions": [
+      "Rose Parade",
+      "Tournament of Roses",
+      "Pasadena"
+    ]
+  },
+  "headlines": [
+    "Rain on the Rose Parade",
+    "The Floats Wait for Sunshine",
+    "A Thousand Roses Hold Their Breath"
+  ],
+  "sublines": [
+    "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+    "Volunteers who spent weeks pressing petals, seeds and bark onto floats now wait for the skies to clear.",
+    "A tradition that began in 1890 as a celebration of winter blooms meets its wettest New Year yet."
+  ],
+  "palette": {
+    "name": "Christmas · Mint",
+    "colours": [
+      "#3DDC97",
+      "#EAFBF3",
+      "#A25E66",
+      "#5C0B1E"
+    ]
+  },
+  "always": [
+    "#000000",
+    "#FFFFFF"
+  ],
+  "highlight": {
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
+    "use": "Sparingly, for a focal point: one small element that should catch the eye."
+  },
+  "shades": [
+    {
+      "colour": "#3DDC97",
+      "steps": [
+        "#2AA16E",
+        "#35C284",
+        "#9CE7BE",
+        "#CEF2DD"
+      ]
+    },
+    {
+      "colour": "#EAFBF3",
+      "steps": [
+        "#ACB9B3",
+        "#CEDDD6",
+        "#F1FCF7",
+        "#F7FDFA"
+      ]
+    },
+    {
+      "colour": "#A25E66",
+      "steps": [
+        "#764349",
+        "#8E5259",
+        "#C4A5A8",
+        "#E0D2D3"
+      ]
+    },
+    {
+      "colour": "#5C0B1E",
+      "steps": [
+        "#410613",
+        "#500819",
+        "#A59597",
+        "#D2CCCC"
+      ]
+    }
+  ],
+  "festive": {
+    "day": 10,
+    "of": 12,
+    "title": "The Twelve Posters of Christmas",
+    "name": "Mint",
+    "wheel": [
+      [
+        "Holly",
+        "#D7263D"
+      ],
+      [
+        "Spruce",
+        "#1E9E5A"
+      ],
+      [
+        "Cranberry",
+        "#B3123E"
+      ],
+      [
+        "Ivy",
+        "#3FAE49"
+      ],
+      [
+        "Poinsettia",
+        "#E8323C"
+      ],
+      [
+        "Mistletoe",
+        "#8CC63F"
+      ],
+      [
+        "Robin",
+        "#E04A2F"
+      ],
+      [
+        "Fir",
+        "#13A05F"
+      ],
+      [
+        "Ruby",
+        "#C21E56"
+      ],
+      [
+        "Mint",
+        "#3DDC97"
+      ],
+      [
+        "Scarlet",
+        "#F0302A"
+      ],
+      [
+        "Laurel",
+        "#4C9A2A"
+      ]
+    ]
+  },
+  "type": {
+    "id": "cinzel-decorative",
+    "display": "Cinzel Decorative",
+    "text": "Cormorant Garamond",
+    "reason": "Ornate classical capitals with a flourish echo the floral pageantry of a century-old parade, while the soft Garamond keeps the facts calm.",
+    "css": "https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Cormorant+Garamond&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Cinzel+Decorative",
+    "textUrl": "https://fonts.google.com/specimen/Cormorant+Garamond"
+  },
+  "grid": {
+    "format": "A-size",
+    "size": [
+      1080,
+      1528
+    ],
+    "columns": 8,
+    "rows": 8,
+    "margin": 16,
+    "gutter": 0,
+    "column": 131,
+    "row": 187,
+    "unit": "px"
+  },
+  "images": [
+    {
+      "id": "met:397405",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Parade float in the form of a ship, coat of arms of the Grand Duke of Modena at top, 1652",
+      "credit": "Stefano della Bella",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/397405",
+      "page": "https://www.metmuseum.org/art/collection/search/397405",
+      "alt": "Parade float in the form of a ship, coat of arms of the Grand Duke of Modena at top",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP817322.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP817322.jpg",
+      "local": "media/2027-01-02/image-01-2160.jpg"
+    },
+    {
+      "id": "unsplash:gcWd0ts4RCo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red rose with droplets",
+      "credit": "ameenfahmy",
+      "creditUrl": "https://unsplash.com/@ameenfahmy?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-rose-with-droplets-gcWd0ts4RCo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red rose with droplets",
+      "thumb": "https://images.unsplash.com/photo-1496062031456-07b8f162a322?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1496062031456-07b8f162a322?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-02-2160.jpg"
+    },
+    {
+      "id": "met:416476",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Le Char de Thétis (The Chariot of Thetis), from \"Guerre de Beauté\" (Guerra di Bellezza) (War of Beauty), 1616",
+      "credit": "Jacques Callot",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/416476",
+      "page": "https://www.metmuseum.org/art/collection/search/416476",
+      "alt": "Le Char de Thétis (The Chariot of Thetis), from \"Guerre de Beauté\" (Guerra di Bellezza) (War of Beauty)",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP888231.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP888231.jpg",
+      "local": "media/2027-01-02/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:7uSsVEbzKmY",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "red rose in bloom during daytime",
+      "credit": "Arkadiy",
+      "creditUrl": "https://unsplash.com/@arcanumx?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-rose-in-bloom-during-daytime-7uSsVEbzKmY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red rose in bloom during daytime",
+      "thumb": "https://images.unsplash.com/photo-1596073419667-9d77d59f033f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1596073419667-9d77d59f033f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-04-2160.jpg"
+    },
+    {
+      "id": "met:45241",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Childrens' Lantern Float, Kojimachi 1,2, 3-chome Block Association, Sanno Festival, ca. 1780",
+      "credit": "Torii Kiyonaga",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/45241",
+      "page": "https://www.metmuseum.org/art/collection/search/45241",
+      "alt": "Childrens' Lantern Float, Kojimachi 1,2, 3-chome Block Association, Sanno Festival",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP124181.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP124181.jpg",
+      "local": "media/2027-01-02/image-05-2160.jpg"
+    },
+    {
+      "id": "met:200567",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Geneviève-Françoise Randon de Malboissière (1740–1766), 1768",
+      "credit": "Jean-Baptiste Lemoyne the Younger",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/200567",
+      "page": "https://www.metmuseum.org/art/collection/search/200567",
+      "alt": "Geneviève-Françoise Randon de Malboissière (1740–1766)",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/CT_17223.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/CT_17223.jpg",
+      "local": "media/2027-01-02/image-06-2160.jpg"
+    },
+    {
+      "id": "unsplash:I5aVEowmz6I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A deep red rose with water droplets on petals",
+      "credit": "Alan Aprilio",
+      "creditUrl": "https://unsplash.com/@alanaprilio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-deep-red-rose-with-water-droplets-on-petals-I5aVEowmz6I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A deep red rose with water droplets on petals",
+      "thumb": "https://images.unsplash.com/photo-1775591649052-bd0778172751?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1775591649052-bd0778172751?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-07-2160.jpg"
+    },
+    {
+      "id": "met:845811",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Konami of the Kurahashiya in the Front Group of Musicians (Saki-bayashi), from the series Costume Parade of the Shinmachi Quarter in Osaka (Ōsaka Shinmachi nerimono), 1822",
+      "credit": "Yanagawa Shigenobu 柳川重信",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/845811",
+      "page": "https://www.metmuseum.org/art/collection/search/845811",
+      "alt": "Konami of the Kurahashiya in the Front Group of Musicians (Saki-bayashi), from the series Costume Parade of the Shinmachi Quarter in Osaka (Ōsaka Shinmachi nerimono)",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-24928-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-24928-001.jpg",
+      "local": "media/2027-01-02/image-08-2160.jpg"
+    },
+    {
+      "id": "met:754547",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Boy’s Day Carp Streamer and Shōki Banner, before 1870",
+      "credit": "Kawanabe Kyōsai 河鍋暁斎",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/754547",
+      "page": "https://www.metmuseum.org/art/collection/search/754547",
+      "alt": "Boy’s Day Carp Streamer and Shōki Banner",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-16218-006.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-16218-006.jpg",
+      "local": "media/2027-01-02/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:DR8aHdTgcLc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "close-up photography of green Christmas tree",
+      "credit": "P A",
+      "creditUrl": "https://unsplash.com/@listenann?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-photography-of-green-christmas-tree-DR8aHdTgcLc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "close-up photography of green Christmas tree",
+      "thumb": "https://images.unsplash.com/photo-1566729501159-4c0cbae61034?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluZSUyMGdyZWVuJTIwYm9rZWh8ZW58MXx8fHwxNzk4ODY2NzU3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1566729501159-4c0cbae61034?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluZSUyMGdyZWVuJTIwYm9rZWh8ZW58MXx8fHwxNzk4ODY2NzU3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-10-2160.jpg"
+    },
+    {
+      "id": "unsplash:FXfUYwQi9lc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "fairy lights",
+      "credit": "Bruno Figueiredo",
+      "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "fairy lights",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2027-01-02/design-11-2160.jpg"
+    },
+    {
+      "id": "unsplash:nk6vQ7Ma-Kw",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "turned on string light",
+      "credit": "Kevin Fitzgerald",
+      "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
+      "alt": "turned on string light",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "role": "fairy-lights",
+      "design": "media/2027-01-02/design-12-2160.jpg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "unsplash:vS3idIiYxX0",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "unsplash:cqhXfrRHCPo",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "black and white abstract painting",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/black-and-white-abstract-painting-cqhXfrRHCPo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "black and white abstract painting",
+      "thumb": "https://images.unsplash.com/photo-1629968417850-3505f5180761?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629968417850-3505f5180761?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+    },
+    {
+      "id": "polyhaven:ribbed_corduroy",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Ribbed Corduroy",
+      "credit": "colormass, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/ribbed_corduroy",
+      "page": "https://polyhaven.com/a/ribbed_corduroy",
+      "alt": "Ribbed Corduroy texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/ribbed_corduroy.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/ribbed_corduroy/ribbed_corduroy_diff_2k.jpg",
+      "local": "media/2027-01-02/texture-03-2160.jpg"
+    },
+    {
+      "id": "polyhaven:velour_velvet",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Velour Velvet",
+      "credit": "colormass, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/velour_velvet",
+      "page": "https://polyhaven.com/a/velour_velvet",
+      "alt": "Velour Velvet texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/velour_velvet.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/velour_velvet/velour_velvet_diff_2k.jpg",
+      "local": "media/2027-01-02/texture-04-2160.jpg"
+    }
+  ],
+  "objects": [
+    {
+      "name": "umbrella",
+      "material": "polished brass",
+      "image": "media/2027-01-02/object-1.png",
+      "thumb": "media/2027-01-02/object-1-thumb.png",
+      "model": {
+        "title": "Umbrella",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-4754f1bc1d6341d19b313ad6a51417de",
+        "licence": "CC Attribution",
+        "creator": "Xander Morningstar",
+        "creatorUrl": "https://sketchfab.com/XMorningstar"
+      },
+      "texture": {
+        "title": "Blue Metal Plate",
+        "url": "https://polyhaven.com/a/blue_metal_plate"
+      }
+    },
+    {
+      "name": "rose",
+      "material": "weathered bronze",
+      "image": "media/2027-01-02/object-2.png",
+      "thumb": "media/2027-01-02/object-2-thumb.png",
+      "model": {
+        "title": "Rose",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-6281bf3703584323bb4d8326f1f1b59d",
+        "licence": "CC Attribution",
+        "creator": "Heliona",
+        "creatorUrl": "https://sketchfab.com/Heliona"
+      },
+      "texture": {
+        "title": "Rusty Metal 05",
+        "url": "https://polyhaven.com/a/rusty_metal_05"
+      }
+    },
+    {
+      "name": "watering can",
+      "material": "galvanized steel",
+      "image": "media/2027-01-02/object-3.png",
+      "thumb": "media/2027-01-02/object-3-thumb.png",
+      "model": {
+        "title": "Watering can 2",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-3ef6b5739d4f4aff8bdafe7498150d04",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
+      },
+      "texture": {
+        "title": "Corrugated Iron",
+        "url": "https://polyhaven.com/a/corrugated_iron"
+      }
+    }
+  ]
+}

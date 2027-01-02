@@ -1,38 +1,42 @@
 {
-  "date": "2027-01-01",
-  "issue": 91,
-  "generatedAt": "2027-01-01T05:11:24.113Z",
+  "date": "2027-01-02",
+  "issue": 92,
+  "generatedAt": "2027-01-02T05:12:37.420Z",
   "colour": {
-    "name": "Orange",
-    "yesterday": "Yellow",
-    "tomorrow": "Red"
+    "name": "Red",
+    "yesterday": "Orange",
+    "tomorrow": "Rose"
   },
   "story": {
-    "title": "Danes brave icy North Sea for New Year’s Eve swim",
-    "summary": "Thousands of people gathered at Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea. They welcomed 2027 by wading into the winter water together.",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-    "published": "2027-01-01T00:06:57.000Z",
-    "theme": "New Year winter sea swimming",
-    "mentions": []
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "summary": "California's Rose Parade, a New Year's Day tradition watched by millions, was postponed for the first time in its 137-year history because of a relentless winter storm. Volunteers who had spent weeks decorating floats with flowers reacted to the historic delay.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&amp;at_campaign=rss",
+    "published": "2026-12-31T19:11:20.000Z",
+    "theme": "New Year parade and flowers",
+    "mentions": [
+      "Rose Parade",
+      "Tournament of Roses",
+      "Pasadena"
+    ]
   },
   "headlines": [
-    "Take the Plunge Into 2027",
-    "Thousands Meet the Winter Sea",
-    "A New Year Begins in Ice"
+    "Rain on the Rose Parade",
+    "The Floats Wait for Sunshine",
+    "A Thousand Roses Hold Their Breath"
   ],
   "sublines": [
-    "Thousands gathered at Sondervig on Denmark's west coast for the annual New Year's Eve swim.",
-    "Swimmers waded into the freezing North Sea to mark the turn of the year together.",
-    "A bracing winter ritual on the Danish shore, where the old year ends in cold water."
+    "For the first time in 137 years, Pasadena's New Year's Day parade has been put off by a storm.",
+    "Volunteers who spent weeks pressing petals, seeds and bark onto floats now wait for the skies to clear.",
+    "A tradition that began in 1890 as a celebration of winter blooms meets its wettest New Year yet."
   ],
   "palette": {
-    "name": "Christmas · Ruby",
+    "name": "Christmas · Mint",
     "colours": [
-      "#C21E56",
-      "#F7E8EE",
-      "#6C8A78",
-      "#0E2C22"
+      "#3DDC97",
+      "#EAFBF3",
+      "#A25E66",
+      "#5C0B1E"
     ]
   },
   "always": [
@@ -40,53 +44,53 @@
     "#FFFFFF"
   ],
   "highlight": {
-    "name": "Frost",
-    "hex": "#5FD0FF",
+    "name": "Sugarplum",
+    "hex": "#D45CFF",
     "use": "Sparingly, for a focal point: one small element that should catch the eye."
   },
   "shades": [
     {
-      "colour": "#C21E56",
+      "colour": "#3DDC97",
       "steps": [
-        "#8E133D",
-        "#AB194B",
-        "#D797A3",
-        "#E9CCD1"
+        "#2AA16E",
+        "#35C284",
+        "#9CE7BE",
+        "#CEF2DD"
       ]
     },
     {
-      "colour": "#F7E8EE",
+      "colour": "#EAFBF3",
       "steps": [
-        "#B6AAAF",
-        "#DACCD2",
-        "#F9EFF3",
-        "#FCF6F8"
+        "#ACB9B3",
+        "#CEDDD6",
+        "#F1FCF7",
+        "#F7FDFA"
       ]
     },
     {
-      "colour": "#6C8A78",
+      "colour": "#A25E66",
       "steps": [
-        "#4D6456",
-        "#5E7969",
-        "#ABB8B0",
-        "#D4DAD6"
+        "#764349",
+        "#8E5259",
+        "#C4A5A8",
+        "#E0D2D3"
       ]
     },
     {
-      "colour": "#0E2C22",
+      "colour": "#5C0B1E",
       "steps": [
-        "#071D16",
-        "#0B251D",
-        "#969997",
-        "#CCCDCC"
+        "#410613",
+        "#500819",
+        "#A59597",
+        "#D2CCCC"
       ]
     }
   ],
   "festive": {
-    "day": 9,
+    "day": 10,
     "of": 12,
     "title": "The Twelve Posters of Christmas",
-    "name": "Ruby",
+    "name": "Mint",
     "wheel": [
       [
         "Holly",
@@ -139,13 +143,13 @@
     ]
   },
   "type": {
-    "id": "unifraktur",
-    "display": "UnifrakturMaguntia",
-    "text": "IM Fell English",
-    "reason": "The blackletter headline and old-style serif give a northern, wintry, ancient-tradition feel that suits a Danish New Year ritual in the cold sea.",
-    "css": "https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=IM+Fell+English&display=swap",
-    "displayUrl": "https://fonts.google.com/specimen/UnifrakturMaguntia",
-    "textUrl": "https://fonts.google.com/specimen/IM+Fell+English"
+    "id": "cinzel-decorative",
+    "display": "Cinzel Decorative",
+    "text": "Cormorant Garamond",
+    "reason": "Ornate classical capitals with a flourish echo the floral pageantry of a century-old parade, while the soft Garamond keeps the facts calm.",
+    "css": "https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Cormorant+Garamond&display=swap",
+    "displayUrl": "https://fonts.google.com/specimen/Cinzel+Decorative",
+    "textUrl": "https://fonts.google.com/specimen/Cormorant+Garamond"
   },
   "grid": {
     "format": "A-size",
@@ -163,134 +167,134 @@
   },
   "images": [
     {
-      "id": "unsplash:eWD2G26XytQ",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "waves under cloudy sky during daytime",
-      "credit": "Tyler Lastovich",
-      "creditUrl": "https://unsplash.com/@lastly?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/waves-under-cloudy-sky-during-daytime-eWD2G26XytQ?utm_source=daily_poster&utm_medium=referral",
-      "alt": "waves under cloudy sky during daytime",
-      "thumb": "https://images.unsplash.com/photo-1506988038666-496173f39dea?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1506988038666-496173f39dea?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2027-01-01/design-01-2160.jpg"
-    },
-    {
-      "id": "unsplash:3R7dDLzEIB0",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a sandy beach next to a body of water",
-      "credit": "Marta Filipczyk",
-      "creditUrl": "https://unsplash.com/@martafilipczyk?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-sandy-beach-next-to-a-body-of-water-3R7dDLzEIB0?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a sandy beach next to a body of water",
-      "thumb": "https://images.unsplash.com/photo-1640631116677-e43736fb2682?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1640631116677-e43736fb2682?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2027-01-01/design-02-2160.jpg"
-    },
-    {
-      "id": "unsplash:RaVqExfe1lk",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "the sun is setting over the ocean waves",
-      "credit": "Dominic Swain",
-      "creditUrl": "https://unsplash.com/@wrkbydom?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/the-sun-is-setting-over-the-ocean-waves-RaVqExfe1lk?utm_source=daily_poster&utm_medium=referral",
-      "alt": "the sun is setting over the ocean waves",
-      "thumb": "https://images.unsplash.com/photo-1565706444617-09c267f302c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1565706444617-09c267f302c6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NHx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2027-01-01/design-03-2160.jpg"
-    },
-    {
-      "id": "met:11130",
+      "id": "met:397405",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Northeaster, 1895; reworked by 1901",
-      "credit": "Winslow Homer",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/11130",
-      "page": "https://www.metmuseum.org/art/collection/search/11130",
-      "alt": "Northeaster",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/DT1545.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/DT1545.jpg",
-      "local": "media/2027-01-01/image-04-2160.jpg"
+      "title": "Parade float in the form of a ship, coat of arms of the Grand Duke of Modena at top, 1652",
+      "credit": "Stefano della Bella",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/397405",
+      "page": "https://www.metmuseum.org/art/collection/search/397405",
+      "alt": "Parade float in the form of a ship, coat of arms of the Grand Duke of Modena at top",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP817322.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP817322.jpg",
+      "local": "media/2027-01-02/image-01-2160.jpg"
     },
     {
-      "id": "met:11012",
-      "source": "The Met",
-      "licence": "CC0",
-      "title": "Seashore, Morning, 1866",
-      "credit": "William Hart",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/11012",
-      "page": "https://www.metmuseum.org/art/collection/search/11012",
-      "alt": "Seashore, Morning",
-      "thumb": "https://images.metmuseum.org/CRDImages/ad/web-large/ap09.214.2.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ad/original/ap09.214.2.jpg",
-      "local": "media/2027-01-01/image-05-2160.jpg"
-    },
-    {
-      "id": "unsplash:8nNVhI2x4UA",
+      "id": "unsplash:gcWd0ts4RCo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "body of water",
-      "credit": "Payton Bissell",
-      "creditUrl": "https://unsplash.com/@plbissell?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/body-of-water-8nNVhI2x4UA?utm_source=daily_poster&utm_medium=referral",
-      "alt": "body of water",
-      "thumb": "https://images.unsplash.com/photo-1501782927683-7206edc75281?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1501782927683-7206edc75281?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Nnx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2027-01-01/design-06-2160.jpg"
+      "title": "red rose with droplets",
+      "credit": "ameenfahmy",
+      "creditUrl": "https://unsplash.com/@ameenfahmy?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-rose-with-droplets-gcWd0ts4RCo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red rose with droplets",
+      "thumb": "https://images.unsplash.com/photo-1496062031456-07b8f162a322?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1496062031456-07b8f162a322?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-02-2160.jpg"
     },
     {
-      "id": "unsplash:Ty3FE6YCwpI",
+      "id": "met:416476",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Le Char de Thétis (The Chariot of Thetis), from \"Guerre de Beauté\" (Guerra di Bellezza) (War of Beauty), 1616",
+      "credit": "Jacques Callot",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/416476",
+      "page": "https://www.metmuseum.org/art/collection/search/416476",
+      "alt": "Le Char de Thétis (The Chariot of Thetis), from \"Guerre de Beauté\" (Guerra di Bellezza) (War of Beauty)",
+      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP888231.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP888231.jpg",
+      "local": "media/2027-01-02/image-03-2160.jpg"
+    },
+    {
+      "id": "unsplash:7uSsVEbzKmY",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "Ocean waves crashing under a warm sky",
-      "credit": "Kellen Riggin",
-      "creditUrl": "https://unsplash.com/@kalaniparker?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/ocean-waves-crashing-under-a-warm-sky-Ty3FE6YCwpI?utm_source=daily_poster&utm_medium=referral",
-      "alt": "Ocean waves crashing under a warm sky",
-      "thumb": "https://images.unsplash.com/photo-1769292169574-b5c7e5ff518f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1769292169574-b5c7e5ff518f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8d2ludGVyJTIwc2VhJTIwd2F2ZXN8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
-      "design": "media/2027-01-01/design-07-2160.jpg"
+      "title": "red rose in bloom during daytime",
+      "credit": "Arkadiy",
+      "creditUrl": "https://unsplash.com/@arcanumx?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/red-rose-in-bloom-during-daytime-7uSsVEbzKmY?utm_source=daily_poster&utm_medium=referral",
+      "alt": "red rose in bloom during daytime",
+      "thumb": "https://images.unsplash.com/photo-1596073419667-9d77d59f033f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1596073419667-9d77d59f033f?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-04-2160.jpg"
     },
     {
-      "id": "met:437585",
+      "id": "met:45241",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Market by the Seashore, 1637",
-      "credit": "Salomon van Ruysdael",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/437585",
-      "page": "https://www.metmuseum.org/art/collection/search/437585",
-      "alt": "Market by the Seashore",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP143181.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP143181.jpg",
-      "local": "media/2027-01-01/image-08-2160.jpg"
+      "title": "Childrens' Lantern Float, Kojimachi 1,2, 3-chome Block Association, Sanno Festival, ca. 1780",
+      "credit": "Torii Kiyonaga",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/45241",
+      "page": "https://www.metmuseum.org/art/collection/search/45241",
+      "alt": "Childrens' Lantern Float, Kojimachi 1,2, 3-chome Block Association, Sanno Festival",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP124181.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP124181.jpg",
+      "local": "media/2027-01-02/image-05-2160.jpg"
     },
     {
-      "id": "met:435867",
+      "id": "met:200567",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Bathers, 1874–75",
-      "credit": "Paul Cézanne",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/435867",
-      "page": "https://www.metmuseum.org/art/collection/search/435867",
-      "alt": "Bathers",
-      "thumb": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-33710-001.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/ep/original/DP-33710-001.jpg",
-      "local": "media/2027-01-01/image-09-2160.jpg"
+      "title": "Geneviève-Françoise Randon de Malboissière (1740–1766), 1768",
+      "credit": "Jean-Baptiste Lemoyne the Younger",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/200567",
+      "page": "https://www.metmuseum.org/art/collection/search/200567",
+      "alt": "Geneviève-Françoise Randon de Malboissière (1740–1766)",
+      "thumb": "https://images.metmuseum.org/CRDImages/es/web-large/CT_17223.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/es/original/CT_17223.jpg",
+      "local": "media/2027-01-02/image-06-2160.jpg"
     },
     {
-      "id": "met:392201",
+      "id": "unsplash:I5aVEowmz6I",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "A deep red rose with water droplets on petals",
+      "credit": "Alan Aprilio",
+      "creditUrl": "https://unsplash.com/@alanaprilio?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/a-deep-red-rose-with-water-droplets-on-petals-I5aVEowmz6I?utm_source=daily_poster&utm_medium=referral",
+      "alt": "A deep red rose with water droplets on petals",
+      "thumb": "https://images.unsplash.com/photo-1775591649052-bd0778172751?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1775591649052-bd0778172751?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8NXx8cmVkJTIwcm9zZXMlMjByYWlufGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-07-2160.jpg"
+    },
+    {
+      "id": "met:845811",
       "source": "The Met",
       "licence": "CC0",
-      "title": "Winter at Sea – Taking in Sail off the Coast (from \"Harper's Weekly,\" Vol. XIII), January 16, 1869",
-      "credit": "Winslow Homer",
-      "creditUrl": "https://www.metmuseum.org/art/collection/search/392201",
-      "page": "https://www.metmuseum.org/art/collection/search/392201",
-      "alt": "Winter at Sea – Taking in Sail off the Coast (from \"Harper's Weekly,\" Vol. XIII)",
-      "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP875284.jpg",
-      "src": "https://images.metmuseum.org/CRDImages/dp/original/DP875284.jpg",
-      "local": "media/2027-01-01/image-10-2160.jpg"
+      "title": "Konami of the Kurahashiya in the Front Group of Musicians (Saki-bayashi), from the series Costume Parade of the Shinmachi Quarter in Osaka (Ōsaka Shinmachi nerimono), 1822",
+      "credit": "Yanagawa Shigenobu 柳川重信",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/845811",
+      "page": "https://www.metmuseum.org/art/collection/search/845811",
+      "alt": "Konami of the Kurahashiya in the Front Group of Musicians (Saki-bayashi), from the series Costume Parade of the Shinmachi Quarter in Osaka (Ōsaka Shinmachi nerimono)",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-24928-001.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-24928-001.jpg",
+      "local": "media/2027-01-02/image-08-2160.jpg"
+    },
+    {
+      "id": "met:754547",
+      "source": "The Met",
+      "licence": "CC0",
+      "title": "Boy’s Day Carp Streamer and Shōki Banner, before 1870",
+      "credit": "Kawanabe Kyōsai 河鍋暁斎",
+      "creditUrl": "https://www.metmuseum.org/art/collection/search/754547",
+      "page": "https://www.metmuseum.org/art/collection/search/754547",
+      "alt": "Boy’s Day Carp Streamer and Shōki Banner",
+      "thumb": "https://images.metmuseum.org/CRDImages/as/web-large/DP-16218-006.jpg",
+      "src": "https://images.metmuseum.org/CRDImages/as/original/DP-16218-006.jpg",
+      "local": "media/2027-01-02/image-09-2160.jpg"
+    },
+    {
+      "id": "unsplash:DR8aHdTgcLc",
+      "source": "Unsplash",
+      "licence": "Unsplash License",
+      "title": "close-up photography of green Christmas tree",
+      "credit": "P A",
+      "creditUrl": "https://unsplash.com/@listenann?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/close-up-photography-of-green-christmas-tree-DR8aHdTgcLc?utm_source=daily_poster&utm_medium=referral",
+      "alt": "close-up photography of green Christmas tree",
+      "thumb": "https://images.unsplash.com/photo-1566729501159-4c0cbae61034?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluZSUyMGdyZWVuJTIwYm9rZWh8ZW58MXx8fHwxNzk4ODY2NzU3fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1566729501159-4c0cbae61034?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8cGluZSUyMGdyZWVuJTIwYm9rZWh8ZW58MXx8fHwxNzk4ODY2NzU3fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "design": "media/2027-01-02/design-10-2160.jpg"
     },
     {
       "id": "unsplash:FXfUYwQi9lc",
@@ -301,10 +305,10 @@
       "creditUrl": "https://unsplash.com/@bfigas?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/fairy-lights-FXfUYwQi9lc?utm_source=daily_poster&utm_medium=referral",
       "alt": "fairy lights",
-      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2MDc2MDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2MDc2MDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "thumb": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1551564874-2c247864797e?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2027-01-01/design-11-2160.jpg"
+      "design": "media/2027-01-02/design-11-2160.jpg"
     },
     {
       "id": "unsplash:nk6vQ7Ma-Kw",
@@ -315,128 +319,117 @@
       "creditUrl": "https://unsplash.com/@lespaulster11?utm_source=daily_poster&utm_medium=referral",
       "page": "https://unsplash.com/photos/turned-on-string-light-nk6vQ7Ma-Kw?utm_source=daily_poster&utm_medium=referral",
       "alt": "turned on string light",
-      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2MDc2MDV8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg2MDc2MDV8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
+      "thumb": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1511461744085-90a4d1c66be3?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8Mnx8ZmFpcnklMjBsaWdodHMlMjBib2tlaHxlbnwxfHx8fDE3OTg4NjY3NjJ8MA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg",
       "role": "fairy-lights",
-      "design": "media/2027-01-01/design-12-2160.jpg"
+      "design": "media/2027-01-02/design-12-2160.jpg"
     }
   ],
   "textures": [
     {
-      "id": "unsplash:im8y4BO2hso",
+      "id": "unsplash:vS3idIiYxX0",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "a close up of a red book cover",
-      "credit": "Annie Spratt",
-      "creditUrl": "https://unsplash.com/@anniespratt?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-close-up-of-a-red-book-cover-im8y4BO2hso?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a close up of a red book cover",
-      "thumb": "https://images.unsplash.com/photo-1528459105426-b9548367069b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NjA3NjAwfDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1528459105426-b9548367069b?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d29vbCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NjA3NjAwfDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "white textured paper or plaster surface",
+      "credit": "Olga Thelavart",
+      "creditUrl": "https://unsplash.com/@olga_o?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/white-textured-paper-or-plaster-surface-vS3idIiYxX0?utm_source=daily_poster&utm_medium=referral",
+      "alt": "white textured paper or plaster surface",
+      "thumb": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1601662528567-526cd06f6582?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:i0fCUofGjV8",
+      "id": "unsplash:cqhXfrRHCPo",
       "source": "Unsplash",
       "licence": "Unsplash License",
-      "title": "close up of dark blue ice surface with cracks",
-      "credit": "Nick Iliasov",
-      "creditUrl": "https://unsplash.com/@nikwes?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/close-up-of-dark-blue-ice-surface-with-cracks-i0fCUofGjV8?utm_source=daily_poster&utm_medium=referral",
-      "alt": "close up of dark blue ice surface with cracks",
-      "thumb": "https://images.unsplash.com/photo-1546453667-8a8d2d07bc20?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODYwNzYwMHww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1546453667-8a8d2d07bc20?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8ZnJvc3QlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODYwNzYwMHww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
+      "title": "black and white abstract painting",
+      "credit": "Kiwihug",
+      "creditUrl": "https://unsplash.com/@kiwihug?utm_source=daily_poster&utm_medium=referral",
+      "page": "https://unsplash.com/photos/black-and-white-abstract-painting-cqhXfrRHCPo?utm_source=daily_poster&utm_medium=referral",
+      "alt": "black and white abstract painting",
+      "thumb": "https://images.unsplash.com/photo-1629968417850-3505f5180761?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
+      "src": "https://images.unsplash.com/photo-1629968417850-3505f5180761?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8M3x8d2V0JTIwcGFwZXIlMjB0ZXh0dXJlfGVufDF8fHx8MTc5ODg2Njc1N3ww&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
     },
     {
-      "id": "unsplash:R5gjCIOepfY",
-      "source": "Unsplash",
-      "licence": "Unsplash License",
-      "title": "a sandy beach with a wave coming in to shore",
-      "credit": "Tim Mossholder",
-      "creditUrl": "https://unsplash.com/@timmossholder?utm_source=daily_poster&utm_medium=referral",
-      "page": "https://unsplash.com/photos/a-sandy-beach-with-a-wave-coming-in-to-shore-R5gjCIOepfY?utm_source=daily_poster&utm_medium=referral",
-      "alt": "a sandy beach with a wave coming in to shore",
-      "thumb": "https://images.unsplash.com/photo-1686726754283-3cf793dec0e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwc2FuZCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=480&q=70&fm=jpg",
-      "src": "https://images.unsplash.com/photo-1686726754283-3cf793dec0e6?ixid=M3wxMTIyMTk4fDB8MXxzZWFyY2h8MXx8d2V0JTIwc2FuZCUyMHRleHR1cmV8ZW58MXx8fHwxNzk4NzgwMjg0fDA&ixlib=rb-4.1.0&w=1600&q=80&fm=jpg"
-    },
-    {
-      "id": "polyhaven:curly_teddy_natural",
+      "id": "polyhaven:ribbed_corduroy",
       "source": "Poly Haven",
       "licence": "CC0",
-      "title": "Curly Teddy Natural",
+      "title": "Ribbed Corduroy",
       "credit": "colormass, Rico Cilliers",
-      "creditUrl": "https://polyhaven.com/a/curly_teddy_natural",
-      "page": "https://polyhaven.com/a/curly_teddy_natural",
-      "alt": "Curly Teddy Natural texture",
-      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/curly_teddy_natural.png?width=480&height=480",
-      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/curly_teddy_natural/curly_teddy_natural_diff_2k.jpg",
-      "local": "media/2027-01-01/texture-04-2160.jpg"
+      "creditUrl": "https://polyhaven.com/a/ribbed_corduroy",
+      "page": "https://polyhaven.com/a/ribbed_corduroy",
+      "alt": "Ribbed Corduroy texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/ribbed_corduroy.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/ribbed_corduroy/ribbed_corduroy_diff_2k.jpg",
+      "local": "media/2027-01-02/texture-03-2160.jpg"
+    },
+    {
+      "id": "polyhaven:velour_velvet",
+      "source": "Poly Haven",
+      "licence": "CC0",
+      "title": "Velour Velvet",
+      "credit": "colormass, Rico Cilliers",
+      "creditUrl": "https://polyhaven.com/a/velour_velvet",
+      "page": "https://polyhaven.com/a/velour_velvet",
+      "alt": "Velour Velvet texture",
+      "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/velour_velvet.png?width=480&height=480",
+      "src": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/velour_velvet/velour_velvet_diff_2k.jpg",
+      "local": "media/2027-01-02/texture-04-2160.jpg"
     }
   ],
   "objects": [
     {
-      "name": "bathing ladder",
-      "material": "polished steel",
-      "image": "media/2027-01-01/object-1.png",
-      "thumb": "media/2027-01-01/object-1-thumb.png",
+      "name": "umbrella",
+      "material": "polished brass",
+      "image": "media/2027-01-02/object-1.png",
+      "thumb": "media/2027-01-02/object-1-thumb.png",
       "model": {
-        "title": "Pool Ladder",
+        "title": "Umbrella",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-43afdf0cafef44fc9f8dad12aab875b7",
+        "url": "https://sketchfab.com/3d-models/none-4754f1bc1d6341d19b313ad6a51417de",
         "licence": "CC Attribution",
-        "creator": "Vint-Heig",
-        "creatorUrl": "https://sketchfab.com/Vint-Heig"
-      },
-      "texture": null,
-      "spin": {
-        "frames": 24,
-        "path": "media/2027-01-01/object-1-spin/",
-        "ext": "webp"
-      }
-    },
-    {
-      "name": "thermometer",
-      "material": "brushed steel",
-      "image": "media/2027-01-01/object-2.png",
-      "thumb": "media/2027-01-01/object-2-thumb.png",
-      "model": {
-        "title": "Thermometer",
-        "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-5ef4251b270c4997aca6931a094f9621",
-        "licence": "CC Attribution",
-        "creator": "Medical.Gallery Graphics",
-        "creatorUrl": "https://sketchfab.com/scootsmalone"
+        "creator": "Xander Morningstar",
+        "creatorUrl": "https://sketchfab.com/XMorningstar"
       },
       "texture": {
         "title": "Blue Metal Plate",
         "url": "https://polyhaven.com/a/blue_metal_plate"
-      },
-      "spin": {
-        "frames": 24,
-        "path": "media/2027-01-01/object-2-spin/",
-        "ext": "webp"
       }
     },
     {
-      "name": "life ring",
-      "material": "painted weathered metal",
-      "image": "media/2027-01-01/object-3.png",
-      "thumb": "media/2027-01-01/object-3-thumb.png",
+      "name": "rose",
+      "material": "weathered bronze",
+      "image": "media/2027-01-02/object-2.png",
+      "thumb": "media/2027-01-02/object-2-thumb.png",
       "model": {
-        "title": "Classic Lifebuoy Ring",
+        "title": "Rose",
         "source": "Sketchfab",
-        "url": "https://sketchfab.com/3d-models/none-0325cc64f5be4dbf935206c90cf9da7e",
+        "url": "https://sketchfab.com/3d-models/none-6281bf3703584323bb4d8326f1f1b59d",
         "licence": "CC Attribution",
-        "creator": "atomizr",
-        "creatorUrl": "https://sketchfab.com/atomizr"
+        "creator": "Heliona",
+        "creatorUrl": "https://sketchfab.com/Heliona"
       },
       "texture": {
-        "title": "Rusty Painted Metal",
-        "url": "https://polyhaven.com/a/rusty_painted_metal"
+        "title": "Rusty Metal 05",
+        "url": "https://polyhaven.com/a/rusty_metal_05"
+      }
+    },
+    {
+      "name": "watering can",
+      "material": "galvanized steel",
+      "image": "media/2027-01-02/object-3.png",
+      "thumb": "media/2027-01-02/object-3-thumb.png",
+      "model": {
+        "title": "Watering can 2",
+        "source": "Sketchfab",
+        "url": "https://sketchfab.com/3d-models/none-3ef6b5739d4f4aff8bdafe7498150d04",
+        "licence": "CC0 Public Domain",
+        "creator": "Virtual Museums of Małopolska",
+        "creatorUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski"
       },
-      "spin": {
-        "frames": 24,
-        "path": "media/2027-01-01/object-3-spin/",
-        "ext": "webp"
+      "texture": {
+        "title": "Corrugated Iron",
+        "url": "https://polyhaven.com/a/corrugated_iron"
       }
     }
   ]

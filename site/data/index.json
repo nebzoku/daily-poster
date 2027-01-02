@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-02",
+    "issue": 92,
+    "colour": "Mint",
+    "headline": "Rain on the Rose Parade",
+    "bg": "#3DDC97",
+    "thumb": "https://images.metmuseum.org/CRDImages/dp/web-large/DP817322.jpg",
+    "display": "Cinzel Decorative",
+    "text": "Cormorant Garamond",
+    "css": "https://fonts.googleapis.com/css2?family=Cinzel+Decorative&family=Cormorant+Garamond&display=swap"
+  },
+  {
     "date": "2027-01-01",
     "issue": 91,
     "colour": "Ruby",

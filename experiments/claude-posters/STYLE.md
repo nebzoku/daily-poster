@@ -29,6 +29,14 @@ Round 1 (Nos. 049–052, 23 Nov 2026) feedback, turned into rules. These overrid
   from the brief and different layout systems and treatments. Colourways only swap which palette colours play
   background, middle (image marks) and type. Ben picks the one(s) to post the next day.
 
+### Round 120 (2 Jan 2027): a photo in a letter lets the ground through; capitals lead tight
+- **A photograph masked into a letter knocks its light tones out to the ground** (Ben, 2 Jan, on 092 2A, the roses in the o's:
+  "can the rose mask just let through background green instead rather than lighter red"). Two colours, the ink and the sheet,
+  not a lighter tint of the ink: the picture's dark shapes print in the letter's ink and its light falls through to the
+  ground colour, so the letter and its picture read as one cut. `C.knock` in `concepts/092-c2.tpl.js`.
+- **A stacked serif headline in capitals leads tighter than 0.86** (same day, on 092 3: "tighten the leading a little"):
+  0.78 of the size for Cormorant Garamond caps with no descenders; check the capitals still clear each other.
+
 ### Round 119 (1 Jan 2027): small type beside the last line, at the margins; small marks in a repeated wall; all the copy as the wall
 - **Small type pinned to the margins just above a bottom headline line** (Ben, on 091 3A: the furniture and subline centred in
   the ring's hole didn't sit centred; "just above BEGINS IN ICE, pinned to the margins and aligned left and right accordingly,

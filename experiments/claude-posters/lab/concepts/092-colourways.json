@@ -166,7 +166,8 @@
      "drop": 2
     }
    ],
-   "roseDark": "#5C0B1E"
+   "roseDark": "#5C0B1E",
+   "knock": true
   },
   "b": {
    "finish": "screen",
@@ -229,7 +230,8 @@
      "drop": 2
     }
    ],
-   "roseDark": "#5C0B1E"
+   "roseDark": "#5C0B1E",
+   "knock": true
   },
   "c": {
    "finish": "screen",
@@ -292,7 +294,8 @@
      "drop": 2
     }
    ],
-   "roseDark": "#410613"
+   "roseDark": "#410613",
+   "knock": true
   },
   "d": {
    "finish": "screen",
@@ -356,7 +359,8 @@
     }
    ],
    "roseDark": "#2B2B27",
-   "mono": true
+   "mono": true,
+   "knock": true
   }
  },
  "c3": {
@@ -364,7 +368,7 @@
    "finish": "inked-deboss",
    "stock": "rough",
    "gap": 20,
-   "lead": 0.86,
+   "lead": 0.78,
    "pic": {
     "col": 9,
     "row": 9,
@@ -412,7 +416,7 @@
    "finish": "inked-deboss",
    "stock": "rough",
    "gap": 20,
-   "lead": 0.86,
+   "lead": 0.78,
    "pic": {
     "col": 9,
     "row": 9,
@@ -460,7 +464,7 @@
    "finish": "inked-deboss",
    "stock": "rough",
    "gap": 20,
-   "lead": 0.86,
+   "lead": 0.78,
    "pic": {
     "col": 9,
     "row": 9,
@@ -508,7 +512,7 @@
    "finish": "inked-deboss",
    "stock": "rough",
    "gap": 20,
-   "lead": 0.86,
+   "lead": 0.78,
    "pic": {
     "col": 9,
     "row": 9,

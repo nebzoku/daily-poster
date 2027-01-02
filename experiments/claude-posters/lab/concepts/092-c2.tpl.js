@@ -77,7 +77,7 @@ window.POSTER = async () => {
 
   snapLines(tint(head, C.ink), R);
   const pr = (gg, k) => {
-    draw(gg, tint(petalS, C.petal));
+    if (!C.knock) draw(gg, tint(petalS, C.petal));   // Ben, 2 Jan: the lit petals let the ground through instead of a lighter red
     printAll(gg, C, { seed: N + 2, bg: C.ground, wear: 0.08 * k, spread: Math.min(0.85, 0.12 * k), keep: [txt] });
     printHead(gg, cut(body, oShape), C.ink, C.finish, { bg: C.ground, seed: N + 3, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
     printHead(gg, cut(oShape, petalIn), C.roseDark ?? C.ink, C.finish, { bg: C.ground, seed: N + 5, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });

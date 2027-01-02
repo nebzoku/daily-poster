@@ -1070,6 +1070,11 @@
       "at": "2027-01-01T11:09:50.968Z",
       "id": "17937135699164214",
       "in": "poster:showcase/090-a-harbour-full-of-stars.jpg"
+    },
+    "stories:2027-01-02": {
+      "slot": "2027-01-02 08:00",
+      "at": "2027-01-02T08:10:49.284Z",
+      "id": "18124536010968492,18118553636091019,18031856192939172"
     }
   },
   "slots": {
@@ -1098,7 +1103,8 @@
     "2026-12-31 08:00": "stories:2026-12-31",
     "2026-12-31 10:30": "poster:showcase/089-the-polar-express-running-pattern.jpg",
     "2027-01-01 08:00": "stories:2027-01-01",
-    "2027-01-01 10:30": "poster:showcase/090-a-harbour-full-of-stars.jpg"
+    "2027-01-01 10:30": "poster:showcase/090-a-harbour-full-of-stars.jpg",
+    "2027-01-02 08:00": "stories:2027-01-02"
   },
   "start": "2026-11-04",
   "partial": {}

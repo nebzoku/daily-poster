@@ -167,7 +167,12 @@
     }
    ],
    "roseDark": "#5C0B1E",
-   "knock": true
+   "knock": true,
+   "inkVoids": {
+    "thin": 0.2,
+    "hole": 0.84,
+    "holeA": 0.8
+   }
   },
   "b": {
    "finish": "screen",
@@ -512,7 +517,7 @@
    "finish": "inked-deboss",
    "stock": "rough",
    "gap": 20,
-   "lead": 0.78,
+   "lead": 0.72,
    "pic": {
     "col": 9,
     "row": 9,
@@ -555,7 +560,12 @@
    "ink": "#6F6F6B",
    "hand": "#21211D",
    "hl": "#D45CFF",
-   "mono": true
+   "mono": true,
+   "tapes": {
+    "w": 112,
+    "h": 96
+   },
+   "tape": "#E2E0D8"
   }
  }
 }

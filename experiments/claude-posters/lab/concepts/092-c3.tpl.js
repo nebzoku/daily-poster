@@ -77,6 +77,8 @@ window.POSTER = async () => {
   pr(g, 1);
   snap('printed', out);
   stock(g, C.stock, N);
+  // Ben, 2 Jan (3D): masking tape: two short strips holding the picture's top corners to the sheet, straight, over its top edge
+  if (C.tapes) { for (const x of [pb.x, pb.x + pb.w]) tape(g, { x: x - C.tapes.w / 2, y: pb.y - C.tapes.h / 2, w: C.tapes.w, h: C.tapes.h }, C.tape, N + Math.round(x)); snap('place-tape', out); }
   const ha = { x: pb.x, y: pb.y + pb.h + C.handGap, w: pb.w, h: pb.w * C.handAspect };
   handwriting(g, hand, ha, { crop: C.handCrop, rot: C.handRot, thr: C.handThr, colour: C.hand });
   snap('place-hand', out);

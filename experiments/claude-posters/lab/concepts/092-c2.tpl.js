@@ -76,15 +76,33 @@ window.POSTER = async () => {
   draw(g, tint(txt, C.small));
 
   snapLines(tint(head, C.ink), R);
+  const tex = (m) => m;
   const pr = (gg, k) => {
     if (!C.knock) draw(gg, tint(petalS, C.petal));   // Ben, 2 Jan: the lit petals let the ground through instead of a lighter red
     printAll(gg, C, { seed: N + 2, bg: C.ground, wear: 0.08 * k, spread: Math.min(0.85, 0.12 * k), keep: [txt] });
-    printHead(gg, cut(body, oShape), C.ink, C.finish, { bg: C.ground, seed: N + 3, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
-    printHead(gg, cut(oShape, petalIn), C.roseDark ?? C.ink, C.finish, { bg: C.ground, seed: N + 5, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
+    printHead(gg, tex(cut(body, oShape), N + 11), C.ink, C.finish, { bg: C.ground, seed: N + 3, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
+    printHead(gg, tex(cut(oShape, petalIn), N + 11), C.roseDark ?? C.ink, C.finish, { bg: C.ground, seed: N + 5, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
     printHead(gg, dot, C.hl, C.finish, { bg: C.ground, seed: N + 4, wear: HS.ink.wear * k, spread: Math.min(0.85, HS.ink.spread * k) });
   };
   inkTrials(out, pr);
   pr(g, 1);
+  // Ben, 2 Jan: the ink shouldn't print perfectly; some of the print process shows through the type: the screen's pull
+  // leaves the ink thinner in broad bands across the letters, and fine voids and pinholes let the ground through where
+  // the mesh didn't fill. Inside the type only; the flat ground stays flat (Round 118).
+  if (C.inkVoids) {
+    const V = C.inkVoids; seed(N + 31);
+    const fine = noise(0.55), clump = noise(3), wide = noise(60), c = canvas(), id = c.g.createImageData(c.width, c.height), d = id.data, w = c.width;
+    const band = []; let acc = 0; for (let y = 0; y < c.height; y++) { acc = acc * 0.995 + (rand() - 0.5) * 0.08; band.push(acc); }
+    const [gr, gg, gb] = [1, 3, 5].map((i) => parseInt(C.ground.slice(i, i + 2), 16));
+    for (let p = 0; p < fine.length; p++) {
+      const y = (p / w) | 0;
+      const thin = clamp(V.thin * (0.45 + band[y] * 1.6 + (wide[p] - 0.5) * 1.1));            // the pull: lighter bands
+      const hole = fine[p] + (clump[p] - 0.5) * 0.35 > V.hole ? V.holeA : 0;                 // unfilled mesh: voids and pinholes
+      d[p * 4] = gr; d[p * 4 + 1] = gg; d[p * 4 + 2] = gb; d[p * 4 + 3] = clamp(Math.max(thin, hole)) * 255;
+    }
+    c.g.putImageData(id, 0, 0);
+    draw(g, inter(c, cut(union(body, oShape), petalIn)));
+  }
   snap('printed', out);
   stock(g, C.stock, N);
   scan(g, N, { amount: 0.9 });
